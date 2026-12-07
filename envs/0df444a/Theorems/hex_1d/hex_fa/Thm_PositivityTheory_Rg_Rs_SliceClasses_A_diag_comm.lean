@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_fa.Thm_PositivityTheory_Rg_Rs_SliceClasses_A_diag_comm
 -- name    : PositivityTheory.Rg.Rs.SliceClasses.A_diag_comm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:33:05.624667+00:00
 -- url     : https://prove2.me/theorems/1dfa7784-4cde-5b68-bab2-3117f787ece5

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_31.hex_65.Def_QPVEntanglement_Schedule
 -- name    : QPVEntanglement_Schedule
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-11T08:27:55.917287+00:00
 -- url     : https://prove2.me/theorems/31656889-4d8a-4542-acb2-aff3ce4f7c7a
 -- title:

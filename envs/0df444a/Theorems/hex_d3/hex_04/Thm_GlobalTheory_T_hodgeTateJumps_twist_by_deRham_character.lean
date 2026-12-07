@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_04.Thm_GlobalTheory_T_hodgeTateJumps_twist_by_deRham_character
 -- name    : GlobalTheory.T.hodgeTateJumps_twist_by_deRham_character
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T02:00:32.028996+00:00
 -- url     : https://prove2.me/theorems/d30441de-b418-5753-b1a6-a35441c0c551

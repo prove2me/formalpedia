@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_2e.hex_4c.Thm_FractionalSpectralGP_eq_4_2_isometry
 -- name    : FractionalSpectralGP.eq_4_2_isometry
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:25:08.918828+00:00
 -- url     : https://prove2.me/theorems/2e4c6ace-4f63-4b66-92ab-63887d224d2e
 -- title:

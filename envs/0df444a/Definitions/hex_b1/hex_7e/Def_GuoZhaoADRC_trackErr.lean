@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b1.hex_7e.Def_GuoZhaoADRC_trackErr
 -- name    : GuoZhaoADRC_trackErr
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:37:43.377373+00:00
 -- url     : https://prove2.me/theorems/b17e565c-67d8-46be-b1bb-461e4bc06626
 -- title:

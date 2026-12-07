@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_10.hex_4c.Def_NearOptOWF_Supplement_IsPerfectPreimageSampler
 -- name    : NearOptOWF_Supplement_IsPerfectPreimageSampler
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T07:06:51.50523+00:00
 -- url     : https://prove2.me/theorems/104c5e19-52af-4f87-86de-fc11ce129878
 -- title:

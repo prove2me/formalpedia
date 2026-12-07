@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b2.hex_e8.Def_PPSLattice_decVec
 -- name    : PPSLattice_decVec
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T22:33:23.778798+00:00
 -- url     : https://prove2.me/theorems/b2e871c4-c918-4200-be20-735c39530709
 -- title:

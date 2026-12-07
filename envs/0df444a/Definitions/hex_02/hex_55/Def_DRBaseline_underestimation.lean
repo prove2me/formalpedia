@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_02.hex_55.Def_DRBaseline_underestimation
 -- name    : DRBaseline_underestimation
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:41:24.906672+00:00
 -- url     : https://prove2.me/theorems/025564f8-276d-447f-890e-59d725636278
 -- title:

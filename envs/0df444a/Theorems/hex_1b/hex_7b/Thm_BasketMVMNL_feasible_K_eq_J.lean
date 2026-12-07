@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_1b.hex_7b.Thm_BasketMVMNL_feasible_K_eq_J
 -- name    : BasketMVMNL.feasible_K_eq_J
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T10:31:47.052849+00:00
 -- url     : https://prove2.me/theorems/1b7bec50-4d0d-4b7c-94fa-f0eba54ef1c0
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_39.Thm_GlobalTheory_T_toDisc_injective_and_nonZeroDivisors_of_topBasis
 -- name    : GlobalTheory.T.toDisc_injective_and_nonZeroDivisors_of_topBasis
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T00:49:17.901474+00:00
 -- url     : https://prove2.me/theorems/1e3983e4-4c3e-5acc-a725-09dee15f9634

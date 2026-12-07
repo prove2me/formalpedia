@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e4.hex_46.Def_BauerleRiederMDP_TransactionCosts_IncreasingOnE
 -- name    : BauerleRiederMDP_TransactionCosts_IncreasingOnE
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:25:13.951416+00:00
 -- url     : https://prove2.me/theorems/e4461b40-4511-4da8-9625-5a446fb92dd3
 -- title:

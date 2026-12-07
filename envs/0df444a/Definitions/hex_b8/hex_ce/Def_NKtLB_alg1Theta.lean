@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b8.hex_ce.Def_NKtLB_alg1Theta
 -- name    : NKtLB_alg1Theta
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T06:01:11.446621+00:00
 -- url     : https://prove2.me/theorems/b8ce6986-28a5-47f2-9c6b-ea633dc14c80
 -- title:

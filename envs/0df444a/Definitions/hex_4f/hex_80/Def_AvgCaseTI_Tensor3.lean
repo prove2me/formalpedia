@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4f.hex_80.Def_AvgCaseTI_Tensor3
 -- name    : AvgCaseTI_Tensor3
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:41:25.5027+00:00
 -- url     : https://prove2.me/theorems/4f803fa5-259d-4226-ae87-67c1df70048d
 -- title:

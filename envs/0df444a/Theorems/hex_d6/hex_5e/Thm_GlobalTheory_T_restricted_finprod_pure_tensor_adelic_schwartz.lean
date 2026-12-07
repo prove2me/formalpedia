@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d6.hex_5e.Thm_GlobalTheory_T_restricted_finprod_pure_tensor_adelic_schwartz
 -- name    : GlobalTheory.T.restricted_finprod_pure_tensor_adelic_schwartz
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T00:54:26.326484+00:00
 -- url     : https://prove2.me/theorems/d65ed4a0-507f-5d3a-9734-63baaa27d933

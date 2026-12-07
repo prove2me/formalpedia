@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0a.hex_ff.Def_SumReLU_rejection
 -- name    : SumReLU_rejection
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T08:26:21.888645+00:00
 -- url     : https://prove2.me/theorems/0affc9e5-dc96-44d0-9423-dbc7dadf597f
 -- title:

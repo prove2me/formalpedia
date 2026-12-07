@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f9.hex_50.Def_SingleOrSample_Supplement_randomPool
 -- name    : SingleOrSample_Supplement_randomPool
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T02:33:24.799854+00:00
 -- url     : https://prove2.me/theorems/f9507c14-f78e-447b-b1ed-6b7efb08bfb9
 -- title:

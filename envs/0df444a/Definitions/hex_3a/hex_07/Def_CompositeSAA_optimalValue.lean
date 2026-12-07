@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3a.hex_07.Def_CompositeSAA_optimalValue
 -- name    : CompositeSAA_optimalValue
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:31:44.534029+00:00
 -- url     : https://prove2.me/theorems/3a07849b-da19-4233-ba64-34f17763a9d9
 -- title:

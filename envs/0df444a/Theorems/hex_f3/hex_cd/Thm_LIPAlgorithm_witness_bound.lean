@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_f3.hex_cd.Thm_LIPAlgorithm_witness_bound
 -- name    : LIPAlgorithm.witness_bound
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T15:57:37.824782+00:00
 -- url     : https://prove2.me/theorems/f3cd606b-c6e3-47ab-b624-64413cbf4366
 -- title:

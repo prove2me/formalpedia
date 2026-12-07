@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_2d.hex_9e.Def_ExitSpirals_giantFrac
 -- name    : ExitSpirals_giantFrac
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:00:59.74628+00:00
 -- url     : https://prove2.me/theorems/2d9e4481-a5b7-4b3a-812f-c16a1a6e1c90
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_49.hex_40.Def_CutwidthCircuitLB_Supplement_CLExtractor
 -- name    : CutwidthCircuitLB_Supplement_CLExtractor
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T09:13:12.641196+00:00
 -- url     : https://prove2.me/theorems/4940e90a-b549-48b9-91ff-d3e48509418c
 -- title:

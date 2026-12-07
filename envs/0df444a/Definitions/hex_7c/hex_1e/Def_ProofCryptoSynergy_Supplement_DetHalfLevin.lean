@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7c.hex_1e.Def_ProofCryptoSynergy_Supplement_DetHalfLevin
 -- name    : ProofCryptoSynergy_Supplement_DetHalfLevin
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T06:46:48.843115+00:00
 -- url     : https://prove2.me/theorems/7c1e9279-f980-451c-b82f-c99170512c15
 -- title:

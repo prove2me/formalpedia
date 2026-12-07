@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_33.hex_1b.Thm_GenCountSampleLLL_theorem_2_4
 -- name    : GenCountSampleLLL.theorem_2_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T04:54:00.020503+00:00
 -- url     : https://prove2.me/theorems/331bd7ef-47ad-4253-a431-1dfe07c8a1d9
 -- title:

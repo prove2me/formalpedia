@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_58.hex_d2.Def_RiskBargaining_Instance_totals
 -- name    : RiskBargaining_Instance_totals
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T20:26:57.307161+00:00
 -- url     : https://prove2.me/theorems/58d21917-48be-4c63-a528-6881958da716
 -- title:

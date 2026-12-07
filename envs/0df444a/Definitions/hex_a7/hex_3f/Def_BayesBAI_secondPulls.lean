@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a7.hex_3f.Def_BayesBAI_secondPulls
 -- name    : BayesBAI_secondPulls
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T07:53:36.990793+00:00
 -- url     : https://prove2.me/theorems/a73f4d4d-9444-4d14-b93a-e0bd25e4e365
 -- title:

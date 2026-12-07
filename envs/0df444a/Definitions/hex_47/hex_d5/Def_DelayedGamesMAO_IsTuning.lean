@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_47.hex_d5.Def_DelayedGamesMAO_IsTuning
 -- name    : DelayedGamesMAO_IsTuning
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:24:37.069222+00:00
 -- url     : https://prove2.me/theorems/47d5ec30-2fcd-40d6-b08f-1acd0b04299c
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_fc.hex_70.Def_GuhaBroadcast_modeMeanPhotons
 -- name    : GuhaBroadcast_modeMeanPhotons
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T15:23:48.679465+00:00
 -- url     : https://prove2.me/theorems/fc706456-7233-4c3c-83f0-291e1be5fc97
 -- title:

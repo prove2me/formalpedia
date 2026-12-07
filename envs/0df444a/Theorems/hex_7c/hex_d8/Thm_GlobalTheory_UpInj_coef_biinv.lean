@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_d8.Thm_GlobalTheory_UpInj_coef_biinv
 -- name    : GlobalTheory.UpInj.coef_biinv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:28:21.257777+00:00
 -- url     : https://prove2.me/theorems/7cd8d9b3-0b7d-5a92-b529-0e1558e545ef

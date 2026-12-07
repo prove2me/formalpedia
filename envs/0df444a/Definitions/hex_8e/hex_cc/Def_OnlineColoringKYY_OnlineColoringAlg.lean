@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_8e.hex_cc.Def_OnlineColoringKYY_OnlineColoringAlg
 -- name    : OnlineColoringKYY_OnlineColoringAlg
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:27:29.028017+00:00
 -- url     : https://prove2.me/theorems/8ecca42b-faf8-493a-849c-77adcdf5a4de
 -- title:

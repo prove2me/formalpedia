@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a3.hex_11.Def_TwoFoldOPI_Supplement_DLamInput
 -- name    : TwoFoldOPI_Supplement_DLamInput
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T13:58:44.327011+00:00
 -- url     : https://prove2.me/theorems/a3110d28-f807-4e37-bfec-a26bffbc05ca
 -- title:

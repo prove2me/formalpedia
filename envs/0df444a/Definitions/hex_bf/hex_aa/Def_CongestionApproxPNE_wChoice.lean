@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_bf.hex_aa.Def_CongestionApproxPNE_wChoice
 -- name    : CongestionApproxPNE_wChoice
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:16:10.163996+00:00
 -- url     : https://prove2.me/theorems/bfaa074e-db2d-4e3e-bfb6-6a1797d5a119
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_8c.hex_92.Def_AubinLipschitz_blockProcess
 -- name    : AubinLipschitz_blockProcess
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T18:50:33.319751+00:00
 -- url     : https://prove2.me/theorems/8c92d38e-1d40-4f8c-9043-8046a24b41db
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_e9.hex_d7.Thm_DSICHardRev_fact_2_17
 -- name    : DSICHardRev.fact_2_17
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T11:34:38.574787+00:00
 -- url     : https://prove2.me/theorems/e9d7f472-4c8a-4990-a185-824bf21767ce
 -- title:

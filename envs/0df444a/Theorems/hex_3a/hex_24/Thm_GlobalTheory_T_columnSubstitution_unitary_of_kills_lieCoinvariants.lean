@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_24.Thm_GlobalTheory_T_columnSubstitution_unitary_of_kills_lieCoinvariants
 -- name    : GlobalTheory.T.columnSubstitution_unitary_of_kills_lieCoinvariants
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:17:34.025047+00:00
 -- url     : https://prove2.me/theorems/3a24a872-8a04-5780-8343-3b0826dba485

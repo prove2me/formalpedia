@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_8a.hex_f0.Def_HolevoCQ_avgError
 -- name    : HolevoCQ_avgError
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T03:14:54.565421+00:00
 -- url     : https://prove2.me/theorems/8af05e0b-9509-4a24-8556-5847bf18516a
 -- title:

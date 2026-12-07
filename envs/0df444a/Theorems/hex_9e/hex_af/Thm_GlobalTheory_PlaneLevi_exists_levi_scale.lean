@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_af.Thm_GlobalTheory_PlaneLevi_exists_levi_scale
 -- name    : GlobalTheory.PlaneLevi.exists_levi_scale
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-05T23:05:28.250478+00:00
 -- url     : https://prove2.me/theorems/9eaf08ac-183f-5edb-9937-e034abfe50ee

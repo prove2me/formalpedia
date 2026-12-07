@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7c.hex_3a.Def_NSWBetter_encBools
 -- name    : NSWBetter_encBools
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:51:57.621786+00:00
 -- url     : https://prove2.me/theorems/7c3aac88-2266-420c-87d5-aeea03c78679
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_0d.hex_d2.Thm_DesignTest_Supplement_theorem_5_23
 -- name    : DesignTest.Supplement.theorem_5_23
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T09:16:17.826794+00:00
 -- url     : https://prove2.me/theorems/0dd201ba-4e73-488d-90e1-275eb7718986
 -- title:

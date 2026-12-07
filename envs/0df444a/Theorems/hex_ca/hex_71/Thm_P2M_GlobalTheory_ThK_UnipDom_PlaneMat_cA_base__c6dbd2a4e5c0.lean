@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_71.Thm_P2M_GlobalTheory_ThK_UnipDom_PlaneMat_cA_base__c6dbd2a4e5c0
 -- name    : P2M_GlobalTheory_ThK_UnipDom_PlaneMat_cA_base__c6dbd2a4e5c0
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:29:57.367149+00:00
 -- url     : https://prove2.me/theorems/ca719b53-fc77-5d74-bc3d-223efa54952c

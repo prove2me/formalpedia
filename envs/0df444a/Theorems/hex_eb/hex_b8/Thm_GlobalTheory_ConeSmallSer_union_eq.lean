@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_b8.Thm_GlobalTheory_ConeSmallSer_union_eq
 -- name    : GlobalTheory.ConeSmallSer.union_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:27:17.142488+00:00
 -- url     : https://prove2.me/theorems/ebb8d7a4-64eb-55a4-8902-709f0c19057a

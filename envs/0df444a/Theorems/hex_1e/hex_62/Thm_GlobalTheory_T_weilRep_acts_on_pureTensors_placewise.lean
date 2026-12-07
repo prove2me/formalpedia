@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_62.Thm_GlobalTheory_T_weilRep_acts_on_pureTensors_placewise
 -- name    : GlobalTheory.T.weilRep_acts_on_pureTensors_placewise
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T04:29:19.301807+00:00
 -- url     : https://prove2.me/theorems/1e6203d8-9d61-5176-87fd-11b79124188f

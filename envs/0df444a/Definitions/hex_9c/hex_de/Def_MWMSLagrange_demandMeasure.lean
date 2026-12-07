@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9c.hex_de.Def_MWMSLagrange_demandMeasure
 -- name    : MWMSLagrange_demandMeasure
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:00:41.103036+00:00
 -- url     : https://prove2.me/theorems/9cdeb3ae-b11e-4dbf-931b-2c45f4a52e27
 -- title:

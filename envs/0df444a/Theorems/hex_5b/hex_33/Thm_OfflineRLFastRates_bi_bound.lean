@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_5b.hex_33.Thm_OfflineRLFastRates_bi_bound
 -- name    : OfflineRLFastRates.bi_bound
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:27:48.338339+00:00
 -- url     : https://prove2.me/theorems/5b33bab8-18c1-411b-aa82-bd2856ae4460
 -- title:

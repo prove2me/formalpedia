@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7e.hex_85.Def_IntroDelayAMDP_sampleStates
 -- name    : IntroDelayAMDP_sampleStates
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T05:44:52.504118+00:00
 -- url     : https://prove2.me/theorems/7e85d61e-d382-4413-b5fb-27874f927377
 -- title:

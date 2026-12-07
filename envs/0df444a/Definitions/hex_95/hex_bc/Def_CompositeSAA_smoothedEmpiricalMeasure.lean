@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_95.hex_bc.Def_CompositeSAA_smoothedEmpiricalMeasure
 -- name    : CompositeSAA_smoothedEmpiricalMeasure
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:31:46.495346+00:00
 -- url     : https://prove2.me/theorems/95bc8e39-96d4-4d9f-8da2-7d9cdeedd6c7
 -- title:

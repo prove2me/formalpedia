@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ca.hex_49.Def_PLIAG_AssumptionB1
 -- name    : PLIAG_AssumptionB1
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:26:51.747863+00:00
 -- url     : https://prove2.me/theorems/ca495179-7ad1-45ca-99ee-7dd4ff1031d1
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_f4.hex_6e.Thm_NSWBetter_theorem_6_1
 -- name    : NSWBetter.theorem_6_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T07:01:31.2082+00:00
 -- url     : https://prove2.me/theorems/f46ec0d0-5f30-4af2-90be-807b91d0b7ff
 -- title:

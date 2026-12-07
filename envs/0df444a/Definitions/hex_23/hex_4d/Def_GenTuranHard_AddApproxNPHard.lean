@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_23.hex_4d.Def_GenTuranHard_AddApproxNPHard
 -- name    : GenTuranHard_AddApproxNPHard
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:35:45.51668+00:00
 -- url     : https://prove2.me/theorems/234d0091-4e0e-49df-8d64-428ff98cc39d
 -- title:

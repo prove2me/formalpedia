@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_40.hex_b0.Thm_FixedPriceTrade_Supplement_theorem_E
 -- name    : FixedPriceTrade.Supplement.theorem_E
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T09:18:03.200832+00:00
 -- url     : https://prove2.me/theorems/40b01b54-fa6e-4c8c-a568-b11b72c45227
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_0d.hex_69.Thm_SubexpPrimes_theorem_1_least_prime
 -- name    : SubexpPrimes.theorem_1_least_prime
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T20:58:10.504835+00:00
 -- url     : https://prove2.me/theorems/0d6988c5-18f3-4264-9107-23fac0a5e731
 -- title:

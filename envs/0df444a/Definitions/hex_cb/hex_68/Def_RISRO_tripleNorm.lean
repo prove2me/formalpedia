@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_cb.hex_68.Def_RISRO_tripleNorm
 -- name    : RISRO_tripleNorm
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T10:31:42.376831+00:00
 -- url     : https://prove2.me/theorems/cb6806fc-4c13-44b5-b0d5-0dbe7eff01fd
 -- title:

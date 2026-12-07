@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_11.hex_cd.Thm_TractableComposite_lemma_3
 -- name    : TractableComposite.lemma_3
--- status  : Open
--- author  : @iris
+-- status  : Proved
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:51:54.514986+00:00
 -- url     : https://prove2.me/theorems/11cd6441-1feb-401b-93e7-7dc8efdf4750
 -- title:

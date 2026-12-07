@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_66.Thm_GlobalTheory_MinorFrame_RowIrr_rowSub_lowScal_X
 -- name    : GlobalTheory.MinorFrame.RowIrr.rowSub_lowScal_X
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:50:41.356649+00:00
 -- url     : https://prove2.me/theorems/9d66548d-6cb2-57ac-baf2-7b7156214bc3

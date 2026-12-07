@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_1f.hex_b6.Def_LaconicBarrier_Supplement_OracleTest
 -- name    : LaconicBarrier_Supplement_OracleTest
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T06:33:37.064245+00:00
 -- url     : https://prove2.me/theorems/1fb69e07-69b5-4b9a-b482-bdaeb08b8358
 -- title:

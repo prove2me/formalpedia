@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e5.hex_fb.Def_DoubleCorrRME_Stability
 -- name    : DoubleCorrRME_Stability
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T09:55:01.46834+00:00
 -- url     : https://prove2.me/theorems/e5fbf59e-c4e2-4d02-9eb0-94b0cd26fe38
 -- title:

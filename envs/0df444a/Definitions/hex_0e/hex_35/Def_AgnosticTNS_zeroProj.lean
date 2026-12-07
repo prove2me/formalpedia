@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0e.hex_35.Def_AgnosticTNS_zeroProj
 -- name    : AgnosticTNS_zeroProj
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T16:33:16.128223+00:00
 -- url     : https://prove2.me/theorems/0e352645-a549-48bb-bbbd-9c692aa15133
 -- title:

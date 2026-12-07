@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_02.hex_38.Def_MWCSherali_flowDiv
 -- name    : MWCSherali_flowDiv
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T12:09:09.533401+00:00
 -- url     : https://prove2.me/theorems/02381714-c724-4626-9e78-1a92bc3c7652
 -- title:

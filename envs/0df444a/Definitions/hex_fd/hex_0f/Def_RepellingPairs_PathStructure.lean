@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_fd.hex_0f.Def_RepellingPairs_PathStructure
 -- name    : RepellingPairs_PathStructure
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T11:03:29.040577+00:00
 -- url     : https://prove2.me/theorems/fd0fa2b5-aef8-4566-9d14-d8656e2b7744
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_aa.hex_d0.Thm_ZeroOneIALM_lemma_5
 -- name    : ZeroOneIALM.lemma_5
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:31:18.870197+00:00
 -- url     : https://prove2.me/theorems/aad07319-0706-4cd0-863e-580535ecda6b
 -- title:

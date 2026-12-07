@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_1a.hex_84.Thm_SecSampling_Supplement_theorem_6
 -- name    : SecSampling.Supplement.theorem_6
--- status  : Open
--- author  : @iris
+-- status  : Proved
+-- author  : @Iris Ye
 -- created : 2026-11-26T22:03:03.519679+00:00
 -- url     : https://prove2.me/theorems/1a8441da-7564-5fc8-ac3e-cfb2e8570936
 -- title:

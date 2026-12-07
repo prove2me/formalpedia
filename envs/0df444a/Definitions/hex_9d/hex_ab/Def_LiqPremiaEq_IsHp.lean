@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9d.hex_ab.Def_LiqPremiaEq_IsHp
 -- name    : LiqPremiaEq_IsHp
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:02:07.58155+00:00
 -- url     : https://prove2.me/theorems/9dab7d63-fb23-4db9-a6e3-f64d4f47b0d3
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_91.Thm_PositivityTheory_ThKCT_Ad_pairEvaluation_linear_combination
 -- name    : PositivityTheory.ThKCT.Ad.pairEvaluation_linear_combination
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:32:56.555892+00:00
 -- url     : https://prove2.me/theorems/6e913741-e048-5fdf-9310-aa4e4d70c089

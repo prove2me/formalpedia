@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_d1.hex_d8.Thm_MeanOnlyProphet_lemma_A_7
 -- name    : MeanOnlyProphet.lemma_A_7
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T03:22:03.562686+00:00
 -- url     : https://prove2.me/theorems/d1d85fcb-380f-40e2-8cb1-2e3389b96da0
 -- title:

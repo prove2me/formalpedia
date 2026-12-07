@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5c.hex_e7.Def_InvMarketMaking_LOB_goodEvent
 -- name    : InvMarketMaking_LOB_goodEvent
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:21:21.865558+00:00
 -- url     : https://prove2.me/theorems/5ce7d7aa-da8d-4e6b-92c9-849ed59a8dcd
 -- title:

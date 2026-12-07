@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_0f.hex_bc.Thm_QCSepTotal_Supplement_theorem_1_3
 -- name    : QCSepTotal.Supplement.theorem_1_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T04:32:38.924087+00:00
 -- url     : https://prove2.me/theorems/0fbc91b2-e82f-4eac-b95b-b9a1bf2741c2
 -- title:

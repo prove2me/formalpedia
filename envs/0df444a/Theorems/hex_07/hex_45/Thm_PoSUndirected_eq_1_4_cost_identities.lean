@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_07.hex_45.Thm_PoSUndirected_eq_1_4_cost_identities
 -- name    : PoSUndirected.eq_1_4_cost_identities
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T08:00:39.888996+00:00
 -- url     : https://prove2.me/theorems/0745700c-2cb8-4fda-8068-671463e549ba
 -- title:

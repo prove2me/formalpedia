@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a6.hex_83.Def_SmoothNestedSim_rkhsNorm
 -- name    : SmoothNestedSim_rkhsNorm
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:38:00.23373+00:00
 -- url     : https://prove2.me/theorems/a683e60c-6819-4a24-bc94-4c3bca913bbf
 -- title:

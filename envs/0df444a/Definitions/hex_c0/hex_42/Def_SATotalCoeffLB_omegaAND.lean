@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c0.hex_42.Def_SATotalCoeffLB_omegaAND
 -- name    : SATotalCoeffLB_omegaAND
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T17:18:12.151274+00:00
 -- url     : https://prove2.me/theorems/c0420236-cf5e-4340-963c-e1376a7b6744
 -- title:

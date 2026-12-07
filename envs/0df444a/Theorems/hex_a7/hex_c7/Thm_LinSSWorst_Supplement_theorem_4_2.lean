@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_a7.hex_c7.Thm_LinSSWorst_Supplement_theorem_4_2
 -- name    : LinSSWorst.Supplement.theorem_4_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T12:48:31.35181+00:00
 -- url     : https://prove2.me/theorems/a7c7dfd0-6e78-4255-9041-c6c02aaa4856
 -- title:

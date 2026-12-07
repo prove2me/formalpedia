@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_2a.hex_72.Def_ArbLindbladLearn_twirled
 -- name    : ArbLindbladLearn_twirled
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:25:41.498972+00:00
 -- url     : https://prove2.me/theorems/2a722c42-6d83-42e7-bdda-5200412ea36b
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_42.hex_02.Thm_RGGDetect_lemma_10
 -- name    : RGGDetect.lemma_10
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:38:19.154853+00:00
 -- url     : https://prove2.me/theorems/4202e152-63e4-4d49-9092-f071d520b5d6
 -- title:

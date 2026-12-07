@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e8.hex_36.Def_AndOrSched_normalize
 -- name    : AndOrSched_normalize
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:29:50.641013+00:00
 -- url     : https://prove2.me/theorems/e8363852-3d3a-4951-8f1e-d311f48d4a7a
 -- title:

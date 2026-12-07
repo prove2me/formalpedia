@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_57.Thm_GlobalTheory_T_splitPlace_idempotent_vacuum_hyperspecial_dictionary
 -- name    : GlobalTheory.T.splitPlace_idempotent_vacuum_hyperspecial_dictionary
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T05:43:27.593008+00:00
 -- url     : https://prove2.me/theorems/2957eec4-937b-5512-a897-fc348ec5066b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_81.Thm_GlobalTheory_EisUnfold_term_mul_left
 -- name    : GlobalTheory.EisUnfold.term_mul_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T03:35:17.248221+00:00
 -- url     : https://prove2.me/theorems/2381b426-9725-533e-8df5-eb060d70bb64

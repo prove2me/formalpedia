@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b8.hex_16.Def_CongestionApproxPNE_alphaBound
 -- name    : CongestionApproxPNE_alphaBound
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:16:42.484986+00:00
 -- url     : https://prove2.me/theorems/b81668a6-4b5e-491e-b99d-8d04796f53a3
 -- title:

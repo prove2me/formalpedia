@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ec.hex_a1.Def_MultiSelectPandora_ISL
 -- name    : MultiSelectPandora_ISL
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:24:21.0172+00:00
 -- url     : https://prove2.me/theorems/eca183be-a3db-40ae-9087-ccfb70f14516
 -- title:

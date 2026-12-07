@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_36.hex_6f.Thm_IPMJumpLB_telescoping
 -- name    : IPMJumpLB.telescoping
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:34:34.017742+00:00
 -- url     : https://prove2.me/theorems/366f821b-df3a-48d0-b5d1-1b342e1eb7e1
 -- title:

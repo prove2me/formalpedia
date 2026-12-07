@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_33.hex_2c.Def_DynTargetMV_Market_xStar
 -- name    : DynTargetMV_Market_xStar
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:39:33.593985+00:00
 -- url     : https://prove2.me/theorems/332c9b15-0f8c-4384-8d26-34d57bf9b260
 -- title:

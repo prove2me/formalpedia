@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_bc.hex_d4.Thm_SuperPareto_proposition_1
 -- name    : SuperPareto.proposition_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:16:20.086986+00:00
 -- url     : https://prove2.me/theorems/bcd4bc43-860f-4aae-80c6-b3dc8e001985
 -- title:

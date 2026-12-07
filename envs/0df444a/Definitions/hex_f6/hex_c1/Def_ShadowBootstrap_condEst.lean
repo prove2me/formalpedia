@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f6.hex_c1.Def_ShadowBootstrap_condEst
 -- name    : ShadowBootstrap_condEst
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:23:01.94206+00:00
 -- url     : https://prove2.me/theorems/f6c19717-0bd1-4893-bb1f-40e27c62adf4
 -- title:

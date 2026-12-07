@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_e4.Thm_GlobalTheory_TotPosSign_embReal_algebraMap
 -- name    : GlobalTheory.TotPosSign.embReal_algebraMap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:14:43.794609+00:00
 -- url     : https://prove2.me/theorems/a1e4c727-b68d-55bf-b4dc-bb73cbcf83cd

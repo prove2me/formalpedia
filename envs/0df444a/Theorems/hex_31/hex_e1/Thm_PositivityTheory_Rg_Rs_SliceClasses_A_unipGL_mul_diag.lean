@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_e1.Thm_PositivityTheory_Rg_Rs_SliceClasses_A_unipGL_mul_diag
 -- name    : PositivityTheory.Rg.Rs.SliceClasses.A_unipGL_mul_diag
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:31:21.36232+00:00
 -- url     : https://prove2.me/theorems/31e1679a-36bc-5832-98bd-5827fbc7ca24

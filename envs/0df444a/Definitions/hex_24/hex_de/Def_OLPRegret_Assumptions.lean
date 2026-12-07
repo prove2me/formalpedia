@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_24.hex_de.Def_OLPRegret_Assumptions
 -- name    : OLPRegret_Assumptions
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T14:02:04.759701+00:00
 -- url     : https://prove2.me/theorems/24de5c8c-210a-420e-91b0-95ab62d64e82
 -- title:

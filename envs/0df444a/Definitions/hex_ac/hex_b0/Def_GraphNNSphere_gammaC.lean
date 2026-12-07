@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ac.hex_b0.Def_GraphNNSphere_gammaC
 -- name    : GraphNNSphere_gammaC
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T06:37:13.28521+00:00
 -- url     : https://prove2.me/theorems/acb043db-fc3a-47bc-b137-412804ac9414
 -- title:

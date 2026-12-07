@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_bb.hex_d1.Def_PPSLattice_HomEval
 -- name    : PPSLattice_HomEval
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T22:33:44.849432+00:00
 -- url     : https://prove2.me/theorems/bbd1ac6b-61d9-4478-985a-c3ccb72c5076
 -- title:

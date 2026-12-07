@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_92.hex_2f.Thm_GenTuranHard_S_ge_two
 -- name    : GenTuranHard.S_ge_two
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:37:48.501431+00:00
 -- url     : https://prove2.me/theorems/922f0c9a-dd7c-43b2-975c-606a77181cd0
 -- title:

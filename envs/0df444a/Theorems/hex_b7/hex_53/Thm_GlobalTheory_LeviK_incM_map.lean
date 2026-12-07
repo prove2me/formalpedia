@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_53.Thm_GlobalTheory_LeviK_incM_map
 -- name    : GlobalTheory.LeviK.incM_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:43:25.317247+00:00
 -- url     : https://prove2.me/theorems/b7530744-cff0-5989-a3a6-2528921173f2

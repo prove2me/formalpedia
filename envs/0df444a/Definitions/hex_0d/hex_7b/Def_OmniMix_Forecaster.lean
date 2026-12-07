@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0d.hex_7b.Def_OmniMix_Forecaster
 -- name    : OmniMix_Forecaster
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:39:05.55769+00:00
 -- url     : https://prove2.me/theorems/0d7b5864-e916-4b3f-b299-f39648e47742
 -- title:

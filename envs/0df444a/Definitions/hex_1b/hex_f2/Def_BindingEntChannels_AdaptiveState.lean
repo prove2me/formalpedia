@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_1b.hex_f2.Def_BindingEntChannels_AdaptiveState
 -- name    : BindingEntChannels_AdaptiveState
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:38:41.404212+00:00
 -- url     : https://prove2.me/theorems/1bf29d7c-9e50-468d-964b-5f252a234a4d
 -- title:

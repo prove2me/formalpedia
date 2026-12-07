@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c9.hex_c0.Def_ArbLindbladLearn_chiCoeff
 -- name    : ArbLindbladLearn_chiCoeff
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:21:42.460808+00:00
 -- url     : https://prove2.me/theorems/c9c0b9c8-8808-4a63-a1ca-e084aa426676
 -- title:

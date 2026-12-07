@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_5c.Thm_PositivityTheory_AdelicQuotientData_LogNormEstimates_msc
 -- name    : PositivityTheory.AdelicQuotientData.LogNormEstimates.msc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:34:30.013532+00:00
 -- url     : https://prove2.me/theorems/bd5cf4dd-8264-5ef9-b4e9-d0f91be2590d

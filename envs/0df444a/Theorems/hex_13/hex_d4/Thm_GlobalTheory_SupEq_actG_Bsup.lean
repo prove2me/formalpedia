@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_d4.Thm_GlobalTheory_SupEq_actG_Bsup
 -- name    : GlobalTheory.SupEq.actG_Bsup
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:04:18.369383+00:00
 -- url     : https://prove2.me/theorems/13d483d0-87a5-52ab-8471-c8ae63e00313

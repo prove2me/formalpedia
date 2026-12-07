@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_41.hex_b8.Def_ValiantModel_Supplement_Halfspaces
 -- name    : ValiantModel_Supplement_Halfspaces
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T06:22:31.435024+00:00
 -- url     : https://prove2.me/theorems/41b81299-213d-4d3d-8529-4f61b37b2f33
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_a5.Thm_GlobalTheory_CompanionTheory_HeckeAct_relIndex_eq_card
 -- name    : GlobalTheory.CompanionTheory.HeckeAct.relIndex_eq_card
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:24:06.655951+00:00
 -- url     : https://prove2.me/theorems/52a582a3-384b-5c0f-acfb-d3298ac1df5f

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_12.hex_3c.Def_DualRCD_IsPrimalOptimal
 -- name    : DualRCD_IsPrimalOptimal
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:44:34.502459+00:00
 -- url     : https://prove2.me/theorems/123ce90c-83e4-454c-9934-a96dbfec6ebb
 -- title:

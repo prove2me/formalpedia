@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5c.hex_ea.Def_LocalPush_Supplement_SampleMachine
 -- name    : LocalPush_Supplement_SampleMachine
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T03:17:35.487181+00:00
 -- url     : https://prove2.me/theorems/5cea4e20-dfe5-463b-9d9a-cf4aa121e62a
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_36.hex_f4.Thm_SquashedKey_lemma_1
 -- name    : SquashedKey.lemma_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T15:33:01.156313+00:00
 -- url     : https://prove2.me/theorems/36f435ff-fa66-4b46-afc7-ab71c81e1ed0
 -- title:

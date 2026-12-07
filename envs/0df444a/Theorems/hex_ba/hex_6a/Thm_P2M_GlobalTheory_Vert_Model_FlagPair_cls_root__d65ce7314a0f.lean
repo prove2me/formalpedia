@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_6a.Thm_P2M_GlobalTheory_Vert_Model_FlagPair_cls_root__d65ce7314a0f
 -- name    : P2M_GlobalTheory_Vert_Model_FlagPair_cls_root__d65ce7314a0f
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:19:24.897674+00:00
 -- url     : https://prove2.me/theorems/ba6a0f75-a909-5001-b766-081ea0e46e14

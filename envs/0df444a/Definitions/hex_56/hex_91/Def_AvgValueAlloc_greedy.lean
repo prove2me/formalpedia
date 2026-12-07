@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_56.hex_91.Def_AvgValueAlloc_greedy
 -- name    : AvgValueAlloc_greedy
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T11:39:25.277203+00:00
 -- url     : https://prove2.me/theorems/56912ef2-5fda-4b4d-974c-ea7291861e59
 -- title:

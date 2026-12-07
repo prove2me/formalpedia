@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_41.hex_0b.Thm_RSSubspaceDesign_corollary_2_16
 -- name    : RSSubspaceDesign.corollary_2_16
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T22:25:39.53191+00:00
 -- url     : https://prove2.me/theorems/410b8161-69b4-43d2-827c-6a5f3491dc21
 -- title:

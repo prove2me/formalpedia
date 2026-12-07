@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_6b.hex_b9.Thm_RevisitXor_claim_7_1
 -- name    : RevisitXor.claim_7_1
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T17:05:08.35966+00:00
 -- url     : https://prove2.me/theorems/6bb9781e-8558-423c-86e1-07dd7bdeb9ff
 -- title:

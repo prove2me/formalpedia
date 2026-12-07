@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3e.hex_55.Def_AKSZigZag_halvingNearsort
 -- name    : AKSZigZag_halvingNearsort
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T07:19:12.418203+00:00
 -- url     : https://prove2.me/theorems/3e556699-461b-4fea-a57d-f94ced76712e
 -- title:

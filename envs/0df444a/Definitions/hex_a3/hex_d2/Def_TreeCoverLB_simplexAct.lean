@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a3.hex_d2.Def_TreeCoverLB_simplexAct
 -- name    : TreeCoverLB_simplexAct
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:22:02.34865+00:00
 -- url     : https://prove2.me/theorems/a3d2ba4c-ae75-48f1-9fd3-780d8353451e
 -- title:

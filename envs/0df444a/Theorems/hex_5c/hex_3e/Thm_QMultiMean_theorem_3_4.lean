@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_5c.hex_3e.Thm_QMultiMean_theorem_3_4
 -- name    : QMultiMean.theorem_3_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-11T04:13:12.199526+00:00
 -- url     : https://prove2.me/theorems/5c3ec20c-c75b-4270-abac-0e1684a61d89
 -- title:

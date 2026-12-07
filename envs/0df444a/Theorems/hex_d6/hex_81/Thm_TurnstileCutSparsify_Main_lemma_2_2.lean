@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d6.hex_81.Thm_TurnstileCutSparsify_Main_lemma_2_2
 -- name    : TurnstileCutSparsify.Main.lemma_2_2
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-11-10T18:39:09.036576+00:00
 -- url     : https://prove2.me/theorems/d6811bad-d5b0-474b-a790-6105dd3243df

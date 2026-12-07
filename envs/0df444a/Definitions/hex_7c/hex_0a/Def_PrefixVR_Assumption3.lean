@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7c.hex_0a.Def_PrefixVR_Assumption3
 -- name    : PrefixVR_Assumption3
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:35:49.345148+00:00
 -- url     : https://prove2.me/theorems/7c0a2578-ec29-4af8-865a-64642b5c5c31
 -- title:

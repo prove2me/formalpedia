@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_4b.hex_6a.Thm_SSNonExt_lemma_3_2
 -- name    : SSNonExt.lemma_3_2
--- status  : Open
--- author  : @iris
+-- status  : Proved
+-- author  : @Iris Ye
 -- created : 2026-11-08T05:59:04.37938+00:00
 -- url     : https://prove2.me/theorems/4b6a6e55-6a9a-4848-b265-c2fe12b413e2
 -- title:

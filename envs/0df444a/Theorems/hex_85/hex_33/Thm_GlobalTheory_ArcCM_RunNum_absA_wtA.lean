@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_33.Thm_GlobalTheory_ArcCM_RunNum_absA_wtA
 -- name    : GlobalTheory.ArcCM.RunNum.absA_wtA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-05T23:28:32.333527+00:00
 -- url     : https://prove2.me/theorems/8533e489-0355-5ef6-bf1d-28cab444526f

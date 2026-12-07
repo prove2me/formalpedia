@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_58.hex_dc.Def_BorelRobustMDP_weakStarTopology
 -- name    : BorelRobustMDP_weakStarTopology
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:10:57.390214+00:00
 -- url     : https://prove2.me/theorems/58dc828f-217d-4835-8d32-d48767889d85
 -- title:

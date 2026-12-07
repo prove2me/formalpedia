@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_f2.Thm_GlobalTheory_StepVecLaw_LevRes_mul_eta_inv
 -- name    : GlobalTheory.StepVecLaw.LevRes.mul_eta_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:05:11.109561+00:00
 -- url     : https://prove2.me/theorems/e9f2d6ee-a3b9-52e2-84b2-659ef4bd9526

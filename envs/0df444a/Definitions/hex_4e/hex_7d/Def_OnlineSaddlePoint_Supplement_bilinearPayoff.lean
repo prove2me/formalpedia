@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4e.hex_7d.Def_OnlineSaddlePoint_Supplement_bilinearPayoff
 -- name    : OnlineSaddlePoint_Supplement_bilinearPayoff
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-26T21:51:33.084565+00:00
 -- url     : https://prove2.me/theorems/4e7d1d03-c113-449e-a4c2-ed3ee0221062
 -- title:

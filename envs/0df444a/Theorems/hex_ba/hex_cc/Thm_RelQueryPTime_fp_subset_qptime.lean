@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ba.hex_cc.Thm_RelQueryPTime_fp_subset_qptime
 -- name    : RelQueryPTime.fp_subset_qptime
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:42:01.068744+00:00
 -- url     : https://prove2.me/theorems/bacc6be3-fcd0-402e-9f83-4526db4d1351
 -- title:

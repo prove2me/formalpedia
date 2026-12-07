@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_ab.Thm_GlobalTheory_ThK_AdaptEv_continuous_wittExtendByZero
 -- name    : GlobalTheory.ThK.AdaptEv.continuous_wittExtendByZero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:18:17.40413+00:00
 -- url     : https://prove2.me/theorems/4dabd166-deb6-55cb-a052-400cc05dcd02

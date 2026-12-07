@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_1a.hex_07.Thm_SerialBatchTardy_early_processing_le
 -- name    : SerialBatchTardy.early_processing_le
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T07:53:52.756196+00:00
 -- url     : https://prove2.me/theorems/1a073d56-4d9a-4f03-a42f-41a3e8b48b19
 -- title:

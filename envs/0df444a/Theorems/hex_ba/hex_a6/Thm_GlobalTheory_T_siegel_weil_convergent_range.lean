@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_a6.Thm_GlobalTheory_T_siegel_weil_convergent_range
 -- name    : GlobalTheory.T.siegel_weil_convergent_range
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-05T20:55:28.596478+00:00
 -- url     : https://prove2.me/theorems/baa68f00-8625-5f50-8173-db19cb50f588

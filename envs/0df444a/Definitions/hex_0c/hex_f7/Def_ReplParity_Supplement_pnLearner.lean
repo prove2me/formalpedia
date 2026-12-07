@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0c.hex_f7.Def_ReplParity_Supplement_pnLearner
 -- name    : ReplParity_Supplement_pnLearner
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T14:54:54.100896+00:00
 -- url     : https://prove2.me/theorems/0cf7f25e-0439-4d6e-b703-a8f934a3a358
 -- title:

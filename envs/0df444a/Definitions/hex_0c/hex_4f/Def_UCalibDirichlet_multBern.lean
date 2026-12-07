@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0c.hex_4f.Def_UCalibDirichlet_multBern
 -- name    : UCalibDirichlet_multBern
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:24:12.630323+00:00
 -- url     : https://prove2.me/theorems/0c4f3268-7c80-4417-8dc3-085eee9c08c2
 -- title:

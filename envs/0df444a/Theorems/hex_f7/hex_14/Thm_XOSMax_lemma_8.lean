@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_f7.hex_14.Thm_XOSMax_lemma_8
 -- name    : XOSMax.lemma_8
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:26:52.819987+00:00
 -- url     : https://prove2.me/theorems/f714b65d-b40f-4238-9772-c55d748ff938
 -- title:

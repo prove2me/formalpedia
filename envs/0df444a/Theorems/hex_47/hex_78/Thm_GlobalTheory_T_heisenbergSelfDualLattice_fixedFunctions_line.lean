@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_78.Thm_GlobalTheory_T_heisenbergSelfDualLattice_fixedFunctions_line
 -- name    : GlobalTheory.T.heisenbergSelfDualLattice_fixedFunctions_line
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T06:20:33.570596+00:00
 -- url     : https://prove2.me/theorems/4778d1f1-0b3c-57e6-a2e2-0304f2d4e945

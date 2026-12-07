@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_fa.hex_7b.Thm_BilateralOptRegret_lemma_7_4
 -- name    : BilateralOptRegret.lemma_7_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T05:42:14.689647+00:00
 -- url     : https://prove2.me/theorems/fa7b3118-0319-434c-a70d-a0108f0ee237
 -- title:

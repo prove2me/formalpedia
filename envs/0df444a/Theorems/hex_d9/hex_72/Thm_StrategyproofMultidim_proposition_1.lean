@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_d9.hex_72.Thm_StrategyproofMultidim_proposition_1
 -- name    : StrategyproofMultidim.proposition_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:14:18.75383+00:00
 -- url     : https://prove2.me/theorems/d972bce0-8615-4491-9a6c-e8a7f7c60782
 -- title:

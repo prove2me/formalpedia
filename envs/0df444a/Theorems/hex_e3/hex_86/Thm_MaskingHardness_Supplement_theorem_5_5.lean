@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_e3.hex_86.Thm_MaskingHardness_Supplement_theorem_5_5
 -- name    : MaskingHardness.Supplement.theorem_5_5
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T05:36:59.217215+00:00
 -- url     : https://prove2.me/theorems/e3867e67-1b05-43af-bbb7-8b4c66d0b9fb
 -- title:

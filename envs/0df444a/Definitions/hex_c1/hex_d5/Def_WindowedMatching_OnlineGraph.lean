@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c1.hex_d5.Def_WindowedMatching_OnlineGraph
 -- name    : WindowedMatching_OnlineGraph
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:25:16.220767+00:00
 -- url     : https://prove2.me/theorems/c1d5b0a5-143e-4d73-8ebe-6d73fc2ab414
 -- title:

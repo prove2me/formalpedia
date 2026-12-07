@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3e.hex_3b.Def_QAdvFew_PoQOracle_Protocol
 -- name    : QAdvFew_PoQOracle_Protocol
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:48:14.54249+00:00
 -- url     : https://prove2.me/theorems/3e3bf6bf-cf2e-4aac-92cc-7aff14b46c73
 -- title:

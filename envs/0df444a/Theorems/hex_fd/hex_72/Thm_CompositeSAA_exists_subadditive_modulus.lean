@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_fd.hex_72.Thm_CompositeSAA_exists_subadditive_modulus
 -- name    : CompositeSAA.exists_subadditive_modulus
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:32:27.879005+00:00
 -- url     : https://prove2.me/theorems/fd724251-09d5-42ae-9154-521f65920a53
 -- title:

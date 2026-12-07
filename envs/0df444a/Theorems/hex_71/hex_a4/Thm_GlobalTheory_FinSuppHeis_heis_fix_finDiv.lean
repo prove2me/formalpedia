@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_a4.Thm_GlobalTheory_FinSuppHeis_heis_fix_finDiv
 -- name    : GlobalTheory.FinSuppHeis.heis_fix_finDiv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T05:44:45.645375+00:00
 -- url     : https://prove2.me/theorems/71a42074-e622-5328-b8e6-aa84e37bd6ee

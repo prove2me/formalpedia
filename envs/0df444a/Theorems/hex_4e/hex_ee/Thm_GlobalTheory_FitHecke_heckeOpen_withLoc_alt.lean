@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_ee.Thm_GlobalTheory_FitHecke_heckeOpen_withLoc_alt
 -- name    : GlobalTheory.FitHecke.heckeOpen_withLoc_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T05:45:54.327733+00:00
 -- url     : https://prove2.me/theorems/4eee928a-2f56-5844-9d72-ca2d89dbb1f9

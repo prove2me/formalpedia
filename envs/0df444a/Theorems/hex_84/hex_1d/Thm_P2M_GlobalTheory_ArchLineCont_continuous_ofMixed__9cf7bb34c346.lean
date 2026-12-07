@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_1d.Thm_P2M_GlobalTheory_ArchLineCont_continuous_ofMixed__9cf7bb34c346
 -- name    : P2M_GlobalTheory_ArchLineCont_continuous_ofMixed__9cf7bb34c346
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:30:16.265258+00:00
 -- url     : https://prove2.me/theorems/841d4dc1-b0d0-517a-b188-2cd681bd897a

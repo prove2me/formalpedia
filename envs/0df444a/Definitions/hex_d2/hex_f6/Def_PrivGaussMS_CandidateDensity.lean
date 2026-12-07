@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d2.hex_f6.Def_PrivGaussMS_CandidateDensity
 -- name    : PrivGaussMS_CandidateDensity
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T04:09:50.22548+00:00
 -- url     : https://prove2.me/theorems/d2f63694-f43f-424b-adf8-be8bd2d63e41
 -- title:

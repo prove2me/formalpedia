@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_74.hex_55.Def_FewInnerTSP_Admissible
 -- name    : FewInnerTSP_Admissible
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T03:23:28.639197+00:00
 -- url     : https://prove2.me/theorems/74558356-34f4-4b0c-89c5-baed1914a534
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_6c.Thm_GlobalTheory_CompanionTheory_LocalSignInert_exists_psi
 -- name    : GlobalTheory.CompanionTheory.LocalSignInert.exists_psi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:25:24.154857+00:00
 -- url     : https://prove2.me/theorems/0d6c8621-7a07-5693-9d17-b01fd55f66c9

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_b2.hex_ad.Thm_ChoresEFX_theorem_1_1
 -- name    : ChoresEFX.theorem_1_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:06:14.450482+00:00
 -- url     : https://prove2.me/theorems/b2ad905c-3264-4437-aedd-361b88fb708b
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_63.hex_bf.Def_QubitTracking_Supplement_sched92
 -- name    : QubitTracking_Supplement_sched92
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T00:12:37.979218+00:00
 -- url     : https://prove2.me/theorems/63bf7eaa-a2c5-4775-b3cc-505e088c2bb4
 -- title:

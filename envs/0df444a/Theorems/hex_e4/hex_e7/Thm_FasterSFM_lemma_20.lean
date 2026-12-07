@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_e4.hex_e7.Thm_FasterSFM_lemma_20
 -- name    : FasterSFM.lemma_20
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:36:32.086073+00:00
 -- url     : https://prove2.me/theorems/e4e77f5c-49c1-4702-8ab5-c53193e01da3
 -- title:

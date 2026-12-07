@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ad.hex_44.Def_IncrementalER_runOps
 -- name    : IncrementalER_runOps
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T17:06:04.735207+00:00
 -- url     : https://prove2.me/theorems/ad443ac7-981c-453b-8c3e-79e89e6a529a
 -- title:

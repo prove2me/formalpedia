@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_78.hex_82.Def_BaconThesis_OSRUnitary_osrApply
 -- name    : BaconThesis_OSRUnitary_osrApply
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T15:58:04.224988+00:00
 -- url     : https://prove2.me/theorems/78823101-0d86-47d3-98cf-354d2754a6dc
 -- title:

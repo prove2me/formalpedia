@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4f.hex_ba.Def_TwoConnSS_IsCanonA
 -- name    : TwoConnSS_IsCanonA
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T04:46:22.472088+00:00
 -- url     : https://prove2.me/theorems/4fbafbc1-b202-4ead-a75e-95c04eed92a9
 -- title:

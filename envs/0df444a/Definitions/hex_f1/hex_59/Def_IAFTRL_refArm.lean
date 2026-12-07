@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f1.hex_59.Def_IAFTRL_refArm
 -- name    : IAFTRL_refArm
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:44:53.68359+00:00
 -- url     : https://prove2.me/theorems/f159baec-a956-4e9f-b15d-c4554809d373
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5a.hex_da.Def_RelaxRoundPoA_IsExactMaximizer
 -- name    : RelaxRoundPoA_IsExactMaximizer
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T07:49:58.232898+00:00
 -- url     : https://prove2.me/theorems/5ada79c3-9dbc-42fe-a127-359c8e3530c1
 -- title:

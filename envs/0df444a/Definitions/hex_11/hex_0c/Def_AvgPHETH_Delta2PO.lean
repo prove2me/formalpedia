@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_11.hex_0c.Def_AvgPHETH_Delta2PO
 -- name    : AvgPHETH_Delta2PO
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:32:47.3002+00:00
 -- url     : https://prove2.me/theorems/110c3749-269c-4926-a242-3c028e739d6b
 -- title:

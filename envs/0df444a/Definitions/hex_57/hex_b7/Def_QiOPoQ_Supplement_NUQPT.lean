@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_57.hex_b7.Def_QiOPoQ_Supplement_NUQPT
 -- name    : QiOPoQ_Supplement_NUQPT
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T04:43:40.59423+00:00
 -- url     : https://prove2.me/theorems/57b70e55-9708-4112-9ea1-9ddeb0ab96e6
 -- title:

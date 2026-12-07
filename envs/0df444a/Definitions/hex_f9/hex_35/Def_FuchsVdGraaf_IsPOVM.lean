@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f9.hex_35.Def_FuchsVdGraaf_IsPOVM
 -- name    : FuchsVdGraaf_IsPOVM
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T03:14:16.661036+00:00
 -- url     : https://prove2.me/theorems/f935abcd-7cad-4797-8077-3d633ece6c0b
 -- title:

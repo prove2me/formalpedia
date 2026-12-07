@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_fb.hex_50.Def_RandLatEnum_Supplement_Assumption1
 -- name    : RandLatEnum_Supplement_Assumption1
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T08:01:28.110982+00:00
 -- url     : https://prove2.me/theorems/fb504053-56fd-4d48-b782-a3dacf7bff64
 -- title:

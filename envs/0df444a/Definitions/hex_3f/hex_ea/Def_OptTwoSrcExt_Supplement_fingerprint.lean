@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3f.hex_ea.Def_OptTwoSrcExt_Supplement_fingerprint
 -- name    : OptTwoSrcExt_Supplement_fingerprint
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T08:37:17.111723+00:00
 -- url     : https://prove2.me/theorems/3fea83eb-7df9-4c21-b286-c978d3fa0d06
 -- title:

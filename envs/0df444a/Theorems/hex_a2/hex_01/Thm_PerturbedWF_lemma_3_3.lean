@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_a2.hex_01.Thm_PerturbedWF_lemma_3_3
 -- name    : PerturbedWF.lemma_3_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T08:47:20.798202+00:00
 -- url     : https://prove2.me/theorems/a20121f1-5529-4fab-8a37-1316a1a3b158
 -- title:

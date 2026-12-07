@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ba.hex_a9.Def_WeightedCongestionBR_subgamePot
 -- name    : WeightedCongestionBR_subgamePot
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:17:16.718228+00:00
 -- url     : https://prove2.me/theorems/baa93a83-f598-4e31-ae9d-f1e8577066db
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_74.hex_be.Def_ReplicableOL_rhoR
 -- name    : ReplicableOL_rhoR
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T05:48:43.665028+00:00
 -- url     : https://prove2.me/theorems/74bedc59-6c81-4346-b08c-078be784a04a
 -- title:

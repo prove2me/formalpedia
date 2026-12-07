@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_89.hex_d7.Def_AbelianCayleyHDX_IsGoodRelationMatrix
 -- name    : AbelianCayleyHDX_IsGoodRelationMatrix
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T22:33:54.228237+00:00
 -- url     : https://prove2.me/theorems/89d77e07-c48c-4c49-a69b-0082497ad2a2
 -- title:

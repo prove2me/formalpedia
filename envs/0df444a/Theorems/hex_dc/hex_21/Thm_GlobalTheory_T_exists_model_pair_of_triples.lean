@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dc.hex_21.Thm_GlobalTheory_T_exists_model_pair_of_triples
 -- name    : GlobalTheory.T.exists_model_pair_of_triples
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:06:53.803601+00:00
 -- url     : https://prove2.me/theorems/dc21aef3-0628-5128-89b3-111388b56bf4

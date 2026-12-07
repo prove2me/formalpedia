@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_48.hex_85.Def_IntQuotHNP_MIHNPLattice
 -- name    : IntQuotHNP_MIHNPLattice
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:53:10.693002+00:00
 -- url     : https://prove2.me/theorems/4885680b-9402-43f6-86e1-eef9adbd258d
 -- title:

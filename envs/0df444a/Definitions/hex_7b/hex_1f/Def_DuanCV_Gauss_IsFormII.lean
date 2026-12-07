@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7b.hex_1f.Def_DuanCV_Gauss_IsFormII
 -- name    : DuanCV_Gauss_IsFormII
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T15:56:42.523+00:00
 -- url     : https://prove2.me/theorems/7b1f4ff6-8cc7-4b80-b3e0-75e870f50765
 -- title:

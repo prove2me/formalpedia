@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f0.hex_a2.Def_FairReplay_Supplement_gaussAlloc
 -- name    : FairReplay_Supplement_gaussAlloc
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T13:43:41.212589+00:00
 -- url     : https://prove2.me/theorems/f0a240e0-42cd-4d04-96c3-c2675ffa9613
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_1a.hex_8e.Def_PlugInRisk_IsPareto
 -- name    : PlugInRisk_IsPareto
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:25:39.89961+00:00
 -- url     : https://prove2.me/theorems/1a8ea61d-8aa5-434a-9109-642be0fc49a3
 -- title:

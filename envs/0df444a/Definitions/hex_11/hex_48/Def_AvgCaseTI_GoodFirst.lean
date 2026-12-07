@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_11.hex_48.Def_AvgCaseTI_GoodFirst
 -- name    : AvgCaseTI_GoodFirst
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:44:16.648211+00:00
 -- url     : https://prove2.me/theorems/1148c611-bc60-42e2-bcbb-c373a4cabb64
 -- title:

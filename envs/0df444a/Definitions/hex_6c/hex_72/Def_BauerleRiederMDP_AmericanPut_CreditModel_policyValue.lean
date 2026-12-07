@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_6c.hex_72.Def_BauerleRiederMDP_AmericanPut_CreditModel_policyValue
 -- name    : BauerleRiederMDP_AmericanPut_CreditModel_policyValue
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:30:42.358285+00:00
 -- url     : https://prove2.me/theorems/6c72e8f8-118b-42bd-b37a-0e620637bd01
 -- title:

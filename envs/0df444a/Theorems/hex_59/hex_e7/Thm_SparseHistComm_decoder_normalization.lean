@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_59.hex_e7.Thm_SparseHistComm_decoder_normalization
 -- name    : SparseHistComm.decoder_normalization
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:38:26.588858+00:00
 -- url     : https://prove2.me/theorems/59e7689a-bd9e-4108-b671-645a1c6495e1
 -- title:

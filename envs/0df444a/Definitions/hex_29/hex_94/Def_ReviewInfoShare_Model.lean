@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_29.hex_94.Def_ReviewInfoShare_Model
 -- name    : ReviewInfoShare_Model
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T05:38:06.483474+00:00
 -- url     : https://prove2.me/theorems/29945fee-405c-469e-aae0-12e7c539c134
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ef.hex_0b.Def_QPSpinParisi_USet
 -- name    : QPSpinParisi_USet
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:02:04.02525+00:00
 -- url     : https://prove2.me/theorems/ef0b6698-4e9f-4b91-9f05-dd34e6a97c21
 -- title:

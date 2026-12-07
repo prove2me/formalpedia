@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ec.hex_99.Thm_PlanarDFVSKernel_theorem_5_1
 -- name    : PlanarDFVSKernel.theorem_5_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:36:35.296961+00:00
 -- url     : https://prove2.me/theorems/ec99ce05-af4e-45bd-a579-f7295900ef7c
 -- title:

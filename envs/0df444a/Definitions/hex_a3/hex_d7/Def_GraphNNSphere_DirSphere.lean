@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a3.hex_d7.Def_GraphNNSphere_DirSphere
 -- name    : GraphNNSphere_DirSphere
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T06:38:36.633374+00:00
 -- url     : https://prove2.me/theorems/a3d7468a-6c08-4ed0-9f77-2f6baa09d7dd
 -- title:

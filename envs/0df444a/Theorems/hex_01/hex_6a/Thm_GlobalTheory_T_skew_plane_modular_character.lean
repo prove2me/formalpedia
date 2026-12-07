@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_6a.Thm_GlobalTheory_T_skew_plane_modular_character
 -- name    : GlobalTheory.T.skew_plane_modular_character
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T04:40:09.667923+00:00
 -- url     : https://prove2.me/theorems/016a9ed4-9cef-5b6a-a2c9-5809641b9c40

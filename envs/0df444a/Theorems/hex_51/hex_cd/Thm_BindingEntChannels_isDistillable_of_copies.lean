@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_51.hex_cd.Thm_BindingEntChannels_isDistillable_of_copies
 -- name    : BindingEntChannels.isDistillable_of_copies
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:39:00.368225+00:00
 -- url     : https://prove2.me/theorems/51cd01d1-cbfa-4c55-ab6f-a7f31ab0cc83
 -- title:

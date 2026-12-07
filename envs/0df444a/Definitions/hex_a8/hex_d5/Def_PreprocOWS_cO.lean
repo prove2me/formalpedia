@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a8.hex_d5.Def_PreprocOWS_cO
 -- name    : PreprocOWS_cO
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T07:22:32.638082+00:00
 -- url     : https://prove2.me/theorems/a8d52170-95a8-4135-bfac-638bab25c892
 -- title:

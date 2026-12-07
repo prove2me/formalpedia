@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_46.hex_d9.Def_LCAntiConc_IsIsotropic
 -- name    : LCAntiConc_IsIsotropic
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:47:01.748691+00:00
 -- url     : https://prove2.me/theorems/46d97826-2748-4256-b96d-47cf245205e1
 -- title:

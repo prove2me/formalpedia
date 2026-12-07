@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_38.hex_59.Thm_CNFLearnMQ_lemma_5_12
 -- name    : CNFLearnMQ.lemma_5_12
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T23:13:36.419642+00:00
 -- url     : https://prove2.me/theorems/38593666-9882-431d-8f8d-573176163c2d
 -- title:

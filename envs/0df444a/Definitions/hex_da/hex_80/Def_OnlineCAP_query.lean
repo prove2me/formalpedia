@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_da.hex_80.Def_OnlineCAP_query
 -- name    : OnlineCAP_query
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T07:28:47.75268+00:00
 -- url     : https://prove2.me/theorems/da80f44a-d17d-4639-8f01-a6d8f1cab70b
 -- title:

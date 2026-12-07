@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_61.Thm_GlobalTheory_SiegelConv_map_diagCols
 -- name    : GlobalTheory.SiegelConv.map_diagCols
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:00:04.073785+00:00
 -- url     : https://prove2.me/theorems/d8611089-764b-5f9a-83c5-be29f3ad4d42

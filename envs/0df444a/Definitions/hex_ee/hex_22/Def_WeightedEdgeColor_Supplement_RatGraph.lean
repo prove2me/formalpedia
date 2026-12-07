@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ee.hex_22.Def_WeightedEdgeColor_Supplement_RatGraph
 -- name    : WeightedEdgeColor_Supplement_RatGraph
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T04:37:36.460014+00:00
 -- url     : https://prove2.me/theorems/ee224705-ed1a-4ef6-81ba-9a0c0e8eb983
 -- title:

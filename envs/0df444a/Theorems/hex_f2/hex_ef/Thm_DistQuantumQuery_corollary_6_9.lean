@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_f2.hex_ef.Thm_DistQuantumQuery_corollary_6_9
 -- name    : DistQuantumQuery.corollary_6_9
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:19:37.656088+00:00
 -- url     : https://prove2.me/theorems/f2ef8be8-9255-4f05-affb-5300b837ed4a
 -- title:

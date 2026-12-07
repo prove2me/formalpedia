@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5e.hex_6d.Def_BinaryQueryLB_Supplement_StrongAlgorithm
 -- name    : BinaryQueryLB_Supplement_StrongAlgorithm
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T14:49:18.917201+00:00
 -- url     : https://prove2.me/theorems/5e6d17ea-7c98-4c48-a2d1-a377e1e30325
 -- title:

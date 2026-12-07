@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_1a.hex_73.Def_HayashiHoeffding_opTensorPow
 -- name    : HayashiHoeffding_opTensorPow
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T03:17:19.006401+00:00
 -- url     : https://prove2.me/theorems/1a734bf7-2ede-4a43-8fc6-fc3367104a97
 -- title:

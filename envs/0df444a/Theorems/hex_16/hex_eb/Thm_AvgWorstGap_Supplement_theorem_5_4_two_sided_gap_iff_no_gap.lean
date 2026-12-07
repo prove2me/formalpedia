@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_16.hex_eb.Thm_AvgWorstGap_Supplement_theorem_5_4_two_sided_gap_iff_no_gap
 -- name    : AvgWorstGap.Supplement.theorem_5_4_two_sided_gap_iff_no_gap
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T05:11:16.289473+00:00
 -- url     : https://prove2.me/theorems/16eb5f2c-d184-47dd-9475-bed31e486355
 -- title:

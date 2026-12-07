@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ac.hex_76.Thm_BorderD4_lemma_6_16
 -- name    : BorderD4.lemma_6_16
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:01:57.119732+00:00
 -- url     : https://prove2.me/theorems/ac76c0b5-12af-4072-960c-3d23393d9aa0
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c8.hex_d6.Def_LCPlanarSteiner_IsSPath
 -- name    : LCPlanarSteiner_IsSPath
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T17:04:30.490218+00:00
 -- url     : https://prove2.me/theorems/c8d63870-560f-4d5f-a882-0a7debb13dc1
 -- title:

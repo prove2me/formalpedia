@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_5b.hex_d9.Thm_RobustToDynamics_lp_polytime
 -- name    : RobustToDynamics.lp_polytime
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:39:39.082123+00:00
 -- url     : https://prove2.me/theorems/5bd9cc19-c5c9-47b0-99f8-1b2128e3afcb
 -- title:

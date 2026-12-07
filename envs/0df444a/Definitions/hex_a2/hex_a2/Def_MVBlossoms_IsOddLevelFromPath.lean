@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a2.hex_a2.Def_MVBlossoms_IsOddLevelFromPath
 -- name    : MVBlossoms_IsOddLevelFromPath
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:39:07.055609+00:00
 -- url     : https://prove2.me/theorems/a2a2fd0d-b67d-4df1-8299-0cec0f237f87
 -- title:

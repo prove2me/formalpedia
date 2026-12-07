@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c9.hex_98.Def_RBMSensitivity_Data_XSet
 -- name    : RBMSensitivity_Data_XSet
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:36:50.969008+00:00
 -- url     : https://prove2.me/theorems/c998ec6e-95a4-4cac-8391-87779bbbf6a4
 -- title:

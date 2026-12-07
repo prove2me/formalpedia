@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_87.hex_27.Def_CentralityGame_IsCutSet
 -- name    : CentralityGame_IsCutSet
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:13:40.908459+00:00
 -- url     : https://prove2.me/theorems/87274ea2-04d4-4e23-8f91-c5cfd4a811ac
 -- title:

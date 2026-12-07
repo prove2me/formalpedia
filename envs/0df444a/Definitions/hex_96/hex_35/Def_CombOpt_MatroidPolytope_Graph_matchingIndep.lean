@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_96.hex_35.Def_CombOpt_MatroidPolytope_Graph_matchingIndep
 -- name    : CombOpt_MatroidPolytope_Graph_matchingIndep
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:08:36.223995+00:00
 -- url     : https://prove2.me/theorems/96351684-584a-4d12-87da-79963efc5b1e
 -- title:

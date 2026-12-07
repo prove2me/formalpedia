@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_53.hex_f5.Def_LeGallBrownianMap_hitTime
 -- name    : LeGallBrownianMap_hitTime
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:37:08.785572+00:00
 -- url     : https://prove2.me/theorems/53f5152e-46a8-4c27-9b68-4fd68cb4efd4
 -- title:

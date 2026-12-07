@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5c.hex_2e.Def_LearnCollude_harmonic
 -- name    : LearnCollude_harmonic
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T14:02:41.297057+00:00
 -- url     : https://prove2.me/theorems/5c2e7e6e-78ff-4416-b504-2bfe0f674d56
 -- title:

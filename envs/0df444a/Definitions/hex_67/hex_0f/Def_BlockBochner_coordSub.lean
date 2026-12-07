@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_67.hex_0f.Def_BlockBochner_coordSub
 -- name    : BlockBochner_coordSub
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:36:34.986851+00:00
 -- url     : https://prove2.me/theorems/670fddbe-9d98-498b-a95c-f174af0c9abf
 -- title:

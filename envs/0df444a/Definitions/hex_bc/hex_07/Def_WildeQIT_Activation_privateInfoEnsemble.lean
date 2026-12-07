@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_bc.hex_07.Def_WildeQIT_Activation_privateInfoEnsemble
 -- name    : WildeQIT_Activation_privateInfoEnsemble
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T19:12:15.530703+00:00
 -- url     : https://prove2.me/theorems/bc0735e1-84ff-4277-9fae-d9078844969d
 -- title:

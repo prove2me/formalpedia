@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f0.hex_86.Def_TwoConnSS_blocks
 -- name    : TwoConnSS_blocks
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T04:44:42.893285+00:00
 -- url     : https://prove2.me/theorems/f0867f89-9d34-4e9e-a7e6-b019b5f0d94a
 -- title:

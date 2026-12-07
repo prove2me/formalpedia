@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_8b.hex_66.Thm_MultiplayerNoCollision_theorem_1
 -- name    : MultiplayerNoCollision.theorem_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:23:41.773525+00:00
 -- url     : https://prove2.me/theorems/8b668ca8-254d-4d61-8427-701238681cd3
 -- title:

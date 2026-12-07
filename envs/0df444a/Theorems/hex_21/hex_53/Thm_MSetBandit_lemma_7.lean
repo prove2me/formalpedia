@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_21.hex_53.Thm_MSetBandit_lemma_7
 -- name    : MSetBandit.lemma_7
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T00:43:09.941296+00:00
 -- url     : https://prove2.me/theorems/2153ab46-1937-487b-8346-3856aecd592f
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3e.hex_30.Def_ShortBroadcastDom_RoundingData
 -- name    : ShortBroadcastDom_RoundingData
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T07:26:39.718926+00:00
 -- url     : https://prove2.me/theorems/3e3085e2-35b3-441f-93cb-a196cd90e917
 -- title:

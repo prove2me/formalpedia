@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_64.hex_27.Thm_FairExplore_min_norm_solution_exists_unique
 -- name    : FairExplore.min_norm_solution_exists_unique
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:16:48.212031+00:00
 -- url     : https://prove2.me/theorems/6427aa28-4cf0-47f6-97be-4e548e043db2
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5a.hex_7d.Def_AlmostMMS_headCount
 -- name    : AlmostMMS_headCount
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:47:39.798286+00:00
 -- url     : https://prove2.me/theorems/5a7d2d24-798e-455d-a936-a8a4d8e09111
 -- title:

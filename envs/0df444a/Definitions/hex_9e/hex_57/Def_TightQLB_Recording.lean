@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9e.hex_57.Def_TightQLB_Recording
 -- name    : TightQLB_Recording
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:01:10.510538+00:00
 -- url     : https://prove2.me/theorems/9e579209-2f86-4bed-951e-8b9f397b0631
 -- title:

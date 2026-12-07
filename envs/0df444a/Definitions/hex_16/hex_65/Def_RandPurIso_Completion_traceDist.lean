@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_16.hex_65.Def_RandPurIso_Completion_traceDist
 -- name    : RandPurIso_Completion_traceDist
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:26:38.708097+00:00
 -- url     : https://prove2.me/theorems/16653a00-a6a6-4530-95bd-0bdfe3eaf1b3
 -- title:

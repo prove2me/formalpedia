@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_17.Thm_GlobalTheory_ThK_Dbl_constOfGood_of
 -- name    : GlobalTheory.ThK.Dbl.constOfGood_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:41:14.118154+00:00
 -- url     : https://prove2.me/theorems/50178054-a658-5910-b79c-077428a147ce

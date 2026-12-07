@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_e3.hex_7c.Thm_StableVotingDistortion_eq_33
 -- name    : StableVotingDistortion.eq_33
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:06:40.947831+00:00
 -- url     : https://prove2.me/theorems/e37c0c07-d441-4651-ad5e-a5744c8dcb8d
 -- title:

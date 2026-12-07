@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_70.hex_ea.Def_NoSignalPA_chshPow
 -- name    : NoSignalPA_chshPow
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T16:03:24.75843+00:00
 -- url     : https://prove2.me/theorems/70ea424a-a8e0-4ffa-837e-6f315ab2dda2
 -- title:

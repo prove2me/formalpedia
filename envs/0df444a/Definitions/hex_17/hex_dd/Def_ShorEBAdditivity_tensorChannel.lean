@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_17.hex_dd.Def_ShorEBAdditivity_tensorChannel
 -- name    : ShorEBAdditivity_tensorChannel
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T03:18:01.020811+00:00
 -- url     : https://prove2.me/theorems/17ddd902-0e44-416b-af48-ddb2f043ab35
 -- title:

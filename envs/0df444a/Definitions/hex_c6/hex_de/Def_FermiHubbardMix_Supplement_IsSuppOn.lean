@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c6.hex_de.Def_FermiHubbardMix_Supplement_IsSuppOn
 -- name    : FermiHubbardMix_Supplement_IsSuppOn
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T00:00:49.869354+00:00
 -- url     : https://prove2.me/theorems/c6dee26e-beb4-4cb5-9d86-fe036a217ae7
 -- title:

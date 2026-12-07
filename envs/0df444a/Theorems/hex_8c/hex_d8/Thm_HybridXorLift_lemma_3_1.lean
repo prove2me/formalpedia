@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_8c.hex_d8.Thm_HybridXorLift_lemma_3_1
 -- name    : HybridXorLift.lemma_3_1
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T12:13:59.125617+00:00
 -- url     : https://prove2.me/theorems/8cd8b23a-f2af-445e-984c-74183d688f48
 -- title:

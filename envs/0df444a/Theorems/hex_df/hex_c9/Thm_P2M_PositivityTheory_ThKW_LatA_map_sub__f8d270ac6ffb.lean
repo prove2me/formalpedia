@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_c9.Thm_P2M_PositivityTheory_ThKW_LatA_map_sub__f8d270ac6ffb
 -- name    : P2M_PositivityTheory_ThKW_LatA_map_sub__f8d270ac6ffb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:47:36.539184+00:00
 -- url     : https://prove2.me/theorems/dfc9d3b4-aa2d-5c95-979a-66a309a904d9

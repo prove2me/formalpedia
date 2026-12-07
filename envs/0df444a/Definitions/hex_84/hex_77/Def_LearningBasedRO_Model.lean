@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_84.hex_77.Def_LearningBasedRO_Model
 -- name    : LearningBasedRO_Model
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T13:30:20.143989+00:00
 -- url     : https://prove2.me/theorems/84772c60-759a-4571-a1fb-52ea7cae53c3
 -- title:

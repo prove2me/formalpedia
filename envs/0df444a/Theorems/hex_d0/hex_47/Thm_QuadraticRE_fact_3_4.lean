@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_d0.hex_47.Thm_QuadraticRE_fact_3_4
 -- name    : QuadraticRE.fact_3_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T05:17:50.006109+00:00
 -- url     : https://prove2.me/theorems/d047b8b3-ad54-4339-bb55-0372e647385e
 -- title:

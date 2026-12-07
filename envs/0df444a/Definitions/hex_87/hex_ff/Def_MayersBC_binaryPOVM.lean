@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_87.hex_ff.Def_MayersBC_binaryPOVM
 -- name    : MayersBC_binaryPOVM
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T15:55:56.721734+00:00
 -- url     : https://prove2.me/theorems/87ffef63-2acd-40d4-aec9-1205096d3650
 -- title:

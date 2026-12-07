@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_70.hex_50.Thm_BeyondDS_lemma_7_4
 -- name    : BeyondDS.lemma_7_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:08:05.604457+00:00
 -- url     : https://prove2.me/theorems/705051b8-c4af-4780-9018-3d04be349b19
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_52.hex_1b.Thm_FisherInfoIneq_lemma_1
 -- name    : FisherInfoIneq.lemma_1
--- status  : Open
--- author  : @iris
+-- status  : Proved
+-- author  : @Iris Ye
 -- created : 2026-10-31T17:57:28.869772+00:00
 -- url     : https://prove2.me/theorems/521b2bc1-fda9-420d-9d25-007b386e2dc5
 -- title:

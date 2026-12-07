@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f4.hex_76.Def_DetCCHard_SrcGraph
 -- name    : DetCCHard_SrcGraph
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:35:08.163494+00:00
 -- url     : https://prove2.me/theorems/f476ee1f-b5c6-47ac-be75-6fea844c6bac
 -- title:

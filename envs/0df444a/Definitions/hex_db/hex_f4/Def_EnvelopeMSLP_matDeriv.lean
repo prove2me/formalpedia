@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_db.hex_f4.Def_EnvelopeMSLP_matDeriv
 -- name    : EnvelopeMSLP_matDeriv
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:24:49.438318+00:00
 -- url     : https://prove2.me/theorems/dbf4f011-b571-4217-8ac3-1afe15111b6b
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_64.hex_ef.Def_GreedNorm_partialLoadVec
 -- name    : GreedNorm_partialLoadVec
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T21:43:49.974314+00:00
 -- url     : https://prove2.me/theorems/64ef030d-4bd8-4a39-98b9-322ed952bab9
 -- title:

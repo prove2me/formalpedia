@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d1.hex_6f.Def_BauerleRiederMDP_PartialObs_mvValue
 -- name    : BauerleRiederMDP_PartialObs_mvValue
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T07:04:27.477216+00:00
 -- url     : https://prove2.me/theorems/d16f7354-7670-4bc7-bf30-222009a6e7fd
 -- title:

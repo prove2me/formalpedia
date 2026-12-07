@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_06.hex_7b.Thm_ApproxGKR_completeness_C_2
 -- name    : ApproxGKR.completeness_C_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T11:30:37.6912+00:00
 -- url     : https://prove2.me/theorems/067b5685-fbc8-46ee-9183-28caa30b98ed
 -- title:

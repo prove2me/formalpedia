@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_5d.hex_a3.Thm_HousingImprove_new_augmenting_arcs
 -- name    : HousingImprove.new_augmenting_arcs
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T15:27:50.17116+00:00
 -- url     : https://prove2.me/theorems/5da30abe-7420-42f6-9cb2-69baafa2f6a2
 -- title:

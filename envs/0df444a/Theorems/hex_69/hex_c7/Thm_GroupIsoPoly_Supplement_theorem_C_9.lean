@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_69.hex_c7.Thm_GroupIsoPoly_Supplement_theorem_C_9
 -- name    : GroupIsoPoly.Supplement.theorem_C_9
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T13:31:23.797432+00:00
 -- url     : https://prove2.me/theorems/69c70ff9-073c-4694-b436-315a0c7487f3
 -- title:

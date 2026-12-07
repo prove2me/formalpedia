@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_92.hex_b3.Thm_EntangledPIR_theorem_5_1_main
 -- name    : EntangledPIR.theorem_5_1_main
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T11:14:48.505223+00:00
 -- url     : https://prove2.me/theorems/92b348e7-c02a-4657-89dd-d2d78cde07dc
 -- title:

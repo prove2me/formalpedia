@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_17.Thm_GlobalTheory_SplitConj_exists_adelic_idem
 -- name    : GlobalTheory.SplitConj.exists_adelic_idem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:00:37.766049+00:00
 -- url     : https://prove2.me/theorems/6317986a-68a0-5cb7-a9c7-f7f026dc3fa7

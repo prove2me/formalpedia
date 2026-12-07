@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0f.hex_cb.Def_ModLatSVP_Supplement_RepresentsRankOne
 -- name    : ModLatSVP_Supplement_RepresentsRankOne
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T07:18:30.945495+00:00
 -- url     : https://prove2.me/theorems/0fcb69f3-1695-49a7-a96f-cfd41cfee756
 -- title:

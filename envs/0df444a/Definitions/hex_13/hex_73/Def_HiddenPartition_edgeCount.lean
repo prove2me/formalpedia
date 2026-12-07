@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_13.hex_73.Def_HiddenPartition_edgeCount
 -- name    : HiddenPartition_edgeCount
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T11:26:26.089166+00:00
 -- url     : https://prove2.me/theorems/137315b6-93d5-4d78-8573-677ff686c1c9
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ee.hex_c6.Def_SybilClinch_StratAdmissible
 -- name    : SybilClinch_StratAdmissible
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:39:59.739092+00:00
 -- url     : https://prove2.me/theorems/eec6bab4-6e24-48e2-bd72-1a171bcf5fd8
 -- title:

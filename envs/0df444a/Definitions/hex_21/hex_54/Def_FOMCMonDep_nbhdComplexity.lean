@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_21.hex_54.Def_FOMCMonDep_nbhdComplexity
 -- name    : FOMCMonDep_nbhdComplexity
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:22:32.082322+00:00
 -- url     : https://prove2.me/theorems/2154cc47-7a3b-4cb8-8129-69fc63057088
 -- title:

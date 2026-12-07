@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_58.hex_d8.Thm_CombOpt_TutteBerge_deficiency_add_two_mul_matchingNumber
 -- name    : CombOpt.TutteBerge.deficiency_add_two_mul_matchingNumber
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:07:24.066756+00:00
 -- url     : https://prove2.me/theorems/58d87285-04f2-4141-bbf9-cfcc6f8701e4
 -- title:

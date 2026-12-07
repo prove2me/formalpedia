@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_77.hex_fb.Def_QStateSearch_Supplement_QCircuit_NoCQuery
 -- name    : QStateSearch_Supplement_QCircuit_NoCQuery
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T00:08:24.448487+00:00
 -- url     : https://prove2.me/theorems/77fb2f7d-dc81-4c7b-9e2e-663cb166b058
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0b.hex_15.Def_AndOrSched_worstCost
 -- name    : AndOrSched_worstCost
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:29:40.781891+00:00
 -- url     : https://prove2.me/theorems/0b150ea2-e3ce-4459-88d1-65b8dab69e9a
 -- title:

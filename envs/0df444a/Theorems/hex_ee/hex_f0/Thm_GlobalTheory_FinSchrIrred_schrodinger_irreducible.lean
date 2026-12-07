@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_f0.Thm_GlobalTheory_FinSchrIrred_schrodinger_irreducible
 -- name    : GlobalTheory.FinSchrIrred.schrodinger_irreducible
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:33:27.826241+00:00
 -- url     : https://prove2.me/theorems/eef0767f-e916-5fc9-ac48-db6f2553ef25

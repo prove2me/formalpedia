@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_cc.Thm_SchaeferGraphRamsey_arrowing_in_pi2
 -- name    : SchaeferGraphRamsey.arrowing_in_pi2
--- status  : Open
+-- status  : Proved
 -- author  : @LG
 -- created : 2026-12-04T22:34:48.790439+00:00
 -- url     : https://prove2.me/theorems/21cceadd-8281-566f-8a95-ee725a5c4894

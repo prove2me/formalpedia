@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ff.hex_ab.Def_QNoiseStab_projEvent
 -- name    : QNoiseStab_projEvent
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T20:20:45.589224+00:00
 -- url     : https://prove2.me/theorems/ffabe7b2-0a77-4ad6-8ef3-f8f0e20a49df
 -- title:

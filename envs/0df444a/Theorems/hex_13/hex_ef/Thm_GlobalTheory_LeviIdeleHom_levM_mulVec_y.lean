@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_ef.Thm_GlobalTheory_LeviIdeleHom_levM_mulVec_y
 -- name    : GlobalTheory.LeviIdeleHom.levM_mulVec_y
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:11:44.608487+00:00
 -- url     : https://prove2.me/theorems/13ef137c-d40b-5f13-b628-1ce17bd5f18d

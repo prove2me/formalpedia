@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_f6.hex_6a.Thm_ConstrainedTrading_corollary_2_2_linSet_attains
 -- name    : ConstrainedTrading.corollary_2_2_linSet_attains
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:21:40.517746+00:00
 -- url     : https://prove2.me/theorems/f66a6086-a5dc-425d-9819-878bcc35414f
 -- title:

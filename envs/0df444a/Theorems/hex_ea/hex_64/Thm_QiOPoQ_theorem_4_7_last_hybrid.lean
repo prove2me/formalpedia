@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ea.hex_64.Thm_QiOPoQ_theorem_4_7_last_hybrid
 -- name    : QiOPoQ.theorem_4_7_last_hybrid
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:05:52.050378+00:00
 -- url     : https://prove2.me/theorems/ea6471e9-773f-4c62-8d02-8e4f51012957
 -- title:

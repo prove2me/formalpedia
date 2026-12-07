@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_31.Thm_GlobalTheory_EvAdm_exists_sum_cosets
 -- name    : GlobalTheory.EvAdm.exists_sum_cosets
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T07:18:18.169477+00:00
 -- url     : https://prove2.me/theorems/fa31249d-4507-5e8a-a39b-50a241c86a13

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_88.hex_cf.Thm_QVolTransducer_lemma_9_8
 -- name    : QVolTransducer.lemma_9_8
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:23:40.360451+00:00
 -- url     : https://prove2.me/theorems/88cfa7d4-bcea-4de0-b5e3-f74f3f8c1034
 -- title:

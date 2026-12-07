@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_5f.hex_24.Thm_SimpleMechMRF_theorem_2
 -- name    : SimpleMechMRF.theorem_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:15:22.660602+00:00
 -- url     : https://prove2.me/theorems/5f243bc0-1b14-44ca-93ea-1a2feccfd10b
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_53.Thm_GlobalTheory_Core_ColRam_colForm_eq_zero
 -- name    : GlobalTheory.Core.ColRam.colForm_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:26:48.450363+00:00
 -- url     : https://prove2.me/theorems/83539c38-60b9-5434-ab14-2693b970c733

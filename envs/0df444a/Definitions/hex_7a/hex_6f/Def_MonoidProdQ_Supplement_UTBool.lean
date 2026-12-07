@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7a.hex_6f.Def_MonoidProdQ_Supplement_UTBool
 -- name    : MonoidProdQ_Supplement_UTBool
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T11:12:38.424194+00:00
 -- url     : https://prove2.me/theorems/7a6f7882-dfac-40f9-9054-c58aa765cb99
 -- title:

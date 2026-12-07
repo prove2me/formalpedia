@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_cd.hex_d2.Def_GaussTesting_Coh
 -- name    : GaussTesting_Coh
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:58:56.510908+00:00
 -- url     : https://prove2.me/theorems/cdd25b4a-4f37-4949-b266-65053620563c
 -- title:

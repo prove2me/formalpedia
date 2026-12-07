@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_22.hex_04.Thm_SchmidtKPos_lemma_3_dual
 -- name    : SchmidtKPos.lemma_3_dual
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:52:11.852853+00:00
 -- url     : https://prove2.me/theorems/2204e3a7-f437-4da1-8dd3-ddfc7fd23cdc
 -- title:

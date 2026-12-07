@@ -14390,7 +14390,7 @@
 {"parent": "FriedgutCoalition.lemma_3_3", "child": "FriedgutCoalition_coalProb", "via": ["statement"]}
 {"parent": "FriedgutCoalition.lemma_3_5", "child": "FriedgutCoalition_coalProb", "via": ["statement"]}
 {"parent": "FriedgutCoalition.lemma_3_5", "child": "FriedgutCoalition_pInfl", "via": ["statement"]}
-{"parent": "FriedgutCoalition.lemma_4_3", "child": "FriedgutCoalition_maxSel", "via": ["statement"]}
+{"parent": "FriedgutCoalition.lemma_4_3", "child": "FriedgutCoalition_maxSel", "via": ["solution", "statement"]}
 {"parent": "FriedgutCoalition.lemma_4_5", "child": "FriedgutCoalition_maxSel", "via": ["statement"]}
 {"parent": "FriedgutCoalition.lemma_4_5", "child": "FriedgutCoalition_prodLaw", "via": ["statement"]}
 {"parent": "FriedgutCoalition.lemma_4_5", "child": "IsingLTL_BeliefProp_TVDist", "via": ["statement"]}
@@ -25417,7 +25417,7 @@
 {"parent": "FunctorialResolution.EmbeddedResolution.EmbeddedBlowupSequence.comapAmbientCenter_eq", "child": "Development_ResolutionOfSingularities_Foundations_BlowupUniversalProperty", "via": ["solution", "statement"]}
 {"parent": "FunctorialResolution.EmbeddedResolution.EmbeddedBlowupSequence.comapAmbientCenter_eq", "child": "Development_ResolutionOfSingularities_Foundations_Blowup_BlowupBasic", "via": ["solution", "statement"]}
 {"parent": "FunctorialResolution.EmbeddedResolution.EmbeddedBlowupSequence.comapAmbientCenter_eq", "child": "Development_ResolutionOfSingularities_Foundations_Blowup_StrictTransform", "via": ["solution", "statement"]}
-{"parent": "FunctorialResolution.EmbeddedResolution.EmbeddedBlowupSequence.comapAmbientCenter_eq", "child": "FunctorialResolution.EmbeddedResolution.AffineSpacePrincipalizationData.comapAmbientCenter_eq", "via": ["statement"]}
+{"parent": "FunctorialResolution.EmbeddedResolution.EmbeddedBlowupSequence.comapAmbientCenter_eq", "child": "FunctorialResolution.EmbeddedResolution.AffineSpacePrincipalizationData.comapAmbientCenter_eq", "via": ["solution", "statement"]}
 {"parent": "FunctorialResolution.EmbeddedResolution.EmbeddedBlowupSequence.comapAmbientCenter_le_centerOffDetached", "child": "Development_ResolutionOfSingularities_EmbeddedResolution_IdealPrincipalization_MarkedBlowupSequence_IdealBlowupSequence", "via": ["solution", "statement"]}
 {"parent": "FunctorialResolution.EmbeddedResolution.EmbeddedBlowupSequence.comapAmbientCenter_le_centerOffDetached", "child": "Development_ResolutionOfSingularities_EmbeddedResolution_IteratedBlowups_BlowupSequenceBasic", "via": ["solution", "statement"]}
 {"parent": "FunctorialResolution.EmbeddedResolution.EmbeddedBlowupSequence.comapAmbientCenter_le_centerOffDetached", "child": "Development_ResolutionOfSingularities_EmbeddedResolution_ResolutionOfSingularities", "via": ["solution", "statement"]}
@@ -27751,7 +27751,7 @@
 {"parent": "FunctorialResolution.EmbeddedResolution.MarkedSequenceOfBlowups.lastBoundary_eq", "child": "Development_ResolutionOfSingularities_EmbeddedResolution_ResolutionOfSingularities", "via": ["solution", "statement"]}
 {"parent": "FunctorialResolution.EmbeddedResolution.MarkedSequenceOfBlowups.lastBoundary_eq", "child": "Development_ResolutionOfSingularities_Foundations_BlowupUniversalProperty", "via": ["solution", "statement"]}
 {"parent": "FunctorialResolution.EmbeddedResolution.MarkedSequenceOfBlowups.lastBoundary_eq", "child": "Development_ResolutionOfSingularities_Foundations_Blowup_StrictTransform", "via": ["solution", "statement"]}
-{"parent": "FunctorialResolution.EmbeddedResolution.MarkedSequenceOfBlowups.lastBoundary_eq", "child": "FunctorialResolution.EmbeddedResolution.IdealBlowupSequence.lastBoundary_eq", "via": ["statement"]}
+{"parent": "FunctorialResolution.EmbeddedResolution.MarkedSequenceOfBlowups.lastBoundary_eq", "child": "FunctorialResolution.EmbeddedResolution.IdealBlowupSequence.lastBoundary_eq", "via": ["solution", "statement"]}
 {"parent": "FunctorialResolution.EmbeddedResolution.MarkedSequenceOfBlowups.lastIdeal_eq", "child": "Development_ResolutionOfSingularities_EmbeddedResolution_DerivativeIdeal_IdealSheafOrder", "via": ["solution", "statement"]}
 {"parent": "FunctorialResolution.EmbeddedResolution.MarkedSequenceOfBlowups.lastIdeal_eq", "child": "Development_ResolutionOfSingularities_EmbeddedResolution_EtaleCoordinates_StrictNormalCrossings", "via": ["solution", "statement"]}
 {"parent": "FunctorialResolution.EmbeddedResolution.MarkedSequenceOfBlowups.lastIdeal_eq", "child": "Development_ResolutionOfSingularities_EmbeddedResolution_IdealPrincipalization_MarkedBlowupSequence_IdealBlowupSequence", "via": ["solution", "statement"]}
@@ -27760,7 +27760,7 @@
 {"parent": "FunctorialResolution.EmbeddedResolution.MarkedSequenceOfBlowups.lastIdeal_eq", "child": "Development_ResolutionOfSingularities_EmbeddedResolution_ResolutionOfSingularities", "via": ["solution", "statement"]}
 {"parent": "FunctorialResolution.EmbeddedResolution.MarkedSequenceOfBlowups.lastIdeal_eq", "child": "Development_ResolutionOfSingularities_Foundations_BlowupUniversalProperty", "via": ["solution", "statement"]}
 {"parent": "FunctorialResolution.EmbeddedResolution.MarkedSequenceOfBlowups.lastIdeal_eq", "child": "Development_ResolutionOfSingularities_Foundations_Blowup_StrictTransform", "via": ["solution", "statement"]}
-{"parent": "FunctorialResolution.EmbeddedResolution.MarkedSequenceOfBlowups.lastIdeal_eq", "child": "FunctorialResolution.EmbeddedResolution.IdealBlowupSequence.lastIdeal_eq", "via": ["statement"]}
+{"parent": "FunctorialResolution.EmbeddedResolution.MarkedSequenceOfBlowups.lastIdeal_eq", "child": "FunctorialResolution.EmbeddedResolution.IdealBlowupSequence.lastIdeal_eq", "via": ["solution", "statement"]}
 {"parent": "FunctorialResolution.EmbeddedResolution.MarkedSequenceOfBlowups.mem_boundaryLocus_iff", "child": "Development_ResolutionOfSingularities_EmbeddedResolution_DerivativeIdeal_IdealSheafOrder", "via": ["solution", "statement"]}
 {"parent": "FunctorialResolution.EmbeddedResolution.MarkedSequenceOfBlowups.mem_boundaryLocus_iff", "child": "Development_ResolutionOfSingularities_EmbeddedResolution_EtaleCoordinates_StrictNormalCrossings", "via": ["solution", "statement"]}
 {"parent": "FunctorialResolution.EmbeddedResolution.MarkedSequenceOfBlowups.mem_boundaryLocus_iff", "child": "Development_ResolutionOfSingularities_EmbeddedResolution_IdealPrincipalization_FunctorialPrincipalization", "via": ["solution", "statement"]}
@@ -41930,19 +41930,19 @@
 {"parent": "GambiniPullin.weightedModelIntegral_diag_tendsto_zero", "child": "GambiniPullin_AppendixA_Defs", "via": ["solution", "statement"]}
 {"parent": "GambiniPullin.weightedModelIntegral_rotational_zero", "child": "GambiniPullin_AppendixA_Defs", "via": ["solution", "statement"]}
 {"parent": "GambiniPullin.weightedModelIntegrand_integrable", "child": "GambiniPullin_AppendixA_Defs", "via": ["solution", "statement"]}
-{"parent": "GamblersFallacy.Supplement.theorem_1", "child": "GamblersFallacy_Supplement_EventEstimate", "via": ["statement"]}
-{"parent": "GamblersFallacy.Supplement.theorem_1", "child": "GamblersFallacy_Supplement_RenewalLaw", "via": ["statement"]}
-{"parent": "GamblersFallacy.Supplement.theorem_3_refuted", "child": "GamblersFallacy_Supplement_DelayPolicy", "via": ["statement"]}
-{"parent": "GamblersFallacy.Supplement.theorem_3_refuted", "child": "GamblersFallacy_Supplement_RenewalLaw", "via": ["statement"]}
-{"parent": "GamblersFallacy.Supplement.theorem_4", "child": "GamblersFallacy_Supplement_CPUGS", "via": ["statement"]}
-{"parent": "GamblersFallacy.Supplement.theorem_4", "child": "GamblersFallacy_Supplement_DiscreteSBS", "via": ["statement"]}
-{"parent": "GamblersFallacy.Supplement.theorem_5", "child": "GamblersFallacy_Supplement_CPUGS", "via": ["statement"]}
-{"parent": "GamblersFallacy.Supplement.theorem_5", "child": "GamblersFallacy_Supplement_ContinuousSBS", "via": ["statement"]}
-{"parent": "GamblersFallacy.Supplement.theorem_5", "child": "GamblersFallacy_Supplement_RenewalLaw", "via": ["statement"]}
+{"parent": "GamblersFallacy.Supplement.theorem_1", "child": "GamblersFallacy_Supplement_EventEstimate", "via": ["solution", "statement"]}
+{"parent": "GamblersFallacy.Supplement.theorem_1", "child": "GamblersFallacy_Supplement_RenewalLaw", "via": ["solution", "statement"]}
+{"parent": "GamblersFallacy.Supplement.theorem_3_refuted", "child": "GamblersFallacy_Supplement_DelayPolicy", "via": ["solution", "statement"]}
+{"parent": "GamblersFallacy.Supplement.theorem_3_refuted", "child": "GamblersFallacy_Supplement_RenewalLaw", "via": ["solution", "statement"]}
+{"parent": "GamblersFallacy.Supplement.theorem_4", "child": "GamblersFallacy_Supplement_CPUGS", "via": ["solution", "statement"]}
+{"parent": "GamblersFallacy.Supplement.theorem_4", "child": "GamblersFallacy_Supplement_DiscreteSBS", "via": ["solution", "statement"]}
+{"parent": "GamblersFallacy.Supplement.theorem_5", "child": "GamblersFallacy_Supplement_CPUGS", "via": ["solution", "statement"]}
+{"parent": "GamblersFallacy.Supplement.theorem_5", "child": "GamblersFallacy_Supplement_ContinuousSBS", "via": ["solution", "statement"]}
+{"parent": "GamblersFallacy.Supplement.theorem_5", "child": "GamblersFallacy_Supplement_RenewalLaw", "via": ["solution", "statement"]}
 {"parent": "GamblersFallacy.eq_EC_3", "child": "GamblersFallacy_biasedEstimate", "via": ["statement"]}
 {"parent": "GamblersFallacy.proposition_2", "child": "GamblersFallacy_biasedEstimate", "via": ["solution", "statement"]}
 {"parent": "GamblersFallacy.proposition_2_derivative", "child": "GamblersFallacy_biasedEstimate", "via": ["statement"]}
-{"parent": "GamblersFallacy.theorem_2", "child": "GamblersFallacy_biasedEstimate", "via": ["statement"]}
+{"parent": "GamblersFallacy.theorem_2", "child": "GamblersFallacy_biasedEstimate", "via": ["solution", "statement"]}
 {"parent": "GamblersFallacy_Supplement_ContinuousSBS", "child": "GamblersFallacy_Supplement_CPUGS", "via": ["statement"]}
 {"parent": "GamblersFallacy_Supplement_ContinuousSBS", "child": "GamblersFallacy_Supplement_RenewalLaw", "via": ["statement"]}
 {"parent": "GamblersFallacy_Supplement_DelayPolicy", "child": "GamblersFallacy_Supplement_RenewalLaw", "via": ["statement"]}
@@ -44941,7 +44941,7 @@
 {"parent": "GenCountSampleLLL.insertion_return_probability_unit_interval", "child": "GenCountSampleLLL.lemma_6_3_pin_support", "via": ["solution"]}
 {"parent": "GenCountSampleLLL.insertion_return_probability_unit_interval", "child": "GenCountSampleLLL_insertionChain", "via": ["solution", "statement"]}
 {"parent": "GenCountSampleLLL.insertion_tree_forward_stochastic", "child": "GenCountSampleLLL_insertionChain", "via": ["solution", "statement"]}
-{"parent": "GenCountSampleLLL.lemma_2_1", "child": "GenCountSampleLLL_Inst", "via": ["statement"]}
+{"parent": "GenCountSampleLLL.lemma_2_1", "child": "GenCountSampleLLL_Inst", "via": ["solution", "statement"]}
 {"parent": "GenCountSampleLLL.lemma_2_3", "child": "GenCountSampleLLL_Inst", "via": ["statement"]}
 {"parent": "GenCountSampleLLL.lemma_2_3", "child": "GenCountSampleLLL_twoTrees", "via": ["statement"]}
 {"parent": "GenCountSampleLLL.lemma_3_4", "child": "GenCountSampleLLL_Inst", "via": ["statement"]}
@@ -59770,7 +59770,7 @@
 {"parent": "GeneralPieces.Ring.coef_nordQ", "child": "GeneralPieces.Ring.toN_injective", "via": ["solution"]}
 {"parent": "GeneralPieces.Ring.coef_nordQ", "child": "GeneralPieces_Ring_Bridge", "via": ["solution", "statement"]}
 {"parent": "GeneralPieces.Ring.coef_nordQ", "child": "GeneralPieces_Ring_Defs", "via": ["solution", "statement"]}
-{"parent": "GeneralPieces.Ring.coef_smul", "child": "ClauseBound.Boson.Text.coef_smul", "via": ["statement"]}
+{"parent": "GeneralPieces.Ring.coef_smul", "child": "ClauseBound.Boson.Text.coef_smul", "via": ["solution", "statement"]}
 {"parent": "GeneralPieces.Ring.coef_smul", "child": "ClauseBound_Boson_Text", "via": ["solution", "statement"]}
 {"parent": "GeneralPieces.Ring.coef_smul", "child": "GeneralPieces_Ring_Bridge", "via": ["solution", "statement"]}
 {"parent": "GeneralPieces.Ring.coef_smul", "child": "GeneralPieces_Ring_Defs", "via": ["solution", "statement"]}
@@ -67381,25 +67381,25 @@
 {"parent": "GivenDegreeSeq.Interior.gf_continuousOn", "child": "GivenDegreeSeq_Interior_DPrime", "via": ["solution", "statement"]}
 {"parent": "GivenDegreeSeq.Interior.gf_nonneg_of_mem_F", "child": "GivenDegreeSeq_Interior_ScalingLimit", "via": ["solution", "statement"]}
 {"parent": "GivenDegreeSeq.Interior.gf_sub_le_norm1", "child": "GivenDegreeSeq_Interior_DPrime", "via": ["solution", "statement"]}
-{"parent": "GivenDegreeSeq.Interior.mem_F_of_conditions", "child": "GivenDegreeSeq_Interior_ScalingLimit", "via": ["statement"]}
+{"parent": "GivenDegreeSeq.Interior.mem_F_of_conditions", "child": "GivenDegreeSeq_Interior_ScalingLimit", "via": ["solution", "statement"]}
 {"parent": "GivenDegreeSeq.Interior.mem_Icc_of_mem_F", "child": "GivenDegreeSeq_Interior_ScalingLimit", "via": ["solution", "statement"]}
 {"parent": "GivenDegreeSeq.Interior.proposition_1_2", "child": "GivenDegreeSeq_Interior_ScalingLimit", "via": ["statement"]}
 {"parent": "GivenDegreeSeq.MLE.beta_model_formula", "child": "GivenDegreeSeq_MLE_BetaModel", "via": ["solution", "statement"]}
-{"parent": "GivenDegreeSeq.MLE.lemma_4_1", "child": "GivenDegreeSeq_MLE_BetaModel", "via": ["statement"]}
-{"parent": "GivenDegreeSeq.MLE.lemma_4_2", "child": "GivenDegreeSeq_MLE_BetaModel", "via": ["statement"]}
-{"parent": "GivenDegreeSeq.MLE.theorem_1_3", "child": "GivenDegreeSeq_MLE_BetaModel", "via": ["statement"]}
+{"parent": "GivenDegreeSeq.MLE.lemma_4_1", "child": "GivenDegreeSeq_MLE_BetaModel", "via": ["solution", "statement"]}
+{"parent": "GivenDegreeSeq.MLE.lemma_4_2", "child": "GivenDegreeSeq_MLE_BetaModel", "via": ["solution", "statement"]}
+{"parent": "GivenDegreeSeq.MLE.theorem_1_3", "child": "GivenDegreeSeq_MLE_BetaModel", "via": ["solution", "statement"]}
 {"parent": "GivenDegreeSeq.MLE.theorem_1_4", "child": "GivenDegreeSeq_MLE_BetaModel", "via": ["statement"]}
 {"parent": "GivenDegreeSeq.MLE.theorem_1_5", "child": "GivenDegreeSeq_FixedPoint_Basic", "via": ["solution"]}
 {"parent": "GivenDegreeSeq.MLE.theorem_1_5", "child": "GivenDegreeSeq_MLE_Basic", "via": ["statement"]}
 {"parent": "GivenDegreeSeq.MLE.x0_sub_x1_at_beta", "child": "GivenDegreeSeq_MLE_Basic", "via": ["solution", "statement"]}
 {"parent": "GivenDegreeSeq.MeanPolytope.beta_model_prob", "child": "GivenDegreeSeq_MeanPolytope_Model", "via": ["solution", "statement"]}
-{"parent": "GivenDegreeSeq.MeanPolytope.closure_R_subset_convexHull", "child": "GivenDegreeSeq_MeanPolytope_Model", "via": ["statement"]}
+{"parent": "GivenDegreeSeq.MeanPolytope.closure_R_subset_convexHull", "child": "GivenDegreeSeq_MeanPolytope_Model", "via": ["solution", "statement"]}
 {"parent": "GivenDegreeSeq.MeanPolytope.expected_degree_eq_g", "child": "GivenDegreeSeq_MeanPolytope_Model", "via": ["solution", "statement"]}
 {"parent": "GivenDegreeSeq.MeanPolytope.fy_hessian_bounded", "child": "GivenDegreeSeq_MeanPolytope_Model", "via": ["solution", "statement"]}
 {"parent": "GivenDegreeSeq.MeanPolytope.fy_nonpos", "child": "GivenDegreeSeq_MeanPolytope_Model", "via": ["solution", "statement"]}
 {"parent": "GivenDegreeSeq.MeanPolytope.gradient_fy", "child": "GivenDegreeSeq_MeanPolytope_Model", "via": ["solution", "statement"]}
 {"parent": "GivenDegreeSeq.MeanPolytope.lemma_3_1", "child": "GivenDegreeSeq_MeanPolytope_Model", "via": ["statement"]}
-{"parent": "GivenDegreeSeq.MeanPolytope.theorem_1_4", "child": "GivenDegreeSeq_MeanPolytope_Model", "via": ["statement"]}
+{"parent": "GivenDegreeSeq.MeanPolytope.theorem_1_4", "child": "GivenDegreeSeq_MeanPolytope_Model", "via": ["solution", "statement"]}
 {"parent": "GivenDegreeSeq_GraphLimit_EdgeModel", "child": "GivenDegreeSeq_FixedPoint_Basic", "via": ["statement"]}
 {"parent": "GivenDegreeSeq_Interior_ScalingLimit", "child": "GivenDegreeSeq_Interior_DPrime", "via": ["statement"]}
 {"parent": "GivenDegreeSeq_Interior_ScalingLimit", "child": "GivenDegreeSeq_Interior_IsGraphic", "via": ["statement"]}

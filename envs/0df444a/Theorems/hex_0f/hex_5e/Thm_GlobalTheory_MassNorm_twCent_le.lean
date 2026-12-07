@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_5e.Thm_GlobalTheory_MassNorm_twCent_le
 -- name    : GlobalTheory.MassNorm.twCent_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-05T20:05:40.63192+00:00
 -- url     : https://prove2.me/theorems/0f5ef716-94d5-5102-a0a8-0648e0021e43

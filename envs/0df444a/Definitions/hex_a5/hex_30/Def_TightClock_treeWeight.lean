@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a5.hex_30.Def_TightClock_treeWeight
 -- name    : TightClock_treeWeight
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T05:09:07.505208+00:00
 -- url     : https://prove2.me/theorems/a5306434-2002-4ba3-a259-056d005459cd
 -- title:

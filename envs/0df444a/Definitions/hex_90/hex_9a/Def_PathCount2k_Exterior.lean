@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_90.hex_9a.Def_PathCount2k_Exterior
 -- name    : PathCount2k_Exterior
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:42:43.444143+00:00
 -- url     : https://prove2.me/theorems/909ab886-526b-4b96-9620-dda7adf82af3
 -- title:

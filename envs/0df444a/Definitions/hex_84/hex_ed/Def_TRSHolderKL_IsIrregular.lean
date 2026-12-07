@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_84.hex_ed.Def_TRSHolderKL_IsIrregular
 -- name    : TRSHolderKL_IsIrregular
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:54:16.776478+00:00
 -- url     : https://prove2.me/theorems/84ed4163-e936-4f50-b47d-bb8274a4a7c9
 -- title:

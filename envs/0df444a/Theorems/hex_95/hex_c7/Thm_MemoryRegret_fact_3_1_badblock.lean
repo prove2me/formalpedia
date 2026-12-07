@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_95.hex_c7.Thm_MemoryRegret_fact_3_1_badblock
 -- name    : MemoryRegret.fact_3_1_badblock
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T05:39:44.670073+00:00
 -- url     : https://prove2.me/theorems/95c74313-790e-4ab2-a109-8a3cc0cad315
 -- title:

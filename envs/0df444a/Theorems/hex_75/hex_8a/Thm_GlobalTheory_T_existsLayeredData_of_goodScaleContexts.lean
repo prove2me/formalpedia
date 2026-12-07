@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_8a.Thm_GlobalTheory_T_existsLayeredData_of_goodScaleContexts
 -- name    : GlobalTheory.T.existsLayeredData_of_goodScaleContexts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:06:27.680827+00:00
 -- url     : https://prove2.me/theorems/758a43f4-c444-5f79-9fb5-7b9f84ace3f7

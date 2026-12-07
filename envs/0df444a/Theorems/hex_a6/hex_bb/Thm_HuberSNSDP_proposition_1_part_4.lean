@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_a6.hex_bb.Thm_HuberSNSDP_proposition_1_part_4
 -- name    : HuberSNSDP.proposition_1_part_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:23:32.870382+00:00
 -- url     : https://prove2.me/theorems/a6bb29e4-9973-4267-9dfb-ddb0355cda65
 -- title:

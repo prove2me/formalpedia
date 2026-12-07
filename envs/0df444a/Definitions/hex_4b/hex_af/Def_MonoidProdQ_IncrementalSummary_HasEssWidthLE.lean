@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4b.hex_af.Def_MonoidProdQ_IncrementalSummary_HasEssWidthLE
 -- name    : MonoidProdQ_IncrementalSummary_HasEssWidthLE
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T04:53:27.944477+00:00
 -- url     : https://prove2.me/theorems/4bafcc2d-1df9-4106-a77a-7ebf9b6601e7
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_1c.Thm_GlobalTheory_BoxAct_boxFun_acts
 -- name    : GlobalTheory.BoxAct.boxFun_acts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-05T23:30:09.228118+00:00
 -- url     : https://prove2.me/theorems/981c1c4d-3460-53be-bc98-314c3cd7cce0

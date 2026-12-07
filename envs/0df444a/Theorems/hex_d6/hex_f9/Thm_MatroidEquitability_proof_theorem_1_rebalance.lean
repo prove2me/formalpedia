@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_d6.hex_f9.Thm_MatroidEquitability_proof_theorem_1_rebalance
 -- name    : MatroidEquitability.proof_theorem_1_rebalance
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:32:13.020724+00:00
 -- url     : https://prove2.me/theorems/d6f969aa-4aa2-4a9f-93dd-60c42ec39002
 -- title:

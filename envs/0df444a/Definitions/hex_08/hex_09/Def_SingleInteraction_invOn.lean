@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_08.hex_09.Def_SingleInteraction_invOn
 -- name    : SingleInteraction_invOn
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T07:53:31.953198+00:00
 -- url     : https://prove2.me/theorems/0809cc52-1df5-427f-8050-15588622e7e7
 -- title:

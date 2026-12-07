@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_92.hex_a7.Thm_SparseSDP_TwoSided_theorem_7_1
 -- name    : SparseSDP.TwoSided.theorem_7_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:58:49.844923+00:00
 -- url     : https://prove2.me/theorems/92a75704-6c6c-4114-a767-608a5eb91f12
 -- title:

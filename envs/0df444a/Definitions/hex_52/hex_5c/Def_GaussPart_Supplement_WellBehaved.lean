@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_52.hex_5c.Def_GaussPart_Supplement_WellBehaved
 -- name    : GaussPart_Supplement_WellBehaved
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T05:01:35.477521+00:00
 -- url     : https://prove2.me/theorems/525c92de-ab7a-4ad1-8a58-b31b17200e50
 -- title:

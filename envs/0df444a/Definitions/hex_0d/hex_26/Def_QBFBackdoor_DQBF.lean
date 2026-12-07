@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0d.hex_26.Def_QBFBackdoor_DQBF
 -- name    : QBFBackdoor_DQBF
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T11:32:10.148567+00:00
 -- url     : https://prove2.me/theorems/0d26a2bb-f992-403d-88f7-98a67470f4ff
 -- title:

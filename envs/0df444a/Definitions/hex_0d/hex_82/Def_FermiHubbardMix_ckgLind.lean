@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0d.hex_82.Def_FermiHubbardMix_ckgLind
 -- name    : FermiHubbardMix_ckgLind
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:32:03.059656+00:00
 -- url     : https://prove2.me/theorems/0d829603-57de-48b7-9dc2-a4c5771f3096
 -- title:

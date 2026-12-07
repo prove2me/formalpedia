@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d9.hex_7b.Def_BaconThesis_ExchangeUniv_collS
 -- name    : BaconThesis_ExchangeUniv_collS
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:50:57.863565+00:00
 -- url     : https://prove2.me/theorems/d97b4943-70d7-478f-9657-2d5f0a229e5e
 -- title:

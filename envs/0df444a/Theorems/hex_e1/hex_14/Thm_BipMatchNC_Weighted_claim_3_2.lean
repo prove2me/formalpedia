@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_14.Thm_BipMatchNC_Weighted_claim_3_2
 -- name    : BipMatchNC.Weighted.claim_3_2
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-11-10T20:14:53.576093+00:00
 -- url     : https://prove2.me/theorems/e114569d-f928-43ca-9ee6-154ea35faeac

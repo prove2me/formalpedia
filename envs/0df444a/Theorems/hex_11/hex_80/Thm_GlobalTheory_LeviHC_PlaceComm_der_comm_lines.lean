@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_80.Thm_GlobalTheory_LeviHC_PlaceComm_der_comm_lines
 -- name    : GlobalTheory.LeviHC.PlaceComm.der_comm_lines
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T03:47:30.833487+00:00
 -- url     : https://prove2.me/theorems/11804653-94cd-53d0-97de-1c11b58320d8

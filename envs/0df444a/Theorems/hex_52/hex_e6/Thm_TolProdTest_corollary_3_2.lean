@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_52.hex_e6.Thm_TolProdTest_corollary_3_2
 -- name    : TolProdTest.corollary_3_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T03:27:33.356272+00:00
 -- url     : https://prove2.me/theorems/52e6adfd-505b-40e3-a9d1-a4cbf57f04ec
 -- title:

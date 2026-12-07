@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_b7.hex_c2.Thm_GnpColoring_theorem_4_1
 -- name    : GnpColoring.theorem_4_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:36:18.708611+00:00
 -- url     : https://prove2.me/theorems/b7c23265-5571-498e-b5ed-070852629e19
 -- title:

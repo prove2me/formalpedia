@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_22.hex_fb.Def_LindbladStructLearn_decode
 -- name    : LindbladStructLearn_decode
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T21:53:07.43903+00:00
 -- url     : https://prove2.me/theorems/22fbe754-1721-4700-a79e-b7fa4e6994ee
 -- title:

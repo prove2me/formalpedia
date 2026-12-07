@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f0.hex_27.Def_AbelianCayleyHDX_triCount
 -- name    : AbelianCayleyHDX_triCount
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T22:26:25.293864+00:00
 -- url     : https://prove2.me/theorems/f0271d95-a839-4b0e-8ac1-a9e2cc6567e5
 -- title:

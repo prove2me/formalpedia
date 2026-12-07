@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_25.Thm_GlobalTheory_SpreadCurve_group_sections_curve_descend
 -- name    : GlobalTheory.SpreadCurve.group_sections_curve_descend
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:01:00.720598+00:00
 -- url     : https://prove2.me/theorems/552567ca-131d-53ca-83cc-b1378c01f2ff

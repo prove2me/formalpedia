@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a7.hex_7e.Def_SpencerEight_Supplement_family16
 -- name    : SpencerEight_Supplement_family16
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T23:50:22.723521+00:00
 -- url     : https://prove2.me/theorems/a77ef0b7-75ed-450f-b608-9831169be9d1
 -- title:

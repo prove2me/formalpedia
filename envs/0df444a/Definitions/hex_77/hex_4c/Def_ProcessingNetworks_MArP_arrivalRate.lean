@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_77.hex_4c.Def_ProcessingNetworks_MArP_arrivalRate
 -- name    : ProcessingNetworks_MArP_arrivalRate
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T13:32:18.570667+00:00
 -- url     : https://prove2.me/theorems/774c4967-c3c3-405d-abcd-a3e13495e53e
 -- title:

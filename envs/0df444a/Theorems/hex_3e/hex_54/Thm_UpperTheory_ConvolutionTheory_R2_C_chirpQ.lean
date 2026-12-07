@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_54.Thm_UpperTheory_ConvolutionTheory_R2_C_chirpQ
 -- name    : UpperTheory.ConvolutionTheory.R2.C.chirpQ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T00:47:41.735481+00:00
 -- url     : https://prove2.me/theorems/3e548faf-21eb-50a2-bb9d-fed2b2bd3147

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_ef.Thm_GlobalTheory_ThK_SqIntMaxCpt_exists_congr_one
 -- name    : GlobalTheory.ThK.SqIntMaxCpt.exists_congr_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:16:43.355947+00:00
 -- url     : https://prove2.me/theorems/d2ef92c6-a4a3-50ab-820d-bffa0d5b445a

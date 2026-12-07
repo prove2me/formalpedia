@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_c0.Thm_GlobalTheory_NormExact_normSq_scale
 -- name    : GlobalTheory.NormExact.normSq_scale
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:28:43.929017+00:00
 -- url     : https://prove2.me/theorems/3ac02b66-9314-5aa6-8e30-fdc9b28b2833

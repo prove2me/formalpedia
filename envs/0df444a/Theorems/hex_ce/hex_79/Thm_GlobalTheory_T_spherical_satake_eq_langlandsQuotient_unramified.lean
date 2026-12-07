@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_79.Thm_GlobalTheory_T_spherical_satake_eq_langlandsQuotient_unramified
 -- name    : GlobalTheory.T.spherical_satake_eq_langlandsQuotient_unramified
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:10:28.049639+00:00
 -- url     : https://prove2.me/theorems/ce790b8f-5b48-5136-88a8-3f164c8bc897

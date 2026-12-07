@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_6b.hex_e7.Thm_CtrlVolMFG_theorem_2_23
 -- name    : CtrlVolMFG.theorem_2_23
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:24:53.224359+00:00
 -- url     : https://prove2.me/theorems/6be7fcc2-569c-4a99-a073-f22b00404c9a
 -- title:

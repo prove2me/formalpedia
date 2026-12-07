@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_c5.Thm_GlobalTheory_T_twisted_GL_mass_formula
 -- name    : GlobalTheory.T.twisted_GL_mass_formula
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:15:22.843426+00:00
 -- url     : https://prove2.me/theorems/4fc55c6f-5afc-568c-b77e-1b4cfcb56c37

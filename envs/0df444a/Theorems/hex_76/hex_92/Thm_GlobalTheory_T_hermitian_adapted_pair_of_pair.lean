@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_92.Thm_GlobalTheory_T_hermitian_adapted_pair_of_pair
 -- name    : GlobalTheory.T.hermitian_adapted_pair_of_pair
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:06:56.356126+00:00
 -- url     : https://prove2.me/theorems/769251c9-7ac8-53ce-aeb2-fe780cbd6c77

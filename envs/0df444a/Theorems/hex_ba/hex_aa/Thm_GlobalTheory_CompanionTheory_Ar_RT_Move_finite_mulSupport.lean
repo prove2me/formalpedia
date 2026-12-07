@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_aa.Thm_GlobalTheory_CompanionTheory_Ar_RT_Move_finite_mulSupport
 -- name    : GlobalTheory.CompanionTheory.Ar.RT.Move.finite_mulSupport
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:04:38.399558+00:00
 -- url     : https://prove2.me/theorems/baaaac6f-e7ee-583c-9fa5-381015740833

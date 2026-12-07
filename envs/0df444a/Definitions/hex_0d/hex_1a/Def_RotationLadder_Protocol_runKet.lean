@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0d.hex_1a.Def_RotationLadder_Protocol_runKet
 -- name    : RotationLadder_Protocol_runKet
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:36:44.680577+00:00
 -- url     : https://prove2.me/theorems/0d1a46b6-1705-4327-87d2-244555f4f29d
 -- title:

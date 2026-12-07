@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_5b.Thm_GlobalTheory_BSP_exists_resTilt_retract
 -- name    : GlobalTheory.BSP.exists_resTilt_retract
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:20:31.405186+00:00
 -- url     : https://prove2.me/theorems/3e5b3a15-d799-5cf1-82e2-105c83bd54c0

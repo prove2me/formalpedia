@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9a.hex_84.Def_SecondBestMatch_roundedMarket
 -- name    : SecondBestMatch_roundedMarket
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T17:15:59.84344+00:00
 -- url     : https://prove2.me/theorems/9a848400-9a18-4611-a915-09b8134bdd00
 -- title:

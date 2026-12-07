@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_33.hex_cb.Def_HiddenPartition_target
 -- name    : HiddenPartition_target
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T11:26:27.381527+00:00
 -- url     : https://prove2.me/theorems/33cb4395-a7e6-471b-b834-b179f070822d
 -- title:

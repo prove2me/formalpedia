@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_60.hex_f6.Def_RotationLadder_Protocol_ketH
 -- name    : RotationLadder_Protocol_ketH
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:34:40.098125+00:00
 -- url     : https://prove2.me/theorems/60f66bd1-3d53-4204-99ec-2f8fbfe865b1
 -- title:

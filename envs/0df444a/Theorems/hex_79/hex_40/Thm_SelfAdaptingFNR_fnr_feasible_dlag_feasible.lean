@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_79.hex_40.Thm_SelfAdaptingFNR_fnr_feasible_dlag_feasible
 -- name    : SelfAdaptingFNR.fnr_feasible_dlag_feasible
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T05:39:37.645392+00:00
 -- url     : https://prove2.me/theorems/7940ef5d-97dd-49e4-8e32-2d0ff16c7db4
 -- title:

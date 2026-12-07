@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_58.hex_fd.Def_FoundationsRL_LinUCB_sqLoss
 -- name    : FoundationsRL_LinUCB_sqLoss
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:21:29.967061+00:00
 -- url     : https://prove2.me/theorems/58fdc060-3733-49df-8180-73541793fd6d
 -- title:

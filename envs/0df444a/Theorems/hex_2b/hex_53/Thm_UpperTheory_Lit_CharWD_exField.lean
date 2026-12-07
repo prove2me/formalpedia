@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2b.hex_53.Thm_UpperTheory_Lit_CharWD_exField
 -- name    : UpperTheory.Lit.CharWD.exField
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:36:47.100482+00:00
 -- url     : https://prove2.me/theorems/2b53d5d7-3046-52c4-a115-9c44ca0d49dc

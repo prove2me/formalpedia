@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7b.hex_6d.Def_OnlineMatchFrameworks_Supplement_PolicyLP
 -- name    : OnlineMatchFrameworks_Supplement_PolicyLP
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-27T00:18:54.859997+00:00
 -- url     : https://prove2.me/theorems/7b6d2ace-6f67-5e43-9379-84c5ac1f1e7e
 -- title:

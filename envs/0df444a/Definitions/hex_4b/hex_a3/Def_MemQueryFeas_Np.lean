@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4b.hex_a3.Def_MemQueryFeas_Np
 -- name    : MemQueryFeas_Np
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:32:41.974204+00:00
 -- url     : https://prove2.me/theorems/4ba399ca-bbf6-42c1-9f60-f6e57ede18f7
 -- title:

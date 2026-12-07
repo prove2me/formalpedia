@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_6c.Thm_GlobalTheory_IwEmb_frame_inverse_mulVec_x
 -- name    : GlobalTheory.IwEmb.frame_inverse_mulVec_x
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T00:43:44.380971+00:00
 -- url     : https://prove2.me/theorems/1c6c9592-8506-5bfb-b4ab-79a8fb6f49ac

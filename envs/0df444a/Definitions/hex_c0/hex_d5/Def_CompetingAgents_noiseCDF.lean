@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c0.hex_d5.Def_CompetingAgents_noiseCDF
 -- name    : CompetingAgents_noiseCDF
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:23:42.610016+00:00
 -- url     : https://prove2.me/theorems/c0d5df33-6136-40ad-9519-dfb75fa188bc
 -- title:

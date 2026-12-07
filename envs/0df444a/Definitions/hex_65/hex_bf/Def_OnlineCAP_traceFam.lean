@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_65.hex_bf.Def_OnlineCAP_traceFam
 -- name    : OnlineCAP_traceFam
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T07:23:35.514702+00:00
 -- url     : https://prove2.me/theorems/65bffadc-dc7b-41f8-8a1a-f61fed3eec89
 -- title:

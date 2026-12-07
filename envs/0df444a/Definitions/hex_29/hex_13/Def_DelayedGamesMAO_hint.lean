@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_29.hex_13.Def_DelayedGamesMAO_hint
 -- name    : DelayedGamesMAO_hint
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:25:55.034697+00:00
 -- url     : https://prove2.me/theorems/2913b02a-2d82-46e2-9a74-a174cd8ec6b9
 -- title:

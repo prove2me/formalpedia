@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f5.hex_37.Def_BilatMatch_InX
 -- name    : BilatMatch_InX
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T04:10:13.327636+00:00
 -- url     : https://prove2.me/theorems/f5377f56-de12-480a-bcfe-b3c08939d568
 -- title:

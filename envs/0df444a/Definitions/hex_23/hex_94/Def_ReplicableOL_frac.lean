@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_23.hex_94.Def_ReplicableOL_frac
 -- name    : ReplicableOL_frac
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T05:46:33.661469+00:00
 -- url     : https://prove2.me/theorems/23948a61-40ee-409c-8507-819227968720
 -- title:

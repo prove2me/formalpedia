@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_b3.hex_9f.Thm_AlgoTransparency_region_C4_payoff
 -- name    : AlgoTransparency.region_C4_payoff
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:51:24.889075+00:00
 -- url     : https://prove2.me/theorems/b39f3360-a282-48b8-a3ba-e4cdbc6a50ef
 -- title:

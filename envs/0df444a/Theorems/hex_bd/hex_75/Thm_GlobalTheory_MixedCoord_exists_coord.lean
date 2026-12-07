@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_75.Thm_GlobalTheory_MixedCoord_exists_coord
 -- name    : GlobalTheory.MixedCoord.exists_coord
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T03:22:57.890268+00:00
 -- url     : https://prove2.me/theorems/bd7569a5-8d56-50a2-9990-2ad50f1dc2df

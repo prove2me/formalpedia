@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_45.hex_9d.Def_SparseHistComm_succProb
 -- name    : SparseHistComm_succProb
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:38:09.562544+00:00
 -- url     : https://prove2.me/theorems/459d9d2a-f5cc-40f2-ab79-68a4f7d01afd
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_24.Thm_GlobalTheory_T_fockDetCharInvariants_rowSubstitution_irreducible
 -- name    : GlobalTheory.T.fockDetCharInvariants_rowSubstitution_irreducible
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:05:56.718009+00:00
 -- url     : https://prove2.me/theorems/7924961d-a6e0-578d-ab09-45ebf1bf7c59

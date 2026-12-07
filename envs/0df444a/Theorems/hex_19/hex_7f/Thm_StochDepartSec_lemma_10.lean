@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_19.hex_7f.Thm_StochDepartSec_lemma_10
 -- name    : StochDepartSec.lemma_10
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:00:39.67357+00:00
 -- url     : https://prove2.me/theorems/197f0fc8-dd15-4daf-a0e9-c4bcd5fc7ad7
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ae.hex_f0.Def_RandTreeUniv_alpha
 -- name    : RandTreeUniv_alpha
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T23:10:21.360799+00:00
 -- url     : https://prove2.me/theorems/aef0785c-fb6e-4d44-a514-cfacc7f2be75
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a0.hex_b1.Def_BoundEntGauss_realPartSpan
 -- name    : BoundEntGauss_realPartSpan
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:47:51.855578+00:00
 -- url     : https://prove2.me/theorems/a0b1a673-e518-42d0-8d51-404924b396c7
 -- title:

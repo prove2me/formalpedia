@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_0f.hex_24.Thm_CorrelatedRounding_minimum_claim
 -- name    : CorrelatedRounding.minimum_claim
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T05:36:57.370083+00:00
 -- url     : https://prove2.me/theorems/0f24998e-6baf-49ab-b5b5-69c1cdab6bd9
 -- title:

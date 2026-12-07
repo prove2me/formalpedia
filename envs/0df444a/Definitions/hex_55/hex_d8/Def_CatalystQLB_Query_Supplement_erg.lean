@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_55.hex_d8.Def_CatalystQLB_Query_Supplement_erg
 -- name    : CatalystQLB_Query_Supplement_erg
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T21:58:48.255884+00:00
 -- url     : https://prove2.me/theorems/55d8a135-8c58-4b83-91ff-3b878f76dcb4
 -- title:

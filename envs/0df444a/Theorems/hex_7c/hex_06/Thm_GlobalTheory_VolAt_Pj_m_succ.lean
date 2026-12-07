@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_06.Thm_GlobalTheory_VolAt_Pj_m_succ
 -- name    : GlobalTheory.VolAt.Pj_m_succ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:21:02.746666+00:00
 -- url     : https://prove2.me/theorems/7c068d70-d400-5106-b9fb-5c96621dc1a6

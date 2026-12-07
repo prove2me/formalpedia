@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_58.hex_60.Def_QuantumKtSoI_Supplement_iterH
 -- name    : QuantumKtSoI_Supplement_iterH
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-22T04:25:28.184623+00:00
 -- url     : https://prove2.me/theorems/5860d747-c5d5-4bc1-99ff-4af0ca5e0a00
 -- title:

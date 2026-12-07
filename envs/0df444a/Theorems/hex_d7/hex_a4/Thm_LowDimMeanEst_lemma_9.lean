@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_d7.hex_a4.Thm_LowDimMeanEst_lemma_9
 -- name    : LowDimMeanEst.lemma_9
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T04:55:07.711992+00:00
 -- url     : https://prove2.me/theorems/d7a4897d-e5d8-465b-8b9c-6a2373b0d182
 -- title:

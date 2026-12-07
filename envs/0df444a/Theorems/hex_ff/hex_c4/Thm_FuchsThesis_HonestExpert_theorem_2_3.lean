@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ff.hex_c4.Thm_FuchsThesis_HonestExpert_theorem_2_3
 -- name    : FuchsThesis.HonestExpert.theorem_2_3
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T15:22:36.465752+00:00
 -- url     : https://prove2.me/theorems/ffc4e8a3-d2c8-4d52-94a6-17f118a4d519
 -- title:

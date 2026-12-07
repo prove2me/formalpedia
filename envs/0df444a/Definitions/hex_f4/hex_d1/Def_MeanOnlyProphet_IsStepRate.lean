@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f4.hex_d1.Def_MeanOnlyProphet_IsStepRate
 -- name    : MeanOnlyProphet_IsStepRate
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T03:22:00.785024+00:00
 -- url     : https://prove2.me/theorems/f4d1b907-2e7f-4cef-bce0-b8bc0563c875
 -- title:

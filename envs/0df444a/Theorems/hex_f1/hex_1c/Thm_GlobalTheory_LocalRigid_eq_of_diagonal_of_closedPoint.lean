@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_1c.Thm_GlobalTheory_LocalRigid_eq_of_diagonal_of_closedPoint
 -- name    : GlobalTheory.LocalRigid.eq_of_diagonal_of_closedPoint
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:45:58.811478+00:00
 -- url     : https://prove2.me/theorems/f11c3990-3b1e-5ba6-9d85-7b91960317f1

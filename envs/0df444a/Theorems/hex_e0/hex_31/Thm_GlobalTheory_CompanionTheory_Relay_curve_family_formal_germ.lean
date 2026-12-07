@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_31.Thm_GlobalTheory_CompanionTheory_Relay_curve_family_formal_germ
 -- name    : GlobalTheory.CompanionTheory.Relay.curve_family_formal_germ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-05T20:00:48.149143+00:00
 -- url     : https://prove2.me/theorems/e0315b1f-e2f2-55f9-8ed4-4f8025674123

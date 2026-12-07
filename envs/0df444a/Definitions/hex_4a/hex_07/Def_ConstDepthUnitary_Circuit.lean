@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4a.hex_07.Def_ConstDepthUnitary_Circuit
 -- name    : ConstDepthUnitary_Circuit
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:45:05.475468+00:00
 -- url     : https://prove2.me/theorems/4a073fd7-5b7b-457e-99b6-87544962a430
 -- title:

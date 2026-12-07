@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_8b.Thm_UpperTheory_ConvolutionTheory_R2_Fo_gaussMem
 -- name    : UpperTheory.ConvolutionTheory.R2.Fo.gaussMem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:34:10.675761+00:00
 -- url     : https://prove2.me/theorems/a38bd8d2-b670-5350-a8ce-90b3e0c382cd

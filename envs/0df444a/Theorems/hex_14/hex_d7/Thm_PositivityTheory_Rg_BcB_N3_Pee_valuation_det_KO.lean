@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_d7.Thm_PositivityTheory_Rg_BcB_N3_Pee_valuation_det_KO
 -- name    : PositivityTheory.Rg.BcB.N3.Pee.valuation_det_KO
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:33:32.658146+00:00
 -- url     : https://prove2.me/theorems/14d70ba0-2285-59f5-9ff7-7af43a5e2472

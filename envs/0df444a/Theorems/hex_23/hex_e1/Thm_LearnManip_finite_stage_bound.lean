@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_23.hex_e1.Thm_LearnManip_finite_stage_bound
 -- name    : LearnManip.finite_stage_bound
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:02:43.562051+00:00
 -- url     : https://prove2.me/theorems/23e1ec2b-8761-45ce-b838-16d637de8929
 -- title:

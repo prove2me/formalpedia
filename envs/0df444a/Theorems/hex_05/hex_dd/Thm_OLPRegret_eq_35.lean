@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_05.hex_dd.Thm_OLPRegret_eq_35
 -- name    : OLPRegret.eq_35
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T14:05:17.101099+00:00
 -- url     : https://prove2.me/theorems/05ddf6a3-8155-4747-bea9-3c93113822b9
 -- title:

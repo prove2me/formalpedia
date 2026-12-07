@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b0.hex_e5.Def_KallMayerSLP_ICC_K
 -- name    : KallMayerSLP_ICC_K
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:10:52.323993+00:00
 -- url     : https://prove2.me/theorems/b0e59cd4-d131-4b91-9771-adba9b4bef72
 -- title:

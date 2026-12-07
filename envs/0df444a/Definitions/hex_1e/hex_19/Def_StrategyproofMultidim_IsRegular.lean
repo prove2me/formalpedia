@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_1e.hex_19.Def_StrategyproofMultidim_IsRegular
 -- name    : StrategyproofMultidim_IsRegular
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:12:19.453925+00:00
 -- url     : https://prove2.me/theorems/1e19e10a-67b7-44bf-9461-2d9ea5b00716
 -- title:

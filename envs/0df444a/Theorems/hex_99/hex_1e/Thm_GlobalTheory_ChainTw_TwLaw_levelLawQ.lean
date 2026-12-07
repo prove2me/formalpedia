@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_1e.Thm_GlobalTheory_ChainTw_TwLaw_levelLawQ
 -- name    : GlobalTheory.ChainTw.TwLaw.levelLawQ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T03:22:54.232918+00:00
 -- url     : https://prove2.me/theorems/991e737b-0600-5eca-b4a9-aeb8bdbf5956

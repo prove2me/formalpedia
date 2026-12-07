@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a8.hex_07.Def_TimeScaleAvg_IsRescaledSDSolution
 -- name    : TimeScaleAvg_IsRescaledSDSolution
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:08:54.609901+00:00
 -- url     : https://prove2.me/theorems/a80760f5-ccd5-49ee-8e65-62935b43c961
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7c.hex_3f.Def_FewInnerTSP_HullOrder
 -- name    : FewInnerTSP_HullOrder
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T03:24:55.347201+00:00
 -- url     : https://prove2.me/theorems/7c3f53cc-1897-46d4-b6c7-93a1ea96e603
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_92.hex_a9.Def_LindbladShallow_collision
 -- name    : LindbladShallow_collision
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-11T04:19:46.07612+00:00
 -- url     : https://prove2.me/theorems/92a96e99-e5b9-4452-a3b5-69ab5cb53595
 -- title:

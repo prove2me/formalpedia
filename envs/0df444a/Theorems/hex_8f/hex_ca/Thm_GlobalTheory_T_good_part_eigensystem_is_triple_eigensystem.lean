@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_ca.Thm_GlobalTheory_T_good_part_eigensystem_is_triple_eigensystem
 -- name    : GlobalTheory.T.good_part_eigensystem_is_triple_eigensystem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:11:16.865483+00:00
 -- url     : https://prove2.me/theorems/8fca045b-8155-5fd3-bdfa-649ba16082cb

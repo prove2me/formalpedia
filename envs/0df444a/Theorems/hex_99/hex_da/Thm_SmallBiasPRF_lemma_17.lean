@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_99.hex_da.Thm_SmallBiasPRF_lemma_17
 -- name    : SmallBiasPRF.lemma_17
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T09:11:24.087044+00:00
 -- url     : https://prove2.me/theorems/99da16f9-9e07-48d3-91c4-3a329488c6f3
 -- title:

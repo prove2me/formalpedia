@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_53.hex_82.Def_OneOfManyCC_Supplement_Composition
 -- name    : OneOfManyCC_Supplement_Composition
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T02:20:56.510675+00:00
 -- url     : https://prove2.me/theorems/53820c82-5e0e-4c0e-a2af-c1e7fff8a677
 -- title:

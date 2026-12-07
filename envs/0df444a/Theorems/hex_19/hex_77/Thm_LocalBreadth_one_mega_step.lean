@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_19.hex_77.Thm_LocalBreadth_one_mega_step
 -- name    : LocalBreadth.one_mega_step
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:54:14.372642+00:00
 -- url     : https://prove2.me/theorems/197771f1-5177-48e9-970b-fd5ef38421f2
 -- title:

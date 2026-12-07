@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_69.hex_42.Thm_RandTreeUniv_theorem_5_1
 -- name    : RandTreeUniv.theorem_5_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T23:12:14.16778+00:00
 -- url     : https://prove2.me/theorems/69422b7a-4c7a-478b-93e5-4ac0de1d03e7
 -- title:

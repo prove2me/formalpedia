@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_8d.hex_81.Thm_ElimAgree_Supplement_theorem_3_10
 -- name    : ElimAgree.Supplement.theorem_3_10
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T04:36:26.762207+00:00
 -- url     : https://prove2.me/theorems/8d81735b-6ca7-4fb2-b3a4-f7eaf25c83a4
 -- title:

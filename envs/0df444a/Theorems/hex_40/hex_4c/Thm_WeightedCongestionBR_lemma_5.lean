@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_40.hex_4c.Thm_WeightedCongestionBR_lemma_5
 -- name    : WeightedCongestionBR.lemma_5
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:19:20.217702+00:00
 -- url     : https://prove2.me/theorems/404cd631-fe8c-4e63-a9b0-c16d7dca28cd
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5d.hex_f9.Def_BeyondDS_Supplement_LocalProtocol
 -- name    : BeyondDS_Supplement_LocalProtocol
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-22T05:06:59.333863+00:00
 -- url     : https://prove2.me/theorems/5df999f0-f776-43f6-8922-350837a6af3d
 -- title:

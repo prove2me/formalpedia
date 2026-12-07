@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ff.hex_7e.Thm_IntQuotHNP_Supplement_theorem_6_2
 -- name    : IntQuotHNP.Supplement.theorem_6_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T07:06:50.364919+00:00
 -- url     : https://prove2.me/theorems/ff7ee029-2111-46b5-905b-89ea51304838
 -- title:

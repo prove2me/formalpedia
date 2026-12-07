@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_2f.Thm_GlobalTheory_TowerRestrict_res_level
 -- name    : GlobalTheory.TowerRestrict.res_level
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:19:18.853732+00:00
 -- url     : https://prove2.me/theorems/592f9f00-5912-5878-b7c6-c04517cffec1

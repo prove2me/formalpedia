@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_e6.hex_50.Thm_DilatableEntropy_gamma_le_MQ
 -- name    : DilatableEntropy.gamma_le_MQ
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T07:52:19.0071+00:00
 -- url     : https://prove2.me/theorems/e65083ec-7ffd-4378-aae2-20009652b870
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_04.hex_97.Def_ReplParity_IsRealizablyPAC
 -- name    : ReplParity_IsRealizablyPAC
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T11:37:39.821124+00:00
 -- url     : https://prove2.me/theorems/049788c2-5a75-408a-a7be-2ec4714f1b53
 -- title:

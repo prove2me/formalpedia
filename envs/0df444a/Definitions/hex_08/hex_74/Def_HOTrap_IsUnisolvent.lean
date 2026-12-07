@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_08.hex_74.Def_HOTrap_IsUnisolvent
 -- name    : HOTrap_IsUnisolvent
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T00:46:00.309248+00:00
 -- url     : https://prove2.me/theorems/08747c66-2325-4199-bf81-fb8234e4a539
 -- title:

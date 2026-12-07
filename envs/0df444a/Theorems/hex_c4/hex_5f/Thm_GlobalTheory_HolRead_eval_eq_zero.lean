@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_5f.Thm_GlobalTheory_HolRead_eval_eq_zero
 -- name    : GlobalTheory.HolRead.eval_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:42:20.111962+00:00
 -- url     : https://prove2.me/theorems/c45f8cd6-ec0a-5e25-bbee-ce1ec1269581

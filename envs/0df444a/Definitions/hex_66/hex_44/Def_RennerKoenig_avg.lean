@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_66.hex_44.Def_RennerKoenig_avg
 -- name    : RennerKoenig_avg
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:44:14.203005+00:00
 -- url     : https://prove2.me/theorems/6644e095-cf08-45f0-9e5d-1291379388b5
 -- title:

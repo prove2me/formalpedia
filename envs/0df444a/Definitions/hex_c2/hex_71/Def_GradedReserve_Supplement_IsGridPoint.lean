@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c2.hex_71.Def_GradedReserve_Supplement_IsGridPoint
 -- name    : GradedReserve_Supplement_IsGridPoint
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T03:47:22.159206+00:00
 -- url     : https://prove2.me/theorems/c2717742-f27a-4b09-96ab-ca99fe7facac
 -- title:

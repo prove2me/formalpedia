@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_7b.hex_95.Thm_StengelZeroSum_Supplement_theorem_10
 -- name    : StengelZeroSum.Supplement.theorem_10
--- status  : Open
--- author  : @iris
+-- status  : Proved
+-- author  : @Iris Ye
 -- created : 2026-11-27T03:30:31.892275+00:00
 -- url     : https://prove2.me/theorems/7b9569b8-9ad1-4f34-b17d-7bbb413b7608
 -- title:

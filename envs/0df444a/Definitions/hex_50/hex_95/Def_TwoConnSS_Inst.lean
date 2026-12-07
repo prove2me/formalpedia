@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_50.hex_95.Def_TwoConnSS_Inst
 -- name    : TwoConnSS_Inst
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T04:44:02.299512+00:00
 -- url     : https://prove2.me/theorems/50955cf1-6fef-491d-b601-0294bb04f934
 -- title:

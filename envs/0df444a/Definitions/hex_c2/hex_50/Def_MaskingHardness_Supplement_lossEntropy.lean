@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c2.hex_50.Def_MaskingHardness_Supplement_lossEntropy
 -- name    : MaskingHardness_Supplement_lossEntropy
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T05:29:20.225404+00:00
 -- url     : https://prove2.me/theorems/c250306b-baa8-4329-844d-60c12826e28b
 -- title:

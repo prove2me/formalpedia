@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_05.hex_34.Def_ScarceIdeas_costCDF
 -- name    : ScarceIdeas_costCDF
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:14:05.016517+00:00
 -- url     : https://prove2.me/theorems/0534d389-af05-4e33-8fd1-9f2c0f468872
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_40.hex_9c.Def_MCPoise_RouteState
 -- name    : MCPoise_RouteState
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:28:49.928607+00:00
 -- url     : https://prove2.me/theorems/409c4e60-616d-4788-8f08-cb4d409cafd8
 -- title:

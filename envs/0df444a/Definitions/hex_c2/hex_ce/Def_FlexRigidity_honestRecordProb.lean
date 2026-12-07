@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c2.hex_ce.Def_FlexRigidity_honestRecordProb
 -- name    : FlexRigidity_honestRecordProb
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:20:40.564085+00:00
 -- url     : https://prove2.me/theorems/c2ce8641-a488-402a-bcbe-c594104fe553
 -- title:

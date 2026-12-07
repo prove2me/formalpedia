@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_25.hex_11.Thm_AggCG_lemma_I_1
 -- name    : AggCG.lemma_I_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:08:33.965422+00:00
 -- url     : https://prove2.me/theorems/2511daab-8a9c-4e3d-97c1-0a028b4ef9e4
 -- title:

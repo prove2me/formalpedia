@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_69.hex_a2.Def_IndefPOMFG_NPlayer
 -- name    : IndefPOMFG_NPlayer
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:12:31.501136+00:00
 -- url     : https://prove2.me/theorems/69a2132c-dfce-406c-89fa-1c52bc95ea0c
 -- title:

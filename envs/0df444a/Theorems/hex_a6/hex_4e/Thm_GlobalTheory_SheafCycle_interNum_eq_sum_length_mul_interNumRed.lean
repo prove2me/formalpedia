@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a6.hex_4e.Thm_GlobalTheory_SheafCycle_interNum_eq_sum_length_mul_interNumRed
 -- name    : GlobalTheory.SheafCycle.interNum_eq_sum_length_mul_interNumRed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T23:46:49.184199+00:00
 -- url     : https://prove2.me/theorems/a64ed524-0bca-5f6a-b6bd-f3459b1a253b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_59.Thm_GlobalTheory_T_prismLocalization_span_nonZeroDivisor_bounded_torsion
 -- name    : GlobalTheory.T.prismLocalization_span_nonZeroDivisor_bounded_torsion
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:08:36.574517+00:00
 -- url     : https://prove2.me/theorems/005981e4-f1f4-5ca3-928b-51eef36449e4

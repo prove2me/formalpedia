@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_bd.hex_fb.Thm_TwoConnSS_Supplement_theorem_5_3
 -- name    : TwoConnSS.Supplement.theorem_5_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T20:46:43.714853+00:00
 -- url     : https://prove2.me/theorems/bdfbe0e0-c40f-4cc9-a53c-a09effaf2f46
 -- title:

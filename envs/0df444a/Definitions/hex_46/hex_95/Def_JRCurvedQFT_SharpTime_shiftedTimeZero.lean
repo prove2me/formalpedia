@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_46.hex_95.Def_JRCurvedQFT_SharpTime_shiftedTimeZero
 -- name    : JRCurvedQFT_SharpTime_shiftedTimeZero
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T18:37:41.851161+00:00
 -- url     : https://prove2.me/theorems/46957947-d48e-4e25-b02f-6bf888de203f
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_ef.Thm_GlobalTheory_WeilL2Words_dS_adeleJoin_eq
 -- name    : GlobalTheory.WeilL2Words.dS_adeleJoin_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:26:09.527081+00:00
 -- url     : https://prove2.me/theorems/40ef467d-321d-5dbb-8068-0cc65b08821e

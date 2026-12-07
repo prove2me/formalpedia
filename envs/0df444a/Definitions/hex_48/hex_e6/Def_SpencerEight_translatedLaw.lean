@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_48.hex_e6.Def_SpencerEight_translatedLaw
 -- name    : SpencerEight_translatedLaw
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T11:11:27.720134+00:00
 -- url     : https://prove2.me/theorems/48e629bd-2992-4ce0-bea0-7c82d3711c6a
 -- title:

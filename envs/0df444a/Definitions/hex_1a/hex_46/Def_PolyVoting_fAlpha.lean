@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_1a.hex_46.Def_PolyVoting_fAlpha
 -- name    : PolyVoting_fAlpha
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:49:24.393746+00:00
 -- url     : https://prove2.me/theorems/1a463eab-c770-4461-a87b-52127d861f7a
 -- title:

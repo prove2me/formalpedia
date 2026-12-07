@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e1.hex_d2.Def_QThermalClassical_IsPauliProd
 -- name    : QThermalClassical_IsPauliProd
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T23:11:32.476847+00:00
 -- url     : https://prove2.me/theorems/e1d2e610-254e-4f67-b15a-bbad2a956638
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9f.hex_df.Def_QuantumKtSoI_Supplement_chargedSpace
 -- name    : QuantumKtSoI_Supplement_chargedSpace
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-22T04:30:00.723767+00:00
 -- url     : https://prove2.me/theorems/9fdfb290-42ab-449d-8f21-a3280683d202
 -- title:

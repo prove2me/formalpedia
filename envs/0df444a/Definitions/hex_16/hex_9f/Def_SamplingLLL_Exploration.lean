@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_16.hex_9f.Def_SamplingLLL_Exploration
 -- name    : SamplingLLL_Exploration
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T15:53:17.621336+00:00
 -- url     : https://prove2.me/theorems/169f1fc5-28b7-4213-bd3f-a21abee7f3ad
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_99.hex_df.Def_BauerleRiederMDP_Indifference_FinancialMarket_IsHedging
 -- name    : BauerleRiederMDP_Indifference_FinancialMarket_IsHedging
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:29:07.70349+00:00
 -- url     : https://prove2.me/theorems/99dfb759-8bab-4258-9e0b-87ec0320696d
 -- title:

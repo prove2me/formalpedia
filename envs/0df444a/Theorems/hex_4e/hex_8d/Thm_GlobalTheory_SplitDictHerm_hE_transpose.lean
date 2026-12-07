@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_8d.Thm_GlobalTheory_SplitDictHerm_hE_transpose
 -- name    : GlobalTheory.SplitDictHerm.hE_transpose
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:02:30.159802+00:00
 -- url     : https://prove2.me/theorems/4e8d9ef4-6634-5304-a310-2d9f07c12211

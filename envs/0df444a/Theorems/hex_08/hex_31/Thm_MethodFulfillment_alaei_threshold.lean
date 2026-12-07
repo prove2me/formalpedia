@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_08.hex_31.Thm_MethodFulfillment_alaei_threshold
 -- name    : MethodFulfillment.alaei_threshold
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:10:50.824486+00:00
 -- url     : https://prove2.me/theorems/083186fc-eae6-4cec-ae3d-47d7d6f94943
 -- title:

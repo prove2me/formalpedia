@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_93.hex_3a.Def_TightClock_thinExpect
 -- name    : TightClock_thinExpect
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T04:48:37.575215+00:00
 -- url     : https://prove2.me/theorems/933a956c-6ec8-4847-9b7c-c306488a235d
 -- title:

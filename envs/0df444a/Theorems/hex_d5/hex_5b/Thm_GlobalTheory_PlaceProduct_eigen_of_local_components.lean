@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_5b.Thm_GlobalTheory_PlaceProduct_eigen_of_local_components
 -- name    : GlobalTheory.PlaceProduct.eigen_of_local_components
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-05T20:06:33.608546+00:00
 -- url     : https://prove2.me/theorems/d55bfc97-4d4f-5430-b7c7-6a0d72ea853f

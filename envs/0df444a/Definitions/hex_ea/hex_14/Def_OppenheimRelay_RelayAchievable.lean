@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ea.hex_14.Def_OppenheimRelay_RelayAchievable
 -- name    : OppenheimRelay_RelayAchievable
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T15:32:18.959744+00:00
 -- url     : https://prove2.me/theorems/ea1408a4-d92f-4180-aafa-23b3047d6fe5
 -- title:

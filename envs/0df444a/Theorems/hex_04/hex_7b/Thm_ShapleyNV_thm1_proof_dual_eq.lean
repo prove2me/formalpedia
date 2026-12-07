@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_04.hex_7b.Thm_ShapleyNV_thm1_proof_dual_eq
 -- name    : ShapleyNV.thm1_proof_dual_eq
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:55:57.746854+00:00
 -- url     : https://prove2.me/theorems/047be212-31d1-4652-a6dc-a0ced480137e
 -- title:

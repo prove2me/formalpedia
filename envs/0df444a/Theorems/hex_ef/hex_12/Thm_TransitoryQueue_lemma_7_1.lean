@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ef.hex_12.Thm_TransitoryQueue_lemma_7_1
 -- name    : TransitoryQueue.lemma_7_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:01:38.460983+00:00
 -- url     : https://prove2.me/theorems/ef12a6c3-7efa-4c55-b9f8-1c0a54fc2f06
 -- title:

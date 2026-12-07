@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_43.hex_1f.Def_CombOpt_MatroidPolytope_Graph_IsMatching
 -- name    : CombOpt_MatroidPolytope_Graph_IsMatching
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:07:37.343521+00:00
 -- url     : https://prove2.me/theorems/431f7167-ae28-45dd-a0a0-887f46948f13
 -- title:

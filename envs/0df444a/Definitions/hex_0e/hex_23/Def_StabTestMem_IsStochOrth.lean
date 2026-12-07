@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0e.hex_23.Def_StabTestMem_IsStochOrth
 -- name    : StabTestMem_IsStochOrth
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T09:09:16.389206+00:00
 -- url     : https://prove2.me/theorems/0e238bdc-6217-4c36-99d6-dad55f681eee
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_5c.Thm_GlobalTheory_ParRayMax_rayField_isRay
 -- name    : GlobalTheory.ParRayMax.rayField_isRay
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:53:33.505227+00:00
 -- url     : https://prove2.me/theorems/1b5c806d-3cc2-59dc-b597-33f308ed720e

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_9a.hex_e4.Thm_PFRelease_Supplement_theorem_3_4
 -- name    : PFRelease.Supplement.theorem_3_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T14:44:53.094061+00:00
 -- url     : https://prove2.me/theorems/9ae480b0-30df-4b56-afdd-8141289978dd
 -- title:

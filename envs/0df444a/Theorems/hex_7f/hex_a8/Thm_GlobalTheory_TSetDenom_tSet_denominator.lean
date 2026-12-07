@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_a8.Thm_GlobalTheory_TSetDenom_tSet_denominator
 -- name    : GlobalTheory.TSetDenom.tSet_denominator
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:13:44.270692+00:00
 -- url     : https://prove2.me/theorems/7fa80ed1-8a5b-5108-ae01-45311723c5eb

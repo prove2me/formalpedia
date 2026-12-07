@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_12.Thm_PositivityTheory_AdelicQuotientData_UnipotentMeasureProperties_exists_coset
 -- name    : PositivityTheory.AdelicQuotientData.UnipotentMeasureProperties.exists_coset
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:27:03.611041+00:00
 -- url     : https://prove2.me/theorems/da121cd9-5e90-566f-aa9f-b049b56f2b3d

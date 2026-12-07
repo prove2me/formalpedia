@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_24.Thm_GlobalTheory_T_doubledVacuum_eigenvalue_eq_one_splitPlace
 -- name    : GlobalTheory.T.doubledVacuum_eigenvalue_eq_one_splitPlace
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T05:19:13.873478+00:00
 -- url     : https://prove2.me/theorems/6c245048-9172-58b6-b281-ca93fd801581

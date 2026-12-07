@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0e.hex_a9.Def_QPVEntanglement_flaggedState
 -- name    : QPVEntanglement_flaggedState
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-11T08:29:09.454299+00:00
 -- url     : https://prove2.me/theorems/0ea9e384-597f-4d72-80cb-e62e2ceb83a1
 -- title:

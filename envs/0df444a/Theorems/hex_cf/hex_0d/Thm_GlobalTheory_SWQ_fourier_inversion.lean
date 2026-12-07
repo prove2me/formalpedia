@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_0d.Thm_GlobalTheory_SWQ_fourier_inversion
 -- name    : GlobalTheory.SWQ.fourier_inversion
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-05T19:20:21.662594+00:00
 -- url     : https://prove2.me/theorems/cf0db876-97f8-5e99-b046-0d49f863393d

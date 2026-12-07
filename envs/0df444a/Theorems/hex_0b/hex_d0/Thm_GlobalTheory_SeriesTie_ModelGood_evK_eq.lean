@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_d0.Thm_GlobalTheory_SeriesTie_ModelGood_evK_eq
 -- name    : GlobalTheory.SeriesTie.ModelGood.evK_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:56:47.340583+00:00
 -- url     : https://prove2.me/theorems/0bd09006-9f05-50ca-865c-1a4b0b6b28c5

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7f.hex_38.Def_SelfCorrect3D_Memory_encoding
 -- name    : SelfCorrect3D_Memory_encoding
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:36:03.489815+00:00
 -- url     : https://prove2.me/theorems/7f385099-97b8-4e67-a564-9eb0ca832910
 -- title:

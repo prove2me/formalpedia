@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_7d.hex_bc.Thm_WildeQIT_Activation_property_13_6_1
 -- name    : WildeQIT.Activation.property_13_6_1
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T19:13:57.460985+00:00
 -- url     : https://prove2.me/theorems/7dbc8b46-4fd9-414b-ae66-fa9b591a7931
 -- title:

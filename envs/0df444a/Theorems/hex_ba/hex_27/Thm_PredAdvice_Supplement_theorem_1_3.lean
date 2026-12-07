@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ba.hex_27.Thm_PredAdvice_Supplement_theorem_1_3
 -- name    : PredAdvice.Supplement.theorem_1_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T08:31:03.883221+00:00
 -- url     : https://prove2.me/theorems/ba27ceff-95b7-4bdc-abb8-5cb3a9479aa6
 -- title:

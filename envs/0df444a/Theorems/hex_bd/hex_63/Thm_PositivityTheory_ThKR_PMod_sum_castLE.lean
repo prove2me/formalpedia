@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_63.Thm_PositivityTheory_ThKR_PMod_sum_castLE
 -- name    : PositivityTheory.ThKR.PMod.sum_castLE
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:18:10.551484+00:00
 -- url     : https://prove2.me/theorems/bd63a415-c3dc-5bfa-8c16-9f697b40c876

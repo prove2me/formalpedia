@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_90.Thm_PositivityTheory_Rg_BcB_F_Eig_InertBorelEigenvalueBounds_exists_ne_zero_at_one
 -- name    : PositivityTheory.Rg.BcB.F.Eig.InertBorelEigenvalueBounds.exists_ne_zero_at_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:34:56.44858+00:00
 -- url     : https://prove2.me/theorems/cf902a24-05b6-5011-8b4b-eeb77a50ff0d

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ce.hex_0d.Def_QuadPTFLearn_PSGD
 -- name    : QuadPTFLearn_PSGD
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T03:21:52.100272+00:00
 -- url     : https://prove2.me/theorems/ce0d0a42-8814-4b12-a562-b3a51068a147
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_ba.Thm_GlobalTheory_FlagTan_dir_horMap
 -- name    : GlobalTheory.FlagTan.dir_horMap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:33:51.935539+00:00
 -- url     : https://prove2.me/theorems/72ba0ac3-aea8-5766-9e11-b7c73c402855

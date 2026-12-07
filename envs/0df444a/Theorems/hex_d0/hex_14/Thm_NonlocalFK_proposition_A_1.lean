@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_d0.hex_14.Thm_NonlocalFK_proposition_A_1
 -- name    : NonlocalFK.proposition_A_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:43:33.583795+00:00
 -- url     : https://prove2.me/theorems/d01447e7-5251-4be7-a3fc-d18e34c85a77
 -- title:

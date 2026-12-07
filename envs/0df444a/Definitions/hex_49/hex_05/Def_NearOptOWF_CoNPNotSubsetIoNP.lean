@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_49.hex_05.Def_NearOptOWF_CoNPNotSubsetIoNP
 -- name    : NearOptOWF_CoNPNotSubsetIoNP
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T23:13:29.730376+00:00
 -- url     : https://prove2.me/theorems/49051500-b8f5-45f2-b85e-f78a0d13f3b8
 -- title:

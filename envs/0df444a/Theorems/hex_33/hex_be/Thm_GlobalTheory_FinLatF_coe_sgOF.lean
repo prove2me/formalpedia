@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_be.Thm_GlobalTheory_FinLatF_coe_sgOF
 -- name    : GlobalTheory.FinLatF.coe_sgOF
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:10:10.650992+00:00
 -- url     : https://prove2.me/theorems/33be23e7-9aac-50bd-9db4-b7a00bc7d2d2

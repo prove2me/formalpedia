@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_b6.Thm_GlobalTheory_UnitaryClasses_posDef_cT_inv_mul_inv
 -- name    : GlobalTheory.UnitaryClasses.posDef_cT_inv_mul_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:19:56.650495+00:00
 -- url     : https://prove2.me/theorems/30b6ad5f-2223-5c8a-89b1-62cb736d245b

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ff.hex_21.Def_KallMayerSLP_RecourseBounds_genEMWeight
 -- name    : KallMayerSLP_RecourseBounds_genEMWeight
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:12:45.922667+00:00
 -- url     : https://prove2.me/theorems/ff21f53e-277e-4b93-96b2-4efa35eb00ae
 -- title:

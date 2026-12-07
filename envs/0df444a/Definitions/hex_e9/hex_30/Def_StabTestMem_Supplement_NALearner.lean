@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e9.hex_30.Def_StabTestMem_Supplement_NALearner
 -- name    : StabTestMem_Supplement_NALearner
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T22:39:36.164131+00:00
 -- url     : https://prove2.me/theorems/e93016d4-e48d-45e1-b068-ed64bb6864c3
 -- title:

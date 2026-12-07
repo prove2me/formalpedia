@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_df.Thm_GlobalTheory_UnitaryClasses_gramOn_one_map_eq
 -- name    : GlobalTheory.UnitaryClasses.gramOn_one_map_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:20:49.487591+00:00
 -- url     : https://prove2.me/theorems/d8df755d-5933-5c5b-b142-34175340331c

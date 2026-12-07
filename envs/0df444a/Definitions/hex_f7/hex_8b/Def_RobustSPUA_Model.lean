@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f7.hex_8b.Def_RobustSPUA_Model
 -- name    : RobustSPUA_Model
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T12:42:41.490506+00:00
 -- url     : https://prove2.me/theorems/f78be31d-41f6-4031-bb87-2e2bbb81f7f3
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ea.hex_f0.Thm_DRBaseline_lemma_3
 -- name    : DRBaseline.lemma_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:43:26.760781+00:00
 -- url     : https://prove2.me/theorems/eaf056bb-bde4-48ac-8128-28f5af4a6c0c
 -- title:

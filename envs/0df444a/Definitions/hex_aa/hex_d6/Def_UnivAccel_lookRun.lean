@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_aa.hex_d6.Def_UnivAccel_lookRun
 -- name    : UnivAccel_lookRun
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:19:58.065036+00:00
 -- url     : https://prove2.me/theorems/aad6ea37-2010-43a0-8d7b-08f03bcdbcef
 -- title:

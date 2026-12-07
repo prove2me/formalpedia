@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_1d.hex_c3.Thm_CliffordHierTest_proposition_13
 -- name    : CliffordHierTest.proposition_13
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:23:53.430116+00:00
 -- url     : https://prove2.me/theorems/1dc3ad95-8533-4bc7-b73b-22f581ca0715
 -- title:

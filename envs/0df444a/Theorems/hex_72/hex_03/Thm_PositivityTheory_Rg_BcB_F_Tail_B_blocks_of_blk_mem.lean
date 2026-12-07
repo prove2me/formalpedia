@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_03.Thm_PositivityTheory_Rg_BcB_F_Tail_B_blocks_of_blk_mem
 -- name    : PositivityTheory.Rg.BcB.F.Tail.B.blocks_of_blk_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:31:53.227611+00:00
 -- url     : https://prove2.me/theorems/7203e27a-b34f-5c30-8e83-4f53c09c0ced

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_03.hex_cb.Def_ScalarMultiRisk_beta
 -- name    : ScalarMultiRisk_beta
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:19:58.462702+00:00
 -- url     : https://prove2.me/theorems/03cb5ee5-a43d-4df0-aa1b-42446702613b
 -- title:

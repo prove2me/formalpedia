@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_16.hex_ea.Def_ComplementarySourcing_StackelbergGame
 -- name    : ComplementarySourcing_StackelbergGame
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:05:36.006308+00:00
 -- url     : https://prove2.me/theorems/16eaf66d-d1ac-4cc7-92d9-69bed56badd3
 -- title:

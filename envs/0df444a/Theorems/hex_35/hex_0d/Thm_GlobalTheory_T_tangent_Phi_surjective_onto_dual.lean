@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_0d.Thm_GlobalTheory_T_tangent_Phi_surjective_onto_dual
 -- name    : GlobalTheory.T.tangent_Phi_surjective_onto_dual
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T05:58:10.421362+00:00
 -- url     : https://prove2.me/theorems/350dc3c8-b31c-5979-886f-17b4fcf0448a

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f0.hex_6e.Def_KawasakiSOS_Threshold_IsOpening
 -- name    : KawasakiSOS_Threshold_IsOpening
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T21:03:09.222158+00:00
 -- url     : https://prove2.me/theorems/f06e7716-d4a4-4c29-a363-31a962f1ff55
 -- title:

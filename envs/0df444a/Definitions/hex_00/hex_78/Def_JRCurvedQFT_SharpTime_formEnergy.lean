@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_00.hex_78.Def_JRCurvedQFT_SharpTime_formEnergy
 -- name    : JRCurvedQFT_SharpTime_formEnergy
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T18:35:47.729879+00:00
 -- url     : https://prove2.me/theorems/0078f07c-ef4f-4621-ac2d-093f3ff6ce81
 -- title:

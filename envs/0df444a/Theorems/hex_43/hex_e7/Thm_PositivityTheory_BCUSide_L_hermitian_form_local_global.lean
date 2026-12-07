@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_e7.Thm_PositivityTheory_BCUSide_L_hermitian_form_local_global
 -- name    : PositivityTheory.BCUSide.L.hermitian_form_local_global
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T05:46:32.034484+00:00
 -- url     : https://prove2.me/theorems/43e7d77e-02ad-5db1-965a-651284a777be

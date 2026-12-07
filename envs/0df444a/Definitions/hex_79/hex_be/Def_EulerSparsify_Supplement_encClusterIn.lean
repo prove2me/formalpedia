@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_79.hex_be.Def_EulerSparsify_Supplement_encClusterIn
 -- name    : EulerSparsify_Supplement_encClusterIn
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T09:32:48.503844+00:00
 -- url     : https://prove2.me/theorems/79be2ccd-2d15-4fbb-9555-ed64fed1451c
 -- title:

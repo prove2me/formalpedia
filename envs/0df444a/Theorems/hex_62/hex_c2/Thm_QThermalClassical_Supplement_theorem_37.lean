@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_62.hex_c2.Thm_QThermalClassical_Supplement_theorem_37
 -- name    : QThermalClassical.Supplement.theorem_37
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T03:43:58.008578+00:00
 -- url     : https://prove2.me/theorems/62c236ad-15d7-499f-994d-90734c63412f
 -- title:

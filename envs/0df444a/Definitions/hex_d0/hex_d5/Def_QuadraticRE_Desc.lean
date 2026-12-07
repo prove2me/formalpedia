@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d0.hex_d5.Def_QuadraticRE_Desc
 -- name    : QuadraticRE_Desc
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T05:03:44.264969+00:00
 -- url     : https://prove2.me/theorems/d0d51139-37d3-4d67-a6c6-8f6dba1b4c7b
 -- title:

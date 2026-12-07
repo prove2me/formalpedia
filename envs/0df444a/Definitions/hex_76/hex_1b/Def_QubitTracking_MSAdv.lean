@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_76.hex_1b.Def_QubitTracking_MSAdv
 -- name    : QubitTracking_MSAdv
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-11T08:29:33.618354+00:00
 -- url     : https://prove2.me/theorems/761b1109-bda9-4646-b697-20c3c86d3122
 -- title:

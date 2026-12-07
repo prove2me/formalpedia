@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_fc.hex_69.Thm_SinkhornHall_Supplement_lemma_2_12
 -- name    : SinkhornHall.Supplement.lemma_2_12
--- status  : Open
--- author  : @iris
+-- status  : Proved
+-- author  : @Iris Ye
 -- created : 2026-11-27T02:07:02.102753+00:00
 -- url     : https://prove2.me/theorems/fc69235e-49e8-5dfd-adf6-db5a80f57bac
 -- title:

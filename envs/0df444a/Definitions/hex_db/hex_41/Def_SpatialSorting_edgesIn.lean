@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_db.hex_41.Def_SpatialSorting_edgesIn
 -- name    : SpatialSorting_edgesIn
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:39:40.710078+00:00
 -- url     : https://prove2.me/theorems/db41c767-027b-467c-95df-cc5753e3cb21
 -- title:

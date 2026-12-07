@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_85.hex_23.Thm_TriFormQ_lemma_12
 -- name    : TriFormQ.lemma_12
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T21:50:49.201892+00:00
 -- url     : https://prove2.me/theorems/852333e9-fb11-4751-8d71-7833d7b8e708
 -- title:

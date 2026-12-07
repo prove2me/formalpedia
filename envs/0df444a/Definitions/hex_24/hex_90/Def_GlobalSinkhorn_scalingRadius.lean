@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_24.hex_90.Def_GlobalSinkhorn_scalingRadius
 -- name    : GlobalSinkhorn_scalingRadius
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T04:21:24.544798+00:00
 -- url     : https://prove2.me/theorems/24902a77-096e-4c22-a041-0da7e6020531
 -- title:

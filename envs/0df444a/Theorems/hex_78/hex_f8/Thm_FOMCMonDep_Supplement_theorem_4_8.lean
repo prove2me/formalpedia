@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_78.hex_f8.Thm_FOMCMonDep_Supplement_theorem_4_8
 -- name    : FOMCMonDep.Supplement.theorem_4_8
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T04:18:41.501235+00:00
 -- url     : https://prove2.me/theorems/78f87dc8-5442-4686-a282-c5fd8568b95f
 -- title:

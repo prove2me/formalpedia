@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_6f.hex_93.Thm_FRouting_lemma_4_5
 -- name    : FRouting.lemma_4_5
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T11:11:30.335836+00:00
 -- url     : https://prove2.me/theorems/6f93fde9-36b8-4ad1-b5dd-63fcf7895507
 -- title:

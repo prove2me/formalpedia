@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_b5.hex_52.Thm_WinLoseMinimax_theorem_3_1_step_3
 -- name    : WinLoseMinimax.theorem_3_1_step_3
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:25:52.390833+00:00
 -- url     : https://prove2.me/theorems/b55236a6-8dd3-49e0-9309-79b6d5843ad0
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_3d.hex_2f.Thm_IntADSat_Supplement_theorem_S4_2
 -- name    : IntADSat.Supplement.theorem_S4_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T08:57:14.519078+00:00
 -- url     : https://prove2.me/theorems/3d2f90a7-deea-425a-a241-bb644d41b184
 -- title:

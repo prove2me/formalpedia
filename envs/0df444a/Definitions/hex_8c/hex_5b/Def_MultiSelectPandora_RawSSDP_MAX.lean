@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_8c.hex_5b.Def_MultiSelectPandora_RawSSDP_MAX
 -- name    : MultiSelectPandora_RawSSDP_MAX
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:16:32.610926+00:00
 -- url     : https://prove2.me/theorems/8c5b0305-01a2-4f38-b853-e5e6961b94d9
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_aa.hex_53.Thm_PrivGaussMS_lemma_B_3
 -- name    : PrivGaussMS.lemma_B_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T04:10:56.055316+00:00
 -- url     : https://prove2.me/theorems/aa53e52f-9ae1-46c5-8114-5de7b3fb04f6
 -- title:

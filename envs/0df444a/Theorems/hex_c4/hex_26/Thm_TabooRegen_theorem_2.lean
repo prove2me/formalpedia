@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c4.hex_26.Thm_TabooRegen_theorem_2
 -- name    : TabooRegen.theorem_2
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T20:27:37.610189+00:00
 -- url     : https://prove2.me/theorems/c42637f3-ed05-4411-bdfe-ec32fd861d14
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_71.Thm_GlobalTheory_ThK_PlaneCo_VacSB_base_span
 -- name    : GlobalTheory.ThK.PlaneCo.VacSB.base_span
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:16:33.98882+00:00
 -- url     : https://prove2.me/theorems/8271cb80-8330-524b-9ffd-8cb6f682344f

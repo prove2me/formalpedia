@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4c.hex_f4.Def_StabTestMem_MemProtocol
 -- name    : StabTestMem_MemProtocol
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T09:11:32.805507+00:00
 -- url     : https://prove2.me/theorems/4cf49ff6-fb5e-40b5-9c15-becb8732f1a8
 -- title:

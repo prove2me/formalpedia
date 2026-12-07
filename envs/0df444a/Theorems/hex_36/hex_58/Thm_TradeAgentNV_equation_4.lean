@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_36.hex_58.Thm_TradeAgentNV_equation_4
 -- name    : TradeAgentNV.equation_4
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T10:31:12.652993+00:00
 -- url     : https://prove2.me/theorems/36587b3f-cf36-4fdf-b931-d691a5ac4d1f
 -- title:

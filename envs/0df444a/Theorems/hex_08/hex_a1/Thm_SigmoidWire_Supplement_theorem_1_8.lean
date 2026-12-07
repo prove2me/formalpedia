@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_08.hex_a1.Thm_SigmoidWire_Supplement_theorem_1_8
 -- name    : SigmoidWire.Supplement.theorem_1_8
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T11:47:43.394235+00:00
 -- url     : https://prove2.me/theorems/08a1153f-5d89-4ca2-8105-88e347c7baae
 -- title:

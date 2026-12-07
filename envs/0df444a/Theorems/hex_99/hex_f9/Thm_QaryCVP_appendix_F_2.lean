@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_99.hex_f9.Thm_QaryCVP_appendix_F_2
 -- name    : QaryCVP.appendix_F_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T09:59:16.131198+00:00
 -- url     : https://prove2.me/theorems/99f9eb96-5bf7-44ed-ae64-38153fbd3714
 -- title:

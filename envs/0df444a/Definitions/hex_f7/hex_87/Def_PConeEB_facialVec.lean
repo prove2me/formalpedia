@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f7.hex_87.Def_PConeEB_facialVec
 -- name    : PConeEB_facialVec
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:32:35.431766+00:00
 -- url     : https://prove2.me/theorems/f787c8d8-7377-46b6-8d69-edf738a38ef4
 -- title:

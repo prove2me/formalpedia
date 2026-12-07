@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_da.Thm_GlobalTheory_BadPlace_disj_supp
 -- name    : GlobalTheory.BadPlace.disj_supp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-05T23:29:13.335623+00:00
 -- url     : https://prove2.me/theorems/9bdac5a4-28a6-5a26-bc29-80a6c296e691

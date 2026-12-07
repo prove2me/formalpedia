@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_1e.hex_89.Def_MatrixLeeSidford_Supplement_IsValidQuery
 -- name    : MatrixLeeSidford_Supplement_IsValidQuery
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T15:18:43.852718+00:00
 -- url     : https://prove2.me/theorems/1e8945bb-6df6-4186-9a5f-520b8ef33b46
 -- title:

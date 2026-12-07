@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_60.hex_89.Def_PrivLittlestone_epsS
 -- name    : PrivLittlestone_epsS
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T03:25:46.678766+00:00
 -- url     : https://prove2.me/theorems/6089d96e-11ca-4740-a46d-a50265fe084e
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_95.hex_6c.Def_MissionAbort_jointExpectation
 -- name    : MissionAbort_jointExpectation
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:51:03.061377+00:00
 -- url     : https://prove2.me/theorems/956cd803-2c11-430e-acfb-a20682ef5367
 -- title:

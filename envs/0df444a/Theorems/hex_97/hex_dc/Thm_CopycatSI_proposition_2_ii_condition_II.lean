@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_97.hex_dc.Thm_CopycatSI_proposition_2_ii_condition_II
 -- name    : CopycatSI.proposition_2_ii_condition_II
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:47:26.698486+00:00
 -- url     : https://prove2.me/theorems/97dcbc4a-33fb-41b1-a5f7-dd99e547a420
 -- title:

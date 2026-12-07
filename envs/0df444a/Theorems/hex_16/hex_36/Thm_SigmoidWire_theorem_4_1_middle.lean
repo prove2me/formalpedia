@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_16.hex_36.Thm_SigmoidWire_theorem_4_1_middle
 -- name    : SigmoidWire.theorem_4_1_middle
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:04:19.177321+00:00
 -- url     : https://prove2.me/theorems/16365f9b-7d79-41b0-8e07-b7504b971c4e
 -- title:

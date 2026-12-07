@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_ac.Thm_GlobalTheory_ArchPure_locB
 -- name    : GlobalTheory.ArchPure.locB
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:22:01.17894+00:00
 -- url     : https://prove2.me/theorems/f9ace635-eab8-5fc5-8263-77b4264a60c7

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_71.hex_e2.Def_MultiSelectPandora_encSSDPIn
 -- name    : MultiSelectPandora_encSSDPIn
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:14:15.290512+00:00
 -- url     : https://prove2.me/theorems/71e2a0ea-7f57-4412-a3ef-2589009bcc1b
 -- title:

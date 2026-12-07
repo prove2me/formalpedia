@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ad.hex_e2.Def_TreeMultiflow_pathEnd
 -- name    : TreeMultiflow_pathEnd
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T23:58:13.502198+00:00
 -- url     : https://prove2.me/theorems/ade2f5f6-e763-4533-8d3c-2f2af4a0e013
 -- title:

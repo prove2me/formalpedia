@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_8e.hex_a4.Def_ProxGapTight_Lines
 -- name    : ProxGapTight_Lines
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T07:44:56.580195+00:00
 -- url     : https://prove2.me/theorems/8ea4f3ba-1337-4fc7-bbcc-d5aa24dbb623
 -- title:

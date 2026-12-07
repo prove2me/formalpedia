@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0c.hex_88.Def_StengelZeroSum_Supplement_Gordan20
 -- name    : StengelZeroSum_Supplement_Gordan20
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-27T03:26:18.85313+00:00
 -- url     : https://prove2.me/theorems/0c881f41-e497-5367-8b83-dd03c8a8b819
 -- title:

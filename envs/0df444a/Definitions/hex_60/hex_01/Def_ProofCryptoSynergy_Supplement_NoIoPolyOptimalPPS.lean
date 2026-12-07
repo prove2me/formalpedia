@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_60.hex_01.Def_ProofCryptoSynergy_Supplement_NoIoPolyOptimalPPS
 -- name    : ProofCryptoSynergy_Supplement_NoIoPolyOptimalPPS
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T06:47:16.682204+00:00
 -- url     : https://prove2.me/theorems/60010458-273a-4db5-8b9d-952bef2425ec
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f0.hex_7b.Def_CodeSW_metropolis
 -- name    : CodeSW_metropolis
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:26:50.223925+00:00
 -- url     : https://prove2.me/theorems/f07b5a5c-963e-4cdd-98c9-cc603e77e9a3
 -- title:

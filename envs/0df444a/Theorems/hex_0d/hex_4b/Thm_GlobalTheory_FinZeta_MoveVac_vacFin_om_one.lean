@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_4b.Thm_GlobalTheory_FinZeta_MoveVac_vacFin_om_one
 -- name    : GlobalTheory.FinZeta.MoveVac.vacFin_om_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:36:10.209475+00:00
 -- url     : https://prove2.me/theorems/0d4b4273-69c9-51a8-a5c4-caaa60727db0

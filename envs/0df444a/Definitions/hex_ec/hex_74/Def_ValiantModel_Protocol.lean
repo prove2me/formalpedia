@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ec.hex_74.Def_ValiantModel_Protocol
 -- name    : ValiantModel_Protocol
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T06:35:07.966682+00:00
 -- url     : https://prove2.me/theorems/ec74247d-2c59-43e1-8c6c-16945f115224
 -- title:

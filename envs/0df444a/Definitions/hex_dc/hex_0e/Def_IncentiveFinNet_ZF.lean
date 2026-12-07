@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_dc.hex_0e.Def_IncentiveFinNet_ZF
 -- name    : IncentiveFinNet_ZF
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:19:02.427532+00:00
 -- url     : https://prove2.me/theorems/dc0e2d8d-8389-402b-88e1-5d0e30727181
 -- title:

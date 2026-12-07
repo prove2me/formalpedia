@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_84.hex_f6.Def_RankOneBTF_nuY
 -- name    : RankOneBTF_nuY
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:24:10.479311+00:00
 -- url     : https://prove2.me/theorems/84f6e38c-0b46-40a8-8bb7-15e720da9233
 -- title:

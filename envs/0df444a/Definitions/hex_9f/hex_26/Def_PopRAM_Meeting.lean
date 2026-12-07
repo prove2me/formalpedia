@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9f.hex_26.Def_PopRAM_Meeting
 -- name    : PopRAM_Meeting
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T03:23:19.911456+00:00
 -- url     : https://prove2.me/theorems/9f26d856-042b-4896-ac68-b27bd6cf1f3a
 -- title:

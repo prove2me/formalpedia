@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0a.hex_5f.Def_CubeSampling_dimLowDeg
 -- name    : CubeSampling_dimLowDeg
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T12:14:12.674017+00:00
 -- url     : https://prove2.me/theorems/0a5ff053-1441-4f77-9dcd-8e628ab867b3
 -- title:

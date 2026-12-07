@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4c.hex_d6.Def_PerspEpi_epiMul
 -- name    : PerspEpi_epiMul
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:49:32.068854+00:00
 -- url     : https://prove2.me/theorems/4cd6c4e4-b02f-4e1f-9734-e8625a6306b4
 -- title:

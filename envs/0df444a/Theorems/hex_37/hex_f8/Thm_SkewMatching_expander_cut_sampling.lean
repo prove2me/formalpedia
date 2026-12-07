@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_37.hex_f8.Thm_SkewMatching_expander_cut_sampling
 -- name    : SkewMatching.expander_cut_sampling
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T11:08:45.519697+00:00
 -- url     : https://prove2.me/theorems/37f8fcd0-b10a-4562-ae0a-1c6c8132b841
 -- title:

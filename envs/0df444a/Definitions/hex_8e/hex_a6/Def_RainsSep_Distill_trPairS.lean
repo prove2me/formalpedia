@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_8e.hex_a6.Def_RainsSep_Distill_trPairS
 -- name    : RainsSep_Distill_trPairS
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T15:56:32.836993+00:00
 -- url     : https://prove2.me/theorems/8ea661fe-a5fd-4bac-9d18-5096d647a454
 -- title:

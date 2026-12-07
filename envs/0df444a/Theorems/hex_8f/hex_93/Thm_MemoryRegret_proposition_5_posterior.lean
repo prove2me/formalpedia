@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_8f.hex_93.Thm_MemoryRegret_proposition_5_posterior
 -- name    : MemoryRegret.proposition_5_posterior
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T05:41:45.070255+00:00
 -- url     : https://prove2.me/theorems/8f93cf34-ae98-4f9e-a20f-57d9719527fb
 -- title:

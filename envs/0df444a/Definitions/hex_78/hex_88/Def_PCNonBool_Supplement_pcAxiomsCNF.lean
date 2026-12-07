@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_78.hex_88.Def_PCNonBool_Supplement_pcAxiomsCNF
 -- name    : PCNonBool_Supplement_pcAxiomsCNF
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T02:26:37.153994+00:00
 -- url     : https://prove2.me/theorems/7888e443-af14-4f97-bd37-03843d34e854
 -- title:

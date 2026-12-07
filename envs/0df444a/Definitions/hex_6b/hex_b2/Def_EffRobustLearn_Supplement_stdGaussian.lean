@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_6b.hex_b2.Def_EffRobustLearn_Supplement_stdGaussian
 -- name    : EffRobustLearn_Supplement_stdGaussian
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T10:16:25.567067+00:00
 -- url     : https://prove2.me/theorems/6bb2615c-af68-40ae-b294-a2c0ac77c03f
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c3.hex_0a.Thm_OptimalSignalEnsembles_exists_chiOptimal
 -- name    : OptimalSignalEnsembles.exists_chiOptimal
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T03:21:00.172959+00:00
 -- url     : https://prove2.me/theorems/c30a4b2d-0263-4dae-8a0b-f7fc83babf90
 -- title:

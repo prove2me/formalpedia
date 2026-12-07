@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_09.hex_bc.Thm_FWIterates_section_3_1_trajectory
 -- name    : FWIterates.section_3_1_trajectory
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:25:37.895372+00:00
 -- url     : https://prove2.me/theorems/09bc065f-6a2f-4916-a88e-175069d3bccb
 -- title:

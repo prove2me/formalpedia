@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_56.hex_01.Def_LightTailBandit_rad
 -- name    : LightTailBandit_rad
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:23:22.442307+00:00
 -- url     : https://prove2.me/theorems/5601643f-ea31-4325-ba33-8fdacce72bcc
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_a4.hex_74.Thm_SemiBanditSOO_theorem_3_2
 -- name    : SemiBanditSOO.theorem_3_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T00:01:45.498424+00:00
 -- url     : https://prove2.me/theorems/a474d6aa-425b-4c87-9aea-cbeec7e345f1
 -- title:

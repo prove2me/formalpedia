@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_2a.hex_09.Thm_LEDPCount_theorem_1_1
 -- name    : LEDPCount.theorem_1_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T04:08:41.627309+00:00
 -- url     : https://prove2.me/theorems/2a090618-092c-4ca5-ae92-c6418fc7c062
 -- title:

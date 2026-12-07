@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7d.hex_2d.Def_Chi2QEC_Supplement_errorWeight
 -- name    : Chi2QEC_Supplement_errorWeight
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-27T03:06:57.693587+00:00
 -- url     : https://prove2.me/theorems/7d2db3a6-3666-42d8-9a6a-aca74589d485
 -- title:

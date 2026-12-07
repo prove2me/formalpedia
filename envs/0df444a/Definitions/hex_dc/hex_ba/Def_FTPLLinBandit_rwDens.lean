@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_dc.hex_ba.Def_FTPLLinBandit_rwDens
 -- name    : FTPLLinBandit_rwDens
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T00:00:29.143211+00:00
 -- url     : https://prove2.me/theorems/dcba603a-56e4-4df3-b301-0b2c7938c469
 -- title:

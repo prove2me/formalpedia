@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_82.hex_76.Def_RBMSensitivity_E
 -- name    : RBMSensitivity_E
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:27:38.099041+00:00
 -- url     : https://prove2.me/theorems/8276e137-7079-46e7-99ef-b5a2af1daff1
 -- title:

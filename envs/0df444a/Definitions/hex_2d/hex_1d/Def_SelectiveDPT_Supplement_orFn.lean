@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_2d.hex_1d.Def_SelectiveDPT_Supplement_orFn
 -- name    : SelectiveDPT_Supplement_orFn
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T00:25:29.887293+00:00
 -- url     : https://prove2.me/theorems/2d1d42c9-139d-4420-85e5-9d1d6ca1c0cd
 -- title:

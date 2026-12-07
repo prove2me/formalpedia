@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_00.hex_c7.Def_QMultiMean_gridPoint
 -- name    : QMultiMean_gridPoint
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-11T04:08:09.093852+00:00
 -- url     : https://prove2.me/theorems/00c7314e-4239-4123-a793-62e53c23b2f5
 -- title:

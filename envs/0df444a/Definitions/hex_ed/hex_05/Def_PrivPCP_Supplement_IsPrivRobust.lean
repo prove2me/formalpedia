@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ed.hex_05.Def_PrivPCP_Supplement_IsPrivRobust
 -- name    : PrivPCP_Supplement_IsPrivRobust
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T23:55:48.99452+00:00
 -- url     : https://prove2.me/theorems/ed051c7e-8642-4ce3-b6e7-fca05c64f797
 -- title:

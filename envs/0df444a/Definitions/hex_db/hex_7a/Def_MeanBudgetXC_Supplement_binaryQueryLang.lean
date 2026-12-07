@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_db.hex_7a.Def_MeanBudgetXC_Supplement_binaryQueryLang
 -- name    : MeanBudgetXC_Supplement_binaryQueryLang
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T02:12:06.747954+00:00
 -- url     : https://prove2.me/theorems/db7a9793-9284-4b73-98a0-152fa5cf2e6d
 -- title:

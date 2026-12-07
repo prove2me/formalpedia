@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_1c.hex_c4.Def_CEPolytopeHard_hEnt
 -- name    : CEPolytopeHard_hEnt
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T17:16:39.253662+00:00
 -- url     : https://prove2.me/theorems/1cc4bb89-4635-487c-b13a-4af60fc6eea7
 -- title:

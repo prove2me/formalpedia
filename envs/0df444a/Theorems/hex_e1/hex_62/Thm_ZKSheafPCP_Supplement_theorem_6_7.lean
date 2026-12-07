@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_e1.hex_62.Thm_ZKSheafPCP_Supplement_theorem_6_7
 -- name    : ZKSheafPCP.Supplement.theorem_6_7
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-18T06:24:25.578527+00:00
 -- url     : https://prove2.me/theorems/e162e696-658a-4ebb-bd12-e2c98c70fcf1
 -- title:

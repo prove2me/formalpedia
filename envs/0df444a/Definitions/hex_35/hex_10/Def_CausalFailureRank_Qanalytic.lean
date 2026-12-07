@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_35.hex_10.Def_CausalFailureRank_Qanalytic
 -- name    : CausalFailureRank_Qanalytic
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T11:14:28.541134+00:00
 -- url     : https://prove2.me/theorems/35104aa1-3955-41e9-816f-d23cf6fe4439
 -- title:

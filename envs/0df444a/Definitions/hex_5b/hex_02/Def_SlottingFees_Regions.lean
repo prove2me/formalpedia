@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5b.hex_02.Def_SlottingFees_Regions
 -- name    : SlottingFees_Regions
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T18:51:27.090369+00:00
 -- url     : https://prove2.me/theorems/5b028c58-42a3-42e3-9ec7-3f6dd473ed7f
 -- title:

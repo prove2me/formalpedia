@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3d.hex_cd.Def_SponsoredAssort_supp
 -- name    : SponsoredAssort_supp
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:50:59.592775+00:00
 -- url     : https://prove2.me/theorems/3dcd8683-170d-42bb-9d3b-ee40a6cdd4e4
 -- title:

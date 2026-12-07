@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_fd.hex_7d.Def_QKPSDP_sigmaV
 -- name    : QKPSDP_sigmaV
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:47:49.994791+00:00
 -- url     : https://prove2.me/theorems/fd7dd99c-5ee2-48d7-9ea3-f411074eef9f
 -- title:

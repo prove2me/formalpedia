@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_27.hex_78.Thm_MatrixLewis_Supplement_theorem_4_5
 -- name    : MatrixLewis.Supplement.theorem_4_5
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T08:08:32.723872+00:00
 -- url     : https://prove2.me/theorems/2778a043-b5b8-41c6-b060-23f1aec2e2fd
 -- title:

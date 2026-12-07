@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4b.hex_67.Def_ReplicableOL_pastField
 -- name    : ReplicableOL_pastField
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T05:48:26.082688+00:00
 -- url     : https://prove2.me/theorems/4b679076-8e3b-4518-9480-8ca20568708f
 -- title:

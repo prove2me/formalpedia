@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b2.hex_f3.Thm_GlobalTheory_StabLineLevi_incV_vecMul
 -- name    : GlobalTheory.StabLineLevi.incV_vecMul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:44:36.614056+00:00
 -- url     : https://prove2.me/theorems/b2f3b89f-e45d-5931-9be3-0cb4a961c409

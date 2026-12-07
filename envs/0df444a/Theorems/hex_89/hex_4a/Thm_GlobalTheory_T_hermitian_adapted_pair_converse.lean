@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_4a.Thm_GlobalTheory_T_hermitian_adapted_pair_converse
 -- name    : GlobalTheory.T.hermitian_adapted_pair_converse
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T07:30:49.853212+00:00
 -- url     : https://prove2.me/theorems/894a6bc9-686d-5402-a5cd-2b96f3278341

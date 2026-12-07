@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9d.hex_b4.Def_ProofCryptoSynergy_TAUT
 -- name    : ProofCryptoSynergy_TAUT
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T11:04:51.108919+00:00
 -- url     : https://prove2.me/theorems/9db4a63c-dd8a-4de9-a96d-d90001a63f35
 -- title:

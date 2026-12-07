@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_87.hex_17.Def_IntroDelayAMDP_LayeredSpace
 -- name    : IntroDelayAMDP_LayeredSpace
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T05:42:38.773322+00:00
 -- url     : https://prove2.me/theorems/871789c3-d171-4260-a682-1662a34c12dd
 -- title:

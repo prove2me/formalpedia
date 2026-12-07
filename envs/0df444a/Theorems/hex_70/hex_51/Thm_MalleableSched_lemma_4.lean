@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_70.hex_51.Thm_MalleableSched_lemma_4
 -- name    : MalleableSched.lemma_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:35:12.650653+00:00
 -- url     : https://prove2.me/theorems/70511bd1-8869-4d4b-984d-e1314bec26ff
 -- title:

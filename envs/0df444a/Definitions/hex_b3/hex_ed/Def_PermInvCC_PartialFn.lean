@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b3.hex_ed.Def_PermInvCC_PartialFn
 -- name    : PermInvCC_PartialFn
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T20:22:57.747564+00:00
 -- url     : https://prove2.me/theorems/b3eda303-a7ae-42e8-9052-874bc2fdffc1
 -- title:

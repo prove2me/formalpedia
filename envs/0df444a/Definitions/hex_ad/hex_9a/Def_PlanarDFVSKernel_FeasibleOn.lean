@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ad.hex_9a.Def_PlanarDFVSKernel_FeasibleOn
 -- name    : PlanarDFVSKernel_FeasibleOn
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:34:18.618136+00:00
 -- url     : https://prove2.me/theorems/ad9ab125-985b-4bee-a4ce-0224156f0a80
 -- title:

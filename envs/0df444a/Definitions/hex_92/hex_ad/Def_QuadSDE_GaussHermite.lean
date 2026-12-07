@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_92.hex_ad.Def_QuadSDE_GaussHermite
 -- name    : QuadSDE_GaussHermite
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:14:19.217696+00:00
 -- url     : https://prove2.me/theorems/92ad722f-28f4-4ecb-b026-0a463d2e35ba
 -- title:

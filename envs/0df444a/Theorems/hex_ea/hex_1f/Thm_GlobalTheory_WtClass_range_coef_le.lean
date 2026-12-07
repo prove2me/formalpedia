@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_1f.Thm_GlobalTheory_WtClass_range_coef_le
 -- name    : GlobalTheory.WtClass.range_coef_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:22:22.229775+00:00
 -- url     : https://prove2.me/theorems/ea1f020a-75ba-5460-9333-2e5bf8ad163d

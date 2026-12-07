@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_fb.hex_2d.Def_OnlineGND_Model
 -- name    : OnlineGND_Model
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:21:00.39734+00:00
 -- url     : https://prove2.me/theorems/fb2d7ad4-81f3-4d47-8530-19176d666dfd
 -- title:

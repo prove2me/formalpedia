@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_5f.hex_7e.Thm_OmniMix_Supplement_theorem_3_3
 -- name    : OmniMix.Supplement.theorem_3_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T08:39:56.428379+00:00
 -- url     : https://prove2.me/theorems/5f7e0b00-e623-443f-9575-36dd2c5a045f
 -- title:

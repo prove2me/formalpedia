@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c9.hex_d6.Def_MaxMinFracSched_Supplement_densestCovered
 -- name    : MaxMinFracSched_Supplement_densestCovered
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T19:14:16.127346+00:00
 -- url     : https://prove2.me/theorems/c9d65851-8b35-4bc7-80f3-42229f345281
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4d.hex_1b.Def_BosonicLearn_gammaFock
 -- name    : BosonicLearn_gammaFock
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T07:15:31.038769+00:00
 -- url     : https://prove2.me/theorems/4d1b64e4-84d5-404a-a1ab-dfbe287beb20
 -- title:

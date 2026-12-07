@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0d.hex_6c.Def_RobustFcstAgg_Query
 -- name    : RobustFcstAgg_Query
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:45:16.413215+00:00
 -- url     : https://prove2.me/theorems/0d6cde1b-4d7f-4cad-aed1-9db3ebaa3b8d
 -- title:

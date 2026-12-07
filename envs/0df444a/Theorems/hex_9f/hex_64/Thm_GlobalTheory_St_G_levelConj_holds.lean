@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_64.Thm_GlobalTheory_St_G_levelConj_holds
 -- name    : GlobalTheory.St.G.levelConj_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-05T19:05:15.311196+00:00
 -- url     : https://prove2.me/theorems/9f641d12-4b22-5e26-954b-8da424d6499d

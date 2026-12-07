@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_0d.hex_c6.Thm_PlanningProphet_focal_simulation
 -- name    : PlanningProphet.focal_simulation
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:13:00.645332+00:00
 -- url     : https://prove2.me/theorems/0dc6a26e-2270-40b1-85b1-4a020f195536
 -- title:

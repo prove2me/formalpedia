@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_83.hex_c8.Thm_OgawaNagaoka_lemma1_error_lower_bound
 -- name    : OgawaNagaoka.lemma1_error_lower_bound
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T15:23:26.541846+00:00
 -- url     : https://prove2.me/theorems/83c8850d-17de-41a0-814a-26e0df009cca
 -- title:

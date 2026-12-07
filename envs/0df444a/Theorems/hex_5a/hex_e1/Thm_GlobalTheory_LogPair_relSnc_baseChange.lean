@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_e1.Thm_GlobalTheory_LogPair_relSnc_baseChange
 -- name    : GlobalTheory.LogPair.relSnc_baseChange
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:46:21.778433+00:00
 -- url     : https://prove2.me/theorems/5ae1fa7b-534d-564e-84f2-274dc5ba1c0e

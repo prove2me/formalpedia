@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_79.hex_99.Def_QPVEntanglement_pairMarginal
 -- name    : QPVEntanglement_pairMarginal
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-11T08:27:12.958218+00:00
 -- url     : https://prove2.me/theorems/79992696-212f-4fff-a68d-a1795dcfc8d8
 -- title:

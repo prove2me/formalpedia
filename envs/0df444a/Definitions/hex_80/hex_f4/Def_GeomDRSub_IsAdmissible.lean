@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_80.hex_f4.Def_GeomDRSub_IsAdmissible
 -- name    : GeomDRSub_IsAdmissible
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:10:52.63991+00:00
 -- url     : https://prove2.me/theorems/80f4a834-ddec-40f7-86f2-3996e48420fe
 -- title:

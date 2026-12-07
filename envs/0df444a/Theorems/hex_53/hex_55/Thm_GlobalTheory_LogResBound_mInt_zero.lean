@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_55.Thm_GlobalTheory_LogResBound_mInt_zero
 -- name    : GlobalTheory.LogResBound.mInt_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:47:37.468813+00:00
 -- url     : https://prove2.me/theorems/53551b97-0b2d-5878-9deb-3dd84d8be8f6

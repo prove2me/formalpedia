@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9e.hex_fb.Def_LearnManip_vClosed
 -- name    : LearnManip_vClosed
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:01:03.876775+00:00
 -- url     : https://prove2.me/theorems/9efbeb7b-baf3-4e57-a464-2666e84af1bf
 -- title:

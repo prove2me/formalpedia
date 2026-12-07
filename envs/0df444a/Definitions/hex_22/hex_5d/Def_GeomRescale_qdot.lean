@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_22.hex_5d.Def_GeomRescale_qdot
 -- name    : GeomRescale_qdot
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:13:47.728099+00:00
 -- url     : https://prove2.me/theorems/225d4103-f4e3-405d-8fa9-31191d0530d2
 -- title:

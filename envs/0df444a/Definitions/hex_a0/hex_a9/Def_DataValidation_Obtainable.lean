@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a0.hex_a9.Def_DataValidation_Obtainable
 -- name    : DataValidation_Obtainable
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T05:46:22.997793+00:00
 -- url     : https://prove2.me/theorems/a0a9dc29-7773-4066-9a94-a2848f5ab6a1
 -- title:

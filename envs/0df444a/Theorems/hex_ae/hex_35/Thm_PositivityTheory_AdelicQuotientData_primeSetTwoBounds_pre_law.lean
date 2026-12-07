@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_35.Thm_PositivityTheory_AdelicQuotientData_primeSetTwoBounds_pre_law
 -- name    : PositivityTheory.AdelicQuotientData.primeSetTwoBounds.pre_law
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:40:13.667846+00:00
 -- url     : https://prove2.me/theorems/ae350555-0798-5619-bf2f-4a5da6233561

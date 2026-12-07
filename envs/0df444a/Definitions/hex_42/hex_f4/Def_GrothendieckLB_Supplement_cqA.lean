@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_42.hex_f4.Def_GrothendieckLB_Supplement_cqA
 -- name    : GrothendieckLB_Supplement_cqA
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T14:40:48.147979+00:00
 -- url     : https://prove2.me/theorems/42f4ab6c-b793-49a8-a72d-5ae59fc2ae22
 -- title:

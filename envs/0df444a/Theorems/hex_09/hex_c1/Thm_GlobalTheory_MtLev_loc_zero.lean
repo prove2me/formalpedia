@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_c1.Thm_GlobalTheory_MtLev_loc_zero
 -- name    : GlobalTheory.MtLev.loc_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T03:45:14.484006+00:00
 -- url     : https://prove2.me/theorems/09c13edc-eb33-51ca-a5e4-3a9f70b6d99e

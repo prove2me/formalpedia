@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_53.hex_53.Thm_SpectrumLB_lemma_6_2
 -- name    : SpectrumLB.lemma_6_2
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:36:40.762971+00:00
 -- url     : https://prove2.me/theorems/5353d9c8-c61c-49d1-bcf1-65ab22ac7913
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d8.hex_b9.Def_MemQueryFeas_game1Win
 -- name    : MemQueryFeas_game1Win
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:36:44.390247+00:00
 -- url     : https://prove2.me/theorems/d8b90b52-ef8e-4fb2-a26d-85300517f4cd
 -- title:

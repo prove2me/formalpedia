@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9d.hex_22.Def_QStateSearch_Supplement_qIdx
 -- name    : QStateSearch_Supplement_qIdx
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T00:06:20.912345+00:00
 -- url     : https://prove2.me/theorems/9d225cec-adcd-46ff-98ab-8678507776b7
 -- title:

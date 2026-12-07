@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_e3.hex_87.Thm_PerfCorrMSQ_theorem_2_star
 -- name    : PerfCorrMSQ.theorem_2_star
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:42:02.441494+00:00
 -- url     : https://prove2.me/theorems/e3876e87-74b4-4615-a81f-eaa8fb74001e
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_b4.hex_a2.Thm_BorderD4_proposition_4_13
 -- name    : BorderD4.proposition_4_13
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T15:58:34.265941+00:00
 -- url     : https://prove2.me/theorems/b4a2c305-15e4-479d-bc58-80323e096355
 -- title:

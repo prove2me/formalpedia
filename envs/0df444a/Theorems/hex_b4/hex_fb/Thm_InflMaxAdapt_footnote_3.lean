@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_b4.hex_fb.Thm_InflMaxAdapt_footnote_3
 -- name    : InflMaxAdapt.footnote_3
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T16:38:09.228133+00:00
 -- url     : https://prove2.me/theorems/b4fb4395-4e1d-48e4-bff0-a9b8092fbea3
 -- title:

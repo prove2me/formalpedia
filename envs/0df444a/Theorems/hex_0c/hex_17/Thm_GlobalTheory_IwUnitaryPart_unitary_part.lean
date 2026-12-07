@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_17.Thm_GlobalTheory_IwUnitaryPart_unitary_part
 -- name    : GlobalTheory.IwUnitaryPart.unitary_part
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T06:59:05.719559+00:00
 -- url     : https://prove2.me/theorems/0c173f50-93fc-5531-8190-6038385ca8f1

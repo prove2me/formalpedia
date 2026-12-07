@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_65.hex_c4.Thm_SqrtQueries_lemma_3_1
 -- name    : SqrtQueries.lemma_3_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T13:29:15.482203+00:00
 -- url     : https://prove2.me/theorems/65c4aa26-8743-43a1-a995-df4626bbebb6
 -- title:

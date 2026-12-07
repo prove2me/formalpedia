@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a5.hex_1d.Def_GroupIsoPoly_Supplement_FlagValid
 -- name    : GroupIsoPoly_Supplement_FlagValid
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T13:24:52.186563+00:00
 -- url     : https://prove2.me/theorems/a51d3d48-ac72-4224-8977-2794184a2922
 -- title:

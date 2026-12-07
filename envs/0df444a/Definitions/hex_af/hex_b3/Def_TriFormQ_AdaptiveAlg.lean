@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_af.hex_b3.Def_TriFormQ_AdaptiveAlg
 -- name    : TriFormQ_AdaptiveAlg
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T21:44:25.042961+00:00
 -- url     : https://prove2.me/theorems/afb3eef5-b707-4b3b-973f-836b7b85bbb9
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_97.hex_20.Def_InfHorizonVP_IsArcOn
 -- name    : InfHorizonVP_IsArcOn
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:16:20.144916+00:00
 -- url     : https://prove2.me/theorems/9720468e-0c91-4d38-a6d8-18eeed2274ef
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_79.hex_f7.Thm_TwoWayCVQKD_rateRR_hom_limit
 -- name    : TwoWayCVQKD.rateRR_hom_limit
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:50:17.191619+00:00
 -- url     : https://prove2.me/theorems/79f7900c-611a-4aad-9823-36fbfe11acfd
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b9.hex_e6.Def_MultiSelectPandora_delta
 -- name    : MultiSelectPandora_delta
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:16:41.478196+00:00
 -- url     : https://prove2.me/theorems/b9e68699-86a8-4937-b1c7-eb96beeec0cf
 -- title:

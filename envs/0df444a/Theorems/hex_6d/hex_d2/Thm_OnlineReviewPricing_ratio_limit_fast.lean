@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_6d.hex_d2.Thm_OnlineReviewPricing_ratio_limit_fast
 -- name    : OnlineReviewPricing.ratio_limit_fast
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T04:29:25.690208+00:00
 -- url     : https://prove2.me/theorems/6dd20ffc-5d4e-4fde-aa18-5adad8b15efb
 -- title:

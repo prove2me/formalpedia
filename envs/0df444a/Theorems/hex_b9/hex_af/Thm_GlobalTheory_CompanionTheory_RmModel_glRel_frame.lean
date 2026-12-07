@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_af.Thm_GlobalTheory_CompanionTheory_RmModel_glRel_frame
 -- name    : GlobalTheory.CompanionTheory.RmModel.glRel_frame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T05:10:56.376242+00:00
 -- url     : https://prove2.me/theorems/b9afffb7-f7d4-5bfa-9b0d-48096d044f19

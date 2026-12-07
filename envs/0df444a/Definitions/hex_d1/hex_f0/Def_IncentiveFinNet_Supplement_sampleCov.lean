@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d1.hex_f0.Def_IncentiveFinNet_Supplement_sampleCov
 -- name    : IncentiveFinNet_Supplement_sampleCov
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-27T02:36:46.941558+00:00
 -- url     : https://prove2.me/theorems/d1f02c34-8b6a-41f2-bf10-391f11ae2021
 -- title:

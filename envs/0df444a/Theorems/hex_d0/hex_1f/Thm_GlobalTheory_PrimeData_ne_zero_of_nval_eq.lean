@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_1f.Thm_GlobalTheory_PrimeData_ne_zero_of_nval_eq
 -- name    : GlobalTheory.PrimeData.ne_zero_of_nval_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:52:54.437985+00:00
 -- url     : https://prove2.me/theorems/d01f4849-a9e9-5800-8c8e-e565038587fa

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_a0.Thm_GlobalTheory_ChainEquiv_toMap_left
 -- name    : GlobalTheory.ChainEquiv.toMap_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:27:30.489147+00:00
 -- url     : https://prove2.me/theorems/34a0fae4-dedd-5bce-b57a-754e28c184de

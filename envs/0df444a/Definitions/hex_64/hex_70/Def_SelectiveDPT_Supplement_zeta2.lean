@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_64.hex_70.Def_SelectiveDPT_Supplement_zeta2
 -- name    : SelectiveDPT_Supplement_zeta2
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T00:27:06.101823+00:00
 -- url     : https://prove2.me/theorems/6470d3b0-552e-429d-9446-36e9ec4179d3
 -- title:

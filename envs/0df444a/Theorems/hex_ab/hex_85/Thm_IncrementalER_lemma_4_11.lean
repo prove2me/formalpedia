@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ab.hex_85.Thm_IncrementalER_lemma_4_11
 -- name    : IncrementalER.lemma_4_11
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T17:05:05.1455+00:00
 -- url     : https://prove2.me/theorems/ab856a95-1b57-436a-89e5-87eeb3278f70
 -- title:

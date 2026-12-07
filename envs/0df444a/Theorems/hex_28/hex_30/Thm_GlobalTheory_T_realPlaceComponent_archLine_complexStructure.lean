@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_30.Thm_GlobalTheory_T_realPlaceComponent_archLine_complexStructure
 -- name    : GlobalTheory.T.realPlaceComponent_archLine_complexStructure
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:20:37.13173+00:00
 -- url     : https://prove2.me/theorems/28308ab1-08e1-53d4-a710-29aa5587c87e

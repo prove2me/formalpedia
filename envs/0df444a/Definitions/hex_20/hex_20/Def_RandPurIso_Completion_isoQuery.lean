@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_20.hex_20.Def_RandPurIso_Completion_isoQuery
 -- name    : RandPurIso_Completion_isoQuery
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:29:59.835645+00:00
 -- url     : https://prove2.me/theorems/2020a72c-96fc-4f4e-a1ec-b355cf9891f8
 -- title:

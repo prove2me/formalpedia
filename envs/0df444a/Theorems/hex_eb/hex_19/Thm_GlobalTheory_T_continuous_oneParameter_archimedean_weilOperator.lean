@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_19.Thm_GlobalTheory_T_continuous_oneParameter_archimedean_weilOperator
 -- name    : GlobalTheory.T.continuous_oneParameter_archimedean_weilOperator
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T03:11:53.959239+00:00
 -- url     : https://prove2.me/theorems/eb196689-a21f-58d4-af51-61ce8a9fab2c

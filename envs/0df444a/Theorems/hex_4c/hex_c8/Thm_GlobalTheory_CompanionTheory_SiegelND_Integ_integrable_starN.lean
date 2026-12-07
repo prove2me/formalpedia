@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_c8.Thm_GlobalTheory_CompanionTheory_SiegelND_Integ_integrable_starN
 -- name    : GlobalTheory.CompanionTheory.SiegelND.Integ.integrable_starN
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-05T20:18:26.246479+00:00
 -- url     : https://prove2.me/theorems/4cc8f521-9d91-567d-9dc9-fa19106c7fce

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_2f.Thm_GlobalTheory_CuspCont_isCT_integral_of_regFam
 -- name    : GlobalTheory.CuspCont.isCT_integral_of_regFam
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:27:08.791012+00:00
 -- url     : https://prove2.me/theorems/4d2f2a97-fd62-5de9-864e-7044391c71f2

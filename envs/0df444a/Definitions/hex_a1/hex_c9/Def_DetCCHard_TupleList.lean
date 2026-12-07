@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a1.hex_c9.Def_DetCCHard_TupleList
 -- name    : DetCCHard_TupleList
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:36:10.525758+00:00
 -- url     : https://prove2.me/theorems/a1c907da-b219-49a9-86c0-e617a30ebfee
 -- title:

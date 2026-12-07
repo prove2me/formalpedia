@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0e.hex_4a.Def_KallMayerSLP_ICC_KAlpha
 -- name    : KallMayerSLP_ICC_KAlpha
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:11:39.702748+00:00
 -- url     : https://prove2.me/theorems/0e4acccb-2e5c-42a9-88a2-aa673c4e6d91
 -- title:

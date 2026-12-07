@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_45.hex_2d.Thm_L22EigEst_Supplement_theorem_9
 -- name    : L22EigEst.Supplement.theorem_9
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T12:37:47.256204+00:00
 -- url     : https://prove2.me/theorems/452d05f8-b0fc-47f2-b90a-72d19356a254
 -- title:

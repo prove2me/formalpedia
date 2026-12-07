@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_1c.Thm_GlobalTheory_HermCoords_exists_herm_pair_coords
 -- name    : GlobalTheory.HermCoords.exists_herm_pair_coords
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T03:18:54.356128+00:00
 -- url     : https://prove2.me/theorems/691c4aab-949b-59be-a870-47471148ea25

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_0e.hex_c7.Thm_FasterPrimeEnum_Supplement_theorem_4_24
 -- name    : FasterPrimeEnum.Supplement.theorem_4_24
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T05:52:02.427508+00:00
 -- url     : https://prove2.me/theorems/0ec7f8fd-2ea9-4f7a-8fa2-c3ae84062df0
 -- title:

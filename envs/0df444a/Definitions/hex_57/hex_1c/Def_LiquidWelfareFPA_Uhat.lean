@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_57.hex_1c.Def_LiquidWelfareFPA_Uhat
 -- name    : LiquidWelfareFPA_Uhat
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T05:33:37.196534+00:00
 -- url     : https://prove2.me/theorems/571c2230-b7e0-4d25-b970-ca881c57a8f7
 -- title:

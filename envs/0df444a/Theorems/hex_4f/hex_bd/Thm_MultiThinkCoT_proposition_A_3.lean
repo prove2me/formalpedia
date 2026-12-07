@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_4f.hex_bd.Thm_MultiThinkCoT_proposition_A_3
 -- name    : MultiThinkCoT.proposition_A_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-12T06:40:29.947294+00:00
 -- url     : https://prove2.me/theorems/4fbd9c7c-5662-4673-a971-83f505aff88e
 -- title:

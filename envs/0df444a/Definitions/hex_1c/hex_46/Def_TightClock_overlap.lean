@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_1c.hex_46.Def_TightClock_overlap
 -- name    : TightClock_overlap
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T04:38:44.677984+00:00
 -- url     : https://prove2.me/theorems/1c469e59-f32d-445d-8846-7519f66aeb0f
 -- title:

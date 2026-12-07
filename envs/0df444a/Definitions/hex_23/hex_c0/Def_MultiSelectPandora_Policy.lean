@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_23.hex_c0.Def_MultiSelectPandora_Policy
 -- name    : MultiSelectPandora_Policy
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:03:03.040935+00:00
 -- url     : https://prove2.me/theorems/23c0cc21-2200-491e-8ec0-bde549fe5f19
 -- title:

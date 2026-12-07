@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_16.Thm_GlobalTheory_CompanionTheory_JoinInfProof_sum_tw
 -- name    : GlobalTheory.CompanionTheory.JoinInfProof.sum_tw
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T07:23:59.317334+00:00
 -- url     : https://prove2.me/theorems/7516128d-a298-5299-ac16-89bf589c6fce

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0a.hex_1a.Def_LaconicBarrier_Supplement_SecureHonestAd
 -- name    : LaconicBarrier_Supplement_SecureHonestAd
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T06:30:44.266803+00:00
 -- url     : https://prove2.me/theorems/0a1a7ddd-ed0d-4651-a7bf-7f2c80d5456c
 -- title:

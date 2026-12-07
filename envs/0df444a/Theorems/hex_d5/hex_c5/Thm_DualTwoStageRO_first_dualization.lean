@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_d5.hex_c5.Thm_DualTwoStageRO_first_dualization
 -- name    : DualTwoStageRO.first_dualization
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:50:01.064168+00:00
 -- url     : https://prove2.me/theorems/d5c52056-0884-436f-9d60-b23c1beb446b
 -- title:

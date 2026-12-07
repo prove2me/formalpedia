@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_62.hex_ff.Def_InflMaxAdapt_Policy_run
 -- name    : InflMaxAdapt_Policy_run
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T16:33:19.478198+00:00
 -- url     : https://prove2.me/theorems/62fff89a-be70-483c-81e1-625c82e04621
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_28.hex_5d.Def_QAdvFew_PoQOracle_Circuit
 -- name    : QAdvFew_PoQOracle_Circuit
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:48:53.012611+00:00
 -- url     : https://prove2.me/theorems/285d9c5f-8b12-4213-bb9e-3de2108871f3
 -- title:

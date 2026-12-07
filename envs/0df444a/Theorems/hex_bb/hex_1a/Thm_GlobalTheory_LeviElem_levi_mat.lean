@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_1a.Thm_GlobalTheory_LeviElem_levi_mat
 -- name    : GlobalTheory.LeviElem.levi_mat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-05T22:43:03.589477+00:00
 -- url     : https://prove2.me/theorems/bb1afc4d-e44a-5671-a031-2331e782ff8a

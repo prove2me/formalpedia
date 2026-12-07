@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_07.hex_3b.Def_RockafellianRelax_Supplement_supportApprox
 -- name    : RockafellianRelax_Supplement_supportApprox
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-27T03:14:22.732189+00:00
 -- url     : https://prove2.me/theorems/073b520e-3ddd-516b-a60d-8c5d2c915d6e
 -- title:

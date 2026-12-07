@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_01.hex_5d.Def_SecondBestMatch_contractRegion
 -- name    : SecondBestMatch_contractRegion
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T17:15:51.562458+00:00
 -- url     : https://prove2.me/theorems/015d9e85-53d1-4434-a08c-3da1d2a4cb17
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_32.hex_a2.Def_TolProdTest_fprod
 -- name    : TolProdTest_fprod
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T03:25:32.32118+00:00
 -- url     : https://prove2.me/theorems/32a27087-0036-44a4-9e71-62c5c7d39abd
 -- title:

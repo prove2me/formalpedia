@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_6a.hex_98.Def_FourierEntropyApprox_Supplement_Huv
 -- name    : FourierEntropyApprox_Supplement_Huv
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T10:05:32.211959+00:00
 -- url     : https://prove2.me/theorems/6a98febb-1ce4-41b2-b583-ab6c8d77155d
 -- title:

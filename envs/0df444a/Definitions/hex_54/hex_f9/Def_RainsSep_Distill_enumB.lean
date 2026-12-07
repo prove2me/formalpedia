@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_54.hex_f9.Def_RainsSep_Distill_enumB
 -- name    : RainsSep_Distill_enumB
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T15:59:08.776333+00:00
 -- url     : https://prove2.me/theorems/54f930d0-c8c3-42bf-84a1-3811529c60a3
 -- title:

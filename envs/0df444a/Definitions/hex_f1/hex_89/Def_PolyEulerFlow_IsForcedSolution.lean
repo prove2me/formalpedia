@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f1.hex_89.Def_PolyEulerFlow_IsForcedSolution
 -- name    : PolyEulerFlow_IsForcedSolution
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T07:19:21.049358+00:00
 -- url     : https://prove2.me/theorems/f1898652-74cb-4844-baff-dbe219792541
 -- title:

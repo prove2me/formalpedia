@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_14.Thm_GlobalTheory_CompanionTheory_WeilSiegel_FreeFibPos_fibre_ne_zero
 -- name    : GlobalTheory.CompanionTheory.WeilSiegel.FreeFibPos.fibre_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T03:05:39.98373+00:00
 -- url     : https://prove2.me/theorems/aa147db1-3966-508b-a966-d2e521a0d70e

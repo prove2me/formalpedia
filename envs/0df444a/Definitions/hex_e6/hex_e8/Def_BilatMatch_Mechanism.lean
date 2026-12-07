@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e6.hex_e8.Def_BilatMatch_Mechanism
 -- name    : BilatMatch_Mechanism
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T04:07:54.238025+00:00
 -- url     : https://prove2.me/theorems/e6e8b4c7-4104-45b6-892a-edc349125818
 -- title:

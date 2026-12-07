@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_2c.hex_10.Def_VecBalPoly_step
 -- name    : VecBalPoly_step
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T23:13:17.030249+00:00
 -- url     : https://prove2.me/theorems/2c109907-8ef1-4610-af6e-8ba706100f73
 -- title:

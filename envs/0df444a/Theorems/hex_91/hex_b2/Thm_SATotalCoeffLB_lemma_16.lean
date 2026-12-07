@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_91.hex_b2.Thm_SATotalCoeffLB_lemma_16
 -- name    : SATotalCoeffLB.lemma_16
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T17:20:57.142494+00:00
 -- url     : https://prove2.me/theorems/91b26eb1-98b7-4e6a-a659-167ebcf66625
 -- title:

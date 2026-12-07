@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d1.hex_2a.Def_OrderedExperts_Supplement_fullExpLoss
 -- name    : OrderedExperts_Supplement_fullExpLoss
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-18T06:35:54.744192+00:00
 -- url     : https://prove2.me/theorems/d12a71b5-b58a-4805-a7b5-abdcfb5d7694
 -- title:

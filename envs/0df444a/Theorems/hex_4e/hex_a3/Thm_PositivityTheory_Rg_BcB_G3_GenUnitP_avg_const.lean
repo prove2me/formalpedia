@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_a3.Thm_PositivityTheory_Rg_BcB_G3_GenUnitP_avg_const
 -- name    : PositivityTheory.Rg.BcB.G3.GenUnitP.avg_const
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:31:53.743207+00:00
 -- url     : https://prove2.me/theorems/4ea38ba2-3151-5f9c-91de-6c3f05f48937

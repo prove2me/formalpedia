@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4a.hex_e6.Def_BauerleRiederMDP_FiniteHorizon_markovRule
 -- name    : BauerleRiederMDP_FiniteHorizon_markovRule
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:24:09.897275+00:00
 -- url     : https://prove2.me/theorems/4ae64eaf-663c-43b3-95bc-12681b7cfd7b
 -- title:

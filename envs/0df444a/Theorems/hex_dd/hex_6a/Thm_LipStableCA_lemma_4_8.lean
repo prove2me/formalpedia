@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_dd.hex_6a.Thm_LipStableCA_lemma_4_8
 -- name    : LipStableCA.lemma_4_8
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T20:53:26.328976+00:00
 -- url     : https://prove2.me/theorems/dd6ae3b7-fc38-4b4b-83c0-9a47bc99fb62
 -- title:

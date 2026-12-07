@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_86.hex_96.Thm_ZeroOneSCO_quadratic_step
 -- name    : ZeroOneSCO.quadratic_step
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:53:16.395503+00:00
 -- url     : https://prove2.me/theorems/86967b1a-bcb1-41c4-b246-57cd85ea5a0a
 -- title:

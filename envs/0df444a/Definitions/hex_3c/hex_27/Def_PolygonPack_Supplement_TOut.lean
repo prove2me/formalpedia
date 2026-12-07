@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3c.hex_27.Def_PolygonPack_Supplement_TOut
 -- name    : PolygonPack_Supplement_TOut
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T07:13:18.438517+00:00
 -- url     : https://prove2.me/theorems/3c271f33-b45a-4d30-acbf-35fbc7f844c5
 -- title:

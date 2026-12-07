@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_fa.hex_6c.Def_CombOpt_SpanningTree_Graph_SpanConnected
 -- name    : CombOpt_SpanningTree_Graph_SpanConnected
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:02:47.446395+00:00
 -- url     : https://prove2.me/theorems/fa6c71d1-9657-429f-99c4-c1a64d5ac541
 -- title:

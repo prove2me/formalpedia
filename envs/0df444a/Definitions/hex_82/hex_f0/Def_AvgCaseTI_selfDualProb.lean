@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_82.hex_f0.Def_AvgCaseTI_selfDualProb
 -- name    : AvgCaseTI_selfDualProb
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:42:30.707524+00:00
 -- url     : https://prove2.me/theorems/82f0d9f9-0dc2-40b0-8d25-07cebf2fb3d8
 -- title:

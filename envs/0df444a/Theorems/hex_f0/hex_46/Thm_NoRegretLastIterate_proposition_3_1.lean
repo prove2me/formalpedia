@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_f0.hex_46.Thm_NoRegretLastIterate_proposition_3_1
 -- name    : NoRegretLastIterate.proposition_3_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T13:33:52.926154+00:00
 -- url     : https://prove2.me/theorems/f0468554-d3c8-4185-9c77-1e4d837d4205
 -- title:

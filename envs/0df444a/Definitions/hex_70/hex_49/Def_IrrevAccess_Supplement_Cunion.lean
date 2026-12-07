@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_70.hex_49.Def_IrrevAccess_Supplement_Cunion
 -- name    : IrrevAccess_Supplement_Cunion
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T03:57:23.251311+00:00
 -- url     : https://prove2.me/theorems/7049cda5-e4d4-491c-8119-68cc08578f78
 -- title:

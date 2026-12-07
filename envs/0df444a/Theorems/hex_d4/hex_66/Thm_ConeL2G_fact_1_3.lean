@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_d4.hex_66.Thm_ConeL2G_fact_1_3
 -- name    : ConeL2G.fact_1_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T00:42:52.823447+00:00
 -- url     : https://prove2.me/theorems/d466d6dc-de48-4b87-8074-1e8e00293cec
 -- title:

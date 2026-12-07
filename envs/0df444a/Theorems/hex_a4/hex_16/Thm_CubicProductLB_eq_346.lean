@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_a4.hex_16.Thm_CubicProductLB_eq_346
 -- name    : CubicProductLB.eq_346
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:22:36.295818+00:00
 -- url     : https://prove2.me/theorems/a416e52e-fe8f-4eb9-93d7-9246db6ac04f
 -- title:

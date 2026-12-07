@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_8f.hex_a7.Def_TwoFoldOPI_pairConfig
 -- name    : TwoFoldOPI_pairConfig
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:43:51.672076+00:00
 -- url     : https://prove2.me/theorems/8fa7948d-5272-4c64-8acb-fb5846fba3f2
 -- title:

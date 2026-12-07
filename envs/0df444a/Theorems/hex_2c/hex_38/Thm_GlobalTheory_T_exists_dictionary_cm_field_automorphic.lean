@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_38.Thm_GlobalTheory_T_exists_dictionary_cm_field_automorphic
 -- name    : GlobalTheory.T.exists_dictionary_cm_field_automorphic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:05:27.775685+00:00
 -- url     : https://prove2.me/theorems/2c38796b-6ffe-5674-b136-c4b50d45e4d2

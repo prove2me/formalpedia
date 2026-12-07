@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_90.hex_6b.Thm_EvasivePatterns_theorem_4_2
 -- name    : EvasivePatterns.theorem_4_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T22:31:26.705985+00:00
 -- url     : https://prove2.me/theorems/906b05e2-a8e3-456a-a1a4-a06fb1145316
 -- title:

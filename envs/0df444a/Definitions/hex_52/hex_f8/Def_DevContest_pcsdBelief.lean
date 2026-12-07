@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_52.hex_f8.Def_DevContest_pcsdBelief
 -- name    : DevContest_pcsdBelief
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:49:38.273371+00:00
 -- url     : https://prove2.me/theorems/52f8b20e-50e5-4cbf-8078-9f86d1ea31b7
 -- title:

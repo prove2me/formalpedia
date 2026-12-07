@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_35.hex_e4.Thm_AsymSpecConn_tensor_strassen_semiring
 -- name    : AsymSpecConn.tensor_strassen_semiring
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T06:41:10.84091+00:00
 -- url     : https://prove2.me/theorems/35e4cdbc-0a09-45c5-9998-4e61e2313195
 -- title:

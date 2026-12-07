@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c7.hex_18.Thm_ElimAgree_Supplement_theorem_B_1
 -- name    : ElimAgree.Supplement.theorem_B_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T04:41:31.433204+00:00
 -- url     : https://prove2.me/theorems/c7184b24-c838-4d51-8797-26f2ea97b9f6
 -- title:

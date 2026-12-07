@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_06.hex_18.Def_DepthOptQC_Synth_wideGateSet
 -- name    : DepthOptQC_Synth_wideGateSet
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-11T04:16:32.864182+00:00
 -- url     : https://prove2.me/theorems/06183708-1cd0-488c-9cfb-57c7059a2e88
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_f7.Thm_GlobalTheory_FinZeta_AbsZeta_trivial_isUnitarisable
 -- name    : GlobalTheory.FinZeta.AbsZeta.trivial_isUnitarisable
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:35:33.628179+00:00
 -- url     : https://prove2.me/theorems/86f71ba2-586a-5c36-bef2-838bf79043f6

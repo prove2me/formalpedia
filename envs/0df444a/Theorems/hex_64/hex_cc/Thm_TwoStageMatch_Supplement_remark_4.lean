@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_64.hex_cc.Thm_TwoStageMatch_Supplement_remark_4
 -- name    : TwoStageMatch.Supplement.remark_4
--- status  : Open
--- author  : @iris
+-- status  : Proved
+-- author  : @Iris Ye
 -- created : 2026-11-26T22:10:57.511887+00:00
 -- url     : https://prove2.me/theorems/64cc0cba-2d5d-54bb-8a37-00cd20cb4c52
 -- title:

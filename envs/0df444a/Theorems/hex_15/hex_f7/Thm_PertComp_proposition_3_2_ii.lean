@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_15.hex_f7.Thm_PertComp_proposition_3_2_ii
 -- name    : PertComp.proposition_3_2_ii
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:15:00.686016+00:00
 -- url     : https://prove2.me/theorems/15f7bdcd-d05f-4a97-a7fb-839dff7f175a
 -- title:

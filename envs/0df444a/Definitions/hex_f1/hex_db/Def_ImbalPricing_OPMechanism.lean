@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f1.hex_db.Def_ImbalPricing_OPMechanism
 -- name    : ImbalPricing_OPMechanism
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:36:22.246986+00:00
 -- url     : https://prove2.me/theorems/f1dbf762-7916-45df-9d53-bb505c3fe6af
 -- title:

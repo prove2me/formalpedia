@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_62.hex_5a.Def_MVBlossoms_IsOuter
 -- name    : MVBlossoms_IsOuter
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:40:13.406019+00:00
 -- url     : https://prove2.me/theorems/625a0f48-ab7d-49ed-b192-c7a679764f02
 -- title:

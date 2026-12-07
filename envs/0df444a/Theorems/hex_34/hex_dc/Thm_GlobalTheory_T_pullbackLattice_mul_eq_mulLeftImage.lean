@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_dc.Thm_GlobalTheory_T_pullbackLattice_mul_eq_mulLeftImage
 -- name    : GlobalTheory.T.pullbackLattice_mul_eq_mulLeftImage
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:09:01.775124+00:00
 -- url     : https://prove2.me/theorems/34dc2c00-5e55-5b9a-9e28-355c8340ebad

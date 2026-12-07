@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_54.Thm_GlobalTheory_T_divisible_algClosure_of_kills_torsion_sepClosed
 -- name    : GlobalTheory.T.divisible_algClosure_of_kills_torsion_sepClosed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:04:51.461277+00:00
 -- url     : https://prove2.me/theorems/0e547517-67cd-5a75-8873-6d59c8fd7f1d

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_7a.hex_f8.Thm_PolySampIso_fact_2
 -- name    : PolySampIso.fact_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:27:08.27172+00:00
 -- url     : https://prove2.me/theorems/7af86f51-6bac-4a37-896b-68258bdc12b7
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_21.hex_66.Thm_ApproxVI_lemma_7
 -- name    : ApproxVI.lemma_7
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:14:28.741034+00:00
 -- url     : https://prove2.me/theorems/2166c5a1-2df1-431a-aaae-b4fbc8e75d55
 -- title:

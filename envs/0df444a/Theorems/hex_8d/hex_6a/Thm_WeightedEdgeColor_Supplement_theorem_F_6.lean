@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_8d.hex_6a.Thm_WeightedEdgeColor_Supplement_theorem_F_6
 -- name    : WeightedEdgeColor.Supplement.theorem_F_6
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T04:42:35.090072+00:00
 -- url     : https://prove2.me/theorems/8d6aaf45-c505-42f3-b697-29e02b681104
 -- title:

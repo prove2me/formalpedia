@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_1e.hex_7c.Def_CritContracts_SSParams
 -- name    : CritContracts_SSParams
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T21:43:35.090399+00:00
 -- url     : https://prove2.me/theorems/1e7c7db3-28cb-411c-85fa-ad3ead3dc667
 -- title:

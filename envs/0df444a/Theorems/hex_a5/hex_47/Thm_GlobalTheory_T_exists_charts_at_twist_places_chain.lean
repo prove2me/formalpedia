@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_47.Thm_GlobalTheory_T_exists_charts_at_twist_places_chain
 -- name    : GlobalTheory.T.exists_charts_at_twist_places_chain
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-05T23:08:46.123659+00:00
 -- url     : https://prove2.me/theorems/a5475d46-f553-5c6c-a390-09bc25d46322

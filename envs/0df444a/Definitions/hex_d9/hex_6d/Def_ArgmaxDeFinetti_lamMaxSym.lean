@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d9.hex_6d.Def_ArgmaxDeFinetti_lamMaxSym
 -- name    : ArgmaxDeFinetti_lamMaxSym
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:41:57.952317+00:00
 -- url     : https://prove2.me/theorems/d96ddb26-836a-41c0-a437-67c1671c5fca
 -- title:

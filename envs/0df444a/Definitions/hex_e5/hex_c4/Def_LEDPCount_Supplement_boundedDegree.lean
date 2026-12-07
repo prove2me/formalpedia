@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e5.hex_c4.Def_LEDPCount_Supplement_boundedDegree
 -- name    : LEDPCount_Supplement_boundedDegree
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T02:57:17.266044+00:00
 -- url     : https://prove2.me/theorems/e5c4b40a-3c23-4099-aa3a-5971e46febf8
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_03.hex_ce.Def_OrderedExperts_chainPt
 -- name    : OrderedExperts_chainPt
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:34:36.17627+00:00
 -- url     : https://prove2.me/theorems/03ce6e75-6560-4028-97c7-3c2854885f1c
 -- title:

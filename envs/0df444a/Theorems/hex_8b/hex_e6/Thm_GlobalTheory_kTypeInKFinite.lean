@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_e6.Thm_GlobalTheory_kTypeInKFinite
 -- name    : GlobalTheory.kTypeInKFinite
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-05T19:13:05.046796+00:00
 -- url     : https://prove2.me/theorems/8be64d15-53de-5af0-805a-084a76ee1c4c

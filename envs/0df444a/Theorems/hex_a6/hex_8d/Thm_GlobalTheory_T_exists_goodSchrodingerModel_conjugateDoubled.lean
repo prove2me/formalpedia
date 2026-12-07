@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a6.hex_8d.Thm_GlobalTheory_T_exists_goodSchrodingerModel_conjugateDoubled
 -- name    : GlobalTheory.T.exists_goodSchrodingerModel_conjugateDoubled
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-05T23:09:04.313845+00:00
 -- url     : https://prove2.me/theorems/a68dec81-6ce4-59e9-91ac-f7db51f4afb9

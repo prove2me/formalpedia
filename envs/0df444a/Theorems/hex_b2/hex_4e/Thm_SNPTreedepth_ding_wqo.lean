@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_b2.hex_4e.Thm_SNPTreedepth_ding_wqo
 -- name    : SNPTreedepth.ding_wqo
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:27:07.755472+00:00
 -- url     : https://prove2.me/theorems/b24eac86-9d3d-4ba2-a73a-327ef9c09003
 -- title:

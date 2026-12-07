@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e7.hex_c2.Def_RSCapacity_AffineGeometry
 -- name    : RSCapacity_AffineGeometry
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T11:27:56.289201+00:00
 -- url     : https://prove2.me/theorems/e7c2859a-3cc4-4a26-bd02-9c07310fea5c
 -- title:

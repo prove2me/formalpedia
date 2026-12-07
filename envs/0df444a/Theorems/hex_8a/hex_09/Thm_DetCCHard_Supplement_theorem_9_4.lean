@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_8a.hex_09.Thm_DetCCHard_Supplement_theorem_9_4
 -- name    : DetCCHard.Supplement.theorem_9_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T05:00:30.704983+00:00
 -- url     : https://prove2.me/theorems/8a093ea0-03bd-4405-816e-d40ed7a02aa0
 -- title:

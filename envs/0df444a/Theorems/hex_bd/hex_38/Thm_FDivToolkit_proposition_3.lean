@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_bd.hex_38.Thm_FDivToolkit_proposition_3
 -- name    : FDivToolkit.proposition_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:23:04.476787+00:00
 -- url     : https://prove2.me/theorems/bd38de71-7d13-4df8-91e6-6aa1239650bd
 -- title:

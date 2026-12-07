@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b8.hex_6d.Def_TIESched_interaction
 -- name    : TIESched_interaction
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T00:45:55.929384+00:00
 -- url     : https://prove2.me/theorems/b86db9f8-d39f-45a4-95e1-e9e10d385248
 -- title:

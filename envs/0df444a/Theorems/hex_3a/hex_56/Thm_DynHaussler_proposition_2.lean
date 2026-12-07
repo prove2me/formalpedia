@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_3a.hex_56.Thm_DynHaussler_proposition_2
 -- name    : DynHaussler.proposition_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:35:32.558201+00:00
 -- url     : https://prove2.me/theorems/3a56163b-3102-4fe7-8fd4-9bd3700dce90
 -- title:

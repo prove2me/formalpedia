@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_73.Thm_GlobalTheory_SkewSplitDual_hE_transpose
 -- name    : GlobalTheory.SkewSplitDual.hE_transpose
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:58:47.242697+00:00
 -- url     : https://prove2.me/theorems/8573c87a-7b9d-5599-9ae9-5ce62037b2d5

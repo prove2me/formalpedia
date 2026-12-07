@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c0.hex_7e.Thm_CardinalMatching_lemma_19
 -- name    : CardinalMatching.lemma_19
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:30:10.1192+00:00
 -- url     : https://prove2.me/theorems/c07efa5f-5f20-47c5-9d65-b9661991499c
 -- title:

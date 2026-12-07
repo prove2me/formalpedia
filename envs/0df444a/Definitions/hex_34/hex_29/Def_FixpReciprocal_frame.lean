@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_34.hex_29.Def_FixpReciprocal_frame
 -- name    : FixpReciprocal_frame
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:45:29.114359+00:00
 -- url     : https://prove2.me/theorems/3429162b-1cac-4bef-8db5-f9788854e042
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a1.hex_84.Def_CompNonlocal_Certificate_prepJoint
 -- name    : CompNonlocal_Certificate_prepJoint
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:47:07.205952+00:00
 -- url     : https://prove2.me/theorems/a184a541-f1da-44b0-9725-ffa089be1390
 -- title:

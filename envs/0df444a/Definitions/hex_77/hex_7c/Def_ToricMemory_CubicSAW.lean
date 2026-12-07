@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_77.hex_7c.Def_ToricMemory_CubicSAW
 -- name    : ToricMemory_CubicSAW
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T15:20:48.834305+00:00
 -- url     : https://prove2.me/theorems/777cf0f4-04bf-4195-802c-5232fc1e4b23
 -- title:

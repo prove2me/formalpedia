@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_39.hex_64.Def_DattaDiscord_measuredCondEntropy
 -- name    : DattaDiscord_measuredCondEntropy
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T15:22:39.982014+00:00
 -- url     : https://prove2.me/theorems/3964cf49-c5ad-4bcb-9bd4-c5b176a2e1cb
 -- title:

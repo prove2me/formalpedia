@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_89.hex_8a.Thm_MosonyiPetz_proposition_4
 -- name    : MosonyiPetz.proposition_4
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:42:56.167729+00:00
 -- url     : https://prove2.me/theorems/898a6575-616e-4c11-87aa-6fb567d0d6a8
 -- title:

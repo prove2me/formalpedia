@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ee.hex_bb.Thm_LongShortSI_hhat_threshold
 -- name    : LongShortSI.hhat_threshold
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:26:49.118496+00:00
 -- url     : https://prove2.me/theorems/eebbeaa7-fa01-40e3-abf3-94bb059d8a7c
 -- title:

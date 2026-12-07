@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_08.hex_69.Def_KMeansTaper_CertC
 -- name    : KMeansTaper_CertC
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T17:05:06.682169+00:00
 -- url     : https://prove2.me/theorems/0869a6bf-e2f8-47db-afe2-30a5d067d3fd
 -- title:

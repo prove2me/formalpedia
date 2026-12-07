@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c4.hex_3e.Def_EulerSparsify_projMat
 -- name    : EulerSparsify_projMat
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:31:24.410565+00:00
 -- url     : https://prove2.me/theorems/c43e4eea-3ae5-42ca-8859-964e51fc3f65
 -- title:

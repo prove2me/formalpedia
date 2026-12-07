@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_f9.hex_67.Thm_MarkovSA_theorem_2_1
 -- name    : MarkovSA.theorem_2_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:52:32.113216+00:00
 -- url     : https://prove2.me/theorems/f9676510-614c-4389-9b81-15f930f8e412
 -- title:

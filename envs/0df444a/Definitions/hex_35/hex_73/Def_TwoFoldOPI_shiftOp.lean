@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_35.hex_73.Def_TwoFoldOPI_shiftOp
 -- name    : TwoFoldOPI_shiftOp
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:43:24.741519+00:00
 -- url     : https://prove2.me/theorems/35730dc4-7477-49ee-9c4f-44d904b803b4
 -- title:

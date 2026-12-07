@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_04.hex_fe.Def_GuhaBroadcast_holevo
 -- name    : GuhaBroadcast_holevo
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T15:24:29.383598+00:00
 -- url     : https://prove2.me/theorems/04fe3ba6-c7fd-45e8-8d5f-a4dca44c0faa
 -- title:

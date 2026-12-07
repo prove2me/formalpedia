@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_01.hex_10.Def_FiniteMemPOMDP_IsEpsOptimal
 -- name    : FiniteMemPOMDP_IsEpsOptimal
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:33:03.315442+00:00
 -- url     : https://prove2.me/theorems/01108b2a-7a48-47af-af18-d26e17a33e80
 -- title:

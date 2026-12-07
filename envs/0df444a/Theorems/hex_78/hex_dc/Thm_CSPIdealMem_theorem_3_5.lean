@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_78.hex_dc.Thm_CSPIdealMem_theorem_3_5
 -- name    : CSPIdealMem.theorem_3_5
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T08:29:41.664734+00:00
 -- url     : https://prove2.me/theorems/78dc9046-637e-4255-8c9a-e6b13746ec8f
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_75.hex_30.Def_IntervalToDynamic_LossClass
 -- name    : IntervalToDynamic_LossClass
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:21:39.551098+00:00
 -- url     : https://prove2.me/theorems/7530443a-375d-47ed-80c1-054f8d5ee042
 -- title:

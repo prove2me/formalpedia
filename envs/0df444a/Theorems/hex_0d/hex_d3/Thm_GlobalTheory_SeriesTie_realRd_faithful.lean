@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_d3.Thm_GlobalTheory_SeriesTie_realRd_faithful
 -- name    : GlobalTheory.SeriesTie.realRd_faithful
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T00:40:22.677533+00:00
 -- url     : https://prove2.me/theorems/0dd3f819-f622-57ab-b18e-06c54be1c32b

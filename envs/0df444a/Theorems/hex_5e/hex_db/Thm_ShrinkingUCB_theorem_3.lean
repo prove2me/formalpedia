@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_5e.hex_db.Thm_ShrinkingUCB_theorem_3
 -- name    : ShrinkingUCB.theorem_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:20:13.223819+00:00
 -- url     : https://prove2.me/theorems/5edbd61b-9053-4ff2-b66c-c97a30db7ad1
 -- title:

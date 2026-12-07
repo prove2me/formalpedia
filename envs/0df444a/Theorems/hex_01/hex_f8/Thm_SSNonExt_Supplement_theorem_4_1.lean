@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_01.hex_f8.Thm_SSNonExt_Supplement_theorem_4_1
 -- name    : SSNonExt.Supplement.theorem_4_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T18:57:46.539228+00:00
 -- url     : https://prove2.me/theorems/01f89108-7fab-45c0-beca-5958e5563cd0
 -- title:

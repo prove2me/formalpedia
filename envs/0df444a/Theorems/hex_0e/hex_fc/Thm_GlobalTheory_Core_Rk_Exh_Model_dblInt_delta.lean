@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_fc.Thm_GlobalTheory_Core_Rk_Exh_Model_dblInt_delta
 -- name    : GlobalTheory.Core.Rk.Exh.Model.dblInt_delta
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:28:01.920579+00:00
 -- url     : https://prove2.me/theorems/0efcf651-465c-5e88-9c58-3b106e7c2d03

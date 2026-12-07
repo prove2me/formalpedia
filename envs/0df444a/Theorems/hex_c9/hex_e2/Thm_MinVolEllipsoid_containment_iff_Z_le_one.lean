@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c9.hex_e2.Thm_MinVolEllipsoid_containment_iff_Z_le_one
 -- name    : MinVolEllipsoid.containment_iff_Z_le_one
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:44:39.025261+00:00
 -- url     : https://prove2.me/theorems/c9e28257-dfb4-4005-a2ec-cc50a282a1c7
 -- title:

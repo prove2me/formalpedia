@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b6.hex_4d.Def_GradedReserve_IsValueDensity
 -- name    : GradedReserve_IsValueDensity
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:28:43.022858+00:00
 -- url     : https://prove2.me/theorems/b64d6f93-d398-4187-8fd6-146d031fac91
 -- title:

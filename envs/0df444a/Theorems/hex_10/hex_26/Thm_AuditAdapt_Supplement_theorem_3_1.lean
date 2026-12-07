@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_10.hex_26.Thm_AuditAdapt_Supplement_theorem_3_1
 -- name    : AuditAdapt.Supplement.theorem_3_1
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T19:36:42.058498+00:00
 -- url     : https://prove2.me/theorems/10261e8c-15a7-45b3-be61-d1994969e8fd
 -- title:

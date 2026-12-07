@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_bf.Thm_GlobalTheory_RawLift_RealLowRed_realLow_of_ext
 -- name    : GlobalTheory.RawLift.RealLowRed.realLow_of_ext
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-05T20:46:10.717522+00:00
 -- url     : https://prove2.me/theorems/ccbf1d57-7262-5d3e-8130-9c0997e73bdc

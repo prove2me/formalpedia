@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e1.hex_c4.Def_TolProdTest_omegaHi
 -- name    : TolProdTest_omegaHi
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T03:26:14.904845+00:00
 -- url     : https://prove2.me/theorems/e1c463a8-985f-4d4a-9336-cab78ef48ef4
 -- title:

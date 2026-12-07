@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_ab.Thm_GlobalTheory_DistRel_datum_rel
 -- name    : GlobalTheory.DistRel.datum_rel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T04:26:42.030577+00:00
 -- url     : https://prove2.me/theorems/9babc238-efcb-5487-99ca-7b66dbe55325

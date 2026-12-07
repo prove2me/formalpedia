@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ad.hex_0b.Def_GevreyGibbsSep_finalState
 -- name    : GevreyGibbsSep_finalState
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T16:43:38.605132+00:00
 -- url     : https://prove2.me/theorems/ad0bf815-4202-467b-b98c-ecef4c0e75a2
 -- title:

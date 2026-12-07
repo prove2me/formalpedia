@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_95.hex_b4.Thm_HardCoreBochner_theorem_1_2_display
 -- name    : HardCoreBochner.theorem_1_2_display
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T17:32:21.281922+00:00
 -- url     : https://prove2.me/theorems/95b4197b-0db6-4e7a-8c14-52fb6129061b
 -- title:

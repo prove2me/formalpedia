@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_09.Thm_GlobalTheory_FrameColSmul_colMul_mem_of_span
 -- name    : GlobalTheory.FrameColSmul.colMul_mem_of_span
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:40:15.084135+00:00
 -- url     : https://prove2.me/theorems/7a094902-5d00-5a6a-8786-5f4aa4bf0a62

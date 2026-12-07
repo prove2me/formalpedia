@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_40.hex_1c.Def_BauerleRiederMDP_LQ_Supplement_JumpMarket_bfun
 -- name    : BauerleRiederMDP_LQ_Supplement_JumpMarket_bfun
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-26T23:12:01.930102+00:00
 -- url     : https://prove2.me/theorems/401c4a51-8335-5658-b851-a6c5f5b0e1b6
 -- title:

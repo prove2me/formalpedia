@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_03.hex_c1.Thm_MatroidSensOracle_Supplement_theorem_6_10
 -- name    : MatroidSensOracle.Supplement.theorem_6_10
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T03:15:52.867287+00:00
 -- url     : https://prove2.me/theorems/03c10502-349b-46ab-b81e-1b42cbf4d90b
 -- title:

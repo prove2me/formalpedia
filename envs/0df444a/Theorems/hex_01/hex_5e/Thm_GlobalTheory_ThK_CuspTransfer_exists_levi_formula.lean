@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_5e.Thm_GlobalTheory_ThK_CuspTransfer_exists_levi_formula
 -- name    : GlobalTheory.ThK.CuspTransfer.exists_levi_formula
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T04:37:24.649483+00:00
 -- url     : https://prove2.me/theorems/015ef72f-7818-5c58-a0f2-3cc906cbeaff

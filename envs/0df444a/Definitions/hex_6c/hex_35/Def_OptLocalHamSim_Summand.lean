@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_6c.hex_35.Def_OptLocalHamSim_Summand
 -- name    : OptLocalHamSim_Summand
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:34:43.890695+00:00
 -- url     : https://prove2.me/theorems/6c351bd4-e9d4-4138-80f6-61f46205684f
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_fa.hex_12.Thm_LinSysAmp_Supplement_theorem_5_1
 -- name    : LinSysAmp.Supplement.theorem_5_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T02:50:17.520026+00:00
 -- url     : https://prove2.me/theorems/fa12247a-292f-48b0-9e81-1fd1d83f00ff
 -- title:

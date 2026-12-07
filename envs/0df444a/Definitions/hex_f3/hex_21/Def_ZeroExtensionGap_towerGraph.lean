@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f3.hex_21.Def_ZeroExtensionGap_towerGraph
 -- name    : ZeroExtensionGap_towerGraph
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T11:03:37.582377+00:00
 -- url     : https://prove2.me/theorems/f321f329-1157-420f-b6f0-ac73be490e0f
 -- title:

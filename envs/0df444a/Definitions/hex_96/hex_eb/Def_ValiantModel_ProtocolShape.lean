@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_96.hex_eb.Def_ValiantModel_ProtocolShape
 -- name    : ValiantModel_ProtocolShape
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T06:35:34.908197+00:00
 -- url     : https://prove2.me/theorems/96ebd245-cb85-41cd-bc45-619a2b41f2ff
 -- title:

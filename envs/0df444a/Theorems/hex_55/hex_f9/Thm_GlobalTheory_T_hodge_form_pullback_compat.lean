@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_f9.Thm_GlobalTheory_T_hodge_form_pullback_compat
 -- name    : GlobalTheory.T.hodge_form_pullback_compat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T06:32:46.733852+00:00
 -- url     : https://prove2.me/theorems/55f9b76d-2a62-5cf3-8e92-12a1d238ab00

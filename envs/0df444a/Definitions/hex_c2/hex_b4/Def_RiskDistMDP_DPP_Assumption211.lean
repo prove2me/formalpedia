@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c2.hex_b4.Def_RiskDistMDP_DPP_Assumption211
 -- name    : RiskDistMDP_DPP_Assumption211
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:54:26.939941+00:00
 -- url     : https://prove2.me/theorems/c2b4f395-dfae-4959-8152-17da98a9f3d1
 -- title:

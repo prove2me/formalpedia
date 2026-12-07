@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_6a.hex_92.Def_BimatrixStableSet_BestResponse
 -- name    : BimatrixStableSet_BestResponse
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:19:07.955993+00:00
 -- url     : https://prove2.me/theorems/6a928530-2888-41cf-b014-2a38810e29ac
 -- title:

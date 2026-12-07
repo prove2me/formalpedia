@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_25.hex_75.Thm_QPVEntanglement_Supplement_theorem_3
 -- name    : QPVEntanglement.Supplement.theorem_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T00:20:43.5676+00:00
 -- url     : https://prove2.me/theorems/25753063-b8c0-41a6-bfb8-791283af1644
 -- title:

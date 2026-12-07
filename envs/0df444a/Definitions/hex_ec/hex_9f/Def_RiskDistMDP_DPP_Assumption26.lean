@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ec.hex_9f.Def_RiskDistMDP_DPP_Assumption26
 -- name    : RiskDistMDP_DPP_Assumption26
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:53:21.726357+00:00
 -- url     : https://prove2.me/theorems/ec9f2fe7-1d77-497a-acb2-3aa2e9f4c829
 -- title:

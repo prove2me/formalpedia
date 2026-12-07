@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_81.hex_d2.Def_CompositeSAA_SmoothingAssumption
 -- name    : CompositeSAA_SmoothingAssumption
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:31:49.809068+00:00
 -- url     : https://prove2.me/theorems/81d253b1-04b1-4e37-8f72-887073707333
 -- title:

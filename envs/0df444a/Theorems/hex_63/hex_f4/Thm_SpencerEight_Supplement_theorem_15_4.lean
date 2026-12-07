@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_63.hex_f4.Thm_SpencerEight_Supplement_theorem_15_4
 -- name    : SpencerEight.Supplement.theorem_15_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T23:52:58.656192+00:00
 -- url     : https://prove2.me/theorems/63f4b95a-4fba-4498-89b7-153c634cabfc
 -- title:

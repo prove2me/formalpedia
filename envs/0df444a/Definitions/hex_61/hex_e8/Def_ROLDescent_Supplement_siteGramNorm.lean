@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_61.hex_e8.Def_ROLDescent_Supplement_siteGramNorm
 -- name    : ROLDescent_Supplement_siteGramNorm
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T05:56:48.043071+00:00
 -- url     : https://prove2.me/theorems/61e87111-c29c-49a1-8c94-a4bf0f00492e
 -- title:

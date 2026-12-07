@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_03.hex_30.Def_PRUPermLayer_haar
 -- name    : PRUPermLayer_haar
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T07:25:49.25484+00:00
 -- url     : https://prove2.me/theorems/033011d3-1e55-4386-ae7b-0b36b1e29c89
 -- title:

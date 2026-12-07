@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e3.hex_58.Def_SumReLU_IsPseudoProjection
 -- name    : SumReLU_IsPseudoProjection
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T08:26:43.274595+00:00
 -- url     : https://prove2.me/theorems/e3586124-408e-4b72-a4e5-94005d66e064
 -- title:

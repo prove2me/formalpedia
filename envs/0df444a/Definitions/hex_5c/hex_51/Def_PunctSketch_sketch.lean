@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5c.hex_51.Def_PunctSketch_sketch
 -- name    : PunctSketch_sketch
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:43:51.492885+00:00
 -- url     : https://prove2.me/theorems/5c510c78-c83d-44ac-8f24-94cce6e91a0d
 -- title:

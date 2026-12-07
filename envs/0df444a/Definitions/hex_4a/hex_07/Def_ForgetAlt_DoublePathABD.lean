@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4a.hex_07.Def_ForgetAlt_DoublePathABD
 -- name    : ForgetAlt_DoublePathABD
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T17:23:57.463256+00:00
 -- url     : https://prove2.me/theorems/4a07cf86-200b-421a-b42d-ca9d4f57c43a
 -- title:

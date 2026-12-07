@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7c.hex_fc.Def_QWildMatch_polyLog
 -- name    : QWildMatch_polyLog
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T10:15:21.481979+00:00
 -- url     : https://prove2.me/theorems/7cfcefa9-2fb1-4cfc-8176-c081db645df7
 -- title:

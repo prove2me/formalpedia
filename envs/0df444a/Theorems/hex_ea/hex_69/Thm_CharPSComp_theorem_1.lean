@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ea.hex_69.Thm_CharPSComp_theorem_1
 -- name    : CharPSComp.theorem_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T13:09:05.758204+00:00
 -- url     : https://prove2.me/theorems/ea69e7f8-cb3b-4869-907b-9a9ed7e232c2
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_97.hex_d9.Def_MultitaskContracts_Instance_tSep
 -- name    : MultitaskContracts_Instance_tSep
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T22:32:27.861649+00:00
 -- url     : https://prove2.me/theorems/97d92ac3-255a-4c95-9fcc-552934dd1ac6
 -- title:

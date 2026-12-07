@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b1.hex_5d.Def_WeightedCoordGames_Algorithm
 -- name    : WeightedCoordGames_Algorithm
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:25:41.562465+00:00
 -- url     : https://prove2.me/theorems/b15d08a3-ddf6-411d-93a0-f893386570a9
 -- title:

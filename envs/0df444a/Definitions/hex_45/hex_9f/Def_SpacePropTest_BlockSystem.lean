@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_45.hex_9f.Def_SpacePropTest_BlockSystem
 -- name    : SpacePropTest_BlockSystem
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T09:55:55.083056+00:00
 -- url     : https://prove2.me/theorems/459fa86f-a4bc-4d5d-a5f9-234ea548a680
 -- title:

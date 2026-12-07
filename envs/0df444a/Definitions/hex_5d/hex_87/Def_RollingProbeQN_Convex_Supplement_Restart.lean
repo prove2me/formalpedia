@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5d.hex_87.Def_RollingProbeQN_Convex_Supplement_Restart
 -- name    : RollingProbeQN_Convex_Supplement_Restart
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T09:44:41.6446+00:00
 -- url     : https://prove2.me/theorems/5d87638d-69b9-4d1d-b955-67a6023161d8
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_53.hex_63.Thm_BauerleRiederMDP_PartialObs_theorem_6_2_3
 -- name    : BauerleRiederMDP.PartialObs.theorem_6_2_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T07:05:27.99141+00:00
 -- url     : https://prove2.me/theorems/53637c09-53c5-40e6-a02d-d72086eeb435
 -- title:

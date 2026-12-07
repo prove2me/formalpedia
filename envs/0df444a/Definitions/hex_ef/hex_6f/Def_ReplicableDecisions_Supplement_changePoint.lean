@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ef.hex_6f.Def_ReplicableDecisions_Supplement_changePoint
 -- name    : ReplicableDecisions_Supplement_changePoint
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T02:01:35.152195+00:00
 -- url     : https://prove2.me/theorems/ef6f6866-7761-4d6b-a533-c64aa206982d
 -- title:

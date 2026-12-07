@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_b2.Thm_GlobalTheory_PullbackComparison_pullC_holds
 -- name    : GlobalTheory.PullbackComparison.pullC_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T06:52:36.456653+00:00
 -- url     : https://prove2.me/theorems/55b2dfc6-2284-57c5-af0c-f0e426a2f396

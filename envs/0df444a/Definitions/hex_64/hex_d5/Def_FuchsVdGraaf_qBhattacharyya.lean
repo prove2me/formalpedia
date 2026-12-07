@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_64.hex_d5.Def_FuchsVdGraaf_qBhattacharyya
 -- name    : FuchsVdGraaf_qBhattacharyya
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T03:15:39.125546+00:00
 -- url     : https://prove2.me/theorems/64d53d84-91fc-4d9d-92f4-cfd52a567468
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_14.hex_b3.Def_LatentMixDRO_holderClass
 -- name    : LatentMixDRO_holderClass
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:23:42.450652+00:00
 -- url     : https://prove2.me/theorems/14b374d0-1d08-47fe-a00d-581fab21acff
 -- title:

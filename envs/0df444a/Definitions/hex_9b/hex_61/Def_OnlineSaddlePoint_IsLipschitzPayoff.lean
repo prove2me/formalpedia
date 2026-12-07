@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9b.hex_61.Def_OnlineSaddlePoint_IsLipschitzPayoff
 -- name    : OnlineSaddlePoint_IsLipschitzPayoff
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:12:17.881527+00:00
 -- url     : https://prove2.me/theorems/9b61b2a0-3e3d-4763-9a90-41f534ecdc8b
 -- title:

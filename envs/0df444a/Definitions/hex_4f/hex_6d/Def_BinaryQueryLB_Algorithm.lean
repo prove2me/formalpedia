@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4f.hex_6d.Def_BinaryQueryLB_Algorithm
 -- name    : BinaryQueryLB_Algorithm
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:44:07.368221+00:00
 -- url     : https://prove2.me/theorems/4f6d9a5a-4fad-47aa-93a5-189745e43677
 -- title:

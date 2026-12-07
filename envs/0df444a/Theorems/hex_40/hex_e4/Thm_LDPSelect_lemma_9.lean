@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_40.hex_e4.Thm_LDPSelect_lemma_9
 -- name    : LDPSelect.lemma_9
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T15:55:42.827273+00:00
 -- url     : https://prove2.me/theorems/40e4f03d-caa0-44d4-b38b-fa386ca98d4b
 -- title:

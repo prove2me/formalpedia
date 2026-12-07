@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_6e.hex_1d.Thm_GMFGLearn_B_subset_F
 -- name    : GMFGLearn.B_subset_F
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T18:53:21.376531+00:00
 -- url     : https://prove2.me/theorems/6e1d6fd2-b215-4222-8c4c-d60a4ae85cb4
 -- title:

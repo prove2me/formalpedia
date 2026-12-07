@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b2.hex_0d.Def_ApproxVI_hausNu
 -- name    : ApproxVI_hausNu
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:15:02.080826+00:00
 -- url     : https://prove2.me/theorems/b20dd587-1d38-4b64-bcab-5527857cb349
 -- title:

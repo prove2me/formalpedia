@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f5.hex_46.Def_IntConeFPT_Formulation
 -- name    : IntConeFPT_Formulation
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T00:42:10.055832+00:00
 -- url     : https://prove2.me/theorems/f546ac48-1dff-4452-ab88-0f3329aac98f
 -- title:

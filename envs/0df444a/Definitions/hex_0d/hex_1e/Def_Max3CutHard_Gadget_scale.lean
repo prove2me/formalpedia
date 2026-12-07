@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0d.hex_1e.Def_Max3CutHard_Gadget_scale
 -- name    : Max3CutHard_Gadget_scale
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:45:28.737349+00:00
 -- url     : https://prove2.me/theorems/0d1e1763-813d-475b-b6bb-5dd2bff20725
 -- title:

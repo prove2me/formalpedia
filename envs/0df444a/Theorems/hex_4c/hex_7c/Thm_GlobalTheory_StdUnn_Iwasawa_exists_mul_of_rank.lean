@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_7c.Thm_GlobalTheory_StdUnn_Iwasawa_exists_mul_of_rank
 -- name    : GlobalTheory.StdUnn.Iwasawa.exists_mul_of_rank
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:30:27.683562+00:00
 -- url     : https://prove2.me/theorems/4c7cf183-d693-5227-9acf-22bd42fdce8a

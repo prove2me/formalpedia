@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_67.hex_60.Def_CloudCostOpt_mu
 -- name    : CloudCostOpt_mu
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T12:08:18.769855+00:00
 -- url     : https://prove2.me/theorems/6760f966-d848-43ff-a2f9-d2aeec393fb8
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b3.hex_a9.Def_QubitFreqSensing_Potential
 -- name    : QubitFreqSensing_Potential
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:21:59.538589+00:00
 -- url     : https://prove2.me/theorems/b3a96a0a-08ef-458d-ac16-9f6fecdea32d
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_01.Thm_Gp91_GlobalTheory_CoefZero_coef_norm_finite_and_zero
 -- name    : Gp91.GlobalTheory.CoefZero.coef_norm_finite_and_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:40:42.558236+00:00
 -- url     : https://prove2.me/theorems/be012332-08c1-5c02-ae3a-ac0a176bf83f

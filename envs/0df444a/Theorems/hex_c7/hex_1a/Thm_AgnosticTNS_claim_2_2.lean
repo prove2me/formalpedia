@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c7.hex_1a.Thm_AgnosticTNS_claim_2_2
 -- name    : AgnosticTNS.claim_2_2
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T16:35:35.010213+00:00
 -- url     : https://prove2.me/theorems/c71a584e-b701-49fc-8125-d6fc75a48bca
 -- title:

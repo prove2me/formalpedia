@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_eb.hex_df.Thm_XOSMax_lemma_8_oracle_test
 -- name    : XOSMax.lemma_8_oracle_test
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:24:37.90776+00:00
 -- url     : https://prove2.me/theorems/ebdf0c3b-4ebd-4d1a-8f09-ce50cc9a0ef0
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5a.hex_de.Def_LosslessQLTC_IsLossless
 -- name    : LosslessQLTC_IsLossless
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:19:45.263022+00:00
 -- url     : https://prove2.me/theorems/5adec17a-3b98-45b1-8e7f-e66a85b0cf82
 -- title:

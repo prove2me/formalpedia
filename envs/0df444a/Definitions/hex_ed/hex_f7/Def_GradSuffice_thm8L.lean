@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ed.hex_f7.Def_GradSuffice_thm8L
 -- name    : GradSuffice_thm8L
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:18:24.259793+00:00
 -- url     : https://prove2.me/theorems/edf76222-c7e5-4f0e-8565-bd9532a3413a
 -- title:

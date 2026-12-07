@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_60.hex_a3.Thm_ConeL2G_claim_4_4
 -- name    : ConeL2G.claim_4_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T00:42:01.014953+00:00
 -- url     : https://prove2.me/theorems/60a3bb5d-0f5d-4411-a331-bf749675d574
 -- title:

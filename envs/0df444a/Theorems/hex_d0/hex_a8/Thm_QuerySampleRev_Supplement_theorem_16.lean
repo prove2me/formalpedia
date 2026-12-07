@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_d0.hex_a8.Thm_QuerySampleRev_Supplement_theorem_16
 -- name    : QuerySampleRev.Supplement.theorem_16
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T07:22:07.032657+00:00
 -- url     : https://prove2.me/theorems/d0a8c456-9a8f-4d7a-8d1f-593ab907dee6
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_33.hex_ea.Def_ReservationPolicy_Params_kappaTilde
 -- name    : ReservationPolicy_Params_kappaTilde
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T20:21:02.566392+00:00
 -- url     : https://prove2.me/theorems/33ea136d-3d12-4b7c-beec-709921864a20
 -- title:

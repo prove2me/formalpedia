@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_fa.hex_e4.Def_DeltaSLearning_cycleLength
 -- name    : DeltaSLearning_cycleLength
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:05:42.406991+00:00
 -- url     : https://prove2.me/theorems/fae4fcc6-199e-4a81-a461-b33e26e7e442
 -- title:

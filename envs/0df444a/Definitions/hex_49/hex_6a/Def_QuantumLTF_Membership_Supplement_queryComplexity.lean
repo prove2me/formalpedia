@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_49.hex_6a.Def_QuantumLTF_Membership_Supplement_queryComplexity
 -- name    : QuantumLTF_Membership_Supplement_queryComplexity
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T10:32:58.54196+00:00
 -- url     : https://prove2.me/theorems/496ab89d-1d11-4108-93d8-fe6d5bf106a3
 -- title:

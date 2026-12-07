@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_0f.Thm_GlobalTheory_SchrGrowth_norm_iteratedFDeriv_exp_affine_le
 -- name    : GlobalTheory.SchrGrowth.norm_iteratedFDeriv_exp_affine_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:57:45.048438+00:00
 -- url     : https://prove2.me/theorems/110f11b8-045e-5f0a-8bd3-a5f39bfe8cac

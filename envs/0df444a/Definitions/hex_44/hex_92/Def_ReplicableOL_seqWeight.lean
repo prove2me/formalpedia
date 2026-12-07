@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_44.hex_92.Def_ReplicableOL_seqWeight
 -- name    : ReplicableOL_seqWeight
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T05:46:16.949016+00:00
 -- url     : https://prove2.me/theorems/44928f85-5e23-4b17-ac68-13c71356e6fb
 -- title:

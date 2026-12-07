@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_de.Thm_GlobalTheory_EisUnfold_term_smul
 -- name    : GlobalTheory.EisUnfold.term_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T03:32:47.011255+00:00
 -- url     : https://prove2.me/theorems/f0de8c31-2b8f-5a54-95d4-6d22fca31f39

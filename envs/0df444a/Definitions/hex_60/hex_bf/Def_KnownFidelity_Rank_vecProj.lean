@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_60.hex_bf.Def_KnownFidelity_Rank_vecProj
 -- name    : KnownFidelity_Rank_vecProj
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T21:46:45.867141+00:00
 -- url     : https://prove2.me/theorems/60bf3c8f-d1b5-41bb-86c4-304e1742565b
 -- title:

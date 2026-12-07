@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_94.hex_8a.Def_FairReplay_armCount
 -- name    : FairReplay_armCount
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-12T06:46:26.004469+00:00
 -- url     : https://prove2.me/theorems/948a46bb-bc8b-451d-bbfc-a20adee44e9a
 -- title:

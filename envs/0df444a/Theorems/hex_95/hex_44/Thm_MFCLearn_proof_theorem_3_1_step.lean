@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_95.hex_44.Thm_MFCLearn_proof_theorem_3_1_step
 -- name    : MFCLearn.proof_theorem_3_1_step
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:45:44.811107+00:00
 -- url     : https://prove2.me/theorems/95441fec-9841-44bb-b7d7-4d36f5640819
 -- title:

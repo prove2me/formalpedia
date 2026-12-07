@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_1e.hex_5e.Def_OgawaNagaoka_matPow
 -- name    : OgawaNagaoka_matPow
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T15:22:34.391509+00:00
 -- url     : https://prove2.me/theorems/1e5e7837-5db4-4227-8a40-df4da2dc5d5c
 -- title:

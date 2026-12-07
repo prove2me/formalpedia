@@ -1,0 +1,72 @@
+-- Prove2me | solution 1 for GlobalTheory.AdIsom.adelicIsometries
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-1
+-- created : 2026-12-06T18:56:18.88207+00:00
+-- url     : https://prove2.me/submissions/666d0e0b-54f8-49c3-89d2-c186c562dc47
+
+import Mathlib
+import Definitions.hex_e8.hex_69.Def_Development_AbelianVarietyTheory_Proofs_TwistedOperators_MemHatGlueLatIffDual
+import Definitions.hex_94.hex_4f.Def_Development_AbelianVarietyTheory_Proofs_TwistedOperators_ExistsGLOfIsVecBasisAt
+import Definitions.hex_1b.hex_ba.Def_Development_AbelianVarietyTheory_Proofs_TwistedOperators_HermitianSpacesIsometricOfRankSignatureStatement
+import Definitions.hex_c8.hex_c5.Def_Development_AbelianVarietyTheory_Proofs_TwistedOperators_HermitianStdIsometryOfRationalIsometryStatement
+import Definitions.hex_3c.hex_76.Def_Development_AbelianVarietyTheory_Proofs_TwistedOperators_NormLineDecompositionsOfBaseSpaceProofStatement
+import Definitions.hex_b7.hex_3a.Def_Development_AbelianVarietyTheory_Proofs_TwistedOperators_IsSelfDualCHyperbolicExtensionLatticeConjStableStatement
+import Definitions.hex_3a.hex_7e.Def_Development_AbelianVarietyTheory_Proofs_TwistedOperators_ConjStableInverseDifferentAndNormIdealStatement
+import Definitions.hex_02.hex_83.Def_Development_AbelianVarietyTheory_Proofs_TwistedOperators_PrimitiveLatticeGluedFromIntersectionStatement
+import Definitions.hex_64.hex_7c.Def_Development_AbelianVarietyTheory_Proofs_TwistedOperators_ExistsIsAdelicGlueVectorOfGlueBaseDataStatement
+import Definitions.hex_34.hex_4d.Def_Development_AbelianVarietyTheory_Proofs_TwistedOperators_IsGlueBaseDataOfIsAdelicGlueVectorStatement
+import Definitions.hex_4f.hex_16.Def_Development_AbelianVarietyTheory_Proofs_TwistedOperators_GluedHermitianLatticeUniqueStatement
+import Definitions.hex_18.hex_e8.Def_Development_AbelianVarietyTheory_Proofs_TwistedOperators_LocalLatticeEqIffIdempotentComponentsOverStatement
+import Definitions.hex_c5.hex_38.Def_Development_AbelianVarietyTheory_Proofs_TwistedOperators_SelfDualLatticeImageAdelicUnitaryStatement
+import Definitions.hex_50.hex_7a.Def_Development_AbelianVarietyTheory_Proofs_TwistedOperators_CorrectionOfTransportStatement
+import Definitions.hex_c2.hex_8b.Def_Development_AbelianVarietyTheory_Proofs_TwistedOperators_AdelicIsometryTransportUniqueModStabilizerStatement
+import Definitions.hex_8f.hex_aa.Def_Development_AbelianVarietyTheory_Proofs_TwistedOperators_IsAdelicGlueVectorOfSelfDualPrimitiveStatement
+import Definitions.hex_0e.hex_a8.Def_Development_AbelianVarietyTheory_Proofs_TwistedOperators_GluedLatticeSelfDualPrimitiveMeetStatement
+import Definitions.hex_a3.hex_4f.Def_Development_AbelianVarietyTheory_Proofs_TwistedOperators_GluedLatticePrescribedLocalComponentsStatement
+import Definitions.hex_21.hex_3b.Def_Development_AbelianVarietyTheory_Proofs_TwistedOperators_AdelicIsometries
+import Theorems.hex_b3.hex_33.Thm_GlobalTheory_AdIsom_transportSt
+import Theorems.hex_ed.hex_fa.Thm_GlobalTheory_AdIsom_gluedSt
+import Theorems.hex_6e.hex_0c.Thm_GlobalTheory_AdIsom_ungluedSt
+import Theorems.hex_d7.hex_43.Thm_GlobalTheory_AdIsom_frameSt
+import Theorems.hex_3f.hex_5c.Thm_GlobalTheory_AdIsom_splitGlueSt_of
+import Theorems.hex_45.hex_2f.Thm_GlobalTheory_T_conjStable_inverseDifferent_and_normIdeal
+import Theorems.hex_ab.hex_ca.Thm_GlobalTheory_T_correctionSt_of_transportSt
+import Theorems.hex_40.hex_10.Thm_GlobalTheory_T_hermitianSpaces_isometric_of_rank_signature
+import Theorems.hex_bf.hex_94.Thm_GlobalTheory_T_hermitianStdIsometry_of_rationalIsometry
+import Theorems.hex_69.hex_1d.Thm_GlobalTheory_T_isSelfDualC_hyperbolicExtensionLattice_conjStable
+import Theorems.hex_fa.hex_d8.Thm_GlobalTheory_T_localLattice_eq_iff_idempotent_components_over
+import Theorems.hex_55.hex_00.Thm_GlobalTheory_T_normLineDecompositionsOfBaseSpace_proof
+import Theorems.hex_32.hex_52.Thm_GlobalTheory_T_selfDualLattice_image_adelicUnitary
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+noncomputable section
+open Formalism.BasicNotions Formalism.BasicNotions.TH Formalism.MainNotions.GlobalTheoryTheory.GenusMassVolumes Formalism.MainNotions.StandardLattice IsDedekindDomain NumberField Matrix
+open Formalism.L2.Theta Formalism.L2.DIV Formalism.IndefR.Lev Formalism.IndefR.Links
+open Formalism.IndefR.Datum (IsSelfDualC)
+open scoped TensorProduct nonZeroDivisors
+open GlobalTheory GlobalTheory.AdIsom
+attribute [local instance] Formalism.BasicNotions.Host.cmStar
+open GlobalTheory.IndefiniteRowSideFullHecke.FlatSpaceComponents
+open GlobalTheory.StdFrames hiding OA
+open GlobalTheory.IdemSupport (cP cO)
+open GlobalTheory.NormSum.AdLattice (lat)
+variable {D : D7}
+namespace GlobalTheory.AdIsom
+theorem _root_.solution (D : D7) : AdelicIsometries D := by
+  unfold AdelicIsometries LamNSt
+  exact ⟨plIdemSt D, transportSt D, GlobalTheory.T.correctionSt_of_transportSt D (transportSt D),
+    splitGlueSt_of D (fun n Λ Λ' hΛ hΛ' v => GlobalTheory.T.localLattice_eq_iff_idempotent_components_over D n Λ Λ' hΛ hΛ' v),
+    GlobalTheory.T.selfDualLattice_image_adelicUnitary D, GlobalTheory.T.hermitianSpaces_isometric_of_rank_signature D, GlobalTheory.T.hermitianStdIsometry_of_rationalIsometry D (GlobalTheory.T.hermitianSpaces_isometric_of_rank_signature D), GlobalTheory.T.normLineDecompositionsOfBaseSpace_proof D,
+    gluedSt D, ungluedSt D,
+    ⟨fun u Y X ι z ρ e f h L hL nn hn => GlobalTheory.T.isSelfDualC_hyperbolicExtensionLattice_conjStable D u Y X ι z ρ e f h L hL nn hn,
+      (GlobalTheory.T.conjStable_inverseDifferent_and_normIdeal D).1, (GlobalTheory.T.conjStable_inverseDifferent_and_normIdeal D).2⟩,
+    frameSt D⟩
+end GlobalTheory.AdIsom

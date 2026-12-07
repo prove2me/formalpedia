@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_8e.Thm_GlobalTheory_FullRankCoinv_SpanProd_eventually_smallF_eq
 -- name    : GlobalTheory.FullRankCoinv.SpanProd.eventually_smallF_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:38:09.254989+00:00
 -- url     : https://prove2.me/theorems/d98eebce-a270-50bb-a453-ad28a78b94c0

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_46.Thm_GlobalTheory_T_integral_eq_setIntegral_tsum_rationalTranslates
 -- name    : GlobalTheory.T.integral_eq_setIntegral_tsum_rationalTranslates
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:09:51.076917+00:00
 -- url     : https://prove2.me/theorems/7846ddd7-d673-5aa4-8d64-6d623fd4c768

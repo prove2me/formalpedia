@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_61.hex_b4.Def_FASTournament_CycleIdeal
 -- name    : FASTournament_CycleIdeal
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:32:13.323118+00:00
 -- url     : https://prove2.me/theorems/61b41846-4fa7-4468-a368-13951d6f1bd8
 -- title:

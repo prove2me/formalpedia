@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_69.hex_1c.Thm_CorrelatedLocalSearch_eq_21_one_step
 -- name    : CorrelatedLocalSearch.eq_21_one_step
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T11:39:19.507535+00:00
 -- url     : https://prove2.me/theorems/691cb902-3895-454d-a5bc-6047933f7693
 -- title:

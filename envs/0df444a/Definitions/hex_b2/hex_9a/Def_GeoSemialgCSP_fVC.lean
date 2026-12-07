@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b2.hex_9a.Def_GeoSemialgCSP_fVC
 -- name    : GeoSemialgCSP_fVC
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:49:17.194091+00:00
 -- url     : https://prove2.me/theorems/b29a84fc-499e-4a7f-be6c-9d4da74d42f9
 -- title:

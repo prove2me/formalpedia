@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_28.hex_ec.Thm_MaxObjBandit_theorem_4
 -- name    : MaxObjBandit.theorem_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:35:28.716306+00:00
 -- url     : https://prove2.me/theorems/28ec72ff-8330-4ac7-a311-75126efde00e
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b7.hex_6b.Def_GMRDiversity_value
 -- name    : GMRDiversity_value
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-12T06:41:01.579208+00:00
 -- url     : https://prove2.me/theorems/b76bbfd9-4407-4529-956f-5843e4ba2ded
 -- title:

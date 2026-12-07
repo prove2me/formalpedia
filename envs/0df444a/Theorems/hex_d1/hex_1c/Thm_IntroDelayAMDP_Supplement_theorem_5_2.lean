@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_d1.hex_1c.Thm_IntroDelayAMDP_Supplement_theorem_5_2
 -- name    : IntroDelayAMDP.Supplement.theorem_5_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T07:57:58.775782+00:00
 -- url     : https://prove2.me/theorems/d11c3b72-3b6d-425d-820c-63204fa3f8bb
 -- title:

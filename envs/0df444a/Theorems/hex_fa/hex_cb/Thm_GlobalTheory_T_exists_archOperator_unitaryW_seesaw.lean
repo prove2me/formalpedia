@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_cb.Thm_GlobalTheory_T_exists_archOperator_unitaryW_seesaw
 -- name    : GlobalTheory.T.exists_archOperator_unitaryW_seesaw
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T04:02:23.192481+00:00
 -- url     : https://prove2.me/theorems/facb5277-11a8-5075-b181-b8575e9ae0ca

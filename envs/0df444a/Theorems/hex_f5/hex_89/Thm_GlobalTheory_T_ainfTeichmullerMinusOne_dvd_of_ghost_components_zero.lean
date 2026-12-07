@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_89.Thm_GlobalTheory_T_ainfTeichmullerMinusOne_dvd_of_ghost_components_zero
 -- name    : GlobalTheory.T.ainfTeichmullerMinusOne_dvd_of_ghost_components_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:14:39.393791+00:00
 -- url     : https://prove2.me/theorems/f5899296-b724-5f1c-9d36-6c57b9a13127

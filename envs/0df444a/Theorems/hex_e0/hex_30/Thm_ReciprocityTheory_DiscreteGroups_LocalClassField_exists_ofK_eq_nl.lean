@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_30.Thm_ReciprocityTheory_DiscreteGroups_LocalClassField_exists_ofK_eq_nl
 -- name    : ReciprocityTheory.DiscreteGroups.LocalClassField.exists_ofK_eq_nl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:17:08.574584+00:00
 -- url     : https://prove2.me/theorems/e030061f-a8df-5302-880e-42e742a0a58b

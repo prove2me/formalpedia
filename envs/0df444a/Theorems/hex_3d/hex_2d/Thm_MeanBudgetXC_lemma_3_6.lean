@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_3d.hex_2d.Thm_MeanBudgetXC_lemma_3_6
 -- name    : MeanBudgetXC.lemma_3_6
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T05:42:27.787948+00:00
 -- url     : https://prove2.me/theorems/3d2d1f98-c1f4-4b55-9467-4ea36c43662c
 -- title:

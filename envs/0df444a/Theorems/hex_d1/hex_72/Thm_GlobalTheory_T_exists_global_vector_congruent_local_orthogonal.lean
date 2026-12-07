@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_72.Thm_GlobalTheory_T_exists_global_vector_congruent_local_orthogonal
 -- name    : GlobalTheory.T.exists_global_vector_congruent_local_orthogonal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T06:38:58.678184+00:00
 -- url     : https://prove2.me/theorems/d1720db2-ed4c-5527-a40f-bd99d129c1ff

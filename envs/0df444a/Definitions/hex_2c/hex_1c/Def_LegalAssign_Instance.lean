@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_2c.hex_1c.Def_LegalAssign_Instance
 -- name    : LegalAssign_Instance
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T20:20:19.156033+00:00
 -- url     : https://prove2.me/theorems/2c1cf8b9-08c4-4154-bc9d-fbb90e75e25d
 -- title:

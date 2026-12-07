@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_20.hex_f7.Thm_EllsbergLearning_lemma_4_1_symmetric
 -- name    : EllsbergLearning.lemma_4_1_symmetric
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T20:22:13.091953+00:00
 -- url     : https://prove2.me/theorems/20f7278c-5073-407c-9b8f-3cd38620d7f6
 -- title:

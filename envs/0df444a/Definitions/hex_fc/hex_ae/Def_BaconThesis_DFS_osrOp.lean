@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_fc.hex_ae.Def_BaconThesis_DFS_osrOp
 -- name    : BaconThesis_DFS_osrOp
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T15:58:45.526993+00:00
 -- url     : https://prove2.me/theorems/fcae0afe-fc21-4294-8b7c-fd9084b91894
 -- title:

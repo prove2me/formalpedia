@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_1c.Thm_GlobalTheory_CircleDop_continuous_exp_smul
 -- name    : GlobalTheory.CircleDop.continuous_exp_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:25:17.358065+00:00
 -- url     : https://prove2.me/theorems/f41cfe95-6478-5b6f-97cf-570ac9087576

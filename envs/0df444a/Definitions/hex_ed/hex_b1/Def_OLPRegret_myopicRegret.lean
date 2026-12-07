@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ed.hex_b1.Def_OLPRegret_myopicRegret
 -- name    : OLPRegret_myopicRegret
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T14:04:23.327286+00:00
 -- url     : https://prove2.me/theorems/edb1ff5f-a9b1-4298-8715-0a47dae8bd9f
 -- title:

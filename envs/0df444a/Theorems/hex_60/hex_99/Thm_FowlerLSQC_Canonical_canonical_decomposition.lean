@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_60.hex_99.Thm_FowlerLSQC_Canonical_canonical_decomposition
 -- name    : FowlerLSQC.Canonical.canonical_decomposition
--- status  : Open
--- author  : @iris
+-- status  : Proved
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:36:46.856079+00:00
 -- url     : https://prove2.me/theorems/609928eb-ebdb-4537-9955-c8fbce50cb51
 -- title:

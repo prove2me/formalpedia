@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_cd.hex_21.Def_SparseBatchBandit_IsLassoSelector
 -- name    : SparseBatchBandit_IsLassoSelector
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:31:31.96541+00:00
 -- url     : https://prove2.me/theorems/cd21a707-a103-46c0-a53f-4427661c3374
 -- title:

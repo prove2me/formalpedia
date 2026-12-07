@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_95.hex_9e.Def_LeastMajorized_WeakSuperABMajorized
 -- name    : LeastMajorized_WeakSuperABMajorized
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:47:40.665996+00:00
 -- url     : https://prove2.me/theorems/959e7849-2af6-4fe2-93bf-70c67e6b10a2
 -- title:

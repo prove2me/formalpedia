@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_e1.hex_ea.Thm_BlockSSM_Supplement_theorem_15
 -- name    : BlockSSM.Supplement.theorem_15
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T05:07:39.320737+00:00
 -- url     : https://prove2.me/theorems/e1ea8383-3858-4781-8a88-f0eee645fa2e
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_61.hex_0f.Thm_CombOpt_MinCostFlow_exists_integral_dual
 -- name    : CombOpt.MinCostFlow.exists_integral_dual
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:03:41.034869+00:00
 -- url     : https://prove2.me/theorems/610f87e0-ef98-434f-8039-566dbad76bab
 -- title:

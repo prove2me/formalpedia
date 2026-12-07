@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_ca.Thm_GlobalTheory_MuDivides_mu_dvd_of_forall_dvd
 -- name    : GlobalTheory.MuDivides.mu_dvd_of_forall_dvd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:48:20.707882+00:00
 -- url     : https://prove2.me/theorems/fccabe90-5a48-5b7c-a4b1-10d3e78fb8e3

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b0.hex_54.Def_FullPathSCC_Model_fullPathUtility
 -- name    : FullPathSCC_Model_fullPathUtility
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:22:19.199831+00:00
 -- url     : https://prove2.me/theorems/b0546e50-157b-4ef0-819b-d50f4d14b756
 -- title:

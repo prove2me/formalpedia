@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_49.hex_05.Def_DirTeleMC_Inst
 -- name    : DirTeleMC_Inst
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T11:29:17.270289+00:00
 -- url     : https://prove2.me/theorems/49057096-2ccd-41e9-9039-9e2201a5e737
 -- title:

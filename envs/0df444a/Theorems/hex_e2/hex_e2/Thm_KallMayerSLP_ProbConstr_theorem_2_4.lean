@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_e2.hex_e2.Thm_KallMayerSLP_ProbConstr_theorem_2_4
 -- name    : KallMayerSLP.ProbConstr.theorem_2_4
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:12:16.208152+00:00
 -- url     : https://prove2.me/theorems/e2e2c0be-f75e-4335-9455-ca4827bfbc18
 -- title:

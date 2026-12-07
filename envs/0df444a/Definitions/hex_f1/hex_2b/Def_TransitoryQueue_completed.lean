@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f1.hex_2b.Def_TransitoryQueue_completed
 -- name    : TransitoryQueue_completed
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:00:44.559184+00:00
 -- url     : https://prove2.me/theorems/f12bd3d3-cb58-4d42-a994-4e1800e03e87
 -- title:

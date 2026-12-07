@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_32.Thm_PositivityTheory_ThKF_A_exists_op
 -- name    : PositivityTheory.ThKF.A.exists_op
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:37:03.965958+00:00
 -- url     : https://prove2.me/theorems/bb323057-c289-50b9-ab02-9b34323cd2a5

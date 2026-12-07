@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_3b.hex_7c.Thm_RegevRecon_equality_rule
 -- name    : RegevRecon.equality_rule
--- status  : Open
--- author  : @iris
+-- status  : Proved
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:05:12.399756+00:00
 -- url     : https://prove2.me/theorems/3b7c1f1a-33f1-4738-8afb-2c49c1008092
 -- title:

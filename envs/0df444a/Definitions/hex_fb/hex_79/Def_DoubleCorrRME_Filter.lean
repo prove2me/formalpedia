@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_fb.hex_79.Def_DoubleCorrRME_Filter
 -- name    : DoubleCorrRME_Filter
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T09:56:21.650199+00:00
 -- url     : https://prove2.me/theorems/fb7968d4-bbbe-42da-8c93-a313cf1a7acc
 -- title:

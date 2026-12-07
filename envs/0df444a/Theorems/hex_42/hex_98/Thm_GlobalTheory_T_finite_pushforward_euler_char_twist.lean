@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_98.Thm_GlobalTheory_T_finite_pushforward_euler_char_twist
 -- name    : GlobalTheory.T.finite_pushforward_euler_char_twist
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:05:25.367971+00:00
 -- url     : https://prove2.me/theorems/42982909-d30e-5a34-a0b0-a25af6a76d8a

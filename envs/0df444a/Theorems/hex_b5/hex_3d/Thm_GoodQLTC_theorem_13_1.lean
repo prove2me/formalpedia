@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_b5.hex_3d.Thm_GoodQLTC_theorem_13_1
 -- name    : GoodQLTC.theorem_13_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T07:49:24.876143+00:00
 -- url     : https://prove2.me/theorems/b53de3a2-6937-459c-b15e-9d7ea288919d
 -- title:

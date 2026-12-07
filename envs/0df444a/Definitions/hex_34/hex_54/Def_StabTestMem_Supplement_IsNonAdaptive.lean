@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_34.hex_54.Def_StabTestMem_Supplement_IsNonAdaptive
 -- name    : StabTestMem_Supplement_IsNonAdaptive
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T22:38:17.424558+00:00
 -- url     : https://prove2.me/theorems/345429c4-d715-4f72-a5d8-b2e30903326f
 -- title:

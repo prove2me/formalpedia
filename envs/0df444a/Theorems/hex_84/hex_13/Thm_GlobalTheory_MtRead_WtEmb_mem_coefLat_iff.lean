@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_13.Thm_GlobalTheory_MtRead_WtEmb_mem_coefLat_iff
 -- name    : GlobalTheory.MtRead.WtEmb.mem_coefLat_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T03:27:41.792344+00:00
 -- url     : https://prove2.me/theorems/84134dc7-85eb-5c3e-b5b3-4065431f6e43

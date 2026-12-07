@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_39.hex_06.Def_GoldProxGap_locator
 -- name    : GoldProxGap_locator
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:21:47.726314+00:00
 -- url     : https://prove2.me/theorems/39066395-9427-40eb-87af-eb6300a1b15b
 -- title:

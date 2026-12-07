@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9c.hex_53.Def_KempeCloning_FockIndex
 -- name    : KempeCloning_FockIndex
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T15:21:47.726448+00:00
 -- url     : https://prove2.me/theorems/9c536494-01f7-431a-a07e-48682102fce5
 -- title:

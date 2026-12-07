@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9d.hex_2f.Def_HyperCheeger_Hypergraph_conductance
 -- name    : HyperCheeger_Hypergraph_conductance
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:02:36.672324+00:00
 -- url     : https://prove2.me/theorems/9d2fb484-b0f5-4997-a2a7-d5db85fb26ef
 -- title:

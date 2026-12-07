@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_4c.hex_29.Thm_StructBandit_lemma_6
 -- name    : StructBandit.lemma_6
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T13:34:29.19033+00:00
 -- url     : https://prove2.me/theorems/4c29ecdc-b115-4f35-a108-402351441973
 -- title:

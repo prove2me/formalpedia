@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_1f.hex_8c.Def_GnpColoring_combinedGrad
 -- name    : GnpColoring_combinedGrad
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:33:43.26976+00:00
 -- url     : https://prove2.me/theorems/1f8cc1ae-4319-4ca9-8274-ce3200a77c8a
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_aa.hex_d8.Thm_BilateralProfitMHR_corollary_3_1
 -- name    : BilateralProfitMHR.corollary_3_1
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-13T19:19:27.815202+00:00
 -- url     : https://prove2.me/theorems/aad8a1ca-251e-4f9d-ba99-e0415d016602
 -- title:

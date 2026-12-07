@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_cc.Thm_GlobalTheory_T_unitary_volume_eq_rank_mass_all_signatures
 -- name    : GlobalTheory.T.unitary_volume_eq_rank_mass_all_signatures
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:12:29.884007+00:00
 -- url     : https://prove2.me/theorems/53cccf3f-9a1d-5eed-8554-45a618c309be

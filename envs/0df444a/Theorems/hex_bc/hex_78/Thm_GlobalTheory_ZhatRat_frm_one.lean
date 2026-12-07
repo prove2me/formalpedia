@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_78.Thm_GlobalTheory_ZhatRat_frm_one
 -- name    : GlobalTheory.ZhatRat.frm_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:23:18.141864+00:00
 -- url     : https://prove2.me/theorems/bc780575-f16a-5487-803d-42d226c0a5e0

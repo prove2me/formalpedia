@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_bf.hex_a5.Def_OptHedgeGames_Supplement_Block
 -- name    : OptHedgeGames_Supplement_Block
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T04:20:20.620246+00:00
 -- url     : https://prove2.me/theorems/bfa5491d-838a-4f61-818a-bd5197058b98
 -- title:

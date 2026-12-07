@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c0.hex_92.Thm_HolevoEntropyGain_gibbs_increase
 -- name    : HolevoEntropyGain.gibbs_increase
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:18:19.819507+00:00
 -- url     : https://prove2.me/theorems/c09221bf-dede-4816-9b6b-841e7d571771
 -- title:

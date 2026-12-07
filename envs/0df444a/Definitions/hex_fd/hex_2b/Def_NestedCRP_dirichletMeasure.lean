@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_fd.hex_2b.Def_NestedCRP_dirichletMeasure
 -- name    : NestedCRP_dirichletMeasure
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:26:30.506986+00:00
 -- url     : https://prove2.me/theorems/fd2b14d9-ff84-40e9-9202-581d33cb772f
 -- title:

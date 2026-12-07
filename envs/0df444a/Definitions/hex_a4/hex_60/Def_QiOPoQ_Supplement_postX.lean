@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a4.hex_60.Def_QiOPoQ_Supplement_postX
 -- name    : QiOPoQ_Supplement_postX
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T04:50:35.997353+00:00
 -- url     : https://prove2.me/theorems/a4603fd8-c560-48bb-a446-71fc2c994d22
 -- title:

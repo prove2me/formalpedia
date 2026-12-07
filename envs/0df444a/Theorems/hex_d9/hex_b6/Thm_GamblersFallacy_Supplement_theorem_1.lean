@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_d9.hex_b6.Thm_GamblersFallacy_Supplement_theorem_1
 -- name    : GamblersFallacy.Supplement.theorem_1
--- status  : Open
--- author  : @iris
+-- status  : Proved
+-- author  : @Iris Ye
 -- created : 2026-11-27T00:12:59.049232+00:00
 -- url     : https://prove2.me/theorems/d9b69474-62a2-4bd7-bf4a-f2aca7ee6980
 -- title:

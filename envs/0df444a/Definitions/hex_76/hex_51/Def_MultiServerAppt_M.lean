@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_76.hex_51.Def_MultiServerAppt_M
 -- name    : MultiServerAppt_M
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T18:59:16.68747+00:00
 -- url     : https://prove2.me/theorems/7651b4e1-8c98-4928-8050-c2838495c695
 -- title:

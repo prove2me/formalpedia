@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_69.hex_13.Thm_MethodFulfillment_lemma_2
 -- name    : MethodFulfillment.lemma_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:15:37.383495+00:00
 -- url     : https://prove2.me/theorems/691344d7-9579-4185-8184-89e51c7fef30
 -- title:

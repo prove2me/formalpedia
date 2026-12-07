@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_e4.Thm_GlobalTheory_ZH_CubeRootAut_exists_hypS
 -- name    : GlobalTheory.ZH.CubeRootAut.exists_hypS
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:46:17.449614+00:00
 -- url     : https://prove2.me/theorems/dfe40f2c-6c37-56e5-b57b-ee8956295cf0

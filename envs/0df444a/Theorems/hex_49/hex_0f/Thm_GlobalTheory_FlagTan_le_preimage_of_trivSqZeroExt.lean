@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_0f.Thm_GlobalTheory_FlagTan_le_preimage_of_trivSqZeroExt
 -- name    : GlobalTheory.FlagTan.le_preimage_of_trivSqZeroExt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:33:09.402151+00:00
 -- url     : https://prove2.me/theorems/490f5af5-3cb2-5ec5-b795-14724db8d5a3

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_59.hex_4a.Def_OnlineMatchFrameworks_StarPolicy
 -- name    : OnlineMatchFrameworks_StarPolicy
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T05:30:17.998205+00:00
 -- url     : https://prove2.me/theorems/594a56b7-2402-4a98-a8e8-45a11696a95a
 -- title:

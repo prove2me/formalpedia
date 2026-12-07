@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_32.hex_9b.Def_MonoidProdQ_subsetProd
 -- name    : MonoidProdQ_subsetProd
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T04:44:58.176995+00:00
 -- url     : https://prove2.me/theorems/329b31af-1b6c-498f-89c1-8085ff98156b
 -- title:

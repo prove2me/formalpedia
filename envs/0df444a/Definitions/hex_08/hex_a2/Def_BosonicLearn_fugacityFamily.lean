@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_08.hex_a2.Def_BosonicLearn_fugacityFamily
 -- name    : BosonicLearn_fugacityFamily
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T07:26:29.383205+00:00
 -- url     : https://prove2.me/theorems/08a2450c-50e3-421a-bf3e-f6aec30df2fa
 -- title:

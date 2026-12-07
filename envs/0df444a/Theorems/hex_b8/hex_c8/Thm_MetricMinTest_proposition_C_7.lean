@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_b8.hex_c8.Thm_MetricMinTest_proposition_C_7
 -- name    : MetricMinTest.proposition_C_7
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T03:12:31.218352+00:00
 -- url     : https://prove2.me/theorems/b8c83df5-a7b7-4191-ab90-95b56cef4e3f
 -- title:

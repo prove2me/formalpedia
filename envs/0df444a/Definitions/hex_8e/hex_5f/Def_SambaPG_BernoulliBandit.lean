@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_8e.hex_5f.Def_SambaPG_BernoulliBandit
 -- name    : SambaPG_BernoulliBandit
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:37:01.060201+00:00
 -- url     : https://prove2.me/theorems/8e5f5305-6750-4430-aae3-a11e8bd5dfb6
 -- title:

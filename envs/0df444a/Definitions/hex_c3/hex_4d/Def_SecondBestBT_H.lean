@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c3.hex_4d.Def_SecondBestBT_H
 -- name    : SecondBestBT_H
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:44:05.159205+00:00
 -- url     : https://prove2.me/theorems/c34d4cfc-355f-4bf4-a933-da128f6fb7b6
 -- title:

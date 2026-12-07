@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7a.hex_19.Def_IntQuotHNP_Supplement_Recovery
 -- name    : IntQuotHNP_Supplement_Recovery
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T07:03:40.475194+00:00
 -- url     : https://prove2.me/theorems/7a19d3ec-71c0-4c16-b639-5c900e3f7d8e
 -- title:

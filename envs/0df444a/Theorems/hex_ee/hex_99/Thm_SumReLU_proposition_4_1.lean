@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ee.hex_99.Thm_SumReLU_proposition_4_1
 -- name    : SumReLU.proposition_4_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T08:27:40.178202+00:00
 -- url     : https://prove2.me/theorems/ee99e4da-9a81-4dd3-acde-955c7e5482af
 -- title:

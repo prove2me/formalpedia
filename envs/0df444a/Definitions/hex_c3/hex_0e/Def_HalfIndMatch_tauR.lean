@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c3.hex_0e.Def_HalfIndMatch_tauR
 -- name    : HalfIndMatch_tauR
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:13:52.49125+00:00
 -- url     : https://prove2.me/theorems/c30e5dc5-e881-441e-b85c-65287430e215
 -- title:

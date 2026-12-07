@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c5.hex_b8.Thm_RepGQML_exists_irrepDecomposition
 -- name    : RepGQML.exists_irrepDecomposition
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:46:36.230509+00:00
 -- url     : https://prove2.me/theorems/c5b814c7-e472-4c98-8154-4e5e4600a740
 -- title:

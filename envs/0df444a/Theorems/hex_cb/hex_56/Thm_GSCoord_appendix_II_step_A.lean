@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_cb.hex_56.Thm_GSCoord_appendix_II_step_A
 -- name    : GSCoord.appendix_II_step_A
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:23:54.635994+00:00
 -- url     : https://prove2.me/theorems/cb5661e9-877d-4b0a-be3b-26dd7977d224
 -- title:

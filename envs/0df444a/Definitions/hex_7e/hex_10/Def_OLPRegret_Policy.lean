@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7e.hex_10.Def_OLPRegret_Policy
 -- name    : OLPRegret_Policy
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T14:02:40.659965+00:00
 -- url     : https://prove2.me/theorems/7e10a307-1755-4329-8367-5d0b9cf4ea6f
 -- title:

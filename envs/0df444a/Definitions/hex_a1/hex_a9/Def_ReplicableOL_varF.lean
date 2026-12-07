@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a1.hex_a9.Def_ReplicableOL_varF
 -- name    : ReplicableOL_varF
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T05:48:34.151744+00:00
 -- url     : https://prove2.me/theorems/a1a9e8e3-4bf3-4002-a470-b588eadd27fe
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_e3.hex_fc.Thm_SparseBatchBandit_basic_inequality_cone
 -- name    : SparseBatchBandit.basic_inequality_cone
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:35:29.0312+00:00
 -- url     : https://prove2.me/theorems/e3fcac0a-090b-4379-a9db-575fc078e9c5
 -- title:

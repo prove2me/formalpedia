@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_d5.Thm_GlobalTheory_CompanionTheory_InvStep_integrable_cell
 -- name    : GlobalTheory.CompanionTheory.InvStep.integrable_cell
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T02:59:25.623664+00:00
 -- url     : https://prove2.me/theorems/4dd5343a-ba2b-5604-a18e-64fc819bb33e

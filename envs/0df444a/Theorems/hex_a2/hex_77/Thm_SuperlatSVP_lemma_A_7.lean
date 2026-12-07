@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_a2.hex_77.Thm_SuperlatSVP_lemma_A_7
 -- name    : SuperlatSVP.lemma_A_7
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T21:45:25.905006+00:00
 -- url     : https://prove2.me/theorems/a277e0d1-e918-458d-b065-ad04008105d8
 -- title:

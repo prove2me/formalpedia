@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_b7.hex_9c.Thm_KTUnitary_Synth_Supplement_theorem_5_22
 -- name    : KTUnitary.Synth.Supplement.theorem_5_22
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T08:18:43.561086+00:00
 -- url     : https://prove2.me/theorems/b79cf57f-ac40-4188-a867-a4d401132bdf
 -- title:

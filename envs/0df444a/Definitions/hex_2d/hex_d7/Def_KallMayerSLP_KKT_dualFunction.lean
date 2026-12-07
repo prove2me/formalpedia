@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_2d.hex_d7.Def_KallMayerSLP_KKT_dualFunction
 -- name    : KallMayerSLP_KKT_dualFunction
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:09:34.477767+00:00
 -- url     : https://prove2.me/theorems/2dd75e7f-6a29-4d14-95b7-054f78aa9d30
 -- title:

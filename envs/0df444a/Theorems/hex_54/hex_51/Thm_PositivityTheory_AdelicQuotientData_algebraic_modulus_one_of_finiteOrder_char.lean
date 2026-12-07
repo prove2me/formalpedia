@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_51.Thm_PositivityTheory_AdelicQuotientData_algebraic_modulus_one_of_finiteOrder_char
 -- name    : PositivityTheory.AdelicQuotientData.algebraic_modulus_one_of_finiteOrder_char
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:29:48.943483+00:00
 -- url     : https://prove2.me/theorems/5451f170-416a-5695-9ed8-a457ff7c5713

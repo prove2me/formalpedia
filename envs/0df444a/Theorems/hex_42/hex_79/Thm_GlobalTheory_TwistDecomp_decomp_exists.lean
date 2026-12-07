@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_79.Thm_GlobalTheory_TwistDecomp_decomp_exists
 -- name    : GlobalTheory.TwistDecomp.decomp_exists
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-05T19:11:18.918084+00:00
 -- url     : https://prove2.me/theorems/4279cc93-96c6-5632-b1c4-fc4b4287b6c1

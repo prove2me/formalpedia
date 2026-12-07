@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_11.Thm_GlobalTheory_GoodDescW_isPullback_squareMapOfCompatibleMorphism
 -- name    : GlobalTheory.GoodDescW.isPullback_squareMapOfCompatibleMorphism
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:38:28.504819+00:00
 -- url     : https://prove2.me/theorems/bd116fc6-d7fe-57da-8525-0bc155812228

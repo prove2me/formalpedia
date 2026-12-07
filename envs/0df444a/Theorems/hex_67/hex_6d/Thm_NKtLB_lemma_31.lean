@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_67.hex_6d.Thm_NKtLB_lemma_31
 -- name    : NKtLB.lemma_31
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T06:06:52.326429+00:00
 -- url     : https://prove2.me/theorems/676dbd6b-b2a0-4170-b7bc-02ea9a9da7f8
 -- title:

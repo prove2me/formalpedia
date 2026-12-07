@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f1.hex_0c.Def_FourierRankQLB_median125
 -- name    : FourierRankQLB_median125
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T00:38:16.756708+00:00
 -- url     : https://prove2.me/theorems/f10cb5d2-c8f2-4926-8e2c-d341b8c2208e
 -- title:

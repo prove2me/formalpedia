@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_83.hex_9d.Def_StreamColour_Params
 -- name    : StreamColour_Params
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T07:52:00.522729+00:00
 -- url     : https://prove2.me/theorems/839d4dca-cf4d-420b-8561-6304e7ae7e43
 -- title:

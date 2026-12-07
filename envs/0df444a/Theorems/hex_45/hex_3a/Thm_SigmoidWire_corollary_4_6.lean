@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_45.hex_3a.Thm_SigmoidWire_corollary_4_6
 -- name    : SigmoidWire.corollary_4_6
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:07:28.995532+00:00
 -- url     : https://prove2.me/theorems/453a1f4a-73f7-47d8-99f5-cf50c9c35ebc
 -- title:

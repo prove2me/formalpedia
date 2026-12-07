@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_65.hex_aa.Def_CutwidthCircuitLB_CubicCutwidthAtMost3Reg
 -- name    : CutwidthCircuitLB_CubicCutwidthAtMost3Reg
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T07:26:53.860423+00:00
 -- url     : https://prove2.me/theorems/65aab9ba-43ac-41b3-b8a2-c6411a75632a
 -- title:

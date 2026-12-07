@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_37.Thm_GlobalTheory_UnipCocompact_form_swap
 -- name    : GlobalTheory.UnipCocompact.form_swap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:47:29.202204+00:00
 -- url     : https://prove2.me/theorems/2137ab7b-546f-5147-b37e-b107a1a38dbc

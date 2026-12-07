@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_53.Thm_PositivityTheory_ThKH_Evl_exists_frames
 -- name    : PositivityTheory.ThKH.Evl.exists_frames
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:42:59.238519+00:00
 -- url     : https://prove2.me/theorems/565362a7-545f-5527-9b83-045b56661f74

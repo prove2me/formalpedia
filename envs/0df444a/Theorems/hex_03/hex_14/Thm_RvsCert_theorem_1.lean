@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_03.hex_14.Thm_RvsCert_theorem_1
 -- name    : RvsCert.theorem_1
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-12T06:43:05.55122+00:00
 -- url     : https://prove2.me/theorems/03145fa5-25ad-4a6a-82b5-34bc2715d85f
 -- title:

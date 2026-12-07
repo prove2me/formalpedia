@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_09.Thm_GlobalTheory_WeakHolFamily_locally_uniform_moderate_growth
 -- name    : GlobalTheory.WeakHolFamily.locally_uniform_moderate_growth
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:17:28.938029+00:00
 -- url     : https://prove2.me/theorems/da0935b9-51a2-5301-8a45-f2770798f8b9

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_e1.Thm_PositivityTheory_ThKF0_weil_rep_rapid_decay_height
 -- name    : PositivityTheory.ThKF0.weil_rep_rapid_decay_height
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:41:33.52099+00:00
 -- url     : https://prove2.me/theorems/5ae13eb3-bc9a-5327-a92d-546bab9b52c8

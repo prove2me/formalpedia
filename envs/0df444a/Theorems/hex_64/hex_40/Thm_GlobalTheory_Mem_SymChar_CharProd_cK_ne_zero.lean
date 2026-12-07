@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_40.Thm_GlobalTheory_Mem_SymChar_CharProd_cK_ne_zero
 -- name    : GlobalTheory.Mem.SymChar.CharProd.cK_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:47:09.198302+00:00
 -- url     : https://prove2.me/theorems/644068a2-ad01-5014-a2f3-e4145c6623b3

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_4c.hex_ac.Thm_ScalableMARL_lemma_14_e1_bound
 -- name    : ScalableMARL.lemma_14_e1_bound
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:48:25.63543+00:00
 -- url     : https://prove2.me/theorems/4cac27cb-b6bf-44ad-bd96-9b64f9f0994c
 -- title:

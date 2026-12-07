@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_72.hex_ef.Def_QiOPoQ_Supplement_PolyBounded2
 -- name    : QiOPoQ_Supplement_PolyBounded2
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T05:04:59.486732+00:00
 -- url     : https://prove2.me/theorems/72ef9be3-6a81-4b62-9381-4998bc7cbeb8
 -- title:

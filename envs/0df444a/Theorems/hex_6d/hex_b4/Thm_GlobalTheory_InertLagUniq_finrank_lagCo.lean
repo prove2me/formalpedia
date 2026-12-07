@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_b4.Thm_GlobalTheory_InertLagUniq_finrank_lagCo
 -- name    : GlobalTheory.InertLagUniq.finrank_lagCo
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-05T19:47:29.205728+00:00
 -- url     : https://prove2.me/theorems/6db4fd3a-f5c3-5107-8408-cd99b4a4d04d

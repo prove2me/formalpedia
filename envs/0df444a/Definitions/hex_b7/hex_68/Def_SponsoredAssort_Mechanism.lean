@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b7.hex_68.Def_SponsoredAssort_Mechanism
 -- name    : SponsoredAssort_Mechanism
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:49:49.005689+00:00
 -- url     : https://prove2.me/theorems/b768154d-08d9-42ff-9db9-b929afb25ffa
 -- title:

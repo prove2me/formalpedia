@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_aa.Thm_GlobalTheory_PlaneLeviExt_gram_frame
 -- name    : GlobalTheory.PlaneLeviExt.gram_frame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-05T22:34:54.967703+00:00
 -- url     : https://prove2.me/theorems/77aa1e5a-0c8a-5108-a455-977a102c01b6

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4f.hex_ad.Def_NoPerfectRandComp_Supplement_Fm
 -- name    : NoPerfectRandComp_Supplement_Fm
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T10:11:56.849235+00:00
 -- url     : https://prove2.me/theorems/4fad8787-86f9-4a77-829a-953cffb4dcc7
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9f.hex_11.Def_BFAlmostLinear_Machine
 -- name    : BFAlmostLinear_Machine
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:37:53.386015+00:00
 -- url     : https://prove2.me/theorems/9f1196cb-bbad-49ac-b7fc-23769db50354
 -- title:

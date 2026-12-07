@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_93.hex_80.Def_RollingProbeQN_Convex_Supplement_SCAlgorithm
 -- name    : RollingProbeQN_Convex_Supplement_SCAlgorithm
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T09:42:43.009642+00:00
 -- url     : https://prove2.me/theorems/9380b217-7c14-4ef8-ace8-32140e618c13
 -- title:

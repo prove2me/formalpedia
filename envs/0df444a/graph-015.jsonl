@@ -58444,7 +58444,7 @@
 {"parent": "GlobalTheory.UU.ExpTotal.gs_scal", "child": "Development_AbelianVarietyTheory_Proofs_UniformizationProofs_ExistsFourierJacobiExpansionOverField", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.UU.ExpTotal.gs_scal", "child": "Development_AbelianVarietyTheory_Proofs_UniformizationProofs_ExistsTwistBasisOffPrime", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.UU.ExpTotal.gs_scal", "child": "Development_AbelianVarietyTheory_Proofs_UniformizationProofs_ExistsUniquePullB", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.UU.ExpTotal.gs_scal", "child": "GlobalTheory.IndivisibleSection.gs_scal", "via": ["statement"]}
+{"parent": "GlobalTheory.UU.ExpTotal.gs_scal", "child": "GlobalTheory.IndivisibleSection.gs_scal", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.UU.ExpTotal.gs_scal", "child": "GlobalTheory.TwistLoc.gc_mul", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.UU.ExpTotal.gs_scal", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_ToroidalCompactification_CubeVal", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.UU.ExpTotal.gs_scal", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ExtensionDescent_IsNsmul", "via": ["solution", "statement"]}

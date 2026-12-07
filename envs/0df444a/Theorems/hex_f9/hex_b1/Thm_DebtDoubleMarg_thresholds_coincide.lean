@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_f9.hex_b1.Thm_DebtDoubleMarg_thresholds_coincide
 -- name    : DebtDoubleMarg.thresholds_coincide
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:40:50.411583+00:00
 -- url     : https://prove2.me/theorems/f9b1e54f-600a-4f62-8205-91297305272b
 -- title:

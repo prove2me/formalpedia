@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e4.hex_1c.Def_GeoRobustLearn_OracleMachine
 -- name    : GeoRobustLearn_OracleMachine
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T04:07:26.339575+00:00
 -- url     : https://prove2.me/theorems/e41c3eb1-be8b-4aa3-a653-d3d8fd68030a
 -- title:

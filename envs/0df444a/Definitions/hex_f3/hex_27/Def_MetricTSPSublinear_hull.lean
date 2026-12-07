@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f3.hex_27.Def_MetricTSPSublinear_hull
 -- name    : MetricTSPSublinear_hull
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T22:28:00.192465+00:00
 -- url     : https://prove2.me/theorems/f327e48d-bc42-45e9-b7b9-dcd42f0ad5bf
 -- title:

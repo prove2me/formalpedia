@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_d1.Thm_GlobalTheory_InertRhoLaw_darboux_rho_zero
 -- name    : GlobalTheory.InertRhoLaw.darboux_rho_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:42:24.398483+00:00
 -- url     : https://prove2.me/theorems/f3d15956-0cff-521c-996d-195ce6041979

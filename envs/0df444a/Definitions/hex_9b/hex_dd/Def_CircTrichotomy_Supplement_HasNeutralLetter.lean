@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9b.hex_dd.Def_CircTrichotomy_Supplement_HasNeutralLetter
 -- name    : CircTrichotomy_Supplement_HasNeutralLetter
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T05:13:40.979057+00:00
 -- url     : https://prove2.me/theorems/9bdd39a5-bf71-4a36-afca-71f570149325
 -- title:

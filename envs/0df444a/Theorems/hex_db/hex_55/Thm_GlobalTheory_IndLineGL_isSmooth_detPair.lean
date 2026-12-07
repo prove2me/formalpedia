@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_55.Thm_GlobalTheory_IndLineGL_isSmooth_detPair
 -- name    : GlobalTheory.IndLineGL.isSmooth_detPair
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:41:20.132209+00:00
 -- url     : https://prove2.me/theorems/db55f908-c2d1-5e38-b136-94a1dd4b53c4

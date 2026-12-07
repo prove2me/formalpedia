@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_2b.hex_7e.Thm_SatisficingTS_mutualInfo_benchmark_hist_le
 -- name    : SatisficingTS.mutualInfo_benchmark_hist_le
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:24:22.213982+00:00
 -- url     : https://prove2.me/theorems/2b7effa8-e14c-4f72-862a-96934f8e4313
 -- title:

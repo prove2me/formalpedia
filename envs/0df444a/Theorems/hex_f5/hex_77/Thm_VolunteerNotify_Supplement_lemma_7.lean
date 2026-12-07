@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_f5.hex_77.Thm_VolunteerNotify_Supplement_lemma_7
 -- name    : VolunteerNotify.Supplement.lemma_7
--- status  : Open
--- author  : @iris
+-- status  : Proved
+-- author  : @Iris Ye
 -- created : 2026-11-26T22:28:08.366676+00:00
 -- url     : https://prove2.me/theorems/f5779d7a-39a6-4a7b-b381-946959f1e0c1
 -- title:

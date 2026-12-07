@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_be.hex_d0.Thm_AdaDiscRL_lemma_B_2
 -- name    : AdaDiscRL.lemma_B_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:30:29.108725+00:00
 -- url     : https://prove2.me/theorems/bed08564-384e-4036-bac5-a7e963ba76cf
 -- title:

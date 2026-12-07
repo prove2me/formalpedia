@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_91.hex_8f.Thm_HiddenPartition_lemma_3_5
 -- name    : HiddenPartition.lemma_3_5
--- status  : Open
--- author  : @iris
+-- status  : Proved
+-- author  : @Iris Ye
 -- created : 2026-11-06T11:28:31.918716+00:00
 -- url     : https://prove2.me/theorems/918fd923-3e1f-4f63-83fe-f95fbde51ff1
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_b7.hex_23.Thm_FewExperts_Supplement_theorem_6_oblivious_lower_bound
 -- name    : FewExperts.Supplement.theorem_6_oblivious_lower_bound
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T22:56:43.433686+00:00
 -- url     : https://prove2.me/theorems/b7239fe0-88c4-4e3e-b4a2-85114109a459
 -- title:

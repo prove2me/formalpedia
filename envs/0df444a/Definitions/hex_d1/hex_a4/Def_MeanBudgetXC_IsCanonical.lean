@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d1.hex_a4.Def_MeanBudgetXC_IsCanonical
 -- name    : MeanBudgetXC_IsCanonical
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T05:41:19.174518+00:00
 -- url     : https://prove2.me/theorems/d1a43d08-4175-4cf9-b596-214439a3ad58
 -- title:

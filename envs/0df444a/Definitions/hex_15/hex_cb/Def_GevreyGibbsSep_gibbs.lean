@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_15.hex_cb.Def_GevreyGibbsSep_gibbs
 -- name    : GevreyGibbsSep_gibbs
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T16:36:50.649104+00:00
 -- url     : https://prove2.me/theorems/15cbb5a0-a12e-48eb-ba05-4d1064151ade
 -- title:

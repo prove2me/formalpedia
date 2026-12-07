@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a3.hex_da.Def_FairReplay_Supplement_activeVertices
 -- name    : FairReplay_Supplement_activeVertices
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T13:42:50.639701+00:00
 -- url     : https://prove2.me/theorems/a3da0c1d-31c1-42ad-b200-9d00236bc351
 -- title:

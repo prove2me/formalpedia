@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_53.Thm_GlobalTheory_IndLineGL_smul_of_equiv
 -- name    : GlobalTheory.IndLineGL.smul_of_equiv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:36:14.940643+00:00
 -- url     : https://prove2.me/theorems/9553bc79-b22e-527e-baad-9773b8df0ee0

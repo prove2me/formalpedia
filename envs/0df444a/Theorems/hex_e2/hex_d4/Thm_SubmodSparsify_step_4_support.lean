@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_e2.hex_d4.Thm_SubmodSparsify_step_4_support
 -- name    : SubmodSparsify.step_4_support
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:23:25.324646+00:00
 -- url     : https://prove2.me/theorems/e2d4d2b2-98e4-4dc6-8a28-2c561130c175
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_36.hex_86.Thm_JencovaRenyi_theorem_B_1
 -- name    : JencovaRenyi.theorem_B_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:40:22.429517+00:00
 -- url     : https://prove2.me/theorems/3686920f-6762-4221-8474-cfed4188f491
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_37.hex_64.Def_GradedReserve_IsTauAdmissible
 -- name    : GradedReserve_IsTauAdmissible
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:34:59.561899+00:00
 -- url     : https://prove2.me/theorems/37642394-ca54-4f40-97e4-5514a85c2d30
 -- title:

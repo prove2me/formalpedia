@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d3.hex_ec.Def_BenignDegen_Convergence
 -- name    : BenignDegen_Convergence
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:53:50.308331+00:00
 -- url     : https://prove2.me/theorems/d3ec3f34-235f-4b15-9892-b1138abe1ee0
 -- title:

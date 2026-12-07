@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_b6.Thm_GlobalTheory_TwInputs_Move_CopyTw_freeB_finB
 -- name    : GlobalTheory.TwInputs.Move.CopyTw.freeB_finB
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:44:07.387231+00:00
 -- url     : https://prove2.me/theorems/73b65794-4797-51e6-a151-6b9d2e1d1163

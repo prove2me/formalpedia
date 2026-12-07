@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_60.hex_d5.Thm_DecrNbhdCover_observation_3_5
 -- name    : DecrNbhdCover.observation_3_5
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T11:04:42.513846+00:00
 -- url     : https://prove2.me/theorems/60d54355-133f-44ed-b930-5fefbb2421b2
 -- title:

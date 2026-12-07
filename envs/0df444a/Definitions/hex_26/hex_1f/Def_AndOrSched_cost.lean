@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_26.hex_1f.Def_AndOrSched_cost
 -- name    : AndOrSched_cost
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:26:58.182445+00:00
 -- url     : https://prove2.me/theorems/261f49ea-d5b1-4833-8e6a-ad35e78066f0
 -- title:

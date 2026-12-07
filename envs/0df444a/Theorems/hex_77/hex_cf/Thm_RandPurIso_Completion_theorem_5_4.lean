@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_77.hex_cf.Thm_RandPurIso_Completion_theorem_5_4
 -- name    : RandPurIso.Completion.theorem_5_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:31:40.078638+00:00
 -- url     : https://prove2.me/theorems/77cfa545-c6a4-4858-b85d-9c3ae11145e8
 -- title:

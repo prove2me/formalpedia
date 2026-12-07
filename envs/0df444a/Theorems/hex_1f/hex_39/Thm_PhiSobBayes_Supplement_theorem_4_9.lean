@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_1f.hex_39.Thm_PhiSobBayes_Supplement_theorem_4_9
 -- name    : PhiSobBayes.Supplement.theorem_4_9
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T08:45:43.882926+00:00
 -- url     : https://prove2.me/theorems/1f39fe63-75c9-4a67-b075-88f909aae259
 -- title:

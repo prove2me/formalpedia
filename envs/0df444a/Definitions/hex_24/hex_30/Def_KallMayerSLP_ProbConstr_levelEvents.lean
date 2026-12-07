@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_24.hex_30.Def_KallMayerSLP_ProbConstr_levelEvents
 -- name    : KallMayerSLP_ProbConstr_levelEvents
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:09:23.667251+00:00
 -- url     : https://prove2.me/theorems/24302ced-1f5a-47eb-8a4a-3ef80ea9740a
 -- title:

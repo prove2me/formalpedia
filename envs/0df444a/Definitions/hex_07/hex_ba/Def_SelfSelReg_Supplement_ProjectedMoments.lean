@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_07.hex_ba.Def_SelfSelReg_Supplement_ProjectedMoments
 -- name    : SelfSelReg_Supplement_ProjectedMoments
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-22T05:14:16.036374+00:00
 -- url     : https://prove2.me/theorems/07baa197-a09b-4328-9807-9d7366f58163
 -- title:

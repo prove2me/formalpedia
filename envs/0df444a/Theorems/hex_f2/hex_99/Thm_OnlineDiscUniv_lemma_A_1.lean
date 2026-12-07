@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_f2.hex_99.Thm_OnlineDiscUniv_lemma_A_1
 -- name    : OnlineDiscUniv.lemma_A_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T23:12:55.242366+00:00
 -- url     : https://prove2.me/theorems/f299dcec-7371-4b41-afb1-aff905bfa7a7
 -- title:

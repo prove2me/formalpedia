@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_cf.hex_07.Def_KnillLaflammeQEC_codeError
 -- name    : KnillLaflammeQEC_codeError
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T15:21:10.416985+00:00
 -- url     : https://prove2.me/theorems/cf076216-d05c-45c0-b35c-c2ce47b79c6b
 -- title:

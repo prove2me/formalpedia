@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_14.Thm_GlobalTheory_TempSat_map_eq_zero_of_equivariant
 -- name    : GlobalTheory.TempSat.map_eq_zero_of_equivariant
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T03:25:02.764604+00:00
 -- url     : https://prove2.me/theorems/c01439c0-a072-5160-bd8d-0d39e2d7441b

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_09.hex_f1.Thm_BenyOreshkov_AQEC_unit_ball_relaxation
 -- name    : BenyOreshkov.AQEC.unit_ball_relaxation
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T15:22:22.413636+00:00
 -- url     : https://prove2.me/theorems/09f18a8b-705b-4e60-858c-fdf3bacf4688
 -- title:

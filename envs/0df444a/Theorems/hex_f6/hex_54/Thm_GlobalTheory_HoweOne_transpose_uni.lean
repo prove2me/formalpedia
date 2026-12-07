@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_54.Thm_GlobalTheory_HoweOne_transpose_uni
 -- name    : GlobalTheory.HoweOne.transpose_uni
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:37:29.704874+00:00
 -- url     : https://prove2.me/theorems/f6545e3c-d89c-5e69-b212-592bdaeed432

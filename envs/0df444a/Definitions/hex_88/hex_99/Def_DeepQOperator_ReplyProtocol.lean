@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_88.hex_99.Def_DeepQOperator_ReplyProtocol
 -- name    : DeepQOperator_ReplyProtocol
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-12T06:03:18.28065+00:00
 -- url     : https://prove2.me/theorems/889965ff-0389-4115-ba0b-3a13fad75c0f
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_4a.hex_09.Thm_LineVsPoint_Supplement_theorem_1_2
 -- name    : LineVsPoint.Supplement.theorem_1_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T02:55:51.383064+00:00
 -- url     : https://prove2.me/theorems/4a09cbaf-11ad-4989-93da-dd89eca133ba
 -- title:

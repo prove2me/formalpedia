@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_8b.hex_21.Def_SpacePropTest_MarkovChain
 -- name    : SpacePropTest_MarkovChain
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T09:54:53.509257+00:00
 -- url     : https://prove2.me/theorems/8b21fe03-8153-4b69-8c3c-649431102ae9
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_76.Thm_GlobalTheory_SpecFac_locFn_specLoc
 -- name    : GlobalTheory.SpecFac.locFn_specLoc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:00:05.847798+00:00
 -- url     : https://prove2.me/theorems/0276e77e-fc11-59d3-ba45-d66d3344a4c6

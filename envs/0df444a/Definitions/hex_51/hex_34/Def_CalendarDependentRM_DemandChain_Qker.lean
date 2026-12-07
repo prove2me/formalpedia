@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_51.hex_34.Def_CalendarDependentRM_DemandChain_Qker
 -- name    : CalendarDependentRM_DemandChain_Qker
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T05:35:05.312227+00:00
 -- url     : https://prove2.me/theorems/5134b7eb-666c-4620-b48c-377645508951
 -- title:

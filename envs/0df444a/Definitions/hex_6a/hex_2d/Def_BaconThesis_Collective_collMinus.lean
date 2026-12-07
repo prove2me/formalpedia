@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_6a.hex_2d.Def_BaconThesis_Collective_collMinus
 -- name    : BaconThesis_Collective_collMinus
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:13:23.888286+00:00
 -- url     : https://prove2.me/theorems/6a2df607-5aa1-47bb-977a-5eff18dda6b5
 -- title:

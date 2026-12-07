@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_01.hex_98.Def_DSICHardRev_Supplement_Domains
 -- name    : DSICHardRev_Supplement_Domains
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T13:09:08.69423+00:00
 -- url     : https://prove2.me/theorems/019859f6-e78b-4f46-9f19-1e00d06ae5df
 -- title:

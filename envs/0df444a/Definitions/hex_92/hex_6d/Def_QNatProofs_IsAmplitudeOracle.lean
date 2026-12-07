@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_92.hex_6d.Def_QNatProofs_IsAmplitudeOracle
 -- name    : QNatProofs_IsAmplitudeOracle
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T22:03:23.800208+00:00
 -- url     : https://prove2.me/theorems/926df92a-f9ea-4fdc-952b-97794836e6fa
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_b8.Thm_GlobalTheory_T_adeleLinearEquiv_restricts_realLinearEquiv_archimedean
 -- name    : GlobalTheory.T.adeleLinearEquiv_restricts_realLinearEquiv_archimedean
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:03:45.243331+00:00
 -- url     : https://prove2.me/theorems/cab82a79-0bd1-5b4a-bb77-4267fd954d1b

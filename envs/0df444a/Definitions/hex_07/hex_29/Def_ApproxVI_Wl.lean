@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_07.hex_29.Def_ApproxVI_Wl
 -- name    : ApproxVI_Wl
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:15:12.398997+00:00
 -- url     : https://prove2.me/theorems/0729a7d3-5232-4b7f-9088-e49f48e712c7
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_b1.hex_fb.Thm_TargetSupplyChain_centralized_uniform
 -- name    : TargetSupplyChain.centralized_uniform
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T20:22:13.31104+00:00
 -- url     : https://prove2.me/theorems/b1fb1bb7-4fd9-4569-a7cb-66dc73f2c957
 -- title:

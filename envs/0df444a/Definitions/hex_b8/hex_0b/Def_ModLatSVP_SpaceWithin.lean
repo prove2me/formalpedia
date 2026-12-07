@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b8.hex_0b.Def_ModLatSVP_SpaceWithin
 -- name    : ModLatSVP_SpaceWithin
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T12:10:42.585315+00:00
 -- url     : https://prove2.me/theorems/b80bf44f-89be-4a79-8f6b-94da40ddb022
 -- title:

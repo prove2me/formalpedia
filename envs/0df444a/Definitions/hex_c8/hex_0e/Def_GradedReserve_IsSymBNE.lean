@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c8.hex_0e.Def_GradedReserve_IsSymBNE
 -- name    : GradedReserve_IsSymBNE
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:33:27.903215+00:00
 -- url     : https://prove2.me/theorems/c80ecf0e-4d0e-4ace-8a07-bec51ff56183
 -- title:

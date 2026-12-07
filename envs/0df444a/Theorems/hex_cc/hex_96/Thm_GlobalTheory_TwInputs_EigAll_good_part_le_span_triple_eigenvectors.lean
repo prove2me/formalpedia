@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_96.Thm_GlobalTheory_TwInputs_EigAll_good_part_le_span_triple_eigenvectors
 -- name    : GlobalTheory.TwInputs.EigAll.good_part_le_span_triple_eigenvectors
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:25:41.389815+00:00
 -- url     : https://prove2.me/theorems/cc96cd89-af98-5faf-91fe-19542e0be68e

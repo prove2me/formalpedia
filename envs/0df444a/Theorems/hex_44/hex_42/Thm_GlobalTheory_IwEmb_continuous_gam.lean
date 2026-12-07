@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_42.Thm_GlobalTheory_IwEmb_continuous_gam
 -- name    : GlobalTheory.IwEmb.continuous_gam
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:43:07.288296+00:00
 -- url     : https://prove2.me/theorems/44420453-8353-5340-9a46-b4e778492860

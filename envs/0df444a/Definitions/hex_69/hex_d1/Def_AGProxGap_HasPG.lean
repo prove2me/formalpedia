@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_69.hex_d1.Def_AGProxGap_HasPG
 -- name    : AGProxGap_HasPG
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:38:36.981142+00:00
 -- url     : https://prove2.me/theorems/69d17748-9a40-42aa-8284-b3061a3a60ca
 -- title:

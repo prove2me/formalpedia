@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e2.hex_73.Def_FourMsgQMA_Inst
 -- name    : FourMsgQMA_Inst
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-11T08:32:04.919455+00:00
 -- url     : https://prove2.me/theorems/e2738fd6-7633-4879-8e86-d64f648da538
 -- title:

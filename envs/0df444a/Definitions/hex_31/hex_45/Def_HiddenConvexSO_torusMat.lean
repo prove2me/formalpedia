@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_31.hex_45.Def_HiddenConvexSO_torusMat
 -- name    : HiddenConvexSO_torusMat
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:29:20.618179+00:00
 -- url     : https://prove2.me/theorems/31453394-7859-4353-8ff4-3a52912a3b44
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_35.hex_db.Thm_StateIndepNRM_eq_7
 -- name    : StateIndepNRM.eq_7
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T05:39:00.47709+00:00
 -- url     : https://prove2.me/theorems/35db4c57-fc86-4b37-a2f3-95341141cb29
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_e3.hex_f5.Thm_SupplyRevenue_dyadic_additive
 -- name    : SupplyRevenue.dyadic_additive
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T05:47:43.715205+00:00
 -- url     : https://prove2.me/theorems/e3f54ba3-8d4e-42d0-8135-126cef5f3906
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_76.hex_69.Def_MixScale_Scalar
 -- name    : MixScale_Scalar
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:07:54.360209+00:00
 -- url     : https://prove2.me/theorems/766929dc-cf30-427b-8369-63d39ea62122
 -- title:

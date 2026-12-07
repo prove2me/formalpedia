@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_07.hex_59.Thm_FlexRigidity_lemma_5_9
 -- name    : FlexRigidity.lemma_5_9
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:33:57.19668+00:00
 -- url     : https://prove2.me/theorems/0759f31d-20d1-465b-8d9f-988315f52b98
 -- title:

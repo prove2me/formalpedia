@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_ee.Thm_PositivityTheory_BCUSide_HermitianLocalForms_Lem_norms_of_conj
 -- name    : PositivityTheory.BCUSide.HermitianLocalForms.Lem.norms_of_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T05:44:15.975345+00:00
 -- url     : https://prove2.me/theorems/94eeeb80-0f73-5d95-bb19-c3594cd13855

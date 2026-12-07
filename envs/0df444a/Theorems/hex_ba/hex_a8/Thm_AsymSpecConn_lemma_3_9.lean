@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ba.hex_a8.Thm_AsymSpecConn_lemma_3_9
 -- name    : AsymSpecConn.lemma_3_9
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T06:41:30.785324+00:00
 -- url     : https://prove2.me/theorems/baa8c796-b26c-4882-ad26-2a5bcde5458e
 -- title:

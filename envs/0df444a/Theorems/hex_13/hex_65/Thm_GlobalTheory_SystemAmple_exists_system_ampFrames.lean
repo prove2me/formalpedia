@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_65.Thm_GlobalTheory_SystemAmple_exists_system_ampFrames
 -- name    : GlobalTheory.SystemAmple.exists_system_ampFrames
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T20:28:57.62284+00:00
 -- url     : https://prove2.me/theorems/13653f2c-407c-59db-8819-59172a77cb75

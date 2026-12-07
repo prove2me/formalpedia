@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ca.hex_b0.Def_TermCycDich_Supplement_Traces
 -- name    : TermCycDich_Supplement_Traces
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T00:46:04.837618+00:00
 -- url     : https://prove2.me/theorems/cab01731-258d-4d24-b8b9-514da7b58f8d
 -- title:

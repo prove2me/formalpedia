@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_42.hex_a3.Def_AndOrSched_horizon
 -- name    : AndOrSched_horizon
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:27:49.794615+00:00
 -- url     : https://prove2.me/theorems/42a3dc10-351f-4194-9c73-c23e0ef81bca
 -- title:

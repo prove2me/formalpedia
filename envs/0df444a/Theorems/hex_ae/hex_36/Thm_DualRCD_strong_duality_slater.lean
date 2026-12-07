@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ae.hex_36.Thm_DualRCD_strong_duality_slater
 -- name    : DualRCD.strong_duality_slater
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:48:53.81199+00:00
 -- url     : https://prove2.me/theorems/ae363456-26c7-4080-b2c3-1f3b61b2e5ef
 -- title:

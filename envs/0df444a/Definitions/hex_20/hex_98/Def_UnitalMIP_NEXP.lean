@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_20.hex_98.Def_UnitalMIP_NEXP
 -- name    : UnitalMIP_NEXP
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T10:38:19.199428+00:00
 -- url     : https://prove2.me/theorems/2098ab66-b48e-4c51-a655-e70921d67da9
 -- title:

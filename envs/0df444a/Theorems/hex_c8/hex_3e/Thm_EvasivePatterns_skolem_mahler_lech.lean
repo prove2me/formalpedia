@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c8.hex_3e.Thm_EvasivePatterns_skolem_mahler_lech
 -- name    : EvasivePatterns.skolem_mahler_lech
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T22:26:19.260198+00:00
 -- url     : https://prove2.me/theorems/c83e88e3-adc2-4658-bfda-7233ca61d8b4
 -- title:

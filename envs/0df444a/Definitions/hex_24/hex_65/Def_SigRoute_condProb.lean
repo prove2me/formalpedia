@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_24.hex_65.Def_SigRoute_condProb
 -- name    : SigRoute_condProb
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-12T06:38:51.059249+00:00
 -- url     : https://prove2.me/theorems/2465e4d1-29e1-40e0-af93-fc9e628c0e88
 -- title:

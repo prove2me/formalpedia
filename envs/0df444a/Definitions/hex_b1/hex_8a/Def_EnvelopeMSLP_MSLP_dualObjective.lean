@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b1.hex_8a.Def_EnvelopeMSLP_MSLP_dualObjective
 -- name    : EnvelopeMSLP_MSLP_dualObjective
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:27:45.058632+00:00
 -- url     : https://prove2.me/theorems/b18a7ab4-9251-45b0-86dd-ca0eaf26426b
 -- title:

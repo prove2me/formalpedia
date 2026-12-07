@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ac.hex_36.Thm_PolySphereLP_lemma_2_1_spherical_tensor_inner_product
 -- name    : PolySphereLP.lemma_2_1_spherical_tensor_inner_product
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:58:32.867035+00:00
 -- url     : https://prove2.me/theorems/ac36ae1a-89f4-407f-83cf-0a1785ac68a2
 -- title:

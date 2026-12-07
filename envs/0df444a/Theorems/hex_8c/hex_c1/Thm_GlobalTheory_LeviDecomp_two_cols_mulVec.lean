@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_c1.Thm_GlobalTheory_LeviDecomp_two_cols_mulVec
 -- name    : GlobalTheory.LeviDecomp.two_cols_mulVec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:09:53.485114+00:00
 -- url     : https://prove2.me/theorems/8cc1fe23-bf18-513e-bae4-d4b466f4b378

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f0.hex_76.Def_CardinalMatching_interpVectors
 -- name    : CardinalMatching_interpVectors
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:26:57.064699+00:00
 -- url     : https://prove2.me/theorems/f07655af-a864-4d3e-bf27-5b70c8884eb7
 -- title:

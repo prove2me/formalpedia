@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_44.hex_d9.Thm_MissionAbort_proposition_1
 -- name    : MissionAbort.proposition_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:52:22.1057+00:00
 -- url     : https://prove2.me/theorems/44d971db-8324-4deb-9e45-7806dcf93992
 -- title:

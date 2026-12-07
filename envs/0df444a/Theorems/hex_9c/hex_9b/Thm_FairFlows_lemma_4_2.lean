@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_9c.hex_9b.Thm_FairFlows_lemma_4_2
 -- name    : FairFlows.lemma_4_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:17:26.757535+00:00
 -- url     : https://prove2.me/theorems/9c9b3332-965d-4fac-8ed6-f13b5ddd125f
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_59.hex_18.Def_OptRobustCD_SDPObjective
 -- name    : OptRobustCD_SDPObjective
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T23:49:59.56888+00:00
 -- url     : https://prove2.me/theorems/59187d6a-2c8b-401d-a1dc-54c40c0aab1c
 -- title:

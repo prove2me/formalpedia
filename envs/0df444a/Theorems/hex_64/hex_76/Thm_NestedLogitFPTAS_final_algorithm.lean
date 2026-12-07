@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_64.hex_76.Thm_NestedLogitFPTAS_final_algorithm
 -- name    : NestedLogitFPTAS.final_algorithm
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:28:38.704029+00:00
 -- url     : https://prove2.me/theorems/6476bd44-72ea-4e7c-922b-20669153c2a2
 -- title:

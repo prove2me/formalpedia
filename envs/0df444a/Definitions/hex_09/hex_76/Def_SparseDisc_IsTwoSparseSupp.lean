@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_09.hex_76.Def_SparseDisc_IsTwoSparseSupp
 -- name    : SparseDisc_IsTwoSparseSupp
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:51:40.658478+00:00
 -- url     : https://prove2.me/theorems/09768b03-1689-45b0-8a50-d2d5e3359e54
 -- title:

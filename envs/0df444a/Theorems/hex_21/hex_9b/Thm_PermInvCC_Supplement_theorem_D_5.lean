@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_21.hex_9b.Thm_PermInvCC_Supplement_theorem_D_5
 -- name    : PermInvCC.Supplement.theorem_D_5
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T07:02:54.139362+00:00
 -- url     : https://prove2.me/theorems/219b63d4-c266-4d43-a230-7931af4dcd78
 -- title:

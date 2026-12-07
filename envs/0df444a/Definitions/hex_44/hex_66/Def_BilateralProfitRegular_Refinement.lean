@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_44.hex_66.Def_BilateralProfitRegular_Refinement
 -- name    : BilateralProfitRegular_Refinement
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-13T19:19:36.823005+00:00
 -- url     : https://prove2.me/theorems/4466683f-7b68-4a3e-929a-d6228790ac4c
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_d4.hex_67.Thm_KarpLiptonOM_proposition_A_2_11
 -- name    : KarpLiptonOM.proposition_A_2_11
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:48:10.748188+00:00
 -- url     : https://prove2.me/theorems/d467c53e-8fe7-4ec3-8453-9900a3e07ff6
 -- title:

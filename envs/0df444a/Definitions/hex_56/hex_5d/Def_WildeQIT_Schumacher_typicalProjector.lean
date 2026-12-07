@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_56.hex_5d.Def_WildeQIT_Schumacher_typicalProjector
 -- name    : WildeQIT_Schumacher_typicalProjector
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T18:35:58.993109+00:00
 -- url     : https://prove2.me/theorems/565d0697-11e3-4bcd-8ec3-37bf26044f5d
 -- title:

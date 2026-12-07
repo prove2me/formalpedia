@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_d9.Thm_GlobalTheory_TrueReading_exists_true_reading
 -- name    : GlobalTheory.TrueReading.exists_true_reading
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-05T19:12:32.580681+00:00
 -- url     : https://prove2.me/theorems/b6d9cba9-452e-5271-a8ff-c351edff048e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_ed.Thm_Formalism_L2_SG_Pf_BlockCounting_bd_eq_one_iff
 -- name    : Formalism.L2.SG.Pf.BlockCounting.bd_eq_one_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:17:49.559229+00:00
 -- url     : https://prove2.me/theorems/4eed33c1-3b5d-5e52-9610-60f9f8b00d56

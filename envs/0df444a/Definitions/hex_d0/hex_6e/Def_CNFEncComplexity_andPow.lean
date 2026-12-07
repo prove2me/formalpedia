@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d0.hex_6e.Def_CNFEncComplexity_andPow
 -- name    : CNFEncComplexity_andPow
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:29:51.576215+00:00
 -- url     : https://prove2.me/theorems/d06ef099-7355-40a4-978c-867f853adab8
 -- title:

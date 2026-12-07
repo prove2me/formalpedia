@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_eb.hex_0d.Def_KawasakiSOS_Threshold_firstSegment
 -- name    : KawasakiSOS_Threshold_firstSegment
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T21:02:10.102906+00:00
 -- url     : https://prove2.me/theorems/eb0d1bdf-ee17-4193-8ce0-7b8c4c43e2df
 -- title:

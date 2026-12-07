@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_81.hex_22.Def_QubitPhaseEst_Qb
 -- name    : QubitPhaseEst_Qb
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T17:16:50.382647+00:00
 -- url     : https://prove2.me/theorems/8122191a-fad9-4f6f-b6df-c46a61f0fb1e
 -- title:

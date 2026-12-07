@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_75.hex_3d.Thm_BrionAntiAffine_proposition_2_5
 -- name    : BrionAntiAffine.proposition_2_5
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:34:59.191735+00:00
 -- url     : https://prove2.me/theorems/753dc799-510f-4b7b-8837-177f67488191
 -- title:

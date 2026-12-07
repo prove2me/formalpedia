@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_69.hex_ce.Def_PPSLattice_normInf
 -- name    : PPSLattice_normInf
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T22:32:47.501273+00:00
 -- url     : https://prove2.me/theorems/69ce9388-8fff-4832-9d6c-72c76a1ca84a
 -- title:

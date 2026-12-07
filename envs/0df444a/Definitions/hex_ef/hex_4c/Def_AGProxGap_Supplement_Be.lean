@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ef.hex_4c.Def_AGProxGap_Supplement_Be
 -- name    : AGProxGap_Supplement_Be
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T08:15:36.125341+00:00
 -- url     : https://prove2.me/theorems/ef4c7366-3bea-4b29-98ab-52fc08c6eb6d
 -- title:

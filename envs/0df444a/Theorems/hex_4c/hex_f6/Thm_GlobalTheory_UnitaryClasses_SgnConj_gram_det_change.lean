@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_f6.Thm_GlobalTheory_UnitaryClasses_SgnConj_gram_det_change
 -- name    : GlobalTheory.UnitaryClasses.SgnConj.gram_det_change
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:19:31.648769+00:00
 -- url     : https://prove2.me/theorems/4cf6ce50-101d-5ae3-b8b9-71616a163b9c

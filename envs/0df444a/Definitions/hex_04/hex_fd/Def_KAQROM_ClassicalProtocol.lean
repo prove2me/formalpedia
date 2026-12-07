@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_04.hex_fd.Def_KAQROM_ClassicalProtocol
 -- name    : KAQROM_ClassicalProtocol
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:31:46.199246+00:00
 -- url     : https://prove2.me/theorems/04fdfddc-5440-4f64-b6b7-4795be056f08
 -- title:

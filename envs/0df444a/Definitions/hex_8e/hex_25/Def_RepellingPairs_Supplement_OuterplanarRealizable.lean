@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_8e.hex_25.Def_RepellingPairs_Supplement_OuterplanarRealizable
 -- name    : RepellingPairs_Supplement_OuterplanarRealizable
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T01:57:19.888446+00:00
 -- url     : https://prove2.me/theorems/8e2548b2-8e08-43df-8b8e-cd32c9876629
 -- title:

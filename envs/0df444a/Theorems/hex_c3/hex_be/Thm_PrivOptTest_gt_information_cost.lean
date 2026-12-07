@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c3.hex_be.Thm_PrivOptTest_gt_information_cost
 -- name    : PrivOptTest.gt_information_cost
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:58:17.795705+00:00
 -- url     : https://prove2.me/theorems/c3be7fae-9753-4f8e-a50b-a53063193f35
 -- title:

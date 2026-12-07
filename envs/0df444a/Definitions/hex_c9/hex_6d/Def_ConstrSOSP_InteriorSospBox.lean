@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c9.hex_6d.Def_ConstrSOSP_InteriorSospBox
 -- name    : ConstrSOSP_InteriorSospBox
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T21:06:31.544098+00:00
 -- url     : https://prove2.me/theorems/c96d5c45-0a2e-4d21-932b-4518f27932ae
 -- title:

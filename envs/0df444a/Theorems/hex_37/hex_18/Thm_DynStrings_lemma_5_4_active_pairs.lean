@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_37.hex_18.Thm_DynStrings_lemma_5_4_active_pairs
 -- name    : DynStrings.lemma_5_4_active_pairs
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:55:53.80824+00:00
 -- url     : https://prove2.me/theorems/37181ee8-7d8a-4f4d-9fdc-988568de0ab4
 -- title:

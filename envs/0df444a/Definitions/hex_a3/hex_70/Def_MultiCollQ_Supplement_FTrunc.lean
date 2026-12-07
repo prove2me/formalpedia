@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a3.hex_70.Def_MultiCollQ_Supplement_FTrunc
 -- name    : MultiCollQ_Supplement_FTrunc
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T10:58:13.674845+00:00
 -- url     : https://prove2.me/theorems/a370a1f6-1b51-45a4-9d13-6cb3c13ce8c7
 -- title:

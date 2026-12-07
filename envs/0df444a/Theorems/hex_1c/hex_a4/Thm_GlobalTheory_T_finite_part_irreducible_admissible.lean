@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_a4.Thm_GlobalTheory_T_finite_part_irreducible_admissible
 -- name    : GlobalTheory.T.finite_part_irreducible_admissible
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T07:21:29.342682+00:00
 -- url     : https://prove2.me/theorems/1ca4f3a0-cd2c-5f1c-b817-ea9380c3de1e

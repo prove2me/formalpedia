@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c8.hex_0e.Def_DoublyOptBandit_Algorithm2
 -- name    : DoublyOptBandit_Algorithm2
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T13:27:50.320235+00:00
 -- url     : https://prove2.me/theorems/c80edfc4-0ab8-427c-af4f-11c3e1695dfc
 -- title:

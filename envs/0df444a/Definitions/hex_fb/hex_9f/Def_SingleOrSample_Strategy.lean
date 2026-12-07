@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_fb.hex_9f.Def_SingleOrSample_Strategy
 -- name    : SingleOrSample_Strategy
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T20:47:22.575235+00:00
 -- url     : https://prove2.me/theorems/fb9f38dc-7af3-485b-93c2-e26070fbc321
 -- title:

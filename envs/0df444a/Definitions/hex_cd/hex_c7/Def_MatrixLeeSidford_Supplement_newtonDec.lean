@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_cd.hex_c7.Def_MatrixLeeSidford_Supplement_newtonDec
 -- name    : MatrixLeeSidford_Supplement_newtonDec
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T15:14:29.994611+00:00
 -- url     : https://prove2.me/theorems/cdc7f31a-703d-435a-b138-c7437ff26d77
 -- title:

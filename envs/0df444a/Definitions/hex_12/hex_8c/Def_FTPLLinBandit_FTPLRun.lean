@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_12.hex_8c.Def_FTPLLinBandit_FTPLRun
 -- name    : FTPLLinBandit_FTPLRun
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T00:03:46.065571+00:00
 -- url     : https://prove2.me/theorems/128ca45b-c3bc-4031-9a50-a4b721297e69
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ad.hex_46.Def_MPBSelect_Supplement_KRR
 -- name    : MPBSelect_Supplement_KRR
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-27T02:46:07.954253+00:00
 -- url     : https://prove2.me/theorems/ad467d1b-b7e6-4ced-84af-6ed6ef52ed64
 -- title:

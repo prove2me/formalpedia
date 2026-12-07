@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_f9.hex_b9.Thm_ZOGlobalLB_Supplement_theorem_2_2
 -- name    : ZOGlobalLB.Supplement.theorem_2_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-17T01:50:39.753076+00:00
 -- url     : https://prove2.me/theorems/f9b9fae7-035e-4cb7-aded-b7e8341d54fc
 -- title:

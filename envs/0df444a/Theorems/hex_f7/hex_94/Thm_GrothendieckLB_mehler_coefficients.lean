@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_f7.hex_94.Thm_GrothendieckLB_mehler_coefficients
 -- name    : GrothendieckLB.mehler_coefficients
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:50:23.018707+00:00
 -- url     : https://prove2.me/theorems/f794993c-9b0a-45e0-a6db-0249581acd82
 -- title:

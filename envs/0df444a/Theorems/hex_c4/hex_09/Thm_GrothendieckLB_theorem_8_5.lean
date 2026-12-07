@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c4.hex_09.Thm_GrothendieckLB_theorem_8_5
 -- name    : GrothendieckLB.theorem_8_5
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:51:56.904933+00:00
 -- url     : https://prove2.me/theorems/c4095003-8418-4c70-bfe5-1b8a07a1d965
 -- title:

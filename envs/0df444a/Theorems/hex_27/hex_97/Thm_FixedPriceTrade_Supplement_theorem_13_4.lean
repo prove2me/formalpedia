@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_27.hex_97.Thm_FixedPriceTrade_Supplement_theorem_13_4
 -- name    : FixedPriceTrade.Supplement.theorem_13_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T09:18:31.929013+00:00
 -- url     : https://prove2.me/theorems/27978779-a3d1-4db8-be14-886bb0d1a418
 -- title:

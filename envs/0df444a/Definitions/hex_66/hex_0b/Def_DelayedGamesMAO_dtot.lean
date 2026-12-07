@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_66.hex_0b.Def_DelayedGamesMAO_dtot
 -- name    : DelayedGamesMAO_dtot
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:23:40.876591+00:00
 -- url     : https://prove2.me/theorems/660b6a3e-d6b1-4532-90e8-af2baa889451
 -- title:

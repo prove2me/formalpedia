@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_79.hex_c9.Def_SelfCorrect3D_Memory_CSSCode_syndProjZ
 -- name    : SelfCorrect3D_Memory_CSSCode_syndProjZ
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:34:07.587409+00:00
 -- url     : https://prove2.me/theorems/79c9e2f1-88ba-4425-a258-4e3d27dd54ce
 -- title:

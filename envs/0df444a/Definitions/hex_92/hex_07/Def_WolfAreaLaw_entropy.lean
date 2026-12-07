@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_92.hex_07.Def_WolfAreaLaw_entropy
 -- name    : WolfAreaLaw_entropy
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:49:25.165818+00:00
 -- url     : https://prove2.me/theorems/9207904f-7e83-4ce0-846b-44523255ebc4
 -- title:

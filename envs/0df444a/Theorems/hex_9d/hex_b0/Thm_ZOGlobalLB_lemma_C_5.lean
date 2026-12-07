@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_9d.hex_b0.Thm_ZOGlobalLB_lemma_C_5
 -- name    : ZOGlobalLB.lemma_C_5
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T03:49:51.99318+00:00
 -- url     : https://prove2.me/theorems/9db023ed-42f6-44b5-a2ac-3680f26d5422
 -- title:

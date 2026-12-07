@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_a3.Thm_GlobalTheory_CompanionTheory_DualSm_conj_invA_mem_Sm
 -- name    : GlobalTheory.CompanionTheory.DualSm.conj_invA_mem_Sm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-05T21:06:38.17537+00:00
 -- url     : https://prove2.me/theorems/72a30c9a-1c78-519d-9198-88610922b9a5

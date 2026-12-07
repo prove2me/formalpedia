@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e6.hex_e2.Def_CondDRO_FinitePartition
 -- name    : CondDRO_FinitePartition
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:24:15.379992+00:00
 -- url     : https://prove2.me/theorems/e6e2d80a-7590-4f4e-992d-553b27ec68c9
 -- title:

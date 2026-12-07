@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_9c.hex_ab.Thm_PacingComplexity_corollary_2
 -- name    : PacingComplexity.corollary_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T13:28:01.40754+00:00
 -- url     : https://prove2.me/theorems/9cab1f0b-c957-4b3c-aba2-8700b0b48492
 -- title:

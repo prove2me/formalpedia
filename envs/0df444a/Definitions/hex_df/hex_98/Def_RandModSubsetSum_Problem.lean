@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_df.hex_98.Def_RandModSubsetSum_Problem
 -- name    : RandModSubsetSum_Problem
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T22:01:00.074279+00:00
 -- url     : https://prove2.me/theorems/df98c307-8f6c-4389-8a43-71c8bf52ea5a
 -- title:

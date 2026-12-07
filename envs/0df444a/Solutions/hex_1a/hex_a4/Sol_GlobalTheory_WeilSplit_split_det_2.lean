@@ -1,0 +1,49 @@
+-- Prove2me | solution 2 for GlobalTheory.WeilSplit.split_det
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-1
+-- created : 2026-12-06T12:42:30.961568+00:00
+-- url     : https://prove2.me/submissions/6e84601b-18e3-4183-8e05-323135660552
+
+import Mathlib
+import Definitions.hex_a7.hex_e1.Def_Development_AbelianVarietyTheory_BlockTheory_TwistedDiscreteSeries_SplitSumStabLattice
+import Definitions.hex_e1.hex_ec.Def_Development_AbelianVarietyTheory_Proofs_TwistedOperators_SplitPlaceWeilRepLatticeVacuumCharacter
+import Definitions.hex_60.hex_2f.Def_Development_AbelianVarietyTheory_Proofs_TwistedOperators_WeilRepSchrodingerModelHalfSubstitution
+import Definitions.hex_f7.hex_4b.Def_Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_EqZeroOrEqOfPlaceIdem
+import Definitions.hex_48.hex_c8.Def_Development_AbelianVarietyTheory_Proofs_TwistedOperators_IdempotentMulCutSubOneEntry
+import Theorems.hex_bd.hex_2d.Thm_GlobalTheory_WeilSplit_det_split
+import Theorems.hex_d8.hex_6a.Thm_GlobalTheory_WeilSplit_mul_det_cut
+import Theorems.hex_a8.hex_f7.Thm_Formalism_MainNotions_Lnk_Mod_he
+import Theorems.hex_58.hex_ea.Thm_GlobalTheory_AdelicLatMove_mt_mul
+import Theorems.hex_87.hex_fb.Thm_GlobalTheory_AdelicLatMove_mt_one
+import Theorems.hex_5d.hex_ef.Thm_GlobalTheory_WeilVacMove_mt_mul
+import Theorems.hex_3e.hex_f0.Thm_GlobalTheory_WeilVacMove_mt_one
+import Theorems.hex_1b.hex_8a.Thm_ReciprocityTheory_ChartRestriction_G_Geo_Tor_LBIso_trans
+import Theorems.hex_d6.hex_dd.Thm_ReciprocityTheory_L2DbarEstimates_C_ext
+import Theorems.hex_ff.hex_1c.Thm_ReciprocityTheory_L2DbarEstimates_ext
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+noncomputable section
+open Formalism.BasicNotions Formalism.BasicNotions.TH Formalism.MainNotions.GlobalTheoryTheory.GenusMassVolumes Formalism.MainNotions.StandardLattice Formalism.L2.Theta Formalism.IndefR.Datum NumberField Matrix
+open scoped TensorProduct
+attribute [local instance] Formalism.BasicNotions.Host.cmStar
+open GlobalTheory GlobalTheory.WeilSplit
+variable {D : D7}
+open GlobalTheory.AdelicLatMove (mt_mul mt_one)
+variable {b : AE D} (hb : b * b = b) (hc : cA D b = b)
+variable {S T : HSp D}
+variable {ΛS : Submodule (𝓞 D.host.E) (Fin S.rank → D.host.E)} {ΛT : Submodule (𝓞 D.host.E) (Fin T.rank → D.host.E)}
+namespace GlobalTheory.WeilSplit
+theorem _root_.solution {e e' : AE D} (he : e * e = e) (he' : e' * e' = e') (h0 : e * e' = 0) (h1 : e * b = e)
+    (h2 : e' * (1 - b) = e') (hb' : (1 - b) * (1 - b) = 1 - b) (hc' : cA D (1 - b) = 1 - b) {V : HSp D} {g : GA D V}
+    {x : (AE D)ˣ} (hx : IsDetAt (e + e') V g x) :
+    x = GlobalTheory.VecInv.detAt e he V (cut b hb hc V g) * GlobalTheory.VecInv.detAt e' he' V (cut (1 - b) hb' hc' V g) :=
+  Units.ext (hx.trans (det_split h0 (mul_det_cut hb hc V g h1) (mul_det_cut hb' hc' V g h2)))
+end GlobalTheory.WeilSplit

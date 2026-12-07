@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_eb.hex_28.Def_SambaPG_sambaStep
 -- name    : SambaPG_sambaStep
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:37:02.060751+00:00
 -- url     : https://prove2.me/theorems/eb28d3c7-6b28-4b85-87c2-4fc617c8f3a0
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_23.hex_fd.Thm_PCNonBool_proposition_5_12
 -- name    : PCNonBool.proposition_5_12
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T11:37:28.205898+00:00
 -- url     : https://prove2.me/theorems/23fd097a-24f5-4246-8377-dce532aefcdd
 -- title:

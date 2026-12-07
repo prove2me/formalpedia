@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_d0.Thm_GlobalTheory_OrthW_dualC_single
 -- name    : GlobalTheory.OrthW.dualC_single
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:52:44.780079+00:00
 -- url     : https://prove2.me/theorems/6cd03048-944e-517d-a698-5517234bce18

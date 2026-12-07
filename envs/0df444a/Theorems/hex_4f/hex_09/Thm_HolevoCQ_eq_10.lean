@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_4f.hex_09.Thm_HolevoCQ_eq_10
 -- name    : HolevoCQ.eq_10
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T03:17:15.587603+00:00
 -- url     : https://prove2.me/theorems/4f096fcc-623a-4d36-a7d5-bc3ef3824100
 -- title:

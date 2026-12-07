@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_16.hex_81.Def_OmniMix_lossDiff
 -- name    : OmniMix_lossDiff
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:38:54.944409+00:00
 -- url     : https://prove2.me/theorems/16813e80-d6f5-4bd4-8d5e-ac1a9c02bad8
 -- title:

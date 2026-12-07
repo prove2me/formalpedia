@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_50.Thm_GlobalTheory_UnipChart_Hyp_unip_y
 -- name    : GlobalTheory.UnipChart.Hyp.unip_y
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T00:42:04.213811+00:00
 -- url     : https://prove2.me/theorems/7d50c82c-c8e3-58e1-bd69-fe646e8c87d9

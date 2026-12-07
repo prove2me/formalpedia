@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_40.hex_e0.Def_HSElemKernel_haltSteps
 -- name    : HSElemKernel_haltSteps
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T17:23:12.989726+00:00
 -- url     : https://prove2.me/theorems/40e029d9-6ea2-4760-b7a9-4c4774a2ef7f
 -- title:

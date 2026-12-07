@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a7.hex_c8.Def_DelaunayStretch_potential
 -- name    : DelaunayStretch_potential
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T02:53:25.282371+00:00
 -- url     : https://prove2.me/theorems/a7c8b7bc-d6b5-42b1-85e5-1487cef0fc60
 -- title:

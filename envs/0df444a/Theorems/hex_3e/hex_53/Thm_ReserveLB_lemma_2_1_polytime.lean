@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_3e.hex_53.Thm_ReserveLB_lemma_2_1_polytime
 -- name    : ReserveLB.lemma_2_1_polytime
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:32:04.743489+00:00
 -- url     : https://prove2.me/theorems/3e53cc04-fb86-4480-b87e-bffeac58b440
 -- title:

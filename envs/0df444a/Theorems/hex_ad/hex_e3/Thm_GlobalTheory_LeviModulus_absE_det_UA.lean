@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_e3.Thm_GlobalTheory_LeviModulus_absE_det_UA
 -- name    : GlobalTheory.LeviModulus.absE_det_UA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:44:37.854923+00:00
 -- url     : https://prove2.me/theorems/ade38529-05cf-5d6b-a9a1-e84cf620904d

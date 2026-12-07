@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_5b.hex_b2.Thm_QuantumPRC_Supplement_theorem_8_17
 -- name    : QuantumPRC.Supplement.theorem_8_17
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T06:39:43.061676+00:00
 -- url     : https://prove2.me/theorems/5bb20666-3bc1-4cf8-bb1d-0ae39fa67fd9
 -- title:

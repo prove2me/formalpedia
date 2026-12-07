@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_d8.Thm_GlobalTheory_T_induced_fixed_nonzero
 -- name    : GlobalTheory.T.induced_fixed_nonzero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:07:33.860788+00:00
 -- url     : https://prove2.me/theorems/53d80267-4760-5902-8044-846e5118805a

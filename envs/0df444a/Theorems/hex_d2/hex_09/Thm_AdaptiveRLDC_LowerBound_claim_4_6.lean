@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_09.Thm_AdaptiveRLDC_LowerBound_claim_4_6
 -- name    : AdaptiveRLDC.LowerBound.claim_4_6
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-09T14:58:44.659161+00:00
 -- url     : https://prove2.me/theorems/d2091f98-ce07-4f42-a337-f16c11e70b89

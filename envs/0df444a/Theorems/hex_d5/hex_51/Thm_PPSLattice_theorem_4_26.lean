@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_d5.hex_51.Thm_PPSLattice_theorem_4_26
 -- name    : PPSLattice.theorem_4_26
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T22:40:29.039297+00:00
 -- url     : https://prove2.me/theorems/d5518142-efc8-4acb-b1c4-665d14bb26d6
 -- title:

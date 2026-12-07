@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_24.hex_46.Def_ReplicableOL_Xterm
 -- name    : ReplicableOL_Xterm
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T05:48:09.841129+00:00
 -- url     : https://prove2.me/theorems/2446ff02-a917-473c-9abe-f54a78255eef
 -- title:

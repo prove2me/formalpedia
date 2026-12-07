@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_af.hex_c6.Thm_RobustRiskOpt_var_perturbation_ge
 -- name    : RobustRiskOpt.var_perturbation_ge
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:42:51.241517+00:00
 -- url     : https://prove2.me/theorems/afc657cf-5e59-4f3a-b83d-f197e9b0646e
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_91.hex_b2.Def_AdditiveConvexity_IsKarushDecomposition
 -- name    : AdditiveConvexity_IsKarushDecomposition
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T07:49:22.341461+00:00
 -- url     : https://prove2.me/theorems/91b26768-e2a1-4c25-be39-594ab6d081af
 -- title:

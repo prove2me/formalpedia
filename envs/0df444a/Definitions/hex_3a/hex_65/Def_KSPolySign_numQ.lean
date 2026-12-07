@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3a.hex_65.Def_KSPolySign_numQ
 -- name    : KSPolySign_numQ
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T22:35:12.7022+00:00
 -- url     : https://prove2.me/theorems/3a65b4ac-8a85-4930-b9c6-da7fe505856d
 -- title:

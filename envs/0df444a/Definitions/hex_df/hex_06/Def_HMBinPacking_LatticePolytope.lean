@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_df.hex_06.Def_HMBinPacking_LatticePolytope
 -- name    : HMBinPacking_LatticePolytope
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T23:59:08.474202+00:00
 -- url     : https://prove2.me/theorems/df067ffe-8fba-4d48-87f8-8840d0baec25
 -- title:

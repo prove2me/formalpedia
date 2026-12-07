@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_fa.hex_75.Def_EnvelopeMSLP_MSLP_postValue
 -- name    : EnvelopeMSLP_MSLP_postValue
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:28:44.798664+00:00
 -- url     : https://prove2.me/theorems/fa75641a-6320-409c-8e25-6ea32107a20f
 -- title:

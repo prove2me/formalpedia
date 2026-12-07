@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_66.Thm_GlobalTheory_T_rationalRootCoordinates_eq_frameMatrix
 -- name    : GlobalTheory.T.rationalRootCoordinates_eq_frameMatrix
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:10:28.923015+00:00
 -- url     : https://prove2.me/theorems/18662162-91a9-5736-a65b-9f429d247053

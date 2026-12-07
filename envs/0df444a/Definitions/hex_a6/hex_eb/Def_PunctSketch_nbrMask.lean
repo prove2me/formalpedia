@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a6.hex_eb.Def_PunctSketch_nbrMask
 -- name    : PunctSketch_nbrMask
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:41:31.726196+00:00
 -- url     : https://prove2.me/theorems/a6eba191-ac22-47a2-b69b-9ff48f9b596d
 -- title:

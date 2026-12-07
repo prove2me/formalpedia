@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_9c.hex_96.Thm_TwoBoxMemory_sectionB1_equalizer
 -- name    : TwoBoxMemory.sectionB1_equalizer
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T11:35:51.019208+00:00
 -- url     : https://prove2.me/theorems/9c96bb3a-1de2-42a3-aef9-907e2e94564f
 -- title:

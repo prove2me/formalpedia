@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_6e.hex_2b.Thm_PeriodicEval_objective_le
 -- name    : PeriodicEval.objective_le
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:08:52.460138+00:00
 -- url     : https://prove2.me/theorems/6e2bd369-26f0-48c6-9931-fad155a4a583
 -- title:

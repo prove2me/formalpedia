@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_98.hex_66.Def_OrderedExperts_Supplement_FullInfoPolicy
 -- name    : OrderedExperts_Supplement_FullInfoPolicy
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-18T06:34:16.063776+00:00
 -- url     : https://prove2.me/theorems/9866c054-5a90-4d98-9f66-2cc6a099a6de
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7e.hex_e0.Def_OnlineReviewPricing_fluidRevenue
 -- name    : OnlineReviewPricing_fluidRevenue
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T04:27:30.834909+00:00
 -- url     : https://prove2.me/theorems/7ee092d5-5f32-4f0d-a8e2-f58d21d2cbf3
 -- title:

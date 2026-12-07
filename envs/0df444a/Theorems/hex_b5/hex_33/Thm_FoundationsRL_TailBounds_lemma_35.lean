@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_b5.hex_33.Thm_FoundationsRL_TailBounds_lemma_35
 -- name    : FoundationsRL.TailBounds.lemma_35
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:23:24.019986+00:00
 -- url     : https://prove2.me/theorems/b533020d-62e3-43bc-9bbd-f9c8f00e3ea3
 -- title:

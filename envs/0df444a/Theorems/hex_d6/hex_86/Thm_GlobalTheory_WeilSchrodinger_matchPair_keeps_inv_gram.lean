@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d6.hex_86.Thm_GlobalTheory_WeilSchrodinger_matchPair_keeps_inv_gram
 -- name    : GlobalTheory.WeilSchrodinger.matchPair_keeps_inv_gram
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:26:59.365186+00:00
 -- url     : https://prove2.me/theorems/d68669f2-9fbf-5a76-a112-c468ae346526

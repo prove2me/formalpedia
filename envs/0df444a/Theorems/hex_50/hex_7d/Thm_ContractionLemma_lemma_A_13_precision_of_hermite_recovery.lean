@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_50.hex_7d.Thm_ContractionLemma_lemma_A_13_precision_of_hermite_recovery
 -- name    : ContractionLemma.lemma_A_13_precision_of_hermite_recovery
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:00:56.71758+00:00
 -- url     : https://prove2.me/theorems/507d6c77-4f5a-4e6d-8088-870ace3ea755
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_fd.hex_ea.Def_IncentiveFinNet_Supplement_StableF
 -- name    : IncentiveFinNet_Supplement_StableF
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-27T02:31:02.900664+00:00
 -- url     : https://prove2.me/theorems/fdeabb27-b93a-4191-972f-5ae9c467df41
 -- title:

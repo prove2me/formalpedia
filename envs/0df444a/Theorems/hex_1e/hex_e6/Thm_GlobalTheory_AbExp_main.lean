@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_e6.Thm_GlobalTheory_AbExp_main
 -- name    : GlobalTheory.AbExp.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:01:34.837033+00:00
 -- url     : https://prove2.me/theorems/1ee6e8ef-90cc-5a98-b923-33d08e818af7

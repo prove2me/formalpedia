@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_57.hex_7f.Def_AssignToSeatRM_StaticLP
 -- name    : AssignToSeatRM_StaticLP
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:26:00.349612+00:00
 -- url     : https://prove2.me/theorems/577f2f47-58d8-46d5-966e-0deeeeb49d04
 -- title:

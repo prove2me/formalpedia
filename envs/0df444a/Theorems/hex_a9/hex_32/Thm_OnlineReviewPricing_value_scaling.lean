@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_a9.hex_32.Thm_OnlineReviewPricing_value_scaling
 -- name    : OnlineReviewPricing.value_scaling
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T04:29:49.676829+00:00
 -- url     : https://prove2.me/theorems/a932d334-68ad-4610-95ed-8d88590c0c3f
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_db.hex_21.Thm_MultiUnitProphet_lemma_6
 -- name    : MultiUnitProphet.lemma_6
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:14:19.988741+00:00
 -- url     : https://prove2.me/theorems/db21d354-eb1c-4407-9b3c-b813f6f43bd3
 -- title:

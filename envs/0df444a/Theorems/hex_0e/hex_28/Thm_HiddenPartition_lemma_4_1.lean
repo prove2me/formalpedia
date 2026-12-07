@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_0e.hex_28.Thm_HiddenPartition_lemma_4_1
 -- name    : HiddenPartition.lemma_4_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T11:28:53.311146+00:00
 -- url     : https://prove2.me/theorems/0e2820a3-eb23-4d2d-8d08-0b874be92365
 -- title:

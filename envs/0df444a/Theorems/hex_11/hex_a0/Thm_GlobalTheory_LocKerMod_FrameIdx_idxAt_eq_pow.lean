@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_a0.Thm_GlobalTheory_LocKerMod_FrameIdx_idxAt_eq_pow
 -- name    : GlobalTheory.LocKerMod.FrameIdx.idxAt_eq_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T04:55:33.576488+00:00
 -- url     : https://prove2.me/theorems/11a06422-e85c-5b52-aaed-70f29c425de4

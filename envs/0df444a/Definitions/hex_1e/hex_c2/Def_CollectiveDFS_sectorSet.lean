@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_1e.hex_c2.Def_CollectiveDFS_sectorSet
 -- name    : CollectiveDFS_sectorSet
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T16:05:40.682617+00:00
 -- url     : https://prove2.me/theorems/1ec2de8a-9623-4f5e-8ea8-84a12564bd02
 -- title:

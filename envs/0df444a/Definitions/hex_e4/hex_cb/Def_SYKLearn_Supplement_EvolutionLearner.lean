@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e4.hex_cb.Def_SYKLearn_Supplement_EvolutionLearner
 -- name    : SYKLearn_Supplement_EvolutionLearner
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T21:36:37.732199+00:00
 -- url     : https://prove2.me/theorems/e4cbaa7b-3ed7-48cb-aa00-9bf267e9f4a4
 -- title:

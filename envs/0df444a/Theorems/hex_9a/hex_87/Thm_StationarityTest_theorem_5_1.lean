@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_9a.hex_87.Thm_StationarityTest_theorem_5_1
 -- name    : StationarityTest.theorem_5_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:25:02.446215+00:00
 -- url     : https://prove2.me/theorems/9a87ee12-7d6c-4fcb-8242-03f83e159c73
 -- title:

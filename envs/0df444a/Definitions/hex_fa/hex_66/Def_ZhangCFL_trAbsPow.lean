@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_fa.hex_66.Def_ZhangCFL_trAbsPow
 -- name    : ZhangCFL_trAbsPow
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:50:20.555168+00:00
 -- url     : https://prove2.me/theorems/fa664b81-06fc-4511-992d-bd5458c86855
 -- title:

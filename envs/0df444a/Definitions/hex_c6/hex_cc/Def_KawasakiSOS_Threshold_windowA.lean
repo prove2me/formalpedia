@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c6.hex_cc.Def_KawasakiSOS_Threshold_windowA
 -- name    : KawasakiSOS_Threshold_windowA
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:59:52.909196+00:00
 -- url     : https://prove2.me/theorems/c6cc1e46-c048-4a82-81e4-104f11f84d38
 -- title:

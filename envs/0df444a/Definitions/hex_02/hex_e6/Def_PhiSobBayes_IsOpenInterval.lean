@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_02.hex_e6.Def_PhiSobBayes_IsOpenInterval
 -- name    : PhiSobBayes_IsOpenInterval
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T23:04:47.679329+00:00
 -- url     : https://prove2.me/theorems/02e69325-5353-49cc-b993-0ffef4ce9e9e
 -- title:

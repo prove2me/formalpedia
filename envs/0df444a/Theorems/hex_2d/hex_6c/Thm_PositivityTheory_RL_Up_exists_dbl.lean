@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_6c.Thm_PositivityTheory_RL_Up_exists_dbl
 -- name    : PositivityTheory.RL.Up.exists_dbl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T03:20:44.703256+00:00
 -- url     : https://prove2.me/theorems/2d6c4c8f-9a71-5e48-9714-4a041ee5586e

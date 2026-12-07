@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_73.Thm_GlobalTheory_ThetaScaledNe_normAtPlace_le_norm
 -- name    : GlobalTheory.ThetaScaledNe.normAtPlace_le_norm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:13:51.373825+00:00
 -- url     : https://prove2.me/theorems/1e73d018-3cbc-50e9-acbe-332e8a066dde

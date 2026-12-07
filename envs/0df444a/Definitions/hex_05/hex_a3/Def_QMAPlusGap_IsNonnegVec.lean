@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_05.hex_a3.Def_QMAPlusGap_IsNonnegVec
 -- name    : QMAPlusGap_IsNonnegVec
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T04:05:19.659351+00:00
 -- url     : https://prove2.me/theorems/05a36a0d-5876-4029-a013-af9490c5ea9e
 -- title:

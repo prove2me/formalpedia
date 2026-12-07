@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d8.hex_60.Def_RecursiveStopping_Finite_InA
 -- name    : RecursiveStopping_Finite_InA
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:42:09.91304+00:00
 -- url     : https://prove2.me/theorems/d860453a-ec16-4ea6-bf8b-76cf1d14461d
 -- title:

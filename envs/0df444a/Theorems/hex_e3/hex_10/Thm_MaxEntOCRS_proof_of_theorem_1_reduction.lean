@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_e3.hex_10.Thm_MaxEntOCRS_proof_of_theorem_1_reduction
 -- name    : MaxEntOCRS.proof_of_theorem_1_reduction
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:34:45.454138+00:00
 -- url     : https://prove2.me/theorems/e310fea1-7349-4edf-8080-c8fd626802e1
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_43.hex_44.Def_ABPOnline_IsFinalBlockFeedback
 -- name    : ABPOnline_IsFinalBlockFeedback
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:55:30.156045+00:00
 -- url     : https://prove2.me/theorems/4344c91c-d64a-4bea-a562-20c83566a2f0
 -- title:

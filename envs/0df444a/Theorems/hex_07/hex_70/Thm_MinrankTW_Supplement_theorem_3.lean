@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_07.hex_70.Thm_MinrankTW_Supplement_theorem_3
 -- name    : MinrankTW.Supplement.theorem_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T13:06:41.410351+00:00
 -- url     : https://prove2.me/theorems/07701486-8d63-4341-9a30-9f3e4a13d707
 -- title:

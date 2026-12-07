@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_19.Thm_GlobalTheory_T_torusCharacterRestriction_commutes_ringAction
 -- name    : GlobalTheory.T.torusCharacterRestriction_commutes_ringAction
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T05:10:34.537643+00:00
 -- url     : https://prove2.me/theorems/8d19eb1e-bab6-5f50-9d4d-579478731243

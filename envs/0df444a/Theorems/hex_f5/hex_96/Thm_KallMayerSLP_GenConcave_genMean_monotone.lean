@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_f5.hex_96.Thm_KallMayerSLP_GenConcave_genMean_monotone
 -- name    : KallMayerSLP.GenConcave.genMean_monotone
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:11:02.886003+00:00
 -- url     : https://prove2.me/theorems/f59632bf-feec-4d8c-a7b0-2c4d6fe46537
 -- title:

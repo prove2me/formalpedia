@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_d6.hex_f4.Thm_MFCLearn_eq_3_6
 -- name    : MFCLearn.eq_3_6
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:45:35.697028+00:00
 -- url     : https://prove2.me/theorems/d6f49845-391b-4d61-9b34-fdd30a95dc3b
 -- title:

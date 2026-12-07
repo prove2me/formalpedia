@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_3b.hex_26.Thm_LightTailBandit_prob_not_good_event
 -- name    : LightTailBandit.prob_not_good_event
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:25:52.433027+00:00
 -- url     : https://prove2.me/theorems/3b266558-1b89-4750-8c0f-bc56935016aa
 -- title:

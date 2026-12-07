@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_87.hex_cb.Def_PPSLattice_encBin
 -- name    : PPSLattice_encBin
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T22:32:16.287225+00:00
 -- url     : https://prove2.me/theorems/87cbbaf8-da2c-4d7a-88bb-e4d6c9e0c303
 -- title:

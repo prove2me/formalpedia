@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_b2.hex_e0.Thm_BimatrixStableSet_lemma_8
 -- name    : BimatrixStableSet.lemma_8
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:20:31.507355+00:00
 -- url     : https://prove2.me/theorems/b2e0f62f-6c36-4b83-8638-cd11d0c58a80
 -- title:

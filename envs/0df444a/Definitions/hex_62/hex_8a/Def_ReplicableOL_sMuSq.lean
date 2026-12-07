@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_62.hex_8a.Def_ReplicableOL_sMuSq
 -- name    : ReplicableOL_sMuSq
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T05:44:34.793728+00:00
 -- url     : https://prove2.me/theorems/628a9d89-cf99-4c93-bff8-f151b767b0cc
 -- title:

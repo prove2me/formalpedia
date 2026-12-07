@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_8a.hex_c6.Def_TreeCoverLB_EJoin
 -- name    : TreeCoverLB_EJoin
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:22:53.065559+00:00
 -- url     : https://prove2.me/theorems/8ac60da5-17a7-45c6-93eb-1a3ff0e59163
 -- title:

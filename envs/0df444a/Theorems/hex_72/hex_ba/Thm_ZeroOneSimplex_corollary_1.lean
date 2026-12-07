@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_72.hex_ba.Thm_ZeroOneSimplex_corollary_1
 -- name    : ZeroOneSimplex.corollary_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:50:39.299098+00:00
 -- url     : https://prove2.me/theorems/72ba6926-3486-442f-90c0-423621806978
 -- title:

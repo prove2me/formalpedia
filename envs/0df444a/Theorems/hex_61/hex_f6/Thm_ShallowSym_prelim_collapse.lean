@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_61.hex_f6.Thm_ShallowSym_prelim_collapse
 -- name    : ShallowSym.prelim_collapse
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T17:00:39.532209+00:00
 -- url     : https://prove2.me/theorems/61f6ff89-2070-4615-8904-4d84c32c2586
 -- title:

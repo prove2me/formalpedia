@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_24.hex_71.Def_SkewMatching_heightCut
 -- name    : SkewMatching_heightCut
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T11:07:51.371489+00:00
 -- url     : https://prove2.me/theorems/2471b39a-be7e-48de-ab80-172e402174ec
 -- title:

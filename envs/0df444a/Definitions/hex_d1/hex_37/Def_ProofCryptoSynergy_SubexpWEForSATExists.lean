@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d1.hex_37.Def_ProofCryptoSynergy_SubexpWEForSATExists
 -- name    : ProofCryptoSynergy_SubexpWEForSATExists
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T11:06:39.693288+00:00
 -- url     : https://prove2.me/theorems/d137112c-8879-4e7c-a140-36822d537afb
 -- title:

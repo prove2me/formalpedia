@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_72.hex_5b.Def_PRUPermLayer_outDist
 -- name    : PRUPermLayer_outDist
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T07:26:18.449771+00:00
 -- url     : https://prove2.me/theorems/725babf2-0cbd-4e38-87a9-7443d67ba047
 -- title:

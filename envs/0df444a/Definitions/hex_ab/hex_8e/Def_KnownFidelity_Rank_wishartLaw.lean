@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ab.hex_8e.Def_KnownFidelity_Rank_wishartLaw
 -- name    : KnownFidelity_Rank_wishartLaw
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T21:48:33.817034+00:00
 -- url     : https://prove2.me/theorems/ab8eaa15-865c-490e-9ad4-25dc81e64c86
 -- title:

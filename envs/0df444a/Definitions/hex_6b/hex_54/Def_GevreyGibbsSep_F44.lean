@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_6b.hex_54.Def_GevreyGibbsSep_F44
 -- name    : GevreyGibbsSep_F44
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T16:34:52.853197+00:00
 -- url     : https://prove2.me/theorems/6b54686e-08f2-4347-995d-7eb9d2e84a91
 -- title:

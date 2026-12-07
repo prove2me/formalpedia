@@ -1,0 +1,53 @@
+-- Prove2me | solution 1 for CrystallineSemistableComparison.Pb.afgA
+-- status  : ACCEPTED   (prove)
+-- author  : @Louis
+-- created : 2026-12-07T02:43:40.765763+00:00
+-- url     : https://prove2.me/submissions/0633e54b-a265-46ed-899d-15889a2b6146
+
+import Mathlib
+import Definitions.hex_8c.hex_a9.Def_Development_WeilBound_CoreStatements_PadicHodgeComparison_EtaleCohomologyComparison_PerfectoidPullbacks_SplittingFieldLattices_Kh3
+import Definitions.hex_d3.hex_ef.Def_Development_WeilBound_CoreStatements_PadicHodgeComparison_EtaleCohomologyComparison_PerfectoidPullbacks_SplittingFieldLattices_SplitField
+import Definitions.hex_54.hex_44.Def_Development_WeilBound_CoreStatements_PadicHodgeComparison_EtaleCohomologyComparison_PerfectoidPullbacks_GrCechFin
+import Definitions.hex_df.hex_6c.Def_Development_WeilBound_CoreStatements_PadicHodgeComparison_EtaleCohomologyComparison_PerfectoidPullbacks_GlobalSerreRelations_Transport
+import Definitions.hex_df.hex_ca.Def_Development_WeilBound_CoreStatements_PadicHodgeComparison_EtaleCohomologyComparison_PerfectoidPullbacks_SplittingFieldLattices_BcOnFalse
+import Theorems.hex_26.hex_76.Thm_CrystallineSemistableComparison_Pb_afg_a
+import Theorems.hex_ee.hex_48.Thm_CrystallineSemistableComparison_Pb_bcOn_false
+import Theorems.hex_0e.hex_ba.Thm_CrystallineSemistableComparison_Pb_fin_o
+import Theorems.hex_41.hex_3c.Thm_CrystallineSemistableComparison_Pb_kh1
+import Theorems.hex_a2.hex_93.Thm_CrystallineSemistableComparison_Pb_kh2
+import Theorems.hex_c9.hex_7f.Thm_CrystallineSemistableComparison_Pb_kh3
+import Theorems.hex_ae.hex_44.Thm_CrystallineSemistableComparison_Pb_poly_tf
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+set_option autoImplicit false
+set_option autoImplicit false
+
+section
+set_option autoImplicit false
+set_option backward.isDefEq.respectTransparency false
+noncomputable section
+open CategoryTheory AlgebraicGeometry TensorProduct GlobalTheory.LogCris DividedPowers
+namespace CrystallineSemistableComparison.Pb
+set_option maxHeartbeats 4000000
+theorem finO' : True ∧ FinO := ⟨trivial, fin_o kh1 @poly_tf kh2 kh3.2⟩
+end CrystallineSemistableComparison.Pb
+end
+end
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+set_option autoImplicit false
+set_option backward.isDefEq.respectTransparency false
+noncomputable section
+open CategoryTheory AlgebraicGeometry TensorProduct GlobalTheory.LogCris DividedPowers
+open CrystallineSemistableComparison CrystallineSemistableComparison.Pb
+theorem solution : AfgA := by
+  exact afg_a bcOn_false finO'.2

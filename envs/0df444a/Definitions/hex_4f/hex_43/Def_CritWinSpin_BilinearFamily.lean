@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4f.hex_43.Def_CritWinSpin_BilinearFamily
 -- name    : CritWinSpin_BilinearFamily
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:35:27.725204+00:00
 -- url     : https://prove2.me/theorems/4f4382fc-8e38-4bb6-8d7a-e9c57b20e0c5
 -- title:

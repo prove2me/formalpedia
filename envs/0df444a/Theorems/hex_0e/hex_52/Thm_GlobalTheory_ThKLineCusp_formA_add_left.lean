@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_52.Thm_GlobalTheory_ThKLineCusp_formA_add_left
 -- name    : GlobalTheory.ThKLineCusp.formA_add_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:15:52.369168+00:00
 -- url     : https://prove2.me/theorems/0e52dc53-46df-52b9-a22c-851eeac74d24

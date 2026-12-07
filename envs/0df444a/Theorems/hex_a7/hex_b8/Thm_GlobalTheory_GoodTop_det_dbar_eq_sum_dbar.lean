@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_b8.Thm_GlobalTheory_GoodTop_det_dbar_eq_sum_dbar
 -- name    : GlobalTheory.GoodTop.det_dbar_eq_sum_dbar
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:37:24.605464+00:00
 -- url     : https://prove2.me/theorems/a7b8e4f0-bd5c-5bac-bbfc-03e4a163ff3a

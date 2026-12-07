@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0a.hex_a5.Def_SingleOrSample_IsValuation
 -- name    : SingleOrSample_IsValuation
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T20:46:52.362131+00:00
 -- url     : https://prove2.me/theorems/0aa56f44-7bde-4f7a-b8f6-f07fa3312c81
 -- title:

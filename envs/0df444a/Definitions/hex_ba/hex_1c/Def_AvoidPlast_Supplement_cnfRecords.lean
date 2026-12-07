@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ba.hex_1c.Def_AvoidPlast_Supplement_cnfRecords
 -- name    : AvoidPlast_Supplement_cnfRecords
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T08:51:45.326823+00:00
 -- url     : https://prove2.me/theorems/ba1c8426-508e-4806-a214-cf2085bd6c62
 -- title:

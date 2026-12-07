@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c0.hex_28.Def_OnlineUBSR_iterate
 -- name    : OnlineUBSR_iterate
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:19:00.928908+00:00
 -- url     : https://prove2.me/theorems/c028a3a5-0feb-40ae-a620-ad217da1ca5b
 -- title:

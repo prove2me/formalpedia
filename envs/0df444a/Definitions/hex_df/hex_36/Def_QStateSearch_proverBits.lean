@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_df.hex_36.Def_QStateSearch_proverBits
 -- name    : QStateSearch_proverBits
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T17:18:48.481242+00:00
 -- url     : https://prove2.me/theorems/df361ecc-af43-4a76-af15-f07c727391ea
 -- title:

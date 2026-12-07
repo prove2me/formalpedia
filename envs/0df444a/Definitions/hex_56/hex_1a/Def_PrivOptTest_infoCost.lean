@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_56.hex_1a.Def_PrivOptTest_infoCost
 -- name    : PrivOptTest_infoCost
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:56:54.974086+00:00
 -- url     : https://prove2.me/theorems/561a931a-90bf-402e-a839-bee2749cabb7
 -- title:

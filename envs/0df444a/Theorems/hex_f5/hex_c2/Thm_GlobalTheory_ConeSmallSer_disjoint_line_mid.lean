@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_c2.Thm_GlobalTheory_ConeSmallSer_disjoint_line_mid
 -- name    : GlobalTheory.ConeSmallSer.disjoint_line_mid
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:27:26.184609+00:00
 -- url     : https://prove2.me/theorems/f5c213fb-64bf-5dc8-b07f-eb5102d3bc16

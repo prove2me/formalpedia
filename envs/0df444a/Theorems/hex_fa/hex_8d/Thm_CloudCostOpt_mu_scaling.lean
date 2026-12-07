@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_fa.hex_8d.Thm_CloudCostOpt_mu_scaling
 -- name    : CloudCostOpt.mu_scaling
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T12:09:09.102326+00:00
 -- url     : https://prove2.me/theorems/fa8d0b3b-7167-4960-a2e1-d1a8fffd6060
 -- title:

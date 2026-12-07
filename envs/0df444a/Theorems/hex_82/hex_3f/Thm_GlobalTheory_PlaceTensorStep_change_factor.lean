@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_3f.Thm_GlobalTheory_PlaceTensorStep_change_factor
 -- name    : GlobalTheory.PlaceTensorStep.change_factor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:50:52.905729+00:00
 -- url     : https://prove2.me/theorems/823f8231-db00-5a6c-9d17-7b975d229f3a

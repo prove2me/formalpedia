@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_66.hex_89.Def_GeomRescale_init
 -- name    : GeomRescale_init
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:16:20.98482+00:00
 -- url     : https://prove2.me/theorems/66891869-a88c-4120-8c2b-aa63de357817
 -- title:

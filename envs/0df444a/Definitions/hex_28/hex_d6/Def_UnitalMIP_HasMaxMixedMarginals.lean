@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_28.hex_d6.Def_UnitalMIP_HasMaxMixedMarginals
 -- name    : UnitalMIP_HasMaxMixedMarginals
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T10:37:38.449193+00:00
 -- url     : https://prove2.me/theorems/28d65188-08fb-46af-8a7d-0576917e2e38
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_56.hex_fb.Thm_KTSPBounds_lemma_2
 -- name    : KTSPBounds.lemma_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:38:03.567483+00:00
 -- url     : https://prove2.me/theorems/56fb7a18-c49d-438d-9a60-e20236a62940
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_03.hex_ca.Def_SecondBestBT_Supplement_alg2Fill
 -- name    : SecondBestBT_Supplement_alg2Fill
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T09:36:45.740273+00:00
 -- url     : https://prove2.me/theorems/03caeb87-44e9-4330-a89a-d86be061028f
 -- title:

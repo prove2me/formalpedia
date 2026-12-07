@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_49.hex_ba.Def_CombOpt_TutteBerge_Multigraph_matchingNumber
 -- name    : CombOpt_TutteBerge_Multigraph_matchingNumber
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:04:55.908567+00:00
 -- url     : https://prove2.me/theorems/49ba0ec9-cf49-4a14-926b-fe29b35f513a
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_1b.hex_b6.Def_MultiSelectPandora_DPAct
 -- name    : MultiSelectPandora_DPAct
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:08:35.384567+00:00
 -- url     : https://prove2.me/theorems/1bb65a2a-bb1a-4622-b0c1-658492e3a810
 -- title:

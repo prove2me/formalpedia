@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_64.hex_fe.Def_FoundationsRL_DECLowerExamples_constrainedDEC
 -- name    : FoundationsRL_DECLowerExamples_constrainedDEC
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:22:16.401271+00:00
 -- url     : https://prove2.me/theorems/64fe41d9-bd78-4bb3-8160-fe0b0b0256ec
 -- title:

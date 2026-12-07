@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_19.hex_1f.Def_OrderedExperts_est
 -- name    : OrderedExperts_est
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:34:38.699773+00:00
 -- url     : https://prove2.me/theorems/191f2a38-0d77-44fa-badb-4e8466677873
 -- title:

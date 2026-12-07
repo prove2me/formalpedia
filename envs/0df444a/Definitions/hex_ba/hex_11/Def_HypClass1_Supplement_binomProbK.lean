@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ba.hex_11.Def_HypClass1_Supplement_binomProbK
 -- name    : HypClass1_Supplement_binomProbK
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T04:01:51.791247+00:00
 -- url     : https://prove2.me/theorems/ba113bea-5344-45bb-a15a-9ad3e92e4cad
 -- title:

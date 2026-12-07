@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_ad.Thm_PositivityTheory_Rg_BcB_G3_TensorComplP_phi_injective
 -- name    : PositivityTheory.Rg.BcB.G3.TensorComplP.phi_injective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:31:57.921809+00:00
 -- url     : https://prove2.me/theorems/0eadd93f-4a46-5e86-9453-07646b619fec

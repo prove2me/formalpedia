@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_27.Thm_GlobalTheory_T_global_norm_of_local_norms
 -- name    : GlobalTheory.T.global_norm_of_local_norms
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:10:21.775175+00:00
 -- url     : https://prove2.me/theorems/b3279a8c-b5e3-5f71-9adc-eb37fcb71fa6

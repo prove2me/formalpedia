@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_ce.Thm_GlobalTheory_T_exists_stages_with_delta
 -- name    : GlobalTheory.T.exists_stages_with_delta
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-05T20:09:01.416259+00:00
 -- url     : https://prove2.me/theorems/77ceeec4-d0fd-5547-8d5a-1dd5f0e04114

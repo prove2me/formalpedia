@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_85.Thm_GlobalTheory_FlagBundle_exists_spMap_fromSpecResidueField
 -- name    : GlobalTheory.FlagBundle.exists_spMap_fromSpecResidueField
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:30:46.830588+00:00
 -- url     : https://prove2.me/theorems/678537b7-1c56-550a-abd1-baf9af2278af

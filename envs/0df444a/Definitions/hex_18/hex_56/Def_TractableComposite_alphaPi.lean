@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_18.hex_56.Def_TractableComposite_alphaPi
 -- name    : TractableComposite_alphaPi
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:51:30.131999+00:00
 -- url     : https://prove2.me/theorems/1856dc3a-f1f6-4f71-ad8c-c7891d815a79
 -- title:

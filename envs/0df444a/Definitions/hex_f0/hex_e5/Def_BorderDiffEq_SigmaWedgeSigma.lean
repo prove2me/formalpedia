@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f0.hex_e5.Def_BorderDiffEq_SigmaWedgeSigma
 -- name    : BorderDiffEq_SigmaWedgeSigma
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T22:26:05.143814+00:00
 -- url     : https://prove2.me/theorems/f0e52379-816f-4ff1-b828-b6f7f8a7e740
 -- title:

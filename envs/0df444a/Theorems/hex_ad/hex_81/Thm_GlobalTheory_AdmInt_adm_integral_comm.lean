@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_81.Thm_GlobalTheory_AdmInt_adm_integral_comm
 -- name    : GlobalTheory.AdmInt.adm_integral_comm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-05T23:28:27.105197+00:00
 -- url     : https://prove2.me/theorems/ad81910d-6245-528f-b35c-f136817711a5

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_66.hex_d6.Def_PrivLittlestone_epsA
 -- name    : PrivLittlestone_epsA
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T03:23:07.202728+00:00
 -- url     : https://prove2.me/theorems/66d62869-e574-4f56-9e97-07d7e8f05b92
 -- title:

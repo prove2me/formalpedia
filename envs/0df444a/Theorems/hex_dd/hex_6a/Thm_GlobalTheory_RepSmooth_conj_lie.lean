@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_6a.Thm_GlobalTheory_RepSmooth_conj_lie
 -- name    : GlobalTheory.RepSmooth.conj_lie
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:12:59.599516+00:00
 -- url     : https://prove2.me/theorems/dd6a8b69-1fc7-5546-806f-046e209b1148

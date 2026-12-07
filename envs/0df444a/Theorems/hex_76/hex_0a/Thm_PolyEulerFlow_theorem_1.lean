@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_76.hex_0a.Thm_PolyEulerFlow_theorem_1
 -- name    : PolyEulerFlow.theorem_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T07:21:05.765517+00:00
 -- url     : https://prove2.me/theorems/760afae2-cc71-418e-8c5d-19a84e2b0fa3
 -- title:

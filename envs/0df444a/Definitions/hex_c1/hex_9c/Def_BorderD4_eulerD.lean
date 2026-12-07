@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c1.hex_9c.Def_BorderD4_eulerD
 -- name    : BorderD4_eulerD
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T15:58:30.55819+00:00
 -- url     : https://prove2.me/theorems/c19c7a98-2135-4df8-bd2f-8f1df1996a9a
 -- title:

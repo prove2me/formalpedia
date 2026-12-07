@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_92.hex_57.Def_MaxCompForest_nontrivialComps
 -- name    : MaxCompForest_nontrivialComps
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T06:37:20.853204+00:00
 -- url     : https://prove2.me/theorems/9257e9c4-57b6-4423-b04b-80a3c1d28d67
 -- title:

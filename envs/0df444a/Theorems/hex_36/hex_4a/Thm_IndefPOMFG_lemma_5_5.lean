@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_36.hex_4a.Thm_IndefPOMFG_lemma_5_5
 -- name    : IndefPOMFG.lemma_5_5
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:14:37.371756+00:00
 -- url     : https://prove2.me/theorems/364a1498-f38b-43d4-b1ea-40dc8805ad36
 -- title:

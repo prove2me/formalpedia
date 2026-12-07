@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_ed.Thm_GlobalTheory_ThK_absE_of_mem
 -- name    : GlobalTheory.ThK.absE_of_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:24:06.195436+00:00
 -- url     : https://prove2.me/theorems/6aed4455-fb8c-5a2e-975c-a98325a3b536

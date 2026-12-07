@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_18.hex_7f.Def_EulerianLE_ValidConfig
 -- name    : EulerianLE_ValidConfig
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T17:00:18.27756+00:00
 -- url     : https://prove2.me/theorems/187f986c-b495-40fc-966a-2da16285fa84
 -- title:

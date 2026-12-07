@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_06.hex_22.Def_ConstrSOSP_gridArrow
 -- name    : ConstrSOSP_gridArrow
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T21:02:56.062288+00:00
 -- url     : https://prove2.me/theorems/06223275-ec0e-4c5b-be71-b710996a882f
 -- title:

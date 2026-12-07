@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_d0.hex_6b.Thm_PreprocOWS_display_10
 -- name    : PreprocOWS.display_10
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T07:36:44.511214+00:00
 -- url     : https://prove2.me/theorems/d06b143c-adba-4ff2-bbf1-51602c3575a5
 -- title:

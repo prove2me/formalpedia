@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_01.hex_53.Def_FixedMachinePrec_FullSchedule
 -- name    : FixedMachinePrec_FullSchedule
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T03:05:06.387947+00:00
 -- url     : https://prove2.me/theorems/0153a861-e0dd-4d4c-a5bb-93c7b7355860
 -- title:

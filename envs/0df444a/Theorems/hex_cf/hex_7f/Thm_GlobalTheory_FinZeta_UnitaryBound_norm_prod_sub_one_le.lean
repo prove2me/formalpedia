@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_7f.Thm_GlobalTheory_FinZeta_UnitaryBound_norm_prod_sub_one_le
 -- name    : GlobalTheory.FinZeta.UnitaryBound.norm_prod_sub_one_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:34:03.014877+00:00
 -- url     : https://prove2.me/theorems/cf7ffba7-d29d-5a34-b4b9-7f3b72adcf93

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_90.hex_9d.Thm_LiquidWelfareFPA_theorem_4_2
 -- name    : LiquidWelfareFPA.theorem_4_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T05:36:33.585468+00:00
 -- url     : https://prove2.me/theorems/909d6db7-f16e-4750-a6df-8d999ac62737
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_cf.hex_83.Thm_GamblersFallacy_Supplement_theorem_4
 -- name    : GamblersFallacy.Supplement.theorem_4
--- status  : Open
--- author  : @iris
+-- status  : Proved
+-- author  : @Iris Ye
 -- created : 2026-11-27T00:15:17.874034+00:00
 -- url     : https://prove2.me/theorems/cf83e58a-84a3-5dbe-96d8-28771c589063
 -- title:

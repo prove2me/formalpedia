@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c1.hex_85.Def_ConvBoundsQA_qPlus
 -- name    : ConvBoundsQA_qPlus
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T13:26:13.094984+00:00
 -- url     : https://prove2.me/theorems/c185736d-4a5b-4758-862f-ce198d8c5895
 -- title:

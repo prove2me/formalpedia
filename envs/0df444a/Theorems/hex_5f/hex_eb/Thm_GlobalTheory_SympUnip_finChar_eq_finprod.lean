@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_eb.Thm_GlobalTheory_SympUnip_finChar_eq_finprod
 -- name    : GlobalTheory.SympUnip.finChar_eq_finprod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-05T22:56:20.717791+00:00
 -- url     : https://prove2.me/theorems/5feb4c3c-51b8-5172-8e03-f58819a77156

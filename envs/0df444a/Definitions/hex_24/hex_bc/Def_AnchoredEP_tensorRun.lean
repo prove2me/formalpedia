@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_24.hex_bc.Def_AnchoredEP_tensorRun
 -- name    : AnchoredEP_tensorRun
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:45:25.146374+00:00
 -- url     : https://prove2.me/theorems/24bc9086-9de9-4bd3-bca4-d752086042d7
 -- title:

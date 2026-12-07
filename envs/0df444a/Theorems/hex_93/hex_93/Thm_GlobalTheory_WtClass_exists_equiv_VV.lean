@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_93.Thm_GlobalTheory_WtClass_exists_equiv_VV
 -- name    : GlobalTheory.WtClass.exists_equiv_VV
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:23:11.560385+00:00
 -- url     : https://prove2.me/theorems/9393ea84-e856-57a4-b148-fb81644528cb

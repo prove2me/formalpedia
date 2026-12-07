@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_a0.Thm_PositivityTheory_AdelicQuotientData_tableDegreeThreeBase_fin_case
 -- name    : PositivityTheory.AdelicQuotientData.tableDegreeThreeBase.fin_case
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:29:20.115049+00:00
 -- url     : https://prove2.me/theorems/51a01d4c-6ca0-5858-ba37-8989089d02d5

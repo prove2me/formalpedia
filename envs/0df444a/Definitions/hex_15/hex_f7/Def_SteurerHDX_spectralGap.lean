@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_15.hex_f7.Def_SteurerHDX_spectralGap
 -- name    : SteurerHDX_spectralGap
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T11:33:02.549192+00:00
 -- url     : https://prove2.me/theorems/15f75460-43fd-43d4-9aab-b90939875d64
 -- title:

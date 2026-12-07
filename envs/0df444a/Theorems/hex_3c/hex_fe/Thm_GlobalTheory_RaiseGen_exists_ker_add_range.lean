@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_fe.Thm_GlobalTheory_RaiseGen_exists_ker_add_range
 -- name    : GlobalTheory.RaiseGen.exists_ker_add_range
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:53:25.391501+00:00
 -- url     : https://prove2.me/theorems/3cfec4e2-a59d-5adb-988c-cbbce8b20136

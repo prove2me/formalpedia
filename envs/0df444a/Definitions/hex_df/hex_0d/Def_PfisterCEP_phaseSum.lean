@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_df.hex_0d.Def_PfisterCEP_phaseSum
 -- name    : PfisterCEP_phaseSum
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T15:26:45.312599+00:00
 -- url     : https://prove2.me/theorems/df0da1d9-f454-420c-9405-64e3d9fc735f
 -- title:

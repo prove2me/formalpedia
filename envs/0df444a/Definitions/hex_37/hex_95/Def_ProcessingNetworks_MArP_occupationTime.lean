@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_37.hex_95.Def_ProcessingNetworks_MArP_occupationTime
 -- name    : ProcessingNetworks_MArP_occupationTime
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T13:28:26.441452+00:00
 -- url     : https://prove2.me/theorems/379565fd-8435-4e13-bc50-daf0189daa4d
 -- title:

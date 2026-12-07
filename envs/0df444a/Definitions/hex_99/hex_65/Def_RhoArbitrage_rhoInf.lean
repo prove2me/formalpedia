@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_99.hex_65.Def_RhoArbitrage_rhoInf
 -- name    : RhoArbitrage_rhoInf
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T04:24:48.182858+00:00
 -- url     : https://prove2.me/theorems/9965c4af-5fb6-4206-947c-18288b372d69
 -- title:

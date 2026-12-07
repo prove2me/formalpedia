@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e2.hex_6a.Def_DRAllocCV_InspectedArgmaxAllocation
 -- name    : DRAllocCV_InspectedArgmaxAllocation
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:12:12.044195+00:00
 -- url     : https://prove2.me/theorems/e26aeece-31cf-495e-9b66-a4c110621f46
 -- title:

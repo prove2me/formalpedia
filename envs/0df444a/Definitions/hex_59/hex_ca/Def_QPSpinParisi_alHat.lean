@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_59.hex_ca.Def_QPSpinParisi_alHat
 -- name    : QPSpinParisi_alHat
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:00:32.759209+00:00
 -- url     : https://prove2.me/theorems/59ca773c-65aa-4614-8405-58366ca75b89
 -- title:

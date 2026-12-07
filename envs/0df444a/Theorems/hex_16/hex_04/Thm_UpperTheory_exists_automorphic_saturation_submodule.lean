@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_04.Thm_UpperTheory_exists_automorphic_saturation_submodule
 -- name    : UpperTheory.exists_automorphic_saturation_submodule
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:24:56.997421+00:00
 -- url     : https://prove2.me/theorems/16049d86-14d8-56ee-bef6-d9efdad380c8

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_43.Thm_UpperTheory_ConvolutionTheory_R2_C_gaussS
 -- name    : UpperTheory.ConvolutionTheory.R2.C.gaussS
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:36:14.356718+00:00
 -- url     : https://prove2.me/theorems/df438cec-f015-5b1f-955a-f2da0fa5e930

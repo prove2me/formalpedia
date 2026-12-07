@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0c.hex_a0.Def_MeanBudgetXC_hostGraph
 -- name    : MeanBudgetXC_hostGraph
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T05:40:40.103867+00:00
 -- url     : https://prove2.me/theorems/0ca0ed4b-a1de-4b54-b3b3-bf2bc686061b
 -- title:

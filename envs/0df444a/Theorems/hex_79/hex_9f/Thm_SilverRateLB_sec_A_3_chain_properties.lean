@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_79.hex_9f.Thm_SilverRateLB_sec_A_3_chain_properties
 -- name    : SilverRateLB.sec_A_3_chain_properties
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:23:07.086425+00:00
 -- url     : https://prove2.me/theorems/799f432c-e5ee-4eb4-b668-5ec0a26ea402
 -- title:

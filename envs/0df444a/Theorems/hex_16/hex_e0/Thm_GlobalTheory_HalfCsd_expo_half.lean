@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_e0.Thm_GlobalTheory_HalfCsd_expo_half
 -- name    : GlobalTheory.HalfCsd.expo_half
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:36:06.963674+00:00
 -- url     : https://prove2.me/theorems/16e0dde8-4838-5589-92b1-6c4f6f6743cb

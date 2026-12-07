@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a5.hex_06.Def_ParallelServerStab_StableNI
 -- name    : ParallelServerStab_StableNI
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:23:30.070981+00:00
 -- url     : https://prove2.me/theorems/a5067bde-f3f5-4ba6-98df-6258d7df524b
 -- title:

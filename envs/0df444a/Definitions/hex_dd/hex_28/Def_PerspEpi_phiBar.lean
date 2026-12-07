@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_dd.hex_28.Def_PerspEpi_phiBar
 -- name    : PerspEpi_phiBar
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:50:55.507047+00:00
 -- url     : https://prove2.me/theorems/dd28a68f-b856-43ae-bd54-32ba0ebd7715
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_63.Thm_PositivityTheory_Rg_Sw_Glob_GCSchH_trace_gramB
 -- name    : PositivityTheory.Rg.Sw.Glob.GCSchH.trace_gramB
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:32:34.877155+00:00
 -- url     : https://prove2.me/theorems/e7637a3a-bc39-54ae-b4b4-02b7186339f0

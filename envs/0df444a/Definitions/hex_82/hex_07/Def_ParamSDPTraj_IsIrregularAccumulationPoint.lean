@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_82.hex_07.Def_ParamSDPTraj_IsIrregularAccumulationPoint
 -- name    : ParamSDPTraj_IsIrregularAccumulationPoint
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:16:30.213007+00:00
 -- url     : https://prove2.me/theorems/82074882-7ca6-45d2-b82d-451a5caf78d1
 -- title:

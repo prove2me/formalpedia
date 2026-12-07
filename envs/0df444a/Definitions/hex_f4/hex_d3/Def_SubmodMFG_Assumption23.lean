@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f4.hex_d3.Def_SubmodMFG_Assumption23
 -- name    : SubmodMFG_Assumption23
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:15:26.498236+00:00
 -- url     : https://prove2.me/theorems/f4d37a41-ed24-4f44-8ac3-a692f068da2d
 -- title:

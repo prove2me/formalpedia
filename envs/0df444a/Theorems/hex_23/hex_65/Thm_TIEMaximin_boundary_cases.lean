@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_23.hex_65.Thm_TIEMaximin_boundary_cases
 -- name    : TIEMaximin.boundary_cases
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:42:28.003499+00:00
 -- url     : https://prove2.me/theorems/2365779e-9d60-41d5-9311-a23efaf92009
 -- title:

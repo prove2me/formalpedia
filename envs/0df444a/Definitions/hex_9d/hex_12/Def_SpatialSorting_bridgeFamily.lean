@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9d.hex_12.Def_SpatialSorting_bridgeFamily
 -- name    : SpatialSorting_bridgeFamily
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:51:41.506895+00:00
 -- url     : https://prove2.me/theorems/9d122ed6-71d4-4b71-a1cd-9c167e1918fc
 -- title:

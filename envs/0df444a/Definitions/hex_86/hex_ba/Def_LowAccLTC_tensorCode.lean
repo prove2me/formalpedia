@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_86.hex_ba.Def_LowAccLTC_tensorCode
 -- name    : LowAccLTC_tensorCode
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:36:39.552558+00:00
 -- url     : https://prove2.me/theorems/86ba4272-28a3-43ed-a2ae-5f67dc837b8d
 -- title:

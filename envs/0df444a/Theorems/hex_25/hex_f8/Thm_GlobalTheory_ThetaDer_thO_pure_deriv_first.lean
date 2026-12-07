@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_f8.Thm_GlobalTheory_ThetaDer_thO_pure_deriv_first
 -- name    : GlobalTheory.ThetaDer.thO_pure_deriv_first
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T07:47:08.499427+00:00
 -- url     : https://prove2.me/theorems/25f86187-cef7-51ec-be0a-b7ac87486b79

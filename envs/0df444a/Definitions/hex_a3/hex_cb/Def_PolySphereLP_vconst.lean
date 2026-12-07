@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a3.hex_cb.Def_PolySphereLP_vconst
 -- name    : PolySphereLP_vconst
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:57:50.524239+00:00
 -- url     : https://prove2.me/theorems/a3cb2df9-7344-4676-bb8e-d6b9befda6d2
 -- title:

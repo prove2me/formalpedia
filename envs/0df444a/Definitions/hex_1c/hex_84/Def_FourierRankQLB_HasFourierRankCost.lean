@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_1c.hex_84.Def_FourierRankQLB_HasFourierRankCost
 -- name    : FourierRankQLB_HasFourierRankCost
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T00:43:08.65349+00:00
 -- url     : https://prove2.me/theorems/1c84d682-c8a2-44f9-9763-787b30a3bcf3
 -- title:

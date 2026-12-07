@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_a5.hex_0d.Thm_LatentMixDRO_eq_D7_extension
 -- name    : LatentMixDRO.eq_D7_extension
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:25:38.853465+00:00
 -- url     : https://prove2.me/theorems/a50d2462-df2d-4b2b-a300-93e7a3cd0abd
 -- title:

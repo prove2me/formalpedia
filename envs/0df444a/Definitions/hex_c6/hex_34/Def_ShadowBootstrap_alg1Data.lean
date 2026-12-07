@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c6.hex_34.Def_ShadowBootstrap_alg1Data
 -- name    : ShadowBootstrap_alg1Data
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:25:47.494207+00:00
 -- url     : https://prove2.me/theorems/c634b496-a589-40c1-a813-a00b5e407570
 -- title:

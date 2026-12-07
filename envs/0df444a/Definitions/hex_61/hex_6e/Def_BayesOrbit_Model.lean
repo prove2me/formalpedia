@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_61.hex_6e.Def_BayesOrbit_Model
 -- name    : BayesOrbit_Model
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:17:15.014005+00:00
 -- url     : https://prove2.me/theorems/616e3203-edcf-49f0-8ef7-76626e2db03e
 -- title:

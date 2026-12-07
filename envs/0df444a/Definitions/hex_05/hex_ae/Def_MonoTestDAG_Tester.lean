@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_05.hex_ae.Def_MonoTestDAG_Tester
 -- name    : MonoTestDAG_Tester
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:09:28.129196+00:00
 -- url     : https://prove2.me/theorems/05ae8471-fcf3-438d-8315-8d75eb1add7c
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_72.Thm_GlobalTheory_SqStepArith_eps_mul_of_condExp
 -- name    : GlobalTheory.SqStepArith.eps_mul_of_condExp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:16:09.333428+00:00
 -- url     : https://prove2.me/theorems/7672d08f-0639-5fa4-a9e2-3021f91c823f

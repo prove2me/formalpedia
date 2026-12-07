@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_d2.hex_22.Thm_MatMulTimeLP_theorem_5_4
 -- name    : MatMulTimeLP.theorem_5_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T05:50:04.044204+00:00
 -- url     : https://prove2.me/theorems/d222a376-43ec-454e-a460-bbdd4313e998
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_60.hex_cb.Def_GradSuffice_Thm8Data_ftrunc
 -- name    : GradSuffice_Thm8Data_ftrunc
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:24:27.219501+00:00
 -- url     : https://prove2.me/theorems/60cb6e70-171b-4572-a146-4daac285f587
 -- title:

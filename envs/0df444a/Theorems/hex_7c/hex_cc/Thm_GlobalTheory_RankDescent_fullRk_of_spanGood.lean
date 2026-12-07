@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_cc.Thm_GlobalTheory_RankDescent_fullRk_of_spanGood
 -- name    : GlobalTheory.RankDescent.fullRk_of_spanGood
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:54:21.412488+00:00
 -- url     : https://prove2.me/theorems/7ccc8d5c-c7b7-5a59-bab8-fd7be5134d7e

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_65.hex_54.Def_PrivLittlestone_potential
 -- name    : PrivLittlestone_potential
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T03:30:54.079372+00:00
 -- url     : https://prove2.me/theorems/6554047b-022c-4a0f-925f-ff39ebdbfe4d
 -- title:

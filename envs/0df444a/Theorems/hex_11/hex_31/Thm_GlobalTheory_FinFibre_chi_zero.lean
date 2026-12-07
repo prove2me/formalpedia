@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_31.Thm_GlobalTheory_FinFibre_chi_zero
 -- name    : GlobalTheory.FinFibre.chi_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:07:47.555597+00:00
 -- url     : https://prove2.me/theorems/11316a9f-7cd5-5644-a437-06073bbf7d79

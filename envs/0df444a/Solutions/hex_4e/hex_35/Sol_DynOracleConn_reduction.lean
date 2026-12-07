@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for DynOracleConn.reduction
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @kmehltretter82
 -- created : 2026-11-23T06:09:58.454828+00:00
 -- url     : https://prove2.me/submissions/de746190-d37e-4b5f-a404-4ecbb67e6431
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Definitions.hex_62.hex_53.Def_DynOracleConn_Gadget
 import Definitions.hex_22.hex_fe.Def_DynOracleConn_Oracles

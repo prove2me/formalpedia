@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_29.hex_c7.Def_NKtLB_Supplement_EXPPar
 -- name    : NKtLB_Supplement_EXPPar
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T05:30:46.797286+00:00
 -- url     : https://prove2.me/theorems/29c7d170-2169-4f4f-af7d-7e87850cc797
 -- title:

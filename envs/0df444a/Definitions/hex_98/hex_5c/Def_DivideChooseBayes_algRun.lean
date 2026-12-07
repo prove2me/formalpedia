@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_98.hex_5c.Def_DivideChooseBayes_algRun
 -- name    : DivideChooseBayes_algRun
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:27:46.713731+00:00
 -- url     : https://prove2.me/theorems/985c9113-3185-4d05-ae26-c35a94fa8b5a
 -- title:

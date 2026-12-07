@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_84.hex_3b.Def_RISRO_Triple
 -- name    : RISRO_Triple
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T10:30:57.758327+00:00
 -- url     : https://prove2.me/theorems/843bbeb8-8fd9-4f23-a0db-796cb54278e4
 -- title:

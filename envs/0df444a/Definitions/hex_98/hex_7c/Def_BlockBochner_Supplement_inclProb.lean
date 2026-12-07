@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_98.hex_7c.Def_BlockBochner_Supplement_inclProb
 -- name    : BlockBochner_Supplement_inclProb
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T08:30:49.724257+00:00
 -- url     : https://prove2.me/theorems/987c8762-8cae-4355-ba69-10ff29da379c
 -- title:

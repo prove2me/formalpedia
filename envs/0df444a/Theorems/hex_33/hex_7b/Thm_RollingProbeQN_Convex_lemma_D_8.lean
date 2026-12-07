@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_33.hex_7b.Thm_RollingProbeQN_Convex_lemma_D_8
 -- name    : RollingProbeQN.Convex.lemma_D_8
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:21:43.90006+00:00
 -- url     : https://prove2.me/theorems/337b8ed2-20be-4813-b090-46c429ac010d
 -- title:

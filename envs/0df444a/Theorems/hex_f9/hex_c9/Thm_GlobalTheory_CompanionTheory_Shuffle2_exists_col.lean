@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_c9.Thm_GlobalTheory_CompanionTheory_Shuffle2_exists_col
 -- name    : GlobalTheory.CompanionTheory.Shuffle2.exists_col
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:26:18.939788+00:00
 -- url     : https://prove2.me/theorems/f9c92d30-2640-53b6-8ffd-c4f4fe6b5f6d

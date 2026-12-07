@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_72.hex_7d.Def_SpencerEight_Supplement_Letter
 -- name    : SpencerEight_Supplement_Letter
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T23:49:19.008196+00:00
 -- url     : https://prove2.me/theorems/727d4bc9-3f8d-4620-9f37-1eb284d88e95
 -- title:

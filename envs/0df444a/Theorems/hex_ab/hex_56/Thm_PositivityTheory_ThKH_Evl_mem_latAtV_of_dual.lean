@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_56.Thm_PositivityTheory_ThKH_Evl_mem_latAtV_of_dual
 -- name    : PositivityTheory.ThKH.Evl.mem_latAtV_of_dual
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:42:40.387027+00:00
 -- url     : https://prove2.me/theorems/ab5611fc-8af0-5357-aff0-1138c81ce1dd

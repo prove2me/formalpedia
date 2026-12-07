@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ec.hex_38.Thm_CodeSW_theorem_1
 -- name    : CodeSW.theorem_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:29:36.893623+00:00
 -- url     : https://prove2.me/theorems/ec3883fb-45bd-4a2f-bc78-9d16f727ff58
 -- title:

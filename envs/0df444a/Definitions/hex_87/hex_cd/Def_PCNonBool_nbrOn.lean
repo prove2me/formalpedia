@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_87.hex_cd.Def_PCNonBool_nbrOn
 -- name    : PCNonBool_nbrOn
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T11:27:41.903176+00:00
 -- url     : https://prove2.me/theorems/87cd8ab0-8f3d-48ea-a380-d19f93ed55f8
 -- title:

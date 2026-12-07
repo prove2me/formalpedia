@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7e.hex_05.Def_MaxMinFracSched_OnlineAlg
 -- name    : MaxMinFracSched_OnlineAlg
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:19:52.495381+00:00
 -- url     : https://prove2.me/theorems/7e05ee36-cf21-4389-b63a-0f2ed936c12a
 -- title:

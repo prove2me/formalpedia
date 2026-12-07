@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_dc.hex_44.Thm_ParallelHAC_Supplement_theorem_1_centroid_well_behaved
 -- name    : ParallelHAC.Supplement.theorem_1_centroid_well_behaved
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T00:33:35.927203+00:00
 -- url     : https://prove2.me/theorems/dc44f45e-2801-4d12-8488-f6ca8b8464c1
 -- title:

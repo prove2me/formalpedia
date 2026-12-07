@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_fe.Thm_GlobalTheory_LocalStabiliserTie_exists_tied_haar
 -- name    : GlobalTheory.LocalStabiliserTie.exists_tied_haar
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:44:46.783516+00:00
 -- url     : https://prove2.me/theorems/dbfe4548-1ff4-5aee-ad3a-9c44eeec7e4a

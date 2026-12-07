@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_eb.Thm_GlobalTheory_T_theta_lift_matched_plane_tower_integral
 -- name    : GlobalTheory.T.theta_lift_matched_plane_tower_integral
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T03:37:13.884691+00:00
 -- url     : https://prove2.me/theorems/a4eb4f94-4628-5ed1-a622-980c671ae341

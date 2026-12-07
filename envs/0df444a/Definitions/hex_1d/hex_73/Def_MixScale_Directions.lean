@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_1d.hex_73.Def_MixScale_Directions
 -- name    : MixScale_Directions
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:10:45.065175+00:00
 -- url     : https://prove2.me/theorems/1d73946e-9d72-4ba0-8403-ef58d6e5d4d7
 -- title:

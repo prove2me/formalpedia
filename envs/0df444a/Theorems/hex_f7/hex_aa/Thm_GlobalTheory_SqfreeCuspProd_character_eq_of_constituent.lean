@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_aa.Thm_GlobalTheory_SqfreeCuspProd_character_eq_of_constituent
 -- name    : GlobalTheory.SqfreeCuspProd.character_eq_of_constituent
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:01:01.537863+00:00
 -- url     : https://prove2.me/theorems/f7aae7b7-e500-5875-9748-3827a24832ea

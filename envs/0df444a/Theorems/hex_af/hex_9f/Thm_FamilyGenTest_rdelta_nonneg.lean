@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_af.hex_9f.Thm_FamilyGenTest_rdelta_nonneg
 -- name    : FamilyGenTest.rdelta_nonneg
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:12:52.707537+00:00
 -- url     : https://prove2.me/theorems/af9fa6f0-923b-49df-b5bc-990a38493d38
 -- title:

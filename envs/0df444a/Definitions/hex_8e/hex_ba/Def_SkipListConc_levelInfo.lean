@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_8e.hex_ba.Def_SkipListConc_levelInfo
 -- name    : SkipListConc_levelInfo
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T12:52:44.950143+00:00
 -- url     : https://prove2.me/theorems/8eba876b-19cc-41b2-afe9-a3ab00d21ba4
 -- title:

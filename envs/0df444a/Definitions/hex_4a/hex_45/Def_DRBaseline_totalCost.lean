@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4a.hex_45.Def_DRBaseline_totalCost
 -- name    : DRBaseline_totalCost
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:40:28.211824+00:00
 -- url     : https://prove2.me/theorems/4a45c4d8-c57a-450a-a005-a87a13c5d6bb
 -- title:

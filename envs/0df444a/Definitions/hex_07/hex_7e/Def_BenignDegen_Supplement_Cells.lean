@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_07.hex_7e.Def_BenignDegen_Supplement_Cells
 -- name    : BenignDegen_Supplement_Cells
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T07:30:40.107612+00:00
 -- url     : https://prove2.me/theorems/077e9ea6-85f9-453d-9af9-2be08614730c
 -- title:

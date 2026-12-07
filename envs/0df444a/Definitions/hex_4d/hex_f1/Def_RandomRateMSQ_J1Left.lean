@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4d.hex_f1.Def_RandomRateMSQ_J1Left
 -- name    : RandomRateMSQ_J1Left
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T08:24:48.135832+00:00
 -- url     : https://prove2.me/theorems/4df1f5e7-cebc-402b-8e9e-c3f1aa993173
 -- title:

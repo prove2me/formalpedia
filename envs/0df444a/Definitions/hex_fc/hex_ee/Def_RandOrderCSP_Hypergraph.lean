@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_fc.hex_ee.Def_RandOrderCSP_Hypergraph
 -- name    : RandOrderCSP_Hypergraph
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:06:18.893195+00:00
 -- url     : https://prove2.me/theorems/fcee7796-4a52-4ee7-a5dc-9167ee20bb17
 -- title:

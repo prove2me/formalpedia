@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_04.hex_6e.Def_MosonyiPetz_IsCentralDecomposition
 -- name    : MosonyiPetz_IsCentralDecomposition
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:44:10.825546+00:00
 -- url     : https://prove2.me/theorems/046e69c7-2700-47d2-961b-1f3f6d705fe8
 -- title:

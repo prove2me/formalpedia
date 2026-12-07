@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_fd.hex_4c.Def_CertRandQROM_HeavilyQueries
 -- name    : CertRandQROM_HeavilyQueries
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:33:20.510648+00:00
 -- url     : https://prove2.me/theorems/fd4c7120-c447-425c-9b4d-ee66fa822205
 -- title:

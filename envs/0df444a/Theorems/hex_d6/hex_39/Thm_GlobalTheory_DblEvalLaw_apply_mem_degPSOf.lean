@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d6.hex_39.Thm_GlobalTheory_DblEvalLaw_apply_mem_degPSOf
 -- name    : GlobalTheory.DblEvalLaw.apply_mem_degPSOf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:29:17.803173+00:00
 -- url     : https://prove2.me/theorems/d639fdc6-c5c4-537c-9707-90fb6517eae7

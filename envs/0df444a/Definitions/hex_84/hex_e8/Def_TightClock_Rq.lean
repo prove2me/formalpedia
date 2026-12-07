@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_84.hex_e8.Def_TightClock_Rq
 -- name    : TightClock_Rq
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T04:50:12.53192+00:00
 -- url     : https://prove2.me/theorems/84e88bb9-c548-4041-9567-2f63484765e0
 -- title:

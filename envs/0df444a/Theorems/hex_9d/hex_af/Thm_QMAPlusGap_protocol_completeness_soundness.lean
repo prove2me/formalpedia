@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_9d.hex_af.Thm_QMAPlusGap_protocol_completeness_soundness
 -- name    : QMAPlusGap.protocol_completeness_soundness
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T04:10:29.325454+00:00
 -- url     : https://prove2.me/theorems/9daf8b9b-2e2e-414b-abb4-7de3de328e9c
 -- title:

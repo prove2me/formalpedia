@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_01.Thm_PositivityTheory_ThKG_Loc_Cone_acts_rho_inf
 -- name    : PositivityTheory.ThKG.Loc.Cone.acts_rho_inf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:42:18.107479+00:00
 -- url     : https://prove2.me/theorems/a80113a4-0f5f-5681-8755-21c7078f2643

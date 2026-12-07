@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ae.hex_a0.Def_NoisyOWMPC_Supplement_constructionD3
 -- name    : NoisyOWMPC_Supplement_constructionD3
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T07:59:06.957467+00:00
 -- url     : https://prove2.me/theorems/aea069b4-1635-4bce-883e-eae0755a800b
 -- title:

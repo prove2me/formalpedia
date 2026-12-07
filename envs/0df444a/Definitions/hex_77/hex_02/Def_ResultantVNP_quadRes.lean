@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_77.hex_02.Def_ResultantVNP_quadRes
 -- name    : ResultantVNP_quadRes
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T22:35:43.639754+00:00
 -- url     : https://prove2.me/theorems/77026dc4-d79b-47da-a987-483a01247cd0
 -- title:

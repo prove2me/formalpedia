@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b2.hex_fa.Def_SemAC02_Supplement_ResPC
 -- name    : SemAC02_Supplement_ResPC
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T19:42:16.832587+00:00
 -- url     : https://prove2.me/theorems/b2fa5827-d06f-40a6-ac89-de321b07d6a2
 -- title:

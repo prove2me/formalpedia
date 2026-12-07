@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_43.Thm_GlobalTheory_FinSchrIrred_exists_one_zero
 -- name    : GlobalTheory.FinSchrIrred.exists_one_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:36:48.514654+00:00
 -- url     : https://prove2.me/theorems/df432f8f-ce2f-5e5a-a4c7-6c43184ebb16

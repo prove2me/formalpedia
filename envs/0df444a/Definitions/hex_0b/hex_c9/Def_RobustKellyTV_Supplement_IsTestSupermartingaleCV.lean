@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0b.hex_c9.Def_RobustKellyTV_Supplement_IsTestSupermartingaleCV
 -- name    : RobustKellyTV_Supplement_IsTestSupermartingaleCV
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T14:31:59.940975+00:00
 -- url     : https://prove2.me/theorems/0bc992bb-936c-4fdf-ab0b-37ae11576ce8
 -- title:

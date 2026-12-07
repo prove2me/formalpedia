@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4e.hex_71.Def_CongestionTaxes_IsCorrelatedEq
 -- name    : CongestionTaxes_IsCorrelatedEq
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T13:32:03.928102+00:00
 -- url     : https://prove2.me/theorems/4e71129b-b363-4ff8-9205-9a62d06e2498
 -- title:

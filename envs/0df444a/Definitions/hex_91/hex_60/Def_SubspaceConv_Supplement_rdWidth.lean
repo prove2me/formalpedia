@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_91.hex_60.Def_SubspaceConv_Supplement_rdWidth
 -- name    : SubspaceConv_Supplement_rdWidth
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T13:47:28.066501+00:00
 -- url     : https://prove2.me/theorems/9160676d-290b-401a-8aea-455c2eeb4b4e
 -- title:

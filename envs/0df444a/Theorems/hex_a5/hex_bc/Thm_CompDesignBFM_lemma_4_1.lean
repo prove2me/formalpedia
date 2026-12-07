@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_a5.hex_bc.Thm_CompDesignBFM_lemma_4_1
 -- name    : CompDesignBFM.lemma_4_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T06:36:36.55419+00:00
 -- url     : https://prove2.me/theorems/a5bc67e9-5d8a-41dc-8919-970092ecd18f
 -- title:

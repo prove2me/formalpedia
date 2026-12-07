@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_68.hex_92.Def_ConstrSOSP_encMCode
 -- name    : ConstrSOSP_encMCode
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:59:06.550379+00:00
 -- url     : https://prove2.me/theorems/68927ee0-2760-4d05-8607-8497eeb88725
 -- title:

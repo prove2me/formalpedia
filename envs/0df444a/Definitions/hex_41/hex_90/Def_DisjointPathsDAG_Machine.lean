@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_41.hex_90.Def_DisjointPathsDAG_Machine
 -- name    : DisjointPathsDAG_Machine
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:30:25.868236+00:00
 -- url     : https://prove2.me/theorems/41903665-3b7b-4c11-bfa4-e4ff50ae119b
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_27.Thm_GlobalTheory_Mem_Col2_TC_StepZero_ok_forget
 -- name    : GlobalTheory.Mem.Col2.TC.StepZero.ok_forget
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:45:20.818486+00:00
 -- url     : https://prove2.me/theorems/a3277983-636f-5084-b402-e5755f5bfc22

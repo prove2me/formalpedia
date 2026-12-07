@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_f8.Thm_GlobalTheory_HeckeRead_read_of_isGal_side
 -- name    : GlobalTheory.HeckeRead.read_of_isGal_side
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:40:35.89454+00:00
 -- url     : https://prove2.me/theorems/1ef8f409-78ec-5cc8-ad13-a766e107e9a0

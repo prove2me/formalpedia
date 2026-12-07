@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_84.hex_4a.Def_TentNoise_revKernel
 -- name    : TentNoise_revKernel
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-12T06:43:01.321925+00:00
 -- url     : https://prove2.me/theorems/844a2d09-b1a9-4528-8ddc-020b536c42f0
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_d2.hex_ee.Thm_MNLStability_lemma_3
 -- name    : MNLStability.lemma_3
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T13:30:14.442853+00:00
 -- url     : https://prove2.me/theorems/d2eece26-484b-41cb-ba4d-46e02ffad310
 -- title:

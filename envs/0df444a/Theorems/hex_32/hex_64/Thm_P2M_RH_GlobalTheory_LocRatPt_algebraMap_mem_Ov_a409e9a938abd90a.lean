@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_64.Thm_P2M_RH_GlobalTheory_LocRatPt_algebraMap_mem_Ov_a409e9a938abd90a
 -- name    : P2M_RH_GlobalTheory_LocRatPt_algebraMap_mem_Ov_a409e9a938abd90a
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:34:27.209249+00:00
 -- url     : https://prove2.me/theorems/32648bf0-25b5-52f3-aa8d-90fea7d2a1b0

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_fb.hex_c1.Def_PartPredAlloc_hyperPMF
 -- name    : PartPredAlloc_hyperPMF
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:15:40.215045+00:00
 -- url     : https://prove2.me/theorems/fbc10505-25bd-4e7e-8ae5-ba4aee8d9f1c
 -- title:

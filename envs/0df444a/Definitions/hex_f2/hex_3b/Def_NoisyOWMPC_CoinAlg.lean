@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f2.hex_3b.Def_NoisyOWMPC_CoinAlg
 -- name    : NoisyOWMPC_CoinAlg
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T07:43:28.610988+00:00
 -- url     : https://prove2.me/theorems/f23b8978-adad-41ce-a7dd-e5f085922503
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_18.hex_a1.Def_KServerConj_Psi
 -- name    : KServerConj_Psi
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:48:49.249237+00:00
 -- url     : https://prove2.me/theorems/18a1960d-e5f7-445a-8023-31790725eb91
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_49.hex_ec.Def_WeldedPath_successProb
 -- name    : WeldedPath_successProb
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T06:21:43.197596+00:00
 -- url     : https://prove2.me/theorems/49ecdf58-6086-4618-9c44-5b6fd7706304
 -- title:

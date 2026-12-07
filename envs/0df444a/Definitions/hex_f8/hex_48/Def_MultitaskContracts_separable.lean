@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f8.hex_48.Def_MultitaskContracts_separable
 -- name    : MultitaskContracts_separable
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T22:30:47.313625+00:00
 -- url     : https://prove2.me/theorems/f84877e8-ff94-4e75-ab2d-e1d44752dcf9
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_b1.Thm_GlobalTheory_UnipMass_Unitary_cA_invol
 -- name    : GlobalTheory.UnipMass.Unitary.cA_invol
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:17:04.389998+00:00
 -- url     : https://prove2.me/theorems/cfb12f6e-f6c6-5ca3-8937-95cb186e35a0

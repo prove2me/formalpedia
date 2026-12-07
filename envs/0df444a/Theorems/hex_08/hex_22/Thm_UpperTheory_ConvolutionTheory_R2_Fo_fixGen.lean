@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_22.Thm_UpperTheory_ConvolutionTheory_R2_Fo_fixGen
 -- name    : UpperTheory.ConvolutionTheory.R2.Fo.fixGen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:35:19.945535+00:00
 -- url     : https://prove2.me/theorems/08225353-2200-580b-b7e2-e915457c0cd9

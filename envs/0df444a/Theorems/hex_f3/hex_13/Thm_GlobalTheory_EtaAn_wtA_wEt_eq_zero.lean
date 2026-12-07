@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_13.Thm_GlobalTheory_EtaAn_wtA_wEt_eq_zero
 -- name    : GlobalTheory.EtaAn.wtA_wEt_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:34:27.571233+00:00
 -- url     : https://prove2.me/theorems/f313a15c-e84f-5689-a927-0ef41e3181c1

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_00.Thm_GlobalTheory_T_fockInnerProduct_posDef_compact_matrixUnit_adjoint
 -- name    : GlobalTheory.T.fockInnerProduct_posDef_compact_matrixUnit_adjoint
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:06:38.159124+00:00
 -- url     : https://prove2.me/theorems/990096ef-2712-5313-beef-fd845615ccd3

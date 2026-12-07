@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ea.hex_09.Def_JinMaoSubsetSum_Supplement_QCapCover
 -- name    : JinMaoSubsetSum_Supplement_QCapCover
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T08:53:55.180202+00:00
 -- url     : https://prove2.me/theorems/ea0960c8-084c-4c51-ac77-2a8574ffdaf5
 -- title:

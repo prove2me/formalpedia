@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_12.hex_45.Thm_PathRecording_first_claim
 -- name    : PathRecording.first_claim
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T08:09:27.875978+00:00
 -- url     : https://prove2.me/theorems/124529f5-4f68-4910-bbfd-a0234dc99996
 -- title:

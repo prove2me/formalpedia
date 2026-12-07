@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_27.Thm_GlobalTheory_T_det_wirtingerAntiholomorphicDeriv_eq_sum
 -- name    : GlobalTheory.T.det_wirtingerAntiholomorphicDeriv_eq_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:03:20.823818+00:00
 -- url     : https://prove2.me/theorems/34274c28-52b1-539b-9d88-a3d1899e5697

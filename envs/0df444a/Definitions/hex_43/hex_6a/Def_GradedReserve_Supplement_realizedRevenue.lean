@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_43.hex_6a.Def_GradedReserve_Supplement_realizedRevenue
 -- name    : GradedReserve_Supplement_realizedRevenue
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T03:33:22.148221+00:00
 -- url     : https://prove2.me/theorems/436a3a7a-3403-490c-a4d5-181c98478f33
 -- title:

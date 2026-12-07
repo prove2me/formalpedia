@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_a1.Thm_GlobalTheory_InertRhoLaw_eq_of_tens_eq
 -- name    : GlobalTheory.InertRhoLaw.eq_of_tens_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:10:46.185341+00:00
 -- url     : https://prove2.me/theorems/b1a10e3a-6297-58aa-b516-507b31ec7d9a

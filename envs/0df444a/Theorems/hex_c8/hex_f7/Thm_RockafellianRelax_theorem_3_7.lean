@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c8.hex_f7.Thm_RockafellianRelax_theorem_3_7
 -- name    : RockafellianRelax.theorem_3_7
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:37:55.116967+00:00
 -- url     : https://prove2.me/theorems/c8f795de-5555-498a-92eb-759d75e28bd1
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_67.Thm_GlobalTheory_T_torus_conjugate_unipotent_bounded
 -- name    : GlobalTheory.T.torus_conjugate_unipotent_bounded
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-05T20:07:36.086412+00:00
 -- url     : https://prove2.me/theorems/be675c6b-6c87-542f-90c4-74becf799f31

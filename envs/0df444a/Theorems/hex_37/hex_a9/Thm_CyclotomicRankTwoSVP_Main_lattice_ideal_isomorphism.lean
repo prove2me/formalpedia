@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_a9.Thm_CyclotomicRankTwoSVP_Main_lattice_ideal_isomorphism
 -- name    : CyclotomicRankTwoSVP.Main.lattice_ideal_isomorphism
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-10T07:51:07.328736+00:00
 -- url     : https://prove2.me/theorems/37a98f7f-abb4-4398-970a-77544143aec4

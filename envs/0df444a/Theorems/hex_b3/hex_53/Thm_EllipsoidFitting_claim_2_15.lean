@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_b3.hex_53.Thm_EllipsoidFitting_claim_2_15
 -- name    : EllipsoidFitting.claim_2_15
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:42:30.423204+00:00
 -- url     : https://prove2.me/theorems/b353ff76-b80b-46cf-900a-cd5c5875f71b
 -- title:

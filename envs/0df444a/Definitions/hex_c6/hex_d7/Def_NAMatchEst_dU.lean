@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c6.hex_d7.Def_NAMatchEst_dU
 -- name    : NAMatchEst_dU
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T02:54:57.278278+00:00
 -- url     : https://prove2.me/theorems/c6d73afa-a796-4fc2-8247-df68c1b9c2c9
 -- title:

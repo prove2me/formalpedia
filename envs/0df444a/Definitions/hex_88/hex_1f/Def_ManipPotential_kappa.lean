@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_88.hex_1f.Def_ManipPotential_kappa
 -- name    : ManipPotential_kappa
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T21:42:39.279533+00:00
 -- url     : https://prove2.me/theorems/881f2425-23d9-4c49-a0db-8e1b1cb5f6e7
 -- title:

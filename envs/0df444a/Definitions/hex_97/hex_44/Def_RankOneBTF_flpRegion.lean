@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_97.hex_44.Def_RankOneBTF_flpRegion
 -- name    : RankOneBTF_flpRegion
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:23:56.754682+00:00
 -- url     : https://prove2.me/theorems/9744e6c0-2e92-47c5-b9db-4446be7aca40
 -- title:

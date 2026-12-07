@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_bc.hex_71.Def_NonlinearPriority_waitingTime
 -- name    : NonlinearPriority_waitingTime
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:22:04.824539+00:00
 -- url     : https://prove2.me/theorems/bc71958f-12fb-4c1b-9105-0673d44d6f08
 -- title:

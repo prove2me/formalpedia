@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_1c.hex_16.Def_EuclidSPAgg_Supplement_optRatio
 -- name    : EuclidSPAgg_Supplement_optRatio
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T06:43:38.995507+00:00
 -- url     : https://prove2.me/theorems/1c16fe6d-c5af-4d79-b0b0-f8ed33924c97
 -- title:

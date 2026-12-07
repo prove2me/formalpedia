@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_b3.Thm_UpperTheory_ConvolutionTheory_R2_Fo_capelli
 -- name    : UpperTheory.ConvolutionTheory.R2.Fo.capelli
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:36:26.744258+00:00
 -- url     : https://prove2.me/theorems/68b3a8d0-7b12-52b1-a985-b88ee10aa4db

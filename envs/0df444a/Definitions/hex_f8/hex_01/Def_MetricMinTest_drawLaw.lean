@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f8.hex_01.Def_MetricMinTest_drawLaw
 -- name    : MetricMinTest_drawLaw
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T03:04:59.271192+00:00
 -- url     : https://prove2.me/theorems/f80110c3-c08b-4d4e-961d-27826bcf8dd1
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c4.hex_2a.Thm_CoCoNet_proposition_3
 -- name    : CoCoNet.proposition_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:27:54.201695+00:00
 -- url     : https://prove2.me/theorems/c42a0065-8a91-47a6-bc98-2229f30c9356
 -- title:

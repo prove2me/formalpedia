@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_df.hex_c6.Def_RecursiveStopping_IsQuasiLeftContinuousFlow
 -- name    : RecursiveStopping_IsQuasiLeftContinuousFlow
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:39:58.002518+00:00
 -- url     : https://prove2.me/theorems/dfc6fe03-8b96-46ce-b3ec-086cf48ac4d8
 -- title:

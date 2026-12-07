@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_23.hex_9f.Def_MultiwayCut_Algorithm3
 -- name    : MultiwayCut_Algorithm3
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:15:25.176998+00:00
 -- url     : https://prove2.me/theorems/239f1e42-4ca1-4b3e-99f7-9f422c79cc81
 -- title:

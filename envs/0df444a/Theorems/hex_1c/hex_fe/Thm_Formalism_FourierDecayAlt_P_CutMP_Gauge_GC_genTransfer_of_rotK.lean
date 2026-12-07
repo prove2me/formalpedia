@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_fe.Thm_Formalism_FourierDecayAlt_P_CutMP_Gauge_GC_genTransfer_of_rotK
 -- name    : Formalism.FourierDecayAlt.P.CutMP.Gauge.GC.genTransfer_of_rotK
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-05T22:58:14.0819+00:00
 -- url     : https://prove2.me/theorems/1cfe0450-af72-5d46-b789-03884cfeea43

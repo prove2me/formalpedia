@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_74.hex_b7.Def_QStateSearch_val
 -- name    : QStateSearch_val
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T17:21:29.633785+00:00
 -- url     : https://prove2.me/theorems/74b76431-b6bd-4c38-80d1-71771fc2f80c
 -- title:

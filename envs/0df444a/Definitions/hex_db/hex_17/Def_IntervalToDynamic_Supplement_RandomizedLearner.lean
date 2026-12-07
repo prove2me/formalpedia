@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_db.hex_17.Def_IntervalToDynamic_Supplement_RandomizedLearner
 -- name    : IntervalToDynamic_Supplement_RandomizedLearner
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-17T01:37:37.375796+00:00
 -- url     : https://prove2.me/theorems/db17dae5-36f1-4527-a6cd-3b1fdb3f3352
 -- title:

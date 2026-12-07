@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_a9.hex_fb.Thm_AutobidSPPE_Supplement_theorem_B_1
 -- name    : AutobidSPPE.Supplement.theorem_B_1
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T03:07:56.753948+00:00
 -- url     : https://prove2.me/theorems/a9fbc97a-9411-488f-8789-19615a4c9ac6
 -- title:

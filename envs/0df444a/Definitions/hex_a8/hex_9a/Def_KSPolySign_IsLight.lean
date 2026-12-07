@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a8.hex_9a.Def_KSPolySign_IsLight
 -- name    : KSPolySign_IsLight
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T22:38:04.623578+00:00
 -- url     : https://prove2.me/theorems/a89ae362-72ef-49f7-8c52-a170bfdfc4ad
 -- title:

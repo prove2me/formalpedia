@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_d8.Thm_GlobalTheory_HkIntegral_theta_high
 -- name    : GlobalTheory.HkIntegral.theta_high
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:42:58.089821+00:00
 -- url     : https://prove2.me/theorems/bbd833a2-3477-5af7-81fb-1df3b650646d

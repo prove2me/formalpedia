@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_8f.hex_80.Def_HellmanLevy_Graphical_gapG
 -- name    : HellmanLevy_Graphical_gapG
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T18:54:22.052906+00:00
 -- url     : https://prove2.me/theorems/8f80a14d-9ed2-45f8-8759-80d22d41963b
 -- title:

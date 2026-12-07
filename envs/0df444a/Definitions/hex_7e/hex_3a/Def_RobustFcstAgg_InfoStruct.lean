@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7e.hex_3a.Def_RobustFcstAgg_InfoStruct
 -- name    : RobustFcstAgg_InfoStruct
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:43:02.428658+00:00
 -- url     : https://prove2.me/theorems/7e3a28bf-7e3e-4026-a9f0-2131b0b53340
 -- title:

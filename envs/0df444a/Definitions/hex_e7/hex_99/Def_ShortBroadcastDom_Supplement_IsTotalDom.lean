@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e7.hex_99.Def_ShortBroadcastDom_Supplement_IsTotalDom
 -- name    : ShortBroadcastDom_Supplement_IsTotalDom
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T23:39:38.723961+00:00
 -- url     : https://prove2.me/theorems/e799fa3f-cfbe-470b-8f3c-32d8525219bb
 -- title:

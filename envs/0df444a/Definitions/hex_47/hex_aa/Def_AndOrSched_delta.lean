@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_47.hex_aa.Def_AndOrSched_delta
 -- name    : AndOrSched_delta
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:28:58.335234+00:00
 -- url     : https://prove2.me/theorems/47aa6bbd-3dca-4633-9842-011eefb0d2ac
 -- title:

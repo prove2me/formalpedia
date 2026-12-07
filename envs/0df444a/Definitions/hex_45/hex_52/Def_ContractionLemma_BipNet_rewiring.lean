@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_45.hex_52.Def_ContractionLemma_BipNet_rewiring
 -- name    : ContractionLemma_BipNet_rewiring
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T20:59:58.375476+00:00
 -- url     : https://prove2.me/theorems/45521077-a4bd-488e-9b9e-89af72a4bce2
 -- title:

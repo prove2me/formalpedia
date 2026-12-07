@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_d6.Thm_GlobalTheory_DoubledPlaneEmb_det_ne_zero_of_sig
 -- name    : GlobalTheory.DoubledPlaneEmb.det_ne_zero_of_sig
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:31:14.153454+00:00
 -- url     : https://prove2.me/theorems/13d6a9ca-d527-56e6-bfff-34c2c542248f

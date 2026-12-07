@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_b8.hex_c2.Thm_ShadowBootstrap_theorem_7_1
 -- name    : ShadowBootstrap.theorem_7_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:27:15.787495+00:00
 -- url     : https://prove2.me/theorems/b8c262e0-87de-4414-a77b-7f762a77497f
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_89.hex_8f.Def_GroupIsoPoly_compatPairs
 -- name    : GroupIsoPoly_compatPairs
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T02:52:15.603201+00:00
 -- url     : https://prove2.me/theorems/898f20ec-b234-48b1-ae80-47838ffc27c5
 -- title:

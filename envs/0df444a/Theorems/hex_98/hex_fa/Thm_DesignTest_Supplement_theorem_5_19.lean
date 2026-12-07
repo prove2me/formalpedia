@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_98.hex_fa.Thm_DesignTest_Supplement_theorem_5_19
 -- name    : DesignTest.Supplement.theorem_5_19
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T09:15:08.603206+00:00
 -- url     : https://prove2.me/theorems/98fa848f-77c5-4977-8b3d-2b0d1907afae
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_82.hex_ed.Thm_OverlapRouting_theorem_1_error_vanishes
 -- name    : OverlapRouting.theorem_1_error_vanishes
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T05:34:59.417821+00:00
 -- url     : https://prove2.me/theorems/82ed7485-7206-4ee9-8027-0fe05a9ce98a
 -- title:

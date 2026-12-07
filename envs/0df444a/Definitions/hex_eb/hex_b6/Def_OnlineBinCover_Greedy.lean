@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_eb.hex_b6.Def_OnlineBinCover_Greedy
 -- name    : OnlineBinCover_Greedy
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T20:46:00.103769+00:00
 -- url     : https://prove2.me/theorems/ebb67ede-9d0d-4221-b4cd-ab9985b5a115
 -- title:

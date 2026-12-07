@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_75.hex_df.Def_RankOneBTF_Theorem4Regime
 -- name    : RankOneBTF_Theorem4Regime
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:23:07.254292+00:00
 -- url     : https://prove2.me/theorems/75df77ee-7090-4917-b6b2-6a73a883ccc0
 -- title:

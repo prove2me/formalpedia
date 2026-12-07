@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c1.hex_9a.Def_UniqueOptScores_acceptCount
 -- name    : UniqueOptScores_acceptCount
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T07:26:16.560587+00:00
 -- url     : https://prove2.me/theorems/c19a0767-7726-4e90-b530-d63b454df215
 -- title:

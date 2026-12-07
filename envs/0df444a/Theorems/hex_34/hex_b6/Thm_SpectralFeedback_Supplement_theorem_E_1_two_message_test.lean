@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_34.hex_b6.Thm_SpectralFeedback_Supplement_theorem_E_1_two_message_test
 -- name    : SpectralFeedback.Supplement.theorem_E_1_two_message_test
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T13:59:20.306089+00:00
 -- url     : https://prove2.me/theorems/34b663d7-94ae-4448-9761-3f9a18ce1ead
 -- title:

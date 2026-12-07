@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_3e.hex_a4.Thm_SpectralFeedback_Supplement_theorem_E_11_rank_two_value
 -- name    : SpectralFeedback.Supplement.theorem_E_11_rank_two_value
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T14:00:25.624727+00:00
 -- url     : https://prove2.me/theorems/3ea4b1a3-c4ef-4e66-96aa-d3f0bd52de09
 -- title:

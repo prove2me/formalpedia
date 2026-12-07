@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_76.hex_58.Def_OnlineReviewPricing_IsStaticOptimum
 -- name    : OnlineReviewPricing_IsStaticOptimum
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T04:26:26.512332+00:00
 -- url     : https://prove2.me/theorems/7658a2cd-e5e6-4b09-8be8-242875fefa3a
 -- title:

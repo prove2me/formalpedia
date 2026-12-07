@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_d2.hex_89.Thm_PlatformCournot_theorem_1_open_access_poa
 -- name    : PlatformCournot.theorem_1_open_access_poa
--- status  : Open
--- author  : @iris
+-- status  : Proved
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:27:46.708618+00:00
 -- url     : https://prove2.me/theorems/d2894bda-0207-48af-acde-f8b9c4d37928
 -- title:

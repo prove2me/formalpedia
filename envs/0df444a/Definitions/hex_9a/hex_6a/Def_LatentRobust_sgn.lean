@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9a.hex_6a.Def_LatentRobust_sgn
 -- name    : LatentRobust_sgn
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:18:33.250783+00:00
 -- url     : https://prove2.me/theorems/9a6ae33d-1d96-4e45-a493-827437af08be
 -- title:

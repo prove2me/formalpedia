@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_47.Thm_GlobalTheory_RealInhabitant_exists_real_dim_one_isFractionRing
 -- name    : GlobalTheory.RealInhabitant.exists_real_dim_one_isFractionRing
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-03T12:35:43.430324+00:00
 -- url     : https://prove2.me/theorems/d1476ba3-9312-56e2-b98a-679090614612

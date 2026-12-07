@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_96.Thm_PositivityTheory_ThKR_PMod_nMat_minPar
 -- name    : PositivityTheory.ThKR.PMod.nMat_minPar
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:38:09.77072+00:00
 -- url     : https://prove2.me/theorems/51969db0-f218-51bc-a990-8275b71ec0fc

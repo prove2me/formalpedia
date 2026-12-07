@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f2.hex_4e.Def_RankingCertGap_PowerFilter
 -- name    : RankingCertGap_PowerFilter
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:49:14.632999+00:00
 -- url     : https://prove2.me/theorems/f24ee9e3-4a59-443f-8651-f23abab70fec
 -- title:

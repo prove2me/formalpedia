@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_9e.hex_3e.Thm_CongestionTaxes_display_14_line_6
 -- name    : CongestionTaxes.display_14_line_6
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T13:33:23.618922+00:00
 -- url     : https://prove2.me/theorems/9e3ea10f-7da1-4a13-9060-97418a847720
 -- title:

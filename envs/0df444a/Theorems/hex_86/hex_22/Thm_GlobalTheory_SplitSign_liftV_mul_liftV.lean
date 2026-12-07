@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_22.Thm_GlobalTheory_SplitSign_liftV_mul_liftV
 -- name    : GlobalTheory.SplitSign.liftV_mul_liftV
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:03:25.525568+00:00
 -- url     : https://prove2.me/theorems/862253ac-cf6e-557b-a2ce-064d31f24216

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_75.hex_8d.Def_EulerSparsify_IsLevelPartition
 -- name    : EulerSparsify_IsLevelPartition
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:37:01.684724+00:00
 -- url     : https://prove2.me/theorems/758df47e-74e7-4e6d-91e6-4cf8d8e2b0e0
 -- title:

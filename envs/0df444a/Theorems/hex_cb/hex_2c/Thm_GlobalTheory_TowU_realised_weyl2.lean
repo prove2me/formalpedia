@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_2c.Thm_GlobalTheory_TowU_realised_weyl2
 -- name    : GlobalTheory.TowU.realised_weyl2
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:28:50.328835+00:00
 -- url     : https://prove2.me/theorems/cb2ce57f-716c-5dcf-91ac-edc3600584a2

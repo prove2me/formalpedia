@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_99.hex_eb.Def_ParetoNCSched_totalCompletion
 -- name    : ParetoNCSched_totalCompletion
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T03:06:37.267081+00:00
 -- url     : https://prove2.me/theorems/99ebb598-e80b-481c-88f1-d82d8afa3ee5
 -- title:

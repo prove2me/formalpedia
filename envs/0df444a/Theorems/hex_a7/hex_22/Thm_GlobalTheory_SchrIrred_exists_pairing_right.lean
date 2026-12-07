@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_22.Thm_GlobalTheory_SchrIrred_exists_pairing_right
 -- name    : GlobalTheory.SchrIrred.exists_pairing_right
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:58:26.865319+00:00
 -- url     : https://prove2.me/theorems/a722fe48-ef55-5ad4-8111-7b3d4c2a48a7

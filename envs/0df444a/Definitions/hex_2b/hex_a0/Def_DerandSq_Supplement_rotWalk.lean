@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_2b.hex_a0.Def_DerandSq_Supplement_rotWalk
 -- name    : DerandSq_Supplement_rotWalk
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T20:02:10.154837+00:00
 -- url     : https://prove2.me/theorems/2ba07a1b-761f-421a-83c9-4079d5117e87
 -- title:

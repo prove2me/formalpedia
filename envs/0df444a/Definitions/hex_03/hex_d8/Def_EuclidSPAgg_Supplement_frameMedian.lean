@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_03.hex_d8.Def_EuclidSPAgg_Supplement_frameMedian
 -- name    : EuclidSPAgg_Supplement_frameMedian
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T06:43:16.442871+00:00
 -- url     : https://prove2.me/theorems/03d86355-8d02-4916-a5a5-1314298d5a79
 -- title:

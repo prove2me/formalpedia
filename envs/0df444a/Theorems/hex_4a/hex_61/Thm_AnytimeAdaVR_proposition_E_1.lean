@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_4a.hex_61.Thm_AnytimeAdaVR_proposition_E_1
 -- name    : AnytimeAdaVR.proposition_E_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:39:21.644135+00:00
 -- url     : https://prove2.me/theorems/4a61e672-a52a-4213-bc51-cc37efcc60d8
 -- title:

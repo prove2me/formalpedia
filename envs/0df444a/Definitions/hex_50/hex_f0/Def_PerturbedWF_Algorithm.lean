@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_50.hex_f0.Def_PerturbedWF_Algorithm
 -- name    : PerturbedWF_Algorithm
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T08:42:32.833202+00:00
 -- url     : https://prove2.me/theorems/50f0ddd5-4f24-470a-abb6-ed1936017240
 -- title:

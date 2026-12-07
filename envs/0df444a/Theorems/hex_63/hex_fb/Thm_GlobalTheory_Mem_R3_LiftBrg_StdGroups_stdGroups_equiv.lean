@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_fb.Thm_GlobalTheory_Mem_R3_LiftBrg_StdGroups_stdGroups_equiv
 -- name    : GlobalTheory.Mem.R3.LiftBrg.StdGroups.stdGroups_equiv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-05T20:46:30.231125+00:00
 -- url     : https://prove2.me/theorems/63fb43d4-762d-5c77-a40e-6d308efbcdb0

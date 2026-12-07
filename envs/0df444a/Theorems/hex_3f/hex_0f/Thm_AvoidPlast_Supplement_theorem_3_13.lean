@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_3f.hex_0f.Thm_AvoidPlast_Supplement_theorem_3_13
 -- name    : AvoidPlast.Supplement.theorem_3_13
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T16:43:11.824482+00:00
 -- url     : https://prove2.me/theorems/3f0f19e7-bab6-4fc8-ba8b-2352959dc560
 -- title:

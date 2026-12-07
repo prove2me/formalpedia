@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_18.hex_23.Thm_AdvMultiplayer_lemma_10
 -- name    : AdvMultiplayer.lemma_10
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:53:07.958211+00:00
 -- url     : https://prove2.me/theorems/18236eba-d388-46f3-a99b-86a7c495b791
 -- title:

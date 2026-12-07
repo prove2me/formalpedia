@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_2c.hex_cc.Def_OWFLocalDesc_PermitsLookup
 -- name    : OWFLocalDesc_PermitsLookup
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:43:32.292868+00:00
 -- url     : https://prove2.me/theorems/2cccfe65-8734-4db9-8cf3-415d1a062a36
 -- title:

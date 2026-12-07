@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4b.hex_75.Def_LowErrExt_strongBias
 -- name    : LowErrExt_strongBias
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:52:30.322391+00:00
 -- url     : https://prove2.me/theorems/4b75ea0a-4980-48b0-8af6-eb7bf8440a00
 -- title:

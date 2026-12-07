@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a2.hex_74.Def_DualMirrorAlloc_Bregman
 -- name    : DualMirrorAlloc_Bregman
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T14:01:52.106165+00:00
 -- url     : https://prove2.me/theorems/a274e3e6-1a31-44c3-905d-b406efe1086b
 -- title:

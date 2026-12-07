@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3a.hex_f2.Def_TSDRiem_RiemSetting_IsLSmooth
 -- name    : TSDRiem_RiemSetting_IsLSmooth
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:26:21.778906+00:00
 -- url     : https://prove2.me/theorems/3af289f4-6a0e-40ea-aca1-6460aa93db6b
 -- title:

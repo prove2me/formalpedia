@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_66.hex_03.Def_MayersBC_Opening
 -- name    : MayersBC_Opening
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T15:55:40.234441+00:00
 -- url     : https://prove2.me/theorems/66034598-340f-4ede-8e3b-d2c589f5642c
 -- title:

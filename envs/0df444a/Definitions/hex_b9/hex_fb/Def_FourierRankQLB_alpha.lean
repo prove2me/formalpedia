@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b9.hex_fb.Def_FourierRankQLB_alpha
 -- name    : FourierRankQLB_alpha
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T00:38:41.623228+00:00
 -- url     : https://prove2.me/theorems/b9fb2234-6cf7-4398-86f1-42a516bc676a
 -- title:

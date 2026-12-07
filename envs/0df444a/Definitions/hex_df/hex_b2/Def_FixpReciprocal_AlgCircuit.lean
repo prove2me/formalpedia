@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_df.hex_b2.Def_FixpReciprocal_AlgCircuit
 -- name    : FixpReciprocal_AlgCircuit
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:46:53.810869+00:00
 -- url     : https://prove2.me/theorems/dfb22c5d-7790-4ef7-9d69-c3244b6beeb8
 -- title:

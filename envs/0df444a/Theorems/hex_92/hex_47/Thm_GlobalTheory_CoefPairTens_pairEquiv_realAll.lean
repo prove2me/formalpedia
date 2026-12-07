@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_47.Thm_GlobalTheory_CoefPairTens_pairEquiv_realAll
 -- name    : GlobalTheory.CoefPairTens.pairEquiv_realAll
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T07:42:46.715118+00:00
 -- url     : https://prove2.me/theorems/924773cb-67e2-53f4-ba9b-0e39a48e823a

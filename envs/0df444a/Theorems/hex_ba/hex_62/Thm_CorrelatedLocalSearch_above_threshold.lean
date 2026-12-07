@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ba.hex_62.Thm_CorrelatedLocalSearch_above_threshold
 -- name    : CorrelatedLocalSearch.above_threshold
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T11:39:44.955291+00:00
 -- url     : https://prove2.me/theorems/ba629927-426a-4c42-992c-82b6009e21ad
 -- title:

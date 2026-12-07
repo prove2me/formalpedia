@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_29.hex_be.Def_LocalSweepFT_liftOn
 -- name    : LocalSweepFT_liftOn
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-11T08:38:28.79187+00:00
 -- url     : https://prove2.me/theorems/29be78d7-4344-4823-9d2a-6a7dee19f3af
 -- title:

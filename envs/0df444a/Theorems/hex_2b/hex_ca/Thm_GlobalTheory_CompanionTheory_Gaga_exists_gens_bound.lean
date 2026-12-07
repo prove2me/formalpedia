@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2b.hex_ca.Thm_GlobalTheory_CompanionTheory_Gaga_exists_gens_bound
 -- name    : GlobalTheory.CompanionTheory.Gaga.exists_gens_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-05T20:13:37.53549+00:00
 -- url     : https://prove2.me/theorems/2bca1b4b-2dd8-52ab-a7f7-5ad0004e4963

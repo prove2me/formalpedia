@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9b.hex_91.Def_ManipPotential_Supplement_SCC
 -- name    : ManipPotential_Supplement_SCC
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T00:53:58.673423+00:00
 -- url     : https://prove2.me/theorems/9b9175d8-6571-4c41-9253-e4edc8445090
 -- title:

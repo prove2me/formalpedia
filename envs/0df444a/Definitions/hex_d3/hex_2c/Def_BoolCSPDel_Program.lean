@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d3.hex_2c.Def_BoolCSPDel_Program
 -- name    : BoolCSPDel_Program
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T15:52:47.445533+00:00
 -- url     : https://prove2.me/theorems/d32cd584-5105-42a2-ac3a-5ea1ee53bc9c
 -- title:

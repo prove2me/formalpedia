@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_df.hex_f8.Thm_ExpConMinimax_lemma_22
 -- name    : ExpConMinimax.lemma_22
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:49:46.884877+00:00
 -- url     : https://prove2.me/theorems/dff8d487-f46c-4a48-8863-4fd2e5ba57fa
 -- title:

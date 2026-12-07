@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_88.hex_3b.Thm_TransitoryQueue_exists_strong_coupling
 -- name    : TransitoryQueue.exists_strong_coupling
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:04:02.019953+00:00
 -- url     : https://prove2.me/theorems/883b23ee-b783-4806-b22a-8cbd4a8571b0
 -- title:

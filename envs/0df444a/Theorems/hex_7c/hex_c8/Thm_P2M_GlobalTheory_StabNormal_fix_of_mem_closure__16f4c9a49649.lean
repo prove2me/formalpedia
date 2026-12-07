@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_c8.Thm_P2M_GlobalTheory_StabNormal_fix_of_mem_closure__16f4c9a49649
 -- name    : P2M_GlobalTheory_StabNormal_fix_of_mem_closure__16f4c9a49649
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:18:16.995717+00:00
 -- url     : https://prove2.me/theorems/7cc83e6c-02c3-596a-8f14-632d35f27c65

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_33.hex_35.Def_CNFLearnMQ_Supplement_coreSieve
 -- name    : CNFLearnMQ_Supplement_coreSieve
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T06:02:48.563875+00:00
 -- url     : https://prove2.me/theorems/3335e432-598a-4972-a39a-5a89795a030b
 -- title:

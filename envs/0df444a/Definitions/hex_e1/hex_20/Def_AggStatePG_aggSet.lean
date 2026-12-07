@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e1.hex_20.Def_AggStatePG_aggSet
 -- name    : AggStatePG_aggSet
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T12:43:11.359965+00:00
 -- url     : https://prove2.me/theorems/e120df8d-595f-4f2b-b512-7119c2938e60
 -- title:

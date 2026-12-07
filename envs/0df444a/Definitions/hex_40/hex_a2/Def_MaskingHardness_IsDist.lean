@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_40.hex_a2.Def_MaskingHardness_IsDist
 -- name    : MaskingHardness_IsDist
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T02:45:45.490496+00:00
 -- url     : https://prove2.me/theorems/40a2b530-350e-486c-b636-8902d9402ee0
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_05.hex_25.Def_GhostPenalty_IsFJ
 -- name    : GhostPenalty_IsFJ
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:35:46.167635+00:00
 -- url     : https://prove2.me/theorems/0525bf91-59a9-47a0-8a57-a93665408892
 -- title:

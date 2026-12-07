@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_31.Thm_RoughSurfaceScattering_doubleLayer_hypersingular_diff
 -- name    : RoughSurfaceScattering.doubleLayer_hypersingular_diff
--- status  : Open
+-- status  : Proved
 -- author  : @もち
 -- created : 2026-12-03T23:55:29.789746+00:00
 -- url     : https://prove2.me/theorems/6a31c617-2575-5401-87c2-3db508ff8e6a

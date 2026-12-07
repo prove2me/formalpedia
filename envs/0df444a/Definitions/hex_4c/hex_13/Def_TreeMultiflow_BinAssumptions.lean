@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4c.hex_13.Def_TreeMultiflow_BinAssumptions
 -- name    : TreeMultiflow_BinAssumptions
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T00:00:14.099238+00:00
 -- url     : https://prove2.me/theorems/4c13a21f-1790-4d07-8a5c-abdc1c280193
 -- title:

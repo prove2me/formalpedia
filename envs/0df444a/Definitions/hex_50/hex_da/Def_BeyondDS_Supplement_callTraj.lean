@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_50.hex_da.Def_BeyondDS_Supplement_callTraj
 -- name    : BeyondDS_Supplement_callTraj
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-22T05:10:06.918+00:00
 -- url     : https://prove2.me/theorems/50dafb8f-037c-458d-b4d1-f7833ed05abc
 -- title:

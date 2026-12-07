@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_1b.Thm_PositivityTheory_ThKW_LatA_hOF_actOF
 -- name    : PositivityTheory.ThKW.LatA.hOF_actOF
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:45:43.595643+00:00
 -- url     : https://prove2.me/theorems/f91b65c3-c75d-5536-a283-eafba38ca43d

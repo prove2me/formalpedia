@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_9f.Thm_GlobalTheory_T_config_b_theta_lift_vanishing
 -- name    : GlobalTheory.T.config_b_theta_lift_vanishing
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T07:04:03.829999+00:00
 -- url     : https://prove2.me/theorems/e99f7825-08ce-5fb4-9c36-315ed792399c

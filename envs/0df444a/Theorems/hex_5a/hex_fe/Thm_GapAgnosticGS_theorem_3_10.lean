@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_5a.hex_fe.Thm_GapAgnosticGS_theorem_3_10
 -- name    : GapAgnosticGS.theorem_3_10
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:36:27.295612+00:00
 -- url     : https://prove2.me/theorems/5afe1d93-3641-4eb9-a495-ab51cfe40051
 -- title:

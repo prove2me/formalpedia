@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_d7.hex_b0.Thm_ZeroExtensionGap_lemma_24_error
 -- name    : ZeroExtensionGap.lemma_24_error
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T11:07:06.196007+00:00
 -- url     : https://prove2.me/theorems/d7b069f0-4a1c-44e0-a117-b70bb2a2b5d9
 -- title:

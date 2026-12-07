@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_cf.hex_78.Def_TIESharp_Family
 -- name    : TIESharp_Family
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:35:46.73932+00:00
 -- url     : https://prove2.me/theorems/cf78d8d7-26ee-46df-8cd6-41fca0b9e015
 -- title:

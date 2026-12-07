@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c9.hex_95.Def_PlatformCournot_rightDerivLinearization
 -- name    : PlatformCournot_rightDerivLinearization
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:23:19.058651+00:00
 -- url     : https://prove2.me/theorems/c995fc62-182f-4ee2-8024-5a832b9aa7dd
 -- title:

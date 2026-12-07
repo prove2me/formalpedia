@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_42.hex_79.Def_Max3CutHard_sumX
 -- name    : Max3CutHard_sumX
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:42:46.302579+00:00
 -- url     : https://prove2.me/theorems/42798c73-f75a-415b-975c-3d1de6afad12
 -- title:

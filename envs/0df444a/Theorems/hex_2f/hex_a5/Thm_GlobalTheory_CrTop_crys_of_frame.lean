@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_a5.Thm_GlobalTheory_CrTop_crys_of_frame
 -- name    : GlobalTheory.CrTop.crys_of_frame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T07:45:03.212479+00:00
 -- url     : https://prove2.me/theorems/2fa52e7a-564d-5090-b69f-60e6cf6e4e3d

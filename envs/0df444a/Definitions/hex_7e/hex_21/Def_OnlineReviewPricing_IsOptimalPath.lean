@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7e.hex_21.Def_OnlineReviewPricing_IsOptimalPath
 -- name    : OnlineReviewPricing_IsOptimalPath
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T04:28:25.72782+00:00
 -- url     : https://prove2.me/theorems/7e21b8e6-9f65-42bb-9ab8-99f5783845c3
 -- title:

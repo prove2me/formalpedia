@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_19.hex_b8.Thm_MFCLiquidation_proposition_4_1
 -- name    : MFCLiquidation.proposition_4_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:26:30.839865+00:00
 -- url     : https://prove2.me/theorems/19b80030-caa1-43a1-baed-542b22c8b4fb
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_72.hex_fe.Thm_GeoQAC_Supplement_theorem_4_6
 -- name    : GeoQAC.Supplement.theorem_4_6
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T05:27:58.770372+00:00
 -- url     : https://prove2.me/theorems/72fefc52-020c-4fae-827e-33708512ec69
 -- title:

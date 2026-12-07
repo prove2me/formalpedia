@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_58.hex_ed.Thm_IntADSat_lemma_B_3
 -- name    : IntADSat.lemma_B_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T12:51:42.093299+00:00
 -- url     : https://prove2.me/theorems/58ed4bd6-6390-41cd-8fb6-e1ae9563dc18
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_1f.Thm_PositivityTheory_SiegelWeilFormula_Act_C6_conj_par
 -- name    : PositivityTheory.SiegelWeilFormula.Act.C6.conj_par
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T03:53:43.539729+00:00
 -- url     : https://prove2.me/theorems/141f7fa5-5106-5f36-84b4-b870ac19d4c8

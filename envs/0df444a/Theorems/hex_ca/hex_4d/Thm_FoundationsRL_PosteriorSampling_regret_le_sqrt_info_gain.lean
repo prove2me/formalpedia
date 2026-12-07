@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ca.hex_4d.Thm_FoundationsRL_PosteriorSampling_regret_le_sqrt_info_gain
 -- name    : FoundationsRL.PosteriorSampling.regret_le_sqrt_info_gain
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:23:00.59328+00:00
 -- url     : https://prove2.me/theorems/ca4ddbd8-cade-40e6-a1ab-29bc38e55465
 -- title:

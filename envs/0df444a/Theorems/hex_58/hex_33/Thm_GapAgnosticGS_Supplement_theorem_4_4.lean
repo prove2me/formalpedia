@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_58.hex_33.Thm_GapAgnosticGS_Supplement_theorem_4_4
 -- name    : GapAgnosticGS.Supplement.theorem_4_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T07:33:51.446434+00:00
 -- url     : https://prove2.me/theorems/5833e4c2-7eee-4de7-94bb-a97ea2837031
 -- title:

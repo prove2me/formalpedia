@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_57.hex_ad.Thm_DerandLDT_theorem_3_16
 -- name    : DerandLDT.theorem_3_16
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T23:06:44.130218+00:00
 -- url     : https://prove2.me/theorems/57adc8ba-257b-4ed0-b563-04d16559b7da
 -- title:

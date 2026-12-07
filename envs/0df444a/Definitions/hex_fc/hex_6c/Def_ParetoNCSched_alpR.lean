@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_fc.hex_6c.Def_ParetoNCSched_alpR
 -- name    : ParetoNCSched_alpR
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T03:04:31.584065+00:00
 -- url     : https://prove2.me/theorems/fc6cb12e-2d5e-435b-8c1a-066f4ec81a59
 -- title:

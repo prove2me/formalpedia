@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b8.hex_2e.Def_MantriCVQ_ExactFamily
 -- name    : MantriCVQ_ExactFamily
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T11:10:39.476046+00:00
 -- url     : https://prove2.me/theorems/b82eec12-18cb-4864-a52b-c1a0434e6d42
 -- title:

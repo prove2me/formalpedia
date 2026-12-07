@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_6e.hex_64.Thm_FourColorLinear_lemma_10
 -- name    : FourColorLinear.lemma_10
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:56:03.704229+00:00
 -- url     : https://prove2.me/theorems/6e641dcc-373b-4ed2-83e3-6f703a32c2ec
 -- title:

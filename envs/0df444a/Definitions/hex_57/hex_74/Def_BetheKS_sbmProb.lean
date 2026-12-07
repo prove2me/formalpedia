@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_57.hex_74.Def_BetheKS_sbmProb
 -- name    : BetheKS_sbmProb
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:34:50.399841+00:00
 -- url     : https://prove2.me/theorems/5774f06f-5366-4a7b-97fa-402584ef706e
 -- title:

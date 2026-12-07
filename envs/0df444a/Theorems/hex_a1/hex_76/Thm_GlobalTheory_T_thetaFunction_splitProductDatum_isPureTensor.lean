@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_76.Thm_GlobalTheory_T_thetaFunction_splitProductDatum_isPureTensor
 -- name    : GlobalTheory.T.thetaFunction_splitProductDatum_isPureTensor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T03:54:03.553048+00:00
 -- url     : https://prove2.me/theorems/a1762026-7a43-5717-9aff-4c90e0fe837b

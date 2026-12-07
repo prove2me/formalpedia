@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_05.hex_4e.Def_OnlineBinCover_EventE
 -- name    : OnlineBinCover_EventE
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T20:51:15.567197+00:00
 -- url     : https://prove2.me/theorems/054e0420-00dc-4629-a8b8-09e06bb0a459
 -- title:

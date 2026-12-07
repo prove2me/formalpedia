@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_8b.hex_0a.Def_KawasakiSOS_Threshold_moveProb
 -- name    : KawasakiSOS_Threshold_moveProb
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T21:02:47.470265+00:00
 -- url     : https://prove2.me/theorems/8b0a5d83-ec4f-4b85-a036-2f1d9b2a923f
 -- title:

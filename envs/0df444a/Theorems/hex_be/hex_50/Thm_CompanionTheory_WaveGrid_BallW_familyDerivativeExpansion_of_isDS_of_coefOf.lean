@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_50.Thm_CompanionTheory_WaveGrid_BallW_familyDerivativeExpansion_of_isDS_of_coefOf
 -- name    : CompanionTheory.WaveGrid.BallW.familyDerivativeExpansion_of_isDS_of_coefOf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T00:49:08.548007+00:00
 -- url     : https://prove2.me/theorems/be50704e-6c17-5e75-9623-783aba954020

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c2.hex_6a.Def_GraphNNSphere_rhoBeta
 -- name    : GraphNNSphere_rhoBeta
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T06:42:24.340883+00:00
 -- url     : https://prove2.me/theorems/c26a4cec-8d15-4827-adad-4ddb0af2f30a
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_c3.Thm_GlobalTheory_BSP_exists_discStep
 -- name    : GlobalTheory.BSP.exists_discStep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:20:59.965141+00:00
 -- url     : https://prove2.me/theorems/9dc33a62-1029-5951-9c24-27905c1d69e7

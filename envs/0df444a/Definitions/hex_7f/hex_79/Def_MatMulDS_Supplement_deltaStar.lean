@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7f.hex_79.Def_MatMulDS_Supplement_deltaStar
 -- name    : MatMulDS_Supplement_deltaStar
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T20:14:41.990796+00:00
 -- url     : https://prove2.me/theorems/7f79403a-2aad-486c-a004-643589b850de
 -- title:

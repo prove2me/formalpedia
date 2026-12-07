@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_29.hex_e1.Def_CoCoNet_hmap
 -- name    : CoCoNet_hmap
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:28:27.701398+00:00
 -- url     : https://prove2.me/theorems/29e1621a-4518-4f8e-8c3a-eefaceae22af
 -- title:

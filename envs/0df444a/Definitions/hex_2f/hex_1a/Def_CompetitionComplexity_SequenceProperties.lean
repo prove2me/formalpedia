@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_2f.hex_1a.Def_CompetitionComplexity_SequenceProperties
 -- name    : CompetitionComplexity_SequenceProperties
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:27:41.428038+00:00
 -- url     : https://prove2.me/theorems/2f1a1901-69e5-4658-9a9d-1c6c5e3a2a0d
 -- title:

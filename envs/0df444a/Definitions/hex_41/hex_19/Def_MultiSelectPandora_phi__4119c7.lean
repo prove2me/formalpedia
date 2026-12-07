@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_41.hex_19.Def_MultiSelectPandora_phi__4119c7
 -- name    : MultiSelectPandora_phi
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:12:09.339687+00:00
 -- url     : https://prove2.me/theorems/4119c73f-6f01-42ae-8010-0763f83b9b8a
 -- title:

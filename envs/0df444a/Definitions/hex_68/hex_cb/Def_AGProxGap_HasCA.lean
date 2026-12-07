@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_68.hex_cb.Def_AGProxGap_HasCA
 -- name    : AGProxGap_HasCA
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:38:35.283471+00:00
 -- url     : https://prove2.me/theorems/68cb575f-a985-44d6-b5da-580da2b0abaf
 -- title:

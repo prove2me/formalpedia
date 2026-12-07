@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_3e.hex_62.Thm_DesignTest_theorem_2_2
 -- name    : DesignTest.theorem_2_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-11T04:13:23.728955+00:00
 -- url     : https://prove2.me/theorems/3e62c843-a04a-4dfe-93a5-d365b39d5761
 -- title:

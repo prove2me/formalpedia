@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_2d.hex_17.Def_NearOptOWF_KeyedFam_IsSubexpPRF
 -- name    : NearOptOWF_KeyedFam_IsSubexpPRF
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T23:15:07.729938+00:00
 -- url     : https://prove2.me/theorems/2d1739a7-6e00-44f5-8a6f-3d8d07700895
 -- title:

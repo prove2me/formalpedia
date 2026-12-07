@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_f2.Thm_GlobalTheory_UnipHaar_RadMem_prY_mulVec_x_eq_zero_of_isAdapted
 -- name    : GlobalTheory.UnipHaar.RadMem.prY_mulVec_x_eq_zero_of_isAdapted
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:20:10.649325+00:00
 -- url     : https://prove2.me/theorems/96f2050b-ca07-5051-8768-8c11392641fc

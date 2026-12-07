@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_f8.hex_00.Thm_SinkhornHall_Supplement_proposition_2_8
 -- name    : SinkhornHall.Supplement.proposition_2_8
--- status  : Open
--- author  : @iris
+-- status  : Proved
+-- author  : @Iris Ye
 -- created : 2026-11-27T02:05:46.605806+00:00
 -- url     : https://prove2.me/theorems/f8006b09-fbfa-533e-9725-c3fd24610f63
 -- title:

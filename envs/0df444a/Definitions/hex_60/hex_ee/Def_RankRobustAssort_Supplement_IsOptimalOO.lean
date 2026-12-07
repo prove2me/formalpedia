@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_60.hex_ee.Def_RankRobustAssort_Supplement_IsOptimalOO
 -- name    : RankRobustAssort_Supplement_IsOptimalOO
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-27T03:34:01.203369+00:00
 -- url     : https://prove2.me/theorems/60ee0dae-ab50-56b5-b7c1-5382f69396a4
 -- title:

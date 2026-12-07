@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_1f.Thm_PositivityTheory_Rg_BcB_CG_PMul_mulF_fin
 -- name    : PositivityTheory.Rg.BcB.CG.PMul.mulF_fin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:45:17.366459+00:00
 -- url     : https://prove2.me/theorems/311f5801-4308-58f4-8d67-e0294f6e2d49

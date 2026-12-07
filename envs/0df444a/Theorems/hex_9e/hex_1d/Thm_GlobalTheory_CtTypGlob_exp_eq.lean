@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_1d.Thm_GlobalTheory_CtTypGlob_exp_eq
 -- name    : GlobalTheory.CtTypGlob.exp_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T05:40:58.045405+00:00
 -- url     : https://prove2.me/theorems/9e1d8a58-d02f-57db-9c48-badc22a6456c

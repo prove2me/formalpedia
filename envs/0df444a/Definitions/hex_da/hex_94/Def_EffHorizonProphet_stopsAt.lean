@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_da.hex_94.Def_EffHorizonProphet_stopsAt
 -- name    : EffHorizonProphet_stopsAt
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T05:42:34.49449+00:00
 -- url     : https://prove2.me/theorems/da94618a-a3fa-4420-8b3d-2022ce200448
 -- title:

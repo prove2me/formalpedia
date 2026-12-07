@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_dc.hex_48.Def_QAdvFew_PoQOracle_roInput
 -- name    : QAdvFew_PoQOracle_roInput
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:48:08.391284+00:00
 -- url     : https://prove2.me/theorems/dc48e9c6-78c8-450a-986e-7a7fe2e8bbdf
 -- title:

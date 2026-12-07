@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_f2.Thm_GlobalTheory_ArchSch_trAE_nondeg
 -- name    : GlobalTheory.ArchSch.trAE_nondeg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T00:52:47.827473+00:00
 -- url     : https://prove2.me/theorems/d1f201ac-2717-5e24-9bdc-62d8748eeb6b

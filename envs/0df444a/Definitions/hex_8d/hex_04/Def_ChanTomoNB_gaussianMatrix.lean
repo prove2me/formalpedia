@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_8d.hex_04.Def_ChanTomoNB_gaussianMatrix
 -- name    : ChanTomoNB_gaussianMatrix
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T11:27:34.639639+00:00
 -- url     : https://prove2.me/theorems/8d04a4d7-078d-4abc-86be-fc6f0cb6d10e
 -- title:

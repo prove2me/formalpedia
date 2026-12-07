@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_04.Thm_GlobalTheory_CompanionTheory_SwEisIwa_iwa_of_rank
 -- name    : GlobalTheory.CompanionTheory.SwEisIwa.iwa_of_rank
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:27:07.339277+00:00
 -- url     : https://prove2.me/theorems/e8048f4a-17bf-5195-887e-4e11695010d3

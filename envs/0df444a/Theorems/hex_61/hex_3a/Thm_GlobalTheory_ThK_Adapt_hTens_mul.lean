@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_3a.Thm_GlobalTheory_ThK_Adapt_hTens_mul
 -- name    : GlobalTheory.ThK.Adapt.hTens_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-05T22:47:06.092146+00:00
 -- url     : https://prove2.me/theorems/613a2ec0-3abb-5509-84fa-11dac9ba7136

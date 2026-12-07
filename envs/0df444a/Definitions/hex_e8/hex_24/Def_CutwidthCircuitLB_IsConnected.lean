@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e8.hex_24.Def_CutwidthCircuitLB_IsConnected
 -- name    : CutwidthCircuitLB_IsConnected
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T07:25:14.788851+00:00
 -- url     : https://prove2.me/theorems/e82423f7-c926-4617-be69-2f4413f61b02
 -- title:

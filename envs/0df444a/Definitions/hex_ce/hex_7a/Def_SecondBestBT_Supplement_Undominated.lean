@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ce.hex_7a.Def_SecondBestBT_Supplement_Undominated
 -- name    : SecondBestBT_Supplement_Undominated
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T09:35:42.183191+00:00
 -- url     : https://prove2.me/theorems/ce7a2687-058a-49fe-8d54-2dfd424216a3
 -- title:

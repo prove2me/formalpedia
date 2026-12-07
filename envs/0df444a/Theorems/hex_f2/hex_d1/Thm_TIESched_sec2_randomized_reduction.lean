@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_f2.hex_d1.Thm_TIESched_sec2_randomized_reduction
 -- name    : TIESched.sec2_randomized_reduction
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T00:47:12.199259+00:00
 -- url     : https://prove2.me/theorems/f2d13982-f5eb-4a80-b17a-67bc855efca7
 -- title:

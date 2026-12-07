@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_d5.hex_99.Thm_UniversalSubmod_theorem_2_4
 -- name    : UniversalSubmod.theorem_2_4
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T07:52:36.314238+00:00
 -- url     : https://prove2.me/theorems/d59928e2-9066-4345-996e-7dbbb1baf57a
 -- title:

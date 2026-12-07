@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_03.hex_fe.Thm_ExploreLQMFG_eq_2_26
 -- name    : ExploreLQMFG.eq_2_26
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:13:26.836448+00:00
 -- url     : https://prove2.me/theorems/03fe0667-2ce1-463d-84c9-163cceb9d7a0
 -- title:

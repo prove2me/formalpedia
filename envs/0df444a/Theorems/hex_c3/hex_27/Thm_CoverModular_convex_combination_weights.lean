@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c3.hex_27.Thm_CoverModular_convex_combination_weights
 -- name    : CoverModular.convex_combination_weights
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:13:36.254201+00:00
 -- url     : https://prove2.me/theorems/c327dcf4-d6f2-440a-802c-82711fbb5fa3
 -- title:

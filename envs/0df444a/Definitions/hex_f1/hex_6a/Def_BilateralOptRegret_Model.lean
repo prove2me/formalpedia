@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f1.hex_6a.Def_BilateralOptRegret_Model
 -- name    : BilateralOptRegret_Model
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T05:38:43.917819+00:00
 -- url     : https://prove2.me/theorems/f16aa934-07c7-408f-8be9-44d50f6f025b
 -- title:

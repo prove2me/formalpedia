@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_8c.hex_d0.Def_ProcNetStab_IsAdjacentNet
 -- name    : ProcNetStab_IsAdjacentNet
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T12:42:10.694174+00:00
 -- url     : https://prove2.me/theorems/8cd02ebb-7ac4-4eb8-98f7-73e2f651b2e8
 -- title:

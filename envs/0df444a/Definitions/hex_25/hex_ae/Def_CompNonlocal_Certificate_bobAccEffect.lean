@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_25.hex_ae.Def_CompNonlocal_Certificate_bobAccEffect
 -- name    : CompNonlocal_Certificate_bobAccEffect
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:45:17.529576+00:00
 -- url     : https://prove2.me/theorems/25aee46f-b4af-4737-9262-c226dda79918
 -- title:

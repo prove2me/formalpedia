@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_1b.Thm_GlobalTheory_DownLift_GenFinite_Inert_exists_pair
 -- name    : GlobalTheory.DownLift.GenFinite.Inert.exists_pair
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-05T22:26:30.857573+00:00
 -- url     : https://prove2.me/theorems/c11bbcdf-2847-50dd-a091-4c6de36a33ff

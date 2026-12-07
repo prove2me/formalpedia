@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_ce.Thm_GlobalTheory_MtInProd_cut_eA_at
 -- name    : GlobalTheory.MtInProd.cut_eA_at
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-05T23:06:33.34928+00:00
 -- url     : https://prove2.me/theorems/d2ceb9c4-49a4-5fea-a2a0-6f729afe9972

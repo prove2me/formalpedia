@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_9e.Thm_GlobalTheory_MovedTwist_unitOff_apow_half
 -- name    : GlobalTheory.MovedTwist.unitOff_apow_half
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:54:00.17567+00:00
 -- url     : https://prove2.me/theorems/129e83d0-7a56-54a7-959c-1055316e9755

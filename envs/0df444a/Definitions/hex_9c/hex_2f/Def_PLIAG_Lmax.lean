@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9c.hex_2f.Def_PLIAG_Lmax
 -- name    : PLIAG_Lmax
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:26:41.558087+00:00
 -- url     : https://prove2.me/theorems/9c2fbd05-b80e-427e-8fdd-8d356accd1c8
 -- title:

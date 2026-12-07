@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_04.hex_01.Thm_TimeScaleAvg_eq_52
 -- name    : TimeScaleAvg.eq_52
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:11:31.948521+00:00
 -- url     : https://prove2.me/theorems/04012ff3-f492-41f4-b2a3-96b093b61cbc
 -- title:

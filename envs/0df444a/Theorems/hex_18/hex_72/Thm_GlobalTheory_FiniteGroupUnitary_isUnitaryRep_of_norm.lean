@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_72.Thm_GlobalTheory_FiniteGroupUnitary_isUnitaryRep_of_norm
 -- name    : GlobalTheory.FiniteGroupUnitary.isUnitaryRep_of_norm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:34:38.084974+00:00
 -- url     : https://prove2.me/theorems/18725f01-92be-58dd-ba90-32958a7f8857

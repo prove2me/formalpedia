@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f8.hex_4a.Def_CombOpt_MatchingPolytope_Graph_IsLoopless
 -- name    : CombOpt_MatchingPolytope_Graph_IsLoopless
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:05:15.182775+00:00
 -- url     : https://prove2.me/theorems/f84af66b-eee0-4d96-a870-17cf405aa305
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c5.hex_b7.Def_StaticProphetSec_lpValue
 -- name    : StaticProphetSec_lpValue
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:09:06.048152+00:00
 -- url     : https://prove2.me/theorems/c5b73a6e-b1e9-40ef-b610-4727c2814d4f
 -- title:

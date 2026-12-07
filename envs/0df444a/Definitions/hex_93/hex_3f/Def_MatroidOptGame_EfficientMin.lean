@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_93.hex_3f.Def_MatroidOptGame_EfficientMin
 -- name    : MatroidOptGame_EfficientMin
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T12:57:21.870494+00:00
 -- url     : https://prove2.me/theorems/933f1455-24c1-449f-bc8d-88357c15fa96
 -- title:

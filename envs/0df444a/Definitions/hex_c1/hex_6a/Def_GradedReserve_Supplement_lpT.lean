@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c1.hex_6a.Def_GradedReserve_Supplement_lpT
 -- name    : GradedReserve_Supplement_lpT
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T03:41:46.914612+00:00
 -- url     : https://prove2.me/theorems/c16a6f49-2d72-4bb5-89e9-416d4229ba4d
 -- title:

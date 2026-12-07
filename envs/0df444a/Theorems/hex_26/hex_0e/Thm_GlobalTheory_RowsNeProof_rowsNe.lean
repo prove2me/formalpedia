@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_0e.Thm_GlobalTheory_RowsNeProof_rowsNe
 -- name    : GlobalTheory.RowsNeProof.rowsNe
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-05T22:54:51.607483+00:00
 -- url     : https://prove2.me/theorems/260eb7cc-9e74-50bc-a871-ec726631ef25

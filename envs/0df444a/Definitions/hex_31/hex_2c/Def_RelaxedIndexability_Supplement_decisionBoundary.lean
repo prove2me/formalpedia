@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_31.hex_2c.Def_RelaxedIndexability_Supplement_decisionBoundary
 -- name    : RelaxedIndexability_Supplement_decisionBoundary
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-27T03:02:02.387082+00:00
 -- url     : https://prove2.me/theorems/312c3fec-546f-40f1-8f02-0042db769fc1
 -- title:

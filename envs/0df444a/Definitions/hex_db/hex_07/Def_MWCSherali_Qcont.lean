@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_db.hex_07.Def_MWCSherali_Qcont
 -- name    : MWCSherali_Qcont
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T12:09:57.194443+00:00
 -- url     : https://prove2.me/theorems/db072710-d0e0-4cf5-bcdb-358e3234fe98
 -- title:

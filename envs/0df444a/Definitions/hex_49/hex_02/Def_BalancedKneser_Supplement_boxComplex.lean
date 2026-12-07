@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_49.hex_02.Def_BalancedKneser_Supplement_boxComplex
 -- name    : BalancedKneser_Supplement_boxComplex
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T13:13:33.94661+00:00
 -- url     : https://prove2.me/theorems/4902fce2-5d52-42ae-bf0e-8e0ddf28102e
 -- title:

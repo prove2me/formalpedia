@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_95.hex_40.Thm_ShrinkingUCB_eq_4
 -- name    : ShrinkingUCB.eq_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:20:01.216696+00:00
 -- url     : https://prove2.me/theorems/95402d0b-4d01-4997-89b0-3adf7e04296a
 -- title:

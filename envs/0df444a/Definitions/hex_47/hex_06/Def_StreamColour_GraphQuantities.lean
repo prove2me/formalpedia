@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_47.hex_06.Def_StreamColour_GraphQuantities
 -- name    : StreamColour_GraphQuantities
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T07:52:02.952946+00:00
 -- url     : https://prove2.me/theorems/47069428-14dc-44e7-9f2e-c32a58fc1376
 -- title:

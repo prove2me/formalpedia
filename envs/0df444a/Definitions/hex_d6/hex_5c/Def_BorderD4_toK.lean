@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d6.hex_5c.Def_BorderD4_toK
 -- name    : BorderD4_toK
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T15:58:33.08292+00:00
 -- url     : https://prove2.me/theorems/d65c15b3-7a77-4bcb-a74c-b15cec227319
 -- title:

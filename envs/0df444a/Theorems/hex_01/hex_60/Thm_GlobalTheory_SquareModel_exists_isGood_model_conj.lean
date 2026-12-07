@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_60.Thm_GlobalTheory_SquareModel_exists_isGood_model_conj
 -- name    : GlobalTheory.SquareModel.exists_isGood_model_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:01:47.912266+00:00
 -- url     : https://prove2.me/theorems/0160a8f9-bedc-5439-b33a-5c6d0ec32795

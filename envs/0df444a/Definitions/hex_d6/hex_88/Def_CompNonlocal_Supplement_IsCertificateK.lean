@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d6.hex_88.Def_CompNonlocal_Supplement_IsCertificateK
 -- name    : CompNonlocal_Supplement_IsCertificateK
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T06:06:43.112321+00:00
 -- url     : https://prove2.me/theorems/d688259a-d0c4-4f0b-870a-e0037409fe85
 -- title:

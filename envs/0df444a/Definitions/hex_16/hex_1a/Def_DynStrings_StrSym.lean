@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_16.hex_1a.Def_DynStrings_StrSym
 -- name    : DynStrings_StrSym
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:53:04.452648+00:00
 -- url     : https://prove2.me/theorems/161abc12-7d0f-40f0-8634-321e2bf4f092
 -- title:

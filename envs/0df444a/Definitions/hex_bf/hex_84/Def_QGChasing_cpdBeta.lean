@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_bf.hex_84.Def_QGChasing_cpdBeta
 -- name    : QGChasing_cpdBeta
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:25:39.711287+00:00
 -- url     : https://prove2.me/theorems/bf848b47-eb53-4d6d-a553-893451bef26f
 -- title:

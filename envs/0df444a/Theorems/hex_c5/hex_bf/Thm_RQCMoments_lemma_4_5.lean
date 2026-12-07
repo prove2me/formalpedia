@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c5.hex_bf.Thm_RQCMoments_lemma_4_5
 -- name    : RQCMoments.lemma_4_5
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-11T04:08:19.87105+00:00
 -- url     : https://prove2.me/theorems/c5bf7e38-0fbc-4826-a30b-f29c368617d2
 -- title:

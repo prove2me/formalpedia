@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_01.hex_b0.Def_MulticastPoS_socialCost
 -- name    : MulticastPoS_socialCost
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:38:48.265657+00:00
 -- url     : https://prove2.me/theorems/01b0b014-f715-4a46-80ae-81b49edcffa4
 -- title:

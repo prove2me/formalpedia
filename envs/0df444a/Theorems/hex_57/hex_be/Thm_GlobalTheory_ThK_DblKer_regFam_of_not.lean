@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_be.Thm_GlobalTheory_ThK_DblKer_regFam_of_not
 -- name    : GlobalTheory.ThK.DblKer.regFam_of_not
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:13:15.249429+00:00
 -- url     : https://prove2.me/theorems/57be8806-d1f9-5a3c-a73c-b6604ec3e97b

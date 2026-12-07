@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c8.hex_15.Thm_LevyExtrema_SBA_stickBreaking_identDistrib
 -- name    : LevyExtrema.SBA.stickBreaking_identDistrib
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:40:50.01806+00:00
 -- url     : https://prove2.me/theorems/c8156257-7ac6-4f05-bc68-8bb9877b2df0
 -- title:

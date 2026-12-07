@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5e.hex_f4.Def_GMFGLearn_Smoothing
 -- name    : GMFGLearn_Smoothing
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T18:52:34.680906+00:00
 -- url     : https://prove2.me/theorems/5ef4a317-7f8b-4660-870f-878aaf705a94
 -- title:

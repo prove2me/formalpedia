@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e4.hex_ee.Def_MultiSelectPandora_OPT
 -- name    : MultiSelectPandora_OPT
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:07:14.771185+00:00
 -- url     : https://prove2.me/theorems/e4ee23f0-4107-4f71-9c78-d36954231f62
 -- title:

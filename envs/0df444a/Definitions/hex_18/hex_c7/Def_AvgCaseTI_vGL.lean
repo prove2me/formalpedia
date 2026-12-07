@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_18.hex_c7.Def_AvgCaseTI_vGL
 -- name    : AvgCaseTI_vGL
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:43:22.5922+00:00
 -- url     : https://prove2.me/theorems/18c70c88-035c-4c53-8da7-1339264417d6
 -- title:

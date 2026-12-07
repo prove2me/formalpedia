@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_38.hex_46.Thm_UniversalSubmod_lemma_2_5
 -- name    : UniversalSubmod.lemma_2_5
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T07:51:33.13188+00:00
 -- url     : https://prove2.me/theorems/3846c259-c28c-471e-83ba-284d8066d0c1
 -- title:

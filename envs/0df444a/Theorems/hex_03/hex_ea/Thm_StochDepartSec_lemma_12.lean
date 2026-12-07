@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_03.hex_ea.Thm_StochDepartSec_lemma_12
 -- name    : StochDepartSec.lemma_12
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:02:21.418634+00:00
 -- url     : https://prove2.me/theorems/03ea1148-8d8d-4f68-b5d5-5c8dd4c8ff4b
 -- title:

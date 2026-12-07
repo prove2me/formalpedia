@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_4f.hex_22.Thm_DoublingMST_lemma_3_3_time
 -- name    : DoublingMST.lemma_3_3_time
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:40:28.185439+00:00
 -- url     : https://prove2.me/theorems/4f22eefe-0cff-472d-be2d-4f2a0fbe098c
 -- title:

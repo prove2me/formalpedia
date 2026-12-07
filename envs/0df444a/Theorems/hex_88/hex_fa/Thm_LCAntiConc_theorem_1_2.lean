@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_88.hex_fa.Thm_LCAntiConc_theorem_1_2
 -- name    : LCAntiConc.theorem_1_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:51:40.580787+00:00
 -- url     : https://prove2.me/theorems/88fa1a63-41d7-4459-9b8e-5833d7af321c
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_cc.hex_4c.Thm_TransvectionMixing_Supplement_theorem_A_2_field_uniform_burn_in
 -- name    : TransvectionMixing.Supplement.theorem_A_2_field_uniform_burn_in
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T00:45:35.527346+00:00
 -- url     : https://prove2.me/theorems/cc4c8816-3385-4599-92fe-6cabdee2c97c
 -- title:

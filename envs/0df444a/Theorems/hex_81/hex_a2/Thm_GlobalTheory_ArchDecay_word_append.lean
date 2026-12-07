@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_a2.Thm_GlobalTheory_ArchDecay_word_append
 -- name    : GlobalTheory.ArchDecay.word_append
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:19:07.554235+00:00
 -- url     : https://prove2.me/theorems/81a268b5-3a57-5506-8c3e-0e45a3fec0cb

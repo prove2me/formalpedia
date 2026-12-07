@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_80.hex_c9.Def_GoodQLTC_Supplement_gridInterior
 -- name    : GoodQLTC_Supplement_gridInterior
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T05:00:02.876207+00:00
 -- url     : https://prove2.me/theorems/80c9507e-4078-4ba7-bc86-3eec8801d919
 -- title:

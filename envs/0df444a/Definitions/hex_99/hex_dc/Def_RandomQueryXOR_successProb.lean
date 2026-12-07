@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_99.hex_dc.Def_RandomQueryXOR_successProb
 -- name    : RandomQueryXOR_successProb
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T05:58:00.762636+00:00
 -- url     : https://prove2.me/theorems/99dce497-2c7f-48ae-b1c5-6ba7590a2b17
 -- title:

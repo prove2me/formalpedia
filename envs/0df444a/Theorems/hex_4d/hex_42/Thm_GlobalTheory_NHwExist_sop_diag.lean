@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_42.Thm_GlobalTheory_NHwExist_sop_diag
 -- name    : GlobalTheory.NHwExist.sop_diag
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:50:09.209223+00:00
 -- url     : https://prove2.me/theorems/4d42c136-873b-5173-848c-bbd5b6aab066

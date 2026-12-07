@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_06.hex_74.Thm_TrDegJac_lemma_2_8
 -- name    : TrDegJac.lemma_2_8
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:35:43.721886+00:00
 -- url     : https://prove2.me/theorems/0674f4cb-9c9b-4736-b72c-292eaf0accbd
 -- title:

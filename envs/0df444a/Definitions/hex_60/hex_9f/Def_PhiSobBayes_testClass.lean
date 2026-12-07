@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_60.hex_9f.Def_PhiSobBayes_testClass
 -- name    : PhiSobBayes_testClass
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T23:04:59.108777+00:00
 -- url     : https://prove2.me/theorems/609f3dbb-76d7-4336-8e28-71a7f362ec45
 -- title:

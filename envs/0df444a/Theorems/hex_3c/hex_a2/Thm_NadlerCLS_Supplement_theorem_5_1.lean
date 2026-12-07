@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_3c.hex_a2.Thm_NadlerCLS_Supplement_theorem_5_1
 -- name    : NadlerCLS.Supplement.theorem_5_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-17T01:56:04.173201+00:00
 -- url     : https://prove2.me/theorems/3ca2bd79-60cb-444d-9999-c529c6e60124
 -- title:

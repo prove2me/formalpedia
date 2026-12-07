@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_28.hex_14.Def_QPACLarge_IsMajorityBiasConst
 -- name    : QPACLarge_IsMajorityBiasConst
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:07:40.85655+00:00
 -- url     : https://prove2.me/theorems/2814b3cc-d205-499a-af6a-2b67a4b2548a
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_77.hex_14.Def_ClawFreeChoosable_IsAtom
 -- name    : ClawFreeChoosable_IsAtom
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:44:38.148981+00:00
 -- url     : https://prove2.me/theorems/77142d2d-e8d1-4760-8c0a-7727d47293b2
 -- title:

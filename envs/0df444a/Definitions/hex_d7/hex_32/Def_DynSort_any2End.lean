@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d7.hex_32.Def_DynSort_any2End
 -- name    : DynSort_any2End
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:38:38.492191+00:00
 -- url     : https://prove2.me/theorems/d732e5fe-8650-4f44-8e2f-7c37508c47ee
 -- title:

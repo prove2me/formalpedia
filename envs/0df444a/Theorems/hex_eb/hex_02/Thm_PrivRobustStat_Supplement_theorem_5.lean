@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_eb.hex_02.Thm_PrivRobustStat_Supplement_theorem_5
 -- name    : PrivRobustStat.Supplement.theorem_5
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T07:03:10.588856+00:00
 -- url     : https://prove2.me/theorems/eb023b5c-b38b-4dd9-8ec2-ad140ab92483
 -- title:

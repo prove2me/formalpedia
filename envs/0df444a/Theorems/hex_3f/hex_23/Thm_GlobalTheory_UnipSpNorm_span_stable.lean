@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_23.Thm_GlobalTheory_UnipSpNorm_span_stable
 -- name    : GlobalTheory.UnipSpNorm.span_stable
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:19:54.79201+00:00
 -- url     : https://prove2.me/theorems/3f23c96e-bf4f-5966-92f9-371fe29b6cb9

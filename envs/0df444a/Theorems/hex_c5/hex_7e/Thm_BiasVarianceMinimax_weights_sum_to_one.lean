@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c5.hex_7e.Thm_BiasVarianceMinimax_weights_sum_to_one
 -- name    : BiasVarianceMinimax.weights_sum_to_one
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:32:51.108003+00:00
 -- url     : https://prove2.me/theorems/c57ecad0-4944-4a91-a6ee-c975baea6f03
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_9e.hex_b2.Thm_FullPathSCC_eq_A_11_shift
 -- name    : FullPathSCC.eq_A_11_shift
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:23:19.62527+00:00
 -- url     : https://prove2.me/theorems/9eb2bfa0-b636-44d8-8bf7-8b5e4eccff68
 -- title:

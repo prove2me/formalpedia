@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_26.hex_b8.Def_HybridXorLift_ParallelSub_finalState
 -- name    : HybridXorLift_ParallelSub_finalState
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T12:13:35.101134+00:00
 -- url     : https://prove2.me/theorems/26b8b67a-af75-4863-8786-d215a4559fb4
 -- title:

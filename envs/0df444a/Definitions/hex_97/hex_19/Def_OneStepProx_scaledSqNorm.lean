@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_97.hex_19.Def_OneStepProx_scaledSqNorm
 -- name    : OneStepProx_scaledSqNorm
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:08:51.141687+00:00
 -- url     : https://prove2.me/theorems/9719871c-4c24-4605-9e83-7ea2ca6d9513
 -- title:

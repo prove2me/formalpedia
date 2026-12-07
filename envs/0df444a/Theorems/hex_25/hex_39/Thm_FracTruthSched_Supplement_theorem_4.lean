@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_25.hex_39.Thm_FracTruthSched_Supplement_theorem_4
 -- name    : FracTruthSched.Supplement.theorem_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T21:18:19.35954+00:00
 -- url     : https://prove2.me/theorems/2539523b-4d58-4829-8319-52d49ea1fcaa
 -- title:

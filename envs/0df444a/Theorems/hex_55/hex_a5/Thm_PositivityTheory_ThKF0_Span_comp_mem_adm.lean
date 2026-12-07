@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_a5.Thm_PositivityTheory_ThKF0_Span_comp_mem_adm
 -- name    : PositivityTheory.ThKF0.Span.comp_mem_adm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:57:10.725356+00:00
 -- url     : https://prove2.me/theorems/55a55bfa-177e-5518-88fc-909b5b475ac6

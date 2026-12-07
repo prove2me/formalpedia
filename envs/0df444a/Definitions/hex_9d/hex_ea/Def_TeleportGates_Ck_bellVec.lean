@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9d.hex_ea.Def_TeleportGates_Ck_bellVec
 -- name    : TeleportGates_Ck_bellVec
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T03:14:54.868487+00:00
 -- url     : https://prove2.me/theorems/9dea7164-e999-4dce-b49f-e0b05e51c428
 -- title:

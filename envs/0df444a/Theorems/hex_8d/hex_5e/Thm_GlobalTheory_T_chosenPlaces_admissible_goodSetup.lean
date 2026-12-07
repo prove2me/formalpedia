@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_5e.Thm_GlobalTheory_T_chosenPlaces_admissible_goodSetup
 -- name    : GlobalTheory.T.chosenPlaces_admissible_goodSetup
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-05T21:05:37.656642+00:00
 -- url     : https://prove2.me/theorems/8d5e0549-4249-50cf-ad1a-bc3e51d0012a

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_63.hex_f1.Def_QPVEntanglement_gSafe
 -- name    : QPVEntanglement_gSafe
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-11T08:26:58.556939+00:00
 -- url     : https://prove2.me/theorems/63f18f37-4acc-4957-bdfa-072363fa5e4f
 -- title:

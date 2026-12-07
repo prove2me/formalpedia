@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_94.hex_b3.Def_RGGDetect_harmCoef
 -- name    : RGGDetect_harmCoef
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:39:46.149672+00:00
 -- url     : https://prove2.me/theorems/94b3fcb2-3a3b-4ef9-947c-e5858adf2902
 -- title:

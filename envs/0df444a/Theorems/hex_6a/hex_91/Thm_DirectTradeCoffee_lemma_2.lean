@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_6a.hex_91.Thm_DirectTradeCoffee_lemma_2
 -- name    : DirectTradeCoffee.lemma_2
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:51:33.580992+00:00
 -- url     : https://prove2.me/theorems/6a917b60-23d6-4072-bbad-01b1c175fb5c
 -- title:

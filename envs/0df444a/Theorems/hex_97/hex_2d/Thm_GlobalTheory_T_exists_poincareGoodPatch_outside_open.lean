@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_2d.Thm_GlobalTheory_T_exists_poincareGoodPatch_outside_open
 -- name    : GlobalTheory.T.exists_poincareGoodPatch_outside_open
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:04:09.520595+00:00
 -- url     : https://prove2.me/theorems/972d6ec1-944d-537f-809e-f27dc829e409

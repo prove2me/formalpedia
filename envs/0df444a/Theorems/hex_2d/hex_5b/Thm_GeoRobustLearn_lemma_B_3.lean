@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_2d.hex_5b.Thm_GeoRobustLearn_lemma_B_3
 -- name    : GeoRobustLearn.lemma_B_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T04:08:40.141573+00:00
 -- url     : https://prove2.me/theorems/2d5b3a9e-655b-45e8-bbe7-9ec1f1481ec3
 -- title:

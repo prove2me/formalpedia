@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_4b.hex_4e.Thm_LindbladShallow_theorem_3_4
 -- name    : LindbladShallow.theorem_3_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-11T04:20:50.166736+00:00
 -- url     : https://prove2.me/theorems/4b4edc1b-4084-4a17-a86e-de11e9da8a4f
 -- title:

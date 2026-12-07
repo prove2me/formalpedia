@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_88.Thm_GlobalTheory_UnipCompact_E1_mul_E1
 -- name    : GlobalTheory.UnipCompact.E1_mul_E1
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:24:40.756338+00:00
 -- url     : https://prove2.me/theorems/ab88bd75-b489-5955-9fb3-80d47dc5677a

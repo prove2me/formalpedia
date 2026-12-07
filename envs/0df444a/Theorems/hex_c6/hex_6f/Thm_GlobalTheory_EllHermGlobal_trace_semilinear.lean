@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_6f.Thm_GlobalTheory_EllHermGlobal_trace_semilinear
 -- name    : GlobalTheory.EllHermGlobal.trace_semilinear
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:33:39.677458+00:00
 -- url     : https://prove2.me/theorems/c66f48e2-9c52-5868-b8e2-ee9a6dda2ab9

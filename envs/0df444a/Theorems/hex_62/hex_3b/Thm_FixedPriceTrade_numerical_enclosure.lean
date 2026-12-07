@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_62.hex_3b.Thm_FixedPriceTrade_numerical_enclosure
 -- name    : FixedPriceTrade.numerical_enclosure
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:41:47.635004+00:00
 -- url     : https://prove2.me/theorems/623bed86-a809-49a3-9659-3ca3b737e42c
 -- title:

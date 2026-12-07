@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_b3.hex_63.Thm_QaryCVP_theorem_1_1
 -- name    : QaryCVP.theorem_1_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T09:59:52.745843+00:00
 -- url     : https://prove2.me/theorems/b36339ed-382c-4720-8bb4-c796f9754408
 -- title:

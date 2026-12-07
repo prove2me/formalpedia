@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_12.hex_ba.Def_CongestionTaxes_EqClass
 -- name    : CongestionTaxes_EqClass
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T13:31:46.308019+00:00
 -- url     : https://prove2.me/theorems/12ba2a5c-db75-4a35-9d62-6387fc1982ab
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_cb.hex_a7.Thm_MonDepMW_theorem_4_1
 -- name    : MonDepMW.theorem_4_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:51:53.606811+00:00
 -- url     : https://prove2.me/theorems/cba78662-4be0-4916-9b20-6e6fcd1e4551
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_05.hex_5a.Def_RobustCtxPricing_Density
 -- name    : RobustCtxPricing_Density
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T23:58:07.446361+00:00
 -- url     : https://prove2.me/theorems/055a4207-6a07-4633-b5c4-5789a34c45c8
 -- title:

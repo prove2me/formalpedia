@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ba.hex_f0.Thm_TwoBoxMemory_eq_B10_B11_walk
 -- name    : TwoBoxMemory.eq_B10_B11_walk
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T11:36:21.475198+00:00
 -- url     : https://prove2.me/theorems/baf0e8e7-a9e9-4d9f-8ca0-606d205329bc
 -- title:

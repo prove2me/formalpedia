@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_23.hex_3b.Def_CompNonlocal_IsKA
 -- name    : CompNonlocal_IsKA
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:44:17.475197+00:00
 -- url     : https://prove2.me/theorems/233bd364-6f57-4ee1-9d16-f87730019e5c
 -- title:

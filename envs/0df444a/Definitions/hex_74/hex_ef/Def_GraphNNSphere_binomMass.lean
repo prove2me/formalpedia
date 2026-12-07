@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_74.hex_ef.Def_GraphNNSphere_binomMass
 -- name    : GraphNNSphere_binomMass
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T06:37:28.252247+00:00
 -- url     : https://prove2.me/theorems/74ef4acf-0638-4ecb-910d-3f6bf021030c
 -- title:

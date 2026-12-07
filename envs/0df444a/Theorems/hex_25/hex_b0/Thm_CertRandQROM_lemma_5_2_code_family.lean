@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_25.hex_b0.Thm_CertRandQROM_lemma_5_2_code_family
 -- name    : CertRandQROM.lemma_5_2_code_family
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:32:10.045086+00:00
 -- url     : https://prove2.me/theorems/25b03e54-6997-44bd-af68-b614e551eb13
 -- title:

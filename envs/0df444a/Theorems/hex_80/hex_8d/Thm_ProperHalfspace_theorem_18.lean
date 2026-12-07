@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_80.hex_8d.Thm_ProperHalfspace_theorem_18
 -- name    : ProperHalfspace.theorem_18
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T11:05:26.801817+00:00
 -- url     : https://prove2.me/theorems/808d441c-d4c5-4936-bd24-f095e2f1c8ee
 -- title:

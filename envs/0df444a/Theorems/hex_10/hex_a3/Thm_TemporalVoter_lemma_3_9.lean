@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_10.hex_a3.Thm_TemporalVoter_lemma_3_9
 -- name    : TemporalVoter.lemma_3_9
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:10:10.331678+00:00
 -- url     : https://prove2.me/theorems/10a38879-15bf-4c62-93ea-9d3b0facbf25
 -- title:

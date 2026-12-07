@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d6.hex_e7.Def_AgnGaussTomo_Supplement_IsGaussianProtocol
 -- name    : AgnGaussTomo_Supplement_IsGaussianProtocol
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-22T05:01:01.92901+00:00
 -- url     : https://prove2.me/theorems/d6e70dbd-a2de-4854-844b-9cf5ca51379a
 -- title:

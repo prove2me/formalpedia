@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a3.hex_9a.Def_DoublingMST_Supplement_QueryAlg
 -- name    : DoublingMST_Supplement_QueryAlg
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T06:17:36.87152+00:00
 -- url     : https://prove2.me/theorems/a39aeae4-a5fa-4194-b15a-8ed49d0ecec1
 -- title:

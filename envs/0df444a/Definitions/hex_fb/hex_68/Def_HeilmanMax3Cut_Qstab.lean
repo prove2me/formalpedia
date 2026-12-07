@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_fb.hex_68.Def_HeilmanMax3Cut_Qstab
 -- name    : HeilmanMax3Cut_Qstab
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:28:04.180966+00:00
 -- url     : https://prove2.me/theorems/fb686913-abf1-4397-9bbf-5a1f667643f2
 -- title:

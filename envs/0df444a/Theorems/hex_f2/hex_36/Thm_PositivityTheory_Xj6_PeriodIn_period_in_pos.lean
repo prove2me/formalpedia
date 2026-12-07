@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_36.Thm_PositivityTheory_Xj6_PeriodIn_period_in_pos
 -- name    : PositivityTheory.Xj6.PeriodIn.period_in_pos
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:41:02.007857+00:00
 -- url     : https://prove2.me/theorems/f236e2e4-c428-5084-8854-198af3b9bd9b

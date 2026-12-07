@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_d1.hex_16.Thm_ParetoIneff_claim_4
 -- name    : ParetoIneff.claim_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:29:30.22215+00:00
 -- url     : https://prove2.me/theorems/d116cadb-3f0e-4ed0-9ef1-56cb64efefa3
 -- title:

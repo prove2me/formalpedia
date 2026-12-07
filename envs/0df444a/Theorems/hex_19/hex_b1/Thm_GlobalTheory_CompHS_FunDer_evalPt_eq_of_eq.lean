@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_b1.Thm_GlobalTheory_CompHS_FunDer_evalPt_eq_of_eq
 -- name    : GlobalTheory.CompHS.FunDer.evalPt_eq_of_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:25:21.279484+00:00
 -- url     : https://prove2.me/theorems/19b1c43e-6d32-5425-9506-f6b3f048e1e3

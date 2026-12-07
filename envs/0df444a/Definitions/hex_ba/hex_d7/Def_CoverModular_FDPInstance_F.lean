@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ba.hex_d7.Def_CoverModular_FDPInstance_F
 -- name    : CoverModular_FDPInstance_F
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:14:28.56705+00:00
 -- url     : https://prove2.me/theorems/bad76eff-f925-4c83-9697-cba511ae241c
 -- title:

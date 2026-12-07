@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_bf.Thm_GlobalTheory_SeeConjChar_ResStab_res_conj_mulVec
 -- name    : GlobalTheory.SeeConjChar.ResStab.res_conj_mulVec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:57:17.982485+00:00
 -- url     : https://prove2.me/theorems/26bfe11c-9e5a-5695-a26b-482a143e8220

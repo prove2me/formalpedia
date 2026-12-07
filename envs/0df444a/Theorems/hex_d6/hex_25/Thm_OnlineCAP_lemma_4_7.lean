@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_d6.hex_25.Thm_OnlineCAP_lemma_4_7
 -- name    : OnlineCAP.lemma_4_7
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T07:27:06.939463+00:00
 -- url     : https://prove2.me/theorems/d625384c-2968-4a54-ae5f-9db03eee3561
 -- title:

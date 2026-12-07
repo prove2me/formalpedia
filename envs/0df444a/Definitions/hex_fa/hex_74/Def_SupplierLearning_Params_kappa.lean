@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_fa.hex_74.Def_SupplierLearning_Params_kappa
 -- name    : SupplierLearning_Params_kappa
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:43:23.576027+00:00
 -- url     : https://prove2.me/theorems/fa746c10-0ec8-4d25-b597-5daa12bc80f1
 -- title:

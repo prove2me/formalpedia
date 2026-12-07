@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_2d.hex_8e.Thm_DetAuctions_Supplement_theorem_1_2
 -- name    : DetAuctions.Supplement.theorem_1_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T06:42:34.773546+00:00
 -- url     : https://prove2.me/theorems/2d8ec63e-7c11-4c3e-91d9-7b667481db2d
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_eb.hex_77.Thm_CondGeoVerif_program_lipschitz
 -- name    : CondGeoVerif.program_lipschitz
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T07:28:27.779855+00:00
 -- url     : https://prove2.me/theorems/eb778d3a-3f6c-4549-8217-726d464efcd9
 -- title:

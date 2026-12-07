@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c5.hex_98.Def_TransitoryQueue_IsBrownianBridge
 -- name    : TransitoryQueue_IsBrownianBridge
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:00:25.893814+00:00
 -- url     : https://prove2.me/theorems/c598f91a-9821-45eb-b99a-07847def1c68
 -- title:

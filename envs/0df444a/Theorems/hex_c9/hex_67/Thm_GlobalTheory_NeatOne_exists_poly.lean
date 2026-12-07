@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_67.Thm_GlobalTheory_NeatOne_exists_poly
 -- name    : GlobalTheory.NeatOne.exists_poly
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:48:25.94208+00:00
 -- url     : https://prove2.me/theorems/c9672c98-9579-5c3c-be5a-da1a4f01251d

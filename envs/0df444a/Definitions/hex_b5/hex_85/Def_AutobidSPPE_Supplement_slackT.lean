@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b5.hex_85.Def_AutobidSPPE_Supplement_slackT
 -- name    : AutobidSPPE_Supplement_slackT
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T02:43:13.55809+00:00
 -- url     : https://prove2.me/theorems/b5859c95-d7a5-4280-b66e-f45c1e6ea2a5
 -- title:

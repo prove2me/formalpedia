@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9d.hex_53.Def_GevreyGibbsSep_chi
 -- name    : GevreyGibbsSep_chi
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T16:37:47.165357+00:00
 -- url     : https://prove2.me/theorems/9d53b5f6-d894-4728-81ba-b82e6c10c100
 -- title:

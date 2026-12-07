@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_17.hex_06.Thm_KempeCloning_cloneState_fidelity
 -- name    : KempeCloning.cloneState_fidelity
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T15:24:06.705109+00:00
 -- url     : https://prove2.me/theorems/1706b1f3-30b7-4017-a579-6eaa08045eb5
 -- title:

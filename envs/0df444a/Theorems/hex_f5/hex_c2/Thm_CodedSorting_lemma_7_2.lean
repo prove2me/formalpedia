@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_f5.hex_c2.Thm_CodedSorting_lemma_7_2
 -- name    : CodedSorting.lemma_7_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T23:07:37.291754+00:00
 -- url     : https://prove2.me/theorems/f5c27dd2-62ca-4823-bce1-ab18c44d119f
 -- title:

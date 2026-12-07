@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ca.hex_6b.Def_CombOpt_Circulation_IsPath
 -- name    : CombOpt_Circulation_IsPath
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:01:21.375988+00:00
 -- url     : https://prove2.me/theorems/ca6b2ccc-3684-4b1a-9ccb-a58837946683
 -- title:

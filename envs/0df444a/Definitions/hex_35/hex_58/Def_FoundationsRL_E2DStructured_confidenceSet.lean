@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_35.hex_58.Def_FoundationsRL_E2DStructured_confidenceSet
 -- name    : FoundationsRL_E2DStructured_confidenceSet
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:21:50.157739+00:00
 -- url     : https://prove2.me/theorems/35580830-6768-4e55-a550-9e293e9b6b4b
 -- title:

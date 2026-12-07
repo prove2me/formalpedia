@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_97.hex_45.Def_FractionalSpectralGP_hermiteChaos
 -- name    : FractionalSpectralGP_hermiteChaos
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:25:02.972302+00:00
 -- url     : https://prove2.me/theorems/974508e8-c9da-4207-b110-518e0d97f425
 -- title:

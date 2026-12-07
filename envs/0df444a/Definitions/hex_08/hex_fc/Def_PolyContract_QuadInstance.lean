@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_08.hex_fc.Def_PolyContract_QuadInstance
 -- name    : PolyContract_QuadInstance
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T07:44:06.391371+00:00
 -- url     : https://prove2.me/theorems/08fc3189-a3bd-439b-a30e-7f94c63e788c
 -- title:

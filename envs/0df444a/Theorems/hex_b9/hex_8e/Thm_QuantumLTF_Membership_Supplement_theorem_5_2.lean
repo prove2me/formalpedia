@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_b9.hex_8e.Thm_QuantumLTF_Membership_Supplement_theorem_5_2
 -- name    : QuantumLTF.Membership.Supplement.theorem_5_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T10:46:56.259125+00:00
 -- url     : https://prove2.me/theorems/b98e323e-6d96-4736-996a-e03e6d88f83d
 -- title:

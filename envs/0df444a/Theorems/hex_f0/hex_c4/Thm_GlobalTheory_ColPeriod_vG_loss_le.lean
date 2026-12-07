@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_c4.Thm_GlobalTheory_ColPeriod_vG_loss_le
 -- name    : GlobalTheory.ColPeriod.vG_loss_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:25:24.864739+00:00
 -- url     : https://prove2.me/theorems/f0c4a2d8-9b99-5bfa-aaab-6d712ff2e159

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_94.hex_ab.Thm_RailwayRM_scaling_PD
 -- name    : RailwayRM.scaling_PD
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T05:35:26.339359+00:00
 -- url     : https://prove2.me/theorems/94abe140-fab1-4efb-92d7-d6e99972abab
 -- title:

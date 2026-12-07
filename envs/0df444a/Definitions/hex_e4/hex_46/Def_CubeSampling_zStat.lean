@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e4.hex_46.Def_CubeSampling_zStat
 -- name    : CubeSampling_zStat
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T12:16:45.416451+00:00
 -- url     : https://prove2.me/theorems/e446358d-6753-4d9c-8fed-a80c9cb3478c
 -- title:

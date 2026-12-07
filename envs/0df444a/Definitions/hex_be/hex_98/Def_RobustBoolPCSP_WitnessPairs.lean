@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_be.hex_98.Def_RobustBoolPCSP_WitnessPairs
 -- name    : RobustBoolPCSP_WitnessPairs
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:25:23.521333+00:00
 -- url     : https://prove2.me/theorems/be98d832-e740-4bd9-9c9d-c58cb643b769
 -- title:

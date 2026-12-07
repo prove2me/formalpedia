@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_e2.hex_cf.Thm_DynHaussler_lemma_11
 -- name    : DynHaussler.lemma_11
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:35:59.134326+00:00
 -- url     : https://prove2.me/theorems/e2cf291f-c5ea-41a3-b4b7-c3239cb91fb3
 -- title:

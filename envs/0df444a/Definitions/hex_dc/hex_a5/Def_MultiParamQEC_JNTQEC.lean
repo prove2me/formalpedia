@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_dc.hex_a5.Def_MultiParamQEC_JNTQEC
 -- name    : MultiParamQEC_JNTQEC
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:37:55.449591+00:00
 -- url     : https://prove2.me/theorems/dca58bda-0a5c-4e47-b60b-864a7dc10c88
 -- title:

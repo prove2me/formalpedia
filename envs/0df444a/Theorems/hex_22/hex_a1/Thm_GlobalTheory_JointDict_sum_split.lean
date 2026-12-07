@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_a1.Thm_GlobalTheory_JointDict_sum_split
 -- name    : GlobalTheory.JointDict.sum_split
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:41:04.619402+00:00
 -- url     : https://prove2.me/theorems/22a19cdf-a9dd-596d-88b4-311c7225d441

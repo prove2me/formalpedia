@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b8.hex_df.Def_CompetingSellers_Mech
 -- name    : CompetingSellers_Mech
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T03:04:10.899673+00:00
 -- url     : https://prove2.me/theorems/b8df55a4-82b5-4c66-8bd4-a96f2254ff10
 -- title:

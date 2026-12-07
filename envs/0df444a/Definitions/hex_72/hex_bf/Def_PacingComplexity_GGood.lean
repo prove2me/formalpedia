@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_72.hex_bf.Def_PacingComplexity_GGood
 -- name    : PacingComplexity_GGood
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T13:26:22.708879+00:00
 -- url     : https://prove2.me/theorems/72bfcd28-2e3d-4f1d-a43f-c7e3d2590b20
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_fa.hex_22.Thm_ProjFPOracle_lemma_3
 -- name    : ProjFPOracle.lemma_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:33:09.431907+00:00
 -- url     : https://prove2.me/theorems/fa22b4aa-8485-4582-8193-ac49e8626c6b
 -- title:

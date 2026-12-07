@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_43.hex_5e.Thm_StateIndepNRM_instance_bound
 -- name    : StateIndepNRM.instance_bound
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T05:39:00.770095+00:00
 -- url     : https://prove2.me/theorems/435e012c-4535-45e8-a4bb-b9a879b2c6dd
 -- title:

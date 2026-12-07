@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c2.hex_fe.Thm_GraphonCheeger_Supplement_theorem_5_22
 -- name    : GraphonCheeger.Supplement.theorem_5_22
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T08:36:37.859971+00:00
 -- url     : https://prove2.me/theorems/c2fe7f40-37e2-4e9c-9f97-dc468b077b3c
 -- title:

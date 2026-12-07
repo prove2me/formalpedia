@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_34.Thm_GlobalTheory_StabLineLevi_cv_incV
 -- name    : GlobalTheory.StabLineLevi.cv_incV
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:44:25.304925+00:00
 -- url     : https://prove2.me/theorems/fe34eb28-fcad-5f6b-8502-1f0ced590784

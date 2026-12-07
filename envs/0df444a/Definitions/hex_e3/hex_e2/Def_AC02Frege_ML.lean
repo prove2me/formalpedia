@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e3.hex_e2.Def_AC02Frege_ML
 -- name    : AC02Frege_ML
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:46:34.047041+00:00
 -- url     : https://prove2.me/theorems/e3e20f14-0fc0-40fb-acd4-64d42f55cad4
 -- title:

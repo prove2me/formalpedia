@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c3.hex_3e.Def_MVBlossoms_minLevel
 -- name    : MVBlossoms_minLevel
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:39:11.586233+00:00
 -- url     : https://prove2.me/theorems/c33e3f77-5f92-4b99-83c1-e9e4b79fb452
 -- title:

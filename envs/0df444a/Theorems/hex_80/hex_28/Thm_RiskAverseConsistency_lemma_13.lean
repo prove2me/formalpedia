@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_80.hex_28.Thm_RiskAverseConsistency_lemma_13
 -- name    : RiskAverseConsistency.lemma_13
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:23:44.306144+00:00
 -- url     : https://prove2.me/theorems/8028acd0-c394-43e9-a164-acf1e4bc0b66
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_32.Thm_GlobalTheory_T_relative_snc_open_immersion
 -- name    : GlobalTheory.T.relative_snc_open_immersion
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:09:48.623732+00:00
 -- url     : https://prove2.me/theorems/d5327bf5-ad9d-5b73-8ba0-e68cbcd4d36b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_98.Thm_GlobalTheory_T_exists_prime_notInert_place_of_mem
 -- name    : GlobalTheory.T.exists_prime_notInert_place_of_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:05:41.51024+00:00
 -- url     : https://prove2.me/theorems/4098d9c8-b3f4-5e21-a29e-87e598f5a473

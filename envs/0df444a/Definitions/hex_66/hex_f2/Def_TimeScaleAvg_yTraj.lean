@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_66.hex_f2.Def_TimeScaleAvg_yTraj
 -- name    : TimeScaleAvg_yTraj
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:08:51.660052+00:00
 -- url     : https://prove2.me/theorems/66f20fc4-a896-4691-80bd-780f85a27415
 -- title:

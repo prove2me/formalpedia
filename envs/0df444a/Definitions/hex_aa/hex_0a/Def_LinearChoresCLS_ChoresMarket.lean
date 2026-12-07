@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_aa.hex_0a.Def_LinearChoresCLS_ChoresMarket
 -- name    : LinearChoresCLS_ChoresMarket
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T21:45:26.081806+00:00
 -- url     : https://prove2.me/theorems/aa0a1f87-a8a4-4fbd-928b-b8bc2b048ab5
 -- title:

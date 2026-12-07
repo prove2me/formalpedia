@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_00.Thm_GlobalTheory_T_goodMajorantLevel_conj_unitaryAdelicMaximalCompact
 -- name    : GlobalTheory.T.goodMajorantLevel_conj_unitaryAdelicMaximalCompact
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:21:58.363333+00:00
 -- url     : https://prove2.me/theorems/d800018a-d33d-5adc-8070-796bfe3ba751

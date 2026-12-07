@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_ec.Thm_GlobalTheory_KerConjRow_rowSizes
 -- name    : GlobalTheory.KerConjRow.rowSizes
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-05T23:06:14.874408+00:00
 -- url     : https://prove2.me/theorems/19ec68a1-75fa-5089-96a3-8efaf248fb10

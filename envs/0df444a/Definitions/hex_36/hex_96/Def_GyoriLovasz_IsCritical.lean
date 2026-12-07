@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_36.hex_96.Def_GyoriLovasz_IsCritical
 -- name    : GyoriLovasz_IsCritical
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:52:26.88823+00:00
 -- url     : https://prove2.me/theorems/3696be85-843a-41a3-aca3-614ba57d4802
 -- title:

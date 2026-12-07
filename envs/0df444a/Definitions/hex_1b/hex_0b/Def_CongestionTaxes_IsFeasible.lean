@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_1b.hex_0b.Def_CongestionTaxes_IsFeasible
 -- name    : CongestionTaxes_IsFeasible
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T13:32:01.186303+00:00
 -- url     : https://prove2.me/theorems/1b0be9c6-78e6-4fe1-8d78-8bd962b7a36e
 -- title:

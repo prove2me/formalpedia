@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_af.Thm_PositivityTheory_Rg_BcB_CG_PVC_tr_mul_comm
 -- name    : PositivityTheory.Rg.BcB.CG.PVC.tr_mul_comm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:31:11.978484+00:00
 -- url     : https://prove2.me/theorems/6faf21a3-bff4-5cca-927d-7ca3643518e7

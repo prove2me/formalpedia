@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_a0.Thm_GlobalTheory_Mem_Col2_TC_StepZero_teA
 -- name    : GlobalTheory.Mem.Col2.TC.StepZero.teA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:44:44.745173+00:00
 -- url     : https://prove2.me/theorems/c9a0f74f-21d3-552f-b07b-212da45769b5

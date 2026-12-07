@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_bf.hex_48.Thm_EngageInfo_proposition_1
 -- name    : EngageInfo.proposition_1
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:20:35.915015+00:00
 -- url     : https://prove2.me/theorems/bf48bd78-bba5-4fd3-9a50-fd42573730a3
 -- title:

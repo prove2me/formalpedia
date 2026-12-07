@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_cd.hex_e9.Thm_SamplingAC0_theorem_10
 -- name    : SamplingAC0.theorem_10
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:47:42.339502+00:00
 -- url     : https://prove2.me/theorems/cde9da8a-1ac0-4e85-8503-e1be7b01bc23
 -- title:

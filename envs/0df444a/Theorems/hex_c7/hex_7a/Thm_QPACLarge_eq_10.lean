@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c7.hex_7a.Thm_QPACLarge_eq_10
 -- name    : QPACLarge.eq_10
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:05:24.616115+00:00
 -- url     : https://prove2.me/theorems/c77a943c-4c3b-4ebd-b1ef-34d965b4de49
 -- title:

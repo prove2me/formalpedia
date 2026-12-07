@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_78.Thm_GlobalTheory_LiftAdjointBlock_pairComm_cutOp
 -- name    : GlobalTheory.LiftAdjointBlock.pairComm_cutOp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:44:20.98327+00:00
 -- url     : https://prove2.me/theorems/9978ab01-149a-5807-81cf-0bc166a5c624

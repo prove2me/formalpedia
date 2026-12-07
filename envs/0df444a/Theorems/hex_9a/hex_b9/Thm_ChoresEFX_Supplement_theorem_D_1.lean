@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_9a.hex_b9.Thm_ChoresEFX_Supplement_theorem_D_1
 -- name    : ChoresEFX.Supplement.theorem_D_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T11:03:50.529207+00:00
 -- url     : https://prove2.me/theorems/9ab9d954-3cfb-4ff4-8a7d-3c580a0a60b0
 -- title:

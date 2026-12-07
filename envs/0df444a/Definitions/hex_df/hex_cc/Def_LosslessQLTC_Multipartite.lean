@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_df.hex_cc.Def_LosslessQLTC_Multipartite
 -- name    : LosslessQLTC_Multipartite
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:08:47.603622+00:00
 -- url     : https://prove2.me/theorems/dfccca39-3f17-403a-b9ba-91e2b6f940fa
 -- title:

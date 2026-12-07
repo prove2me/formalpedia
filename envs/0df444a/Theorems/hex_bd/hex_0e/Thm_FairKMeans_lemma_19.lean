@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_bd.hex_0e.Thm_FairKMeans_lemma_19
 -- name    : FairKMeans.lemma_19
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:33:07.010404+00:00
 -- url     : https://prove2.me/theorems/bd0eaf94-0faf-458e-80d9-249663573d56
 -- title:

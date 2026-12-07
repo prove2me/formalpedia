@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_a9.hex_9f.Thm_FrechetPrefs_quantile_representation
 -- name    : FrechetPrefs.quantile_representation
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:03:52.269989+00:00
 -- url     : https://prove2.me/theorems/a99f9c16-33db-4be3-b9dd-4d347a9d6d02
 -- title:

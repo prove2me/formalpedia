@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_6e.hex_17.Def_TractableComposite_vtx
 -- name    : TractableComposite_vtx
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:49:42.793851+00:00
 -- url     : https://prove2.me/theorems/6e17f818-9a29-442b-a433-8d05ec752f31
 -- title:

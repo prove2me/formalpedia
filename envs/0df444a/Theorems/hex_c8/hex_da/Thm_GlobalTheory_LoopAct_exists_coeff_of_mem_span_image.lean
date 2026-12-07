@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_da.Thm_GlobalTheory_LoopAct_exists_coeff_of_mem_span_image
 -- name    : GlobalTheory.LoopAct.exists_coeff_of_mem_span_image
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:45:48.741047+00:00
 -- url     : https://prove2.me/theorems/c8da97f7-3fe6-5c99-9fc9-e55f89946ff7

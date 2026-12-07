@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_2e.Thm_PositivityTheory_RL_Up_sB_dbl
 -- name    : PositivityTheory.RL.Up.sB_dbl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T03:19:29.916404+00:00
 -- url     : https://prove2.me/theorems/4d2e519d-4d1c-513f-bc60-a66cc58b7178

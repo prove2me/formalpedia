@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_17.Thm_GlobalTheory_T_exists_admitted_eq_diagonalLagrangian_thetaIntegral
 -- name    : GlobalTheory.T.exists_admitted_eq_diagonalLagrangian_thetaIntegral
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T06:26:38.858728+00:00
 -- url     : https://prove2.me/theorems/08174f2a-f53b-5346-9cfb-c0b8dcf54bdd

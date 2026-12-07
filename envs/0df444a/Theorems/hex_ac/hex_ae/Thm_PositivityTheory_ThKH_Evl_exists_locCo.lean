@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_ae.Thm_PositivityTheory_ThKH_Evl_exists_locCo
 -- name    : PositivityTheory.ThKH.Evl.exists_locCo
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:42:22.051148+00:00
 -- url     : https://prove2.me/theorems/acae87b2-c370-565b-9d17-4740694844cd

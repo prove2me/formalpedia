@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f5.hex_84.Def_KTUnitary_Synth_BQPSPACE
 -- name    : KTUnitary_Synth_BQPSPACE
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T03:34:02.550635+00:00
 -- url     : https://prove2.me/theorems/f5840b5d-5d1e-4a1d-afaa-a7d9165ee7f5
 -- title:

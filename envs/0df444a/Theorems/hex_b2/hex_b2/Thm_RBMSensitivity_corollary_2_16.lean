@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_b2.hex_b2.Thm_RBMSensitivity_corollary_2_16
 -- name    : RBMSensitivity.corollary_2_16
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:37:22.341133+00:00
 -- url     : https://prove2.me/theorems/b2b24d0d-6f4b-4e6a-bd5a-f5eba6c7202f
 -- title:

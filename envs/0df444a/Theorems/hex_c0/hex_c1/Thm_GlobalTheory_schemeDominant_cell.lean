@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_c1.Thm_GlobalTheory_schemeDominant_cell
 -- name    : GlobalTheory.schemeDominant_cell
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-05T19:13:18.228638+00:00
 -- url     : https://prove2.me/theorems/c0c1088d-17e7-566c-911e-7cf98cc516f4

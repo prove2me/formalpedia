@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e5.hex_73.Def_MonoidProdQ_Q13
 -- name    : MonoidProdQ_Q13
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T04:53:03.458464+00:00
 -- url     : https://prove2.me/theorems/e5739011-a721-47ee-96cc-879a888ce21e
 -- title:

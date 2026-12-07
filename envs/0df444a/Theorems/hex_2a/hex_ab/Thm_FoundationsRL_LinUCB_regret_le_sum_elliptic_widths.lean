@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_2a.hex_ab.Thm_FoundationsRL_LinUCB_regret_le_sum_elliptic_widths
 -- name    : FoundationsRL.LinUCB.regret_le_sum_elliptic_widths
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:23:29.943143+00:00
 -- url     : https://prove2.me/theorems/2aab423d-1b30-4650-843f-1a8e26adcfec
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_37.hex_eb.Thm_NonlocalFK_theorem_3_1
 -- name    : NonlocalFK.theorem_3_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:44:59.789019+00:00
 -- url     : https://prove2.me/theorems/37ebafdb-d959-4680-8f1a-8dbdac5010b9
 -- title:

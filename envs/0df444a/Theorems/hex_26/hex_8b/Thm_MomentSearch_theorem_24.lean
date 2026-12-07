@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_26.hex_8b.Thm_MomentSearch_theorem_24
 -- name    : MomentSearch.theorem_24
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T04:08:12.186786+00:00
 -- url     : https://prove2.me/theorems/268bbde8-9e39-493f-b5df-4c313258dceb
 -- title:

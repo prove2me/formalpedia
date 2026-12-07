@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_bb.hex_bb.Def_MetricMinTest_Supplement_regionCost
 -- name    : MetricMinTest_Supplement_regionCost
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T02:30:47.75894+00:00
 -- url     : https://prove2.me/theorems/bbbb48f9-dbb5-4b42-b54c-ce4cb7e32935
 -- title:

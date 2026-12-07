@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_50.hex_4e.Thm_MarketMakerAds_proof_theorem_3_allocation
 -- name    : MarketMakerAds.proof_theorem_3_allocation
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:31:42.75458+00:00
 -- url     : https://prove2.me/theorems/504e2ff3-f71d-410e-98e8-019b261f2670
 -- title:

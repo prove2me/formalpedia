@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_69.hex_0e.Def_WildeQIT_QErasure_IsAntidegradable
 -- name    : WildeQIT_QErasure_IsAntidegradable
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T18:37:27.699829+00:00
 -- url     : https://prove2.me/theorems/690ed13c-c795-4839-a8dd-02c05edd1987
 -- title:

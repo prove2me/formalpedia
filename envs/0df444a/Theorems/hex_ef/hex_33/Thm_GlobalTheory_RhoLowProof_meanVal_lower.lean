@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_33.Thm_GlobalTheory_RhoLowProof_meanVal_lower
 -- name    : GlobalTheory.RhoLowProof.meanVal_lower
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:56:38.37551+00:00
 -- url     : https://prove2.me/theorems/ef33fb92-912a-5637-9e72-15745ca60f72

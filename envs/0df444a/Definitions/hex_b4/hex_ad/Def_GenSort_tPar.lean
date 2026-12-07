@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b4.hex_ad.Def_GenSort_tPar
 -- name    : GenSort_tPar
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T03:24:13.621508+00:00
 -- url     : https://prove2.me/theorems/b4ad5fa5-362d-4204-a78d-b5fbed323135
 -- title:

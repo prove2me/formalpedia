@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_52.hex_2e.Thm_BundleGerbeStable_every_class_realized
 -- name    : BundleGerbeStable.every_class_realized
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:49:40.002442+00:00
 -- url     : https://prove2.me/theorems/522ecd49-997e-4842-8350-e1a1925eb1e3
 -- title:

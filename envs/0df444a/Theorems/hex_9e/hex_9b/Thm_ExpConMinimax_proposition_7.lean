@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_9e.hex_9b.Thm_ExpConMinimax_proposition_7
 -- name    : ExpConMinimax.proposition_7
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:52:40.808726+00:00
 -- url     : https://prove2.me/theorems/9e9b03c2-5dd6-4069-b4f8-c9c49cc33c34
 -- title:

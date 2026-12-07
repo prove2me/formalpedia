@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_d3.hex_37.Thm_QPVEntanglement_lemma_8
 -- name    : QPVEntanglement.lemma_8
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-11T08:34:38.477842+00:00
 -- url     : https://prove2.me/theorems/d337ff38-258f-48ce-986c-f20770c2bf16
 -- title:

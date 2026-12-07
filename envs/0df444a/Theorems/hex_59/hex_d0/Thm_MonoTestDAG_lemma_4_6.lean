@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_59.hex_d0.Thm_MonoTestDAG_lemma_4_6
 -- name    : MonoTestDAG.lemma_4_6
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:10:21.895004+00:00
 -- url     : https://prove2.me/theorems/59d0e639-7a24-4171-9fe9-b5786ac39c8a
 -- title:

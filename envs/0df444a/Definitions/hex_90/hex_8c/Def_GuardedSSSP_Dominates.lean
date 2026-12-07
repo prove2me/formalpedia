@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_90.hex_8c.Def_GuardedSSSP_Dominates
 -- name    : GuardedSSSP_Dominates
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:47:18.071796+00:00
 -- url     : https://prove2.me/theorems/908c1418-4dcd-4a44-a10a-c40b08c0d665
 -- title:

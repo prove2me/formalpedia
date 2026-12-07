@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_06.hex_1b.Def_PandoraComb_Model
 -- name    : PandoraComb_Model
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:08:55.326071+00:00
 -- url     : https://prove2.me/theorems/061b76c5-c9d0-49db-8766-27f8d7058824
 -- title:

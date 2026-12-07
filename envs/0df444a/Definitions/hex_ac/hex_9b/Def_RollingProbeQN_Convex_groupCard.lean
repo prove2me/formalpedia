@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ac.hex_9b.Def_RollingProbeQN_Convex_groupCard
 -- name    : RollingProbeQN_Convex_groupCard
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:18:58.199609+00:00
 -- url     : https://prove2.me/theorems/ac9bd848-db39-4b0a-a83b-7e04bf1982c3
 -- title:

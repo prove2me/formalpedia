@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_61.hex_b2.Def_AffDisp4n_encState
 -- name    : AffDisp4n_encState
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T07:59:39.341686+00:00
 -- url     : https://prove2.me/theorems/61b20efe-b1c5-46a3-a2cb-f47eb4413def
 -- title:

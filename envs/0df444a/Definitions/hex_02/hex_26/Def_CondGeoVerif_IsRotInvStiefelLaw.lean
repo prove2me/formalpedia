@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_02.hex_26.Def_CondGeoVerif_IsRotInvStiefelLaw
 -- name    : CondGeoVerif_IsRotInvStiefelLaw
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T07:20:22.902194+00:00
 -- url     : https://prove2.me/theorems/02269fb8-8fd5-46cd-9757-0f00fa99b2c6
 -- title:

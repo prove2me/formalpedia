@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_12.hex_f2.Thm_AFIsingKS_cm_simple_uniform
 -- name    : AFIsingKS.cm_simple_uniform
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T10:16:15.805782+00:00
 -- url     : https://prove2.me/theorems/12f2efa8-5316-4f49-b36b-0aa7c8998b74
 -- title:

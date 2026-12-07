@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_89.hex_03.Def_RevRedSAT_reduceFam
 -- name    : RevRedSAT_reduceFam
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T04:45:34.242131+00:00
 -- url     : https://prove2.me/theorems/890382b6-b4a5-4030-b6ac-e55ed2dbfc70
 -- title:

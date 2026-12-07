@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_54.hex_1f.Thm_BernoulliPoA_lemma_EC_1
 -- name    : BernoulliPoA.lemma_EC_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T12:44:40.882965+00:00
 -- url     : https://prove2.me/theorems/541f9605-17ae-40e9-b133-045163e1dced
 -- title:

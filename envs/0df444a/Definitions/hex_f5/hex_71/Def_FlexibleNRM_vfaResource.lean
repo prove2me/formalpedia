@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f5.hex_71.Def_FlexibleNRM_vfaResource
 -- name    : FlexibleNRM_vfaResource
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:24:50.79925+00:00
 -- url     : https://prove2.me/theorems/f5713691-e172-4dee-9b3d-ee6cf59adf85
 -- title:

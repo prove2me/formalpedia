@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_02.Thm_GlobalTheory_T_exists_finset_adelicUnitary_preserves_lattice_almost_all
 -- name    : GlobalTheory.T.exists_finset_adelicUnitary_preserves_lattice_almost_all
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:17:58.248715+00:00
 -- url     : https://prove2.me/theorems/d502ea3e-7202-5273-90ee-50729023a53c

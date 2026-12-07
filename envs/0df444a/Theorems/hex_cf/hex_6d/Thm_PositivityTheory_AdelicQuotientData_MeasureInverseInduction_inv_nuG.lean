@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_6d.Thm_PositivityTheory_AdelicQuotientData_MeasureInverseInduction_inv_nuG
 -- name    : PositivityTheory.AdelicQuotientData.MeasureInverseInduction.inv_nuG
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:31:29.937718+00:00
 -- url     : https://prove2.me/theorems/cf6d87d9-9849-559a-9c37-08d9c2f7bafb

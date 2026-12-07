@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_5f.Thm_PositivityTheory_FTA_ZFC_zsmul_zsmul_self
 -- name    : PositivityTheory.FTA.ZFC.zsmul_zsmul_self
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:19:51.414839+00:00
 -- url     : https://prove2.me/theorems/b65febcf-b9ee-5f59-aabf-a3f6e9d9010f

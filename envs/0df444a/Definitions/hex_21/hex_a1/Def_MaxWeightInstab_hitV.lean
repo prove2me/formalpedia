@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_21.hex_a1.Def_MaxWeightInstab_hitV
 -- name    : MaxWeightInstab_hitV
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:18:10.578153+00:00
 -- url     : https://prove2.me/theorems/21a1886e-6178-4f0f-9966-6de2a23bcdf2
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b2.hex_07.Def_OmniMix_alg2Phi
 -- name    : OmniMix_alg2Phi
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:42:16.372778+00:00
 -- url     : https://prove2.me/theorems/b207e281-1d12-4230-899b-553abc17683c
 -- title:

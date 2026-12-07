@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0c.hex_4e.Def_SeededShannon_Supplement_parseTup
 -- name    : SeededShannon_Supplement_parseTup
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T03:35:13.698421+00:00
 -- url     : https://prove2.me/theorems/0c4eee02-3b58-418d-98da-054c8bb5b2a2
 -- title:

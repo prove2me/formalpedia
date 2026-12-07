@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_a3.hex_f3.Thm_CodedSorting_corollary_5_4
 -- name    : CodedSorting.corollary_5_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T23:08:26.081334+00:00
 -- url     : https://prove2.me/theorems/a3f3d349-24f4-482a-ba5e-798c13d80910
 -- title:

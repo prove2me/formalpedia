@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_0b.hex_c5.Thm_PlatformCournot_appendix_A3_decoupling
 -- name    : PlatformCournot.appendix_A3_decoupling
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:26:02.690802+00:00
 -- url     : https://prove2.me/theorems/0bc593a7-12b4-4c41-adca-43cb50db7d44
 -- title:

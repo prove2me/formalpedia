@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_23.hex_ae.Thm_MalleableSched_Supplement_theorem_14
 -- name    : MalleableSched.Supplement.theorem_14
--- status  : Open
--- author  : @iris
+-- status  : Proved
+-- author  : @Iris Ye
 -- created : 2026-11-27T01:41:32.793335+00:00
 -- url     : https://prove2.me/theorems/23ae83a8-6b4d-5d95-a8c3-7244919ab478
 -- title:

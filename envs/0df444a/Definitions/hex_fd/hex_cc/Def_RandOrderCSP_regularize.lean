@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_fd.hex_cc.Def_RandOrderCSP_regularize
 -- name    : RandOrderCSP_regularize
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:09:08.8907+00:00
 -- url     : https://prove2.me/theorems/fdcc4e12-b2b2-4518-acc7-a9aebd50d744
 -- title:

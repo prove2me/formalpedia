@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_33.hex_8b.Thm_MonDepMW_theorem_8_3
 -- name    : MonDepMW.theorem_8_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:52:29.590835+00:00
 -- url     : https://prove2.me/theorems/338b6a6b-3e27-48bb-ae40-01d2f3c259a0
 -- title:

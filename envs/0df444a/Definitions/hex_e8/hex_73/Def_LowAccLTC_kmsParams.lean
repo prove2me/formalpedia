@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e8.hex_73.Def_LowAccLTC_kmsParams
 -- name    : LowAccLTC_kmsParams
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:36:37.329226+00:00
 -- url     : https://prove2.me/theorems/e873e13b-542c-4ed8-83c9-b7737474f7c2
 -- title:

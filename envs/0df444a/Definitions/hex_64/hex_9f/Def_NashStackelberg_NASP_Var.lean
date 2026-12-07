@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_64.hex_9f.Def_NashStackelberg_NASP_Var
 -- name    : NashStackelberg_NASP_Var
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:15:38.61455+00:00
 -- url     : https://prove2.me/theorems/649f2980-219f-4907-bb6b-50bc55a786b3
 -- title:

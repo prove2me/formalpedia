@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_dc.Thm_GlobalTheory_SplitDetChr_at_inFin
 -- name    : GlobalTheory.SplitDetChr.at_inFin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:03:01.750582+00:00
 -- url     : https://prove2.me/theorems/ffdc930e-fc19-56ef-b8ac-54563087e153

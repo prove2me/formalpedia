@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5f.hex_ea.Def_HybridXorLift_tvDist
 -- name    : HybridXorLift_tvDist
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T12:11:47.765597+00:00
 -- url     : https://prove2.me/theorems/5fea141f-585f-4ed5-8f16-79a6552269e4
 -- title:

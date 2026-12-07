@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f8.hex_64.Def_CloudCostOpt_avgCost
 -- name    : CloudCostOpt_avgCost
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T12:08:31.095551+00:00
 -- url     : https://prove2.me/theorems/f864ce15-6e1e-4933-a063-2da6df25b3cc
 -- title:

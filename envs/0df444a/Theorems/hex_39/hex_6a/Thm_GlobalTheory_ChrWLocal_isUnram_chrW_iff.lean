@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_6a.Thm_GlobalTheory_ChrWLocal_isUnram_chrW_iff
 -- name    : GlobalTheory.ChrWLocal.isUnram_chrW_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:02:59.624458+00:00
 -- url     : https://prove2.me/theorems/396a030f-a812-5d46-bf07-bb11fe502472

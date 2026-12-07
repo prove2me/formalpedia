@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c2.hex_68.Def_ModFormPIR_Supplement_ConeDelta
 -- name    : ModFormPIR_Supplement_ConeDelta
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T06:46:16.195192+00:00
 -- url     : https://prove2.me/theorems/c2683713-8af3-4b3d-8a04-2b03e958c044
 -- title:

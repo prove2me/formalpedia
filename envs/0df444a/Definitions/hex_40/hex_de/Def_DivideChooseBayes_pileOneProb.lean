@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_40.hex_de.Def_DivideChooseBayes_pileOneProb
 -- name    : DivideChooseBayes_pileOneProb
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:29:10.824084+00:00
 -- url     : https://prove2.me/theorems/40de2772-3c7c-4e0c-9d33-db093b4b4e77
 -- title:

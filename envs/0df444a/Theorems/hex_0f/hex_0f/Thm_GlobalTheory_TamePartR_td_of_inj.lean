@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_0f.Thm_GlobalTheory_TamePartR_td_of_inj
 -- name    : GlobalTheory.TamePartR.td_of_inj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:15:58.925842+00:00
 -- url     : https://prove2.me/theorems/0f0fa11e-6801-580a-92b0-f3a18f0467f8

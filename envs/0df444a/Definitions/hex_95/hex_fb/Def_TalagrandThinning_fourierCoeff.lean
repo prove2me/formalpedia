@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_95.hex_fb.Def_TalagrandThinning_fourierCoeff
 -- name    : TalagrandThinning_fourierCoeff
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-12T06:41:50.693593+00:00
 -- url     : https://prove2.me/theorems/95fb67ce-1847-487a-b89e-1166b2644ed1
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_2f.Thm_GlobalTheory_BSP_exists_topBasis_of_levels
 -- name    : GlobalTheory.BSP.exists_topBasis_of_levels
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-05T23:27:21.208329+00:00
 -- url     : https://prove2.me/theorems/6b2f03ee-0bbb-5b3d-9155-8eafbb2c77fe

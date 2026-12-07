@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0a.hex_75.Def_WalkTreeCluster_TrialDecision
 -- name    : WalkTreeCluster_TrialDecision
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T07:42:02.589513+00:00
 -- url     : https://prove2.me/theorems/0a7558d1-2a98-4325-8ad6-251ef663d879
 -- title:

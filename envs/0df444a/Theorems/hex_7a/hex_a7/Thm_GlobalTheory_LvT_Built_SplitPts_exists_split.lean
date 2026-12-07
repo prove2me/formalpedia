@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_a7.Thm_GlobalTheory_LvT_Built_SplitPts_exists_split
 -- name    : GlobalTheory.LvT.Built.SplitPts.exists_split
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:45:59.478285+00:00
 -- url     : https://prove2.me/theorems/7aa754f7-9638-578b-891d-078e013b5f71

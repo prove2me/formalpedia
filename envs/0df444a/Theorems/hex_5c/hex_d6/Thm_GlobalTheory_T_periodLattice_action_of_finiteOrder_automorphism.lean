@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_d6.Thm_GlobalTheory_T_periodLattice_action_of_finiteOrder_automorphism
 -- name    : GlobalTheory.T.periodLattice_action_of_finiteOrder_automorphism
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-05T20:08:48.598522+00:00
 -- url     : https://prove2.me/theorems/5cd6a9ef-226b-5691-a31b-43012da44e7f

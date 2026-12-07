@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_60.hex_bd.Thm_ARTreeCover_lemma_12
 -- name    : ARTreeCover.lemma_12
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T20:56:09.71324+00:00
 -- url     : https://prove2.me/theorems/60bd406b-858c-4bbd-a3f2-4e4a3fb5a573
 -- title:

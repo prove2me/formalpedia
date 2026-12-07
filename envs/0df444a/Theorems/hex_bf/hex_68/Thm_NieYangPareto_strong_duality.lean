@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_bf.hex_68.Thm_NieYangPareto_strong_duality
 -- name    : NieYangPareto.strong_duality
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:04:42.692979+00:00
 -- url     : https://prove2.me/theorems/bf68cae3-5e6d-407f-915e-e2de021c5ee0
 -- title:

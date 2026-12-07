@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_3f.Thm_UpperTheory_V_Loc_pr6Bar
 -- name    : UpperTheory.V.Loc.pr6Bar
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:34:19.077173+00:00
 -- url     : https://prove2.me/theorems/e33f7444-55e8-566b-ad72-7a5f1b01c44b

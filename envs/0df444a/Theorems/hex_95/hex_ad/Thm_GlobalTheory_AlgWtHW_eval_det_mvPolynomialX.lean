@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_ad.Thm_GlobalTheory_AlgWtHW_eval_det_mvPolynomialX
 -- name    : GlobalTheory.AlgWtHW.eval_det_mvPolynomialX
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:02:36.619475+00:00
 -- url     : https://prove2.me/theorems/95adbb23-b4fd-5639-9d2e-d4116dca9439

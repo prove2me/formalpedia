@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_d1.hex_e2.Thm_TargetedSamplers_Supplement_theorem_6_3
 -- name    : TargetedSamplers.Supplement.theorem_6_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T02:15:57.527214+00:00
 -- url     : https://prove2.me/theorems/d1e25bd7-a5f2-4e94-8b1a-77be288c81f9
 -- title:

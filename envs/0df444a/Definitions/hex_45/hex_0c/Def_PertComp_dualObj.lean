@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_45.hex_0c.Def_PertComp_dualObj
 -- name    : PertComp_dualObj
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:14:00.11626+00:00
 -- url     : https://prove2.me/theorems/450c72be-9cfa-4e54-959c-ef4a56cf4b0f
 -- title:

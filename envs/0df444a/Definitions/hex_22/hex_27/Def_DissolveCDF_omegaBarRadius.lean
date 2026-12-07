@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_22.hex_27.Def_DissolveCDF_omegaBarRadius
 -- name    : DissolveCDF_omegaBarRadius
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:35:09.21718+00:00
 -- url     : https://prove2.me/theorems/22275805-d1f4-4783-8333-a8b1f8d92b3f
 -- title:

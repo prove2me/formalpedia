@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b3.hex_3c.Def_KempeCloning_ham
 -- name    : KempeCloning_ham
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T15:24:09.180318+00:00
 -- url     : https://prove2.me/theorems/b33cf34b-a70f-4e28-9923-04961a1bbf06
 -- title:

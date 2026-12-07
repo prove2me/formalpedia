@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_bd.Thm_GlobalTheory_T_thetaChainStepVector_localPureTensor
 -- name    : GlobalTheory.T.thetaChainStepVector_localPureTensor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T04:12:59.144192+00:00
 -- url     : https://prove2.me/theorems/5bbd3023-62d0-5294-8290-e41d0962f522

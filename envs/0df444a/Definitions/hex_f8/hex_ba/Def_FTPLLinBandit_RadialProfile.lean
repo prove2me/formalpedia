@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f8.hex_ba.Def_FTPLLinBandit_RadialProfile
 -- name    : FTPLLinBandit_RadialProfile
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T00:00:17.742058+00:00
 -- url     : https://prove2.me/theorems/f8ba4c2d-221a-4429-b7e1-d8a20d46ccf5
 -- title:

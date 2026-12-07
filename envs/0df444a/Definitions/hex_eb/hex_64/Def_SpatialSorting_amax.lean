@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_eb.hex_64.Def_SpatialSorting_amax
 -- name    : SpatialSorting_amax
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:39:38.71455+00:00
 -- url     : https://prove2.me/theorems/eb642adf-baf8-4da0-abb4-fe655d693be9
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_2e.hex_3e.Def_BindingEntChannels_IsBindingEntanglementChannel
 -- name    : BindingEntChannels_IsBindingEntanglementChannel
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:41:01.769624+00:00
 -- url     : https://prove2.me/theorems/2e3e80c6-decd-4b27-82f6-13da8a05547b
 -- title:

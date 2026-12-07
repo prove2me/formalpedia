@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_06.Thm_GlobalTheory_BcSpeh_bcSpeh_of_baseChange
 -- name    : GlobalTheory.BcSpeh.bcSpeh_of_baseChange
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T00:33:23.543114+00:00
 -- url     : https://prove2.me/theorems/4506635d-63ac-5126-aba6-68b1c5a32ab8

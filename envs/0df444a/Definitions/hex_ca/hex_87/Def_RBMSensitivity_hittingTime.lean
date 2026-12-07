@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ca.hex_87.Def_RBMSensitivity_hittingTime
 -- name    : RBMSensitivity_hittingTime
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:28:26.732996+00:00
 -- url     : https://prove2.me/theorems/ca8724a2-4a4e-4e14-91f5-fe226271ab3e
 -- title:

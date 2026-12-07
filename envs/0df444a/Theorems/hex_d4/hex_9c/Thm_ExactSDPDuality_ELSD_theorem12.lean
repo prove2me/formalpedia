@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_9c.Thm_ExactSDPDuality_ELSD_theorem12
 -- name    : ExactSDPDuality.ELSD.theorem12
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-09-27T00:19:43.551835+00:00
 -- url     : https://prove2.me/theorems/d49cf192-1301-4b64-9bd5-42295476fde9

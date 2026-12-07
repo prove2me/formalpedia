@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_f6.Thm_GlobalTheory_Mem_Th_exists_isAdelicChain
 -- name    : GlobalTheory.Mem.Th.exists_isAdelicChain
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:46:26.274085+00:00
 -- url     : https://prove2.me/theorems/88f6b48e-7157-54a2-a38f-b322901e8306

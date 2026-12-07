@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e9.hex_04.Def_MatrixLeeSidford_Supplement_centerState
 -- name    : MatrixLeeSidford_Supplement_centerState
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T15:18:00.513693+00:00
 -- url     : https://prove2.me/theorems/e904260a-b276-4918-a670-cab1f30fcf66
 -- title:

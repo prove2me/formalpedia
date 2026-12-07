@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_4d.Thm_GlobalTheory_CompanionTheory_WeilSiegel_StageAbs_stages_abstract
 -- name    : GlobalTheory.CompanionTheory.WeilSiegel.StageAbs.stages_abstract
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T04:30:47.755314+00:00
 -- url     : https://prove2.me/theorems/7b4dcf43-abe7-547b-944c-714b7432d5b3

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_50.Thm_GlobalTheory_FourierIsolation_tsum_meanExp
 -- name    : GlobalTheory.FourierIsolation.tsum_meanExp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:36:54.759463+00:00
 -- url     : https://prove2.me/theorems/0d50322f-3fa2-51a9-816f-8d6cd7ef1822

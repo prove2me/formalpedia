@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_3c.hex_f9.Thm_KnapsackFacets_lemma_1
 -- name    : KnapsackFacets.lemma_1
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:13:26.944001+00:00
 -- url     : https://prove2.me/theorems/3cf9810f-cc17-468f-b8c6-07185bd5e86c
 -- title:

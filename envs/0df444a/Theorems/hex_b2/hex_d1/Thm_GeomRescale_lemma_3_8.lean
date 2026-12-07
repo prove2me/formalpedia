@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_b2.hex_d1.Thm_GeomRescale_lemma_3_8
 -- name    : GeomRescale.lemma_3_8
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:17:59.597798+00:00
 -- url     : https://prove2.me/theorems/b2d16b26-9cae-457b-8b2b-f1ee66a2e480
 -- title:

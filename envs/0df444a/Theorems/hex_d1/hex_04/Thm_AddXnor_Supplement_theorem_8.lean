@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_d1.hex_04.Thm_AddXnor_Supplement_theorem_8
 -- name    : AddXnor.Supplement.theorem_8
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-17T01:34:52.728945+00:00
 -- url     : https://prove2.me/theorems/d104e235-366f-406d-99d7-fd3647591cb6
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_45.hex_15.Def_AggStatePG_Supplement_IsWLSFit
 -- name    : AggStatePG_Supplement_IsWLSFit
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-27T03:21:37.299797+00:00
 -- url     : https://prove2.me/theorems/45150e55-ef73-4acd-9ad6-fce091611370
 -- title:

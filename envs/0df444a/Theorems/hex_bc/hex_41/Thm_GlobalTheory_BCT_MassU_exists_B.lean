@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_41.Thm_GlobalTheory_BCT_MassU_exists_B
 -- name    : GlobalTheory.BCT.MassU.exists_B
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-05T23:31:14.135048+00:00
 -- url     : https://prove2.me/theorems/bc41b1e0-1ce1-5838-a33c-c2ed0ea0ca63

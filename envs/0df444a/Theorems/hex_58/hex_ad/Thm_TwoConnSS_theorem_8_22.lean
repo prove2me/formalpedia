@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_58.hex_ad.Thm_TwoConnSS_theorem_8_22
 -- name    : TwoConnSS.theorem_8_22
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T04:49:33.073071+00:00
 -- url     : https://prove2.me/theorems/58ad9a68-82b6-419d-a5ca-ca2bb8e61958
 -- title:

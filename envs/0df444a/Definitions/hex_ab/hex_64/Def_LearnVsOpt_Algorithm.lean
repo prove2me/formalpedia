@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ab.hex_64.Def_LearnVsOpt_Algorithm
 -- name    : LearnVsOpt_Algorithm
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T11:05:59.167489+00:00
 -- url     : https://prove2.me/theorems/ab64853a-9a47-47b7-980f-468755868099
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_8a.Thm_GlobalTheory_KTowerPlane_exists_hyperbolic_split
 -- name    : GlobalTheory.KTowerPlane.exists_hyperbolic_split
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T03:57:51.63348+00:00
 -- url     : https://prove2.me/theorems/d08a1a0c-f47c-5af4-98ee-28431c208e52

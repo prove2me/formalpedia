@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_f3.hex_71.Thm_DPVerify_theorem_4_1
 -- name    : DPVerify.theorem_4_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T07:54:36.570303+00:00
 -- url     : https://prove2.me/theorems/f3719876-45dc-4ab9-9dc4-efd9e8aaf2cb
 -- title:

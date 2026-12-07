@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_94.hex_75.Def_DynTradeFinance_ValueOfDTF
 -- name    : DynTradeFinance_ValueOfDTF
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:20:31.492644+00:00
 -- url     : https://prove2.me/theorems/9475490f-7066-4ad1-b82b-3b9e9a9c0136
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_15.hex_fa.Thm_TwoFoldOPI_Supplement_theorem_12_2
 -- name    : TwoFoldOPI.Supplement.theorem_12_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T14:14:31.544649+00:00
 -- url     : https://prove2.me/theorems/15fa78b6-fb75-47ac-ae92-591b91058708
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_27.hex_a5.Def_StochAutoreg_isolate
 -- name    : StochAutoreg_isolate
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:17:29.90162+00:00
 -- url     : https://prove2.me/theorems/27a5d8fe-4e1b-41fb-8f48-3f7ccdbe1c90
 -- title:

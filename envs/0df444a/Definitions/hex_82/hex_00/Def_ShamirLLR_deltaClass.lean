@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_82.hex_00.Def_ShamirLLR_deltaClass
 -- name    : ShamirLLR_deltaClass
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T08:26:50.302145+00:00
 -- url     : https://prove2.me/theorems/82003604-afa8-4df8-ab77-406b23b75e79
 -- title:

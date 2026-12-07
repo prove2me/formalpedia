@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_81.hex_c9.Def_ShortBroadcastDom_HasSlack
 -- name    : ShortBroadcastDom_HasSlack
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T07:25:34.863632+00:00
 -- url     : https://prove2.me/theorems/81c9e319-3c48-477e-bf9a-1a1ef70b08fa
 -- title:

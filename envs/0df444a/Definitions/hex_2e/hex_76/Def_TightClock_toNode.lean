@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_2e.hex_76.Def_TightClock_toNode
 -- name    : TightClock_toNode
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T05:04:37.214126+00:00
 -- url     : https://prove2.me/theorems/2e766bd1-c102-4b37-a753-db7b4accd0f7
 -- title:

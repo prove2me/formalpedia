@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b7.hex_65.Def_GradedReserve_Supplement_exampleDensity
 -- name    : GradedReserve_Supplement_exampleDensity
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T03:47:05.469581+00:00
 -- url     : https://prove2.me/theorems/b765f168-49d6-4bf5-83d0-c7fbfe6cccfd
 -- title:

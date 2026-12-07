@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a5.hex_25.Def_LoPopescuCC_Dilution_singletPow
 -- name    : LoPopescuCC_Dilution_singletPow
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:41:11.21493+00:00
 -- url     : https://prove2.me/theorems/a525c94b-8106-499a-8996-e7acdd4b03e5
 -- title:

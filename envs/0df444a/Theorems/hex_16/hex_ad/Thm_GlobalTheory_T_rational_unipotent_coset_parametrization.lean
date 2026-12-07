@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_ad.Thm_GlobalTheory_T_rational_unipotent_coset_parametrization
 -- name    : GlobalTheory.T.rational_unipotent_coset_parametrization
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:10:42.239083+00:00
 -- url     : https://prove2.me/theorems/16ad93cd-2142-582f-b860-8c03bd0126f3

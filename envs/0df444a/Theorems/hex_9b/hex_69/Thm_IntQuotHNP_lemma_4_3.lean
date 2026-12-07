@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_9b.hex_69.Thm_IntQuotHNP_lemma_4_3
 -- name    : IntQuotHNP.lemma_4_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:53:57.83255+00:00
 -- url     : https://prove2.me/theorems/9b698693-f1dc-4447-84bb-bee79f19a368
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_cc.hex_5a.Def_MaxCompForest_encFactorIn
 -- name    : MaxCompForest_encFactorIn
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T06:37:42.105102+00:00
 -- url     : https://prove2.me/theorems/cc5a92d6-cab8-4b77-831a-7a48a567e91e
 -- title:

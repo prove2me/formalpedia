@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_1a.hex_fe.Def_TightClock_nodeSet
 -- name    : TightClock_nodeSet
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T05:08:53.75675+00:00
 -- url     : https://prove2.me/theorems/1afe1a03-ffe1-430f-b0ac-6a7660217451
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_2c.hex_13.Def_RollingProbeQN_Convex_epsOutput
 -- name    : RollingProbeQN_Convex_epsOutput
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:27:07.323271+00:00
 -- url     : https://prove2.me/theorems/2c138ad1-38bc-49b4-91ee-3e3ab413d3ea
 -- title:

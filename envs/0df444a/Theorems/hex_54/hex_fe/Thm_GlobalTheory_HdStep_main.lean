@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_fe.Thm_GlobalTheory_HdStep_main
 -- name    : GlobalTheory.HdStep.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:38:08.818475+00:00
 -- url     : https://prove2.me/theorems/54fe10bd-a0d4-5490-8f9e-3da7b2c898bd

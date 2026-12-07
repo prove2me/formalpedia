@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_e4.Thm_GlobalTheory_BCT_UnitStable_exists_isSection
 -- name    : GlobalTheory.BCT.UnitStable.exists_isSection
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:21:46.048644+00:00
 -- url     : https://prove2.me/theorems/89e4d13d-b812-5b15-8445-fce147a80de3

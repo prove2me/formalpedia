@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_1b.Thm_GlobalTheory_T_exists_kernel_vector_mem_OE_of_frobenius_stable
 -- name    : GlobalTheory.T.exists_kernel_vector_mem_OE_of_frobenius_stable
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T04:09:20.3613+00:00
 -- url     : https://prove2.me/theorems/1c1b4551-bbe0-5677-8f3f-c93b7cc6daea

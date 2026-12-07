@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_85.Thm_PositivityTheory_Rg_BcB_G3_struct_pf
 -- name    : PositivityTheory.Rg.BcB.G3.struct_pf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:31:24.435469+00:00
 -- url     : https://prove2.me/theorems/0c85acda-96eb-5570-98da-61c2f3bcd149

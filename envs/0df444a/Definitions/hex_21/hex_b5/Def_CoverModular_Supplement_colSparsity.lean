@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_21.hex_b5.Def_CoverModular_Supplement_colSparsity
 -- name    : CoverModular_Supplement_colSparsity
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-27T01:15:38.134582+00:00
 -- url     : https://prove2.me/theorems/21b57a7b-8f30-5f45-8160-e01a4e142d70
 -- title:

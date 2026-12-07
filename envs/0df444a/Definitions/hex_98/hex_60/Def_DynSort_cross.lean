@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_98.hex_60.Def_DynSort_cross
 -- name    : DynSort_cross
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:33:09.806922+00:00
 -- url     : https://prove2.me/theorems/9860b97c-4b3b-4884-9178-cbecb53b7486
 -- title:

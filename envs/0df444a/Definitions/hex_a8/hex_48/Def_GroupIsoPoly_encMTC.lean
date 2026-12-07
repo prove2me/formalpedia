@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a8.hex_48.Def_GroupIsoPoly_encMTC
 -- name    : GroupIsoPoly_encMTC
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T02:53:27.960676+00:00
 -- url     : https://prove2.me/theorems/a8483849-fe9b-4cf8-b5e6-2f5f3dec14e0
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c6.hex_6e.Def_SharedControl_Ps
 -- name    : SharedControl_Ps
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T18:07:39.535018+00:00
 -- url     : https://prove2.me/theorems/c66eaa91-aa1c-4711-82cb-db207f266d40
 -- title:

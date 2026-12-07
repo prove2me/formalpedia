@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_6b.hex_6f.Def_TwoFoldOPI_expectedCost
 -- name    : TwoFoldOPI_expectedCost
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:45:55.757058+00:00
 -- url     : https://prove2.me/theorems/6b6fe1e4-0566-4fa7-bb91-d284bea41e39
 -- title:

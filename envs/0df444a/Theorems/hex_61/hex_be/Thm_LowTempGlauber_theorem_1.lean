@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_61.hex_be.Thm_LowTempGlauber_theorem_1
 -- name    : LowTempGlauber.theorem_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:27:27.371424+00:00
 -- url     : https://prove2.me/theorems/61be23fe-270a-4631-9628-c68e30858e91
 -- title:

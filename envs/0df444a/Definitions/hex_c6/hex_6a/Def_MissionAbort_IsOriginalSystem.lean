@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c6.hex_6a.Def_MissionAbort_IsOriginalSystem
 -- name    : MissionAbort_IsOriginalSystem
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:51:14.960302+00:00
 -- url     : https://prove2.me/theorems/c66ad377-5d50-4098-b29c-30c4a8997b4c
 -- title:

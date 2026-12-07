@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_38.hex_6d.Thm_AdvanceSellDistress_lemma_A5
 -- name    : AdvanceSellDistress.lemma_A5
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:25:23.511001+00:00
 -- url     : https://prove2.me/theorems/386d1c27-7b3c-4a4c-8174-d4ef4bc08b13
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_95.hex_1d.Def_GreedyReusableNet_DecayingAvailability
 -- name    : GreedyReusableNet_DecayingAvailability
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T13:35:44.450428+00:00
 -- url     : https://prove2.me/theorems/951d1b27-fe6c-4753-80e3-d12d05c7ec1f
 -- title:

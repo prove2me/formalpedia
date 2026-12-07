@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_1c.Thm_PositivityTheory_SiegelWeilFormula_Kdil_weight_factor_eq_automorphy
 -- name    : PositivityTheory.SiegelWeilFormula.Kdil.weight_factor_eq_automorphy
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:35:33.663644+00:00
 -- url     : https://prove2.me/theorems/0e1ce37e-ecab-53a1-8bce-f0432972a8e6

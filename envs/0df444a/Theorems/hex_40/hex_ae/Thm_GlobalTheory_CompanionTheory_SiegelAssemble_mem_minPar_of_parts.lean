@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_ae.Thm_GlobalTheory_CompanionTheory_SiegelAssemble_mem_minPar_of_parts
 -- name    : GlobalTheory.CompanionTheory.SiegelAssemble.mem_minPar_of_parts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:25:56.518579+00:00
 -- url     : https://prove2.me/theorems/40ae1965-2280-5792-b909-94ab05325813

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_6b.hex_aa.Thm_LinfContractionFP_eq_9
 -- name    : LinfContractionFP.eq_9
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T12:14:29.713692+00:00
 -- url     : https://prove2.me/theorems/6baa4637-0ae3-456e-96f2-b1ad483acbdb
 -- title:

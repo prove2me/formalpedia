@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_7d.Thm_GlobalTheory_T_isRealLine_blockEmbedding_exp_infinitePlace
 -- name    : GlobalTheory.T.isRealLine_blockEmbedding_exp_infinitePlace
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T06:52:33.328556+00:00
 -- url     : https://prove2.me/theorems/6f7da948-35e4-5203-804a-ab6d6af298fd

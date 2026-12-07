@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ca.hex_33.Def_LindbladShallow_Supplement_simulator
 -- name    : LindbladShallow_Supplement_simulator
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T14:23:31.139847+00:00
 -- url     : https://prove2.me/theorems/ca33684c-1fd9-4a91-a4c1-d2d89ea96a07
 -- title:

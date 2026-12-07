@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_09.Thm_GlobalTheory_PushGenRank_isClosedMap_of_surface
 -- name    : GlobalTheory.PushGenRank.isClosedMap_of_surface
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:52:32.123082+00:00
 -- url     : https://prove2.me/theorems/ac090ce2-5a85-5db4-8166-11912f91b51c

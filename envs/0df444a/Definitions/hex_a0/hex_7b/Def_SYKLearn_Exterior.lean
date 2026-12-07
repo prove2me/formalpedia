@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a0.hex_7b.Def_SYKLearn_Exterior
 -- name    : SYKLearn_Exterior
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:15:11.540369+00:00
 -- url     : https://prove2.me/theorems/a07bc185-b3a5-4fc4-8c48-ad9b68d51181
 -- title:

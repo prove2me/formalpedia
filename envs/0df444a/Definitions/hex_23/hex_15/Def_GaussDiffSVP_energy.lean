@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_23.hex_15.Def_GaussDiffSVP_energy
 -- name    : GaussDiffSVP_energy
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:57:54.353315+00:00
 -- url     : https://prove2.me/theorems/2315c1a9-7fd7-4d5b-b6d2-33469f133d6a
 -- title:

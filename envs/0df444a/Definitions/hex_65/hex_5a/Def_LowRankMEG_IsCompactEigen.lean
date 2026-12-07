@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_65.hex_5a.Def_LowRankMEG_IsCompactEigen
 -- name    : LowRankMEG_IsCompactEigen
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:49:22.627984+00:00
 -- url     : https://prove2.me/theorems/655a15de-2ea7-4356-b428-1e46ad542588
 -- title:

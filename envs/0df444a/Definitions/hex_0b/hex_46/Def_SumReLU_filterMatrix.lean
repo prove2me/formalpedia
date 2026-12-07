@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0b.hex_46.Def_SumReLU_filterMatrix
 -- name    : SumReLU_filterMatrix
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T08:26:22.588601+00:00
 -- url     : https://prove2.me/theorems/0b46fa24-07e5-4969-a2dd-a816911a32bf
 -- title:

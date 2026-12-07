@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_b4.hex_f3.Thm_SKWeakPoincare_lemma_3_5
 -- name    : SKWeakPoincare.lemma_3_5
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T00:41:25.887661+00:00
 -- url     : https://prove2.me/theorems/b4f3d66f-41dd-4f6a-9bce-7078ad853163
 -- title:

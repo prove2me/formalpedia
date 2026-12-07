@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_11.hex_61.Thm_RegevRecon_corollary_3
 -- name    : RegevRecon.corollary_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:06:34.342959+00:00
 -- url     : https://prove2.me/theorems/11615d6f-5a3d-4061-aa32-9b0e513dc27a
 -- title:

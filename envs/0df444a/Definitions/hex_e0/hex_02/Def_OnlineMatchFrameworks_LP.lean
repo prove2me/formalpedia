@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e0.hex_02.Def_OnlineMatchFrameworks_LP
 -- name    : OnlineMatchFrameworks_LP
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T05:30:55.810063+00:00
 -- url     : https://prove2.me/theorems/e0022476-f79e-4437-b137-f7bfde388795
 -- title:

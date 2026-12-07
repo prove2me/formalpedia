@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f8.hex_31.Def_RobustToDynamics_LPInst
 -- name    : RobustToDynamics_LPInst
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:36:39.075985+00:00
 -- url     : https://prove2.me/theorems/f831eb50-2ff3-485e-bb7c-619d9d08e2d9
 -- title:

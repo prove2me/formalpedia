@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_5c.Thm_GlobalTheory_CoordPowScale_sigmaFinite_smul_of_ne_top
 -- name    : GlobalTheory.CoordPowScale.sigmaFinite_smul_of_ne_top
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:34:06.920904+00:00
 -- url     : https://prove2.me/theorems/475c7589-cb60-5e3b-8154-ac98f89fb3d6

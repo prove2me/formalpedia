@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_26.hex_e0.Def_OptGaussTomo_Supplement_purifBlock
 -- name    : OptGaussTomo_Supplement_purifBlock
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T02:46:00.837738+00:00
 -- url     : https://prove2.me/theorems/26e05697-c592-4579-abfb-e6f7e6190105
 -- title:

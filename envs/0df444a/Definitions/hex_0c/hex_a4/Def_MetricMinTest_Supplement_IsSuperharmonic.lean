@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0c.hex_a4.Def_MetricMinTest_Supplement_IsSuperharmonic
 -- name    : MetricMinTest_Supplement_IsSuperharmonic
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T02:37:32.466214+00:00
 -- url     : https://prove2.me/theorems/0ca4fc00-15fb-47ce-a0f7-28c0a97a5149
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_6d.Thm_P2M_UpperTheory_GalN_V_end1W__01cad7cde719
 -- name    : P2M_UpperTheory_GalN_V_end1W__01cad7cde719
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:33:09.481073+00:00
 -- url     : https://prove2.me/theorems/8f6d2d66-746a-5981-acb6-fb4397221c27

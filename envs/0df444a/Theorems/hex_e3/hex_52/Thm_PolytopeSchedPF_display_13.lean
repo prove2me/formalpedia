@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_e3.hex_52.Thm_PolytopeSchedPF_display_13
 -- name    : PolytopeSchedPF.display_13
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:20:44.523101+00:00
 -- url     : https://prove2.me/theorems/e3527f00-f1d5-4479-8246-59ac7394ac93
 -- title:

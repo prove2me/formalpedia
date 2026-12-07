@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_aa.hex_02.Def_AutoQMem_Lindblad_LogicalQubit_codeInner
 -- name    : AutoQMem_Lindblad_LogicalQubit_codeInner
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:59:42.944053+00:00
 -- url     : https://prove2.me/theorems/aa028852-c044-4b24-b876-662d2ec1221a
 -- title:

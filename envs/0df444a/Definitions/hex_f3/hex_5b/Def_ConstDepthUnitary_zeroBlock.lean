@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f3.hex_5b.Def_ConstDepthUnitary_zeroBlock
 -- name    : ConstDepthUnitary_zeroBlock
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:47:07.413979+00:00
 -- url     : https://prove2.me/theorems/f35b1f0e-7cb3-4dcb-9013-deaf5650b266
 -- title:

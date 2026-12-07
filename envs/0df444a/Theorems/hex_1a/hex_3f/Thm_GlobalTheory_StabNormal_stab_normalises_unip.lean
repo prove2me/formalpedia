@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_3f.Thm_GlobalTheory_StabNormal_stab_normalises_unip
 -- name    : GlobalTheory.StabNormal.stab_normalises_unip
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:15:35.538012+00:00
 -- url     : https://prove2.me/theorems/1a3f8027-a601-57fc-9927-8c673f372eb8

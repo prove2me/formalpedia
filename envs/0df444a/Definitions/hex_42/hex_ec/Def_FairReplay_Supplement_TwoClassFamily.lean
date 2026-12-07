@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_42.hex_ec.Def_FairReplay_Supplement_TwoClassFamily
 -- name    : FairReplay_Supplement_TwoClassFamily
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T13:47:31.73807+00:00
 -- url     : https://prove2.me/theorems/42ece711-fc52-4b0c-bf2e-7d03561f29f6
 -- title:

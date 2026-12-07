@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f2.hex_bd.Def_RandTreeUniv_InT1
 -- name    : RandTreeUniv_InT1
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T23:11:15.450551+00:00
 -- url     : https://prove2.me/theorems/f2bdcdf0-290d-411f-8916-0070dc96b2c1
 -- title:

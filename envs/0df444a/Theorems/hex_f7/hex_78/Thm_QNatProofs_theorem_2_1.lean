@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_f7.hex_78.Thm_QNatProofs_theorem_2_1
 -- name    : QNatProofs.theorem_2_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T22:04:50.704338+00:00
 -- url     : https://prove2.me/theorems/f77894a2-0069-4a5c-b6b6-95bdb3904598
 -- title:

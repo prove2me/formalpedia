@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_21.hex_50.Def_SYKCavity_Correlator
 -- name    : SYKCavity_Correlator
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:34:30.906067+00:00
 -- url     : https://prove2.me/theorems/21505841-342d-4a53-8cec-9b281a2a7c4c
 -- title:

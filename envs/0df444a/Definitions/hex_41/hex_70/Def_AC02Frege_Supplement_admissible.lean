@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_41.hex_70.Def_AC02Frege_Supplement_admissible
 -- name    : AC02Frege_Supplement_admissible
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T19:57:25.636504+00:00
 -- url     : https://prove2.me/theorems/41705957-347e-4895-b428-e730e66c3f6b
 -- title:

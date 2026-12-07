@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d6.hex_b2.Def_MaxMinFracSched_hardPrefix
 -- name    : MaxMinFracSched_hardPrefix
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:22:46.110287+00:00
 -- url     : https://prove2.me/theorems/d6b2e642-6294-4b55-825e-aaa735c9d547
 -- title:

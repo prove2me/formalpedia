@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_c7.Thm_GlobalTheory_T_norm_unitaryZetaSum_trivialBound_sub_one_le
 -- name    : GlobalTheory.T.norm_unitaryZetaSum_trivialBound_sub_one_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:07:46.807139+00:00
 -- url     : https://prove2.me/theorems/37c7410d-cb4d-5f6f-96cb-52cdd0974236

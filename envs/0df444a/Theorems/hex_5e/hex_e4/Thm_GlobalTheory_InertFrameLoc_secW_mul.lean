@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_e4.Thm_GlobalTheory_InertFrameLoc_secW_mul
 -- name    : GlobalTheory.InertFrameLoc.secW_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:47:27.360371+00:00
 -- url     : https://prove2.me/theorems/5ee46875-217f-517c-8ea8-8ce86b999429

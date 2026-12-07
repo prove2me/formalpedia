@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_db.hex_37.Thm_AgnHalfMem_theorem_2_2
 -- name    : AgnHalfMem.theorem_2_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T09:13:11.560071+00:00
 -- url     : https://prove2.me/theorems/db373847-fa6f-4163-878a-084d89735b1a
 -- title:

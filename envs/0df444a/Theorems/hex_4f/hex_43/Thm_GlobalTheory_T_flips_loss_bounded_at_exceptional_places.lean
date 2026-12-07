@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_43.Thm_GlobalTheory_T_flips_loss_bounded_at_exceptional_places
 -- name    : GlobalTheory.T.flips_loss_bounded_at_exceptional_places
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T05:03:30.633359+00:00
 -- url     : https://prove2.me/theorems/4f436e1a-6cac-51b3-a0f5-773dcc384cbf

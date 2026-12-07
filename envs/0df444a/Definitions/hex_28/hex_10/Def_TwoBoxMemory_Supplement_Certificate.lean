@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_28.hex_10.Def_TwoBoxMemory_Supplement_Certificate
 -- name    : TwoBoxMemory_Supplement_Certificate
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T10:12:39.556862+00:00
 -- url     : https://prove2.me/theorems/2810b717-0588-441d-8728-7292bdfe023f
 -- title:

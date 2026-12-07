@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d8.hex_8c.Def_LeGallBrownianMap_cq
 -- name    : LeGallBrownianMap_cq
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:35:59.161439+00:00
 -- url     : https://prove2.me/theorems/d88ca9ef-4d7f-494c-bf16-77ec19cb719d
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_46.Thm_GlobalTheory_WtClass_trGL_mul
 -- name    : GlobalTheory.WtClass.trGL_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:18:48.059015+00:00
 -- url     : https://prove2.me/theorems/fc466ca0-a039-5d0d-8bca-2be52433b166

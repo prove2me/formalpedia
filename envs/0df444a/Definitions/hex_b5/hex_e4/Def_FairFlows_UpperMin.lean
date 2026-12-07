@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b5.hex_e4.Def_FairFlows_UpperMin
 -- name    : FairFlows_UpperMin
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:16:06.098986+00:00
 -- url     : https://prove2.me/theorems/b5e4a8d2-4eed-4452-9168-1695825c627c
 -- title:

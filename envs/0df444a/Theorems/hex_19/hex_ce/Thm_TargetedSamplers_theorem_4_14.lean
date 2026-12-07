@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_19.hex_ce.Thm_TargetedSamplers_theorem_4_14
 -- name    : TargetedSamplers.theorem_4_14
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T04:07:43.054295+00:00
 -- url     : https://prove2.me/theorems/19ced692-e75f-42d8-bb56-7438ba392689
 -- title:

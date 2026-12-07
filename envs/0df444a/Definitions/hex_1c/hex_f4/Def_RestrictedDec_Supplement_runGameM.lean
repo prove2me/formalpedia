@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_1c.hex_f4.Def_RestrictedDec_Supplement_runGameM
 -- name    : RestrictedDec_Supplement_runGameM
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T13:22:12.130216+00:00
 -- url     : https://prove2.me/theorems/1cf45bda-7f66-46fa-9bc1-5789923d2694
 -- title:

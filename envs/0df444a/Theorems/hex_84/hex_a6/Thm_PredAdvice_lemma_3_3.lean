@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_84.hex_a6.Thm_PredAdvice_lemma_3_3
 -- name    : PredAdvice.lemma_3_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T11:35:44.386601+00:00
 -- url     : https://prove2.me/theorems/84a68d24-de71-4714-b6a1-6333b066a2e5
 -- title:

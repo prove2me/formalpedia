@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_89.hex_d3.Thm_SongZhangKLS_lemma_3_8
 -- name    : SongZhangKLS.lemma_3_8
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T23:06:20.352361+00:00
 -- url     : https://prove2.me/theorems/89d33db6-7940-4415-9c0b-244b2cc27bcb
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f8.hex_3b.Def_CommitFrontRun_Model_frontRunOnPath
 -- name    : CommitFrontRun_Model_frontRunOnPath
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:41:14.497041+00:00
 -- url     : https://prove2.me/theorems/f83bdc15-e13e-4e39-86cb-26dbe163614d
 -- title:

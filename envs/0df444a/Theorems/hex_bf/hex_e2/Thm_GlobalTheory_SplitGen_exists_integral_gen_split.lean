@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_e2.Thm_GlobalTheory_SplitGen_exists_integral_gen_split
 -- name    : GlobalTheory.SplitGen.exists_integral_gen_split
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:03:23.956626+00:00
 -- url     : https://prove2.me/theorems/bfe25935-09cb-547a-a4b9-9466f13ee1aa

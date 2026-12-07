@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_71.Thm_GlobalTheory_VacUniqInert_vac_unique
 -- name    : GlobalTheory.VacUniqInert.vac_unique
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:57:25.111942+00:00
 -- url     : https://prove2.me/theorems/3571ca5c-11ef-5bff-81e8-2d1e5b8c396f

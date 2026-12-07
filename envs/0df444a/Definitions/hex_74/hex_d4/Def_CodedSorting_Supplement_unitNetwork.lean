@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_74.hex_d4.Def_CodedSorting_Supplement_unitNetwork
 -- name    : CodedSorting_Supplement_unitNetwork
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T11:49:45.886401+00:00
 -- url     : https://prove2.me/theorems/74d41cf9-51fd-4da0-839e-b95e2c948991
 -- title:

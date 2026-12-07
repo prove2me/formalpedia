@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7b.hex_4e.Def_MobilePromo_Exploration
 -- name    : MobilePromo_Exploration
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:15:44.330693+00:00
 -- url     : https://prove2.me/theorems/7b4ef67f-fcbf-425d-af72-e647dfb5cb86
 -- title:

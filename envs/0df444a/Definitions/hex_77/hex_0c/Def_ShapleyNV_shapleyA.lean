@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_77.hex_0c.Def_ShapleyNV_shapleyA
 -- name    : ShapleyNV_shapleyA
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:51:54.021083+00:00
 -- url     : https://prove2.me/theorems/770c8e9e-2bd9-4e7f-ab9d-508898666085
 -- title:

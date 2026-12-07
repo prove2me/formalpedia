@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f0.hex_e6.Def_GOLiQ_loynesWait
 -- name    : GOLiQ_loynesWait
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:50:21.615599+00:00
 -- url     : https://prove2.me/theorems/f0e6d89e-17fd-4168-b5e8-5232a7207800
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ea.hex_ef.Def_GaussTesting_testGb0
 -- name    : GaussTesting_testGb0
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:59:41.46743+00:00
 -- url     : https://prove2.me/theorems/eaef537a-c9b5-4421-893f-b39a0c913208
 -- title:

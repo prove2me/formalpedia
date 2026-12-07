@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d7.hex_c5.Def_TightClock_OfferRecord
 -- name    : TightClock_OfferRecord
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T04:38:23.05232+00:00
 -- url     : https://prove2.me/theorems/d7c5fb54-513c-48e7-bc1c-bb461d9827ed
 -- title:

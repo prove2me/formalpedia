@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_49.hex_0f.Def_SConvexGS_IsSubmodular
 -- name    : SConvexGS_IsSubmodular
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T13:26:20.679267+00:00
 -- url     : https://prove2.me/theorems/490fa3e2-e6d5-402c-be21-ce300085d462
 -- title:

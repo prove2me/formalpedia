@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a8.hex_a9.Def_DirTeleMC_Supplement_IsRootPathSeparable
 -- name    : DirTeleMC_Supplement_IsRootPathSeparable
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T07:39:21.87151+00:00
 -- url     : https://prove2.me/theorems/a8a9d304-641d-4323-91fc-69f1deb2bb1a
 -- title:

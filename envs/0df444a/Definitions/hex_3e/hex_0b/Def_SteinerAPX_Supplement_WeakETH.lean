@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3e.hex_0b.Def_SteinerAPX_Supplement_WeakETH
 -- name    : SteinerAPX_Supplement_WeakETH
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T00:11:06.166688+00:00
 -- url     : https://prove2.me/theorems/3e0b50e8-5764-47d3-b457-1ec51fb0f15b
 -- title:

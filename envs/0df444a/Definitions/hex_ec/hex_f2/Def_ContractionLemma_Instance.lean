@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ec.hex_f2.Def_ContractionLemma_Instance
 -- name    : ContractionLemma_Instance
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T20:57:30.561059+00:00
 -- url     : https://prove2.me/theorems/ecf2d0e1-f13d-4ece-99dd-a26641cf8484
 -- title:

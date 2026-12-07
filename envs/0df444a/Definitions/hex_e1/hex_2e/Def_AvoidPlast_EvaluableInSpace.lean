@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e1.hex_2e.Def_AvoidPlast_EvaluableInSpace
 -- name    : AvoidPlast_EvaluableInSpace
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T06:47:04.816486+00:00
 -- url     : https://prove2.me/theorems/e12eaef9-4e33-4bf6-9653-e3e5d8355cec
 -- title:

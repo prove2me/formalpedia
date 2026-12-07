@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_37.hex_ba.Thm_PctDistortion_Supplement_theorem_9
 -- name    : PctDistortion.Supplement.theorem_9
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T07:33:13.676388+00:00
 -- url     : https://prove2.me/theorems/37ba999c-d19e-425f-a767-7b8193557ed6
 -- title:

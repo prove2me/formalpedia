@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_81.hex_a5.Thm_ContinualCounting_lemma_5_median_noise_bound
 -- name    : ContinualCounting.lemma_5_median_noise_bound
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:45:43.43348+00:00
 -- url     : https://prove2.me/theorems/81a5393c-9373-471e-a946-82aa8b4afa6e
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_b6.Thm_UpperTheory_GalS_nc_of_roots
 -- name    : UpperTheory.GalS.nc_of_roots
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:37:06.576323+00:00
 -- url     : https://prove2.me/theorems/1ab6e7d6-3887-554a-9405-0ad9832c7d50

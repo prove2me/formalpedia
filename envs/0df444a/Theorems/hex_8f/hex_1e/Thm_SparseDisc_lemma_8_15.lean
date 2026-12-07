@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_8f.hex_1e.Thm_SparseDisc_lemma_8_15
 -- name    : SparseDisc.lemma_8_15
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:54:31.199064+00:00
 -- url     : https://prove2.me/theorems/8f1ea59a-27b8-4eac-b4c6-9ed54eb893f9
 -- title:

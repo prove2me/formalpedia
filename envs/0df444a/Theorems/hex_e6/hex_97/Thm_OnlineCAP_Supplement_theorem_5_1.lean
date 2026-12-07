@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_e6.hex_97.Thm_OnlineCAP_Supplement_theorem_5_1
 -- name    : OnlineCAP.Supplement.theorem_5_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T07:23:17.666195+00:00
 -- url     : https://prove2.me/theorems/e697f2ea-70d0-4eba-ab53-e6b534bf94df
 -- title:

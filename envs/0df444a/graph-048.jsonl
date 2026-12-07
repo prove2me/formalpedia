@@ -11669,10 +11669,10 @@
 {"parent": "ThreeSum.LightBlockSourceCatalogProgram.program_length", "child": "Submission_ThreeSum_LightBlockSourceBatchProgram", "via": ["solution", "statement"]}
 {"parent": "ThreeSum.LightBlockSourceCatalogProgram.program_length", "child": "Submission_ThreeSum_LightBlockSourceCatalog", "via": ["solution", "statement"]}
 {"parent": "ThreeSum.LightBlockSourceCatalogProgram.program_length", "child": "Submission_ThreeSum_LightBlockSourceCatalogProgram", "via": ["solution", "statement"]}
-{"parent": "ThreeSum.LightBlockSourceCatalogProgram.program_length", "child": "ThreeSum.LightBlockSourceBatchProgram.program_length", "via": ["statement"]}
-{"parent": "ThreeSum.LightBlockSourceCatalogProgram.program_length", "child": "ThreeSum.LightBlockSourceRetainedProgram.program_length", "via": ["statement"]}
-{"parent": "ThreeSum.LightBlockSourceCatalogProgram.program_length", "child": "ThreeSum.LightSourceOccurrenceArray.program_length", "via": ["statement"]}
-{"parent": "ThreeSum.LightBlockSourceCatalogProgram.program_length", "child": "ThreeSum.LightSourceRetainedStages.program_length", "via": ["statement"]}
+{"parent": "ThreeSum.LightBlockSourceCatalogProgram.program_length", "child": "ThreeSum.LightBlockSourceBatchProgram.program_length", "via": ["solution", "statement"]}
+{"parent": "ThreeSum.LightBlockSourceCatalogProgram.program_length", "child": "ThreeSum.LightBlockSourceRetainedProgram.program_length", "via": ["solution", "statement"]}
+{"parent": "ThreeSum.LightBlockSourceCatalogProgram.program_length", "child": "ThreeSum.LightSourceOccurrenceArray.program_length", "via": ["solution", "statement"]}
+{"parent": "ThreeSum.LightBlockSourceCatalogProgram.program_length", "child": "ThreeSum.LightSourceRetainedStages.program_length", "via": ["solution", "statement"]}
 {"parent": "ThreeSum.LightBlockSourceCatalogProgram.time_bound", "child": "APSPSource_RemainingDefinitions", "via": ["solution", "statement"]}
 {"parent": "ThreeSum.LightBlockSourceCatalogProgram.time_bound", "child": "APSPSource_ThreeSumApsp_Lang_Logic", "via": ["solution", "statement"]}
 {"parent": "ThreeSum.LightBlockSourceCatalogProgram.time_bound", "child": "APSPSource_ThreeSumApsp_Lang_Regions", "via": ["solution", "statement"]}
@@ -12125,7 +12125,7 @@
 {"parent": "ThreeSum.LightBlockSourceRetainedHost.Procs.meets_w3sum_ac885d1", "child": "WeightedCache3SUM_Alias_f8e3ce9eb3f48862", "via": ["solution", "statement"]}
 {"parent": "ThreeSum.LightBlockSourceRetainedProgram.program_length", "child": "Submission_ThreeSum_LightBlockSourceRetainedHost", "via": ["solution", "statement"]}
 {"parent": "ThreeSum.LightBlockSourceRetainedProgram.program_length", "child": "Submission_ThreeSum_LightBlockSourceRetainedProgram", "via": ["solution", "statement"]}
-{"parent": "ThreeSum.LightBlockSourceRetainedProgram.program_length", "child": "ThreeSum.LightSourceRetainedStages.program_length", "via": ["statement"]}
+{"parent": "ThreeSum.LightBlockSourceRetainedProgram.program_length", "child": "ThreeSum.LightSourceRetainedStages.program_length", "via": ["solution", "statement"]}
 {"parent": "ThreeSum.LightBlockSourceRetainedProgram.time_bound", "child": "Submission_ThreeSum_LightBlockSourceRetainedHost", "via": ["solution", "statement"]}
 {"parent": "ThreeSum.LightBlockSourceRetainedProgram.time_bound", "child": "Submission_ThreeSum_LightBlockSourceRetainedProgram", "via": ["solution", "statement"]}
 {"parent": "ThreeSum.LightBlockSourceRetainedProgram.time_bound", "child": "ThreeSum.LightBlockCoefficients.time_bound", "via": ["solution", "statement"]}
@@ -13847,7 +13847,7 @@
 {"parent": "ThreeSum.LightColorBands.program_length", "child": "Submission_ThreeSum_ColorBandBounds", "via": ["solution", "statement"]}
 {"parent": "ThreeSum.LightColorBands.program_length", "child": "Submission_ThreeSum_LightColorBands", "via": ["solution", "statement"]}
 {"parent": "ThreeSum.LightColorBands.program_length", "child": "Submission_ThreeSum_LightColorClasses", "via": ["solution", "statement"]}
-{"parent": "ThreeSum.LightColorBands.program_length", "child": "ThreeSum.LightBandPreprocessing.program_length", "via": ["statement"]}
+{"parent": "ThreeSum.LightColorBands.program_length", "child": "ThreeSum.LightBandPreprocessing.program_length", "via": ["solution", "statement"]}
 {"parent": "ThreeSum.LightColorBands.program_meets", "child": "Submission_ThreeSum_ColorBandBounds", "via": ["solution", "statement"]}
 {"parent": "ThreeSum.LightColorBands.program_meets", "child": "Submission_ThreeSum_LightColorBands", "via": ["solution", "statement"]}
 {"parent": "ThreeSum.LightColorBands.program_meets", "child": "Submission_ThreeSum_LightColorClasses", "via": ["solution", "statement"]}
@@ -40671,7 +40671,7 @@
 {"parent": "ThreeSum.LightSourceBucketSetup.program_length", "child": "Submission_ThreeSum_LightSourceBucketBuild", "via": ["solution", "statement"]}
 {"parent": "ThreeSum.LightSourceBucketSetup.program_length", "child": "Submission_ThreeSum_LightSourceBucketSetup", "via": ["solution", "statement"]}
 {"parent": "ThreeSum.LightSourceBucketSetup.program_length", "child": "Submission_ThreeSum_SourceBucketView", "via": ["solution", "statement"]}
-{"parent": "ThreeSum.LightSourceBucketSetup.program_length", "child": "ThreeSum.LightSourceBucketBuild.program_length", "via": ["statement"]}
+{"parent": "ThreeSum.LightSourceBucketSetup.program_length", "child": "ThreeSum.LightSourceBucketBuild.program_length", "via": ["solution", "statement"]}
 {"parent": "ThreeSum.LightSourceBucketSetup.time_bound", "child": "Submission_ThreeSum_LightSourceBucketBuild", "via": ["solution", "statement"]}
 {"parent": "ThreeSum.LightSourceBucketSetup.time_bound", "child": "Submission_ThreeSum_LightSourceBucketSetup", "via": ["solution", "statement"]}
 {"parent": "ThreeSum.LightSourceBucketSetup.time_bound", "child": "Submission_ThreeSum_SourceBucketView", "via": ["solution", "statement"]}

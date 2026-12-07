@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_da.hex_12.Thm_WalkTreeCluster_lemma_7_2
 -- name    : WalkTreeCluster.lemma_7_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T07:56:45.254559+00:00
 -- url     : https://prove2.me/theorems/da124251-e9c2-4fd7-beaa-3ec74000ef72
 -- title:

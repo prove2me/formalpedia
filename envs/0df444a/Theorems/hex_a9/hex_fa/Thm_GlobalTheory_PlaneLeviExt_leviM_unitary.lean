@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_fa.Thm_GlobalTheory_PlaneLeviExt_leviM_unitary
 -- name    : GlobalTheory.PlaneLeviExt.leviM_unitary
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:50:59.278167+00:00
 -- url     : https://prove2.me/theorems/a9fa0dcf-ddd1-5b0c-80c7-42bac989e775

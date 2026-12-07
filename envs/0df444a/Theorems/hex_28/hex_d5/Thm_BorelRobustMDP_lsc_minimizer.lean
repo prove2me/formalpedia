@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_28.hex_d5.Thm_BorelRobustMDP_lsc_minimizer
 -- name    : BorelRobustMDP.lsc_minimizer
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:16:23.991206+00:00
 -- url     : https://prove2.me/theorems/28d55428-e144-429b-a38d-8d54ba2003f2
 -- title:

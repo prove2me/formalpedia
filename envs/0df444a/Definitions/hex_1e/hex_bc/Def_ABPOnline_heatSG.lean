@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_1e.hex_bc.Def_ABPOnline_heatSG
 -- name    : ABPOnline_heatSG
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:53:40.281203+00:00
 -- url     : https://prove2.me/theorems/1ebc14b3-14cb-4646-92d6-c5531ff7c3f5
 -- title:

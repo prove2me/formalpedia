@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e6.hex_1b.Def_DoublyEffIP_Supplement_ppIPP
 -- name    : DoublyEffIP_Supplement_ppIPP
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T01:36:43.223727+00:00
 -- url     : https://prove2.me/theorems/e61b4947-fb58-4444-b0fe-aae9e826c4dc
 -- title:

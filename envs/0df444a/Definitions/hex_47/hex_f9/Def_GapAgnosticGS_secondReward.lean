@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_47.hex_f9.Def_GapAgnosticGS_secondReward
 -- name    : GapAgnosticGS_secondReward
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:31:32.607165+00:00
 -- url     : https://prove2.me/theorems/47f910e7-6709-4984-916f-3d010f3ddbe0
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_cf.Thm_GlobalTheory_TorusPart_Cochar_pull_comp
 -- name    : GlobalTheory.TorusPart.Cochar.pull_comp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-05T22:35:24.714127+00:00
 -- url     : https://prove2.me/theorems/b6cf82fe-a32c-575f-be36-99303bf037bd

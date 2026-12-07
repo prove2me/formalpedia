@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_68.hex_12.Def_LinearChoresCLS_BasicMarket
 -- name    : LinearChoresCLS_BasicMarket
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T21:47:45.646196+00:00
 -- url     : https://prove2.me/theorems/6812a00e-e4d6-4ed4-861a-c3fe683ed245
 -- title:

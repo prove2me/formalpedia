@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_16.hex_a1.Def_CryptoMiningMFG_IsEquilibrium
 -- name    : CryptoMiningMFG_IsEquilibrium
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:00:37.780988+00:00
 -- url     : https://prove2.me/theorems/16a1ff3a-5b87-4091-a819-c13c1b2ecf5b
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c9.hex_7d.Def_HolevoCQ_wordState
 -- name    : HolevoCQ_wordState
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T03:14:27.096974+00:00
 -- url     : https://prove2.me/theorems/c97df4af-b65c-4e8d-a102-aac8d5f346e0
 -- title:

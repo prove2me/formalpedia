@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_13.hex_5b.Def_BauerleRiederMDP_LQ_Supplement_KernelOrderLE
 -- name    : BauerleRiederMDP_LQ_Supplement_KernelOrderLE
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-26T23:20:55.77439+00:00
 -- url     : https://prove2.me/theorems/135b075b-55b2-4a04-bfd8-701053c75295
 -- title:

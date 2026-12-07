@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_97.hex_d0.Thm_BlockchainTFM_lemma_1
 -- name    : BlockchainTFM.lemma_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T14:03:29.713314+00:00
 -- url     : https://prove2.me/theorems/97d0d535-61f8-4a53-af4d-0586114ce22a
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_08.hex_3d.Def_CompetingSellers_revenue
 -- name    : CompetingSellers_revenue
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T03:06:42.794097+00:00
 -- url     : https://prove2.me/theorems/083d00dd-1b47-4702-bc09-567972bcf21f
 -- title:

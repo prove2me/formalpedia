@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_50.hex_7f.Thm_DivideChooseBayes_appendix_c_grid_feasible
 -- name    : DivideChooseBayes.appendix_c_grid_feasible
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:30:15.834409+00:00
 -- url     : https://prove2.me/theorems/507f0bbf-5c5a-46c0-9a97-c244ca94f054
 -- title:

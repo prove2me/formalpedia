@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_79.Thm_GlobalTheory_HCFinU_cmData_starOf_unram
 -- name    : GlobalTheory.HCFinU.cmData_starOf_unram
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T04:59:55.596406+00:00
 -- url     : https://prove2.me/theorems/8579412a-3b31-5be4-875e-d5c54e2ac4fa

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5b.hex_3a.Def_GevreyGibbsSep_grad
 -- name    : GevreyGibbsSep_grad
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T16:34:47.977348+00:00
 -- url     : https://prove2.me/theorems/5b3a0e92-164e-46d2-81bd-1eea82991795
 -- title:

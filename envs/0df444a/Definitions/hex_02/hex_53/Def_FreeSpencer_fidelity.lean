@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_02.hex_53.Def_FreeSpencer_fidelity
 -- name    : FreeSpencer_fidelity
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:03:24.834794+00:00
 -- url     : https://prove2.me/theorems/02537d48-caad-4c67-a8ce-f951eef53a6f
 -- title:

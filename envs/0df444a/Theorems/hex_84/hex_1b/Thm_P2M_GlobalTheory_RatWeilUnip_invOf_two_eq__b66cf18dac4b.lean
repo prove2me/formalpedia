@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_1b.Thm_P2M_GlobalTheory_RatWeilUnip_invOf_two_eq__b66cf18dac4b
 -- name    : P2M_GlobalTheory_RatWeilUnip_invOf_two_eq__b66cf18dac4b
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:56:35.543494+00:00
 -- url     : https://prove2.me/theorems/841be4d6-03f6-5600-b791-4ad2be47903c

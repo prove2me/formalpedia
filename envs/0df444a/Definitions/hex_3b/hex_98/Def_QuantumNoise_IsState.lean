@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3b.hex_98.Def_QuantumNoise_IsState
 -- name    : QuantumNoise_IsState
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T04:24:27.22048+00:00
 -- url     : https://prove2.me/theorems/3b98fe96-10e4-4ae4-acf7-582db84c9490
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_69.Thm_GlobalTheory_TwFour_prod_bound
 -- name    : GlobalTheory.TwFour.prod_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:17:42.33322+00:00
 -- url     : https://prove2.me/theorems/2e6979ea-cd01-5148-8ae3-1163faae8828

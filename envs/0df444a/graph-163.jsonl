@@ -33467,9 +33467,7 @@
 {"parent": "GlobalTheory.RowEvalHH.Re_evF", "child": "Formalism.MainNotions.LowestKTypeMultiplicity.Smooth2.congr", "via": ["solution"]}
 {"parent": "GlobalTheory.RowEvalHH.Re_evF", "child": "Formalism.L2.Indef.ColData.invZ_B", "via": ["solution"]}
 {"parent": "GlobalTheory.RowEvalHH.Re_evF", "child": "Reformulated.AutPerF.AinfInv.liftFracWitt_algebraMap", "via": ["solution"]}
-{"parent": "QuantumLTF.Membership.Supplement.compile_allocated_tomography_layout", "child": "QuantumLTF.Membership.Supplement.probMixed_embedOp_partial_trace", "via": ["solution"]}
 {"parent": "QuantumLTF.Membership.Supplement.compile_allocated_tomography_layout", "child": "QuantumLTF_Membership_Supplement_thm49_primitives", "via": ["solution"]}
-{"parent": "QuantumLTF.Membership.Supplement.compile_allocated_tomography_layout", "child": "QuantumLTF.Membership.Supplement.compile_allocated_pre_orientation", "via": ["solution"]}
 {"parent": "QuantumLTF.Membership.Supplement.compile_allocated_tomography_layout", "child": "section5_reversible_circuit_permutation", "via": ["solution"]}
 {"parent": "QuantumLTF.Membership.Supplement.compile_allocated_tomography_layout", "child": "QuantumLTF.Membership.Supplement.circuit_place_on_wires", "via": ["solution"]}
 {"parent": "Formalism.L2.KerInert.MMOnb.isLocONB_of_orthonormal", "child": "Formalism.L2.KerInert.MMOnb.lamC_phi_K_zero", "via": ["solution"]}

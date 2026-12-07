@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_52.Thm_GlobalTheory_CentralShift_exists_central_lift
 -- name    : GlobalTheory.CentralShift.exists_central_lift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-05T23:01:06.518486+00:00
 -- url     : https://prove2.me/theorems/aa527060-8f67-5612-89f0-d8883b7d0c63

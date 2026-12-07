@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c8.hex_e6.Thm_SecSampling_theorem_1
 -- name    : SecSampling.theorem_1
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T05:30:25.825939+00:00
 -- url     : https://prove2.me/theorems/c8e6e0bc-71a9-4dec-a431-844d9c35e665
 -- title:

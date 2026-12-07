@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ee.hex_20.Def_HayashiHoeffding_IsDensityOp
 -- name    : HayashiHoeffding_IsDensityOp
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T03:14:24.033854+00:00
 -- url     : https://prove2.me/theorems/ee20ea5a-c8be-44e5-ad09-3b5dc52f0d83
 -- title:

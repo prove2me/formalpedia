@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a0.hex_23.Def_HOTrap_HolderNear
 -- name    : HOTrap_HolderNear
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T00:46:51.176201+00:00
 -- url     : https://prove2.me/theorems/a023f211-7ff1-4f00-9efb-b54a2ec6d437
 -- title:

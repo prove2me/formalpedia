@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b7.hex_f7.Def_IncentiveFinNet_Supplement_lamMax
 -- name    : IncentiveFinNet_Supplement_lamMax
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-27T02:30:24.497505+00:00
 -- url     : https://prove2.me/theorems/b7f70f04-c01c-4fc9-be06-58373c0b4608
 -- title:

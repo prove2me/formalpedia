@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_25.Thm_P2M_GlobalTheory_FourierIsolation_trace_baseChange_tmul__545778d9b3a8
 -- name    : P2M_GlobalTheory_FourierIsolation_trace_baseChange_tmul__545778d9b3a8
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:32:32.666411+00:00
 -- url     : https://prove2.me/theorems/2125a986-6241-507e-b67d-282f3a207c69

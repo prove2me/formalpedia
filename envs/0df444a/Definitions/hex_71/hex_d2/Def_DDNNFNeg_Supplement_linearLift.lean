@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_71.hex_d2.Def_DDNNFNeg_Supplement_linearLift
 -- name    : DDNNFNeg_Supplement_linearLift
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T21:43:52.496753+00:00
 -- url     : https://prove2.me/theorems/71d2e13d-766f-4429-a89e-85adaf87e6ae
 -- title:

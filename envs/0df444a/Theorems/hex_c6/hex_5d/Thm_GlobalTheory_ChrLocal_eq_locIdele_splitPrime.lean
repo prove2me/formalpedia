@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_5d.Thm_GlobalTheory_ChrLocal_eq_locIdele_splitPrime
 -- name    : GlobalTheory.ChrLocal.eq_locIdele_splitPrime
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T00:45:38.046086+00:00
 -- url     : https://prove2.me/theorems/c65d287c-d2bc-50ac-b32e-3991fc05971b

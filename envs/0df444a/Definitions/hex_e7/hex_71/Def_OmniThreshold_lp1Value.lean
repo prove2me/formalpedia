@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e7.hex_71.Def_OmniThreshold_lp1Value
 -- name    : OmniThreshold_lp1Value
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T05:34:44.789745+00:00
 -- url     : https://prove2.me/theorems/e77119e5-f9f4-4b42-9bc3-4e50cc64cde8
 -- title:

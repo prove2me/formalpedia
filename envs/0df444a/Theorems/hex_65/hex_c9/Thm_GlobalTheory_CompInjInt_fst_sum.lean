@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_c9.Thm_GlobalTheory_CompInjInt_fst_sum
 -- name    : GlobalTheory.CompInjInt.fst_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:04:39.683898+00:00
 -- url     : https://prove2.me/theorems/65c9d72e-714b-5375-8e02-3c0f6e2e5b4c

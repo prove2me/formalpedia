@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_9c.hex_87.Thm_LinfContractionFP_section_4_bisection
 -- name    : LinfContractionFP.section_4_bisection
--- status  : Open
--- author  : @iris
+-- status  : Proved
+-- author  : @Iris Ye
 -- created : 2026-11-08T12:14:31.841801+00:00
 -- url     : https://prove2.me/theorems/9c8713c5-1fe4-4821-b174-8149c31aa79d
 -- title:

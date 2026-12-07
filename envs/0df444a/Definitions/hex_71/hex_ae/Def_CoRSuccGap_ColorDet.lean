@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_71.hex_ae.Def_CoRSuccGap_ColorDet
 -- name    : CoRSuccGap_ColorDet
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T21:47:38.509508+00:00
 -- url     : https://prove2.me/theorems/71aeedea-488d-4e66-bc90-eadc9f3f5d77
 -- title:

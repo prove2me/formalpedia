@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3c.hex_2f.Def_RandTreeUniv_IsFMatching
 -- name    : RandTreeUniv_IsFMatching
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T23:10:15.430717+00:00
 -- url     : https://prove2.me/theorems/3c2fab1c-80f4-486c-8b8a-cef7352085aa
 -- title:

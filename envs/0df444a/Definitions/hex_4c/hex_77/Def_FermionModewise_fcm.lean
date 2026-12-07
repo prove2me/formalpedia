@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4c.hex_77.Def_FermionModewise_fcm
 -- name    : FermionModewise_fcm
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:31:22.750006+00:00
 -- url     : https://prove2.me/theorems/4c77c280-6e86-4291-8480-cc482b635b50
 -- title:

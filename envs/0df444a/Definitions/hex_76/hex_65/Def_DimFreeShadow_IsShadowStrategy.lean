@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_76.hex_65.Def_DimFreeShadow_IsShadowStrategy
 -- name    : DimFreeShadow_IsShadowStrategy
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:02:03.845203+00:00
 -- url     : https://prove2.me/theorems/76651334-a9cf-40c7-849c-2285bb5dd9ac
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_95.hex_98.Thm_NondualOpt_lemma_19
 -- name    : NondualOpt.lemma_19
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T23:58:44.581579+00:00
 -- url     : https://prove2.me/theorems/9598ded7-c46d-41f9-ac50-abc5c6a1ab87
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_37.hex_3a.Def_TIESched_IsCompatibleIntegration
 -- name    : TIESched_IsCompatibleIntegration
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T00:44:30.49256+00:00
 -- url     : https://prove2.me/theorems/373aebd3-6ced-4466-91c8-6f5bc506e1dd
 -- title:

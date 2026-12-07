@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_d5.Thm_GlobalTheory_T_self_intersection_upper_dense_small
 -- name    : GlobalTheory.T.self_intersection_upper_dense_small
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:08:53.537129+00:00
 -- url     : https://prove2.me/theorems/19d5ac84-a6c2-5a11-8cd8-d84c74a24a4f

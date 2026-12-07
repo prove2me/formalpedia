@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b3.hex_cb.Def_HellmanLevy_Bayes_BayesianGame
 -- name    : HellmanLevy_Bayes_BayesianGame
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T18:53:36.559006+00:00
 -- url     : https://prove2.me/theorems/b3cb992d-dace-44eb-a696-847c615f6812
 -- title:

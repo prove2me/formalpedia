@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_53.hex_04.Def_MissionAbort_realizedCost
 -- name    : MissionAbort_realizedCost
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:50:47.437875+00:00
 -- url     : https://prove2.me/theorems/5304c482-db4d-4d37-9aa3-0b63976fb0fb
 -- title:

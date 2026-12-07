@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_cc.hex_68.Def_CubicProductLB_negCount
 -- name    : CubicProductLB_negCount
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:12:42.968379+00:00
 -- url     : https://prove2.me/theorems/cc68253c-5243-4c21-9684-09ca0f9dea79
 -- title:

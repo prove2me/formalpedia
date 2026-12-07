@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_46.hex_ed.Def_RoundOptVSS_Model
 -- name    : RoundOptVSS_Model
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T04:58:30.55992+00:00
 -- url     : https://prove2.me/theorems/46edbf0a-98ee-4a68-9cc8-228ec6f04d04
 -- title:

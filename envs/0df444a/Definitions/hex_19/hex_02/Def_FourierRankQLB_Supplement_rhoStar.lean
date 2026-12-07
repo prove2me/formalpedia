@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_19.hex_02.Def_FourierRankQLB_Supplement_rhoStar
 -- name    : FourierRankQLB_Supplement_rhoStar
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T23:15:56.351678+00:00
 -- url     : https://prove2.me/theorems/1902f9f0-f283-447d-b2a1-6e4979c3c571
 -- title:

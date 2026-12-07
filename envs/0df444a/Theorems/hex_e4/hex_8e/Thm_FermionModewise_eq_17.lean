@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_e4.hex_8e.Thm_FermionModewise_eq_17
 -- name    : FermionModewise.eq_17
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:31:26.049619+00:00
 -- url     : https://prove2.me/theorems/e48e6942-7c03-4deb-ab9d-b4a8d0981c19
 -- title:

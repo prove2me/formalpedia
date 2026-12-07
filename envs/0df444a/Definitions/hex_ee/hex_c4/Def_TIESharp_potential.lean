@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ee.hex_c4.Def_TIESharp_potential
 -- name    : TIESharp_potential
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:38:12.591789+00:00
 -- url     : https://prove2.me/theorems/eec4adc6-a13e-40a8-bb9b-eae74ebb869c
 -- title:

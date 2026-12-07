@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c3.hex_3b.Thm_PrettyGoodCriterion_lemma_8
 -- name    : PrettyGoodCriterion.lemma_8
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T08:32:50.438474+00:00
 -- url     : https://prove2.me/theorems/c33b8093-fd22-4a73-8d61-0b5474c7dbe0
 -- title:

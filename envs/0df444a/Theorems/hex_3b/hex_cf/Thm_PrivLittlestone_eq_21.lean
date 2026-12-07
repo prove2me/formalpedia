@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_3b.hex_cf.Thm_PrivLittlestone_eq_21
 -- name    : PrivLittlestone.eq_21
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T03:39:32.598996+00:00
 -- url     : https://prove2.me/theorems/3bcf9660-0256-4a5d-bfdb-7fd301dbeb23
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_1e.hex_ca.Def_XOSMax_alg4
 -- name    : XOSMax_alg4
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:26:30.123147+00:00
 -- url     : https://prove2.me/theorems/1ecaafe1-388d-4857-8387-c280c2d8f35e
 -- title:

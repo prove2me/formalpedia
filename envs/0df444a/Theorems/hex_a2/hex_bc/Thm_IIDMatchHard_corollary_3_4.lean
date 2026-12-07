@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_a2.hex_bc.Thm_IIDMatchHard_corollary_3_4
 -- name    : IIDMatchHard.corollary_3_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T08:07:18.354217+00:00
 -- url     : https://prove2.me/theorems/a2bc1a3c-eb41-422d-ad18-eb6795c30d9d
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_52.hex_0f.Def_RandomQueryXOR_piBad
 -- name    : RandomQueryXOR_piBad
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T06:01:39.521193+00:00
 -- url     : https://prove2.me/theorems/520fda28-dbdc-41ce-b43e-ff55bb242f15
 -- title:

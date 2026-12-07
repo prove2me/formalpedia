@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_41.hex_a1.Def_CompDesignBFM_pot
 -- name    : CompDesignBFM_pot
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T06:32:38.80072+00:00
 -- url     : https://prove2.me/theorems/41a13cd0-2c32-4919-a755-9824272fd569
 -- title:

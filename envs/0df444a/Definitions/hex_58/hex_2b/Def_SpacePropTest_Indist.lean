@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_58.hex_2b.Def_SpacePropTest_Indist
 -- name    : SpacePropTest_Indist
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T09:54:52.333894+00:00
 -- url     : https://prove2.me/theorems/582b8bd5-787e-4239-8033-c558a9571433
 -- title:

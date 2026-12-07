@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_34.hex_9a.Thm_AvgValueAlloc_theorem_1_2
 -- name    : AvgValueAlloc.theorem_1_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T11:41:39.941209+00:00
 -- url     : https://prove2.me/theorems/349a97f7-5b89-40ec-8ac0-f8a2c1b3d9f0
 -- title:

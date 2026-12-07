@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3f.hex_19.Def_FixedPriceTrade_energy
 -- name    : FixedPriceTrade_energy
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:41:24.40199+00:00
 -- url     : https://prove2.me/theorems/3f19e5b4-b10c-4a6c-a3cf-50a253113d5b
 -- title:

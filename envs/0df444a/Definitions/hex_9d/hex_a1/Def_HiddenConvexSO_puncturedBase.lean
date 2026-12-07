@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9d.hex_a1.Def_HiddenConvexSO_puncturedBase
 -- name    : HiddenConvexSO_puncturedBase
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:29:35.730863+00:00
 -- url     : https://prove2.me/theorems/9da1847d-fa06-4994-b142-3caa4f2ee224
 -- title:

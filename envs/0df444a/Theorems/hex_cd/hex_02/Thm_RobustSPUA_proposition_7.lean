@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_cd.hex_02.Thm_RobustSPUA_proposition_7
 -- name    : RobustSPUA.proposition_7
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T12:44:03.597383+00:00
 -- url     : https://prove2.me/theorems/cd027403-798c-4591-94a9-76869b3a7468
 -- title:

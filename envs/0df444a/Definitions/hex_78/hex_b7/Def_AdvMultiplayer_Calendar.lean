@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_78.hex_b7.Def_AdvMultiplayer_Calendar
 -- name    : AdvMultiplayer_Calendar
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T21:11:08.322617+00:00
 -- url     : https://prove2.me/theorems/78b70c9d-ff9b-45d2-abf4-afcfac0e2206
 -- title:

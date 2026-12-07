@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_95.Thm_GlobalTheory_T_block_gram_matrix_orthogonal_sum
 -- name    : GlobalTheory.T.block_gram_matrix_orthogonal_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T06:59:10.759379+00:00
 -- url     : https://prove2.me/theorems/0c951f7f-1ec0-5e12-a5cf-4b9bab43d561

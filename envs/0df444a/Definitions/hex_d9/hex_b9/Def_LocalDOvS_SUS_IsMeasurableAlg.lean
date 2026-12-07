@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d9.hex_b9.Def_LocalDOvS_SUS_IsMeasurableAlg
 -- name    : LocalDOvS_SUS_IsMeasurableAlg
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:25:55.938592+00:00
 -- url     : https://prove2.me/theorems/d9b91341-980e-4a3c-957c-bfe871951133
 -- title:

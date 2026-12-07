@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_7a.Thm_GlobalTheory_MovedTwist_lossLe_unit_mul
 -- name    : GlobalTheory.MovedTwist.lossLe_unit_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:56:04.374619+00:00
 -- url     : https://prove2.me/theorems/457a4f26-1795-54a6-b480-17f943e1a4b9

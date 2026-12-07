@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_42.Thm_GlobalTheory_T_finiteLevelDatumVector_transforms_by_levelCharacter
 -- name    : GlobalTheory.T.finiteLevelDatumVector_transforms_by_levelCharacter
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T04:07:39.577832+00:00
 -- url     : https://prove2.me/theorems/1542596b-c3ad-5f99-913f-f6b8d2fcd7a1

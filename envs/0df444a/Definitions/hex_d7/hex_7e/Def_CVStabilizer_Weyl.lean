@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d7.hex_7e.Def_CVStabilizer_Weyl
 -- name    : CVStabilizer_Weyl
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T15:20:24.286293+00:00
 -- url     : https://prove2.me/theorems/d77e555f-83e1-4fff-a5bd-75f1f9ea722a
 -- title:

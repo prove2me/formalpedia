@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_6b.Thm_GlobalTheory_EvAdm_CosetSum_indicator_scaledInt_eq_sum
 -- name    : GlobalTheory.EvAdm.CosetSum.indicator_scaledInt_eq_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:31:58.105479+00:00
 -- url     : https://prove2.me/theorems/e86b869d-c257-50ff-b718-c5ae4bb64948

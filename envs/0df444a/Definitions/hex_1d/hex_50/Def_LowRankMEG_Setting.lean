@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_1d.hex_50.Def_LowRankMEG_Setting
 -- name    : LowRankMEG_Setting
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:49:45.309583+00:00
 -- url     : https://prove2.me/theorems/1d50aa42-18fa-4aa1-9a92-bb2e742abe5e
 -- title:

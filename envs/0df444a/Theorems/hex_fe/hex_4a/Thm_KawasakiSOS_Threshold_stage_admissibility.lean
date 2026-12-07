@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_fe.hex_4a.Thm_KawasakiSOS_Threshold_stage_admissibility
 -- name    : KawasakiSOS.Threshold.stage_admissibility
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T21:04:48.326074+00:00
 -- url     : https://prove2.me/theorems/fe4a2b3b-e30d-48c1-b642-6f258f0e021d
 -- title:

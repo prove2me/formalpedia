@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b6.hex_c1.Def_HypClass1_pc
 -- name    : HypClass1_pc
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T07:30:53.136056+00:00
 -- url     : https://prove2.me/theorems/b6c141a7-b679-4fd4-9842-2bafdc8d932e
 -- title:

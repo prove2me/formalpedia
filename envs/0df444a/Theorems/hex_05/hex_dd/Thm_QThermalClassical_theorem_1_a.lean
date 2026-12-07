@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_05.hex_dd.Thm_QThermalClassical_theorem_1_a
 -- name    : QThermalClassical.theorem_1_a
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T23:14:03.290263+00:00
 -- url     : https://prove2.me/theorems/05ddd746-e6dc-4450-83a6-b5bbdc8bb134
 -- title:

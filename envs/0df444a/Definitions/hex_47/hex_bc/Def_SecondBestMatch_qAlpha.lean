@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_47.hex_bc.Def_SecondBestMatch_qAlpha
 -- name    : SecondBestMatch_qAlpha
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T17:19:19.127723+00:00
 -- url     : https://prove2.me/theorems/47bca722-a9ff-4ca7-b552-096f1c205ddd
 -- title:

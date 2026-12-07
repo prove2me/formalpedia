@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_28.hex_b9.Thm_SkewMatching_flow_decomposition
 -- name    : SkewMatching.flow_decomposition
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T11:09:43.703042+00:00
 -- url     : https://prove2.me/theorems/28b9dfad-4aa1-41d4-b36b-3d630174655f
 -- title:

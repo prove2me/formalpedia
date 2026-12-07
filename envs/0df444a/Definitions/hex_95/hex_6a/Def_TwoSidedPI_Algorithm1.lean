@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_95.hex_6a.Def_TwoSidedPI_Algorithm1
 -- name    : TwoSidedPI_Algorithm1
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:13:19.14009+00:00
 -- url     : https://prove2.me/theorems/956a5ebe-31d6-45ca-8a01-cbc6c163da78
 -- title:

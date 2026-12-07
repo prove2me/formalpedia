@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a3.hex_cb.Def_CombOpt_TutteBerge_Multigraph_toSimple
 -- name    : CombOpt_TutteBerge_Multigraph_toSimple
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:04:05.214668+00:00
 -- url     : https://prove2.me/theorems/a3cbb55e-63c5-48c3-b97a-7f36a86bc040
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_d1.Thm_GlobalTheory_StdFrameExist_ksph_iff
 -- name    : GlobalTheory.StdFrameExist.ksph_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-05T19:04:49.061496+00:00
 -- url     : https://prove2.me/theorems/11d16547-b261-5b3f-bbbe-80e06ba1d462

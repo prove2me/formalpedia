@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_ae.Thm_PositivityTheory_Member_ZakTransform_offP_eq
 -- name    : PositivityTheory.Member.ZakTransform.offP_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T00:34:56.542722+00:00
 -- url     : https://prove2.me/theorems/5fae5bfb-d7aa-5d62-8618-857a40d6d4eb

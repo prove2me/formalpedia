@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3a.hex_ee.Def_MetricMinTest_Supplement_IsAbsorbingChain
 -- name    : MetricMinTest_Supplement_IsAbsorbingChain
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T02:37:11.775136+00:00
 -- url     : https://prove2.me/theorems/3aee5fed-83b4-400a-8153-018d7e5e598a
 -- title:

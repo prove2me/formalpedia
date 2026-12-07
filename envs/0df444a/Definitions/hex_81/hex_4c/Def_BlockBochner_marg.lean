@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_81.hex_4c.Def_BlockBochner_marg
 -- name    : BlockBochner_marg
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:35:30.154487+00:00
 -- url     : https://prove2.me/theorems/814cdff0-57f3-4b7f-acae-523c0f1237ca
 -- title:

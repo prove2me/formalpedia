@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_68.hex_68.Def_StochHiddenConvex_Model_Assumptions
 -- name    : StochHiddenConvex_Model_Assumptions
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:52:41.300715+00:00
 -- url     : https://prove2.me/theorems/68683c4d-f47c-4f74-a64a-e05596d92f7f
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_9b.hex_ee.Thm_KallMayerSLP_RiskMeasures_proposition_7_7
 -- name    : KallMayerSLP.RiskMeasures.proposition_7_7
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:41:41.408302+00:00
 -- url     : https://prove2.me/theorems/9bee01d6-ddf1-47ab-82f5-a6c9a1968c06
 -- title:

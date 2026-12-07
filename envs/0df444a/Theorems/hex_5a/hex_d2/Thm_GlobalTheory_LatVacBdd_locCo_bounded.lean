@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_d2.Thm_GlobalTheory_LatVacBdd_locCo_bounded
 -- name    : GlobalTheory.LatVacBdd.locCo_bounded
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:44:33.280197+00:00
 -- url     : https://prove2.me/theorems/5ad2a90a-f1b9-589e-bb8a-8cbf83a5f727

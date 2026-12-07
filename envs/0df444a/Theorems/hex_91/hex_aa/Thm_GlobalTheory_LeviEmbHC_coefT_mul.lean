@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_aa.Thm_GlobalTheory_LeviEmbHC_coefT_mul
 -- name    : GlobalTheory.LeviEmbHC.coefT_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T03:37:15.277502+00:00
 -- url     : https://prove2.me/theorems/91aa0461-bfef-5097-9118-f77bb17a7e90

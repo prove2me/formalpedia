@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_c0.Thm_GlobalTheory_FockCompactW_pol_stable_compact
 -- name    : GlobalTheory.FockCompactW.pol_stable_compact
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T03:51:14.078051+00:00
 -- url     : https://prove2.me/theorems/bfc01ca1-1e89-5b33-91a0-3b3f40ddbcd8

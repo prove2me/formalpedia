@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a2.hex_0f.Def_ModFormPIR_Exponent
 -- name    : ModFormPIR_Exponent
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T20:57:47.799709+00:00
 -- url     : https://prove2.me/theorems/a20f29bb-9e67-4f7b-a55f-91bb1ad02f8b
 -- title:

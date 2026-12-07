@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_15.hex_ad.Def_ApproxGKR_LayeredCircuit
 -- name    : ApproxGKR_LayeredCircuit
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T11:29:00.009012+00:00
 -- url     : https://prove2.me/theorems/15ad4aec-f5ff-4142-a8a6-2cb30952b500
 -- title:

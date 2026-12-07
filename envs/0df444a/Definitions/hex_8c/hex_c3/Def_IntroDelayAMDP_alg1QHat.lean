@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_8c.hex_c3.Def_IntroDelayAMDP_alg1QHat
 -- name    : IntroDelayAMDP_alg1QHat
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T05:52:24.659095+00:00
 -- url     : https://prove2.me/theorems/8cc3322a-c9cd-47a0-9ae1-31bb0538ec89
 -- title:

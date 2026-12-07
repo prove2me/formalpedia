@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_6e.hex_5c.Def_HOTrap_BatchAlg_answers
 -- name    : HOTrap_BatchAlg_answers
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T00:46:58.303685+00:00
 -- url     : https://prove2.me/theorems/6e5c6af4-4f73-43e7-9217-941101542d3d
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c6.hex_27.Def_MaxEntOCRS_schemeStep
 -- name    : MaxEntOCRS_schemeStep
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:33:50.282648+00:00
 -- url     : https://prove2.me/theorems/c6273bde-49ed-427f-b385-6d67319f866f
 -- title:

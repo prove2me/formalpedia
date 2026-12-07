@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_16.hex_7c.Def_FermionModewise_normalForm
 -- name    : FermionModewise_normalForm
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:32:00.451451+00:00
 -- url     : https://prove2.me/theorems/167c4e22-132f-470c-82c2-d3e89be6416a
 -- title:

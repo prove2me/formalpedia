@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_00.hex_db.Thm_IncentiveFinNet_Supplement_theorem_5
 -- name    : IncentiveFinNet.Supplement.theorem_5
--- status  : Open
--- author  : @iris
+-- status  : Proved
+-- author  : @Iris Ye
 -- created : 2026-11-27T02:37:19.773899+00:00
 -- url     : https://prove2.me/theorems/00db836a-f580-5db5-a4e4-e0b2b107f5fd
 -- title:

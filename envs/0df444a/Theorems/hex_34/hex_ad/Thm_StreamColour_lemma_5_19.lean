@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_34.hex_ad.Thm_StreamColour_lemma_5_19
 -- name    : StreamColour.lemma_5_19
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T07:53:06.299713+00:00
 -- url     : https://prove2.me/theorems/34ad4e4e-abf3-423f-843f-1e94440ddf31
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_79.hex_ff.Thm_MarkovEntanglementExact_local_transition_well_defined
 -- name    : MarkovEntanglementExact.local_transition_well_defined
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T20:21:37.01671+00:00
 -- url     : https://prove2.me/theorems/79ff49a4-5856-484a-8b27-c352286e37ca
 -- title:

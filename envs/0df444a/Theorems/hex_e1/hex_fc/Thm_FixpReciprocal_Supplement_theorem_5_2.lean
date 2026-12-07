@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_e1.hex_fc.Thm_FixpReciprocal_Supplement_theorem_5_2
 -- name    : FixpReciprocal.Supplement.theorem_5_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T14:50:00.568726+00:00
 -- url     : https://prove2.me/theorems/e1fc2742-0907-4fb0-8eca-4143318deced
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a4.hex_a6.Def_MeanOnlyProphet_expectedReward
 -- name    : MeanOnlyProphet_expectedReward
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T03:22:59.376132+00:00
 -- url     : https://prove2.me/theorems/a4a6eb72-6268-47a7-8c8f-fd2f21c8cde6
 -- title:

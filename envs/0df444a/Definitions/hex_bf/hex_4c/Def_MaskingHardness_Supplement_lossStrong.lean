@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_bf.hex_4c.Def_MaskingHardness_Supplement_lossStrong
 -- name    : MaskingHardness_Supplement_lossStrong
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T05:28:22.536837+00:00
 -- url     : https://prove2.me/theorems/bf4c689d-5b88-40c5-970b-a82b5fd277c0
 -- title:

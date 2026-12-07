@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_60.hex_79.Thm_ParamSDPTraj_proposition_2_19
 -- name    : ParamSDPTraj.proposition_2_19
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:16:01.476994+00:00
 -- url     : https://prove2.me/theorems/60798519-92dc-4e0a-96fa-65defc6e5a0d
 -- title:

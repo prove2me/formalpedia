@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0f.hex_f5.Def_PathRecording_Supplement_CGPair
 -- name    : PathRecording_Supplement_CGPair
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T04:29:57.8946+00:00
 -- url     : https://prove2.me/theorems/0ff5b0cc-2149-4e1a-ae11-84cba3f4e438
 -- title:

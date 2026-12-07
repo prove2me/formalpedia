@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ca.hex_d4.Def_DoublyEffIP_HaltsAt
 -- name    : DoublyEffIP_HaltsAt
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T17:16:03.61737+00:00
 -- url     : https://prove2.me/theorems/cad47c0b-5794-4a6d-835a-606d6b7c35bf
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b3.hex_db.Def_SupplierLearning_Params_periodTwoLow
 -- name    : SupplierLearning_Params_periodTwoLow
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:46:37.034364+00:00
 -- url     : https://prove2.me/theorems/b3db2b4e-a162-48b5-85ba-4398b36df5a3
 -- title:

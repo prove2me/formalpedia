@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b8.hex_23.Def_AvoidPlast_zosLanguage
 -- name    : AvoidPlast_zosLanguage
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T06:48:56.875913+00:00
 -- url     : https://prove2.me/theorems/b823b251-bf49-48ac-8665-146abce4aa4e
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_6d.hex_46.Def_SDEConvexOpt_InS
 -- name    : SDEConvexOpt_InS
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:25:31.39943+00:00
 -- url     : https://prove2.me/theorems/6d46c779-a496-4ff3-ba51-94623e03d095
 -- title:

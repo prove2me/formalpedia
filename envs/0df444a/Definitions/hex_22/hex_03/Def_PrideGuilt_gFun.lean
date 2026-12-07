@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_22.hex_03.Def_PrideGuilt_gFun
 -- name    : PrideGuilt_gFun
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T18:57:47.578988+00:00
 -- url     : https://prove2.me/theorems/220385ea-f715-40fe-93ae-f3b1d006ac57
 -- title:

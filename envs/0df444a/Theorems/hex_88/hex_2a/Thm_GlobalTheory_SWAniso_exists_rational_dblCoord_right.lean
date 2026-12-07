@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_2a.Thm_GlobalTheory_SWAniso_exists_rational_dblCoord_right
 -- name    : GlobalTheory.SWAniso.exists_rational_dblCoord_right
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:58:27.786881+00:00
 -- url     : https://prove2.me/theorems/882a6225-28cd-5aa8-be20-b336ce292e37

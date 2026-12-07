@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b5.hex_ea.Def_SpatialSorting_omegaRho
 -- name    : SpatialSorting_omegaRho
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:41:45.439504+00:00
 -- url     : https://prove2.me/theorems/b5ead773-1ced-4bf1-a8a6-6510d1ece263
 -- title:

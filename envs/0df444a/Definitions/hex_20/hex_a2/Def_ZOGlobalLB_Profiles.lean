@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_20.hex_a2.Def_ZOGlobalLB_Profiles
 -- name    : ZOGlobalLB_Profiles
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T03:46:37.040227+00:00
 -- url     : https://prove2.me/theorems/20a236ac-51b6-42bd-8426-4ebedc51c369
 -- title:

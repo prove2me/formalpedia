@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_31.Thm_GlobalTheory_InertLatSelfDual_latAtV_selfDual_inert
 -- name    : GlobalTheory.InertLatSelfDual.latAtV_selfDual_inert
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:44:05.761818+00:00
 -- url     : https://prove2.me/theorems/2831ed3a-f5ea-53e8-91e8-82f9c2d7ac8d

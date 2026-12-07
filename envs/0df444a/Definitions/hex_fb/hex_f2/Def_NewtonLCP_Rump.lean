@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_fb.hex_f2.Def_NewtonLCP_Rump
 -- name    : NewtonLCP_Rump
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:28:00.218207+00:00
 -- url     : https://prove2.me/theorems/fbf21f7a-cb1d-4306-9a95-821cd4f24692
 -- title:

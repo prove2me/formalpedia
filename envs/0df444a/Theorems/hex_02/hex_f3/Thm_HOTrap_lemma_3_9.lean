@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_02.hex_f3.Thm_HOTrap_lemma_3_9
 -- name    : HOTrap.lemma_3_9
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T00:48:28.722+00:00
 -- url     : https://prove2.me/theorems/02f3853d-9318-476c-b054-c2404ae24d57
 -- title:

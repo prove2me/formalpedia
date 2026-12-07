@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_06.hex_bd.Def_ApproxVI_Gc
 -- name    : ApproxVI_Gc
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:14:58.4145+00:00
 -- url     : https://prove2.me/theorems/06bd9428-21a2-4d5e-a9a3-180abca3f52e
 -- title:

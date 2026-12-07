@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_b8.Thm_GlobalTheory_T_flagPairValue_invariant_unitriangularChange
 -- name    : GlobalTheory.T.flagPairValue_invariant_unitriangularChange
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:05:07.608412+00:00
 -- url     : https://prove2.me/theorems/74b8f0a4-5591-538c-a4e5-8dc10088428f

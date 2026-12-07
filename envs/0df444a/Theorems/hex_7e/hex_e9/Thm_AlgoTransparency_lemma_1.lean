@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_7e.hex_e9.Thm_AlgoTransparency_lemma_1
 -- name    : AlgoTransparency.lemma_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:54:29.244366+00:00
 -- url     : https://prove2.me/theorems/7ee9eba0-c32c-4b26-8162-cca30dcbb770
 -- title:

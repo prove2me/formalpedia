@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_40.hex_8e.Def_EntanglementParadigm_IsAchievableRate
 -- name    : EntanglementParadigm_IsAchievableRate
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T15:26:46.671983+00:00
 -- url     : https://prove2.me/theorems/408e0a48-2735-4f1d-aecb-0dc0c2b49563
 -- title:

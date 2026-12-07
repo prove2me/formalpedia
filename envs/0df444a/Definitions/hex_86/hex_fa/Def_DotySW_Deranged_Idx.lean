@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_86.hex_fa.Def_DotySW_Deranged_Idx
 -- name    : DotySW_Deranged_Idx
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:32:37.446333+00:00
 -- url     : https://prove2.me/theorems/86fa393f-5abe-4fbf-8a78-d2a12d3edd8f
 -- title:

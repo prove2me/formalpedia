@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_bb.Thm_GlobalTheory_T_chainKernel_bound_at_embedding_anyLevelPrime
 -- name    : GlobalTheory.T.chainKernel_bound_at_embedding_anyLevelPrime
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:04:20.352732+00:00
 -- url     : https://prove2.me/theorems/10bbc29e-d025-57d0-ba93-d2e2ad4ed2ea

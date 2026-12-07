@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ed.hex_8c.Def_CNFLearnMQ_Success
 -- name    : CNFLearnMQ_Success
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T23:16:45.949718+00:00
 -- url     : https://prove2.me/theorems/ed8cd899-a1e1-4294-b419-9a748ef42da3
 -- title:

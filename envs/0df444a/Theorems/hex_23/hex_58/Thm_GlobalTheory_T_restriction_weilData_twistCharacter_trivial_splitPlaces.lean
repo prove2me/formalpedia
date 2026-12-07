@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_58.Thm_GlobalTheory_T_restriction_weilData_twistCharacter_trivial_splitPlaces
 -- name    : GlobalTheory.T.restriction_weilData_twistCharacter_trivial_splitPlaces
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T06:24:41.955015+00:00
 -- url     : https://prove2.me/theorems/2358fc83-95b4-5be4-b5b4-6038f1589023

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e6.hex_8b.Def_ARTreeCover_Supplement_HasPathSep
 -- name    : ARTreeCover_Supplement_HasPathSep
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T04:01:09.667002+00:00
 -- url     : https://prove2.me/theorems/e68b3250-9908-48da-a441-263a01d58861
 -- title:

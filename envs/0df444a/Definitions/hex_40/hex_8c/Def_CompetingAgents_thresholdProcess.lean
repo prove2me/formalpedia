@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_40.hex_8c.Def_CompetingAgents_thresholdProcess
 -- name    : CompetingAgents_thresholdProcess
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:26:08.945192+00:00
 -- url     : https://prove2.me/theorems/408c154e-8e64-4285-89bb-251456c50582
 -- title:

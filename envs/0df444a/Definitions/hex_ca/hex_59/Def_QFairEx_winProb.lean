@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ca.hex_59.Def_QFairEx_winProb
 -- name    : QFairEx_winProb
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:23:24.9202+00:00
 -- url     : https://prove2.me/theorems/ca5966e3-f223-4afc-bb45-0ecea2e79af5
 -- title:

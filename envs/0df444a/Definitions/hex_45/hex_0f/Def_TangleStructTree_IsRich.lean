@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_45.hex_0f.Def_TangleStructTree_IsRich
 -- name    : TangleStructTree_IsRich
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:54:00.695212+00:00
 -- url     : https://prove2.me/theorems/450ffdb1-ca4e-4180-a9be-dd8ac865bb41
 -- title:

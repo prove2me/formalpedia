@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_75.hex_48.Def_ElimAgree_Supplement_SignOp
 -- name    : ElimAgree_Supplement_SignOp
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T04:33:42.105844+00:00
 -- url     : https://prove2.me/theorems/75485c3d-34df-4f86-a7a5-a622412f64b1
 -- title:

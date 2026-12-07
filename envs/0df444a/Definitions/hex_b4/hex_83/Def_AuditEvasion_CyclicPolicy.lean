@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b4.hex_83.Def_AuditEvasion_CyclicPolicy
 -- name    : AuditEvasion_CyclicPolicy
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:28:22.104659+00:00
 -- url     : https://prove2.me/theorems/b483047d-55f1-4465-b0be-516c80b4c156
 -- title:

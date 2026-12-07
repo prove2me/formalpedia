@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_d9.Thm_GlobalTheory_BlockSum_exists_sum
 -- name    : GlobalTheory.BlockSum.exists_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:22:07.469382+00:00
 -- url     : https://prove2.me/theorems/58d9d1e3-9dd7-5596-980c-055f116fca9e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_5e.Thm_GlobalTheory_UpInj_isCosetRep_map
 -- name    : GlobalTheory.UpInj.isCosetRep_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:27:24.294643+00:00
 -- url     : https://prove2.me/theorems/8c5ee8d7-4a30-5bc5-b755-f9cfee8cd13b

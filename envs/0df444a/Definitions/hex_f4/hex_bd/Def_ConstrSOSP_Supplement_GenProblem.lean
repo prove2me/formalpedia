@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f4.hex_bd.Def_ConstrSOSP_Supplement_GenProblem
 -- name    : ConstrSOSP_Supplement_GenProblem
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T10:24:37.063899+00:00
 -- url     : https://prove2.me/theorems/f4bde309-79af-4e78-81c7-6293f19a14b4
 -- title:

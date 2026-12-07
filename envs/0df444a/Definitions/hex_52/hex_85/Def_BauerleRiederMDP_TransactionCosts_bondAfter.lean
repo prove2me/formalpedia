@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_52.hex_85.Def_BauerleRiederMDP_TransactionCosts_bondAfter
 -- name    : BauerleRiederMDP_TransactionCosts_bondAfter
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:24:23.820884+00:00
 -- url     : https://prove2.me/theorems/528583ed-4500-46b9-bf82-15440660240d
 -- title:

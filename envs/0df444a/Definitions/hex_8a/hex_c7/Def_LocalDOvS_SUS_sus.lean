@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_8a.hex_c7.Def_LocalDOvS_SUS_sus
 -- name    : LocalDOvS_SUS_sus
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:28:30.364958+00:00
 -- url     : https://prove2.me/theorems/8ac7bdd2-992e-4fcd-8f41-4e8f5c128770
 -- title:

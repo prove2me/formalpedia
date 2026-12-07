@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_cc.hex_e2.Thm_ManipPotential_Supplement_theorem_4_13
 -- name    : ManipPotential.Supplement.theorem_4_13
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T01:16:27.953072+00:00
 -- url     : https://prove2.me/theorems/cce2621a-d341-4f39-a256-ab02d31ff1b1
 -- title:

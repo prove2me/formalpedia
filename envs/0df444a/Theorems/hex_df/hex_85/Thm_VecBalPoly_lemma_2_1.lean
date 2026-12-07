@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_df.hex_85.Thm_VecBalPoly_lemma_2_1
 -- name    : VecBalPoly.lemma_2_1
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T23:17:41.770678+00:00
 -- url     : https://prove2.me/theorems/df85e4fc-8501-44bd-a371-33ffd67595fb
 -- title:

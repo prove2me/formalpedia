@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_6c.hex_29.Thm_FewInnerTSP_lemma_B_1
 -- name    : FewInnerTSP.lemma_B_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T03:32:57.644795+00:00
 -- url     : https://prove2.me/theorems/6c299368-4ed1-478f-ac21-7e514063f2df
 -- title:

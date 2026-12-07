@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_17.Thm_GlobalTheory_BCT_UnitStable_eventually_mem_KGL
 -- name    : GlobalTheory.BCT.UnitStable.eventually_mem_KGL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T00:53:11.015088+00:00
 -- url     : https://prove2.me/theorems/0417cdde-e980-5d14-92ef-5e1ebed260b0

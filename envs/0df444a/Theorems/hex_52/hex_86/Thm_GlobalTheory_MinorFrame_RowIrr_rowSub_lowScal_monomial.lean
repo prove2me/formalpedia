@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_86.Thm_GlobalTheory_MinorFrame_RowIrr_rowSub_lowScal_monomial
 -- name    : GlobalTheory.MinorFrame.RowIrr.rowSub_lowScal_monomial
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:50:42.137593+00:00
 -- url     : https://prove2.me/theorems/52864413-4ece-5e94-90a2-d5aae8b565a4

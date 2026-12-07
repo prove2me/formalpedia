@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_c6.Thm_GlobalTheory_FinSchrIrred_mul_mem_of_sep
 -- name    : GlobalTheory.FinSchrIrred.mul_mem_of_sep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:39:05.342007+00:00
 -- url     : https://prove2.me/theorems/a7c6381a-10e7-5dea-ab82-c6b69004a1ef

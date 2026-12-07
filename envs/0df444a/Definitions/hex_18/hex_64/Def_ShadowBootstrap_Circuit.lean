@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_18.hex_64.Def_ShadowBootstrap_Circuit
 -- name    : ShadowBootstrap_Circuit
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:22:13.163114+00:00
 -- url     : https://prove2.me/theorems/18645ef8-2cbe-408d-bb99-329185462ee0
 -- title:

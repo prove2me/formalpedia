@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_2b.hex_63.Thm_LockingAccInfo_iacc_with_Y_eq_entropy
 -- name    : LockingAccInfo.iacc_with_Y_eq_entropy
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:43:14.916577+00:00
 -- url     : https://prove2.me/theorems/2b63c10c-9c1a-47e0-a59d-810ac7041c2d
 -- title:

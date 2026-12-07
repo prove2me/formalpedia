@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ec.hex_10.Thm_SecondBestBT_appendix_A_truncation
 -- name    : SecondBestBT.appendix_A_truncation
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:49:19.540859+00:00
 -- url     : https://prove2.me/theorems/ec10fec9-6d0d-4a5a-8053-8b1cdb639937
 -- title:

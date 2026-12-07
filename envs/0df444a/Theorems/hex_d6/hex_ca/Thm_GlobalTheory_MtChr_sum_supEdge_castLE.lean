@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d6.hex_ca.Thm_GlobalTheory_MtChr_sum_supEdge_castLE
 -- name    : GlobalTheory.MtChr.sum_supEdge_castLE
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:50:56.883593+00:00
 -- url     : https://prove2.me/theorems/d6cae512-b6c0-5b09-b4a3-94736675eb94

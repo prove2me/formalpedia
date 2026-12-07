@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_cc.hex_43.Def_DerandSq_PM
 -- name    : DerandSq_PM
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T05:52:49.541+00:00
 -- url     : https://prove2.me/theorems/cc432448-b138-42a8-8a05-6f5d3fabd660
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_85.hex_6b.Thm_PredAdvice_routing_rules
 -- name    : PredAdvice.routing_rules
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T11:36:57.096816+00:00
 -- url     : https://prove2.me/theorems/856b2c70-cea5-4613-a265-11192cefc6ce
 -- title:

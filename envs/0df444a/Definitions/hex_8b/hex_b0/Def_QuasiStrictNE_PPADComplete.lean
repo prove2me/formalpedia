@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_8b.hex_b0.Def_QuasiStrictNE_PPADComplete
 -- name    : QuasiStrictNE_PPADComplete
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T13:09:40.032211+00:00
 -- url     : https://prove2.me/theorems/8bb03f39-9562-4cec-a745-b9dfd8d356ed
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_45.hex_91.Def_CompInvestBayes_theta
 -- name    : CompInvestBayes_theta
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:03:42.354749+00:00
 -- url     : https://prove2.me/theorems/45910c64-3e88-4789-aac3-a4b13d61f2d0
 -- title:

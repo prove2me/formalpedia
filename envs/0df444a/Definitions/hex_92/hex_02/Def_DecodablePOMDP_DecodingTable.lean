@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_92.hex_02.Def_DecodablePOMDP_DecodingTable
 -- name    : DecodablePOMDP_DecodingTable
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:24:48.100268+00:00
 -- url     : https://prove2.me/theorems/9202a1b8-d9fe-4a8d-9cc9-beba33cb6fa8
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b7.hex_4e.Def_ConstrSOSP_Colour
 -- name    : ConstrSOSP_Colour
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:57:41.353209+00:00
 -- url     : https://prove2.me/theorems/b74ee61b-6689-4b5f-bdfd-cc34f18f889b
 -- title:

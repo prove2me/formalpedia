@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_32.Thm_PositivityTheory_AdelicQuotientData_UnipotentMeasureProperties_blk_iff
 -- name    : PositivityTheory.AdelicQuotientData.UnipotentMeasureProperties.blk_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:28:49.648075+00:00
 -- url     : https://prove2.me/theorems/e13250b7-202f-542f-93c8-db8617b9987f

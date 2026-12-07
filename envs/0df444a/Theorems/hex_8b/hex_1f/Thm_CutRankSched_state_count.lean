@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_8b.hex_1f.Thm_CutRankSched_state_count
 -- name    : CutRankSched.state_count
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T13:37:22.579049+00:00
 -- url     : https://prove2.me/theorems/8b1fa6a3-bf4b-4659-9846-9d4cf566f378
 -- title:

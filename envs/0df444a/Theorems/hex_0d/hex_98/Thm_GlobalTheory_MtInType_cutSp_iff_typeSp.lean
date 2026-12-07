@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_98.Thm_GlobalTheory_MtInType_cutSp_iff_typeSp
 -- name    : GlobalTheory.MtInType.cutSp_iff_typeSp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T04:34:11.77852+00:00
 -- url     : https://prove2.me/theorems/0d98919f-eeb0-56e8-9fb0-820d29c6f410

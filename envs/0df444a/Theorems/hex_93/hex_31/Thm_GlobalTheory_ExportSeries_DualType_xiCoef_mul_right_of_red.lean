@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_31.Thm_GlobalTheory_ExportSeries_DualType_xiCoef_mul_right_of_red
 -- name    : GlobalTheory.ExportSeries.DualType.xiCoef_mul_right_of_red
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T04:43:46.467115+00:00
 -- url     : https://prove2.me/theorems/9331222f-9951-51c6-bfda-1377b922f8d9

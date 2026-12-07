@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c4.hex_94.Thm_SplayDynOpt_lemma_17
 -- name    : SplayDynOpt.lemma_17
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T15:58:24.520262+00:00
 -- url     : https://prove2.me/theorems/c4943d37-90be-4a70-bf64-c9e939f68a11
 -- title:

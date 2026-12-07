@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a8.hex_80.Def_GaussPart_ArithmeticOnly
 -- name    : GaussPart_ArithmeticOnly
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T11:27:36.872857+00:00
 -- url     : https://prove2.me/theorems/a880e056-2076-47c3-9c16-f2763ac6757b
 -- title:

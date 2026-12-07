@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_d6.hex_36.Thm_QVolKLS_Supplement_theorem_7_3
 -- name    : QVolKLS.Supplement.theorem_7_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-17T03:36:27.082976+00:00
 -- url     : https://prove2.me/theorems/d6365c97-7ecb-4074-921c-9cfde0501e40
 -- title:

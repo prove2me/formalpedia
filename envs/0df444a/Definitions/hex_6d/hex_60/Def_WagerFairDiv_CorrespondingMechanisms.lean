@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_6d.hex_60.Def_WagerFairDiv_CorrespondingMechanisms
 -- name    : WagerFairDiv_CorrespondingMechanisms
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:14:59.791246+00:00
 -- url     : https://prove2.me/theorems/6d608080-6a0f-49fe-aeb0-daf1b1e5d365
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_55.hex_97.Def_QMAvsQCIP_Zdom
 -- name    : QMAvsQCIP_Zdom
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T02:51:26.160191+00:00
 -- url     : https://prove2.me/theorems/55976961-9d63-4878-ab06-2ddbb86454d2
 -- title:

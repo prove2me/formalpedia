@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_a0.hex_6b.Thm_BlockBochner_lemma_9
 -- name    : BlockBochner.lemma_9
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:37:11.151324+00:00
 -- url     : https://prove2.me/theorems/a06ba526-fb48-420d-bb5c-6f96177aba5c
 -- title:

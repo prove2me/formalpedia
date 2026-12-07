@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f0.hex_0e.Def_NSWBetter_encInstEntriesCoins
 -- name    : NSWBetter_encInstEntriesCoins
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:53:41.731234+00:00
 -- url     : https://prove2.me/theorems/f00e199c-91cd-4d17-9aba-4a1eb9a1132c
 -- title:

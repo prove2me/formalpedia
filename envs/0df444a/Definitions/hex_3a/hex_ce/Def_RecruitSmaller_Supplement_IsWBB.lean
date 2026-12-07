@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3a.hex_ce.Def_RecruitSmaller_Supplement_IsWBB
 -- name    : RecruitSmaller_Supplement_IsWBB
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T00:55:36.302985+00:00
 -- url     : https://prove2.me/theorems/3ace04ba-a135-4ac2-869a-ed7a8c5c99d8
 -- title:

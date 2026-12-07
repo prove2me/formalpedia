@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_e9.hex_74.Thm_EuclidKSteiner_lemma_4_6
 -- name    : EuclidKSteiner.lemma_4_6
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:15:29.198057+00:00
 -- url     : https://prove2.me/theorems/e974120d-1615-452b-ad88-96cb7c355626
 -- title:

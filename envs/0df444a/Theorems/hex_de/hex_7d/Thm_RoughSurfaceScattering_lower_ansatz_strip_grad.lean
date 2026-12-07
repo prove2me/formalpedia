@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_7d.Thm_RoughSurfaceScattering_lower_ansatz_strip_grad
 -- name    : RoughSurfaceScattering.lower_ansatz_strip_grad
--- status  : Open
+-- status  : Proved
 -- author  : @もち
 -- created : 2026-12-04T00:25:59.225819+00:00
 -- url     : https://prove2.me/theorems/de7dc624-8230-566c-8400-6f3d216a79d1

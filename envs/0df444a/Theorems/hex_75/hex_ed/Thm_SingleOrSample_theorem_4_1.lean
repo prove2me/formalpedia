@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_75.hex_ed.Thm_SingleOrSample_theorem_4_1
 -- name    : SingleOrSample.theorem_4_1
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T20:49:45.129204+00:00
 -- url     : https://prove2.me/theorems/75edc49a-2241-4233-aeb9-159d8feb2c24
 -- title:

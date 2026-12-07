@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c8.hex_bd.Thm_QBennettGill_lemma_10
 -- name    : QBennettGill.lemma_10
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-11T04:11:27.959382+00:00
 -- url     : https://prove2.me/theorems/c8bd7d5a-4963-4139-a4e5-d41496d7da40
 -- title:

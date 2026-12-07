@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_83.hex_06.Def_CallCountPOPBR_Instance_unobservedRecursive
 -- name    : CallCountPOPBR_Instance_unobservedRecursive
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T08:05:15.741196+00:00
 -- url     : https://prove2.me/theorems/8306aac9-5b15-4543-bf50-71d8446030ed
 -- title:

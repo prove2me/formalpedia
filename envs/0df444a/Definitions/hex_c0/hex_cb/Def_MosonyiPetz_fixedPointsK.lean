@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c0.hex_cb.Def_MosonyiPetz_fixedPointsK
 -- name    : MosonyiPetz_fixedPointsK
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:44:56.314352+00:00
 -- url     : https://prove2.me/theorems/c0cb465a-21ad-40d1-aa0b-458bfdf9f3e0
 -- title:

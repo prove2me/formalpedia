@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_d8.hex_dc.Thm_AdaOGD_eq_3_6
 -- name    : AdaOGD.eq_3_6
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:20:49.692674+00:00
 -- url     : https://prove2.me/theorems/d8dc86a3-d12b-41b6-ba0c-7d137a878861
 -- title:

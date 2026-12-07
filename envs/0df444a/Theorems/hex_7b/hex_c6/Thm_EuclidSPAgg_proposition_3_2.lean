@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_7b.hex_c6.Thm_EuclidSPAgg_proposition_3_2
 -- name    : EuclidSPAgg.proposition_3_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:42:32.744361+00:00
 -- url     : https://prove2.me/theorems/7bc65f03-8f06-40f6-b9fd-0417e07097bf
 -- title:

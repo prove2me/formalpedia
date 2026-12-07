@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_be.hex_47.Def_ZeroOneIALM_LocalMinimizer
 -- name    : ZeroOneIALM_LocalMinimizer
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:28:30.954992+00:00
 -- url     : https://prove2.me/theorems/be47c726-f8ed-4a33-8dab-8f60259cffa2
 -- title:

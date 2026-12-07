@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_98.hex_cd.Def_CompNonlocal_pauli
 -- name    : CompNonlocal_pauli
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:38:47.842327+00:00
 -- url     : https://prove2.me/theorems/98cd0be1-13e6-48a7-9608-cc4912d5b79a
 -- title:

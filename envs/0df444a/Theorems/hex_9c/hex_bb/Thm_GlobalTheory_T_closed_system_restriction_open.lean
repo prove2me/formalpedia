@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_bb.Thm_GlobalTheory_T_closed_system_restriction_open
 -- name    : GlobalTheory.T.closed_system_restriction_open
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:03:47.274184+00:00
 -- url     : https://prove2.me/theorems/9cbbe6a2-82cd-5a95-91d3-ca9f1ccd8f4f

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d2.hex_5f.Def_DRSub4633_c1
 -- name    : DRSub4633_c1
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T23:58:20.84205+00:00
 -- url     : https://prove2.me/theorems/d25fc23f-ec81-40f0-8c01-a126a1258c12
 -- title:

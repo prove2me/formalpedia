@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_8a.hex_d3.Thm_HellmanLevy_Graphical_lemma_4_8
 -- name    : HellmanLevy.Graphical.lemma_4_8
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T18:56:36.564989+00:00
 -- url     : https://prove2.me/theorems/8ad39c43-01bd-4618-b930-279d2dfeb199
 -- title:

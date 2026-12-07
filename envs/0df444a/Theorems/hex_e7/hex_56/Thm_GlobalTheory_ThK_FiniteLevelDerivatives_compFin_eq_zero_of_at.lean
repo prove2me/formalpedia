@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_56.Thm_GlobalTheory_ThK_FiniteLevelDerivatives_compFin_eq_zero_of_at
 -- name    : GlobalTheory.ThK.FiniteLevelDerivatives.compFin_eq_zero_of_at
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:11:11.698745+00:00
 -- url     : https://prove2.me/theorems/e756762c-31ca-56df-8056-1f567d14fdf7

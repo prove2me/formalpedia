@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_a4.hex_4c.Thm_OWFLocalDesc_theorem_4_5
 -- name    : OWFLocalDesc.theorem_4_5
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:51:00.571697+00:00
 -- url     : https://prove2.me/theorems/a44c4f2c-02c2-4fe7-aaac-5458f3a2aee5
 -- title:

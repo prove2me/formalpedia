@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ad.hex_c4.Thm_StretchDepth_theorem_1
 -- name    : StretchDepth.theorem_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:06:25.108195+00:00
 -- url     : https://prove2.me/theorems/adc481ce-95df-4813-a7e6-ad60873e9cfd
 -- title:

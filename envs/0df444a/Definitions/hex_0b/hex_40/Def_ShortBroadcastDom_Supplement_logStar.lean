@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0b.hex_40.Def_ShortBroadcastDom_Supplement_logStar
 -- name    : ShortBroadcastDom_Supplement_logStar
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T23:38:34.41743+00:00
 -- url     : https://prove2.me/theorems/0b40f5cc-1efd-40f4-a411-c792877d2cb3
 -- title:

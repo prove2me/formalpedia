@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_86.hex_7e.Def_ConstrSOSP_nodeOf
 -- name    : ConstrSOSP_nodeOf
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:57:17.810331+00:00
 -- url     : https://prove2.me/theorems/867efb45-528a-4d29-ad7c-e6d30a04233a
 -- title:

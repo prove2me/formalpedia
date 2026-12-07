@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_86.Thm_GlobalTheory_T_integral_twisted_comparison_at_fixed_section
 -- name    : GlobalTheory.T.integral_twisted_comparison_at_fixed_section
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:06:48.459757+00:00
 -- url     : https://prove2.me/theorems/a78619ab-e5df-558d-bc30-aec45af40a74

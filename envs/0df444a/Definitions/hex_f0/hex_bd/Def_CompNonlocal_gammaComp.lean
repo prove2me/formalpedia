@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f0.hex_bd.Def_CompNonlocal_gammaComp
 -- name    : CompNonlocal_gammaComp
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:38:45.17532+00:00
 -- url     : https://prove2.me/theorems/f0bdeb52-b520-4c09-88e5-a4532503e7cf
 -- title:

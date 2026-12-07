@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4d.hex_1e.Def_DepthOneQExp_spanProj
 -- name    : DepthOneQExp_spanProj
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T02:48:26.500328+00:00
 -- url     : https://prove2.me/theorems/4d1e6ad8-bf62-4b12-ade6-c2edb4205c68
 -- title:

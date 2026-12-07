@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_84.hex_5f.Thm_MatMulDS_proposition_A_10_iii
 -- name    : MatMulDS.proposition_A_10_iii
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:06:25.11819+00:00
 -- url     : https://prove2.me/theorems/845f83b2-773e-4821-a782-6d9f6d4db6e7
 -- title:

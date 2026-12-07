@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_57.hex_09.Thm_DynSetCover_corollary_6_8
 -- name    : DynSetCover.corollary_6_8
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:48:12.192978+00:00
 -- url     : https://prove2.me/theorems/570987e8-2459-4c1b-9415-8bc074b3882c
 -- title:

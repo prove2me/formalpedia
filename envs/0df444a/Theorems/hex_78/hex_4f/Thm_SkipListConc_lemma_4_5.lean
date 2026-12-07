@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_78.hex_4f.Thm_SkipListConc_lemma_4_5
 -- name    : SkipListConc.lemma_4_5
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T12:52:53.776784+00:00
 -- url     : https://prove2.me/theorems/784f1ef2-4d00-41cf-835f-651a271d258b
 -- title:

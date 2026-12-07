@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_41.hex_aa.Thm_TargetedSamplers_theorem_4_29
 -- name    : TargetedSamplers.theorem_4_29
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T04:10:30.454199+00:00
 -- url     : https://prove2.me/theorems/41aa1e2e-1242-4e82-a953-29353b87caab
 -- title:

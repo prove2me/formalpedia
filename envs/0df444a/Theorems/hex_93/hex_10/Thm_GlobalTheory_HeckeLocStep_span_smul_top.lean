@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_10.Thm_GlobalTheory_HeckeLocStep_span_smul_top
 -- name    : GlobalTheory.HeckeLocStep.span_smul_top
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:41:10.363486+00:00
 -- url     : https://prove2.me/theorems/9310de69-b9b1-5a28-b71e-4dbd4d63840a

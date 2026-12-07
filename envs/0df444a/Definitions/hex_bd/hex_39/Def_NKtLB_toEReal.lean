@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_bd.hex_39.Def_NKtLB_toEReal
 -- name    : NKtLB_toEReal
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T05:54:45.248535+00:00
 -- url     : https://prove2.me/theorems/bd39cf6d-2e39-479f-8442-d4bae175256f
 -- title:

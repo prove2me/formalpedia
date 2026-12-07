@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_6b.hex_a3.Def_ProcessingNetworks_MArP_batchRate
 -- name    : ProcessingNetworks_MArP_batchRate
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T13:31:04.996554+00:00
 -- url     : https://prove2.me/theorems/6ba3e86c-d712-498e-bcc6-91186b60bb46
 -- title:

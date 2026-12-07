@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9e.hex_d9.Def_StaticProphetSec_suboptimal37
 -- name    : StaticProphetSec_suboptimal37
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:09:22.010597+00:00
 -- url     : https://prove2.me/theorems/9ed9f7b5-04d9-464b-9084-b337a2bd1b85
 -- title:

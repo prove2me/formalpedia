@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_c2.Thm_GlobalTheory_T_unitary_local_finiteness_regular_semisimple_centralizer
 -- name    : GlobalTheory.T.unitary_local_finiteness_regular_semisimple_centralizer
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T14:18:53.412775+00:00
 -- url     : https://prove2.me/theorems/68c2eac7-22b7-589d-8b6f-de58f33354c0

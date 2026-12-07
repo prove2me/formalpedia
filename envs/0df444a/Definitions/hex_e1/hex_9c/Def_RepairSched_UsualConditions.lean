@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e1.hex_9c.Def_RepairSched_UsualConditions
 -- name    : RepairSched_UsualConditions
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:45:07.325986+00:00
 -- url     : https://prove2.me/theorems/e19cd62d-11d1-4d70-801a-7966ed1d4fde
 -- title:

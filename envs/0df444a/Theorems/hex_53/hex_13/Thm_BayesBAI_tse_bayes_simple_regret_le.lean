@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_53.hex_13.Thm_BayesBAI_tse_bayes_simple_regret_le
 -- name    : BayesBAI.tse_bayes_simple_regret_le
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T08:00:20.551902+00:00
 -- url     : https://prove2.me/theorems/53136e6d-584c-4f20-ba47-175262294ca0
 -- title:

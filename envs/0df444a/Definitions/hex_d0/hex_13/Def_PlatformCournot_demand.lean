@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d0.hex_13.Def_PlatformCournot_demand
 -- name    : PlatformCournot_demand
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:22:20.82181+00:00
 -- url     : https://prove2.me/theorems/d013f644-6707-4406-b8f4-8be4a0c79b6f
 -- title:

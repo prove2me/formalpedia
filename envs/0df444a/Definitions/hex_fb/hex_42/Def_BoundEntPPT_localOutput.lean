@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_fb.hex_42.Def_BoundEntPPT_localOutput
 -- name    : BoundEntPPT_localOutput
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T15:24:49.996579+00:00
 -- url     : https://prove2.me/theorems/fb42b571-8d4a-433e-8d71-766d719b6451
 -- title:

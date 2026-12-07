@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_6d.hex_68.Def_DSICCompComp_Supplement_IsBIC
 -- name    : DSICCompComp_Supplement_IsBIC
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T14:20:22.425209+00:00
 -- url     : https://prove2.me/theorems/6d68b073-d0e3-47ce-bba9-136568e5773f
 -- title:

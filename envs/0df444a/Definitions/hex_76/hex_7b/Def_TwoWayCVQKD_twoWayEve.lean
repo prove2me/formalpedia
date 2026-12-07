@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_76.hex_7b.Def_TwoWayCVQKD_twoWayEve
 -- name    : TwoWayCVQKD_twoWayEve
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:46:50.628481+00:00
 -- url     : https://prove2.me/theorems/767b1124-b87e-41a3-8c52-7f6833449b79
 -- title:

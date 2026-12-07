@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_cc.Thm_GlobalTheory_LeviModulus_HCoord_unip_eq_hmat
 -- name    : GlobalTheory.LeviModulus.HCoord.unip_eq_hmat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T00:54:46.041717+00:00
 -- url     : https://prove2.me/theorems/66cc5b39-f9ef-5a8f-967c-3b07a1fd9399

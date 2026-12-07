@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_73.hex_02.Def_ProxGapTight_shorten
 -- name    : ProxGapTight_shorten
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T07:44:43.505253+00:00
 -- url     : https://prove2.me/theorems/730240ef-8a0e-4e84-9954-c28bb94f5ed0
 -- title:

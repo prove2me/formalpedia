@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_a0.hex_a0.Thm_TorchFire_TF_lemma_7_6
 -- name    : TorchFire.TF.lemma_7_6
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-11T08:47:10.055674+00:00
 -- url     : https://prove2.me/theorems/a0a00d52-64a4-4811-b363-12280098a98a
 -- title:

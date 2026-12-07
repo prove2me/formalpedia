@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_23.Thm_GlobalTheory_NoRatCurve_rhoMap_comp_aeval
 -- name    : GlobalTheory.NoRatCurve.rhoMap_comp_aeval
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:49:32.323724+00:00
 -- url     : https://prove2.me/theorems/1f234fd8-a14a-571c-a4ff-0a011392c453

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_6b.hex_e6.Def_LowErrExt_IsSpread
 -- name    : LowErrExt_IsSpread
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:53:30.352458+00:00
 -- url     : https://prove2.me/theorems/6be65126-ec08-4b6e-a9f5-b84552e420eb
 -- title:

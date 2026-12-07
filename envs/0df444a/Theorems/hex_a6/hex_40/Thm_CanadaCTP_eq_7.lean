@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_a6.hex_40.Thm_CanadaCTP_eq_7
 -- name    : CanadaCTP.eq_7
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:23:50.787422+00:00
 -- url     : https://prove2.me/theorems/a6400aa5-6943-4d82-b975-c92c10e9ca62
 -- title:

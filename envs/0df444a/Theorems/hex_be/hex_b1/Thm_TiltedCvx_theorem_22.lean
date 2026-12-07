@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_be.hex_b1.Thm_TiltedCvx_theorem_22
 -- name    : TiltedCvx.theorem_22
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:43:33.18255+00:00
 -- url     : https://prove2.me/theorems/beb15c2b-474b-4658-93b9-4432ad21187a
 -- title:

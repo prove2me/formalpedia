@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_30.Thm_GlobalTheory_LeviSplit_isLevi_of_lines
 -- name    : GlobalTheory.LeviSplit.isLevi_of_lines
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T04:35:16.735817+00:00
 -- url     : https://prove2.me/theorems/e3304d48-444a-519b-92f0-8207f18984a6

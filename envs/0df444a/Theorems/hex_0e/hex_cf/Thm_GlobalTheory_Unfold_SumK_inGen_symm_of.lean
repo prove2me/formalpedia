@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_cf.Thm_GlobalTheory_Unfold_SumK_inGen_symm_of
 -- name    : GlobalTheory.Unfold.SumK.inGen_symm_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:19:09.8073+00:00
 -- url     : https://prove2.me/theorems/0ecf738b-0540-5516-8623-a6d73a0e60f8

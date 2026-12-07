@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_6b.hex_56.Def_PoSUndirected_Supplement_RStar
 -- name    : PoSUndirected_Supplement_RStar
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-17T00:31:48.841217+00:00
 -- url     : https://prove2.me/theorems/6b561ca0-c5a3-4092-92a4-80c064a93aca
 -- title:

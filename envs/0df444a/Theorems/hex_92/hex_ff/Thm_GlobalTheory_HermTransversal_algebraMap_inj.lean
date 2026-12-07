@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_ff.Thm_GlobalTheory_HermTransversal_algebraMap_inj
 -- name    : GlobalTheory.HermTransversal.algebraMap_inj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T03:23:34.79559+00:00
 -- url     : https://prove2.me/theorems/92ffe9a7-fa18-5f91-838a-4b73546e8913

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_d4.hex_54.Thm_SamplingLLL_theorem_5_1
 -- name    : SamplingLLL.theorem_5_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T15:58:58.328233+00:00
 -- url     : https://prove2.me/theorems/d454bf9c-ec69-4ab3-a8cc-10dabf2cf987
 -- title:

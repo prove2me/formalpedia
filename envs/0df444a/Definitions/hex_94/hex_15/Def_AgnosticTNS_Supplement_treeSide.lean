@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_94.hex_15.Def_AgnosticTNS_Supplement_treeSide
 -- name    : AgnosticTNS_Supplement_treeSide
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T01:35:35.561214+00:00
 -- url     : https://prove2.me/theorems/9415dd99-f829-458c-aacb-0b9a337dc1b0
 -- title:

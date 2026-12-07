@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_74.hex_fa.Thm_CardinalMatching_efpo_ppad_hard
 -- name    : CardinalMatching.efpo_ppad_hard
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:29:20.751993+00:00
 -- url     : https://prove2.me/theorems/74fa59c1-3a5f-4266-9230-982df17301c3
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_0f.hex_fe.Thm_OnlineMatchFrameworks_charge_le_alg
 -- name    : OnlineMatchFrameworks.charge_le_alg
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T05:33:15.972024+00:00
 -- url     : https://prove2.me/theorems/0ffe744c-0baa-4f62-8524-9e4b796a78ec
 -- title:

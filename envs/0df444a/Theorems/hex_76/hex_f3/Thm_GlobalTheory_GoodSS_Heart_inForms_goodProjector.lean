@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_f3.Thm_GlobalTheory_GoodSS_Heart_inForms_goodProjector
 -- name    : GlobalTheory.GoodSS.Heart.inForms_goodProjector
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:41:06.47758+00:00
 -- url     : https://prove2.me/theorems/76f33b12-3702-5f7c-926a-7c01d4c8f29c

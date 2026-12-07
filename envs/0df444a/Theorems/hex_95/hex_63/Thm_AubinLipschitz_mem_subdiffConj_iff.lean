@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_95.hex_63.Thm_AubinLipschitz_mem_subdiffConj_iff
 -- name    : AubinLipschitz.mem_subdiffConj_iff
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T18:51:22.495579+00:00
 -- url     : https://prove2.me/theorems/9563664a-1445-422f-a7cd-c2b6cf3061c2
 -- title:

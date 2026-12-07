@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_97.hex_ed.Thm_MeanOnlyProphet_eq_A_10
 -- name    : MeanOnlyProphet.eq_A_10
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T03:22:10.09733+00:00
 -- url     : https://prove2.me/theorems/97edbe6e-1877-4ded-b27e-f733d50d1aab
 -- title:

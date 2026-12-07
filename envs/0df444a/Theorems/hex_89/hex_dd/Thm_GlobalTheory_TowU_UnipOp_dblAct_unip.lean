@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_dd.Thm_GlobalTheory_TowU_UnipOp_dblAct_unip
 -- name    : GlobalTheory.TowU.UnipOp.dblAct_unip
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:16:27.252649+00:00
 -- url     : https://prove2.me/theorems/89dd9bed-2edb-5662-af82-26e50d90de33

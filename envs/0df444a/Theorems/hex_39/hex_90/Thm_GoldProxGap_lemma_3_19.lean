@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_39.hex_90.Thm_GoldProxGap_lemma_3_19
 -- name    : GoldProxGap.lemma_3_19
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:21:55.653789+00:00
 -- url     : https://prove2.me/theorems/3990db18-aa24-461d-86bc-313b6ce8116f
 -- title:

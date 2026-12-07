@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_46.Thm_UpperTheory_unitary_involution_stabilizes_integral_at_nonsplit
 -- name    : UpperTheory.unitary_involution_stabilizes_integral_at_nonsplit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:38:21.205489+00:00
 -- url     : https://prove2.me/theorems/80469a1d-b6e7-579e-a6d8-f55a1eed4f07

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_48.hex_af.Def_TermCycDich_IsRedMinorClosed
 -- name    : TermCycDich_IsRedMinorClosed
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T21:43:53.531362+00:00
 -- url     : https://prove2.me/theorems/48aff454-60d5-4d4b-9c56-010e91f8c148
 -- title:

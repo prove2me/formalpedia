@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b7.hex_15.Def_SetMultCost_Circuit_IsHomogeneous
 -- name    : SetMultCost_Circuit_IsHomogeneous
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T15:53:45.761612+00:00
 -- url     : https://prove2.me/theorems/b7153ddc-c23a-4333-961c-aa6576f95c41
 -- title:

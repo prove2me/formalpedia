@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_de.Thm_GlobalTheory_T_eisenstein_dvd_of_dvd_restrict_closedDisc
 -- name    : GlobalTheory.T.eisenstein_dvd_of_dvd_restrict_closedDisc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-05T19:08:30.473599+00:00
 -- url     : https://prove2.me/theorems/3cde18a4-f2b9-5c5d-aecc-d89293c4bdd1

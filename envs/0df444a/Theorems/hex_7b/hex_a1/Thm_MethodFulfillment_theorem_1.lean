@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_7b.hex_a1.Thm_MethodFulfillment_theorem_1
 -- name    : MethodFulfillment.theorem_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:15:26.171189+00:00
 -- url     : https://prove2.me/theorems/7ba187f9-3049-4aca-ab5b-37e099ff7dfa
 -- title:

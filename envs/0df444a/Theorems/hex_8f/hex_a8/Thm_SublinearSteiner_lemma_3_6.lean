@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_8f.hex_a8.Thm_SublinearSteiner_lemma_3_6
 -- name    : SublinearSteiner.lemma_3_6
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:44:34.606718+00:00
 -- url     : https://prove2.me/theorems/8fa87462-7a73-484b-adb1-8e57ec8ba242
 -- title:

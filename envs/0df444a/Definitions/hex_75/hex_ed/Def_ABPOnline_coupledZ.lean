@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_75.hex_ed.Def_ABPOnline_coupledZ
 -- name    : ABPOnline_coupledZ
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:55:45.076644+00:00
 -- url     : https://prove2.me/theorems/75ed837c-fd4b-462e-a0e4-459d7633cdb8
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_96.hex_70.Thm_MonoidProdQ_Supplement_theorem_42
 -- name    : MonoidProdQ.Supplement.theorem_42
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T11:22:06.290215+00:00
 -- url     : https://prove2.me/theorems/9670f26c-8fd8-42db-9b7e-4778d370fc94
 -- title:

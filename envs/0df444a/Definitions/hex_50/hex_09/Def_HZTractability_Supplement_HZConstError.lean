@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_50.hex_09.Def_HZTractability_Supplement_HZConstError
 -- name    : HZTractability_Supplement_HZConstError
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T09:28:27.500948+00:00
 -- url     : https://prove2.me/theorems/500973f0-ec11-4270-b2b4-ed7191e5c1e5
 -- title:

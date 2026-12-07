@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_19.hex_22.Def_ConstrSOSP_Supplement_ValidGen
 -- name    : ConstrSOSP_Supplement_ValidGen
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T10:23:37.106368+00:00
 -- url     : https://prove2.me/theorems/19226d44-d2f6-47bf-8500-61d37974831a
 -- title:

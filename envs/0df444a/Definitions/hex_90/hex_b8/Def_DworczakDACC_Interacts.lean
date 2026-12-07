@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_90.hex_b8.Def_DworczakDACC_Interacts
 -- name    : DworczakDACC_Interacts
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T18:54:59.039517+00:00
 -- url     : https://prove2.me/theorems/90b8f5fb-2ecd-4728-8de5-17bedfbde8c9
 -- title:

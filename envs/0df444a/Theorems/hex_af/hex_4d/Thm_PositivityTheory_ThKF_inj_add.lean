@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_4d.Thm_PositivityTheory_ThKF_inj_add
 -- name    : PositivityTheory.ThKF.inj_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:19:57.017757+00:00
 -- url     : https://prove2.me/theorems/af4dedaa-1be0-52dc-afdb-099ac4128746

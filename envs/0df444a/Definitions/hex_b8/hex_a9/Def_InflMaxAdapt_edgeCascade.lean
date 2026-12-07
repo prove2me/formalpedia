@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b8.hex_a9.Def_InflMaxAdapt_edgeCascade
 -- name    : InflMaxAdapt_edgeCascade
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T16:34:03.877518+00:00
 -- url     : https://prove2.me/theorems/b8a9792f-0bda-4e1c-b049-36a34872d8a1
 -- title:

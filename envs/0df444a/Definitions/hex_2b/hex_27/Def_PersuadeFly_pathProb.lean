@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_2b.hex_27.Def_PersuadeFly_pathProb
 -- name    : PersuadeFly_pathProb
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:29:13.592505+00:00
 -- url     : https://prove2.me/theorems/2b27ac80-e5e3-4d15-84b5-09691237cc95
 -- title:

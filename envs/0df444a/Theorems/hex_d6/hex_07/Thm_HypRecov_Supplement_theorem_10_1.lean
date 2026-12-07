@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_d6.hex_07.Thm_HypRecov_Supplement_theorem_10_1
 -- name    : HypRecov.Supplement.theorem_10_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-17T03:28:48.638658+00:00
 -- url     : https://prove2.me/theorems/d607a9d8-df39-4817-9503-729f82cede68
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_eb.hex_6e.Thm_ImplicitParityWL_footnote_3_color_removal
 -- name    : ImplicitParityWL.footnote_3_color_removal
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:12:47.579303+00:00
 -- url     : https://prove2.me/theorems/eb6ee6d9-be5c-4a81-9ab0-4a2d59b265e1
 -- title:

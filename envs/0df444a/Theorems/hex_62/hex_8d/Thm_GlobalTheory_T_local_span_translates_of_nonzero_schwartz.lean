@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_8d.Thm_GlobalTheory_T_local_span_translates_of_nonzero_schwartz
 -- name    : GlobalTheory.T.local_span_translates_of_nonzero_schwartz
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T06:56:58.769313+00:00
 -- url     : https://prove2.me/theorems/628dcded-06ad-545a-a681-88194678b816

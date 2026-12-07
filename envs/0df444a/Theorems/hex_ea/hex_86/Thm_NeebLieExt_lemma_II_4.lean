@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ea.hex_86.Thm_NeebLieExt_lemma_II_4
 -- name    : NeebLieExt.lemma_II_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T17:19:01.854491+00:00
 -- url     : https://prove2.me/theorems/ea86c0d1-c161-457e-8782-f0e1b5fe458d
 -- title:

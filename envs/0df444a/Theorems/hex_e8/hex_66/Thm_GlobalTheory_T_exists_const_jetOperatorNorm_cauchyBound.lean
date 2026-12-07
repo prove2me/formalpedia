@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_66.Thm_GlobalTheory_T_exists_const_jetOperatorNorm_cauchyBound
 -- name    : GlobalTheory.T.exists_const_jetOperatorNorm_cauchyBound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-05T23:06:46.325406+00:00
 -- url     : https://prove2.me/theorems/e866c03b-adac-5391-899d-d46737c69be2

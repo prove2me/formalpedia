@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ea.hex_db.Thm_PartPredAlloc_realization_bound
 -- name    : PartPredAlloc.realization_bound
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:19:02.45189+00:00
 -- url     : https://prove2.me/theorems/eadb81f9-8f5e-4f14-b372-9882919a385a
 -- title:

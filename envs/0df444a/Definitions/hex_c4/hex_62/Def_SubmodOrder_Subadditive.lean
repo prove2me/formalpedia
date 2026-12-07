@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c4.hex_62.Def_SubmodOrder_Subadditive
 -- name    : SubmodOrder_Subadditive
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:35:53.44374+00:00
 -- url     : https://prove2.me/theorems/c462714e-63d3-49e4-a1ba-42f8e7ce5ce1
 -- title:

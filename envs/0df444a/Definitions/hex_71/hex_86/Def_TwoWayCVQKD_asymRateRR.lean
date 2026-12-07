@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_71.hex_86.Def_TwoWayCVQKD_asymRateRR
 -- name    : TwoWayCVQKD_asymRateRR
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:50:16.570995+00:00
 -- url     : https://prove2.me/theorems/7186ced4-2f0c-4a78-83ad-67344ec9d9f5
 -- title:

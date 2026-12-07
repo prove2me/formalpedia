@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_17.hex_1a.Def_AlgoPFR_Oracle
 -- name    : AlgoPFR_Oracle
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:41:49.824239+00:00
 -- url     : https://prove2.me/theorems/171ac182-c935-4385-945b-5a1e32288cf1
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_fe.hex_ea.Def_AnchoredEP_stepSize
 -- name    : AnchoredEP_stepSize
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:42:43.025013+00:00
 -- url     : https://prove2.me/theorems/feead962-30f1-4caf-bfcc-f58e245c219e
 -- title:

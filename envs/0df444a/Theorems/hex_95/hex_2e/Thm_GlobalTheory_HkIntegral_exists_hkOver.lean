@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_2e.Thm_GlobalTheory_HkIntegral_exists_hkOver
 -- name    : GlobalTheory.HkIntegral.exists_hkOver
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:43:51.155504+00:00
 -- url     : https://prove2.me/theorems/952e9ce7-67e1-5534-bd6d-0931918ec01b

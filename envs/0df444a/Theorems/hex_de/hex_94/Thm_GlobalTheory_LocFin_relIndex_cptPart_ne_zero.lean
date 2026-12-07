@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_94.Thm_GlobalTheory_LocFin_relIndex_cptPart_ne_zero
 -- name    : GlobalTheory.LocFin.relIndex_cptPart_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:47:33.936348+00:00
 -- url     : https://prove2.me/theorems/de94537b-9757-5725-86af-ad05fedd2d85

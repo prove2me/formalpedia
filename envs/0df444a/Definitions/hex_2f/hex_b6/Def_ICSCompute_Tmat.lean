@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_2f.hex_b6.Def_ICSCompute_Tmat
 -- name    : ICSCompute_Tmat
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:47:07.777955+00:00
 -- url     : https://prove2.me/theorems/2fb68704-3978-483b-af63-d09ff0a8a84c
 -- title:

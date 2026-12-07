@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_12.hex_65.Def_UnbiasedTimeAvg_increment
 -- name    : UnbiasedTimeAvg_increment
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:18:38.074821+00:00
 -- url     : https://prove2.me/theorems/1265940e-b2fc-44e8-bcc2-ba7f0c40a910
 -- title:

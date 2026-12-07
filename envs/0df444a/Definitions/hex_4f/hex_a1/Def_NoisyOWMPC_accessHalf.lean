@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4f.hex_a1.Def_NoisyOWMPC_accessHalf
 -- name    : NoisyOWMPC_accessHalf
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T07:49:47.533652+00:00
 -- url     : https://prove2.me/theorems/4fa1bc95-2bd6-4adf-b196-d28537fe3d61
 -- title:

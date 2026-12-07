@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_4a.Thm_GlobalTheory_T_pair_reading_of_join
 -- name    : GlobalTheory.T.pair_reading_of_join
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T03:17:58.858311+00:00
 -- url     : https://prove2.me/theorems/b94ace3b-20a8-58bb-850e-6bca2b1351c6

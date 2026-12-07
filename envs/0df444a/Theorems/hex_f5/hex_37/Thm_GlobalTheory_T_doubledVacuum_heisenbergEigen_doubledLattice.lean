@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_37.Thm_GlobalTheory_T_doubledVacuum_heisenbergEigen_doubledLattice
 -- name    : GlobalTheory.T.doubledVacuum_heisenbergEigen_doubledLattice
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:04:50.323113+00:00
 -- url     : https://prove2.me/theorems/f537c830-bd89-52e4-a187-d79bd2823218

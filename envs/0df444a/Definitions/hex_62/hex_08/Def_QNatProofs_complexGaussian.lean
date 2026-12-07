@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_62.hex_08.Def_QNatProofs_complexGaussian
 -- name    : QNatProofs_complexGaussian
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:59:09.151146+00:00
 -- url     : https://prove2.me/theorems/62088bf5-5ea4-488f-9376-300db55996b9
 -- title:

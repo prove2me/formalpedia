@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_41.hex_fe.Thm_QFairEx_ralt_marginal
 -- name    : QFairEx.ralt_marginal
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:27:33.087395+00:00
 -- url     : https://prove2.me/theorems/41fe0867-f72b-4f8f-8237-03b68f7c6ed6
 -- title:

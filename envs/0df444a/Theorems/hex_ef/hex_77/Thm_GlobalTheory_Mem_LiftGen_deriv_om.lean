@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_77.Thm_GlobalTheory_Mem_LiftGen_deriv_om
 -- name    : GlobalTheory.Mem.LiftGen.deriv_om
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:25:33.561693+00:00
 -- url     : https://prove2.me/theorems/ef77d6c6-946b-50b1-9106-94c32e4331b8

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e1.hex_9c.Def_MethodFulfillment_IsPolicy
 -- name    : MethodFulfillment_IsPolicy
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:10:54.500338+00:00
 -- url     : https://prove2.me/theorems/e19cf79e-394a-4ec2-80bc-d7f6747ab152
 -- title:

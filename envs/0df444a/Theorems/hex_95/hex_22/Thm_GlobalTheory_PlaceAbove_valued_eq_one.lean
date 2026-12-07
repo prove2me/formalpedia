@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_22.Thm_GlobalTheory_PlaceAbove_valued_eq_one
 -- name    : GlobalTheory.PlaceAbove.valued_eq_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:13:51.593585+00:00
 -- url     : https://prove2.me/theorems/9522282a-6437-5f48-8dd6-4babf258c244

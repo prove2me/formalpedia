@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_f3.hex_1e.Thm_PWDB_lemma_C_8
 -- name    : PWDB.lemma_C_8
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T13:39:03.567129+00:00
 -- url     : https://prove2.me/theorems/f31ef128-bcdb-4254-8035-d4c93eca3951
 -- title:

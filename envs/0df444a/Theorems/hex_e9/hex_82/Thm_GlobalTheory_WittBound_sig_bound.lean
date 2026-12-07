@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_82.Thm_GlobalTheory_WittBound_sig_bound
 -- name    : GlobalTheory.WittBound.sig_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:21:41.284793+00:00
 -- url     : https://prove2.me/theorems/e9825510-15ad-53e1-82c2-556c6c8d7b61

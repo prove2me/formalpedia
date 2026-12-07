@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_1e.Thm_PositivityTheory_AdelicQuotientData_LocalAlgebraPowers_sqrtQ_eq
 -- name    : PositivityTheory.AdelicQuotientData.LocalAlgebraPowers.sqrtQ_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:33:38.591485+00:00
 -- url     : https://prove2.me/theorems/701ec231-f113-55cc-86c3-7794934759bc

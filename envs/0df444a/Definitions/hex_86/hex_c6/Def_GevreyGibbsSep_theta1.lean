@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_86.hex_c6.Def_GevreyGibbsSep_theta1
 -- name    : GevreyGibbsSep_theta1
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T16:35:39.937031+00:00
 -- url     : https://prove2.me/theorems/86c669db-54bb-4e40-86e9-9557c73fc482
 -- title:

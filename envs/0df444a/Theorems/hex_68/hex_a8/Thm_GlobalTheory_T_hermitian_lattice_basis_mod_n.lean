@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_a8.Thm_GlobalTheory_T_hermitian_lattice_basis_mod_n
 -- name    : GlobalTheory.T.hermitian_lattice_basis_mod_n
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:06:36.142487+00:00
 -- url     : https://prove2.me/theorems/68a84b2a-29e2-5127-870c-bb08d2291fe2

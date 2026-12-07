@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_66.hex_ba.Thm_LaconicBarrier_theorem_5_1
 -- name    : LaconicBarrier.theorem_5_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:44:07.103867+00:00
 -- url     : https://prove2.me/theorems/66bac160-a0ef-410f-9d4f-127d2afd4d67
 -- title:

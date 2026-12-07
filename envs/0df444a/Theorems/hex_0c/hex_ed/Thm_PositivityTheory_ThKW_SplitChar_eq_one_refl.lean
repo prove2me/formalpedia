@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_ed.Thm_PositivityTheory_ThKW_SplitChar_eq_one_refl
 -- name    : PositivityTheory.ThKW.SplitChar.eq_one_refl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T03:06:16.265342+00:00
 -- url     : https://prove2.me/theorems/0ced7fa5-7366-5f96-91ff-f0aacbd52e65

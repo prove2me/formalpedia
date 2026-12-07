@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_1a.Thm_UpperTheory_V_U3_box_count
 -- name    : UpperTheory.V.U3.box_count
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:37:07.295045+00:00
 -- url     : https://prove2.me/theorems/251a455c-c1ef-5b12-855f-fcd7cfb6ec0e

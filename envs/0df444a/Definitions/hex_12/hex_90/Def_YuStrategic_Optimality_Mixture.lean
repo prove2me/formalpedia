@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_12.hex_90.Def_YuStrategic_Optimality_Mixture
 -- name    : YuStrategic_Optimality_Mixture
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:24:58.34565+00:00
 -- url     : https://prove2.me/theorems/1290d614-835b-4e85-97e2-e8b7879eab2e
 -- title:

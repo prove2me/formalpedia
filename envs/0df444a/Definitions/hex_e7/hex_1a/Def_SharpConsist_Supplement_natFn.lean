@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e7.hex_1a.Def_SharpConsist_Supplement_natFn
 -- name    : SharpConsist_Supplement_natFn
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T06:20:15.382397+00:00
 -- url     : https://prove2.me/theorems/e71a4ef3-4f24-415f-b84b-c2a51a1bb0b2
 -- title:

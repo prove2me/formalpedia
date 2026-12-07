@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_00.hex_ae.Def_WildeQIT_HSW_HasCode
 -- name    : WildeQIT_HSW_HasCode
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T19:12:45.948729+00:00
 -- url     : https://prove2.me/theorems/00aec34c-46d9-417b-9235-ad0edeaa4595
 -- title:

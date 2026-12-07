@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_ed.Thm_GlobalTheory_GoodMetric_ChernSpan_trace_pow_kron_add
 -- name    : GlobalTheory.GoodMetric.ChernSpan.trace_pow_kron_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:37:35.236881+00:00
 -- url     : https://prove2.me/theorems/d7ed9eb1-45a7-5aeb-b187-42fd7c9c36b1

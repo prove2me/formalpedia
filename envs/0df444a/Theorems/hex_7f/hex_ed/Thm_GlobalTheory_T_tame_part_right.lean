@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_ed.Thm_GlobalTheory_T_tame_part_right
 -- name    : GlobalTheory.T.tame_part_right
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T03:27:06.667958+00:00
 -- url     : https://prove2.me/theorems/7fed2eb1-d872-50b5-8c01-c9251e563399

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_27.Thm_GlobalTheory_LeviHC_block_matrix_mulVec_basis
 -- name    : GlobalTheory.LeviHC.block_matrix_mulVec_basis
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T03:21:59.521023+00:00
 -- url     : https://prove2.me/theorems/8327d798-8713-5385-ac7e-829bef5497f8

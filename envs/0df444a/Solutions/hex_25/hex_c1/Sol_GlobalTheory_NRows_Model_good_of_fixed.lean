@@ -1,0 +1,35 @@
+-- Prove2me | solution 1 for GlobalTheory.NRows.Model.good_of_fixed
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-1
+-- created : 2026-12-06T22:27:18.491135+00:00
+-- url     : https://prove2.me/submissions/a19a5822-3cd2-44f7-bf64-03803fba3e6a
+
+import Mathlib
+import Definitions.hex_aa.hex_46.Def_Development_AbelianVarietyTheory_Definitions_GaloisGeometry_GoodIdempotentFixesOfOnlySeriesOfLabelActs
+import Definitions.hex_8c.hex_d8.Def_Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_TPeriodInt
+import Definitions.hex_6e.hex_24.Def_Development_AbelianVarietyTheory_Proofs_SatakeParameters_JointCondOfDefinite
+import Definitions.hex_5a.hex_b5.Def_Development_AbelianVarietyTheory_Definitions_GaloisGeometry_UnitaryRealisationReadingOfIdempotentActsViaLeve
+import Theorems.hex_b6.hex_0d.Thm_Formalism_MainNotions_Lnk_Mod_hf
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+noncomputable section
+open GlobalTheory GlobalTheory.NRows GlobalTheory.NRows.Model
+open Formalism.BasicNotions Formalism.MainNotions Formalism.MainNotions.N GlobalTheory.RowCopy
+variable {D : D7} {cf : Formalism.L2.Host.CharFrame D} {nch : NChoice D} {tp : Formalism.L2.Host.TupTied D cf nch}
+  (X : GlobalTheory.NJoin.RealAt D cf nch tp)
+namespace GlobalTheory.NRows.Model
+theorem _root_.solution (h : GoodIdempotentReadsAsGoodTypeProjector X) {μ} (hμ : Formalism.IndefR.RecTie.Used0 D μ) (j : Fin D.R.m) (f : D.what₂.Mt μ (j.1 + 1))
+    (y) (hy : X.R.extV j (X.tupT μ) y = X.fn hμ j f) (hf : D.what₂.eMt μ (j.1 + 1) f = f) :
+    GlobalTheory.DownLift.GoodVt X.R j (X.tupT μ) y := by
+  have h2 : D.ntypes.onMt μ (j.1 + 1) D.ntypes.e0 f = f := by rw [← D.nStage_trivialCharacter_compat.2]; exact hf
+  have h3 := h μ hμ j f y hy
+  exact h3.1 h2
+end GlobalTheory.NRows.Model

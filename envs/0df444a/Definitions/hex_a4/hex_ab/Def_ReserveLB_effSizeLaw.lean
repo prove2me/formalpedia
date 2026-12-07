@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a4.hex_ab.Def_ReserveLB_effSizeLaw
 -- name    : ReserveLB_effSizeLaw
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:29:59.958291+00:00
 -- url     : https://prove2.me/theorems/a4ab500a-b98c-4a5f-89e5-f40419d5b9e4
 -- title:

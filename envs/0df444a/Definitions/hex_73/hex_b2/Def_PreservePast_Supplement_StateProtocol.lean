@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_73.hex_b2.Def_PreservePast_Supplement_StateProtocol
 -- name    : PreservePast_Supplement_StateProtocol
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-22T04:29:11.854385+00:00
 -- url     : https://prove2.me/theorems/73b2c66b-5993-4763-a484-4678076fd710
 -- title:

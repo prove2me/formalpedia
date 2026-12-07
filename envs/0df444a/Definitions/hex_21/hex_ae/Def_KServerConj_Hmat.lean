@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_21.hex_ae.Def_KServerConj_Hmat
 -- name    : KServerConj_Hmat
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:48:59.276961+00:00
 -- url     : https://prove2.me/theorems/21ae821b-be31-4903-8bf4-a79a1a82dc68
 -- title:

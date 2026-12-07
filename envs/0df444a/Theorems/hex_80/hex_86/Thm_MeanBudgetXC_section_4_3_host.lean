@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_80.hex_86.Thm_MeanBudgetXC_section_4_3_host
 -- name    : MeanBudgetXC.section_4_3_host
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T05:44:52.480407+00:00
 -- url     : https://prove2.me/theorems/80866f98-9420-4756-a256-f59c5ce5d498
 -- title:

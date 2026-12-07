@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_63.hex_2c.Thm_DelayedGamesMAO_Supplement_theorem_4
 -- name    : DelayedGamesMAO.Supplement.theorem_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T03:54:31.946894+00:00
 -- url     : https://prove2.me/theorems/632c7c0b-fda9-4eec-9a49-b0cd738dd2a1
 -- title:

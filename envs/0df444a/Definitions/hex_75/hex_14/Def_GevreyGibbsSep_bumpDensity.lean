@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_75.hex_14.Def_GevreyGibbsSep_bumpDensity
 -- name    : GevreyGibbsSep_bumpDensity
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T16:38:52.57991+00:00
 -- url     : https://prove2.me/theorems/751479c6-463b-41ba-87dc-9869733f01b7
 -- title:

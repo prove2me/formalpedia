@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_8c.hex_9f.Thm_TransvectionMixing_proposition_5_9_full_group_amplification
 -- name    : TransvectionMixing.proposition_5_9_full_group_amplification
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:21:57.474041+00:00
 -- url     : https://prove2.me/theorems/8c9f3227-a28b-46ad-b0cf-c65d83c1ac91
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_15.hex_3d.Def_CutSetEnum_IsSourceMinMinTerminalCut
 -- name    : CutSetEnum_IsSourceMinMinTerminalCut
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:14:22.806419+00:00
 -- url     : https://prove2.me/theorems/153d900b-53e9-4d13-95c6-30c235920ef9
 -- title:

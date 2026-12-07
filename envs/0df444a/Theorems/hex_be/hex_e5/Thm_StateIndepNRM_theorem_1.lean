@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_be.hex_e5.Thm_StateIndepNRM_theorem_1
 -- name    : StateIndepNRM.theorem_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T05:38:53.011577+00:00
 -- url     : https://prove2.me/theorems/bee532a5-7523-4d54-aca0-85990e44e334
 -- title:

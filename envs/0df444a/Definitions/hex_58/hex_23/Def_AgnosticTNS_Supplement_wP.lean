@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_58.hex_23.Def_AgnosticTNS_Supplement_wP
 -- name    : AgnosticTNS_Supplement_wP
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T01:33:18.846801+00:00
 -- url     : https://prove2.me/theorems/58231cfc-5f4c-46a3-871f-4b9384e22e23
 -- title:

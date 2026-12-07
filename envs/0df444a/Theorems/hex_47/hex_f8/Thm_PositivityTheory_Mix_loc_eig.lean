@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_f8.Thm_PositivityTheory_Mix_loc_eig
 -- name    : PositivityTheory.Mix.loc_eig
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:32:27.255506+00:00
 -- url     : https://prove2.me/theorems/47f8d395-87e8-51e9-a207-a4c0390012c6

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_2b.hex_cb.Def_ConvBoundsQA_tailDist
 -- name    : ConvBoundsQA_tailDist
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T13:26:17.37068+00:00
 -- url     : https://prove2.me/theorems/2bcbdef1-6824-45e9-9f1f-df511456ffbd
 -- title:

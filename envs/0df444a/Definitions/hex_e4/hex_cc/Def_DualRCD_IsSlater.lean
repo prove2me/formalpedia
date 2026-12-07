@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e4.hex_cc.Def_DualRCD_IsSlater
 -- name    : DualRCD_IsSlater
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:45:27.626668+00:00
 -- url     : https://prove2.me/theorems/e4cc3ce0-226a-4d65-8768-93b643213a7c
 -- title:

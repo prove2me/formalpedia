@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_5f.hex_d3.Thm_OMSRArbitrary_lemma_F_3
 -- name    : OMSRArbitrary.lemma_F_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:37:28.597709+00:00
 -- url     : https://prove2.me/theorems/5fd3b00a-076e-4c6e-8102-8ee3c10fdc48
 -- title:

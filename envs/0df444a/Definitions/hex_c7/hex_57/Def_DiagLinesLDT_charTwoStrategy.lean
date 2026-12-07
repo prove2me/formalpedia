@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c7.hex_57.Def_DiagLinesLDT_charTwoStrategy
 -- name    : DiagLinesLDT_charTwoStrategy
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:54:13.394138+00:00
 -- url     : https://prove2.me/theorems/c75776d4-737d-4e71-9750-bbcfe6867c99
 -- title:

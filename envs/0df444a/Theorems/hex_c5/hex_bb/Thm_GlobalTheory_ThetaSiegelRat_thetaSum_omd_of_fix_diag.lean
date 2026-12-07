@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_bb.Thm_GlobalTheory_ThetaSiegelRat_thetaSum_omd_of_fix_diag
 -- name    : GlobalTheory.ThetaSiegelRat.thetaSum_omd_of_fix_diag
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:16:40.855152+00:00
 -- url     : https://prove2.me/theorems/c5bbddb3-5388-576d-ac6b-0bafe743b9cc

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e9.hex_e4.Def_BauerleRiederMDP_LQ_Supplement_JumpMarket_Vstrat
 -- name    : BauerleRiederMDP_LQ_Supplement_JumpMarket_Vstrat
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-26T23:17:34.362582+00:00
 -- url     : https://prove2.me/theorems/e9e45bd0-9d1d-4d43-8767-3fcd67e84213
 -- title:

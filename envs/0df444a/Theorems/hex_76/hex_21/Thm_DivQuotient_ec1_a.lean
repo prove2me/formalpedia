@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_76.hex_21.Thm_DivQuotient_ec1_a
 -- name    : DivQuotient.ec1_a
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T07:53:43.342428+00:00
 -- url     : https://prove2.me/theorems/76217830-6830-4c27-94cc-ef09bb4e9669
 -- title:

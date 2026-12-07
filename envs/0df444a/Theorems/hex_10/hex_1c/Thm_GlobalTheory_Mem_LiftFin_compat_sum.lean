@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_1c.Thm_GlobalTheory_Mem_LiftFin_compat_sum
 -- name    : GlobalTheory.Mem.LiftFin.compat_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:46:18.652028+00:00
 -- url     : https://prove2.me/theorems/101cf843-a65d-528d-b09b-4f943a8aa4f5

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_a4.hex_3f.Thm_SpencerEight_fact_4_7
 -- name    : SpencerEight.fact_4_7
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T11:12:35.048623+00:00
 -- url     : https://prove2.me/theorems/a43f194a-8b01-47e3-b64d-865399251545
 -- title:

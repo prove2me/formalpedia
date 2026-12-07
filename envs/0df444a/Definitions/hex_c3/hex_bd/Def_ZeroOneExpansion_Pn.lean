@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c3.hex_bd.Def_ZeroOneExpansion_Pn
 -- name    : ZeroOneExpansion_Pn
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:21:28.416532+00:00
 -- url     : https://prove2.me/theorems/c3bd7f23-d09e-4ecc-b497-0a2ecc3cb8cc
 -- title:

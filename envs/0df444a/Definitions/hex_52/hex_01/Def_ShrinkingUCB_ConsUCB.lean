@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_52.hex_01.Def_ShrinkingUCB_ConsUCB
 -- name    : ShrinkingUCB_ConsUCB
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:18:20.744766+00:00
 -- url     : https://prove2.me/theorems/5201b637-7493-422e-8280-72cf08e10404
 -- title:

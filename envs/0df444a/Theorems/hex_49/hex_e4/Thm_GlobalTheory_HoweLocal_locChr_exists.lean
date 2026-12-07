@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_e4.Thm_GlobalTheory_HoweLocal_locChr_exists
 -- name    : GlobalTheory.HoweLocal.locChr_exists
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T07:45:46.346008+00:00
 -- url     : https://prove2.me/theorems/49e49516-63b5-5629-9f69-98065c104d03

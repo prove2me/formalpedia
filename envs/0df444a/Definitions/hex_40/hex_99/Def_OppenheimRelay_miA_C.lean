@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_40.hex_99.Def_OppenheimRelay_miA_C
 -- name    : OppenheimRelay_miA_C
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T15:27:20.768194+00:00
 -- url     : https://prove2.me/theorems/409992ad-0475-49da-bae6-b12653b77f38
 -- title:

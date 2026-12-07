@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e0.hex_9f.Def_SpencerEight_IsSymmContraction
 -- name    : SpencerEight_IsSymmContraction
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T11:09:17.77519+00:00
 -- url     : https://prove2.me/theorems/e09f93a7-b500-412d-9849-ce0bff948c10
 -- title:

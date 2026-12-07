@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_02.hex_50.Thm_SteurerHDX_eq_3_1
 -- name    : SteurerHDX.eq_3_1
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T11:33:23.11393+00:00
 -- url     : https://prove2.me/theorems/025013fd-622e-442e-b63a-914c325c9294
 -- title:

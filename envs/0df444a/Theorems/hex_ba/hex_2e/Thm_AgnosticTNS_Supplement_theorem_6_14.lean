@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ba.hex_2e.Thm_AgnosticTNS_Supplement_theorem_6_14
 -- name    : AgnosticTNS.Supplement.theorem_6_14
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T01:48:50.823369+00:00
 -- url     : https://prove2.me/theorems/ba2e0a28-ba34-4f5c-9683-921ec7142ba3
 -- title:

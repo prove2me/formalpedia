@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3e.hex_26.Def_DepthOneQExp_zeroVec
 -- name    : DepthOneQExp_zeroVec
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T02:44:36.414193+00:00
 -- url     : https://prove2.me/theorems/3e26fc33-7a6c-46d0-9708-cbb2f15f3795
 -- title:

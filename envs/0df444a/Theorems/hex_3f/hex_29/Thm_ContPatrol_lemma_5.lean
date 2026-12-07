@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_3f.hex_29.Thm_ContPatrol_lemma_5
 -- name    : ContPatrol.lemma_5
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:15:49.695862+00:00
 -- url     : https://prove2.me/theorems/3f290dec-22ea-4b9d-9c8a-5c48676fb8b5
 -- title:

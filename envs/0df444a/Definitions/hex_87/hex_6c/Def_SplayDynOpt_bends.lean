@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_87.hex_6c.Def_SplayDynOpt_bends
 -- name    : SplayDynOpt_bends
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T15:56:42.180192+00:00
 -- url     : https://prove2.me/theorems/876c48b7-45ee-4b42-a092-9058ba280879
 -- title:

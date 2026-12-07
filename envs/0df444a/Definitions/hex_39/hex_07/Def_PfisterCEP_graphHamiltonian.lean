@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_39.hex_07.Def_PfisterCEP_graphHamiltonian
 -- name    : PfisterCEP_graphHamiltonian
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T15:25:59.043081+00:00
 -- url     : https://prove2.me/theorems/39079b9f-1273-4de9-94b5-d4f8f67c9865
 -- title:

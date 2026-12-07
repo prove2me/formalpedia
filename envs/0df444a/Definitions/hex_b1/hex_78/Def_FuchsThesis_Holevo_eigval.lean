@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b1.hex_78.Def_FuchsThesis_Holevo_eigval
 -- name    : FuchsThesis_Holevo_eigval
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T15:55:13.404465+00:00
 -- url     : https://prove2.me/theorems/b178c87a-d5af-42d8-ac5a-2383d6ecf556
 -- title:

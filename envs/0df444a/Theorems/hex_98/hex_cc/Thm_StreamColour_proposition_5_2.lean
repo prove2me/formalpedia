@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_98.hex_cc.Thm_StreamColour_proposition_5_2
 -- name    : StreamColour.proposition_5_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T07:54:09.460379+00:00
 -- url     : https://prove2.me/theorems/98cc1f5c-b12b-4130-8549-cb5f52bac188
 -- title:

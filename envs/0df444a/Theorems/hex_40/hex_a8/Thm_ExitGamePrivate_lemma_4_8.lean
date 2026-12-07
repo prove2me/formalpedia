@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_40.hex_a8.Thm_ExitGamePrivate_lemma_4_8
 -- name    : ExitGamePrivate.lemma_4_8
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:25:34.9331+00:00
 -- url     : https://prove2.me/theorems/40a86544-0eb6-43ff-a4cc-7ea823c46993
 -- title:

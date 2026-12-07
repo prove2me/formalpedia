@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_1f.hex_0e.Def_KSPolySign_layout
 -- name    : KSPolySign_layout
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T22:28:55.365035+00:00
 -- url     : https://prove2.me/theorems/1f0e1907-a8d6-41b7-abbb-cf0d99dfbc14
 -- title:

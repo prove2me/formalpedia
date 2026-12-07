@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_8e.hex_13.Def_GaussDiffSVP_fullMergeLaw
 -- name    : GaussDiffSVP_fullMergeLaw
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:58:52.579205+00:00
 -- url     : https://prove2.me/theorems/8e136ca6-90cc-4426-9bf6-c1a1cf7bff04
 -- title:

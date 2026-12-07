@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_85.hex_14.Def_WiretapFeedback_wiretapCapacity
 -- name    : WiretapFeedback_wiretapCapacity
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T16:04:21.835533+00:00
 -- url     : https://prove2.me/theorems/85140a46-d9aa-4cd0-a8c5-5bc4c9774f75
 -- title:

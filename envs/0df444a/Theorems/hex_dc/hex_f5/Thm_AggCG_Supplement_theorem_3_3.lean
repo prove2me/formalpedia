@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_dc.hex_f5.Thm_AggCG_Supplement_theorem_3_3
 -- name    : AggCG.Supplement.theorem_3_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T23:27:29.182345+00:00
 -- url     : https://prove2.me/theorems/dcf530db-06f9-4114-98e7-b149b348ca8a
 -- title:

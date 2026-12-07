@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_47.hex_2c.Def_CongestionTaxes_modifiedCost
 -- name    : CongestionTaxes_modifiedCost
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T13:32:45.628022+00:00
 -- url     : https://prove2.me/theorems/472c0a54-d0da-44a0-86fa-6f290dcb0499
 -- title:

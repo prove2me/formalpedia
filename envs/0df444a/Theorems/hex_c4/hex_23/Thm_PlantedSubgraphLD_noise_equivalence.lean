@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c4.hex_23.Thm_PlantedSubgraphLD_noise_equivalence
 -- name    : PlantedSubgraphLD.noise_equivalence
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T07:22:22.963387+00:00
 -- url     : https://prove2.me/theorems/c4238b5d-0caa-40f7-80e7-6384d08d9ad4
 -- title:

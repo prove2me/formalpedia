@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_78.hex_46.Thm_ConeL2G_theorem_1_7
 -- name    : ConeL2G.theorem_1_7
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T00:43:07.062647+00:00
 -- url     : https://prove2.me/theorems/7846ce13-2eec-4213-bcbc-57a370a97665
 -- title:

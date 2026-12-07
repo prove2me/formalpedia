@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_bd.hex_ac.Def_RegevRecon_GibbsState
 -- name    : RegevRecon_GibbsState
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:03:54.515938+00:00
 -- url     : https://prove2.me/theorems/bdac33bd-7cd5-4f66-9ddb-d80d65a1f861
 -- title:

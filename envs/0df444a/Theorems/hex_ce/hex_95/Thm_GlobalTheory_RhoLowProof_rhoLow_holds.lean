@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_95.Thm_GlobalTheory_RhoLowProof_rhoLow_holds
 -- name    : GlobalTheory.RhoLowProof.rhoLow_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:56:39.145567+00:00
 -- url     : https://prove2.me/theorems/ce95f44a-bd19-533b-8697-348a37dd748d

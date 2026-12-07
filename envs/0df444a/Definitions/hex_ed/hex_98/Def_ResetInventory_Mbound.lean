@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ed.hex_98.Def_ResetInventory_Mbound
 -- name    : ResetInventory_Mbound
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:20:39.919327+00:00
 -- url     : https://prove2.me/theorems/ed981c01-ed30-43c7-9fbb-999a26f5b9da
 -- title:

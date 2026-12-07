@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_89.hex_2f.Def_GeomDRSub_Alg1Run_draws
 -- name    : GeomDRSub_Alg1Run_draws
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:11:21.152415+00:00
 -- url     : https://prove2.me/theorems/892ffca1-abfd-4f63-821a-bbf57a2d489a
 -- title:

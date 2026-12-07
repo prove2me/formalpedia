@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c8.hex_ab.Thm_ByzSigT_claim_4_15
 -- name    : ByzSigT.claim_4_15
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:01:45.2636+00:00
 -- url     : https://prove2.me/theorems/c8ab7f16-383d-4ea8-913b-75d82647c640
 -- title:

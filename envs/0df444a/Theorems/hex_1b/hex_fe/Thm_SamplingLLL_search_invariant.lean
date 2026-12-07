@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_1b.hex_fe.Thm_SamplingLLL_search_invariant
 -- name    : SamplingLLL.search_invariant
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:00:59.966302+00:00
 -- url     : https://prove2.me/theorems/1bfe5734-0e47-4cef-9d78-d9c67b604b81
 -- title:

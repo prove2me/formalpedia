@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_90.hex_d8.Thm_ClawFreeChoosable_theorem_1_1_claw_free_perfect_chromatic_choosable
 -- name    : ClawFreeChoosable.theorem_1_1_claw_free_perfect_chromatic_choosable
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:48:28.718794+00:00
 -- url     : https://prove2.me/theorems/90d8cae9-4cc3-49f5-9406-793b64984fe0
 -- title:

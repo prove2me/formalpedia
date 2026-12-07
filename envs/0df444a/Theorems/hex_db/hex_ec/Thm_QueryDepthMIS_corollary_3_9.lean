@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_db.hex_ec.Thm_QueryDepthMIS_corollary_3_9
 -- name    : QueryDepthMIS.corollary_3_9
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T22:41:09.196002+00:00
 -- url     : https://prove2.me/theorems/dbecf3f9-9ed9-4a23-8713-4fb41a1e77ab
 -- title:

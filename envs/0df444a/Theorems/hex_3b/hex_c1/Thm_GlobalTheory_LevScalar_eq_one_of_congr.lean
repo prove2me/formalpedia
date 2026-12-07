@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_c1.Thm_GlobalTheory_LevScalar_eq_one_of_congr
 -- name    : GlobalTheory.LevScalar.eq_one_of_congr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:44:08.687487+00:00
 -- url     : https://prove2.me/theorems/3bc13563-7f35-51e7-a970-fc66bd00051a

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_bf.hex_e6.Def_ScarceIdeas_IsAdmissible
 -- name    : ScarceIdeas_IsAdmissible
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:14:05.593419+00:00
 -- url     : https://prove2.me/theorems/bfe65904-58d4-4528-ad2d-e9dee4db5b14
 -- title:

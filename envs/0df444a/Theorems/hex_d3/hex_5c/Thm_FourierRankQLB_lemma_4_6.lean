@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_d3.hex_5c.Thm_FourierRankQLB_lemma_4_6
 -- name    : FourierRankQLB.lemma_4_6
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T00:43:12.94161+00:00
 -- url     : https://prove2.me/theorems/d35c1fde-9483-4006-808c-518200154d6a
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_d9.hex_8a.Thm_AGProxGap_lemma_3_5
 -- name    : AGProxGap.lemma_3_5
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:41:03.104709+00:00
 -- url     : https://prove2.me/theorems/d98ae36c-8986-41a6-9243-ed403e5bf108
 -- title:

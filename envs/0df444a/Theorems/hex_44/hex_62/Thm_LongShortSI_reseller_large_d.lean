@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_44.hex_62.Thm_LongShortSI_reseller_large_d
 -- name    : LongShortSI.reseller_large_d
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:27:00.495132+00:00
 -- url     : https://prove2.me/theorems/4462117a-14c1-451c-acbf-211e166c5b0b
 -- title:

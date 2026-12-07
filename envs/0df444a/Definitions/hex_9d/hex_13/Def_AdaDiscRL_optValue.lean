@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9d.hex_13.Def_AdaDiscRL_optValue
 -- name    : AdaDiscRL_optValue
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:26:40.030008+00:00
 -- url     : https://prove2.me/theorems/9d13f42e-dcbf-44e9-8352-1df1809c0a7e
 -- title:

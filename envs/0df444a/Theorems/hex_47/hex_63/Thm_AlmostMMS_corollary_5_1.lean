@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_47.hex_63.Thm_AlmostMMS_corollary_5_1
 -- name    : AlmostMMS.corollary_5_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:50:53.695203+00:00
 -- url     : https://prove2.me/theorems/47636705-8bc0-4d0e-8468-ed0d7fbb38bd
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_75.hex_c1.Def_ProjFPOracle_projMat
 -- name    : ProjFPOracle_projMat
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:31:28.757648+00:00
 -- url     : https://prove2.me/theorems/75c1e94e-7242-4bd0-be01-776d7cf25885
 -- title:

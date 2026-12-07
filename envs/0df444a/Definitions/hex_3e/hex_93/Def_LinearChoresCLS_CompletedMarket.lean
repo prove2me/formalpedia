@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3e.hex_93.Def_LinearChoresCLS_CompletedMarket
 -- name    : LinearChoresCLS_CompletedMarket
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T21:49:03.945219+00:00
 -- url     : https://prove2.me/theorems/3e933962-9d54-4ac2-a45c-259b63663c3b
 -- title:

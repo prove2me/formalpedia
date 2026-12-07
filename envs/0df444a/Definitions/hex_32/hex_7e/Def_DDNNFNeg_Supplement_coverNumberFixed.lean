@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_32.hex_7e.Def_DDNNFNeg_Supplement_coverNumberFixed
 -- name    : DDNNFNeg_Supplement_coverNumberFixed
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T21:43:39.456729+00:00
 -- url     : https://prove2.me/theorems/327e73c5-0bd5-4c77-8a95-f26cba1164ba
 -- title:

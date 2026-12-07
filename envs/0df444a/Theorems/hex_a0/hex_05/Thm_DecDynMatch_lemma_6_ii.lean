@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_a0.hex_05.Thm_DecDynMatch_lemma_6_ii
 -- name    : DecDynMatch.lemma_6_ii
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T10:00:18.094784+00:00
 -- url     : https://prove2.me/theorems/a005cc43-2751-44e0-9c25-ac6d14b1f9ca
 -- title:

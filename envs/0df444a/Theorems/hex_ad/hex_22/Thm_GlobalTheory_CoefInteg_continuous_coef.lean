@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_22.Thm_GlobalTheory_CoefInteg_continuous_coef
 -- name    : GlobalTheory.CoefInteg.continuous_coef
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:23:37.426292+00:00
 -- url     : https://prove2.me/theorems/ad220be1-076e-5a03-8d24-272fc57cb181

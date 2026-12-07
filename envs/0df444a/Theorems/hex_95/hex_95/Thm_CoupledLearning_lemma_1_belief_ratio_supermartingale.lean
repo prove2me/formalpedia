@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_95.hex_95.Thm_CoupledLearning_lemma_1_belief_ratio_supermartingale
 -- name    : CoupledLearning.lemma_1_belief_ratio_supermartingale
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:40:06.521547+00:00
 -- url     : https://prove2.me/theorems/9595e4c6-b391-48e9-93b8-2222bf339eea
 -- title:

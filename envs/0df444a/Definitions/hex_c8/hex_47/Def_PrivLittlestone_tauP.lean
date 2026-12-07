@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c8.hex_47.Def_PrivLittlestone_tauP
 -- name    : PrivLittlestone_tauP
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T03:23:05.485132+00:00
 -- url     : https://prove2.me/theorems/c84710a1-50a7-444d-a194-76e6b4392438
 -- title:

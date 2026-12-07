@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a5.hex_8f.Def_SemAC02_Circ
 -- name    : SemAC02_Circ
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T11:26:53.90865+00:00
 -- url     : https://prove2.me/theorems/a58fd48d-4f60-46b7-8c3b-f6fba36411fc
 -- title:

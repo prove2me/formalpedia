@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_48.hex_c8.Thm_FirstChoiceDesign_lemma_4
 -- name    : FirstChoiceDesign.lemma_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:26:37.535192+00:00
 -- url     : https://prove2.me/theorems/48c8bcd6-b353-44ff-981b-afa90e8988db
 -- title:

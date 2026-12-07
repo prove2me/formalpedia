@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_22.Thm_GlobalTheory_OffVTrig_vecFin_sub
 -- name    : GlobalTheory.OffVTrig.vecFin_sub
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:55:36.179161+00:00
 -- url     : https://prove2.me/theorems/8b2274ee-de4b-5c74-9c0b-1fe04c30c070

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_88.hex_01.Thm_RGGDetect_lemma_9
 -- name    : RGGDetect.lemma_9
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:41:19.618013+00:00
 -- url     : https://prove2.me/theorems/8801796b-a5c7-49a4-9d7f-775ea170075d
 -- title:

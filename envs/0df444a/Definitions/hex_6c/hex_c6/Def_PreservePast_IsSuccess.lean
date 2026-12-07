@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_6c.hex_c6.Def_PreservePast_IsSuccess
 -- name    : PreservePast_IsSuccess
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T10:40:34.638121+00:00
 -- url     : https://prove2.me/theorems/6cc6f69a-e1a2-4dbb-bf4e-5002d0040b96
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_3b.Thm_RoughSurfaceScattering_upper_ansatz_boundary_limit
 -- name    : RoughSurfaceScattering.upper_ansatz_boundary_limit
--- status  : Open
+-- status  : Proved
 -- author  : @もち
 -- created : 2026-12-04T01:26:00.378282+00:00
 -- url     : https://prove2.me/theorems/603b25bf-9b10-5afe-ad0d-ce6d4b00b232

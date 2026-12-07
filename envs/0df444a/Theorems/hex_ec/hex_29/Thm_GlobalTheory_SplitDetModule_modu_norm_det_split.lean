@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_29.Thm_GlobalTheory_SplitDetModule_modu_norm_det_split
 -- name    : GlobalTheory.SplitDetModule.modu_norm_det_split
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T03:23:04.737691+00:00
 -- url     : https://prove2.me/theorems/ec293787-4dc5-5764-9cac-4d0b4dc4a60c

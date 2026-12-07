@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ce.hex_a5.Def_WildeQIT_EntManip_IsLOCC
 -- name    : WildeQIT_EntManip_IsLOCC
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T18:37:07.202013+00:00
 -- url     : https://prove2.me/theorems/cea5e46b-52ba-4387-a908-6184499c0ab3
 -- title:

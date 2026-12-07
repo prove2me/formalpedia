@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_90.Thm_PositivityTheory_AdelicQuotientData_corner_embedding_of
 -- name    : PositivityTheory.AdelicQuotientData.corner_embedding_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:29:32.822236+00:00
 -- url     : https://prove2.me/theorems/5e90ab35-134e-555b-aa7d-78b0c87d2ba5

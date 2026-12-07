@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_63.Thm_BipMatchNC_Weighted_theorem_3_1
 -- name    : BipMatchNC.Weighted.theorem_3_1
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-11-10T20:14:40.558024+00:00
 -- url     : https://prove2.me/theorems/a863cc4e-d96f-4794-9898-894d726f597d

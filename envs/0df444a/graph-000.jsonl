@@ -651,13 +651,13 @@
 {"parent": "ABHS2004.theorem_4_7", "child": "ABHS2004_Realizability", "via": ["statement"]}
 {"parent": "ABHS2004.theorem_4_9", "child": "ABHS2004_Realizability", "via": ["statement"]}
 {"parent": "ABHS2004V2.corollary_2_22", "child": "ABHS2004V2_TermSystem", "via": ["solution", "statement"]}
-{"parent": "ABHS2004V2.corollary_4_11", "child": "ABHS2004V2_Realizability", "via": ["statement"]}
-{"parent": "ABHS2004V2.corollary_4_8", "child": "ABHS2004V2_Realizability", "via": ["statement"]}
+{"parent": "ABHS2004V2.corollary_4_11", "child": "ABHS2004V2_Realizability", "via": ["solution", "statement"]}
+{"parent": "ABHS2004V2.corollary_4_8", "child": "ABHS2004V2_Realizability", "via": ["solution", "statement"]}
 {"parent": "ABHS2004V2.lemma_2_11", "child": "ABHS2004V2_TermSystem", "via": ["solution", "statement"]}
 {"parent": "ABHS2004V2.proposition_2_13", "child": "ABHS2004V2_TermSystem", "via": ["solution", "statement"]}
-{"parent": "ABHS2004V2.theorem_2_25", "child": "ABHS2004V2_TermSystem", "via": ["statement"]}
-{"parent": "ABHS2004V2.theorem_4_7", "child": "ABHS2004V2_Realizability", "via": ["statement"]}
-{"parent": "ABHS2004V2.theorem_4_9", "child": "ABHS2004V2_Realizability", "via": ["statement"]}
+{"parent": "ABHS2004V2.theorem_2_25", "child": "ABHS2004V2_TermSystem", "via": ["solution", "statement"]}
+{"parent": "ABHS2004V2.theorem_4_7", "child": "ABHS2004V2_Realizability", "via": ["solution", "statement"]}
+{"parent": "ABHS2004V2.theorem_4_9", "child": "ABHS2004V2_Realizability", "via": ["solution", "statement"]}
 {"parent": "ABHS2004V2_Arithmetic", "child": "ABHS2004V2_TermSystem", "via": ["statement"]}
 {"parent": "ABHS2004V2_Realizability", "child": "ABHS2004V2_Arithmetic", "via": ["statement"]}
 {"parent": "ABHS2004_Arithmetic", "child": "ABHS2004_TermSystem", "via": ["statement"]}
@@ -1313,15 +1313,15 @@
 {"parent": "AJOnline_KTaxi2", "child": "KTaxi_Competitive_Supplement_Memoryless", "via": ["statement"]}
 {"parent": "AKNMixed.FQP.cptp_iff_isometry_dilation", "child": "PeresTerno_kraus_basics", "via": ["statement"]}
 {"parent": "AKNMixed.FQP.cptp_iff_isometry_dilation", "child": "WildeQIT_partialTrace", "via": ["statement"]}
-{"parent": "AKNMixed.FQP.embedOn_comm", "child": "AKNMixed_FQP_embedOn", "via": ["statement"]}
-{"parent": "AKNMixed.FQP.embedOn_comm", "child": "QAlgorithms_Defs_Basic", "via": ["statement"]}
-{"parent": "AKNMixed.FQP.embedOn_comm", "child": "QAlgorithms_Defs_Channel", "via": ["statement"]}
+{"parent": "AKNMixed.FQP.embedOn_comm", "child": "AKNMixed_FQP_embedOn", "via": ["solution", "statement"]}
+{"parent": "AKNMixed.FQP.embedOn_comm", "child": "QAlgorithms_Defs_Basic", "via": ["solution", "statement"]}
+{"parent": "AKNMixed.FQP.embedOn_comm", "child": "QAlgorithms_Defs_Channel", "via": ["solution", "statement"]}
 {"parent": "AKNMixed.FQP.exists_lemma4Dilation", "child": "AKNMixed_FQP_IsLemma4Dilation", "via": ["statement"]}
 {"parent": "AKNMixed.FQP.exists_lemma4Dilation", "child": "AKNMixed_FQP_QGate", "via": ["statement"]}
-{"parent": "AKNMixed.FQP.final_eq_of_perm", "child": "AKNMixed_FQP_Circuit", "via": ["statement"]}
-{"parent": "AKNMixed.FQP.final_eq_of_perm", "child": "AKNMixed_FQP_Circuit_final", "via": ["statement"]}
-{"parent": "AKNMixed.FQP.final_eq_of_perm", "child": "AKNMixed_FQP_ProbFun", "via": ["statement"]}
-{"parent": "AKNMixed.FQP.final_eq_of_perm", "child": "AKNMixed_FQP_QGate", "via": ["statement"]}
+{"parent": "AKNMixed.FQP.final_eq_of_perm", "child": "AKNMixed_FQP_Circuit", "via": ["solution", "statement"]}
+{"parent": "AKNMixed.FQP.final_eq_of_perm", "child": "AKNMixed_FQP_Circuit_final", "via": ["solution", "statement"]}
+{"parent": "AKNMixed.FQP.final_eq_of_perm", "child": "AKNMixed_FQP_ProbFun", "via": ["solution", "statement"]}
+{"parent": "AKNMixed.FQP.final_eq_of_perm", "child": "AKNMixed_FQP_QGate", "via": ["solution", "statement"]}
 {"parent": "AKNMixed.FQP.fqp_fqp_eq_fqp", "child": "AKNMixed_FQP_Circuit", "via": ["statement"]}
 {"parent": "AKNMixed.FQP.fqp_fqp_eq_fqp", "child": "AKNMixed_FQP_Circuit_computedFun", "via": ["statement"]}
 {"parent": "AKNMixed.FQP.fqp_fqp_eq_fqp", "child": "AKNMixed_FQP_IsLemma4Dilation", "via": ["statement"]}
@@ -1329,13 +1329,13 @@
 {"parent": "AKNMixed.FQP.fqp_fqp_eq_fqp", "child": "AKNMixed_FQP_QGate", "via": ["statement"]}
 {"parent": "AKNMixed.FQP.fqp_fqp_eq_fqp", "child": "AKNMixed_FQP_dilationGateSet", "via": ["statement"]}
 {"parent": "AKNMixed.FQP.fqp_fqp_eq_fqp", "child": "QAlgorithms_Defs_Basic", "via": ["statement"]}
-{"parent": "AKNMixed.FQP.marginal_embedOn_of_disjoint", "child": "AKNMixed_FQP_embedOn", "via": ["statement"]}
-{"parent": "AKNMixed.FQP.marginal_embedOn_of_disjoint", "child": "AKNMixed_FQP_marginal", "via": ["statement"]}
-{"parent": "AKNMixed.FQP.marginal_embedOn_of_disjoint", "child": "QAlgorithms_Defs_Basic", "via": ["statement"]}
-{"parent": "AKNMixed.FQP.marginal_embedOn_of_disjoint", "child": "QAlgorithms_Defs_Channel", "via": ["statement"]}
-{"parent": "AKNMixed.FQP.subroutineGate_single", "child": "AKNMixed_FQP_ProbFun", "via": ["statement"]}
-{"parent": "AKNMixed.FQP.subroutineGate_single", "child": "AKNMixed_FQP_subroutineGate", "via": ["statement"]}
-{"parent": "AKNMixed.FQP.subroutineGate_single", "child": "QAlgorithms_Defs_Basic", "via": ["statement"]}
+{"parent": "AKNMixed.FQP.marginal_embedOn_of_disjoint", "child": "AKNMixed_FQP_embedOn", "via": ["solution", "statement"]}
+{"parent": "AKNMixed.FQP.marginal_embedOn_of_disjoint", "child": "AKNMixed_FQP_marginal", "via": ["solution", "statement"]}
+{"parent": "AKNMixed.FQP.marginal_embedOn_of_disjoint", "child": "QAlgorithms_Defs_Basic", "via": ["solution", "statement"]}
+{"parent": "AKNMixed.FQP.marginal_embedOn_of_disjoint", "child": "QAlgorithms_Defs_Channel", "via": ["solution", "statement"]}
+{"parent": "AKNMixed.FQP.subroutineGate_single", "child": "AKNMixed_FQP_ProbFun", "via": ["solution", "statement"]}
+{"parent": "AKNMixed.FQP.subroutineGate_single", "child": "AKNMixed_FQP_subroutineGate", "via": ["solution", "statement"]}
+{"parent": "AKNMixed.FQP.subroutineGate_single", "child": "QAlgorithms_Defs_Basic", "via": ["solution", "statement"]}
 {"parent": "AKNMixed_FQP_Circuit", "child": "AKNMixed_FQP_Node", "via": ["statement"]}
 {"parent": "AKNMixed_FQP_Circuit", "child": "QAlgorithms_Defs_Basic", "via": ["statement"]}
 {"parent": "AKNMixed_FQP_Circuit", "child": "QAlgorithms_Defs_Channel", "via": ["statement"]}
@@ -1563,20 +1563,20 @@
 {"parent": "AKSZigZag_zigzag", "child": "AKSZigZag_NetworkOps", "via": ["statement"]}
 {"parent": "AKSZigZag_zigzag", "child": "AKSZigZag_RegisterAssignment", "via": ["statement"]}
 {"parent": "AKS_alg", "child": "AKS_poly", "via": ["statement"]}
-{"parent": "ALAVI.Supplement.theorem_2", "child": "ALAVI_IsALAVIRun", "via": ["statement"]}
-{"parent": "ALAVI.Supplement.theorem_2", "child": "ALAVI_IsMVIS", "via": ["statement"]}
-{"parent": "ALAVI.Supplement.theorem_2", "child": "ALAVI_Params", "via": ["statement"]}
-{"parent": "ALAVI.Supplement.theorem_2", "child": "ALAVI_Standing", "via": ["statement"]}
-{"parent": "ALAVI.Supplement.theorem_2", "child": "ALAVI_Supplement_KKTMap", "via": ["statement"]}
-{"parent": "ALAVI.Supplement.theorem_2", "child": "CalamaiMore_Convergence_proj", "via": ["statement"]}
-{"parent": "ALAVI.Supplement.theorem_2", "child": "GoldenRatioVI_Fixed_solutionSet", "via": ["statement"]}
-{"parent": "ALAVI.Supplement.theorem_2", "child": "NonsmoothNewton_Shared_clarkeJac", "via": ["statement"]}
-{"parent": "ALAVI.Supplement.theorem_3", "child": "ALAVI_IsALAVIRun", "via": ["statement"]}
-{"parent": "ALAVI.Supplement.theorem_3", "child": "ALAVI_Params", "via": ["statement"]}
-{"parent": "ALAVI.Supplement.theorem_3", "child": "ALAVI_Standing", "via": ["statement"]}
-{"parent": "ALAVI.Supplement.theorem_3", "child": "ALAVI_Supplement_Psi", "via": ["statement"]}
-{"parent": "ALAVI.Supplement.theorem_3", "child": "CalamaiMore_Convergence_proj", "via": ["statement"]}
-{"parent": "ALAVI.Supplement.theorem_3", "child": "GoldenRatioVI_Fixed_solutionSet", "via": ["statement"]}
+{"parent": "ALAVI.Supplement.theorem_2", "child": "ALAVI_IsALAVIRun", "via": ["solution", "statement"]}
+{"parent": "ALAVI.Supplement.theorem_2", "child": "ALAVI_IsMVIS", "via": ["solution", "statement"]}
+{"parent": "ALAVI.Supplement.theorem_2", "child": "ALAVI_Params", "via": ["solution", "statement"]}
+{"parent": "ALAVI.Supplement.theorem_2", "child": "ALAVI_Standing", "via": ["solution", "statement"]}
+{"parent": "ALAVI.Supplement.theorem_2", "child": "ALAVI_Supplement_KKTMap", "via": ["solution", "statement"]}
+{"parent": "ALAVI.Supplement.theorem_2", "child": "CalamaiMore_Convergence_proj", "via": ["solution", "statement"]}
+{"parent": "ALAVI.Supplement.theorem_2", "child": "GoldenRatioVI_Fixed_solutionSet", "via": ["solution", "statement"]}
+{"parent": "ALAVI.Supplement.theorem_2", "child": "NonsmoothNewton_Shared_clarkeJac", "via": ["solution", "statement"]}
+{"parent": "ALAVI.Supplement.theorem_3", "child": "ALAVI_IsALAVIRun", "via": ["solution", "statement"]}
+{"parent": "ALAVI.Supplement.theorem_3", "child": "ALAVI_Params", "via": ["solution", "statement"]}
+{"parent": "ALAVI.Supplement.theorem_3", "child": "ALAVI_Standing", "via": ["solution", "statement"]}
+{"parent": "ALAVI.Supplement.theorem_3", "child": "ALAVI_Supplement_Psi", "via": ["solution", "statement"]}
+{"parent": "ALAVI.Supplement.theorem_3", "child": "CalamaiMore_Convergence_proj", "via": ["solution", "statement"]}
+{"parent": "ALAVI.Supplement.theorem_3", "child": "GoldenRatioVI_Fixed_solutionSet", "via": ["solution", "statement"]}
 {"parent": "ALAVI.asymptotic_regularity", "child": "ALAVI.eq_51", "via": ["solution"]}
 {"parent": "ALAVI.asymptotic_regularity", "child": "ALAVI.lemma_4_1", "via": ["solution"]}
 {"parent": "ALAVI.asymptotic_regularity", "child": "ALAVI_IsALAVIRun", "via": ["solution", "statement"]}
@@ -10530,7 +10530,7 @@
 {"parent": "AaronsonAmbainis.Level.bdry_lev", "child": "AaronsonAmbainis_Level_AllPairs", "via": ["solution", "statement"]}
 {"parent": "AaronsonAmbainis.Level.bdry_lev", "child": "AaronsonAmbainis_Level_Rows", "via": ["solution", "statement"]}
 {"parent": "AaronsonAmbainis.Level.bdry_lev", "child": "AaronsonAmbainis_TwoSided_Overlap", "via": ["solution", "statement"]}
-{"parent": "AaronsonAmbainis.Level.card_cube", "child": "AaronsonAmbainis.card_cube", "via": ["statement"]}
+{"parent": "AaronsonAmbainis.Level.card_cube", "child": "AaronsonAmbainis.card_cube", "via": ["solution", "statement"]}
 {"parent": "AaronsonAmbainis.Level.card_cube", "child": "AaronsonAmbainis_Level_Basic", "via": ["solution", "statement"]}
 {"parent": "AaronsonAmbainis.Level.card_cube", "child": "AaronsonAmbainis_TwoSided_Basic", "via": ["solution", "statement"]}
 {"parent": "AaronsonAmbainis.Level.cost_pos", "child": "AaronsonAmbainis.Level.rowSum_pos", "via": ["solution"]}
@@ -12131,19 +12131,19 @@
 {"parent": "AccelMM.BTMap.surr_minorizes", "child": "AccelMM_BTMap_Model", "via": ["solution", "statement"]}
 {"parent": "AccelMM.BTMap.theorem_4_2", "child": "AccelMM_BTMap_Framework", "via": ["solution", "statement"]}
 {"parent": "AccelMM_BTMap_Model", "child": "AccelMM_BTMap_Framework", "via": ["statement"]}
-{"parent": "AccelNewtonDinkelbach.Supplement.lemma_3_9", "child": "AccelNewtonDinkelbach_Supplement_LinearFractionalProgram", "via": ["statement"]}
-{"parent": "AccelNewtonDinkelbach.Supplement.lemma_4_10", "child": "AccelNewtonDinkelbach_Supplement_M2VPIFractional", "via": ["statement"]}
-{"parent": "AccelNewtonDinkelbach.Supplement.lemma_4_10", "child": "AccelNewtonDinkelbach_Supplement_SubpathMonotone", "via": ["statement"]}
-{"parent": "AccelNewtonDinkelbach.Supplement.lemma_4_4", "child": "AccelNewtonDinkelbach_Supplement_M2VPIFractional", "via": ["statement"]}
-{"parent": "AccelNewtonDinkelbach.Supplement.lemma_4_6", "child": "AccelNewtonDinkelbach_Supplement_M2VPICycles", "via": ["statement"]}
-{"parent": "AccelNewtonDinkelbach.Supplement.lemma_4_6", "child": "AccelNewtonDinkelbach_Supplement_M2VPIFractional", "via": ["statement"]}
-{"parent": "AccelNewtonDinkelbach.Supplement.lemma_4_7", "child": "AccelNewtonDinkelbach_Supplement_Grapevine", "via": ["statement"]}
-{"parent": "AccelNewtonDinkelbach.Supplement.lemma_4_7", "child": "AccelNewtonDinkelbach_Supplement_M2VPIFractional", "via": ["statement"]}
-{"parent": "AccelNewtonDinkelbach.Supplement.theorem_3_6", "child": "AccelNewtonDinkelbach_IsRun", "via": ["statement"]}
-{"parent": "AccelNewtonDinkelbach.Supplement.theorem_3_6", "child": "AccelNewtonDinkelbach_LookAheadStep", "via": ["statement"]}
-{"parent": "AccelNewtonDinkelbach.Supplement.theorem_3_7", "child": "AccelNewtonDinkelbach_Supplement_LinearFractionalProgram", "via": ["statement"]}
-{"parent": "AccelNewtonDinkelbach.Supplement.theorem_4_11", "child": "AccelNewtonDinkelbach_Supplement_Algorithm3", "via": ["statement"]}
-{"parent": "AccelNewtonDinkelbach.Supplement.theorem_4_8", "child": "AccelNewtonDinkelbach_Supplement_Algorithm3", "via": ["statement"]}
+{"parent": "AccelNewtonDinkelbach.Supplement.lemma_3_9", "child": "AccelNewtonDinkelbach_Supplement_LinearFractionalProgram", "via": ["solution", "statement"]}
+{"parent": "AccelNewtonDinkelbach.Supplement.lemma_4_10", "child": "AccelNewtonDinkelbach_Supplement_M2VPIFractional", "via": ["solution", "statement"]}
+{"parent": "AccelNewtonDinkelbach.Supplement.lemma_4_10", "child": "AccelNewtonDinkelbach_Supplement_SubpathMonotone", "via": ["solution", "statement"]}
+{"parent": "AccelNewtonDinkelbach.Supplement.lemma_4_4", "child": "AccelNewtonDinkelbach_Supplement_M2VPIFractional", "via": ["solution", "statement"]}
+{"parent": "AccelNewtonDinkelbach.Supplement.lemma_4_6", "child": "AccelNewtonDinkelbach_Supplement_M2VPICycles", "via": ["solution", "statement"]}
+{"parent": "AccelNewtonDinkelbach.Supplement.lemma_4_6", "child": "AccelNewtonDinkelbach_Supplement_M2VPIFractional", "via": ["solution", "statement"]}
+{"parent": "AccelNewtonDinkelbach.Supplement.lemma_4_7", "child": "AccelNewtonDinkelbach_Supplement_Grapevine", "via": ["solution", "statement"]}
+{"parent": "AccelNewtonDinkelbach.Supplement.lemma_4_7", "child": "AccelNewtonDinkelbach_Supplement_M2VPIFractional", "via": ["solution", "statement"]}
+{"parent": "AccelNewtonDinkelbach.Supplement.theorem_3_6", "child": "AccelNewtonDinkelbach_IsRun", "via": ["solution", "statement"]}
+{"parent": "AccelNewtonDinkelbach.Supplement.theorem_3_6", "child": "AccelNewtonDinkelbach_LookAheadStep", "via": ["solution", "statement"]}
+{"parent": "AccelNewtonDinkelbach.Supplement.theorem_3_7", "child": "AccelNewtonDinkelbach_Supplement_LinearFractionalProgram", "via": ["solution", "statement"]}
+{"parent": "AccelNewtonDinkelbach.Supplement.theorem_4_11", "child": "AccelNewtonDinkelbach_Supplement_Algorithm3", "via": ["solution", "statement"]}
+{"parent": "AccelNewtonDinkelbach.Supplement.theorem_4_8", "child": "AccelNewtonDinkelbach_Supplement_Algorithm3", "via": ["solution", "statement"]}
 {"parent": "AccelNewtonDinkelbach.bregman_right_derivative_form", "child": "AccelNewtonDinkelbach.run_invariant", "via": ["solution"]}
 {"parent": "AccelNewtonDinkelbach.bregman_right_derivative_form", "child": "AccelNewtonDinkelbach_IsDeltaStar", "via": ["statement"]}
 {"parent": "AccelNewtonDinkelbach.bregman_right_derivative_form", "child": "AccelNewtonDinkelbach_IsRun", "via": ["statement"]}
@@ -12368,7 +12368,7 @@
 {"parent": "AcceptSubcube.Supplement.theorem_7_9", "child": "AcceptSubcube_Supplement_RandApproxOn", "via": ["statement"]}
 {"parent": "AcceptSubcube.Supplement.theorem_7_9", "child": "AcceptSubcube_cost", "via": ["statement"]}
 {"parent": "AcceptSubcube.Supplement.theorem_7_9", "child": "CookPvsNP_defs", "via": ["statement"]}
-{"parent": "AcceptSubcube.lemma_2_2", "child": "AcceptSubcube_subcubeDim", "via": ["statement"]}
+{"parent": "AcceptSubcube.lemma_2_2", "child": "AcceptSubcube_subcubeDim", "via": ["solution", "statement"]}
 {"parent": "AcceptSubcube.lemma_2_4", "child": "AcceptSubcube_GInst", "via": ["statement"]}
 {"parent": "AcceptSubcube.lemma_2_4", "child": "AcceptSubcube_cost", "via": ["statement"]}
 {"parent": "AcceptSubcube.lemma_2_4", "child": "AcceptSubcube_star", "via": ["statement"]}
@@ -18781,11 +18781,11 @@
 {"parent": "ActuarialValuation.xlZeroLoading", "child": "ActuarialValuation.xlExpectedSplit", "via": ["solution"]}
 {"parent": "ActuarialValuation.xlZeroLoading", "child": "actuarial_xlExpectedLoss", "via": ["solution", "statement"]}
 {"parent": "ActuarialValuation.xlZeroLoading", "child": "actuarial_xlExpectedValuePremiumCost", "via": ["solution", "statement"]}
-{"parent": "AcycTesting.NearLinear.lemma_5_10", "child": "AcycTesting_NearLinear_Digraphs", "via": ["statement"]}
-{"parent": "AcycTesting.NearLinear.lemma_5_3", "child": "AcycTesting_NearLinear_Forests", "via": ["statement"]}
-{"parent": "AcycTesting.NearLinear.lemma_5_3", "child": "AcycTesting_NearLinear_PermCores", "via": ["statement"]}
-{"parent": "AcycTesting.NearLinear.lemma_5_4", "child": "AcycTesting_NearLinear_Forests", "via": ["statement"]}
-{"parent": "AcycTesting.NearLinear.lemma_5_4", "child": "AcycTesting_NearLinear_PermCores", "via": ["statement"]}
+{"parent": "AcycTesting.NearLinear.lemma_5_10", "child": "AcycTesting_NearLinear_Digraphs", "via": ["solution", "statement"]}
+{"parent": "AcycTesting.NearLinear.lemma_5_3", "child": "AcycTesting_NearLinear_Forests", "via": ["solution", "statement"]}
+{"parent": "AcycTesting.NearLinear.lemma_5_3", "child": "AcycTesting_NearLinear_PermCores", "via": ["solution", "statement"]}
+{"parent": "AcycTesting.NearLinear.lemma_5_4", "child": "AcycTesting_NearLinear_Forests", "via": ["solution", "statement"]}
+{"parent": "AcycTesting.NearLinear.lemma_5_4", "child": "AcycTesting_NearLinear_PermCores", "via": ["solution", "statement"]}
 {"parent": "AcycTesting.NearLinear.lemma_5_9", "child": "AcycTesting_NearLinear_Digraphs", "via": ["statement"]}
 {"parent": "AcycTesting.NearLinear.lemma_5_9", "child": "AcycTesting_NearLinear_Testers", "via": ["statement"]}
 {"parent": "AcycTesting.NearLinear.lemma_5_9", "child": "GraphIsoTesting_FixedGraph_QueryModel", "via": ["statement"]}
@@ -18793,7 +18793,7 @@
 {"parent": "AcycTesting.NearLinear.lemma_6_1", "child": "AcycTesting_NearLinear_PermCores", "via": ["statement"]}
 {"parent": "AcycTesting.NearLinear.lemma_6_2", "child": "AcycTesting_NearLinear_Forests", "via": ["statement"]}
 {"parent": "AcycTesting.NearLinear.lemma_6_2", "child": "AcycTesting_NearLinear_PermCores", "via": ["statement"]}
-{"parent": "AcycTesting.NearLinear.lemma_6_3", "child": "AcycTesting_NearLinear_Forests", "via": ["statement"]}
+{"parent": "AcycTesting.NearLinear.lemma_6_3", "child": "AcycTesting_NearLinear_Forests", "via": ["solution", "statement"]}
 {"parent": "AcycTesting.NearLinear.lemma_6_3", "child": "AcycTesting_NearLinear_PermCores", "via": ["statement"]}
 {"parent": "AcycTesting.NearLinear.lemma_A_1", "child": "AcycTesting_NearLinear_Digraphs", "via": ["statement"]}
 {"parent": "AcycTesting.NearLinear.lemma_A_1", "child": "AcycTesting_NearLinear_PermCores", "via": ["statement"]}
@@ -19362,10 +19362,10 @@
 {"parent": "AdaptiveProtection.Convergence.theorem1_convergence", "child": "AdaptiveProtection_Convergence_Setting", "via": ["solution", "statement"]}
 {"parent": "AdaptiveProtection.Convergence.theorem1_convergence", "child": "NestedSeatAlloc_ProbCond_Model", "via": ["solution", "statement"]}
 {"parent": "AdaptiveProtection_Convergence_Setting", "child": "NestedSeatAlloc_ProbCond_Model", "via": ["statement"]}
-{"parent": "AdaptiveRLDC.LowerBound.claim_4_6", "child": "AdaptiveRLDC_LowerBound_CappedEstimator", "via": ["statement"]}
-{"parent": "AdaptiveRLDC.LowerBound.claim_4_8", "child": "AdaptiveRLDC_LowerBound_CappedEstimator", "via": ["statement"]}
-{"parent": "AdaptiveRLDC.LowerBound.claim_4_8", "child": "AdaptiveRLDC_LowerBound_SelfBounding", "via": ["statement"]}
-{"parent": "AdaptiveRLDC.LowerBound.claim_4_8", "child": "AdaptiveRLDC_LowerBound_SetOperations", "via": ["statement"]}
+{"parent": "AdaptiveRLDC.LowerBound.claim_4_6", "child": "AdaptiveRLDC_LowerBound_CappedEstimator", "via": ["solution", "statement"]}
+{"parent": "AdaptiveRLDC.LowerBound.claim_4_8", "child": "AdaptiveRLDC_LowerBound_CappedEstimator", "via": ["solution", "statement"]}
+{"parent": "AdaptiveRLDC.LowerBound.claim_4_8", "child": "AdaptiveRLDC_LowerBound_SelfBounding", "via": ["solution", "statement"]}
+{"parent": "AdaptiveRLDC.LowerBound.claim_4_8", "child": "AdaptiveRLDC_LowerBound_SetOperations", "via": ["solution", "statement"]}
 {"parent": "AdaptiveRLDC.LowerBound.claim_5_10", "child": "AdaptiveRLDC_LowerBound_Construction", "via": ["statement"]}
 {"parent": "AdaptiveRLDC.LowerBound.claim_5_8", "child": "AdaptiveRLDC_LowerBound_Construction", "via": ["statement"]}
 {"parent": "AdaptiveRLDC.LowerBound.claim_5_9", "child": "AdaptiveRLDC_LowerBound_Construction", "via": ["statement"]}
@@ -19404,7 +19404,7 @@
 {"parent": "AdaptiveRefresh.Main.adjacency_error", "child": "AdaptiveRefresh_Main_RefreshProcess", "via": ["statement"]}
 {"parent": "AdaptiveRefresh.Main.contractive_freedman", "child": "AdaptiveRefresh_Main_MatrixProcess", "via": ["statement"]}
 {"parent": "AdaptiveRefresh.Main.counter_error", "child": "AdaptiveRefresh_Main_RefreshProcess", "via": ["statement"]}
-{"parent": "AdaptiveRefresh.Main.counter_repairs", "child": "AdaptiveRefresh_Main_RefreshProcess", "via": ["statement"]}
+{"parent": "AdaptiveRefresh.Main.counter_repairs", "child": "AdaptiveRefresh_Main_RefreshProcess", "via": ["solution", "statement"]}
 {"parent": "AdaptiveRefresh.Main.decremental_additive", "child": "AdaptiveRefresh_Main_OnlineMachine", "via": ["statement"]}
 {"parent": "AdaptiveRefresh.Main.estimated_counter", "child": "AdaptiveRefresh_Main_RefreshProcess", "via": ["statement"]}
 {"parent": "AdaptiveRefresh.Main.fully_dynamic_spectral_sparsifier", "child": "AdaptiveRefresh_Main_OnlineMachine", "via": ["statement"]}
@@ -21599,9 +21599,9 @@
 {"parent": "AffinePSD.Necessity.lemma_3_1", "child": "AffinePSD_Necessity_Cone", "via": ["solution", "statement"]}
 {"parent": "AffinePSD.Necessity.lemma_3_2", "child": "AffinePSD_Necessity_Process", "via": ["statement"]}
 {"parent": "AffinePSD.Necessity.lemma_3_3", "child": "AffinePSD_Necessity_Cone", "via": ["statement"]}
-{"parent": "AffinePSD.Necessity.lemma_4_1", "child": "AffinePSD_Necessity_Cone", "via": ["statement"]}
-{"parent": "AffinePSD.Necessity.lemma_4_17", "child": "AffinePSD_Necessity_Cone", "via": ["statement"]}
-{"parent": "AffinePSD.Necessity.lemma_4_4", "child": "AffinePSD_Necessity_Cone", "via": ["statement"]}
+{"parent": "AffinePSD.Necessity.lemma_4_1", "child": "AffinePSD_Necessity_Cone", "via": ["solution", "statement"]}
+{"parent": "AffinePSD.Necessity.lemma_4_17", "child": "AffinePSD_Necessity_Cone", "via": ["solution", "statement"]}
+{"parent": "AffinePSD.Necessity.lemma_4_4", "child": "AffinePSD_Necessity_Cone", "via": ["solution", "statement"]}
 {"parent": "AffinePSD.Necessity.lemma_B_2", "child": "AffinePSD_Necessity_Cone", "via": ["statement"]}
 {"parent": "AffinePSD.Necessity.proposition_3_4", "child": "AffinePSD_Necessity_Process", "via": ["statement"]}
 {"parent": "AffinePSD.Necessity.proposition_4_12", "child": "AffinePSD_Necessity_Generator", "via": ["statement"]}
@@ -21890,20 +21890,20 @@
 {"parent": "AggNash.Existence.proposition_2_4", "child": "AggNash_Existence_Model", "via": ["solution", "statement"]}
 {"parent": "AggNash.Existence.theorem_2_7", "child": "AggNash_Existence_Model", "via": ["statement"]}
 {"parent": "AggNash.Existence.theorem_5_3", "child": "AggNash_Existence_Model", "via": ["statement"]}
-{"parent": "AggStatePG.Supplement.theorem_7", "child": "AggStatePG_IsAggErrorBound", "via": ["statement"]}
-{"parent": "AggStatePG.Supplement.theorem_7", "child": "AggStatePG_Supplement_IsAPIRun", "via": ["statement"]}
-{"parent": "AggStatePG.Supplement.theorem_7", "child": "AggStatePG_Vstar", "via": ["statement"]}
-{"parent": "AggStatePG.Supplement.theorem_7", "child": "AggStatePG_objective", "via": ["statement"]}
-{"parent": "AggStatePG.Supplement.theorem_7", "child": "FoundationsML_ReinforcementLearning_IsPolicy", "via": ["statement"]}
-{"parent": "AggStatePG.Supplement.theorem_7", "child": "FoundationsML_ReinforcementLearning_IsTransitionKernel", "via": ["statement"]}
-{"parent": "AggStatePG.Supplement.theorem_7", "child": "PolicyGradTheory_ProjGA_MDP", "via": ["statement"]}
-{"parent": "AggStatePG.Supplement.theorem_8", "child": "AggStatePG_Jext", "via": ["statement"]}
-{"parent": "AggStatePG.Supplement.theorem_8", "child": "AggStatePG_Supplement_IsFWPGRun", "via": ["statement"]}
-{"parent": "AggStatePG.Supplement.theorem_8", "child": "AggStatePG_Supplement_IsSoftAPIRun", "via": ["statement"]}
-{"parent": "AggStatePG.Supplement.theorem_8", "child": "AggStatePG_aggSet", "via": ["statement"]}
-{"parent": "AggStatePG.Supplement.theorem_8", "child": "FoundationsML_ReinforcementLearning_IsTransitionKernel", "via": ["statement"]}
-{"parent": "AggStatePG.Supplement.theorem_8", "child": "PolicyGradTheory_ProjGA_Algorithm", "via": ["statement"]}
-{"parent": "AggStatePG.Supplement.theorem_8", "child": "PolicyGradTheory_ProjGA_MDP", "via": ["statement"]}
+{"parent": "AggStatePG.Supplement.theorem_7", "child": "AggStatePG_IsAggErrorBound", "via": ["solution", "statement"]}
+{"parent": "AggStatePG.Supplement.theorem_7", "child": "AggStatePG_Supplement_IsAPIRun", "via": ["solution", "statement"]}
+{"parent": "AggStatePG.Supplement.theorem_7", "child": "AggStatePG_Vstar", "via": ["solution", "statement"]}
+{"parent": "AggStatePG.Supplement.theorem_7", "child": "AggStatePG_objective", "via": ["solution", "statement"]}
+{"parent": "AggStatePG.Supplement.theorem_7", "child": "FoundationsML_ReinforcementLearning_IsPolicy", "via": ["solution", "statement"]}
+{"parent": "AggStatePG.Supplement.theorem_7", "child": "FoundationsML_ReinforcementLearning_IsTransitionKernel", "via": ["solution", "statement"]}
+{"parent": "AggStatePG.Supplement.theorem_7", "child": "PolicyGradTheory_ProjGA_MDP", "via": ["solution", "statement"]}
+{"parent": "AggStatePG.Supplement.theorem_8", "child": "AggStatePG_Jext", "via": ["solution", "statement"]}
+{"parent": "AggStatePG.Supplement.theorem_8", "child": "AggStatePG_Supplement_IsFWPGRun", "via": ["solution", "statement"]}
+{"parent": "AggStatePG.Supplement.theorem_8", "child": "AggStatePG_Supplement_IsSoftAPIRun", "via": ["solution", "statement"]}
+{"parent": "AggStatePG.Supplement.theorem_8", "child": "AggStatePG_aggSet", "via": ["solution", "statement"]}
+{"parent": "AggStatePG.Supplement.theorem_8", "child": "FoundationsML_ReinforcementLearning_IsTransitionKernel", "via": ["solution", "statement"]}
+{"parent": "AggStatePG.Supplement.theorem_8", "child": "PolicyGradTheory_ProjGA_Algorithm", "via": ["solution", "statement"]}
+{"parent": "AggStatePG.Supplement.theorem_8", "child": "PolicyGradTheory_ProjGA_MDP", "via": ["solution", "statement"]}
 {"parent": "AggStatePG.bellmanOpt_mono_shift", "child": "AggStatePG_bellmanOpt", "via": ["solution", "statement"]}
 {"parent": "AggStatePG.bellmanOpt_mono_shift", "child": "FoundationsML_ReinforcementLearning_IsTransitionKernel", "via": ["solution", "statement"]}
 {"parent": "AggStatePG.bellman_chain", "child": "AggStatePG_Vstar", "via": ["statement"]}
@@ -22940,7 +22940,7 @@
 {"parent": "AgriChain.LandAlloc.overplanting", "child": "AgriChain_LandAlloc_Model", "via": ["statement"]}
 {"parent": "AgriChain.LandAlloc.sym_chain_prices", "child": "AgriChain_LandAlloc_Model", "via": ["statement"]}
 {"parent": "AgriChain.LandAlloc.theorem_2", "child": "AgriChain_LandAlloc_Model", "via": ["solution", "statement"]}
-{"parent": "AgriChain.LandAlloc.theorem_4_part_1", "child": "AgriChain_LandAlloc_Model", "via": ["statement"]}
+{"parent": "AgriChain.LandAlloc.theorem_4_part_1", "child": "AgriChain_LandAlloc_Model", "via": ["solution", "statement"]}
 {"parent": "AgriChain.LandAlloc.theorem_6", "child": "AgriChain_LandAlloc_Model", "via": ["solution", "statement"]}
 {"parent": "AgriChain_LandAlloc_Model", "child": "CarbonDoubleCount_Planner_PureGame", "via": ["statement"]}
 {"parent": "AgriSubsidy.Budget.prop10_proof_single_gap", "child": "AgriSubsidy_Budget_Setting", "via": ["statement"]}
@@ -23225,11 +23225,11 @@
 {"parent": "AlgMechDesign_MinWork_Mechanism", "child": "AlgMechDesign_MinWork_Model", "via": ["statement"]}
 {"parent": "AlgMechDesign_Randomized_BiasedMinWork", "child": "AlgMechDesign_Randomized_Model", "via": ["statement"]}
 {"parent": "AlgMechDesign_Rounding_Mechanism", "child": "AlgMechDesign_Rounding_Model", "via": ["statement"]}
-{"parent": "AlgSemNondet.Main.corollary_4_3", "child": "AlgSemNondet_Main_IsIntrinsic", "via": ["statement"]}
-{"parent": "AlgSemNondet.Main.corollary_4_3", "child": "AlgSemNondet_Main_TuringMachine", "via": ["statement"]}
-{"parent": "AlgSemNondet.Main.corollary_4_3", "child": "AlgSemNondet_Main_relabel", "via": ["statement"]}
-{"parent": "AlgSemNondet.Main.lemma_4_1", "child": "AlgSemNondet_Main_TuringMachine", "via": ["statement"]}
-{"parent": "AlgSemNondet.Main.lemma_4_1", "child": "AlgSemNondet_Main_relabel", "via": ["statement"]}
+{"parent": "AlgSemNondet.Main.corollary_4_3", "child": "AlgSemNondet_Main_IsIntrinsic", "via": ["solution", "statement"]}
+{"parent": "AlgSemNondet.Main.corollary_4_3", "child": "AlgSemNondet_Main_TuringMachine", "via": ["solution", "statement"]}
+{"parent": "AlgSemNondet.Main.corollary_4_3", "child": "AlgSemNondet_Main_relabel", "via": ["solution", "statement"]}
+{"parent": "AlgSemNondet.Main.lemma_4_1", "child": "AlgSemNondet_Main_TuringMachine", "via": ["solution", "statement"]}
+{"parent": "AlgSemNondet.Main.lemma_4_1", "child": "AlgSemNondet_Main_relabel", "via": ["solution", "statement"]}
 {"parent": "AlgSemNondet.Main.theorem_4_5", "child": "AlgSemNondet_Main_AlgebraicEncoding", "via": ["statement"]}
 {"parent": "AlgSemNondet.Main.theorem_4_5", "child": "AlgSemNondet_Main_Incommensurable", "via": ["statement"]}
 {"parent": "AlgSemNondet.Main.theorem_4_5", "child": "AlgSemNondet_Main_IsIntrinsic", "via": ["statement"]}
@@ -64732,8 +64732,8 @@
 {"parent": "AlmostMMS.corollary_5_1", "child": "AlmostMMS_load", "via": ["statement"]}
 {"parent": "AlmostMMS.corollary_5_1", "child": "AlmostMMS_mmsProfileIn", "via": ["statement"]}
 {"parent": "AlmostMMS.corollary_5_1", "child": "AlmostMMS_rhoQN", "via": ["statement"]}
-{"parent": "AlmostMMS.lemma_2_2", "child": "AlmostMMS_SimulSatisfied", "via": ["statement"]}
-{"parent": "AlmostMMS.lemma_2_2", "child": "AlmostMMS_load", "via": ["statement"]}
+{"parent": "AlmostMMS.lemma_2_2", "child": "AlmostMMS_SimulSatisfied", "via": ["solution", "statement"]}
+{"parent": "AlmostMMS.lemma_2_2", "child": "AlmostMMS_load", "via": ["solution", "statement"]}
 {"parent": "AlmostMMS.lemma_3_1", "child": "AlmostMMS_OrderedInstance", "via": ["statement"]}
 {"parent": "AlmostMMS.lemma_3_1", "child": "AlmostMMS_Q", "via": ["statement"]}
 {"parent": "AlmostMMS.lemma_3_1", "child": "AlmostMMS_deficit", "via": ["statement"]}
@@ -65004,7 +65004,7 @@
 {"parent": "AltRegret_thetaObjective", "child": "AltRegret_effCumLoss", "via": ["statement"]}
 {"parent": "AltRegret_weights", "child": "AltRegret_theta", "via": ["statement"]}
 {"parent": "AlwaysValidInference.Efficiency.eq_10", "child": "AlwaysValidInference_Efficiency_StoppingLimit", "via": ["statement"]}
-{"parent": "AlwaysValidInference.Efficiency.theorem_2", "child": "AlwaysValidInference_Efficiency_Efficiency", "via": ["statement"]}
+{"parent": "AlwaysValidInference.Efficiency.theorem_2", "child": "AlwaysValidInference_Efficiency_Efficiency", "via": ["solution", "statement"]}
 {"parent": "AlwaysValidInference_Efficiency_Efficiency", "child": "AlwaysValidInference_Efficiency_MSPRT", "via": ["statement"]}
 {"parent": "AlwaysValidInference_Efficiency_MSPRT", "child": "AlwaysValidInference_Efficiency_DecisionRule", "via": ["statement"]}
 {"parent": "AlwaysValidInference_Efficiency_MSPRT", "child": "AlwaysValidInference_Efficiency_MixingDistribution", "via": ["statement"]}
@@ -68043,16 +68043,16 @@
 {"parent": "ApproxGKR.completeness_C_2", "child": "ApproxGKR_AbsAccepts", "via": ["statement"]}
 {"parent": "ApproxGKR.eq_C_16_soundness", "child": "ApproxGKR_AbsAccepts", "via": ["statement"]}
 {"parent": "ApproxGKR.eq_C_16_soundness", "child": "ApproxGKR_E0", "via": ["statement"]}
-{"parent": "ApproxGKR.eq_C_18_parameters", "child": "ApproxGKR_Delta0", "via": ["statement"]}
-{"parent": "ApproxGKR.eq_C_18_parameters", "child": "ApproxGKR_E0", "via": ["statement"]}
-{"parent": "ApproxGKR.eq_C_18_parameters", "child": "ApproxGKR_LayeredCircuit", "via": ["statement"]}
-{"parent": "ApproxGKR.eq_C_18_parameters", "child": "ApproxGKR_root", "via": ["statement"]}
-{"parent": "ApproxGKR.eq_C_1_lagrange", "child": "ApproxGKR_lagrangeBasis", "via": ["statement"]}
-{"parent": "ApproxGKR.eq_C_3_eqH", "child": "ApproxGKR_lagrangeBasis", "via": ["statement"]}
-{"parent": "ApproxGKR.eq_C_3_eqH", "child": "ApproxGKR_mvNorm1", "via": ["statement"]}
-{"parent": "ApproxGKR.eq_C_5_sum_identity", "child": "ApproxGKR_LayeredCircuit", "via": ["statement"]}
-{"parent": "ApproxGKR.eq_C_8_fourier", "child": "ApproxGKR_root", "via": ["statement"]}
-{"parent": "ApproxGKR.eq_C_9_perturbation", "child": "ApproxGKR_AbsAccepts", "via": ["statement"]}
+{"parent": "ApproxGKR.eq_C_18_parameters", "child": "ApproxGKR_Delta0", "via": ["solution", "statement"]}
+{"parent": "ApproxGKR.eq_C_18_parameters", "child": "ApproxGKR_E0", "via": ["solution", "statement"]}
+{"parent": "ApproxGKR.eq_C_18_parameters", "child": "ApproxGKR_LayeredCircuit", "via": ["solution", "statement"]}
+{"parent": "ApproxGKR.eq_C_18_parameters", "child": "ApproxGKR_root", "via": ["solution", "statement"]}
+{"parent": "ApproxGKR.eq_C_1_lagrange", "child": "ApproxGKR_lagrangeBasis", "via": ["solution", "statement"]}
+{"parent": "ApproxGKR.eq_C_3_eqH", "child": "ApproxGKR_lagrangeBasis", "via": ["solution", "statement"]}
+{"parent": "ApproxGKR.eq_C_3_eqH", "child": "ApproxGKR_mvNorm1", "via": ["solution", "statement"]}
+{"parent": "ApproxGKR.eq_C_5_sum_identity", "child": "ApproxGKR_LayeredCircuit", "via": ["solution", "statement"]}
+{"parent": "ApproxGKR.eq_C_8_fourier", "child": "ApproxGKR_root", "via": ["solution", "statement"]}
+{"parent": "ApproxGKR.eq_C_9_perturbation", "child": "ApproxGKR_AbsAccepts", "via": ["solution", "statement"]}
 {"parent": "ApproxGKR.error_propagation_C_2", "child": "ApproxGKR_DagNode", "via": ["solution", "statement"]}
 {"parent": "ApproxGKR.lemma_C_2", "child": "ApproxGKR_root", "via": ["statement"]}
 {"parent": "ApproxGKR.lemma_C_3", "child": "ApproxGKR_E0", "via": ["statement"]}
@@ -72816,14 +72816,14 @@
 {"parent": "ArgmaxDeFinetti.eq_2_15_2_16", "child": "WildeQIT_hsNorm", "via": ["statement"]}
 {"parent": "ArgmaxDeFinetti.eq_2_15_2_16", "child": "WildeQIT_traceNorm", "via": ["statement"]}
 {"parent": "ArgmaxDeFinetti.eq_3_13", "child": "ArgmaxDeFinetti_opNormS", "via": ["statement"]}
-{"parent": "ArgmaxDeFinetti.eq_3_19", "child": "ArgmaxDeFinetti_IsSym", "via": ["statement"]}
-{"parent": "ArgmaxDeFinetti.eq_3_19", "child": "ArgmaxDeFinetti_IsSymWitness", "via": ["statement"]}
-{"parent": "ArgmaxDeFinetti.eq_3_19", "child": "ArgmaxDeFinetti_etaU", "via": ["statement"]}
-{"parent": "ArgmaxDeFinetti.eq_3_19", "child": "ArgmaxDeFinetti_lamMaxSym", "via": ["statement"]}
-{"parent": "ArgmaxDeFinetti.eq_3_19", "child": "ArgmaxDeFinetti_liftN", "via": ["statement"]}
-{"parent": "ArgmaxDeFinetti.eq_3_19", "child": "ArgmaxDeFinetti_vnorm", "via": ["statement"]}
-{"parent": "ArgmaxDeFinetti.eq_3_6", "child": "ArgmaxDeFinetti_IsSym", "via": ["statement"]}
-{"parent": "ArgmaxDeFinetti.eq_3_6", "child": "ArgmaxDeFinetti_vnorm", "via": ["statement"]}
+{"parent": "ArgmaxDeFinetti.eq_3_19", "child": "ArgmaxDeFinetti_IsSym", "via": ["solution", "statement"]}
+{"parent": "ArgmaxDeFinetti.eq_3_19", "child": "ArgmaxDeFinetti_IsSymWitness", "via": ["solution", "statement"]}
+{"parent": "ArgmaxDeFinetti.eq_3_19", "child": "ArgmaxDeFinetti_etaU", "via": ["solution", "statement"]}
+{"parent": "ArgmaxDeFinetti.eq_3_19", "child": "ArgmaxDeFinetti_lamMaxSym", "via": ["solution", "statement"]}
+{"parent": "ArgmaxDeFinetti.eq_3_19", "child": "ArgmaxDeFinetti_liftN", "via": ["solution", "statement"]}
+{"parent": "ArgmaxDeFinetti.eq_3_19", "child": "ArgmaxDeFinetti_vnorm", "via": ["solution", "statement"]}
+{"parent": "ArgmaxDeFinetti.eq_3_6", "child": "ArgmaxDeFinetti_IsSym", "via": ["solution", "statement"]}
+{"parent": "ArgmaxDeFinetti.eq_3_6", "child": "ArgmaxDeFinetti_vnorm", "via": ["solution", "statement"]}
 {"parent": "ArgmaxDeFinetti.fact_3_4", "child": "ArgmaxDeFinetti_IsSym", "via": ["statement"]}
 {"parent": "ArgmaxDeFinetti.fact_3_4", "child": "ArgmaxDeFinetti_injNorm", "via": ["statement"]}
 {"parent": "ArgmaxDeFinetti.fact_3_4", "child": "ArgmaxDeFinetti_matSym", "via": ["statement"]}
@@ -72846,16 +72846,16 @@
 {"parent": "ArgmaxDeFinetti.lemma_3_2", "child": "ArgmaxDeFinetti_lamMaxSym", "via": ["statement"]}
 {"parent": "ArgmaxDeFinetti.lemma_3_2", "child": "ArgmaxDeFinetti_opNormS", "via": ["statement"]}
 {"parent": "ArgmaxDeFinetti.lemma_3_2", "child": "DimFreeShadow_traceDistance", "via": ["statement"]}
-{"parent": "ArgmaxDeFinetti.lemma_3_3", "child": "ArgmaxDeFinetti_InSym2Perp", "via": ["statement"]}
-{"parent": "ArgmaxDeFinetti.lemma_3_3", "child": "ArgmaxDeFinetti_IsSym", "via": ["statement"]}
-{"parent": "ArgmaxDeFinetti.lemma_3_3", "child": "ArgmaxDeFinetti_etaU", "via": ["statement"]}
-{"parent": "ArgmaxDeFinetti.lemma_3_3", "child": "ArgmaxDeFinetti_vnorm", "via": ["statement"]}
+{"parent": "ArgmaxDeFinetti.lemma_3_3", "child": "ArgmaxDeFinetti_InSym2Perp", "via": ["solution", "statement"]}
+{"parent": "ArgmaxDeFinetti.lemma_3_3", "child": "ArgmaxDeFinetti_IsSym", "via": ["solution", "statement"]}
+{"parent": "ArgmaxDeFinetti.lemma_3_3", "child": "ArgmaxDeFinetti_etaU", "via": ["solution", "statement"]}
+{"parent": "ArgmaxDeFinetti.lemma_3_3", "child": "ArgmaxDeFinetti_vnorm", "via": ["solution", "statement"]}
 {"parent": "ArgmaxDeFinetti.proposition_3_5", "child": "ArgmaxDeFinetti_IsSymWitness", "via": ["statement"]}
 {"parent": "ArgmaxDeFinetti.proposition_3_5", "child": "ArgmaxDeFinetti_hM", "via": ["statement"]}
 {"parent": "ArgmaxDeFinetti.proposition_3_5", "child": "ArgmaxDeFinetti_lamMaxSym", "via": ["statement"]}
 {"parent": "ArgmaxDeFinetti.proposition_3_5", "child": "ArgmaxDeFinetti_opNormS", "via": ["statement"]}
 {"parent": "ArgmaxDeFinetti.proposition_3_5", "child": "ArgmaxDeFinetti_tau", "via": ["statement"]}
-{"parent": "ArgmaxDeFinetti.tensorPow_span_sym", "child": "ArgmaxDeFinetti_IsSym", "via": ["statement"]}
+{"parent": "ArgmaxDeFinetti.tensorPow_span_sym", "child": "ArgmaxDeFinetti_IsSym", "via": ["solution", "statement"]}
 {"parent": "ArgmaxDeFinetti.theorem_3_1", "child": "ArgmaxDeFinetti_IsBosonic", "via": ["statement"]}
 {"parent": "ArgmaxDeFinetti.theorem_3_1", "child": "ArgmaxDeFinetti_hartree2", "via": ["statement"]}
 {"parent": "ArgmaxDeFinetti.theorem_3_1", "child": "ArgmaxDeFinetti_marginal2", "via": ["statement"]}
@@ -83992,9 +83992,9 @@
 {"parent": "AutoQMem.Lindblad.lemma_4_10", "child": "AutoQMem_Lindblad_decodedValue", "via": ["statement"]}
 {"parent": "AutoQMem.Lindblad.lemma_4_11", "child": "AutoQMem_Lindblad_LogicalQubit_PhiX", "via": ["statement"]}
 {"parent": "AutoQMem.Lindblad.lemma_4_11", "child": "AutoQMem_Lindblad_LogicalQubit_inVX", "via": ["statement"]}
-{"parent": "AutoQMem.Lindblad.lemma_4_12", "child": "AutoQMem_Lindblad_LogicalQubit_PhiX", "via": ["statement"]}
-{"parent": "AutoQMem.Lindblad.lemma_4_12", "child": "AutoQMem_Lindblad_LogicalQubit_inVX", "via": ["statement"]}
-{"parent": "AutoQMem.Lindblad.lemma_4_12", "child": "AutoQMem_Lindblad_pauliAt", "via": ["statement"]}
+{"parent": "AutoQMem.Lindblad.lemma_4_12", "child": "AutoQMem_Lindblad_LogicalQubit_PhiX", "via": ["solution", "statement"]}
+{"parent": "AutoQMem.Lindblad.lemma_4_12", "child": "AutoQMem_Lindblad_LogicalQubit_inVX", "via": ["solution", "statement"]}
+{"parent": "AutoQMem.Lindblad.lemma_4_12", "child": "AutoQMem_Lindblad_pauliAt", "via": ["solution", "statement"]}
 {"parent": "AutoQMem.Lindblad.lemma_4_14", "child": "AutoQMem_Lindblad_LogicalQubit_PhiX", "via": ["statement"]}
 {"parent": "AutoQMem.Lindblad.lemma_4_14", "child": "AutoQMem_Lindblad_LogicalQubit_codeInner", "via": ["statement"]}
 {"parent": "AutoQMem.Lindblad.lemma_4_14", "child": "AutoQMem_Lindblad_LogicalQubit_inVX", "via": ["statement"]}

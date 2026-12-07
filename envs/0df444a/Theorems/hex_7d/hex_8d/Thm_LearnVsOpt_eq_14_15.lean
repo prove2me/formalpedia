@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_7d.hex_8d.Thm_LearnVsOpt_eq_14_15
 -- name    : LearnVsOpt.eq_14_15
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T11:06:15.253318+00:00
 -- url     : https://prove2.me/theorems/7d8d3dd0-c16b-4d63-acf9-8f860f460580
 -- title:

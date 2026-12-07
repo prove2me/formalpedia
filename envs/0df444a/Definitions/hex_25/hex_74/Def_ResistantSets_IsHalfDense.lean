@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_25.hex_74.Def_ResistantSets_IsHalfDense
 -- name    : ResistantSets_IsHalfDense
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:25:20.166656+00:00
 -- url     : https://prove2.me/theorems/2574a28c-a6fd-45f9-84b2-c8cb68b62a35
 -- title:

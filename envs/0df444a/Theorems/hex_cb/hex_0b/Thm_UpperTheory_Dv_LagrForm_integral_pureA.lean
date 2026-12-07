@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_0b.Thm_UpperTheory_Dv_LagrForm_integral_pureA
 -- name    : UpperTheory.Dv.LagrForm.integral_pureA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:37:24.719351+00:00
 -- url     : https://prove2.me/theorems/cb0b4ab9-4d08-5911-81bf-606ecb3312e5

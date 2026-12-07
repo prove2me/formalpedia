@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f5.hex_07.Def_RegimeDRCVaR_lossG
 -- name    : RegimeDRCVaR_lossG
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:22:40.800737+00:00
 -- url     : https://prove2.me/theorems/f507c874-1e6b-47b1-a982-f515bf8c503f
 -- title:

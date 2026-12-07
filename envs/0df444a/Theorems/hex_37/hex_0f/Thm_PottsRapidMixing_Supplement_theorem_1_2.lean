@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_37.hex_0f.Thm_PottsRapidMixing_Supplement_theorem_1_2
 -- name    : PottsRapidMixing.Supplement.theorem_1_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T01:28:45.307622+00:00
 -- url     : https://prove2.me/theorems/370f64f0-b2e8-4759-befc-ac742dd3119d
 -- title:

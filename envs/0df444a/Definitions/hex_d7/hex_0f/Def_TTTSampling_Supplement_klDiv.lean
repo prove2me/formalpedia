@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d7.hex_0f.Def_TTTSampling_Supplement_klDiv
 -- name    : TTTSampling_Supplement_klDiv
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T06:59:20.36841+00:00
 -- url     : https://prove2.me/theorems/d70f4a0e-f29e-4b48-8927-a272e02a45d3
 -- title:

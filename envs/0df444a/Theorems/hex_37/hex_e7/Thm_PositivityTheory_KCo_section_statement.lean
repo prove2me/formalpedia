@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_e7.Thm_PositivityTheory_KCo_section_statement
 -- name    : PositivityTheory.KCo.section_statement
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:48:14.610692+00:00
 -- url     : https://prove2.me/theorems/37e707b1-d6cf-5eb0-8d4d-0df5dab69986

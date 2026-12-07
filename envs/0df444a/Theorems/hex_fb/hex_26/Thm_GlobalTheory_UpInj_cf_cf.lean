@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_26.Thm_GlobalTheory_UpInj_cf_cf
 -- name    : GlobalTheory.UpInj.cf_cf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-05T19:19:35.768723+00:00
 -- url     : https://prove2.me/theorems/fb26e8f7-9733-5fed-9ba8-66591ec6969d

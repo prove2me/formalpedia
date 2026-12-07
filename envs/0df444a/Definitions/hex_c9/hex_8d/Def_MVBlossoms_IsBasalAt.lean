@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c9.hex_8d.Def_MVBlossoms_IsBasalAt
 -- name    : MVBlossoms_IsBasalAt
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:43:07.539363+00:00
 -- url     : https://prove2.me/theorems/c98dac7e-9a5c-4ce6-a532-baf67a1bed15
 -- title:

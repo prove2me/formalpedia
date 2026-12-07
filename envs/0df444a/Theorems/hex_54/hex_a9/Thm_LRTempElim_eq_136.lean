@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_54.hex_a9.Thm_LRTempElim_eq_136
 -- name    : LRTempElim.eq_136
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T03:27:13.65104+00:00
 -- url     : https://prove2.me/theorems/54a9d1db-a8d5-4256-b806-93f931bf2686
 -- title:

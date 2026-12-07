@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_bf.hex_b7.Thm_LiqPremiaEq_eq_7_13
 -- name    : LiqPremiaEq.eq_7_13
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:03:03.646519+00:00
 -- url     : https://prove2.me/theorems/bfb725c4-f309-46da-9edd-f236ce48cd27
 -- title:

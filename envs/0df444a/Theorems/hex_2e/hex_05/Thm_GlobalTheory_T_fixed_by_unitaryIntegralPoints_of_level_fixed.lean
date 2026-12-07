@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_05.Thm_GlobalTheory_T_fixed_by_unitaryIntegralPoints_of_level_fixed
 -- name    : GlobalTheory.T.fixed_by_unitaryIntegralPoints_of_level_fixed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:05:24.475228+00:00
 -- url     : https://prove2.me/theorems/2e05f898-16df-5584-a757-76c3da7992e2

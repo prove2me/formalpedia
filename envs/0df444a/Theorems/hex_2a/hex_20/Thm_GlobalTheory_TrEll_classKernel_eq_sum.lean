@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_20.Thm_GlobalTheory_TrEll_classKernel_eq_sum
 -- name    : GlobalTheory.TrEll.classKernel_eq_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:17:00.92779+00:00
 -- url     : https://prove2.me/theorems/2a20e27a-946e-5a0e-bb38-cf1af80a4506

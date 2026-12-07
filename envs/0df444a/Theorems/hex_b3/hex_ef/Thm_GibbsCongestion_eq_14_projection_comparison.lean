@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_b3.hex_ef.Thm_GibbsCongestion_eq_14_projection_comparison
 -- name    : GibbsCongestion.eq_14_projection_comparison
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T12:04:31.913689+00:00
 -- url     : https://prove2.me/theorems/b3ef5be6-f12d-4038-95e5-6f66084a2f3e
 -- title:

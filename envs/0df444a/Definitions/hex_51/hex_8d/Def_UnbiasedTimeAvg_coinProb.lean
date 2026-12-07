@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_51.hex_8d.Def_UnbiasedTimeAvg_coinProb
 -- name    : UnbiasedTimeAvg_coinProb
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:19:25.375193+00:00
 -- url     : https://prove2.me/theorems/518de00d-95ff-4e70-a5a3-2cfedc615b0a
 -- title:

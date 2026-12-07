@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d6.hex_78.Def_QuantileMDP_quantile
 -- name    : QuantileMDP_quantile
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:41:24.519111+00:00
 -- url     : https://prove2.me/theorems/d6786fb9-1782-4beb-8d86-cda29b47e181
 -- title:

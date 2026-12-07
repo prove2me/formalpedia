@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_75.hex_53.Def_AndOrSched_fracC5
 -- name    : AndOrSched_fracC5
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:30:19.590935+00:00
 -- url     : https://prove2.me/theorems/7553d883-3469-4007-8bad-638eb33edc4c
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_1c.hex_6a.Def_DRSub4633_Supplement_sStar
 -- name    : DRSub4633_Supplement_sStar
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T18:32:01.077534+00:00
 -- url     : https://prove2.me/theorems/1c6ad659-e186-476d-8cef-1e533f893612
 -- title:

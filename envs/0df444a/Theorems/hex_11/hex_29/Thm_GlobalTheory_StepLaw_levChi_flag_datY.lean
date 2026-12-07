@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_29.Thm_GlobalTheory_StepLaw_levChi_flag_datY
 -- name    : GlobalTheory.StepLaw.levChi_flag_datY
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:02:31.441315+00:00
 -- url     : https://prove2.me/theorems/112959c4-179f-5ea5-aff0-ee94b40bc794

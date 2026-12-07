@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_4e.Thm_GlobalTheory_T_elliptic_charpoly_self_reciprocal
 -- name    : GlobalTheory.T.elliptic_charpoly_self_reciprocal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:16:25.581406+00:00
 -- url     : https://prove2.me/theorems/804e08c1-e48c-54c3-be3b-c9654a99abd9

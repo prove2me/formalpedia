@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_17.Thm_GlobalTheory_FinPartLat_incF_mem
 -- name    : GlobalTheory.FinPartLat.incF_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:32:43.363847+00:00
 -- url     : https://prove2.me/theorems/cd17bf05-5ad8-53ed-9429-a22ba594033f

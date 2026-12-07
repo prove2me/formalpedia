@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_b7.Thm_FunctorialResolution_EmbeddedResolution_locallyConstCodimImpliesConstantCodim
 -- name    : FunctorialResolution.EmbeddedResolution.locallyConstCodimImpliesConstantCodim
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:18:16.537472+00:00
 -- url     : https://prove2.me/theorems/e6b70cf6-b27c-59b0-867b-6ded9d0910bd

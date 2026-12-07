@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_bd.Thm_GlobalTheory_T_exists_polynomial_chinese_remainder
 -- name    : GlobalTheory.T.exists_polynomial_chinese_remainder
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:05:02.073074+00:00
 -- url     : https://prove2.me/theorems/50bdc012-5028-5e2c-8296-2dd83cfded9b

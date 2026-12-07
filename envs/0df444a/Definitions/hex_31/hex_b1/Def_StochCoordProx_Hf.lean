@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_31.hex_b1.Def_StochCoordProx_Hf
 -- name    : StochCoordProx_Hf
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:33:07.168095+00:00
 -- url     : https://prove2.me/theorems/31b16dd5-2114-43fc-a165-2ae5af21a37b
 -- title:

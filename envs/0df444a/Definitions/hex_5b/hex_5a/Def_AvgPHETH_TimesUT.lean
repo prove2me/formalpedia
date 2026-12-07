@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5b.hex_5a.Def_AvgPHETH_TimesUT
 -- name    : AvgPHETH_TimesUT
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:31:43.175417+00:00
 -- url     : https://prove2.me/theorems/5b5a8155-1f51-480a-a752-0b22f18fe4b1
 -- title:

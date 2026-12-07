@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3b.hex_1a.Def_AvoidPlast_Supplement_decodeCircuit
 -- name    : AvoidPlast_Supplement_decodeCircuit
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T09:12:10.794203+00:00
 -- url     : https://prove2.me/theorems/3b1a8b08-5117-4084-84bf-1076cdc1ba68
 -- title:

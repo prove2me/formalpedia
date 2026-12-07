@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4e.hex_aa.Def_ExpConMinimax_IsSaddlePoint
 -- name    : ExpConMinimax_IsSaddlePoint
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:51:36.807108+00:00
 -- url     : https://prove2.me/theorems/4eaa20f6-19f8-4c87-bd1a-a9a0fd13d1c5
 -- title:

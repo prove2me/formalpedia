@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a9.hex_c6.Def_TSPSDPGap_aHat
 -- name    : TSPSDPGap_aHat
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:38:28.542444+00:00
 -- url     : https://prove2.me/theorems/a9c608c2-8dbd-4d7e-a73d-4ae5e1dd9de6
 -- title:

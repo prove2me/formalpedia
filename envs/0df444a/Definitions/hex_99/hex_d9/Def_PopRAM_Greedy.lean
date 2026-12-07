@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_99.hex_d9.Def_PopRAM_Greedy
 -- name    : PopRAM_Greedy
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T03:22:18.287984+00:00
 -- url     : https://prove2.me/theorems/99d9ebd5-4b63-4b4c-88b9-833c0a67ad62
 -- title:

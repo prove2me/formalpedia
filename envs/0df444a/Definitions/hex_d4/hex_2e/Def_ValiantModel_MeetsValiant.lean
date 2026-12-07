@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d4.hex_2e.Def_ValiantModel_MeetsValiant
 -- name    : ValiantModel_MeetsValiant
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T06:34:30.980767+00:00
 -- url     : https://prove2.me/theorems/d42e7b54-cc3b-42be-8f3c-94a57825c03b
 -- title:

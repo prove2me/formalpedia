@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f0.hex_ef.Def_ReplicableOL_Nterm
 -- name    : ReplicableOL_Nterm
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T05:48:08.371661+00:00
 -- url     : https://prove2.me/theorems/f0efd2d7-c122-487b-b709-fd7722aa20fa
 -- title:

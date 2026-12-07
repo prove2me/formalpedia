@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_57.hex_00.Def_RandLatEnum_subDet
 -- name    : RandLatEnum_subDet
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T23:14:13.140571+00:00
 -- url     : https://prove2.me/theorems/570003f0-af41-44bc-b9ad-604b8ff25267
 -- title:

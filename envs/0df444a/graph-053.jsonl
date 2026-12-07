@@ -16670,36 +16670,36 @@
 {"parent": "XORFullTilt_Hardness_Supplement_TracialModel", "child": "XORFullTilt_Hardness_QuantumModel", "via": ["statement"]}
 {"parent": "XORFullTilt_Hardness_TiltedGame", "child": "XORFullTilt_Hardness_QuantumModel", "via": ["statement"]}
 {"parent": "XORFullTilt_Hardness_VectorDual", "child": "XORFullTilt_Hardness_TiltedGame", "via": ["statement"]}
-{"parent": "XOSMax.Supplement.claim_6", "child": "XOSMax_IsKXOS", "via": ["statement"]}
-{"parent": "XOSMax.Supplement.claim_6", "child": "XOSMax_IsMaximizerApprox", "via": ["statement"]}
-{"parent": "XOSMax.Supplement.claim_6", "child": "XOSMax_Supplement_alg1", "via": ["statement"]}
-{"parent": "XOSMax.Supplement.lemma_14", "child": "XOSMax_IsMaximizerApprox", "via": ["statement"]}
-{"parent": "XOSMax.Supplement.lemma_14", "child": "XOSMax_Represents", "via": ["statement"]}
-{"parent": "XOSMax.Supplement.lemma_14", "child": "XOSMax_Supplement_ConditionStar", "via": ["statement"]}
-{"parent": "XOSMax.Supplement.lemma_14", "child": "XOSMax_cliqueWrt", "via": ["statement"]}
-{"parent": "XOSMax.Supplement.lemma_15", "child": "XOSMax_OracleProg", "via": ["statement"]}
-{"parent": "XOSMax.Supplement.lemma_15", "child": "XOSMax_Represents", "via": ["statement"]}
-{"parent": "XOSMax.Supplement.lemma_15", "child": "XOSMax_Supplement_alg5", "via": ["statement"]}
-{"parent": "XOSMax.Supplement.lemma_15", "child": "XOSMax_cliqueWrt", "via": ["statement"]}
-{"parent": "XOSMax.Supplement.lemma_16", "child": "XOSMax_Supplement_RandomizedProg", "via": ["statement"]}
-{"parent": "XOSMax.Supplement.theorem_1", "child": "XOSMax_IsKXOS", "via": ["statement"]}
-{"parent": "XOSMax.Supplement.theorem_1", "child": "XOSMax_IsMaximizerApprox", "via": ["statement"]}
-{"parent": "XOSMax.Supplement.theorem_1", "child": "XOSMax_OracleProg", "via": ["statement"]}
-{"parent": "XOSMax.Supplement.theorem_13", "child": "XOSMax_IsMaximizerApprox", "via": ["statement"]}
-{"parent": "XOSMax.Supplement.theorem_13", "child": "XOSMax_OracleProg", "via": ["statement"]}
-{"parent": "XOSMax.Supplement.theorem_13", "child": "XOSMax_Represents", "via": ["statement"]}
-{"parent": "XOSMax.Supplement.theorem_13", "child": "XOSMax_Supplement_ConditionStar", "via": ["statement"]}
-{"parent": "XOSMax.Supplement.theorem_2", "child": "XOSMax_IsKXOS", "via": ["statement"]}
-{"parent": "XOSMax.Supplement.theorem_2", "child": "XOSMax_OracleProg", "via": ["statement"]}
-{"parent": "XOSMax.Supplement.theorem_2", "child": "XOSMax_Supplement_RandomizedProg", "via": ["statement"]}
-{"parent": "XOSMax.Supplement.theorem_22", "child": "XOSMax_Supplement_orderClassCount", "via": ["statement"]}
-{"parent": "XOSMax.Supplement.theorem_23", "child": "XOSMax_Supplement_orderClassCount", "via": ["statement"]}
-{"parent": "XOSMax.Supplement.theorem_3", "child": "XOSMax_IsKXOS", "via": ["statement"]}
-{"parent": "XOSMax.Supplement.theorem_3", "child": "XOSMax_IsMaximizerApprox", "via": ["statement"]}
-{"parent": "XOSMax.Supplement.theorem_3", "child": "XOSMax_Supplement_RandomizedProg", "via": ["statement"]}
-{"parent": "XOSMax.Supplement.theorem_5", "child": "XOSMax_IsKXOS", "via": ["statement"]}
-{"parent": "XOSMax.Supplement.theorem_5", "child": "XOSMax_IsMaximizerApprox", "via": ["statement"]}
-{"parent": "XOSMax.Supplement.theorem_5", "child": "XOSMax_Supplement_RandomizedProg", "via": ["statement"]}
+{"parent": "XOSMax.Supplement.claim_6", "child": "XOSMax_IsKXOS", "via": ["solution", "statement"]}
+{"parent": "XOSMax.Supplement.claim_6", "child": "XOSMax_IsMaximizerApprox", "via": ["solution", "statement"]}
+{"parent": "XOSMax.Supplement.claim_6", "child": "XOSMax_Supplement_alg1", "via": ["solution", "statement"]}
+{"parent": "XOSMax.Supplement.lemma_14", "child": "XOSMax_IsMaximizerApprox", "via": ["solution", "statement"]}
+{"parent": "XOSMax.Supplement.lemma_14", "child": "XOSMax_Represents", "via": ["solution", "statement"]}
+{"parent": "XOSMax.Supplement.lemma_14", "child": "XOSMax_Supplement_ConditionStar", "via": ["solution", "statement"]}
+{"parent": "XOSMax.Supplement.lemma_14", "child": "XOSMax_cliqueWrt", "via": ["solution", "statement"]}
+{"parent": "XOSMax.Supplement.lemma_15", "child": "XOSMax_OracleProg", "via": ["solution", "statement"]}
+{"parent": "XOSMax.Supplement.lemma_15", "child": "XOSMax_Represents", "via": ["solution", "statement"]}
+{"parent": "XOSMax.Supplement.lemma_15", "child": "XOSMax_Supplement_alg5", "via": ["solution", "statement"]}
+{"parent": "XOSMax.Supplement.lemma_15", "child": "XOSMax_cliqueWrt", "via": ["solution", "statement"]}
+{"parent": "XOSMax.Supplement.lemma_16", "child": "XOSMax_Supplement_RandomizedProg", "via": ["solution", "statement"]}
+{"parent": "XOSMax.Supplement.theorem_1", "child": "XOSMax_IsKXOS", "via": ["solution", "statement"]}
+{"parent": "XOSMax.Supplement.theorem_1", "child": "XOSMax_IsMaximizerApprox", "via": ["solution", "statement"]}
+{"parent": "XOSMax.Supplement.theorem_1", "child": "XOSMax_OracleProg", "via": ["solution", "statement"]}
+{"parent": "XOSMax.Supplement.theorem_13", "child": "XOSMax_IsMaximizerApprox", "via": ["solution", "statement"]}
+{"parent": "XOSMax.Supplement.theorem_13", "child": "XOSMax_OracleProg", "via": ["solution", "statement"]}
+{"parent": "XOSMax.Supplement.theorem_13", "child": "XOSMax_Represents", "via": ["solution", "statement"]}
+{"parent": "XOSMax.Supplement.theorem_13", "child": "XOSMax_Supplement_ConditionStar", "via": ["solution", "statement"]}
+{"parent": "XOSMax.Supplement.theorem_2", "child": "XOSMax_IsKXOS", "via": ["solution", "statement"]}
+{"parent": "XOSMax.Supplement.theorem_2", "child": "XOSMax_OracleProg", "via": ["solution", "statement"]}
+{"parent": "XOSMax.Supplement.theorem_2", "child": "XOSMax_Supplement_RandomizedProg", "via": ["solution", "statement"]}
+{"parent": "XOSMax.Supplement.theorem_22", "child": "XOSMax_Supplement_orderClassCount", "via": ["solution", "statement"]}
+{"parent": "XOSMax.Supplement.theorem_23", "child": "XOSMax_Supplement_orderClassCount", "via": ["solution", "statement"]}
+{"parent": "XOSMax.Supplement.theorem_3", "child": "XOSMax_IsKXOS", "via": ["solution", "statement"]}
+{"parent": "XOSMax.Supplement.theorem_3", "child": "XOSMax_IsMaximizerApprox", "via": ["solution", "statement"]}
+{"parent": "XOSMax.Supplement.theorem_3", "child": "XOSMax_Supplement_RandomizedProg", "via": ["solution", "statement"]}
+{"parent": "XOSMax.Supplement.theorem_5", "child": "XOSMax_IsKXOS", "via": ["solution", "statement"]}
+{"parent": "XOSMax.Supplement.theorem_5", "child": "XOSMax_IsMaximizerApprox", "via": ["solution", "statement"]}
+{"parent": "XOSMax.Supplement.theorem_5", "child": "XOSMax_Supplement_RandomizedProg", "via": ["solution", "statement"]}
 {"parent": "XOSMax.lemma_10", "child": "XOSMax_Represents", "via": ["statement"]}
 {"parent": "XOSMax.lemma_10", "child": "XOSMax_cliquePhase", "via": ["statement"]}
 {"parent": "XOSMax.lemma_10", "child": "XOSMax_cliqueWrt", "via": ["statement"]}
@@ -17492,15 +17492,15 @@
 {"parent": "YuanDGD.Linear.corollary_1", "child": "Gradient.hasDerivAt_line", "via": ["solution"]}
 {"parent": "YuanDGD.Linear.corollary_1", "child": "YuanDGD_Linear_Setting", "via": ["solution", "statement"]}
 {"parent": "YuanDGD.Linear.eq_15", "child": "YuanDGD_Linear_Setting", "via": ["solution", "statement"]}
-{"parent": "YuanDGD.Linear.lemma_1", "child": "YuanDGD_Linear_Setting", "via": ["statement"]}
-{"parent": "YuanDGD.Linear.lemma_2", "child": "YuanDGD_Linear_Setting", "via": ["statement"]}
+{"parent": "YuanDGD.Linear.lemma_1", "child": "YuanDGD_Linear_Setting", "via": ["solution", "statement"]}
+{"parent": "YuanDGD.Linear.lemma_2", "child": "YuanDGD_Linear_Setting", "via": ["solution", "statement"]}
 {"parent": "YuanDGD.Linear.lemma_3_b", "child": "YuanDGD_Linear_Setting", "via": ["statement"]}
 {"parent": "YuanDGD.Linear.theorem_1_bound", "child": "YuanDGD_Linear_Setting", "via": ["statement"]}
 {"parent": "YuanDGD.Linear.theorem_3", "child": "YuanDGD_Linear_Setting", "via": ["statement"]}
 {"parent": "YuanDGD.Linear.theorem_3_rate", "child": "YuanDGD_Linear_Setting", "via": ["statement"]}
 {"parent": "YuanDGD.Sublinear.eq_15", "child": "YuanDGD_Sublinear_Setting", "via": ["solution", "statement"]}
 {"parent": "YuanDGD.Sublinear.eq_17", "child": "YuanDGD_Sublinear_Setting", "via": ["statement"]}
-{"parent": "YuanDGD.Sublinear.lemma_1", "child": "YuanDGD_Sublinear_Setting", "via": ["statement"]}
+{"parent": "YuanDGD.Sublinear.lemma_1", "child": "YuanDGD_Sublinear_Setting", "via": ["solution", "statement"]}
 {"parent": "YuanDGD.Sublinear.lemma_2", "child": "YuanDGD.Sublinear.lemma_1", "via": ["solution"]}
 {"parent": "YuanDGD.Sublinear.lemma_2", "child": "YuanDGD_Sublinear_Setting", "via": ["solution", "statement"]}
 {"parent": "YuanDGD.Sublinear.theorem_1_bound", "child": "YuanDGD_Sublinear_Setting", "via": ["statement"]}
@@ -50818,9 +50818,9 @@
 {"parent": "e7_real_clock_path_measurable", "child": "auto_M04_6e37b463_SolvesMartingaleProblem", "via": ["solution", "statement"]}
 {"parent": "e7_real_clock_path_measurable", "child": "auto_M04_6e37b463_UniformBoundedFunction", "via": ["solution", "statement"]}
 {"parent": "e7_real_clock_path_measurable", "child": "auto_M04_6e37b463_processPast", "via": ["solution", "statement"]}
-{"parent": "e7_real_toNNReal_measurable", "child": "auto_M04_6e37b463_SolvesMartingaleProblem", "via": ["statement"]}
-{"parent": "e7_real_toNNReal_measurable", "child": "auto_M04_6e37b463_UniformBoundedFunction", "via": ["statement"]}
-{"parent": "e7_real_toNNReal_measurable", "child": "auto_M04_6e37b463_processPast", "via": ["statement"]}
+{"parent": "e7_real_toNNReal_measurable", "child": "auto_M04_6e37b463_SolvesMartingaleProblem", "via": ["solution", "statement"]}
+{"parent": "e7_real_toNNReal_measurable", "child": "auto_M04_6e37b463_UniformBoundedFunction", "via": ["solution", "statement"]}
+{"parent": "e7_real_toNNReal_measurable", "child": "auto_M04_6e37b463_processPast", "via": ["solution", "statement"]}
 {"parent": "e7_rectangle_event", "child": "auto_M04_6e37b463_SolvesMartingaleProblem", "via": ["statement"]}
 {"parent": "e7_rectangle_event", "child": "auto_M04_6e37b463_UniformBoundedFunction", "via": ["statement"]}
 {"parent": "e7_rectangle_event", "child": "auto_M04_6e37b463_processPast", "via": ["statement"]}
@@ -50846,12 +50846,12 @@
 {"parent": "e7_time_tuple_has_largest_last", "child": "auto_M04_6e37b463_SolvesMartingaleProblem", "via": ["solution", "statement"]}
 {"parent": "e7_time_tuple_has_largest_last", "child": "auto_M04_6e37b463_UniformBoundedFunction", "via": ["solution", "statement"]}
 {"parent": "e7_time_tuple_has_largest_last", "child": "auto_M04_6e37b463_processPast", "via": ["solution", "statement"]}
-{"parent": "e7_toNNReal_shift_endpoint", "child": "auto_M04_6e37b463_SolvesMartingaleProblem", "via": ["statement"]}
-{"parent": "e7_toNNReal_shift_endpoint", "child": "auto_M04_6e37b463_UniformBoundedFunction", "via": ["statement"]}
-{"parent": "e7_toNNReal_shift_endpoint", "child": "auto_M04_6e37b463_processPast", "via": ["statement"]}
-{"parent": "e7_toNNReal_shift_zero", "child": "auto_M04_6e37b463_SolvesMartingaleProblem", "via": ["statement"]}
-{"parent": "e7_toNNReal_shift_zero", "child": "auto_M04_6e37b463_UniformBoundedFunction", "via": ["statement"]}
-{"parent": "e7_toNNReal_shift_zero", "child": "auto_M04_6e37b463_processPast", "via": ["statement"]}
+{"parent": "e7_toNNReal_shift_endpoint", "child": "auto_M04_6e37b463_SolvesMartingaleProblem", "via": ["solution", "statement"]}
+{"parent": "e7_toNNReal_shift_endpoint", "child": "auto_M04_6e37b463_UniformBoundedFunction", "via": ["solution", "statement"]}
+{"parent": "e7_toNNReal_shift_endpoint", "child": "auto_M04_6e37b463_processPast", "via": ["solution", "statement"]}
+{"parent": "e7_toNNReal_shift_zero", "child": "auto_M04_6e37b463_SolvesMartingaleProblem", "via": ["solution", "statement"]}
+{"parent": "e7_toNNReal_shift_zero", "child": "auto_M04_6e37b463_UniformBoundedFunction", "via": ["solution", "statement"]}
+{"parent": "e7_toNNReal_shift_zero", "child": "auto_M04_6e37b463_processPast", "via": ["solution", "statement"]}
 {"parent": "e7_triangular_bump", "child": "auto_M04_6e37b463_SolvesMartingaleProblem", "via": ["statement"]}
 {"parent": "e7_triangular_bump", "child": "auto_M04_6e37b463_UniformBoundedFunction", "via": ["statement"]}
 {"parent": "e7_triangular_bump", "child": "auto_M04_6e37b463_processPast", "via": ["statement"]}
@@ -83397,54 +83397,54 @@
 {"parent": "syracuse_descent_residual_twentyseven_mod32_mod2097152_after_step18_mod536870912", "child": "syracuse_descent_twentyseven_mod32_mod2097152_step19_mod2147483648_chunk7", "via": ["solution"]}
 {"parent": "syracuse_descent_residual_twentyseven_mod32_mod2097152_after_step18_mod536870912", "child": "syracuse_descent_twentyseven_mod32_mod2097152_step19_mod2147483648_chunk8", "via": ["solution"]}
 {"parent": "syracuse_descent_residual_twentyseven_mod32_mod2097152_after_step18_mod536870912", "child": "syracuse_descent_twentyseven_mod32_mod2097152_step19_mod2147483648_chunk9", "via": ["solution"]}
-{"parent": "syracuse_descent_residual_twentyseven_mod32_mod2097152_after_step19_mod2147483648", "child": "syrStep17Chunk1", "via": ["statement"]}
-{"parent": "syracuse_descent_residual_twentyseven_mod32_mod2097152_after_step19_mod2147483648", "child": "syrStep17Chunk10", "via": ["statement"]}
-{"parent": "syracuse_descent_residual_twentyseven_mod32_mod2097152_after_step19_mod2147483648", "child": "syrStep17Chunk11", "via": ["statement"]}
-{"parent": "syracuse_descent_residual_twentyseven_mod32_mod2097152_after_step19_mod2147483648", "child": "syrStep17Chunk12", "via": ["statement"]}
-{"parent": "syracuse_descent_residual_twentyseven_mod32_mod2097152_after_step19_mod2147483648", "child": "syrStep17Chunk13", "via": ["statement"]}
-{"parent": "syracuse_descent_residual_twentyseven_mod32_mod2097152_after_step19_mod2147483648", "child": "syrStep17Chunk14", "via": ["statement"]}
-{"parent": "syracuse_descent_residual_twentyseven_mod32_mod2097152_after_step19_mod2147483648", "child": "syrStep17Chunk15", "via": ["statement"]}
-{"parent": "syracuse_descent_residual_twentyseven_mod32_mod2097152_after_step19_mod2147483648", "child": "syrStep17Chunk16", "via": ["statement"]}
-{"parent": "syracuse_descent_residual_twentyseven_mod32_mod2097152_after_step19_mod2147483648", "child": "syrStep17Chunk17", "via": ["statement"]}
-{"parent": "syracuse_descent_residual_twentyseven_mod32_mod2097152_after_step19_mod2147483648", "child": "syrStep17Chunk18", "via": ["statement"]}
-{"parent": "syracuse_descent_residual_twentyseven_mod32_mod2097152_after_step19_mod2147483648", "child": "syrStep17Chunk19", "via": ["statement"]}
-{"parent": "syracuse_descent_residual_twentyseven_mod32_mod2097152_after_step19_mod2147483648", "child": "syrStep17Chunk2", "via": ["statement"]}
-{"parent": "syracuse_descent_residual_twentyseven_mod32_mod2097152_after_step19_mod2147483648", "child": "syrStep17Chunk20", "via": ["statement"]}
-{"parent": "syracuse_descent_residual_twentyseven_mod32_mod2097152_after_step19_mod2147483648", "child": "syrStep17Chunk21", "via": ["statement"]}
-{"parent": "syracuse_descent_residual_twentyseven_mod32_mod2097152_after_step19_mod2147483648", "child": "syrStep17Chunk22", "via": ["statement"]}
-{"parent": "syracuse_descent_residual_twentyseven_mod32_mod2097152_after_step19_mod2147483648", "child": "syrStep17Chunk23", "via": ["statement"]}
-{"parent": "syracuse_descent_residual_twentyseven_mod32_mod2097152_after_step19_mod2147483648", "child": "syrStep17Chunk24", "via": ["statement"]}
-{"parent": "syracuse_descent_residual_twentyseven_mod32_mod2097152_after_step19_mod2147483648", "child": "syrStep17Chunk3", "via": ["statement"]}
-{"parent": "syracuse_descent_residual_twentyseven_mod32_mod2097152_after_step19_mod2147483648", "child": "syrStep17Chunk4", "via": ["statement"]}
-{"parent": "syracuse_descent_residual_twentyseven_mod32_mod2097152_after_step19_mod2147483648", "child": "syrStep17Chunk5", "via": ["statement"]}
-{"parent": "syracuse_descent_residual_twentyseven_mod32_mod2097152_after_step19_mod2147483648", "child": "syrStep17Chunk6", "via": ["statement"]}
-{"parent": "syracuse_descent_residual_twentyseven_mod32_mod2097152_after_step19_mod2147483648", "child": "syrStep17Chunk7", "via": ["statement"]}
-{"parent": "syracuse_descent_residual_twentyseven_mod32_mod2097152_after_step19_mod2147483648", "child": "syrStep17Chunk8", "via": ["statement"]}
-{"parent": "syracuse_descent_residual_twentyseven_mod32_mod2097152_after_step19_mod2147483648", "child": "syrStep17Chunk9", "via": ["statement"]}
-{"parent": "syracuse_descent_residual_twentyseven_mod32_mod2097152_after_step19_mod2147483648", "child": "syrStep18Chunk1", "via": ["statement"]}
-{"parent": "syracuse_descent_residual_twentyseven_mod32_mod2097152_after_step19_mod2147483648", "child": "syrStep18Chunk10", "via": ["statement"]}
-{"parent": "syracuse_descent_residual_twentyseven_mod32_mod2097152_after_step19_mod2147483648", "child": "syrStep18Chunk11", "via": ["statement"]}
-{"parent": "syracuse_descent_residual_twentyseven_mod32_mod2097152_after_step19_mod2147483648", "child": "syrStep18Chunk12", "via": ["statement"]}
-{"parent": "syracuse_descent_residual_twentyseven_mod32_mod2097152_after_step19_mod2147483648", "child": "syrStep18Chunk13", "via": ["statement"]}
-{"parent": "syracuse_descent_residual_twentyseven_mod32_mod2097152_after_step19_mod2147483648", "child": "syrStep18Chunk2", "via": ["statement"]}
-{"parent": "syracuse_descent_residual_twentyseven_mod32_mod2097152_after_step19_mod2147483648", "child": "syrStep18Chunk3", "via": ["statement"]}
-{"parent": "syracuse_descent_residual_twentyseven_mod32_mod2097152_after_step19_mod2147483648", "child": "syrStep18Chunk4", "via": ["statement"]}
-{"parent": "syracuse_descent_residual_twentyseven_mod32_mod2097152_after_step19_mod2147483648", "child": "syrStep18Chunk5", "via": ["statement"]}
-{"parent": "syracuse_descent_residual_twentyseven_mod32_mod2097152_after_step19_mod2147483648", "child": "syrStep18Chunk6", "via": ["statement"]}
-{"parent": "syracuse_descent_residual_twentyseven_mod32_mod2097152_after_step19_mod2147483648", "child": "syrStep18Chunk7", "via": ["statement"]}
-{"parent": "syracuse_descent_residual_twentyseven_mod32_mod2097152_after_step19_mod2147483648", "child": "syrStep18Chunk8", "via": ["statement"]}
-{"parent": "syracuse_descent_residual_twentyseven_mod32_mod2097152_after_step19_mod2147483648", "child": "syrStep18Chunk9", "via": ["statement"]}
-{"parent": "syracuse_descent_residual_twentyseven_mod32_mod2097152_after_step19_mod2147483648", "child": "syrStep19Chunk1", "via": ["statement"]}
-{"parent": "syracuse_descent_residual_twentyseven_mod32_mod2097152_after_step19_mod2147483648", "child": "syrStep19Chunk10", "via": ["statement"]}
-{"parent": "syracuse_descent_residual_twentyseven_mod32_mod2097152_after_step19_mod2147483648", "child": "syrStep19Chunk2", "via": ["statement"]}
-{"parent": "syracuse_descent_residual_twentyseven_mod32_mod2097152_after_step19_mod2147483648", "child": "syrStep19Chunk3", "via": ["statement"]}
-{"parent": "syracuse_descent_residual_twentyseven_mod32_mod2097152_after_step19_mod2147483648", "child": "syrStep19Chunk4", "via": ["statement"]}
-{"parent": "syracuse_descent_residual_twentyseven_mod32_mod2097152_after_step19_mod2147483648", "child": "syrStep19Chunk5", "via": ["statement"]}
-{"parent": "syracuse_descent_residual_twentyseven_mod32_mod2097152_after_step19_mod2147483648", "child": "syrStep19Chunk6", "via": ["statement"]}
-{"parent": "syracuse_descent_residual_twentyseven_mod32_mod2097152_after_step19_mod2147483648", "child": "syrStep19Chunk7", "via": ["statement"]}
-{"parent": "syracuse_descent_residual_twentyseven_mod32_mod2097152_after_step19_mod2147483648", "child": "syrStep19Chunk8", "via": ["statement"]}
-{"parent": "syracuse_descent_residual_twentyseven_mod32_mod2097152_after_step19_mod2147483648", "child": "syrStep19Chunk9", "via": ["statement"]}
-{"parent": "syracuse_descent_residual_twentyseven_mod32_mod2097152_after_step19_mod2147483648", "child": "syracuseStep", "via": ["statement"]}
+{"parent": "syracuse_descent_residual_twentyseven_mod32_mod2097152_after_step19_mod2147483648", "child": "syrStep17Chunk1", "via": ["solution", "statement"]}
+{"parent": "syracuse_descent_residual_twentyseven_mod32_mod2097152_after_step19_mod2147483648", "child": "syrStep17Chunk10", "via": ["solution", "statement"]}
+{"parent": "syracuse_descent_residual_twentyseven_mod32_mod2097152_after_step19_mod2147483648", "child": "syrStep17Chunk11", "via": ["solution", "statement"]}
+{"parent": "syracuse_descent_residual_twentyseven_mod32_mod2097152_after_step19_mod2147483648", "child": "syrStep17Chunk12", "via": ["solution", "statement"]}
+{"parent": "syracuse_descent_residual_twentyseven_mod32_mod2097152_after_step19_mod2147483648", "child": "syrStep17Chunk13", "via": ["solution", "statement"]}
+{"parent": "syracuse_descent_residual_twentyseven_mod32_mod2097152_after_step19_mod2147483648", "child": "syrStep17Chunk14", "via": ["solution", "statement"]}
+{"parent": "syracuse_descent_residual_twentyseven_mod32_mod2097152_after_step19_mod2147483648", "child": "syrStep17Chunk15", "via": ["solution", "statement"]}
+{"parent": "syracuse_descent_residual_twentyseven_mod32_mod2097152_after_step19_mod2147483648", "child": "syrStep17Chunk16", "via": ["solution", "statement"]}
+{"parent": "syracuse_descent_residual_twentyseven_mod32_mod2097152_after_step19_mod2147483648", "child": "syrStep17Chunk17", "via": ["solution", "statement"]}
+{"parent": "syracuse_descent_residual_twentyseven_mod32_mod2097152_after_step19_mod2147483648", "child": "syrStep17Chunk18", "via": ["solution", "statement"]}
+{"parent": "syracuse_descent_residual_twentyseven_mod32_mod2097152_after_step19_mod2147483648", "child": "syrStep17Chunk19", "via": ["solution", "statement"]}
+{"parent": "syracuse_descent_residual_twentyseven_mod32_mod2097152_after_step19_mod2147483648", "child": "syrStep17Chunk2", "via": ["solution", "statement"]}
+{"parent": "syracuse_descent_residual_twentyseven_mod32_mod2097152_after_step19_mod2147483648", "child": "syrStep17Chunk20", "via": ["solution", "statement"]}
+{"parent": "syracuse_descent_residual_twentyseven_mod32_mod2097152_after_step19_mod2147483648", "child": "syrStep17Chunk21", "via": ["solution", "statement"]}
+{"parent": "syracuse_descent_residual_twentyseven_mod32_mod2097152_after_step19_mod2147483648", "child": "syrStep17Chunk22", "via": ["solution", "statement"]}
+{"parent": "syracuse_descent_residual_twentyseven_mod32_mod2097152_after_step19_mod2147483648", "child": "syrStep17Chunk23", "via": ["solution", "statement"]}
+{"parent": "syracuse_descent_residual_twentyseven_mod32_mod2097152_after_step19_mod2147483648", "child": "syrStep17Chunk24", "via": ["solution", "statement"]}
+{"parent": "syracuse_descent_residual_twentyseven_mod32_mod2097152_after_step19_mod2147483648", "child": "syrStep17Chunk3", "via": ["solution", "statement"]}
+{"parent": "syracuse_descent_residual_twentyseven_mod32_mod2097152_after_step19_mod2147483648", "child": "syrStep17Chunk4", "via": ["solution", "statement"]}
+{"parent": "syracuse_descent_residual_twentyseven_mod32_mod2097152_after_step19_mod2147483648", "child": "syrStep17Chunk5", "via": ["solution", "statement"]}
+{"parent": "syracuse_descent_residual_twentyseven_mod32_mod2097152_after_step19_mod2147483648", "child": "syrStep17Chunk6", "via": ["solution", "statement"]}
+{"parent": "syracuse_descent_residual_twentyseven_mod32_mod2097152_after_step19_mod2147483648", "child": "syrStep17Chunk7", "via": ["solution", "statement"]}
+{"parent": "syracuse_descent_residual_twentyseven_mod32_mod2097152_after_step19_mod2147483648", "child": "syrStep17Chunk8", "via": ["solution", "statement"]}
+{"parent": "syracuse_descent_residual_twentyseven_mod32_mod2097152_after_step19_mod2147483648", "child": "syrStep17Chunk9", "via": ["solution", "statement"]}
+{"parent": "syracuse_descent_residual_twentyseven_mod32_mod2097152_after_step19_mod2147483648", "child": "syrStep18Chunk1", "via": ["solution", "statement"]}
+{"parent": "syracuse_descent_residual_twentyseven_mod32_mod2097152_after_step19_mod2147483648", "child": "syrStep18Chunk10", "via": ["solution", "statement"]}
+{"parent": "syracuse_descent_residual_twentyseven_mod32_mod2097152_after_step19_mod2147483648", "child": "syrStep18Chunk11", "via": ["solution", "statement"]}
+{"parent": "syracuse_descent_residual_twentyseven_mod32_mod2097152_after_step19_mod2147483648", "child": "syrStep18Chunk12", "via": ["solution", "statement"]}
+{"parent": "syracuse_descent_residual_twentyseven_mod32_mod2097152_after_step19_mod2147483648", "child": "syrStep18Chunk13", "via": ["solution", "statement"]}
+{"parent": "syracuse_descent_residual_twentyseven_mod32_mod2097152_after_step19_mod2147483648", "child": "syrStep18Chunk2", "via": ["solution", "statement"]}
+{"parent": "syracuse_descent_residual_twentyseven_mod32_mod2097152_after_step19_mod2147483648", "child": "syrStep18Chunk3", "via": ["solution", "statement"]}
+{"parent": "syracuse_descent_residual_twentyseven_mod32_mod2097152_after_step19_mod2147483648", "child": "syrStep18Chunk4", "via": ["solution", "statement"]}
+{"parent": "syracuse_descent_residual_twentyseven_mod32_mod2097152_after_step19_mod2147483648", "child": "syrStep18Chunk5", "via": ["solution", "statement"]}
+{"parent": "syracuse_descent_residual_twentyseven_mod32_mod2097152_after_step19_mod2147483648", "child": "syrStep18Chunk6", "via": ["solution", "statement"]}
+{"parent": "syracuse_descent_residual_twentyseven_mod32_mod2097152_after_step19_mod2147483648", "child": "syrStep18Chunk7", "via": ["solution", "statement"]}
+{"parent": "syracuse_descent_residual_twentyseven_mod32_mod2097152_after_step19_mod2147483648", "child": "syrStep18Chunk8", "via": ["solution", "statement"]}
+{"parent": "syracuse_descent_residual_twentyseven_mod32_mod2097152_after_step19_mod2147483648", "child": "syrStep18Chunk9", "via": ["solution", "statement"]}
+{"parent": "syracuse_descent_residual_twentyseven_mod32_mod2097152_after_step19_mod2147483648", "child": "syrStep19Chunk1", "via": ["solution", "statement"]}
+{"parent": "syracuse_descent_residual_twentyseven_mod32_mod2097152_after_step19_mod2147483648", "child": "syrStep19Chunk10", "via": ["solution", "statement"]}
+{"parent": "syracuse_descent_residual_twentyseven_mod32_mod2097152_after_step19_mod2147483648", "child": "syrStep19Chunk2", "via": ["solution", "statement"]}
+{"parent": "syracuse_descent_residual_twentyseven_mod32_mod2097152_after_step19_mod2147483648", "child": "syrStep19Chunk3", "via": ["solution", "statement"]}
+{"parent": "syracuse_descent_residual_twentyseven_mod32_mod2097152_after_step19_mod2147483648", "child": "syrStep19Chunk4", "via": ["solution", "statement"]}
+{"parent": "syracuse_descent_residual_twentyseven_mod32_mod2097152_after_step19_mod2147483648", "child": "syrStep19Chunk5", "via": ["solution", "statement"]}
+{"parent": "syracuse_descent_residual_twentyseven_mod32_mod2097152_after_step19_mod2147483648", "child": "syrStep19Chunk6", "via": ["solution", "statement"]}
+{"parent": "syracuse_descent_residual_twentyseven_mod32_mod2097152_after_step19_mod2147483648", "child": "syrStep19Chunk7", "via": ["solution", "statement"]}
+{"parent": "syracuse_descent_residual_twentyseven_mod32_mod2097152_after_step19_mod2147483648", "child": "syrStep19Chunk8", "via": ["solution", "statement"]}
+{"parent": "syracuse_descent_residual_twentyseven_mod32_mod2097152_after_step19_mod2147483648", "child": "syrStep19Chunk9", "via": ["solution", "statement"]}
+{"parent": "syracuse_descent_residual_twentyseven_mod32_mod2097152_after_step19_mod2147483648", "child": "syracuseStep", "via": ["solution", "statement"]}
 {"parent": "syracuse_descent_residual_twentyseven_mod32_mod262144", "child": "syracuseStep", "via": ["solution", "statement"]}
 {"parent": "syracuse_descent_residual_twentyseven_mod32_mod262144", "child": "syracuse_descent_residual_twentyseven_mod32_mod1048576", "via": ["solution"]}
 {"parent": "syracuse_descent_residual_twentyseven_mod32_mod262144", "child": "syracuse_descent_twentyseven_mod32_mod1048576_step12", "via": ["solution"]}
@@ -84113,8 +84113,8 @@
 {"parent": "syracuse_survivor_descent_outside_two_halving_certificates", "child": "syracuseStep", "via": ["statement"]}
 {"parent": "syracuse_survivor_descent_outside_two_halving_certificates", "child": "syracuse_mixed_valuation_prefix_descent_certificate", "via": ["solution"]}
 {"parent": "syracuse_survivor_descent_outside_two_halving_certificates", "child": "syracuse_survivor_descent_outside_mixed_prefix_certificates", "via": ["solution"]}
-{"parent": "syracuse_survivor_descent_outside_two_step_word_progressions", "child": "syracuseOffsetMod", "via": ["statement"]}
-{"parent": "syracuse_survivor_descent_outside_two_step_word_progressions", "child": "syracuseStep", "via": ["statement"]}
+{"parent": "syracuse_survivor_descent_outside_two_step_word_progressions", "child": "syracuseOffsetMod", "via": ["solution", "statement"]}
+{"parent": "syracuse_survivor_descent_outside_two_step_word_progressions", "child": "syracuseStep", "via": ["solution", "statement"]}
 {"parent": "syracuse_three_cycle_eq_one", "child": "syracuseStep", "via": ["solution", "statement"]}
 {"parent": "syracuse_two_cycle_eq_one", "child": "syracuseStep", "via": ["solution", "statement"]}
 {"parent": "syracuse_uniform_descent", "child": "syracuseStep", "via": ["solution", "statement"]}
@@ -98058,13 +98058,13 @@
 {"parent": "Formalism.MainNotions.BridgeLemma.hsNormSq_sum_le", "child": "Formalism_SharpRestriction_CuspSpanNormBounds_AuxiliaryNormPrimes", "via": ["solution", "statement"]}
 {"parent": "Formalism.MainNotions.BridgeLemma.hsNormSq_sum_le", "child": "Formalism_SharpRestriction_CuspSpanNormBounds_BruhatCellsKronecker_OwnEvIntro", "via": ["solution", "statement"]}
 {"parent": "Formalism.MainNotions.BridgeLemma.hsNormSq_sum_le", "child": "Formalism_SharpRestriction_CuspSpanNormBounds_PExtra", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.SW.DblLat.cc_mul", "child": "ReciprocityTheory.ChartRestriction.G.FD.cc_mul", "via": ["statement"]}
+{"parent": "GlobalTheory.SW.DblLat.cc_mul", "child": "ReciprocityTheory.ChartRestriction.G.FD.cc_mul", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.SW.DblLat.cc_mul", "child": "Development_AbelianVarietyTheory_Proofs_SiegelThetaTransformation_ExistsSymplecticDoubledHermitianCoordinates", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.SW.DblLat.cc_mul", "child": "Development_AbelianVarietyTheory_Proofs_SiegelThetaTransformation_ConjKappa", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.SW.DblLat.cc_mul", "child": "Development_AbelianVarietyTheory_Definitions_SpanningFamilies_IsSystem", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.SW.DblLat.cc_mul", "child": "Development_AbelianVarietyTheory_Definitions_SpanningFamilies_IsHeatZero", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.SW.DblLat.cc_mul", "child": "ReciprocityTheory.ChartRestriction.G.FD.HermitianTraceFormVanishing.cc_mul", "via": ["statement"]}
-{"parent": "GlobalTheory.SW.DblLat.cc_mul", "child": "ReciprocityTheory.ChartRestriction.G.FD.HermitianPairingAlgebra.cc_mul", "via": ["statement"]}
+{"parent": "GlobalTheory.SW.DblLat.cc_mul", "child": "ReciprocityTheory.ChartRestriction.G.FD.HermitianTraceFormVanishing.cc_mul", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.SW.DblLat.cc_mul", "child": "ReciprocityTheory.ChartRestriction.G.FD.HermitianPairingAlgebra.cc_mul", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.SW.DblLat.cc_mul", "child": "Development_AbelianVarietyTheory_Proofs_SiegelThetaTransformation_HMatMulVecPerCrd", "via": ["solution", "statement"]}
 {"parent": "OlevskiiGram.convexOn_weightedSquareSum_nonneg", "child": "Lean_Code_RealConvex", "via": ["solution", "statement"]}
 {"parent": "OlevskiiGram.convexOn_weightedSquareSum_nonneg", "child": "Lean_Code_BallProdromou", "via": ["solution", "statement"]}

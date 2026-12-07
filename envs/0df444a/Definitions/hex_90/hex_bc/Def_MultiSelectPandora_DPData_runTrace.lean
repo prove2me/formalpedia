@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_90.hex_bc.Def_MultiSelectPandora_DPData_runTrace
 -- name    : MultiSelectPandora_DPData_runTrace
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:12:26.995944+00:00
 -- url     : https://prove2.me/theorems/90bcb421-7b09-4865-a520-fa4cc8849bf2
 -- title:

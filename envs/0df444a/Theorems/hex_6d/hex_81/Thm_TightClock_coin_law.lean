@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_6d.hex_81.Thm_TightClock_coin_law
 -- name    : TightClock.coin_law
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T05:19:24.652214+00:00
 -- url     : https://prove2.me/theorems/6d81dc01-c0cc-41b8-a6f4-7fd79f959b32
 -- title:

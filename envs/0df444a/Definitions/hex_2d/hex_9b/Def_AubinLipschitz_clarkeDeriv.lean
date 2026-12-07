@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_2d.hex_9b.Def_AubinLipschitz_clarkeDeriv
 -- name    : AubinLipschitz_clarkeDeriv
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T18:51:05.250563+00:00
 -- url     : https://prove2.me/theorems/2d9bc7cc-78da-48bc-a7ae-de99aaa7ffc2
 -- title:

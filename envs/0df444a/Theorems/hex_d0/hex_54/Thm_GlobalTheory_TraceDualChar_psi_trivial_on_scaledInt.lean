@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_54.Thm_GlobalTheory_TraceDualChar_psi_trivial_on_scaledInt
 -- name    : GlobalTheory.TraceDualChar.psi_trivial_on_scaledInt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:18:06.474542+00:00
 -- url     : https://prove2.me/theorems/d054cdb5-8c3a-59e1-a975-8f708b3e61db

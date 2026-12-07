@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_9b.hex_9d.Thm_RobustBoolPCSP_theorem_4_9
 -- name    : RobustBoolPCSP.theorem_4_9
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:26:02.63365+00:00
 -- url     : https://prove2.me/theorems/9b9d6f85-1826-4010-b203-4d263491deba
 -- title:

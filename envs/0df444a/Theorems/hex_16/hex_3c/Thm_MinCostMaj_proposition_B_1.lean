@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_16.hex_3c.Thm_MinCostMaj_proposition_B_1
 -- name    : MinCostMaj.proposition_B_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T06:15:41.197459+00:00
 -- url     : https://prove2.me/theorems/163c2f6c-aece-462c-b8d5-69c9ca2d9e4c
 -- title:

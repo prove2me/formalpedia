@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d6.hex_64.Def_CommitFrontRun_StratB
 -- name    : CommitFrontRun_StratB
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:39:10.431045+00:00
 -- url     : https://prove2.me/theorems/d664d3d3-e65d-4622-8aaa-02d063f122a4
 -- title:

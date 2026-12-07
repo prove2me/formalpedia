@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_9c.Thm_GlobalTheory_T_module_finite_frameLatticeForms
 -- name    : GlobalTheory.T.module_finite_frameLatticeForms
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:08:35.625654+00:00
 -- url     : https://prove2.me/theorems/559c36ce-b076-53c5-a59c-84fd3eb8b8be

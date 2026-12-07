@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_6a.hex_ac.Thm_MarketMakerAds_Supplement_theorem_4
 -- name    : MarketMakerAds.Supplement.theorem_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-26T21:34:48.536488+00:00
 -- url     : https://prove2.me/theorems/6aacd3f9-3202-449a-b4ce-8b9502588086
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d1.hex_70.Def_TalagrandThinning_IsSpread
 -- name    : TalagrandThinning_IsSpread
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-12T06:40:02.632807+00:00
 -- url     : https://prove2.me/theorems/d1702831-be13-4d8c-851f-c8eaceae1b40
 -- title:

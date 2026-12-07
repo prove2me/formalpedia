@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_cd.hex_31.Def_RobustMultiStop_IsSensitive
 -- name    : RobustMultiStop_IsSensitive
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:29:25.7173+00:00
 -- url     : https://prove2.me/theorems/cd31d97c-2ce2-4e4a-89b8-2775f410e535
 -- title:

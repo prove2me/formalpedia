@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_61.hex_92.Def_NSWBetter_smallBundle
 -- name    : NSWBetter_smallBundle
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:53:42.461351+00:00
 -- url     : https://prove2.me/theorems/619262a7-4c51-4adb-89ac-b95338eba7e0
 -- title:

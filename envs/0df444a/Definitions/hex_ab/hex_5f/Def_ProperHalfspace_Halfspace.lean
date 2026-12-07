@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ab.hex_5f.Def_ProperHalfspace_Halfspace
 -- name    : ProperHalfspace_Halfspace
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T11:01:40.937233+00:00
 -- url     : https://prove2.me/theorems/ab5f01e5-bd73-42b7-afe9-2b7edd37190f
 -- title:

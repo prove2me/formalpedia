@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ea.hex_e6.Def_GyoriLovasz_SplitNetwork
 -- name    : GyoriLovasz_SplitNetwork
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:49:16.18309+00:00
 -- url     : https://prove2.me/theorems/eae67425-1672-4fd1-90c9-fb204f986f15
 -- title:

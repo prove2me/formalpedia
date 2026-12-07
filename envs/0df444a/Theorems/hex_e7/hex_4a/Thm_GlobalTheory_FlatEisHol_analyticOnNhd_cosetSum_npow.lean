@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_4a.Thm_GlobalTheory_FlatEisHol_analyticOnNhd_cosetSum_npow
 -- name    : GlobalTheory.FlatEisHol.analyticOnNhd_cosetSum_npow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:38:24.566983+00:00
 -- url     : https://prove2.me/theorems/e74a6a39-75e0-5a9e-92ad-9374fca17922

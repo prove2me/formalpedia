@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_24.Thm_GlobalTheory_KFourier_sq_dist_right_translate_le
 -- name    : GlobalTheory.KFourier.sq_dist_right_translate_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:41:00.867986+00:00
 -- url     : https://prove2.me/theorems/f12402d2-2c95-573a-b741-cbc38c4cc85f

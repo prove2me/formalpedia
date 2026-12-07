@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e5.hex_71.Def_LEDPCount_partialP
 -- name    : LEDPCount_partialP
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T04:06:18.073054+00:00
 -- url     : https://prove2.me/theorems/e57165d4-663b-46de-b730-63d2ed55fcb7
 -- title:

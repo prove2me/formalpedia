@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ed.hex_63.Def_QThermalClassical_gibbs
 -- name    : QThermalClassical_gibbs
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T23:11:30.198647+00:00
 -- url     : https://prove2.me/theorems/ed63b5d6-86bf-4f95-a841-5e7f3be45059
 -- title:

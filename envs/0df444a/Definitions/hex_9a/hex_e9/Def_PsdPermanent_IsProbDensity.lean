@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9a.hex_e9.Def_PsdPermanent_IsProbDensity
 -- name    : PsdPermanent_IsProbDensity
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:30:41.412816+00:00
 -- url     : https://prove2.me/theorems/9ae9fea8-2be4-41ec-9cf1-6d07c1487277
 -- title:

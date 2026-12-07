@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_a5.Thm_GlobalTheory_SeeConjAdj_ext_oToS
 -- name    : GlobalTheory.SeeConjAdj.ext_oToS
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:56:20.688673+00:00
 -- url     : https://prove2.me/theorems/cba5c089-ed5f-5f85-8b94-3f0f1f431ad3

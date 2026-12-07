@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_2e.hex_8b.Thm_MultiPurchaseMNL_property_2_2
 -- name    : MultiPurchaseMNL.property_2_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:12:54.981282+00:00
 -- url     : https://prove2.me/theorems/2e8b4d90-9ea8-48ab-9787-8ff67fedb1f7
 -- title:

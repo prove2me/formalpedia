@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_77.hex_aa.Def_PCNonBool_Supplement_CuttingPlanes
 -- name    : PCNonBool_Supplement_CuttingPlanes
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T02:28:00.150998+00:00
 -- url     : https://prove2.me/theorems/77aa0071-7a0c-4caa-bd14-f63ccd239ea9
 -- title:

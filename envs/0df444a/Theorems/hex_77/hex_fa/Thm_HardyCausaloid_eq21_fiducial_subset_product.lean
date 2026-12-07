@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_77.hex_fa.Thm_HardyCausaloid_eq21_fiducial_subset_product
 -- name    : HardyCausaloid.eq21_fiducial_subset_product
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T17:18:37.578525+00:00
 -- url     : https://prove2.me/theorems/77fa9227-8d0e-4e13-8add-e8a0c4ae3113
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f7.hex_2a.Def_SetMultCost_fibF
 -- name    : SetMultCost_fibF
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T15:52:56.816196+00:00
 -- url     : https://prove2.me/theorems/f72a777a-8449-4aeb-8077-9f231fc94b66
 -- title:

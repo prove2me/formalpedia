@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c7.hex_93.Def_CalibeatBandit_Supplement_BanditAlg
 -- name    : CalibeatBandit_Supplement_BanditAlg
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T06:29:05.983202+00:00
 -- url     : https://prove2.me/theorems/c793587b-478c-4fd1-8bcf-00aeceba36f7
 -- title:

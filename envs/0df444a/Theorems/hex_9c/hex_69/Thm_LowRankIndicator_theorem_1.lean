@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_9c.hex_69.Thm_LowRankIndicator_theorem_1
 -- name    : LowRankIndicator.theorem_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:18:45.802694+00:00
 -- url     : https://prove2.me/theorems/9c696b88-f4ee-4b24-86c8-f623c4e89b8c
 -- title:

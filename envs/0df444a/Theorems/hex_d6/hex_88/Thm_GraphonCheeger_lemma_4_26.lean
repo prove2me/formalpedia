@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_d6.hex_88.Thm_GraphonCheeger_lemma_4_26
 -- name    : GraphonCheeger.lemma_4_26
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T04:59:56.825779+00:00
 -- url     : https://prove2.me/theorems/d6887813-3895-450e-9d49-02b7e5a2b756
 -- title:

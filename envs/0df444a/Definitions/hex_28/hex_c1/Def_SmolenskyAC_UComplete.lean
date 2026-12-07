@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_28.hex_c1.Def_SmolenskyAC_UComplete
 -- name    : SmolenskyAC_UComplete
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:48:46.600107+00:00
 -- url     : https://prove2.me/theorems/28c19948-86cf-4e4b-9eb9-2b1ca064b783
 -- title:

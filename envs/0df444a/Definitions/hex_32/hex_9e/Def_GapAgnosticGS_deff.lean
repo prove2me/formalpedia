@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_32.hex_9e.Def_GapAgnosticGS_deff
 -- name    : GapAgnosticGS_deff
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:31:01.890956+00:00
 -- url     : https://prove2.me/theorems/329ed8d0-2fb3-4138-b359-1df2573ff144
 -- title:

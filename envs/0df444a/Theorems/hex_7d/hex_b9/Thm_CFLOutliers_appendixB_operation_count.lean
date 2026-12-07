@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_7d.hex_b9.Thm_CFLOutliers_appendixB_operation_count
 -- name    : CFLOutliers.appendixB_operation_count
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:40:08.313133+00:00
 -- url     : https://prove2.me/theorems/7db9d34c-d9e2-4bfa-8f7e-073969b8e46b
 -- title:

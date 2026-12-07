@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_e1.Thm_GlobalTheory_ThK_smul_shiftA
 -- name    : GlobalTheory.ThK.smul_shiftA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:24:07.769704+00:00
 -- url     : https://prove2.me/theorems/26e14977-976c-5511-b06a-2762a9725350

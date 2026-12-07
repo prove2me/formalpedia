@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9e.hex_b0.Def_BauerleRiederMDP_RegimeSwitching_MarkovPolicy_IsAdmissible
 -- name    : BauerleRiederMDP_RegimeSwitching_MarkovPolicy_IsAdmissible
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:23:56.078993+00:00
 -- url     : https://prove2.me/theorems/9eb0ad7d-e9aa-4ee0-92a2-223bec3a26dc
 -- title:

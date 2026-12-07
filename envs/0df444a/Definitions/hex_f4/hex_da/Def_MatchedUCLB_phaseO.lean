@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f4.hex_da.Def_MatchedUCLB_phaseO
 -- name    : MatchedUCLB_phaseO
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:30:42.817523+00:00
 -- url     : https://prove2.me/theorems/f4da86dc-b563-4767-be92-0a6cbbe6b3b0
 -- title:

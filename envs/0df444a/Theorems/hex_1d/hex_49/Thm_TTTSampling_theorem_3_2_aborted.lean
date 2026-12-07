@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_1d.hex_49.Thm_TTTSampling_theorem_3_2_aborted
 -- name    : TTTSampling.theorem_3_2_aborted
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:44:23.510045+00:00
 -- url     : https://prove2.me/theorems/1d49d469-f9bb-4f11-9906-1dc0c5389fc1
 -- title:

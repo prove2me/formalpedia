@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_47.hex_5d.Def_PConeEB_alphaZ
 -- name    : PConeEB_alphaZ
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:33:34.218151+00:00
 -- url     : https://prove2.me/theorems/475d2ef0-74b2-413e-8227-3d5fbcc2dd6e
 -- title:

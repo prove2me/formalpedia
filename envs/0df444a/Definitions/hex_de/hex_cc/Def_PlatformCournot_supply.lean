@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_de.hex_cc.Def_PlatformCournot_supply
 -- name    : PlatformCournot_supply
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:22:22.940246+00:00
 -- url     : https://prove2.me/theorems/deccd1da-d017-4d86-bf99-f691d767182a
 -- title:

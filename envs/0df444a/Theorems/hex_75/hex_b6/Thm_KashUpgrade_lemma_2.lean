@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_75.hex_b6.Thm_KashUpgrade_lemma_2
 -- name    : KashUpgrade.lemma_2
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:23:10.0663+00:00
 -- url     : https://prove2.me/theorems/75b65632-1d90-4015-94e5-b935ad2043a9
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3e.hex_13.Def_RobustKellyTV_MF
 -- name    : RobustKellyTV_MF
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:34:55.21317+00:00
 -- url     : https://prove2.me/theorems/3e1387c3-cbc7-4e6f-9e38-3286db095eaf
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_34.hex_90.Thm_DSICCompComp_Supplement_theorem_C_4
 -- name    : DSICCompComp.Supplement.theorem_C_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T14:35:46.213903+00:00
 -- url     : https://prove2.me/theorems/3490a7ea-7baf-4d78-9fa0-b3433977cb7f
 -- title:

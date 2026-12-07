@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d4.hex_a5.Def_KallMayerSLP_KKT_feasibleSet
 -- name    : KallMayerSLP_KKT_feasibleSet
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:08:36.626509+00:00
 -- url     : https://prove2.me/theorems/d4a52068-610b-4ba8-be6a-a60b4675f902
 -- title:

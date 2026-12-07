@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_00.hex_31.Thm_AutoQMem_Lindblad_lemma_4_11
 -- name    : AutoQMem.Lindblad.lemma_4_11
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T21:01:40.564095+00:00
 -- url     : https://prove2.me/theorems/0031e812-bd99-4437-a80c-2708189a720e
 -- title:

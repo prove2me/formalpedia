@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_6f.Thm_GlobalTheory_ColRowsTop_periodFun_le
 -- name    : GlobalTheory.ColRowsTop.periodFun_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:25:23.761971+00:00
 -- url     : https://prove2.me/theorems/c46f7c65-6b14-55c1-82ce-e3bfe1ff609a

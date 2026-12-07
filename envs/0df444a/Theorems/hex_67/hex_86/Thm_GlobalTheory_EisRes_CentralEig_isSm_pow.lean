@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_86.Thm_GlobalTheory_EisRes_CentralEig_isSm_pow
 -- name    : GlobalTheory.EisRes.CentralEig.isSm_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T03:38:04.651624+00:00
 -- url     : https://prove2.me/theorems/67867ca0-6b5a-5f89-bf60-7ff355343599

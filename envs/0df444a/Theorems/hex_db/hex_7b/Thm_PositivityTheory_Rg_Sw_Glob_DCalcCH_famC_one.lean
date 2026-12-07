@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_7b.Thm_PositivityTheory_Rg_Sw_Glob_DCalcCH_famC_one
 -- name    : PositivityTheory.Rg.Sw.Glob.DCalcCH.famC_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:31:25.136699+00:00
 -- url     : https://prove2.me/theorems/db7b8571-71a2-5e19-8718-6fbbd4043e94

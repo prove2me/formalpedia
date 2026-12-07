@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_11.hex_98.Def_TightClock_bidderCount
 -- name    : TightClock_bidderCount
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T04:38:38.559272+00:00
 -- url     : https://prove2.me/theorems/119800f0-4b61-42a4-886d-df0446ce7219
 -- title:

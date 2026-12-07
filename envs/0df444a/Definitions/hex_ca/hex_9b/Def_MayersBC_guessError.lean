@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ca.hex_9b.Def_MayersBC_guessError
 -- name    : MayersBC_guessError
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T15:56:10.051759+00:00
 -- url     : https://prove2.me/theorems/ca9b440e-1250-4da5-9ddb-5510b9216d5f
 -- title:

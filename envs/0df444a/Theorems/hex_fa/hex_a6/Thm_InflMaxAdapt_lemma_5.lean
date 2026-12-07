@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_fa.hex_a6.Thm_InflMaxAdapt_lemma_5
 -- name    : InflMaxAdapt.lemma_5
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T16:35:18.479239+00:00
 -- url     : https://prove2.me/theorems/faa6b1c5-6685-43d7-b334-e8835ecba749
 -- title:

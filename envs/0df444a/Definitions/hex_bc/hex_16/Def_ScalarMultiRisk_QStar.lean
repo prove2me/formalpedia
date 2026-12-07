@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_bc.hex_16.Def_ScalarMultiRisk_QStar
 -- name    : ScalarMultiRisk_QStar
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:21:10.964434+00:00
 -- url     : https://prove2.me/theorems/bc16665e-d404-4b0a-98f1-629a634f6b94
 -- title:

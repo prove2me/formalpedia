@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_2b.Thm_GlobalTheory_InertOfNoEmb_exists_isInertAt
 -- name    : GlobalTheory.InertOfNoEmb.exists_isInertAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:43:51.078782+00:00
 -- url     : https://prove2.me/theorems/f62b2e7c-134e-5139-8925-4465621a9a65

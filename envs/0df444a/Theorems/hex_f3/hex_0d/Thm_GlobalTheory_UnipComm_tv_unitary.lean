@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_0d.Thm_GlobalTheory_UnipComm_tv_unitary
 -- name    : GlobalTheory.UnipComm.tv_unitary
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T04:33:34.484486+00:00
 -- url     : https://prove2.me/theorems/f30d14b6-e10b-5fe8-992c-921b5fcb359a

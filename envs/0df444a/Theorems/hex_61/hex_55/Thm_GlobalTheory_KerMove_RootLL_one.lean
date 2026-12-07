@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_55.Thm_GlobalTheory_KerMove_RootLL_one
 -- name    : GlobalTheory.KerMove.RootLL.one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:26:30.268605+00:00
 -- url     : https://prove2.me/theorems/61555c83-6b9e-5232-8d18-7cbe60575e0a

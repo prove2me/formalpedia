@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7f.hex_59.Def_AvgValueAlloc_LearnerInput
 -- name    : AvgValueAlloc_LearnerInput
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T11:36:27.278008+00:00
 -- url     : https://prove2.me/theorems/7f594537-e3b4-4141-8395-0c4236354afd
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_47.hex_12.Def_RandPurIso_Completion_IsContraction
 -- name    : RandPurIso_Completion_IsContraction
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:26:11.300779+00:00
 -- url     : https://prove2.me/theorems/4712d808-10a0-45a4-abef-d34fc921be1b
 -- title:

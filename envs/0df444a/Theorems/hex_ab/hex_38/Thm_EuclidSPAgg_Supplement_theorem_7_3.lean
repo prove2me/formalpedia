@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ab.hex_38.Thm_EuclidSPAgg_Supplement_theorem_7_3
 -- name    : EuclidSPAgg.Supplement.theorem_7_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T06:46:12.733357+00:00
 -- url     : https://prove2.me/theorems/ab386ba4-58de-4ffe-8fae-4bb84fce6a9e
 -- title:

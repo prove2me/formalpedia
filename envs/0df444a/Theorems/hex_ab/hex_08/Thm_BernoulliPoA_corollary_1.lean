@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ab.hex_08.Thm_BernoulliPoA_corollary_1
 -- name    : BernoulliPoA.corollary_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T12:44:20.526787+00:00
 -- url     : https://prove2.me/theorems/ab087444-97b0-4c4d-ac80-81fb5b3a9f55
 -- title:

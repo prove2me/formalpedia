@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ea.hex_fa.Thm_LinSysAmp_lemma_4_5_spectral
 -- name    : LinSysAmp.lemma_4_5_spectral
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T15:59:11.336398+00:00
 -- url     : https://prove2.me/theorems/eafa9a32-4ff4-42cd-a3d1-63c746d193c6
 -- title:

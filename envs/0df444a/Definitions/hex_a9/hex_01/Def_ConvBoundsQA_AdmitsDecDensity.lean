@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a9.hex_01.Def_ConvBoundsQA_AdmitsDecDensity
 -- name    : ConvBoundsQA_AdmitsDecDensity
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T13:26:16.322371+00:00
 -- url     : https://prove2.me/theorems/a90141d3-8189-4de5-9dba-a1e9874ef75f
 -- title:

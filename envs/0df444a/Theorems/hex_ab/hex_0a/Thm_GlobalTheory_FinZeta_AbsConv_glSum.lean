@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_0a.Thm_GlobalTheory_FinZeta_AbsConv_glSum
 -- name    : GlobalTheory.FinZeta.AbsConv.glSum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:33:00.829774+00:00
 -- url     : https://prove2.me/theorems/ab0a8d14-a41b-5ce6-a57c-81ffb68ce25f

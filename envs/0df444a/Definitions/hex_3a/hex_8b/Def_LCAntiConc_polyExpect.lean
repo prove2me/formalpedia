@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3a.hex_8b.Def_LCAntiConc_polyExpect
 -- name    : LCAntiConc_polyExpect
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:46:49.101663+00:00
 -- url     : https://prove2.me/theorems/3a8b0d6c-9908-4f8c-baba-babf2eefc7e2
 -- title:

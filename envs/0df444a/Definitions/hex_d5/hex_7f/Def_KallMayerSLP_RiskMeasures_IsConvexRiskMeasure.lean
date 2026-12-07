@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d5.hex_7f.Def_KallMayerSLP_RiskMeasures_IsConvexRiskMeasure
 -- name    : KallMayerSLP_RiskMeasures_IsConvexRiskMeasure
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:40:05.516864+00:00
 -- url     : https://prove2.me/theorems/d57f8abb-1d7b-46e0-acf2-f20af80d9117
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_08.hex_61.Def_GeoQAC_Supplement_ComputesWithProb
 -- name    : GeoQAC_Supplement_ComputesWithProb
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T05:19:24.914865+00:00
 -- url     : https://prove2.me/theorems/08619e60-ab73-4740-aaad-466d3722fb9c
 -- title:

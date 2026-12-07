@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_ee.Thm_PositivityTheory_Member_ZakTransform_mem_span_pf
 -- name    : PositivityTheory.Member.ZakTransform.mem_span_pf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:20:22.63685+00:00
 -- url     : https://prove2.me/theorems/40eea2fb-7920-5034-8985-6add1c1106d6

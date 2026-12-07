@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ca.hex_59.Def_PrivLittlestone_contPrefix
 -- name    : PrivLittlestone_contPrefix
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T03:23:08.400494+00:00
 -- url     : https://prove2.me/theorems/ca59bf16-9d8a-418a-82c7-f40366288867
 -- title:

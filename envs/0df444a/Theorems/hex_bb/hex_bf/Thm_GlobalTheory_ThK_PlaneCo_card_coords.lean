@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_bf.Thm_GlobalTheory_ThK_PlaneCo_card_coords
 -- name    : GlobalTheory.ThK.PlaneCo.card_coords
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:13:11.173488+00:00
 -- url     : https://prove2.me/theorems/bbbf17ba-a47b-5ae0-987f-228038d298ad

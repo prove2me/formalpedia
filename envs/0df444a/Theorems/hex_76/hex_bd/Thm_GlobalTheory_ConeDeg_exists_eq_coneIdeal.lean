@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_bd.Thm_GlobalTheory_ConeDeg_exists_eq_coneIdeal
 -- name    : GlobalTheory.ConeDeg.exists_eq_coneIdeal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-05T22:25:49.26099+00:00
 -- url     : https://prove2.me/theorems/76bd89d9-7acd-583a-a9d7-5d7caeea212e

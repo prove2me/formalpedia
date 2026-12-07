@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_66.hex_bb.Def_PDSEquiv_Supplement_Advice
 -- name    : PDSEquiv_Supplement_Advice
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T06:50:31.156638+00:00
 -- url     : https://prove2.me/theorems/66bb583f-1832-455f-886d-ebc4ccb9db53
 -- title:

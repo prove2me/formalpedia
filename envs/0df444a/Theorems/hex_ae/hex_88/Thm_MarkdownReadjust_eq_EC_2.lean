@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ae.hex_88.Thm_MarkdownReadjust_eq_EC_2
 -- name    : MarkdownReadjust.eq_EC_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:16:16.973994+00:00
 -- url     : https://prove2.me/theorems/ae885e43-a812-4e53-a006-4a9bfb9f4fbe
 -- title:

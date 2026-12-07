@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_94.Thm_GlobalTheory_TypeAsm_AmpTerms_amplitudeBound_of_localData_of_tailBound
 -- name    : GlobalTheory.TypeAsm.AmpTerms.amplitudeBound_of_localData_of_tailBound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:19:47.391103+00:00
 -- url     : https://prove2.me/theorems/f3946bbf-c50a-538c-b49c-9474c1b23c5c

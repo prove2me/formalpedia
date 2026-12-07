@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_72.hex_04.Def_SupplierLearning_Params_Candidate
 -- name    : SupplierLearning_Params_Candidate
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:45:49.759718+00:00
 -- url     : https://prove2.me/theorems/7204f6c2-de1c-4ef5-8efa-3e9d45fe065b
 -- title:

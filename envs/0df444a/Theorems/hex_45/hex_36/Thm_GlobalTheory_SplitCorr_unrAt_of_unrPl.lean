@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_36.Thm_GlobalTheory_SplitCorr_unrAt_of_unrPl
 -- name    : GlobalTheory.SplitCorr.unrAt_of_unrPl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:01:39.758401+00:00
 -- url     : https://prove2.me/theorems/45367f2d-952f-5edb-a893-a9111e4989fa

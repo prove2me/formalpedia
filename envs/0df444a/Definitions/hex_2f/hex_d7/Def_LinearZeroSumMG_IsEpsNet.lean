@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_2f.hex_d7.Def_LinearZeroSumMG_IsEpsNet
 -- name    : LinearZeroSumMG_IsEpsNet
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:50:15.019658+00:00
 -- url     : https://prove2.me/theorems/2fd799ea-9f8d-483a-853b-995a1f6b45c6
 -- title:

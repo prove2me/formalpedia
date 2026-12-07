@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f4.hex_a2.Def_QPSpinParisi_ctrlValue
 -- name    : QPSpinParisi_ctrlValue
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:09:57.596896+00:00
 -- url     : https://prove2.me/theorems/f4a2bf8e-5ac1-46ec-9c6b-434982bad881
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_fe.hex_79.Def_DoublyEffIP_expandedBatch
 -- name    : DoublyEffIP_expandedBatch
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T17:16:05.410027+00:00
 -- url     : https://prove2.me/theorems/fe795a04-8e7d-4919-9a73-104c32e9361c
 -- title:

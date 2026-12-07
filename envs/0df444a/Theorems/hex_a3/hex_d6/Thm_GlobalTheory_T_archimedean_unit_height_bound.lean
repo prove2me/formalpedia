@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_d6.Thm_GlobalTheory_T_archimedean_unit_height_bound
 -- name    : GlobalTheory.T.archimedean_unit_height_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T04:13:47.511304+00:00
 -- url     : https://prove2.me/theorems/a3d6e9f4-0c76-55fc-93d0-e33f5f01d963

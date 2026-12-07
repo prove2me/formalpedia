@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_d9.hex_5b.Thm_AubinLipschitz_clarke_surjective_contingent_approx
 -- name    : AubinLipschitz.clarke_surjective_contingent_approx
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T18:52:17.657997+00:00
 -- url     : https://prove2.me/theorems/d95b606e-f82c-452b-9d9d-916d1388b105
 -- title:

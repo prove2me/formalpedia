@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_6b.hex_df.Def_LawLocalComp_Supplement_IsSubWeibull
 -- name    : LawLocalComp_Supplement_IsSubWeibull
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T14:07:18.076216+00:00
 -- url     : https://prove2.me/theorems/6bdfd910-3515-49fd-9d81-086c02558bba
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_57.Thm_GlobalTheory_T_exists_cmCurve_hom_of_pureType_vector
 -- name    : GlobalTheory.T.exists_cmCurve_hom_of_pureType_vector
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T20:29:05.095041+00:00
 -- url     : https://prove2.me/theorems/fb577c38-1005-53b3-828e-45af54b420b9

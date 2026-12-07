@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c7.hex_33.Def_RepairSched_Model_ivpField
 -- name    : RepairSched_Model_ivpField
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:46:58.01143+00:00
 -- url     : https://prove2.me/theorems/c73381b6-9072-4e5c-8cf4-33204052a0f6
 -- title:

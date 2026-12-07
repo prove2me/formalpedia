@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_cb.hex_cc.Def_AdaptiveSparsify_Supplement_IntRAM
 -- name    : AdaptiveSparsify_Supplement_IntRAM
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T11:52:17.571418+00:00
 -- url     : https://prove2.me/theorems/cbcc756f-ba7c-4661-a417-51f45e033dc6
 -- title:

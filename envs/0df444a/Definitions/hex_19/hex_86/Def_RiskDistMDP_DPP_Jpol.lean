@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_19.hex_86.Def_RiskDistMDP_DPP_Jpol
 -- name    : RiskDistMDP_DPP_Jpol
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:57:27.993243+00:00
 -- url     : https://prove2.me/theorems/1986dcc2-83d7-4be1-a3c0-e3f9f4965dac
 -- title:

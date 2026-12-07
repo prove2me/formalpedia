@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_fc.hex_20.Def_ClawFreeChoosable_IsRichCliqueCutset
 -- name    : ClawFreeChoosable_IsRichCliqueCutset
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:44:46.013732+00:00
 -- url     : https://prove2.me/theorems/fc20d3f7-08c1-47c5-bdcb-4aa633f0efec
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0b.hex_af.Def_EvasivePatterns_IsCentralConjGalois
 -- name    : EvasivePatterns_IsCentralConjGalois
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T22:30:33.8256+00:00
 -- url     : https://prove2.me/theorems/0baf3491-bdaf-46b2-a926-e0da2f85a06f
 -- title:

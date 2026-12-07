@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_bc.hex_f2.Thm_AnytimeAdaVR_eq_65_66
 -- name    : AnytimeAdaVR.eq_65_66
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:31:24.436199+00:00
 -- url     : https://prove2.me/theorems/bcf26589-5892-4abc-b471-8cb259ce2518
 -- title:

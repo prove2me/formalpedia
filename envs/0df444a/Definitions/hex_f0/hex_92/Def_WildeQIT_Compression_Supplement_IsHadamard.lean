@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f0.hex_92.Def_WildeQIT_Compression_Supplement_IsHadamard
 -- name    : WildeQIT_Compression_Supplement_IsHadamard
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-27T04:00:48.076466+00:00
 -- url     : https://prove2.me/theorems/f09278fd-bc0b-4bfb-995e-5b676b4669eb
 -- title:

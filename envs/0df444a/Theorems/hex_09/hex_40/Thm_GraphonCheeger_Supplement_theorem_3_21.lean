@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_09.hex_40.Thm_GraphonCheeger_Supplement_theorem_3_21
 -- name    : GraphonCheeger.Supplement.theorem_3_21
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T08:27:26.853389+00:00
 -- url     : https://prove2.me/theorems/0940be38-f3dc-4435-a9ab-ca3d449743bc
 -- title:

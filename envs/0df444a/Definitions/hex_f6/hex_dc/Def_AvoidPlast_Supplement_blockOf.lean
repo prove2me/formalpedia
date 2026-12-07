@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f6.hex_dc.Def_AvoidPlast_Supplement_blockOf
 -- name    : AvoidPlast_Supplement_blockOf
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T09:03:56.673843+00:00
 -- url     : https://prove2.me/theorems/f6dca403-d369-408f-b285-de28d793481c
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_50.hex_d2.Def_DeepSets_IsPermInvariant
 -- name    : DeepSets_IsPermInvariant
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:49:32.3898+00:00
 -- url     : https://prove2.me/theorems/50d24ab4-1435-4121-9c15-82c5e564c915
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_b8.hex_e2.Thm_AffDisp4n_reroute_matrix_invertible
 -- name    : AffDisp4n.reroute_matrix_invertible
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T07:55:32.063759+00:00
 -- url     : https://prove2.me/theorems/b8e29dd4-ef0a-4c65-86d7-5e94e396cb72
 -- title:

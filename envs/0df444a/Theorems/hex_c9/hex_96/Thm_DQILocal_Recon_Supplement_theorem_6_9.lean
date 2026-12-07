@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c9.hex_96.Thm_DQILocal_Recon_Supplement_theorem_6_9
 -- name    : DQILocal.Recon.Supplement.theorem_6_9
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T23:30:50.028493+00:00
 -- url     : https://prove2.me/theorems/c9964c6f-033d-486f-80ca-d189e41b3533
 -- title:

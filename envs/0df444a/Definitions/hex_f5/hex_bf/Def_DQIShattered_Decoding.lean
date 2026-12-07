@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f5.hex_bf.Def_DQIShattered_Decoding
 -- name    : DQIShattered_Decoding
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T20:27:45.73665+00:00
 -- url     : https://prove2.me/theorems/f5bf195d-830f-47c1-a7d3-174a59523797
 -- title:

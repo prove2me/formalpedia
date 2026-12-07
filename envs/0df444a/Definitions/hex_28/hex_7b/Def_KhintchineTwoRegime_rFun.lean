@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_28.hex_7b.Def_KhintchineTwoRegime_rFun
 -- name    : KhintchineTwoRegime_rFun
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T06:33:47.305116+00:00
 -- url     : https://prove2.me/theorems/287b6aed-e446-41de-99d4-860ae1214179
 -- title:

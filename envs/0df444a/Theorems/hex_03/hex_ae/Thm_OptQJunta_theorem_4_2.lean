@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_03.hex_ae.Thm_OptQJunta_theorem_4_2
 -- name    : OptQJunta.theorem_4_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T20:22:31.102904+00:00
 -- url     : https://prove2.me/theorems/03ae52e6-93e5-42bc-b02d-13e187ad2cf1
 -- title:

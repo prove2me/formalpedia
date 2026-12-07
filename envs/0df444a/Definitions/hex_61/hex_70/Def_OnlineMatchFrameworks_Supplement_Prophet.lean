@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_61.hex_70.Def_OnlineMatchFrameworks_Supplement_Prophet
 -- name    : OnlineMatchFrameworks_Supplement_Prophet
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-27T00:18:14.919747+00:00
 -- url     : https://prove2.me/theorems/61709e7f-ce29-5431-b891-2a499d020e80
 -- title:

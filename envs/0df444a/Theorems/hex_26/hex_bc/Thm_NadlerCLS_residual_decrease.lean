@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_26.hex_bc.Thm_NadlerCLS_residual_decrease
 -- name    : NadlerCLS.residual_decrease
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T22:01:19.104955+00:00
 -- url     : https://prove2.me/theorems/26bce3b8-a00d-4077-97b4-fabff81ae9bb
 -- title:

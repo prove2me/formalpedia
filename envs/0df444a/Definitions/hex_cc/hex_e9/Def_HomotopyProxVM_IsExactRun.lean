@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_cc.hex_e9.Def_HomotopyProxVM_IsExactRun
 -- name    : HomotopyProxVM_IsExactRun
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:37:23.5213+00:00
 -- url     : https://prove2.me/theorems/cce92f5f-c436-4f15-8351-1006947fe51c
 -- title:

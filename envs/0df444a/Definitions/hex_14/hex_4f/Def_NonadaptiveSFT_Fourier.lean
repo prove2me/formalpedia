@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_14.hex_4f.Def_NonadaptiveSFT_Fourier
 -- name    : NonadaptiveSFT_Fourier
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:21:57.13372+00:00
 -- url     : https://prove2.me/theorems/144f82cf-475b-47b2-b746-ecd4f09688fd
 -- title:

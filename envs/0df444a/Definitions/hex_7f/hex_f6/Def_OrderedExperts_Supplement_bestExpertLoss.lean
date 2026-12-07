@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7f.hex_f6.Def_OrderedExperts_Supplement_bestExpertLoss
 -- name    : OrderedExperts_Supplement_bestExpertLoss
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-18T06:38:54.244403+00:00
 -- url     : https://prove2.me/theorems/7ff6a215-1de7-4460-b2f9-555b3462b9b0
 -- title:

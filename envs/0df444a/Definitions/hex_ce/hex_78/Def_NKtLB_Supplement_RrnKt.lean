@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ce.hex_78.Def_NKtLB_Supplement_RrnKt
 -- name    : NKtLB_Supplement_RrnKt
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T05:25:28.676103+00:00
 -- url     : https://prove2.me/theorems/ce781607-7d7a-4a2f-8bb3-dd393a52b74d
 -- title:

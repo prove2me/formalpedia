@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ff.hex_ff.Def_DesignTest_Supplement_RandProc
 -- name    : DesignTest_Supplement_RandProc
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T09:03:20.666014+00:00
 -- url     : https://prove2.me/theorems/ffff12ae-1839-43c5-83a3-a65f16034331
 -- title:

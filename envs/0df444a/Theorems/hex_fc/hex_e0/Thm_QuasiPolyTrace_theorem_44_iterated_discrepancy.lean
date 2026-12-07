@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_fc.hex_e0.Thm_QuasiPolyTrace_theorem_44_iterated_discrepancy
 -- name    : QuasiPolyTrace.theorem_44_iterated_discrepancy
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:33:06.182463+00:00
 -- url     : https://prove2.me/theorems/fce0f0e4-7346-4d63-8977-2a8b75afad29
 -- title:

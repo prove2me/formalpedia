@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7a.hex_c0.Def_QMultiMean_Supplement_phaseOracle
 -- name    : QMultiMean_Supplement_phaseOracle
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T04:13:30.056037+00:00
 -- url     : https://prove2.me/theorems/7ac09d93-5f91-406e-955b-83ca3e035140
 -- title:

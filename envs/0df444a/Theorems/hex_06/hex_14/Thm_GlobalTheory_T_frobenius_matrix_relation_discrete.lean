@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_14.Thm_GlobalTheory_T_frobenius_matrix_relation_discrete
 -- name    : GlobalTheory.T.frobenius_matrix_relation_discrete
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T06:30:59.299791+00:00
 -- url     : https://prove2.me/theorems/06141987-ce35-51ad-b22e-ae281400ca81

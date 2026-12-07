@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_dc.hex_6f.Def_DimFreeShadow_gridValue
 -- name    : DimFreeShadow_gridValue
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:01:44.471289+00:00
 -- url     : https://prove2.me/theorems/dc6f0a77-b932-4188-9582-b0b4f4e35455
 -- title:

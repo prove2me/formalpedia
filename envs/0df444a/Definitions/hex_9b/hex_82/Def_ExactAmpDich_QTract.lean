@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9b.hex_82.Def_ExactAmpDich_QTract
 -- name    : ExactAmpDich_QTract
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:29:22.99562+00:00
 -- url     : https://prove2.me/theorems/9b82d399-ba00-48e9-8d78-e9562ccced4f
 -- title:

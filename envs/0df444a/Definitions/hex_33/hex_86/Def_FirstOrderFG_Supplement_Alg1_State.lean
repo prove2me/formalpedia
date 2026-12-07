@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_33.hex_86.Def_FirstOrderFG_Supplement_Alg1_State
 -- name    : FirstOrderFG_Supplement_Alg1_State
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-17T03:37:54.361269+00:00
 -- url     : https://prove2.me/theorems/33864f79-4cf1-415d-a6f2-687b47530aa8
 -- title:

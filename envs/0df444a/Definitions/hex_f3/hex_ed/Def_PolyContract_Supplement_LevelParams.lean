@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f3.hex_ed.Def_PolyContract_Supplement_LevelParams
 -- name    : PolyContract_Supplement_LevelParams
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T07:59:18.926201+00:00
 -- url     : https://prove2.me/theorems/f3edc025-68de-4c7d-9adf-84518a528352
 -- title:

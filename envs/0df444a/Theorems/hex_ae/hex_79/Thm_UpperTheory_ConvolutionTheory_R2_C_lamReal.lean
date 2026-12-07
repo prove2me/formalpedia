@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_79.Thm_UpperTheory_ConvolutionTheory_R2_C_lamReal
 -- name    : UpperTheory.ConvolutionTheory.R2.C.lamReal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:35:53.228336+00:00
 -- url     : https://prove2.me/theorems/ae79f1b8-1fc3-5a47-ac51-0c22ca1ecc56

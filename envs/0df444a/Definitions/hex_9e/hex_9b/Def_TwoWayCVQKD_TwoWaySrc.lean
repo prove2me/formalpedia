@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9e.hex_9b.Def_TwoWayCVQKD_TwoWaySrc
 -- name    : TwoWayCVQKD_TwoWaySrc
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:43:51.352937+00:00
 -- url     : https://prove2.me/theorems/9e9b7823-8869-417a-86e8-cadb9b8adad2
 -- title:

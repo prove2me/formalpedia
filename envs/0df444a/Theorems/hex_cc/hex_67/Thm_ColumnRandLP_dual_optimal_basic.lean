@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_cc.hex_67.Thm_ColumnRandLP_dual_optimal_basic
 -- name    : ColumnRandLP.dual_optimal_basic
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:24:47.997349+00:00
 -- url     : https://prove2.me/theorems/cc672aad-5c87-4e4b-af20-fc960b7b61ca
 -- title:

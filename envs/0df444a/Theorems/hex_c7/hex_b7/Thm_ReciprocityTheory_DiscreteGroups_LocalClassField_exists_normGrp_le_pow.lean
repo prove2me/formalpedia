@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_b7.Thm_ReciprocityTheory_DiscreteGroups_LocalClassField_exists_normGrp_le_pow
 -- name    : ReciprocityTheory.DiscreteGroups.LocalClassField.exists_normGrp_le_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T07:46:56.554999+00:00
 -- url     : https://prove2.me/theorems/c7b7d643-8e63-589e-93b2-2f889bd2af41

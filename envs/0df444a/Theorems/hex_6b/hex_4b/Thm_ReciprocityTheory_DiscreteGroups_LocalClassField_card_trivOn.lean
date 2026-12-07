@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_4b.Thm_ReciprocityTheory_DiscreteGroups_LocalClassField_card_trivOn
 -- name    : ReciprocityTheory.DiscreteGroups.LocalClassField.card_trivOn
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:37:00.177901+00:00
 -- url     : https://prove2.me/theorems/6b4b9a47-c85a-5cd9-a960-ad26457d56db

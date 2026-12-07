@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_f6.hex_59.Thm_SubexpPrimes_lemma_5_3_prime_profiles
 -- name    : SubexpPrimes.lemma_5_3_prime_profiles
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:01:36.0632+00:00
 -- url     : https://prove2.me/theorems/f6599003-5644-4bb7-a0ff-670330bb145e
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_87.hex_4f.Def_SmallBiasPRF_IsPerfectERF
 -- name    : SmallBiasPRF_IsPerfectERF
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T09:09:40.57102+00:00
 -- url     : https://prove2.me/theorems/874ffb1c-bf9e-4f89-bd39-d1ca11813f93
 -- title:

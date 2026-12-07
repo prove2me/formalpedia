@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ec.hex_8d.Def_LeGallBrownianMap_bdgGH
 -- name    : LeGallBrownianMap_bdgGH
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:41:29.991765+00:00
 -- url     : https://prove2.me/theorems/ec8dde38-1d8d-4b47-aea1-10b6dd1fd7e9
 -- title:

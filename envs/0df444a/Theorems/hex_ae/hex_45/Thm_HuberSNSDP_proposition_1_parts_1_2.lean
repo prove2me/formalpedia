@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ae.hex_45.Thm_HuberSNSDP_proposition_1_parts_1_2
 -- name    : HuberSNSDP.proposition_1_parts_1_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:23:27.260485+00:00
 -- url     : https://prove2.me/theorems/ae455450-3a4a-43a2-a74a-5caac428daee
 -- title:

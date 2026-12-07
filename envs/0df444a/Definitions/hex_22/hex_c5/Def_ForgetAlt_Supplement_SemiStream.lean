@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_22.hex_c5.Def_ForgetAlt_Supplement_SemiStream
 -- name    : ForgetAlt_Supplement_SemiStream
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T07:17:05.981197+00:00
 -- url     : https://prove2.me/theorems/22c56fc2-dcbf-489b-8930-fb1ed6640664
 -- title:

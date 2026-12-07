@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_04.hex_93.Def_HMBinPacking_ILP
 -- name    : HMBinPacking_ILP
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T23:59:23.679686+00:00
 -- url     : https://prove2.me/theorems/0493154d-2dda-4229-8d59-ae20a2ca8461
 -- title:

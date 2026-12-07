@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a2.hex_f6.Def_FermiHubbardMix_kms
 -- name    : FermiHubbardMix_kms
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:30:23.697195+00:00
 -- url     : https://prove2.me/theorems/a2f63f37-be5e-4c34-a6b4-73f0bc92e30d
 -- title:

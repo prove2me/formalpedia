@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9a.hex_73.Def_MaxCompForest_slowResp
 -- name    : MaxCompForest_slowResp
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T06:34:53.003488+00:00
 -- url     : https://prove2.me/theorems/9a735707-3b3b-40c2-b0fa-6dc966dea4c7
 -- title:

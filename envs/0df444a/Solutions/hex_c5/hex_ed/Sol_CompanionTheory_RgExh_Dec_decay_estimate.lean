@@ -1,0 +1,30 @@
+-- Prove2me | solution 1 for CompanionTheory.RgExh.Dec.decay_estimate
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-1
+-- created : 2026-12-06T12:34:53.467775+00:00
+-- url     : https://prove2.me/submissions/d68cbf84-4c85-4448-8e83-a43194fb79bf
+
+import Definitions.hex_ca.hex_de.Def_CompanionTheory_RealGroups_DiscreteSeries_DiscreteSeriesClassification_DiscreteSeriesExhaustion_MatrixCoefficientDecay_DecayOf
+import Definitions.hex_fa.hex_c9.Def_CompanionTheory_RealGroups_DiscreteSeries_DiscreteSeriesClassification_DiscreteSeriesExhaustion_MatrixCoefficientDecay_LineFormulas_ExhaustionStart
+import Definitions.hex_1c.hex_d4.Def_CompanionTheory_RealGroups_DiscreteSeries_DiscreteSeriesClassification_DiscreteSeriesExhaustion_MatrixCoefficientDecay_InfinitesimalCharacterPaths_ExhaustionLabels
+import Definitions.hex_12.hex_0f.Def_CompanionTheory_RealGroups_DiscreteSeries_DiscreteSeriesClassification_DiscreteSeriesExhaustion_MatrixCoefficientDecay_HilbertSchmidtDecay_BackwardOfLineFormula
+import Definitions.hex_d4.hex_23.Def_CompanionTheory_RealGroups_DiscreteSeries_DiscreteSeriesClassification_DiscreteSeriesExhaustion_MatrixCoefficientDecay_DecayEstimate
+import Theorems.hex_0d.hex_67.Thm_CompanionTheory_RgExh_Dec_J_exhaustion_labels
+import Theorems.hex_93.hex_69.Thm_CompanionTheory_RgExh_Dec_L_backward_of_line_formula
+import Theorems.hex_00.hex_c1.Thm_CompanionTheory_RgExh_Dec_N_S_exhaustion_start
+import Theorems.hex_72.hex_3c.Thm_CompanionTheory_RgExh_Dec_decay_of
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open CompanionTheory CompanionTheory.RgExh CompanionTheory.RgExh.Dec
+namespace CompanionTheory.RgExh.Dec
+theorem _root_.solution : CompanionTheory.RgExh.StepChar → CompanionTheory.RgExh.Decay :=
+  decay_of N.S.exhaustion_start J.exhaustion_labels L.backward_of_line_formula
+end CompanionTheory.RgExh.Dec

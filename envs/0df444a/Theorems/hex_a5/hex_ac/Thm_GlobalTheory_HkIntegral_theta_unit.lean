@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_ac.Thm_GlobalTheory_HkIntegral_theta_unit
 -- name    : GlobalTheory.HkIntegral.theta_unit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:43:01.944189+00:00
 -- url     : https://prove2.me/theorems/a5ac1876-1124-59b2-9699-0b4fac245f9b

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_7a.hex_aa.Thm_ResolvingPricing_eq_18
 -- name    : ResolvingPricing.eq_18
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:27:38.283579+00:00
 -- url     : https://prove2.me/theorems/7aaac0ee-98d8-4279-a4ae-5de5eaeb8b9f
 -- title:

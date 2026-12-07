@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_94.Thm_GlobalTheory_T_exists_smith_factorization_etale_OE_mod_prime_pow
 -- name    : GlobalTheory.T.exists_smith_factorization_etale_OE_mod_prime_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T04:20:29.080488+00:00
 -- url     : https://prove2.me/theorems/a0945ab0-1403-5524-b9d9-88fa5b42e324

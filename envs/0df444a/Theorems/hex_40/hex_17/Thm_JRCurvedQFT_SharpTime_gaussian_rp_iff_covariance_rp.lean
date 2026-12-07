@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_40.hex_17.Thm_JRCurvedQFT_SharpTime_gaussian_rp_iff_covariance_rp
 -- name    : JRCurvedQFT.SharpTime.gaussian_rp_iff_covariance_rp
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T18:38:17.280134+00:00
 -- url     : https://prove2.me/theorems/40172759-89ff-4a5e-82dd-9cc7febe3eb2
 -- title:

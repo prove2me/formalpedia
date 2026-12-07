@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_27.Thm_GlobalTheory_CompanionTheory_Rodier_LowerOpen_lt_of_blk_lt
 -- name    : GlobalTheory.CompanionTheory.Rodier.LowerOpen.lt_of_blk_lt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:25:51.352824+00:00
 -- url     : https://prove2.me/theorems/db27c638-afc7-510a-80e0-1e35cae0815c

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e8.hex_52.Def_AutoQMem_Lindblad_Supplement_extDynamics
 -- name    : AutoQMem_Lindblad_Supplement_extDynamics
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T05:45:42.544571+00:00
 -- url     : https://prove2.me/theorems/e8523b07-b185-4acb-9099-e16f7a7c6023
 -- title:

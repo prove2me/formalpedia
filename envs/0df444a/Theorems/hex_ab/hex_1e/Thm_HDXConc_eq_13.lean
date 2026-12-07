@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ab.hex_1e.Thm_HDXConc_eq_13
 -- name    : HDXConc.eq_13
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:00:37.785205+00:00
 -- url     : https://prove2.me/theorems/ab1e8195-fc1f-432a-9937-af371e9a0d2f
 -- title:

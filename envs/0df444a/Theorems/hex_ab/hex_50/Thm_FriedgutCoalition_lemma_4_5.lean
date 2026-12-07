@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ab.hex_50.Thm_FriedgutCoalition_lemma_4_5
 -- name    : FriedgutCoalition.lemma_4_5
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:36:23.068196+00:00
 -- url     : https://prove2.me/theorems/ab507ac5-5e43-4f76-8cce-89f0b754f877
 -- title:

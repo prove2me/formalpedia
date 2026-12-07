@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_26.hex_c1.Thm_SetDefinedGraphs_theorem_4_14
 -- name    : SetDefinedGraphs.theorem_4_14
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T22:27:59.293798+00:00
 -- url     : https://prove2.me/theorems/26c1fa72-08ed-47b7-9d69-be55b8c9718d
 -- title:

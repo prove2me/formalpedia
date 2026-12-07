@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_f8.Thm_PositivityTheory_Rg_Sw_Glob_VacB_inG_nU
 -- name    : PositivityTheory.Rg.Sw.Glob.VacB.inG_nU
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:43:41.658121+00:00
 -- url     : https://prove2.me/theorems/5cf87561-48f4-5037-86be-f216c1af38bd

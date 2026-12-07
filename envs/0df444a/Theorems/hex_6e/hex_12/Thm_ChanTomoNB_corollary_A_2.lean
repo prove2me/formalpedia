@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_6e.hex_12.Thm_ChanTomoNB_corollary_A_2
 -- name    : ChanTomoNB.corollary_A_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T11:32:19.822929+00:00
 -- url     : https://prove2.me/theorems/6e12c71c-c0a9-454a-817b-6fd4fbe5392d
 -- title:

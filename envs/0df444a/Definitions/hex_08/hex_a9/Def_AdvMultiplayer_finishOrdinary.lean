@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_08.hex_a9.Def_AdvMultiplayer_finishOrdinary
 -- name    : AdvMultiplayer_finishOrdinary
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T21:02:39.890867+00:00
 -- url     : https://prove2.me/theorems/08a96272-bbfd-4f09-875f-9efa9cadca79
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_a2.hex_ec.Thm_DistQuantumQuery_Supplement_theorem_2_5
 -- name    : DistQuantumQuery.Supplement.theorem_2_5
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T00:47:38.097968+00:00
 -- url     : https://prove2.me/theorems/a2ec610d-91f2-433a-a42c-ce44296a455d
 -- title:

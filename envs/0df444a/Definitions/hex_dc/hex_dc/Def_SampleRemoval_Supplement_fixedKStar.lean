@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_dc.hex_dc.Def_SampleRemoval_Supplement_fixedKStar
 -- name    : SampleRemoval_Supplement_fixedKStar
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-17T02:15:46.81052+00:00
 -- url     : https://prove2.me/theorems/dcdc6c5f-cba2-460b-a564-deec63560361
 -- title:

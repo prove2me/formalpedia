@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ae.hex_07.Thm_TrDegJac_Supplement_theorem_3_41
 -- name    : TrDegJac.Supplement.theorem_3_41
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T04:33:11.241194+00:00
 -- url     : https://prove2.me/theorems/ae07a787-5bf1-4cd1-9882-aa63713709b5
 -- title:

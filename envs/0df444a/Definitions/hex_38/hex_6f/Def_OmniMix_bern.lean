@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_38.hex_6f.Def_OmniMix_bern
 -- name    : OmniMix_bern
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:38:20.674655+00:00
 -- url     : https://prove2.me/theorems/386f9bdb-1f94-4afd-8462-826699b02a64
 -- title:

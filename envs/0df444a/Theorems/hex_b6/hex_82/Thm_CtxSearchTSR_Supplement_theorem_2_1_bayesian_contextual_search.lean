@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_b6.hex_82.Thm_CtxSearchTSR_Supplement_theorem_2_1_bayesian_contextual_search
 -- name    : CtxSearchTSR.Supplement.theorem_2_1_bayesian_contextual_search
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T04:22:56.563055+00:00
 -- url     : https://prove2.me/theorems/b682758b-6f60-423c-9669-dc73fa398abd
 -- title:

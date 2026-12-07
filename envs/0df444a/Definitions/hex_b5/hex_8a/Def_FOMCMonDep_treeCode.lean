@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b5.hex_8a.Def_FOMCMonDep_treeCode
 -- name    : FOMCMonDep_treeCode
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:24:08.894363+00:00
 -- url     : https://prove2.me/theorems/b58a0380-c5e9-4cbe-9d12-cc5dac007fba
 -- title:

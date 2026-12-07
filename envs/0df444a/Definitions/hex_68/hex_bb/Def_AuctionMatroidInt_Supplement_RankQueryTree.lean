@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_68.hex_bb.Def_AuctionMatroidInt_Supplement_RankQueryTree
 -- name    : AuctionMatroidInt_Supplement_RankQueryTree
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T06:21:15.356425+00:00
 -- url     : https://prove2.me/theorems/68bba11e-3e2f-480f-9ba7-dba8c3664c58
 -- title:

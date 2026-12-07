@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_96.hex_04.Def_AvgPHETH_PolyTheta
 -- name    : AvgPHETH_PolyTheta
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:29:49.615419+00:00
 -- url     : https://prove2.me/theorems/9604872c-677e-46f2-a163-c6b49ac0366a
 -- title:

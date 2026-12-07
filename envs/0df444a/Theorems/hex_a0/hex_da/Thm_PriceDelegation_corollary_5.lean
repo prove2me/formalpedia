@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_a0.hex_da.Thm_PriceDelegation_corollary_5
 -- name    : PriceDelegation.corollary_5
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T07:50:41.610956+00:00
 -- url     : https://prove2.me/theorems/a0dace7e-8a34-4f7d-bdf1-e3b1caf1870b
 -- title:

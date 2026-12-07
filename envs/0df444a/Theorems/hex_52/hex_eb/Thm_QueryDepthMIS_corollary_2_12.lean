@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_52.hex_eb.Thm_QueryDepthMIS_corollary_2_12
 -- name    : QueryDepthMIS.corollary_2_12
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T22:36:36.508338+00:00
 -- url     : https://prove2.me/theorems/52eb7990-1acc-4368-bf62-0e2db2b51eda
 -- title:

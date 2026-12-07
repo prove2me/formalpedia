@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_fc.hex_37.Def_KMPMixing_kmpChain
 -- name    : KMPMixing_kmpChain
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:10:36.928308+00:00
 -- url     : https://prove2.me/theorems/fc377569-ba01-45ef-9284-2879353e9e2d
 -- title:

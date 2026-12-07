@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_1e.Thm_GlobalTheory_ChainOnto_StepLevLaw_stepLevLaw
 -- name    : GlobalTheory.ChainOnto.StepLevLaw.stepLevLaw
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T03:35:18.15883+00:00
 -- url     : https://prove2.me/theorems/641e0a1e-5bae-5627-bc66-248733e3037a

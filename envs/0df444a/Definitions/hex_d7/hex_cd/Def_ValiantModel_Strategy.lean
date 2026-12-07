@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d7.hex_cd.Def_ValiantModel_Strategy
 -- name    : ValiantModel_Strategy
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T06:35:00.559505+00:00
 -- url     : https://prove2.me/theorems/d7cd2316-68e8-4570-9929-1161e7e93e90
 -- title:

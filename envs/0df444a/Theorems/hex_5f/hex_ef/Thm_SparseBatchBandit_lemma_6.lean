@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_5f.hex_ef.Thm_SparseBatchBandit_lemma_6
 -- name    : SparseBatchBandit.lemma_6
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:34:07.513803+00:00
 -- url     : https://prove2.me/theorems/5fefd8bb-f7ab-490f-9b1a-98a291288224
 -- title:

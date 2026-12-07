@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_e0.hex_1f.Thm_SmallBiasPRF_theorem_7
 -- name    : SmallBiasPRF.theorem_7
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T09:13:43.701617+00:00
 -- url     : https://prove2.me/theorems/e01f1a41-ac1c-4fdc-9349-413cc9ef83ba
 -- title:

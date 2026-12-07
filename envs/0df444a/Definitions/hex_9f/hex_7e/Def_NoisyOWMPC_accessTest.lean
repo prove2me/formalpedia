@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9f.hex_7e.Def_NoisyOWMPC_accessTest
 -- name    : NoisyOWMPC_accessTest
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T07:54:13.930701+00:00
 -- url     : https://prove2.me/theorems/9f7e9159-b241-45eb-b541-a71c45eebb13
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_90.hex_57.Def_FasterPrimeEnum_Supplement_RestrictedProductAlgorithm
 -- name    : FasterPrimeEnum_Supplement_RestrictedProductAlgorithm
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T05:48:10.448203+00:00
 -- url     : https://prove2.me/theorems/90570ad1-ade7-4885-b5f1-559d7db99f79
 -- title:

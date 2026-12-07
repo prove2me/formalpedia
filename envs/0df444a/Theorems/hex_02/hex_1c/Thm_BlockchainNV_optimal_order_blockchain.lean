@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_02.hex_1c.Thm_BlockchainNV_optimal_order_blockchain
 -- name    : BlockchainNV.optimal_order_blockchain
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:42:32.056079+00:00
 -- url     : https://prove2.me/theorems/021c7c01-ff2d-4a10-9b6d-be0e65bb5db5
 -- title:

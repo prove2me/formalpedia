@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_b2.hex_98.Thm_MomentSearch_Supplement_theorem_28
 -- name    : MomentSearch.Supplement.theorem_28
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T09:37:05.976043+00:00
 -- url     : https://prove2.me/theorems/b298f5c9-2ada-42b5-aacc-dc04e270ed47
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_7c.Thm_GlobalTheory_NoRatCurve_awayToAwayRight_injective
 -- name    : GlobalTheory.NoRatCurve.awayToAwayRight_injective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:49:29.63724+00:00
 -- url     : https://prove2.me/theorems/7f7c55f0-2969-5cf6-8b10-adc0911dbcfe

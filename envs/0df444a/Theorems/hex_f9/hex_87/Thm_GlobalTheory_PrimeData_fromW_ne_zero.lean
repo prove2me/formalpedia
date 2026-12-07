@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_87.Thm_GlobalTheory_PrimeData_fromW_ne_zero
 -- name    : GlobalTheory.PrimeData.fromW_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-05T23:09:27.024481+00:00
 -- url     : https://prove2.me/theorems/f9878311-86cc-591d-a297-78994474c8fd

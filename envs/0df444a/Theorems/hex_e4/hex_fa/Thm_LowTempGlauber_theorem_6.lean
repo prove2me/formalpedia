@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_e4.hex_fa.Thm_LowTempGlauber_theorem_6
 -- name    : LowTempGlauber.theorem_6
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:28:17.497208+00:00
 -- url     : https://prove2.me/theorems/e4fa10c7-4dad-427b-9d71-47408df4e0fa
 -- title:

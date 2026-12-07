@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_6c.hex_47.Thm_CompPermOracle_theorem_4_2
 -- name    : CompPermOracle.theorem_4_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T20:54:55.120868+00:00
 -- url     : https://prove2.me/theorems/6c47d133-6f78-48f3-b281-67f35ea188b5
 -- title:

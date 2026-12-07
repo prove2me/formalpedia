@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_71.hex_ff.Thm_ShallowShadows_ShadowNorm_lemma_13
 -- name    : ShallowShadows.ShadowNorm.lemma_13
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:34:34.14085+00:00
 -- url     : https://prove2.me/theorems/71ff1aa5-9425-4502-b544-f7ad6e30a090
 -- title:

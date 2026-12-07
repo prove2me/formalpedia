@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_77.hex_08.Def_WassChanceCvx_alphaStar
 -- name    : WassChanceCvx_alphaStar
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T08:24:58.981927+00:00
 -- url     : https://prove2.me/theorems/7708d67e-caad-4a0a-ae77-edda3f9b1244
 -- title:

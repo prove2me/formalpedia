@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_d2.Thm_GlobalTheory_RhoLowProof_twist_prime
 -- name    : GlobalTheory.RhoLowProof.twist_prime
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:56:45.443705+00:00
 -- url     : https://prove2.me/theorems/e3d27c51-f37d-50fa-b859-5962c7da1387

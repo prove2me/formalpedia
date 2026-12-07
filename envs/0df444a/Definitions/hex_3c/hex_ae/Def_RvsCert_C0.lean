@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3c.hex_ae.Def_RvsCert_C0
 -- name    : RvsCert_C0
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-12T06:40:56.26131+00:00
 -- url     : https://prove2.me/theorems/3caedfeb-5627-42cd-b11f-4c3d07934d19
 -- title:

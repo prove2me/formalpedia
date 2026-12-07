@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_0d.hex_f4.Thm_FoundationsRL_OnlineLearning_lemma_6
 -- name    : FoundationsRL.OnlineLearning.lemma_6
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:18:45.53786+00:00
 -- url     : https://prove2.me/theorems/0df4516c-b91c-4f6e-af59-43f6052172fe
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_65.hex_59.Thm_ArbSlowFP_lemma_4_3
 -- name    : ArbSlowFP.lemma_4_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T20:50:55.861112+00:00
 -- url     : https://prove2.me/theorems/65590470-34c5-4e21-8a01-44687f67e5bb
 -- title:

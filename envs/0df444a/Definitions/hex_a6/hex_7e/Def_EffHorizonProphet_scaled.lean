@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a6.hex_7e.Def_EffHorizonProphet_scaled
 -- name    : EffHorizonProphet_scaled
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T05:41:34.923087+00:00
 -- url     : https://prove2.me/theorems/a67e2e08-f821-4405-9608-30152f476991
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_d9.hex_e2.Thm_LowAccLTC_theorem_5_5_tensor_hyperplane
 -- name    : LowAccLTC.theorem_5_5_tensor_hyperplane
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:37:30.013431+00:00
 -- url     : https://prove2.me/theorems/d9e294f1-8271-4437-b6c6-5ec191c2aad1
 -- title:

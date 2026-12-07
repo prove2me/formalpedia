@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_80.Thm_GlobalTheory_ChainEquiv_rank_zero_le
 -- name    : GlobalTheory.ChainEquiv.rank_zero_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:26:44.250118+00:00
 -- url     : https://prove2.me/theorems/6b809841-5152-5ad2-9408-d786751ffaf6

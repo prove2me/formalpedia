@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_b3.hex_73.Thm_SamplingAC0_hard_distribution_facts
 -- name    : SamplingAC0.hard_distribution_facts
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:47:46.589127+00:00
 -- url     : https://prove2.me/theorems/b373e9d4-2290-41b6-baa0-e1076313ed9a
 -- title:

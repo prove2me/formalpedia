@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_81.hex_a7.Def_OnlineReviewPricing_IsRootOf14
 -- name    : OnlineReviewPricing_IsRootOf14
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T04:26:52.30705+00:00
 -- url     : https://prove2.me/theorems/81a763ad-847a-48d2-83e5-b40713f7db1e
 -- title:

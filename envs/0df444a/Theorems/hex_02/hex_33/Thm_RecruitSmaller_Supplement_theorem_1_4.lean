@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_02.hex_33.Thm_RecruitSmaller_Supplement_theorem_1_4
 -- name    : RecruitSmaller.Supplement.theorem_1_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T00:59:02.884077+00:00
 -- url     : https://prove2.me/theorems/0233bf73-deac-4c0c-be9c-0de0bf9426d0
 -- title:

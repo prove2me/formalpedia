@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a3.hex_24.Def_QCopyMono_ViolatedEdge
 -- name    : QCopyMono_ViolatedEdge
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:42:01.294769+00:00
 -- url     : https://prove2.me/theorems/a3241d63-3557-40ce-a18d-9cc4f15fa590
 -- title:

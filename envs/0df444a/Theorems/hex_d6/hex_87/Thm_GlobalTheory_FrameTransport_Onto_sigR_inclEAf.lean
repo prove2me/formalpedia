@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d6.hex_87.Thm_GlobalTheory_FrameTransport_Onto_sigR_inclEAf
 -- name    : GlobalTheory.FrameTransport.Onto.sigR_inclEAf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:37:18.571666+00:00
 -- url     : https://prove2.me/theorems/d6870c9f-4837-523f-bedf-5e8105e9d519

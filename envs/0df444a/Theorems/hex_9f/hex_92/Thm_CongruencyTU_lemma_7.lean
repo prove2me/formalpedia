@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_9f.hex_92.Thm_CongruencyTU_lemma_7
 -- name    : CongruencyTU.lemma_7
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:44:58.088057+00:00
 -- url     : https://prove2.me/theorems/9f926aa7-d51c-4409-bb1b-dd850473bd32
 -- title:

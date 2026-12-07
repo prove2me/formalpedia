@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_6b.Thm_GlobalTheory_EvTame_isTame_of_isEv
 -- name    : GlobalTheory.EvTame.isTame_of_isEv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T00:40:28.923556+00:00
 -- url     : https://prove2.me/theorems/d46b1fd1-5e2b-5d55-a3b3-a0531e463c36

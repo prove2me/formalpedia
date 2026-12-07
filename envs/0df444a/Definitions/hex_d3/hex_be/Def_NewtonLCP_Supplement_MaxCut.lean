@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d3.hex_be.Def_NewtonLCP_Supplement_MaxCut
 -- name    : NewtonLCP_Supplement_MaxCut
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T12:16:38.076424+00:00
 -- url     : https://prove2.me/theorems/d3bead98-e630-47b9-9d60-a87bd6a89706
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_40.hex_61.Thm_QPVEntanglement_lemma_5
 -- name    : QPVEntanglement.lemma_5
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-11T08:32:39.588218+00:00
 -- url     : https://prove2.me/theorems/40618aab-eb80-4f32-b02d-dcafa1a873a7
 -- title:

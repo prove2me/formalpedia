@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_86.hex_39.Def_PlugInRisk_outerExp
 -- name    : PlugInRisk_outerExp
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:25:40.325087+00:00
 -- url     : https://prove2.me/theorems/863903b6-5a39-4ad2-9340-d3e3e78e21a4
 -- title:

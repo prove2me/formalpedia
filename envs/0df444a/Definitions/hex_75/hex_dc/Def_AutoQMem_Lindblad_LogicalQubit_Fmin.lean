@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_75.hex_dc.Def_AutoQMem_Lindblad_LogicalQubit_Fmin
 -- name    : AutoQMem_Lindblad_LogicalQubit_Fmin
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:59:00.025091+00:00
 -- url     : https://prove2.me/theorems/75dc67d0-90b4-47cc-a664-abc53aa6de09
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_92.hex_32.Thm_KawasakiSOS_Threshold_walking_a_unit
 -- name    : KawasakiSOS.Threshold.walking_a_unit
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T21:02:34.570238+00:00
 -- url     : https://prove2.me/theorems/923288f4-d384-43a6-81ba-0e1996ec579e
 -- title:

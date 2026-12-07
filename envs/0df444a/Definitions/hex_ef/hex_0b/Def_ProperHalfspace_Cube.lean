@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ef.hex_0b.Def_ProperHalfspace_Cube
 -- name    : ProperHalfspace_Cube
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T11:00:54.551593+00:00
 -- url     : https://prove2.me/theorems/ef0b7ffb-b379-40cb-aba5-5d00bae8459b
 -- title:

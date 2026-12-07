@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_0e.Thm_PositivityTheory_Rg_Sw_Glob_GaussH_identG
 -- name    : PositivityTheory.Rg.Sw.Glob.GaussH.identG
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T00:47:52.786487+00:00
 -- url     : https://prove2.me/theorems/5f0e0655-7a3d-5a90-a6b0-32cb2dc85f87

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d6.hex_29.Def_ReplicableOL_avgWeight
 -- name    : ReplicableOL_avgWeight
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T05:46:50.062687+00:00
 -- url     : https://prove2.me/theorems/d6294456-6c10-4eca-8408-e24de05abadd
 -- title:

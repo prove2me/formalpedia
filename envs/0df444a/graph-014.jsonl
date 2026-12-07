@@ -50570,7 +50570,7 @@
 {"parent": "GlobalTheory.RiemannThetaModel.siegelUpperHalfSpace_eq_siegelH", "child": "Development_AbelianVarietyTheory_Definitions_ThetaMetrics_NormSqRiemannThetaMulExpPeriodic", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.RiemannThetaModel.siegelUpperHalfSpace_eq_siegelH", "child": "GlobalTheory.RiemannThetaModel.isSiegel_iff_mem_siegelH", "via": ["solution"]}
 {"parent": "GlobalTheory.RiemannThetaModel.siegelUpperHalfSpace_eq_siegelH", "child": "GlobalTheory.isSiegel_iff_mem_siegelH", "via": ["solution"]}
-{"parent": "GlobalTheory.RiemannThetaModel.siegelUpperHalfSpace_eq_siegelH", "child": "GlobalTheory.siegelUpperHalfSpace_eq_siegelH", "via": ["statement"]}
+{"parent": "GlobalTheory.RiemannThetaModel.siegelUpperHalfSpace_eq_siegelH", "child": "GlobalTheory.siegelUpperHalfSpace_eq_siegelH", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.RiemannThetaModel.siegelUpperHalfSpace_eq_siegelH", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_ToroidalCompactification_IsLieBasis", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.RiemannThetaModel.siegelUpperHalfSpace_eq_siegelH", "child": "ReciprocityTheory_ThetaQuasiPeriods_Change", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.RiemannThetaModel.thetaSummable", "child": "Development_AbelianVarietyTheory_Definitions_ThetaMetrics_ExistsEventuallyNormRiemannThetaTermLe", "via": ["solution", "statement"]}

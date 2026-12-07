@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_eb.hex_f4.Def_SpatialSorting_Ztot
 -- name    : SpatialSorting_Ztot
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:41:59.231811+00:00
 -- url     : https://prove2.me/theorems/ebf4dafd-b164-4901-844f-1eecae00a292
 -- title:

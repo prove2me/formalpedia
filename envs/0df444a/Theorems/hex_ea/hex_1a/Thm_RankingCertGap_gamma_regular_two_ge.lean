@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ea.hex_1a.Thm_RankingCertGap_gamma_regular_two_ge
 -- name    : RankingCertGap.gamma_regular_two_ge
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:55:12.861199+00:00
 -- url     : https://prove2.me/theorems/ea1a0554-28e7-42e4-8e0e-ab89dbc83452
 -- title:

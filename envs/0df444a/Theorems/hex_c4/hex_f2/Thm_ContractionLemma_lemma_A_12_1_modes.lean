@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c4.hex_f2.Thm_ContractionLemma_lemma_A_12_1_modes
 -- name    : ContractionLemma.lemma_A_12_1_modes
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:04:36.759321+00:00
 -- url     : https://prove2.me/theorems/c4f2ff70-986e-4f14-ba31-da2a111ff0c8
 -- title:

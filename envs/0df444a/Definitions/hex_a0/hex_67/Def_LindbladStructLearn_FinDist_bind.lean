@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a0.hex_67.Def_LindbladStructLearn_FinDist_bind
 -- name    : LindbladStructLearn_FinDist_bind
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T21:48:43.746244+00:00
 -- url     : https://prove2.me/theorems/a0670e38-bf54-42aa-96c5-8aefe85d0e08
 -- title:

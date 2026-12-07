@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_0e.Thm_GlobalTheory_UnipLine_ext_of_span
 -- name    : GlobalTheory.UnipLine.ext_of_span
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:18:17.303539+00:00
 -- url     : https://prove2.me/theorems/de0ed9a5-7bf7-5941-9d53-80dbc41292d4

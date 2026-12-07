@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a7.hex_18.Def_BaconThesis_WeakUniv_exchange
 -- name    : BaconThesis_WeakUniv_exchange
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T16:36:40.744085+00:00
 -- url     : https://prove2.me/theorems/a7181cdf-f83c-409d-94f5-ca483f55eef8
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_1c.hex_1e.Thm_BlindNRMLS_lemma_EC_1
 -- name    : BlindNRMLS.lemma_EC_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:47:34.065696+00:00
 -- url     : https://prove2.me/theorems/1c1ece6c-d6c5-45bc-aceb-5d4adee24068
 -- title:

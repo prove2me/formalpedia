@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_e1.hex_b5.Thm_AddXnor_target_state
 -- name    : AddXnor.target_state
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T07:58:00.588527+00:00
 -- url     : https://prove2.me/theorems/e1b531b0-849e-48bc-8e03-117d65940d7a
 -- title:

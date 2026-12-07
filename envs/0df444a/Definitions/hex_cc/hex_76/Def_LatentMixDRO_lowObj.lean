@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_cc.hex_76.Def_LatentMixDRO_lowObj
 -- name    : LatentMixDRO_lowObj
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:24:33.774411+00:00
 -- url     : https://prove2.me/theorems/cc76c46c-ef03-4120-948d-49fb9e571ef0
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ac.hex_a4.Def_MissionAbort_stopIdx
 -- name    : MissionAbort_stopIdx
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:49:24.589465+00:00
 -- url     : https://prove2.me/theorems/aca46e96-529b-4fcd-b10b-4904184d6008
 -- title:

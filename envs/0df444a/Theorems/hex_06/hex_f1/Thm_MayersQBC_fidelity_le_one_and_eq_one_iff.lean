@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_06.hex_f1.Thm_MayersQBC_fidelity_le_one_and_eq_one_iff
 -- name    : MayersQBC.fidelity_le_one_and_eq_one_iff
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T15:27:45.856845+00:00
 -- url     : https://prove2.me/theorems/06f16a49-1cbd-4440-806a-603e9ce1b0af
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_9b.Thm_PositivityTheory_ThKG_Loc_Cone_Id_idealVal_codiff
 -- name    : PositivityTheory.ThKG.Loc.Cone.Id.idealVal_codiff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T03:17:16.126807+00:00
 -- url     : https://prove2.me/theorems/a29b04e4-f575-59aa-a85e-392bc3a704c5

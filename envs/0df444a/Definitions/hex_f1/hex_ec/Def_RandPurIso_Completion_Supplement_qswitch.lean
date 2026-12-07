@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f1.hex_ec.Def_RandPurIso_Completion_Supplement_qswitch
 -- name    : RandPurIso_Completion_Supplement_qswitch
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T05:48:26.496509+00:00
 -- url     : https://prove2.me/theorems/f1ecbe8d-3dd2-46f4-a75e-afb311ffeb87
 -- title:

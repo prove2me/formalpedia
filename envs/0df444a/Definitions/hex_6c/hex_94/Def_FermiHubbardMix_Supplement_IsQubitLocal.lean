@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_6c.hex_94.Def_FermiHubbardMix_Supplement_IsQubitLocal
 -- name    : FermiHubbardMix_Supplement_IsQubitLocal
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T00:01:34.001479+00:00
 -- url     : https://prove2.me/theorems/6c94fa39-9657-462f-8045-a3e99edbf36b
 -- title:

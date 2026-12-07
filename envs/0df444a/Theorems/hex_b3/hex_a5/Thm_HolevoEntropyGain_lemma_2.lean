@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_b3.hex_a5.Thm_HolevoEntropyGain_lemma_2
 -- name    : HolevoEntropyGain.lemma_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:21:39.392007+00:00
 -- url     : https://prove2.me/theorems/b3a5ad15-f4da-4797-a2bb-98bf728d267c
 -- title:

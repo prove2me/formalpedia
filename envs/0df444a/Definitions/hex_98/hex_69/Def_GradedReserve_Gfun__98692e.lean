@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_98.hex_69.Def_GradedReserve_Gfun__98692e
 -- name    : GradedReserve_Gfun
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:33:16.34158+00:00
 -- url     : https://prove2.me/theorems/98692e50-e4a5-4e61-8dda-fb96d6620281
 -- title:

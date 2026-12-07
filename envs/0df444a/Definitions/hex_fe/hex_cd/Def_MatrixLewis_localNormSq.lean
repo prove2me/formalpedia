@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_fe.hex_cd.Def_MatrixLewis_localNormSq
 -- name    : MatrixLewis_localNormSq
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T03:14:00.399534+00:00
 -- url     : https://prove2.me/theorems/fecd3c46-bb65-42d2-a069-60e02e905949
 -- title:

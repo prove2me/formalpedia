@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_bc.Thm_GlobalTheory_NL_PhiSpanKer_main
 -- name    : GlobalTheory.NL.PhiSpanKer.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:59:01.0907+00:00
 -- url     : https://prove2.me/theorems/5dbcf8e3-30d6-54cd-ab83-407d04949dd2

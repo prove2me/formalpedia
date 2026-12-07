@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_a2.hex_e0.Thm_MonoIncExtrap_lemma_3
 -- name    : MonoIncExtrap.lemma_3
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:29:21.019175+00:00
 -- url     : https://prove2.me/theorems/a2e0b87c-1ca4-4129-b50f-cf9e8ab94d54
 -- title:

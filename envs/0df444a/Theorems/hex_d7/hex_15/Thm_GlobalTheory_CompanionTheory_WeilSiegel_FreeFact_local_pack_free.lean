@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_15.Thm_GlobalTheory_CompanionTheory_WeilSiegel_FreeFact_local_pack_free
 -- name    : GlobalTheory.CompanionTheory.WeilSiegel.FreeFact.local_pack_free
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T05:18:01.701575+00:00
 -- url     : https://prove2.me/theorems/d71521aa-6957-5761-9168-a2b24f0fbb65

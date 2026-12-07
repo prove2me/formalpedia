@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_cd.hex_fb.Thm_WeightedEdgeColor_Supplement_theorem_B_2
 -- name    : WeightedEdgeColor.Supplement.theorem_B_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T04:38:51.354132+00:00
 -- url     : https://prove2.me/theorems/cdfb1684-f9fe-489c-99a7-6679bbc6f9f8
 -- title:

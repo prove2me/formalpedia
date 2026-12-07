@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_cd.hex_87.Def_KallMayerSLP_Multistage_Hist
 -- name    : KallMayerSLP_Multistage_Hist
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:13:01.274264+00:00
 -- url     : https://prove2.me/theorems/cd871dc9-524e-42da-805f-6eb02f3632e2
 -- title:

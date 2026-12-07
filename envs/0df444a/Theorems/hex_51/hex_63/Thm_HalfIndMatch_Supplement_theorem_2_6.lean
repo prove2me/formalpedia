@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_51.hex_63.Thm_HalfIndMatch_Supplement_theorem_2_6
 -- name    : HalfIndMatch.Supplement.theorem_2_6
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T04:03:55.716962+00:00
 -- url     : https://prove2.me/theorems/51634425-05da-41d2-a7dd-cd133b438d06
 -- title:

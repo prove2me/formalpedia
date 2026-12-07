@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d1.hex_c9.Def_FoundationsRL_E2DStructured_IsRewardClass
 -- name    : FoundationsRL_E2DStructured_IsRewardClass
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:19:46.300994+00:00
 -- url     : https://prove2.me/theorems/d1c90abd-6d33-457b-915f-9ec9c30a8866
 -- title:

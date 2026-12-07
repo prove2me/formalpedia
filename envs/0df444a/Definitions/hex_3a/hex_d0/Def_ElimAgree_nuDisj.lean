@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3a.hex_d0.Def_ElimAgree_nuDisj
 -- name    : ElimAgree_nuDisj
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T07:31:12.087284+00:00
 -- url     : https://prove2.me/theorems/3ad01c49-5f80-4264-af9e-f400607823c8
 -- title:

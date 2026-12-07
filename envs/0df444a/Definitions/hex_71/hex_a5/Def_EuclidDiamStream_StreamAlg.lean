@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_71.hex_a5.Def_EuclidDiamStream_StreamAlg
 -- name    : EuclidDiamStream_StreamAlg
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T07:55:51.959219+00:00
 -- url     : https://prove2.me/theorems/71a5cbee-4c91-46b5-a596-796abef2f651
 -- title:

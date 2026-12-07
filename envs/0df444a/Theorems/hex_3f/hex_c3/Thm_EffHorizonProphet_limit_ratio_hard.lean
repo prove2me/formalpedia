@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_3f.hex_c3.Thm_EffHorizonProphet_limit_ratio_hard
 -- name    : EffHorizonProphet.limit_ratio_hard
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T05:44:01.746655+00:00
 -- url     : https://prove2.me/theorems/3fc3c4b4-188d-4f79-b57a-ca0d8509e0c5
 -- title:

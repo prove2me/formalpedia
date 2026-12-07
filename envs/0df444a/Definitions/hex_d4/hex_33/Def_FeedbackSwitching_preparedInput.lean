@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d4.hex_33.Def_FeedbackSwitching_preparedInput
 -- name    : FeedbackSwitching_preparedInput
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T00:42:06.002214+00:00
 -- url     : https://prove2.me/theorems/d4335d33-187b-4c62-9138-202dd4db9e36
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_35.hex_34.Def_ManipPotential_Supplement_maximin
 -- name    : ManipPotential_Supplement_maximin
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T01:06:32.140668+00:00
 -- url     : https://prove2.me/theorems/35347d06-72ca-454f-99ad-e79cc7601dc3
 -- title:

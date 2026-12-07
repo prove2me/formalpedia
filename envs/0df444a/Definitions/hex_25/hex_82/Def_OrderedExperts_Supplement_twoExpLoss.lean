@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_25.hex_82.Def_OrderedExperts_Supplement_twoExpLoss
 -- name    : OrderedExperts_Supplement_twoExpLoss
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-18T06:27:41.025646+00:00
 -- url     : https://prove2.me/theorems/25820d68-e2d4-4052-953e-0b6ca4128a9d
 -- title:

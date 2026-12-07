@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3e.hex_6a.Def_RISRO_IsFrame
 -- name    : RISRO_IsFrame
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T10:30:44.853408+00:00
 -- url     : https://prove2.me/theorems/3e6a64ef-a9bb-425d-8705-e75980dd15fe
 -- title:

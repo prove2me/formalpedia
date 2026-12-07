@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_b6.Thm_RoughSurfaceScattering_doubleLayer_bc1_bound_lower
 -- name    : RoughSurfaceScattering.doubleLayer_bc1_bound_lower
--- status  : Open
+-- status  : Proved
 -- author  : @もち
 -- created : 2026-12-04T01:18:22.605654+00:00
 -- url     : https://prove2.me/theorems/f5b62942-1650-5f3e-a2fa-60828a5c91a1

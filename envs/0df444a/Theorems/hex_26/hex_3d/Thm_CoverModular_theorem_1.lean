@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_26.hex_3d.Thm_CoverModular_theorem_1
 -- name    : CoverModular.theorem_1
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:16:01.302954+00:00
 -- url     : https://prove2.me/theorems/263da2b3-150a-4767-b917-1f6a8b86f7d6
 -- title:

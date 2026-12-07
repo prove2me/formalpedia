@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_80.hex_e0.Thm_TemporalVoter_theorem_3_1
 -- name    : TemporalVoter.theorem_3_1
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:14:33.450137+00:00
 -- url     : https://prove2.me/theorems/80e033c8-de6d-476a-b524-af1e896d8bce
 -- title:

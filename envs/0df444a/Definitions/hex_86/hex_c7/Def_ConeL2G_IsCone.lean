@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_86.hex_c7.Def_ConeL2G_IsCone
 -- name    : ConeL2G_IsCone
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T00:39:48.958373+00:00
 -- url     : https://prove2.me/theorems/86c719a0-1338-4f66-828f-c20df19a92a8
 -- title:

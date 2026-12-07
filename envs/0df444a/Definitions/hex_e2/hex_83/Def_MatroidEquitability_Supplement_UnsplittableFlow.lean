@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e2.hex_83.Def_MatroidEquitability_Supplement_UnsplittableFlow
 -- name    : MatroidEquitability_Supplement_UnsplittableFlow
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T00:24:53.690196+00:00
 -- url     : https://prove2.me/theorems/e283b418-a0ed-4336-afbb-96541714444b
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c1.hex_fa.Def_GraphNNSphere_rGamma
 -- name    : GraphNNSphere_rGamma
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T06:42:41.703198+00:00
 -- url     : https://prove2.me/theorems/c1fa04d0-8580-4bdc-8f47-46882a5ffe0c
 -- title:

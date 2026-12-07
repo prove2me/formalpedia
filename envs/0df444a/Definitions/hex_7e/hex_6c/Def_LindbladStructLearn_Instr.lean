@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7e.hex_6c.Def_LindbladStructLearn_Instr
 -- name    : LindbladStructLearn_Instr
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T21:46:24.281217+00:00
 -- url     : https://prove2.me/theorems/7e6c6afa-56dc-46dc-bf66-f65507f402f8
 -- title:

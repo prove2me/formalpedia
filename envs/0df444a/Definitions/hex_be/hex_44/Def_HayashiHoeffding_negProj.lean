@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_be.hex_44.Def_HayashiHoeffding_negProj
 -- name    : HayashiHoeffding_negProj
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T03:14:35.452879+00:00
 -- url     : https://prove2.me/theorems/be442e0d-5b80-4a14-be46-56277a32e3ba
 -- title:

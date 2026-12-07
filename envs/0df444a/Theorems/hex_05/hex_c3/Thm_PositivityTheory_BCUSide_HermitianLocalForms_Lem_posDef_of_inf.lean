@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_c3.Thm_PositivityTheory_BCUSide_HermitianLocalForms_Lem_posDef_of_inf
 -- name    : PositivityTheory.BCUSide.HermitianLocalForms.Lem.posDef_of_inf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T05:44:13.755694+00:00
 -- url     : https://prove2.me/theorems/05c3ede1-0459-510a-a153-c8b3f2ef97d5

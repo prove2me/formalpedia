@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_64.hex_31.Def_OnlineColoringKYY_IsProper
 -- name    : OnlineColoringKYY_IsProper
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:29:08.409655+00:00
 -- url     : https://prove2.me/theorems/6431002a-3b4b-41ba-a2da-60ebba6ca56c
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_17.hex_53.Def_LinearChoresCLS_PriceFamily
 -- name    : LinearChoresCLS_PriceFamily
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T21:52:00.366491+00:00
 -- url     : https://prove2.me/theorems/1753e0d9-7037-462c-96c9-d3443cbc27ad
 -- title:

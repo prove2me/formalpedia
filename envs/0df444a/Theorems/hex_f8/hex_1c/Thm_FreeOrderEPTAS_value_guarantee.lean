@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_f8.hex_1c.Thm_FreeOrderEPTAS_value_guarantee
 -- name    : FreeOrderEPTAS.value_guarantee
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:29:42.898403+00:00
 -- url     : https://prove2.me/theorems/f81cfcce-b21c-41e4-bc49-d09a78eddcbb
 -- title:

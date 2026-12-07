@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_68.hex_f9.Thm_SteinerAPX_port_network_lengths
 -- name    : SteinerAPX.port_network_lengths
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:34:01.870938+00:00
 -- url     : https://prove2.me/theorems/68f97a57-04d4-47d7-96e9-4090e33b9590
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_af.hex_f8.Def_ReverseLogisticsNEBS_IsOptimalInfinite
 -- name    : ReverseLogisticsNEBS_IsOptimalInfinite
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:53:04.778801+00:00
 -- url     : https://prove2.me/theorems/aff84b57-6cb9-4de6-9ec3-ee6b3fa8ea42
 -- title:

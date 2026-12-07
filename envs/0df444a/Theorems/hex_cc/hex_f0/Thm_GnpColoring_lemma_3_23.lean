@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_cc.hex_f0.Thm_GnpColoring_lemma_3_23
 -- name    : GnpColoring.lemma_3_23
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:36:13.314091+00:00
 -- url     : https://prove2.me/theorems/ccf00a90-bb3d-42e7-9afb-49af60634012
 -- title:

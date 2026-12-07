@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d8.hex_68.Def_NoSignalPA_gammaVec
 -- name    : NoSignalPA_gammaVec
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T16:03:46.584561+00:00
 -- url     : https://prove2.me/theorems/d868afad-7f08-4935-a3d4-712d688e9ba0
 -- title:

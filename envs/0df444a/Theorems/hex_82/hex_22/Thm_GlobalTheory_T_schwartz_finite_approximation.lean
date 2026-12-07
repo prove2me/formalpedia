@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_22.Thm_GlobalTheory_T_schwartz_finite_approximation
 -- name    : GlobalTheory.T.schwartz_finite_approximation
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T07:18:49.891478+00:00
 -- url     : https://prove2.me/theorems/8222e295-0c3d-5763-985c-7e12521d7c4b

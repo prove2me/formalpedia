@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_6d.hex_fa.Def_TiltedCvx_Supplement_TiltedConvexZeroPlus
 -- name    : TiltedCvx_Supplement_TiltedConvexZeroPlus
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T13:21:55.290243+00:00
 -- url     : https://prove2.me/theorems/6dfa7219-055e-47de-ab61-3160cd237828
 -- title:

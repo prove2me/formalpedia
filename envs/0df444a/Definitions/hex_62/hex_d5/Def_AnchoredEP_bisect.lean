@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_62.hex_d5.Def_AnchoredEP_bisect
 -- name    : AnchoredEP_bisect
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:40:35.901344+00:00
 -- url     : https://prove2.me/theorems/62d5c30e-6230-442c-98a0-03563106df29
 -- title:

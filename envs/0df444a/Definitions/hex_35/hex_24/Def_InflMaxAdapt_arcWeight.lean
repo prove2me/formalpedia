@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_35.hex_24.Def_InflMaxAdapt_arcWeight
 -- name    : InflMaxAdapt_arcWeight
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T16:32:39.12925+00:00
 -- url     : https://prove2.me/theorems/35246716-c4f9-4fa6-a4ab-0c50e5a88a4d
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_25.hex_2d.Def_ContPatrol_MetricGraph_AlphaLeGirth
 -- name    : ContPatrol_MetricGraph_AlphaLeGirth
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:10:31.713633+00:00
 -- url     : https://prove2.me/theorems/252df464-463e-47fb-88c5-aad4e9872660
 -- title:

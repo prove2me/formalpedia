@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_86.hex_ba.Def_FermiHubbardMix_FRData
 -- name    : FermiHubbardMix_FRData
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:34:17.736027+00:00
 -- url     : https://prove2.me/theorems/86ba6e2d-406b-4abc-b388-351f2ef932bf
 -- title:

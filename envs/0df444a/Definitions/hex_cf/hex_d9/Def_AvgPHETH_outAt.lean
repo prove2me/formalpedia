@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_cf.hex_d9.Def_AvgPHETH_outAt
 -- name    : AvgPHETH_outAt
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:25:23.635602+00:00
 -- url     : https://prove2.me/theorems/cfd966f5-0f77-4c71-87d7-d9b1a5125a09
 -- title:

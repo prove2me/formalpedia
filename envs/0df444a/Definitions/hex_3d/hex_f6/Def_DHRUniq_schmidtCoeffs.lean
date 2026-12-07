@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3d.hex_f6.Def_DHRUniq_schmidtCoeffs
 -- name    : DHRUniq_schmidtCoeffs
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:32:58.978301+00:00
 -- url     : https://prove2.me/theorems/3df6ca1b-9fad-407d-86f8-6ed85f3e830f
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c0.hex_2f.Def_DetAuctions_phi
 -- name    : DetAuctions_phi
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:16:06.288136+00:00
 -- url     : https://prove2.me/theorems/c02f99be-ca0b-447c-97a8-debe7644286d
 -- title:

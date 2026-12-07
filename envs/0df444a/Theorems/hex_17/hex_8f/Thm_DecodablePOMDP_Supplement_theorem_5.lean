@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_17.hex_8f.Thm_DecodablePOMDP_Supplement_theorem_5
 -- name    : DecodablePOMDP.Supplement.theorem_5
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T03:45:28.533063+00:00
 -- url     : https://prove2.me/theorems/178f0bb1-4e5f-4075-bfd4-5e79ea317bc1
 -- title:

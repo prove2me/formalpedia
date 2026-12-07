@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4e.hex_1b.Def_WildeQIT_ErasureClassical_PureEnsemble
 -- name    : WildeQIT_ErasureClassical_PureEnsemble
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T18:35:54.661791+00:00
 -- url     : https://prove2.me/theorems/4e1b9747-0425-45ec-8cdd-3f917de0dce3
 -- title:

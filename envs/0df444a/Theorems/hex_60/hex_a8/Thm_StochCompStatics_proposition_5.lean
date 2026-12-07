@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_60.hex_a8.Thm_StochCompStatics_proposition_5
 -- name    : StochCompStatics.proposition_5
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:32:13.264416+00:00
 -- url     : https://prove2.me/theorems/60a82c6f-0b1d-45a5-83fb-6e5737ea0aa2
 -- title:

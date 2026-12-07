@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3e.hex_dc.Def_AvgCaseTI_Supplement_deltaOrth
 -- name    : AvgCaseTI_Supplement_deltaOrth
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T11:32:30.245205+00:00
 -- url     : https://prove2.me/theorems/3edca0b9-e813-4190-9335-3fbad6d13cd3
 -- title:

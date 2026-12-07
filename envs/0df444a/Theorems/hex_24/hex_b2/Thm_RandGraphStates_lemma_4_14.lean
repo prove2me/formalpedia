@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_24.hex_b2.Thm_RandGraphStates_lemma_4_14
 -- name    : RandGraphStates.lemma_4_14
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T11:02:31.229411+00:00
 -- url     : https://prove2.me/theorems/24b2ab3f-e586-4999-9064-c83ebbfb452c
 -- title:

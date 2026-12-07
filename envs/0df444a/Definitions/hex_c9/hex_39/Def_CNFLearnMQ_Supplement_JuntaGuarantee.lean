@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c9.hex_39.Def_CNFLearnMQ_Supplement_JuntaGuarantee
 -- name    : CNFLearnMQ_Supplement_JuntaGuarantee
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T06:03:40.636005+00:00
 -- url     : https://prove2.me/theorems/c939389a-3bf6-4f6f-92c9-ccfd7c44b3e7
 -- title:

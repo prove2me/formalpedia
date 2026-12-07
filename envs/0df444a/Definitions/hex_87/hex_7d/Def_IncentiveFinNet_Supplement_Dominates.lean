@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_87.hex_7d.Def_IncentiveFinNet_Supplement_Dominates
 -- name    : IncentiveFinNet_Supplement_Dominates
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-27T02:27:08.349046+00:00
 -- url     : https://prove2.me/theorems/877d5827-97a9-41f4-9117-dbbcbe403fc0
 -- title:

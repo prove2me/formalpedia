@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_78.hex_62.Thm_FairDiffusionLimit_theorem_14
 -- name    : FairDiffusionLimit.theorem_14
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:29:44.945006+00:00
 -- url     : https://prove2.me/theorems/7862d472-8f00-4be8-ab55-44bbfa6e83cb
 -- title:

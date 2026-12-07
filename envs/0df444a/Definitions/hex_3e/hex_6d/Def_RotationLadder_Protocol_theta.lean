@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3e.hex_6d.Def_RotationLadder_Protocol_theta
 -- name    : RotationLadder_Protocol_theta
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:33:45.15796+00:00
 -- url     : https://prove2.me/theorems/3e6dfe71-dcea-482b-baa3-d1f3d50b3388
 -- title:

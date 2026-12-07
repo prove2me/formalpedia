@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_75.hex_df.Thm_BindingEntChannels_theorem_characterization
 -- name    : BindingEntChannels.theorem_characterization
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:42:13.997409+00:00
 -- url     : https://prove2.me/theorems/75dfd56e-6e04-4a6d-8bc0-fa986beb21fd
 -- title:

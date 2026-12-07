@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c1.hex_5a.Def_AvgCaseTI_Supplement_Halts4
 -- name    : AvgCaseTI_Supplement_Halts4
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T11:29:07.849206+00:00
 -- url     : https://prove2.me/theorems/c15ae388-6088-40bb-a2ea-f4f3ab107f6f
 -- title:

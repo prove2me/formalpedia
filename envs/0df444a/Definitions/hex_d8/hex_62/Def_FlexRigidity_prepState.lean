@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d8.hex_62.Def_FlexRigidity_prepState
 -- name    : FlexRigidity_prepState
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:24:45.216554+00:00
 -- url     : https://prove2.me/theorems/d862e0a6-3264-4940-90c9-0c8b28ab58e3
 -- title:

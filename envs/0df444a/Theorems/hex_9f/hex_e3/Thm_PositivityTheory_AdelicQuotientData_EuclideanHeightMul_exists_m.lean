@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_e3.Thm_PositivityTheory_AdelicQuotientData_EuclideanHeightMul_exists_m
 -- name    : PositivityTheory.AdelicQuotientData.EuclideanHeightMul.exists_m
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:30:04.75348+00:00
 -- url     : https://prove2.me/theorems/9fe3501c-3ff6-5d7c-9dea-22557ae170f4

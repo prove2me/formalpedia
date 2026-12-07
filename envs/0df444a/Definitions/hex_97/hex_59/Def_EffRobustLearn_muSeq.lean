@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_97.hex_59.Def_EffRobustLearn_muSeq
 -- name    : EffRobustLearn_muSeq
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:36:22.075197+00:00
 -- url     : https://prove2.me/theorems/97594fcf-6173-43e2-8693-aa07543c2b01
 -- title:

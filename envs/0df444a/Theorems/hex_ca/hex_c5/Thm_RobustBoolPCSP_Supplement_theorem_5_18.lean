@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ca.hex_c5.Thm_RobustBoolPCSP_Supplement_theorem_5_18
 -- name    : RobustBoolPCSP.Supplement.theorem_5_18
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T01:33:11.203705+00:00
 -- url     : https://prove2.me/theorems/cac5b39d-23a2-4663-b505-60911aac6566
 -- title:

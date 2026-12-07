@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_70.hex_87.Thm_AddXnor_Supplement_theorem_4
 -- name    : AddXnor.Supplement.theorem_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-17T01:32:40.847455+00:00
 -- url     : https://prove2.me/theorems/708736c7-eba9-47d7-b1eb-63aa564c2c2b
 -- title:

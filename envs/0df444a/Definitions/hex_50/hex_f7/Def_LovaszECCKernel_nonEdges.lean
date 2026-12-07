@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_50.hex_f7.Def_LovaszECCKernel_nonEdges
 -- name    : LovaszECCKernel_nonEdges
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:54:43.100592+00:00
 -- url     : https://prove2.me/theorems/50f79988-5eac-46dc-9bf0-b89c8412e33f
 -- title:

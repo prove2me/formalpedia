@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_c3.Thm_GlobalTheory_FrameTransport_IntSwap_toFinE_mem_intAd
 -- name    : GlobalTheory.FrameTransport.IntSwap.toFinE_mem_intAd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:35:16.944465+00:00
 -- url     : https://prove2.me/theorems/31c34c52-403d-5d77-b8db-1fece778722c

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_70.hex_90.Def_DelayedGamesMAO_sigmaMax
 -- name    : DelayedGamesMAO_sigmaMax
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:25:43.36243+00:00
 -- url     : https://prove2.me/theorems/7090f054-c51d-463c-8961-dcc7dd6a8b63
 -- title:

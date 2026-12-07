@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_cf.hex_d6.Def_BetheKS_treeVertexField
 -- name    : BetheKS_treeVertexField
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:36:24.069598+00:00
 -- url     : https://prove2.me/theorems/cfd671c6-b6ac-4800-be30-ad276dfce79c
 -- title:

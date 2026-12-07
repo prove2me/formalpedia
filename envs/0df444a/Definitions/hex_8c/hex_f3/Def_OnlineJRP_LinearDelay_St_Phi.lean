@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_8c.hex_f3.Def_OnlineJRP_LinearDelay_St_Phi
 -- name    : OnlineJRP_LinearDelay_St_Phi
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T07:53:44.954334+00:00
 -- url     : https://prove2.me/theorems/8cf31c77-94bb-491f-8cbe-1ca4403749d8
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_cc.hex_7a.Def_CoupledLearning_Prof
 -- name    : CoupledLearning_Prof
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:37:27.258886+00:00
 -- url     : https://prove2.me/theorems/cc7aec6e-1fb6-4e14-aae3-4704fcc1f35f
 -- title:

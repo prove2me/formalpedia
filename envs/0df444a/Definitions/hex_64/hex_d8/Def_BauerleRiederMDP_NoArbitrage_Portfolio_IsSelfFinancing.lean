@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_64.hex_d8.Def_BauerleRiederMDP_NoArbitrage_Portfolio_IsSelfFinancing
 -- name    : BauerleRiederMDP_NoArbitrage_Portfolio_IsSelfFinancing
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:25:25.992821+00:00
 -- url     : https://prove2.me/theorems/64d86592-b702-41d3-9989-bcf0e6f0ab4c
 -- title:

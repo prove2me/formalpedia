@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_19.hex_f3.Thm_AuditEvasion_theorem_2
 -- name    : AuditEvasion.theorem_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:29:38.027027+00:00
 -- url     : https://prove2.me/theorems/19f328ab-5f6e-4f42-913d-83c806f3b248
 -- title:

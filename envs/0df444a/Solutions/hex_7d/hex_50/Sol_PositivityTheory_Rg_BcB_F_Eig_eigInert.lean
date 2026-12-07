@@ -1,0 +1,29 @@
+-- Prove2me | solution 1 for PositivityTheory.Rg.BcB.F.Eig.eigInert
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-1
+-- created : 2026-12-06T23:09:13.428627+00:00
+-- url     : https://prove2.me/submissions/1ea4c2f1-2e49-4fe4-a8ef-724fed391117
+
+import Definitions.hex_4c.hex_47.Def_Development_WeilBound_RepresentationTheoryGL_ArchimedeanBaseChange_ArchimedeanBaseChangeProof_SatakeExponents_UniformizerValuations_InertEigenvalues_AbsEigB
+import Definitions.hex_8a.hex_ce.Def_Development_WeilBound_RepresentationTheoryGL_ArchimedeanBaseChange_ArchimedeanBaseChangeProof_SatakeExponents_UniformizerValuations_InertEigenvalues_HeckeSumP
+import Definitions.hex_d8.hex_4a.Def_Development_WeilBound_RepresentationTheoryGL_ArchimedeanBaseChange_ArchimedeanBaseChangeProof_SatakeExponents_UniformizerValuations_InertEigenvalues_IndexUA
+import Definitions.hex_14.hex_26.Def_Development_WeilBound_RepresentationTheoryGL_ArchimedeanBaseChange_ArchimedeanBaseChangeProof_SatakeExponents_UniformizerValuations_InertEigenvalues_AdmissibleTransport
+import Definitions.hex_bb.hex_cf.Def_Development_WeilBound_RepresentationTheoryGL_ArchimedeanBaseChange_ArchimedeanBaseChangeProof_SatakeExponents_UniformizerValuations_InertEigenvalues_EigInert
+import Theorems.hex_2a.hex_a2.Thm_PositivityTheory_Rg_BcB_F_Eig_absEig
+import Theorems.hex_46.hex_df.Thm_PositivityTheory_Rg_BcB_F_Eig_eigInertOf
+import Theorems.hex_ec.hex_ec.Thm_PositivityTheory_Rg_BcB_F_Eig_heckeSum
+import Theorems.hex_81.hex_d2.Thm_PositivityTheory_Rg_BcB_F_Eig_indexU
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open PositivityTheory PositivityTheory.Rg PositivityTheory.Rg.BcB PositivityTheory.Rg.BcB.F PositivityTheory.Rg.BcB.F.Eig
+namespace PositivityTheory.Rg.BcB.F.Eig
+theorem _root_.solution : EigInert := eigInertOf absEig heckeSum indexU
+end PositivityTheory.Rg.BcB.F.Eig

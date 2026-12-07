@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_1a.hex_49.Def_DynTargetMV_Market_Hpremium
 -- name    : DynTargetMV_Market_Hpremium
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:39:51.327683+00:00
 -- url     : https://prove2.me/theorems/1a49f688-758f-470c-adcd-87418e78ed31
 -- title:

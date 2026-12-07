@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7c.hex_db.Def_RoundOptVSS_Supplement_KeyUniform
 -- name    : RoundOptVSS_Supplement_KeyUniform
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T12:11:14.871879+00:00
 -- url     : https://prove2.me/theorems/7cdba0a6-a9f5-42ab-bc5b-7f476c413f7b
 -- title:

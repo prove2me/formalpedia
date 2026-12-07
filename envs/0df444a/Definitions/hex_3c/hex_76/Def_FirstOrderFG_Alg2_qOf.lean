@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3c.hex_76.Def_FirstOrderFG_Alg2_qOf
 -- name    : FirstOrderFG_Alg2_qOf
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:50:31.109526+00:00
 -- url     : https://prove2.me/theorems/3c767e50-4990-48f5-aaa5-fb919c6e465c
 -- title:

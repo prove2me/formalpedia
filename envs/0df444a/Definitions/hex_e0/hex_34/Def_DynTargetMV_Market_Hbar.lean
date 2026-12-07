@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e0.hex_34.Def_DynTargetMV_Market_Hbar
 -- name    : DynTargetMV_Market_Hbar
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:39:54.495082+00:00
 -- url     : https://prove2.me/theorems/e0344dcc-1f5c-4cc8-b63f-bb3a82af33c3
 -- title:

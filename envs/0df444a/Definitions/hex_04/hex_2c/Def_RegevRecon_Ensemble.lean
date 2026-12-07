@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_04.hex_2c.Def_RegevRecon_Ensemble
 -- name    : RegevRecon_Ensemble
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:03:58.678002+00:00
 -- url     : https://prove2.me/theorems/042c6c29-d890-47cb-a073-d2d4c27e20d7
 -- title:

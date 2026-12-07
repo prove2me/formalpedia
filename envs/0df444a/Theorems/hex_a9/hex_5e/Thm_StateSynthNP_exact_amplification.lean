@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_a9.hex_5e.Thm_StateSynthNP_exact_amplification
 -- name    : StateSynthNP.exact_amplification
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-12T06:48:49.436287+00:00
 -- url     : https://prove2.me/theorems/a95ea9a1-9075-450a-a96a-7203182ee2af
 -- title:

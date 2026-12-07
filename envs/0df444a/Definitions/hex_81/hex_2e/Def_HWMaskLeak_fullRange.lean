@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_81.hex_2e.Def_HWMaskLeak_fullRange
 -- name    : HWMaskLeak_fullRange
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:30:59.787911+00:00
 -- url     : https://prove2.me/theorems/812e79e5-83b5-4ab8-b4ec-460646ed939e
 -- title:

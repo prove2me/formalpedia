@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_da.hex_98.Def_SpatialSorting_vol
 -- name    : SpatialSorting_vol
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:42:43.405091+00:00
 -- url     : https://prove2.me/theorems/da986f44-16a0-44af-b979-8069eefd8a1f
 -- title:

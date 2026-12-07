@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_60.hex_27.Thm_QMAPlusGap_theorem_12
 -- name    : QMAPlusGap.theorem_12
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T04:09:57.262209+00:00
 -- url     : https://prove2.me/theorems/6027d216-e100-4ca9-a47e-b449e1f1e9cb
 -- title:

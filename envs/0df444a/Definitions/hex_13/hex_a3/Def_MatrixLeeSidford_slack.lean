@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_13.hex_a3.Def_MatrixLeeSidford_slack
 -- name    : MatrixLeeSidford_slack
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:30:13.582303+00:00
 -- url     : https://prove2.me/theorems/13a3276a-b087-4864-be42-035735e58551
 -- title:

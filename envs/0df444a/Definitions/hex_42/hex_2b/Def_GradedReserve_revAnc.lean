@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_42.hex_2b.Def_GradedReserve_revAnc
 -- name    : GradedReserve_revAnc
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:33:42.777473+00:00
 -- url     : https://prove2.me/theorems/422b3558-9a36-4ac3-b2b3-2c8f581c37c6
 -- title:

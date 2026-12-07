@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_a6.hex_f3.Thm_MultiplayerNoCollision_expected_regret_explicit
 -- name    : MultiplayerNoCollision.expected_regret_explicit
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:24:28.825325+00:00
 -- url     : https://prove2.me/theorems/a6f32de2-75ec-4c9f-ad95-af6b7f391625
 -- title:

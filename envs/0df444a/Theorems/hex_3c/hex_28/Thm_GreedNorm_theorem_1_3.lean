@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_3c.hex_28.Thm_GreedNorm_theorem_1_3
 -- name    : GreedNorm.theorem_1_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T21:48:22.093129+00:00
 -- url     : https://prove2.me/theorems/3c28b14b-f640-4c9d-a67b-58d472a5cbf8
 -- title:

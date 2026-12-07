@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_fc.hex_7b.Thm_FoundationsRL_DECExamples_proposition_15
 -- name    : FoundationsRL.DECExamples.proposition_15
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:23:27.614123+00:00
 -- url     : https://prove2.me/theorems/fc7bec15-c183-40ca-b953-9744597f1930
 -- title:

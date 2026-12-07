@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_03.Thm_Formalism_L2_GlobalTheoryTheory_Br_chiTors
 -- name    : Formalism.L2.GlobalTheoryTheory.Br.chiTors
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:20:11.537996+00:00
 -- url     : https://prove2.me/theorems/5803c742-b5fa-5332-a101-3926fc9f0817

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a7.hex_a1.Def_KarpLiptonOM_OUM
 -- name    : KarpLiptonOM_OUM
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:48:45.639313+00:00
 -- url     : https://prove2.me/theorems/a7a1b5fb-e8ce-4359-a06a-4c09ad5d6c8d
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ea.hex_82.Def_QuadBogolyubov_quadBias
 -- name    : QuadBogolyubov_quadBias
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:04:03.651972+00:00
 -- url     : https://prove2.me/theorems/ea822d6e-878d-4645-bf14-9c3f8ed081e6
 -- title:

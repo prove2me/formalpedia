@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_96.hex_bf.Def_KMPMixing_Supplement_perfectMatching
 -- name    : KMPMixing_Supplement_perfectMatching
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T02:52:14.591613+00:00
 -- url     : https://prove2.me/theorems/96bf7cc9-b6c5-4a51-afe8-4a4c7f01519b
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_7c.hex_f9.Thm_GaussianSweep_Supplement_theorem_3_6
 -- name    : GaussianSweep.Supplement.theorem_3_6
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T04:39:50.930648+00:00
 -- url     : https://prove2.me/theorems/7cf98f63-1b51-4df4-9335-52d9153bfbfb
 -- title:

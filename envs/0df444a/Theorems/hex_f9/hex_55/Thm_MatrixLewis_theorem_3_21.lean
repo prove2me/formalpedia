@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_f9.hex_55.Thm_MatrixLewis_theorem_3_21
 -- name    : MatrixLewis.theorem_3_21
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T03:10:26.795576+00:00
 -- url     : https://prove2.me/theorems/f955a473-d4cb-40bb-8b88-b96859e83b7b
 -- title:

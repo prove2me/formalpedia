@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c7.hex_92.Def_RestrictedDec_INDCPA
 -- name    : RestrictedDec_INDCPA
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T12:53:38.268145+00:00
 -- url     : https://prove2.me/theorems/c792b5f1-c20f-4823-85b9-c30a0bd933ea
 -- title:

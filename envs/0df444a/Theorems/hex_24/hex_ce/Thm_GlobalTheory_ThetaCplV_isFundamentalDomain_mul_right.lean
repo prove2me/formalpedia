@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_ce.Thm_GlobalTheory_ThetaCplV_isFundamentalDomain_mul_right
 -- name    : GlobalTheory.ThetaCplV.isFundamentalDomain_mul_right
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:16:39.378665+00:00
 -- url     : https://prove2.me/theorems/24ce7946-9f5f-5347-bf99-2c18e7d322a4

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_3b.Thm_PositivityTheory_RL_Up_fock_data
 -- name    : PositivityTheory.RL.Up.fock_data
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T03:20:25.842533+00:00
 -- url     : https://prove2.me/theorems/d13bb035-1677-50ae-8d47-6533c7186bab

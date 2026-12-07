@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ed.hex_f1.Def_LCPlanarSteiner_IsRegion
 -- name    : LCPlanarSteiner_IsRegion
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T17:03:18.386401+00:00
 -- url     : https://prove2.me/theorems/edf10e4c-2a97-4853-80c3-8952b6afad1e
 -- title:

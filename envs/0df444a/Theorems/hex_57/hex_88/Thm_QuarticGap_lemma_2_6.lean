@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_57.hex_88.Thm_QuarticGap_lemma_2_6
 -- name    : QuarticGap.lemma_2_6
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:46:21.21192+00:00
 -- url     : https://prove2.me/theorems/578814e6-ba54-407c-ab76-ea8b705f255c
 -- title:

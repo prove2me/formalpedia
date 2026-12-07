@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_97.hex_e5.Def_DynHaussler_nCount
 -- name    : DynHaussler_nCount
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:34:38.057609+00:00
 -- url     : https://prove2.me/theorems/97e5dfaf-d8c4-4251-919b-50d51ae40572
 -- title:

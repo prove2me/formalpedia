@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_73.hex_09.Def_OptTwoSrcExt_IsBoolDisperser
 -- name    : OptTwoSrcExt_IsBoolDisperser
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T20:24:29.066909+00:00
 -- url     : https://prove2.me/theorems/730901d6-4422-4e78-888d-8ae587ca19f1
 -- title:

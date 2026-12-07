@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_f8.Thm_GlobalTheory_DownLift_SplitGen_halfVac_heis_off
 -- name    : GlobalTheory.DownLift.SplitGen.halfVac_heis_off
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:30:40.760205+00:00
 -- url     : https://prove2.me/theorems/8ff84b78-4729-5a02-b5d4-a6fb7514ceaa

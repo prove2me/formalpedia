@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_36.hex_e6.Thm_SatisficingTS_condMutualInfo_benchmark_hist_eq_zero
 -- name    : SatisficingTS.condMutualInfo_benchmark_hist_eq_zero
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:24:27.348722+00:00
 -- url     : https://prove2.me/theorems/36e626d1-51ae-4a0b-9252-4010d740bc24
 -- title:

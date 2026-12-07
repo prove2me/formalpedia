@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_11.hex_45.Def_UniqueOptScores_SimultaneousHierarchy
 -- name    : UniqueOptScores_SimultaneousHierarchy
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T07:30:59.561207+00:00
 -- url     : https://prove2.me/theorems/11452e7e-f669-4c3d-9a23-94f8ad222327
 -- title:

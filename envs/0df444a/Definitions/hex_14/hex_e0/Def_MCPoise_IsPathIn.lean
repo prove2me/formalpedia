@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_14.hex_e0.Def_MCPoise_IsPathIn
 -- name    : MCPoise_IsPathIn
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:25:48.309538+00:00
 -- url     : https://prove2.me/theorems/14e0ee03-a908-431a-9ff8-d447d80350cb
 -- title:

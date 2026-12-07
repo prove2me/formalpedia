@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_2e.hex_d8.Thm_QuarticGap_Supplement_theorem_3_10
 -- name    : QuarticGap.Supplement.theorem_3_10
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T01:54:22.208514+00:00
 -- url     : https://prove2.me/theorems/2ed84068-5b19-4417-ad1c-8af06dc66fc3
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_12.hex_23.Def_ObliviousRSP_maxEnt
 -- name    : ObliviousRSP_maxEnt
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T15:21:05.246983+00:00
 -- url     : https://prove2.me/theorems/12236116-b721-4020-ba22-e7eaf88e4b04
 -- title:

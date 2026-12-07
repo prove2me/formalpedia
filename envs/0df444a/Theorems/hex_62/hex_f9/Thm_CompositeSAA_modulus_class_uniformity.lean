@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_62.hex_f9.Thm_CompositeSAA_modulus_class_uniformity
 -- name    : CompositeSAA.modulus_class_uniformity
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:32:37.858994+00:00
 -- url     : https://prove2.me/theorems/62f99f08-793b-4479-9bd1-6e048deef1aa
 -- title:

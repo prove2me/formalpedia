@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_1b.hex_79.Def_NashOrTriangle_IsMarginTriangle
 -- name    : NashOrTriangle_IsMarginTriangle
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T21:43:34.857929+00:00
 -- url     : https://prove2.me/theorems/1b7956cc-cd40-4ebc-ba83-32663bf89f63
 -- title:

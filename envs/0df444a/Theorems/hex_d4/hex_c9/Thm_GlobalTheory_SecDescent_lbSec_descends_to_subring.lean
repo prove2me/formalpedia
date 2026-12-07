@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_c9.Thm_GlobalTheory_SecDescent_lbSec_descends_to_subring
 -- name    : GlobalTheory.SecDescent.lbSec_descends_to_subring
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:55:09.219477+00:00
 -- url     : https://prove2.me/theorems/d4c9b202-adb0-5493-83f1-3e99f52fc3db

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_17.hex_23.Def_MultiServerAppt_Y
 -- name    : MultiServerAppt_Y
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T18:59:07.391612+00:00
 -- url     : https://prove2.me/theorems/172309ea-610f-4c5c-b885-c4a6fad65747
 -- title:

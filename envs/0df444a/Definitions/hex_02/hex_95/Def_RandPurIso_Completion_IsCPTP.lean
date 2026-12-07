@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_02.hex_95.Def_RandPurIso_Completion_IsCPTP
 -- name    : RandPurIso_Completion_IsCPTP
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:26:23.510775+00:00
 -- url     : https://prove2.me/theorems/0295922a-3158-45e2-a587-146947461292
 -- title:

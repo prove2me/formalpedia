@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ce.hex_80.Def_GeoSemialgCSP_fiber
 -- name    : GeoSemialgCSP_fiber
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:46:59.574454+00:00
 -- url     : https://prove2.me/theorems/ce804b1e-38f0-44c5-8921-d3b87d0f6f68
 -- title:

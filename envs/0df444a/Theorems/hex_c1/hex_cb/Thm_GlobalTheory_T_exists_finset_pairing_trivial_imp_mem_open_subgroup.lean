@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_cb.Thm_GlobalTheory_T_exists_finset_pairing_trivial_imp_mem_open_subgroup
 -- name    : GlobalTheory.T.exists_finset_pairing_trivial_imp_mem_open_subgroup
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T07:20:25.036369+00:00
 -- url     : https://prove2.me/theorems/c1cb86fd-b138-58fa-b695-c5ece4f635c5

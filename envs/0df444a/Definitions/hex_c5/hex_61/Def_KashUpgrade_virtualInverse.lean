@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c5.hex_61.Def_KashUpgrade_virtualInverse
 -- name    : KashUpgrade_virtualInverse
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:21:13.571038+00:00
 -- url     : https://prove2.me/theorems/c561a586-095a-4be0-b47a-d7ee31267ea8
 -- title:

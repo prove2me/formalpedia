@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ea.hex_04.Def_ParetoNCSched_complTime
 -- name    : ParetoNCSched_complTime
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T03:05:17.527541+00:00
 -- url     : https://prove2.me/theorems/ea04215e-f678-4ee0-978b-36998198ad92
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_8f.hex_22.Thm_MonoidProdQ_Supplement_theorem_33
 -- name    : MonoidProdQ.Supplement.theorem_33
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T11:20:37.494369+00:00
 -- url     : https://prove2.me/theorems/8f22d1df-20a9-4f78-a810-be93332ffaad
 -- title:

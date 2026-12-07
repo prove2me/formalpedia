@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b3.hex_14.Def_AnchoredEP_trialDisp
 -- name    : AnchoredEP_trialDisp
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:37:49.60554+00:00
 -- url     : https://prove2.me/theorems/b3144393-fcd1-4507-a333-80471cc53a03
 -- title:

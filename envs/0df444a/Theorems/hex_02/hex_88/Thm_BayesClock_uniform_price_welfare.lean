@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_02.hex_88.Thm_BayesClock_uniform_price_welfare
 -- name    : BayesClock.uniform_price_welfare
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:13:56.860471+00:00
 -- url     : https://prove2.me/theorems/0288a72b-0ca6-4674-aa58-1c6ee0938b55
 -- title:

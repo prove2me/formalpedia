@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2b.hex_cd.Thm_CompanionTheory_ThKR_inv_mem_minimal_parabolic
 -- name    : CompanionTheory.ThKR.inv_mem_minimal_parabolic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-05T21:17:40.04659+00:00
 -- url     : https://prove2.me/theorems/2bcd4c66-96e6-5378-b435-f100839ca329

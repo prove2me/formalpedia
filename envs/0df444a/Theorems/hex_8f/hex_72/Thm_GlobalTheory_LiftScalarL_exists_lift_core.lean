@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_72.Thm_GlobalTheory_LiftScalarL_exists_lift_core
 -- name    : GlobalTheory.LiftScalarL.exists_lift_core
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:43:33.084595+00:00
 -- url     : https://prove2.me/theorems/8f72345f-e159-5c87-8722-8961e2def09f

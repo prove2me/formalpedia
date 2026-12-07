@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f4.hex_4b.Def_JRCurvedQFT_SharpTime_IsGaussianField
 -- name    : JRCurvedQFT_SharpTime_IsGaussianField
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T18:38:46.697699+00:00
 -- url     : https://prove2.me/theorems/f44b0ead-84ba-424e-b068-26863411b948
 -- title:

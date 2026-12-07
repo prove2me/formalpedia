@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_18.hex_61.Def_StretchDepth_Qset
 -- name    : StretchDepth_Qset
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:07:02.671439+00:00
 -- url     : https://prove2.me/theorems/1861935a-b005-4e40-b29e-f695a8f80743
 -- title:

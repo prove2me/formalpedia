@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b2.hex_4c.Thm_GlobalTheory_TamePartR_isTame_partR
 -- name    : GlobalTheory.TamePartR.isTame_partR
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:17:46.360887+00:00
 -- url     : https://prove2.me/theorems/b24c40c4-b07a-5e05-a06f-6cc11f32c4bb

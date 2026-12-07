@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_5f.Thm_GlobalTheory_TempSat_norm_eq_one_of_isTemperedGL
 -- name    : GlobalTheory.TempSat.norm_eq_one_of_isTemperedGL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T03:26:09.611433+00:00
 -- url     : https://prove2.me/theorems/f55faaa6-8cb3-5c3d-b7bd-6aff28ca2531

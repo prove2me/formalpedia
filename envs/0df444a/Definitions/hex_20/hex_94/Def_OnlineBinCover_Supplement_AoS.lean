@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_20.hex_94.Def_OnlineBinCover_Supplement_AoS
 -- name    : OnlineBinCover_Supplement_AoS
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T23:34:29.666745+00:00
 -- url     : https://prove2.me/theorems/20944764-a497-488e-935d-a2cda0a909aa
 -- title:

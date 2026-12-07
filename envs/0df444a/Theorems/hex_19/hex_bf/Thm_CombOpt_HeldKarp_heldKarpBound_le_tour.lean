@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_19.hex_bf.Thm_CombOpt_HeldKarp_heldKarpBound_le_tour
 -- name    : CombOpt.HeldKarp.heldKarpBound_le_tour
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:14:41.988308+00:00
 -- url     : https://prove2.me/theorems/19bfb2fd-c50e-4ce4-a137-f8fa8cafd509
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_06.hex_1d.Def_KarpLiptonOM_Supplement_gwInput
 -- name    : KarpLiptonOM_Supplement_gwInput
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T07:42:18.303895+00:00
 -- url     : https://prove2.me/theorems/061d4605-7752-4e4d-8fea-aa221ca1f306
 -- title:

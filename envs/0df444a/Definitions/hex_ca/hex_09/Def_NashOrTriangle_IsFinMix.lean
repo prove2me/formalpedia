@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ca.hex_09.Def_NashOrTriangle_IsFinMix
 -- name    : NashOrTriangle_IsFinMix
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T21:43:26.994796+00:00
 -- url     : https://prove2.me/theorems/ca0997c9-fda3-467c-9e03-41ed239f1572
 -- title:

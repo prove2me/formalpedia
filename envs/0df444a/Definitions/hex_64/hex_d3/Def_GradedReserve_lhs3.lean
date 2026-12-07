@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_64.hex_d3.Def_GradedReserve_lhs3
 -- name    : GradedReserve_lhs3
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:33:07.467013+00:00
 -- url     : https://prove2.me/theorems/64d3ff5f-7f8f-4cee-91bc-087598b50f9b
 -- title:

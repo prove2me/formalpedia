@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_e9.hex_89.Thm_TolProdTest_eq_56
 -- name    : TolProdTest.eq_56
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T03:26:42.637085+00:00
 -- url     : https://prove2.me/theorems/e9894ef5-9720-4abb-99d5-78c8539fe260
 -- title:

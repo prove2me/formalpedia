@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_7d.Thm_RoughSurfaceScattering_upper_double_layer_interior_estimate
 -- name    : RoughSurfaceScattering.upper_double_layer_interior_estimate
--- status  : Open
+-- status  : Proved
 -- author  : @もち
 -- created : 2026-12-04T08:27:58.025483+00:00
 -- url     : https://prove2.me/theorems/077d9552-3266-5d71-9a93-a05aa4f77321

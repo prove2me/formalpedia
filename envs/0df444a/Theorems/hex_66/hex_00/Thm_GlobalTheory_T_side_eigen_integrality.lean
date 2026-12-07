@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_00.Thm_GlobalTheory_T_side_eigen_integrality
 -- name    : GlobalTheory.T.side_eigen_integrality
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-05T19:11:32.782291+00:00
 -- url     : https://prove2.me/theorems/66002c37-04da-553f-a4a0-286f47886fd7

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_97.hex_62.Def_PlantedSubgraphLD_IsDivisible
 -- name    : PlantedSubgraphLD_IsDivisible
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T07:20:56.907119+00:00
 -- url     : https://prove2.me/theorems/976290f0-9888-4ae0-ae61-f53be90db248
 -- title:

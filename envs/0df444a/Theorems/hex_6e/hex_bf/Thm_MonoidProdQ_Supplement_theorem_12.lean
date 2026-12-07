@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_6e.hex_bf.Thm_MonoidProdQ_Supplement_theorem_12
 -- name    : MonoidProdQ.Supplement.theorem_12
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T11:13:39.242991+00:00
 -- url     : https://prove2.me/theorems/6ebfa589-94c7-4dfd-bd4f-9fe544bbd127
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_2a.hex_9d.Def_OptTwoSrcExt_Supplement_IsRectPartition
 -- name    : OptTwoSrcExt_Supplement_IsRectPartition
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T08:36:30.745291+00:00
 -- url     : https://prove2.me/theorems/2a9d912a-d348-436d-9cfc-6a52be217383
 -- title:

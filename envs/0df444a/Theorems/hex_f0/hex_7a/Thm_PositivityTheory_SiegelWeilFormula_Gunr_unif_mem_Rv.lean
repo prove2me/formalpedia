@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_7a.Thm_PositivityTheory_SiegelWeilFormula_Gunr_unif_mem_Rv
 -- name    : PositivityTheory.SiegelWeilFormula.Gunr.unif_mem_Rv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:36:14.53556+00:00
 -- url     : https://prove2.me/theorems/f07a5d0a-1c27-5612-add6-e4bc34985038

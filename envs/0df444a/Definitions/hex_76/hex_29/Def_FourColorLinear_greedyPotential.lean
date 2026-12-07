@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_76.hex_29.Def_FourColorLinear_greedyPotential
 -- name    : FourColorLinear_greedyPotential
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:52:02.756536+00:00
 -- url     : https://prove2.me/theorems/76293541-75ab-4341-8f59-9ab6196dae14
 -- title:

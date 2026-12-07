@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_8d.hex_8f.Def_NashOrTriangle_IsMultisetSize
 -- name    : NashOrTriangle_IsMultisetSize
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T21:43:32.988901+00:00
 -- url     : https://prove2.me/theorems/8d8fb200-a6fa-4be0-b93a-f7868aafc365
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_1f.Thm_GlobalTheory_JointHarm_invT_mem_KC
 -- name    : GlobalTheory.JointHarm.invT_mem_KC
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:41:30.330626+00:00
 -- url     : https://prove2.me/theorems/ed1f7479-2a3e-5b40-b60d-fc5a7a5a4e33

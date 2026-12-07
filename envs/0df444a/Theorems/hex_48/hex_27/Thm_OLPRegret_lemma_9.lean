@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_48.hex_27.Thm_OLPRegret_lemma_9
 -- name    : OLPRegret.lemma_9
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T14:04:16.683562+00:00
 -- url     : https://prove2.me/theorems/48273dbc-b143-4bfb-ba1e-f43b9abb64c7
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_68.hex_69.Def_CombOpt_MinCut_CapGraph_IsMinCut
 -- name    : CombOpt_MinCut_CapGraph_IsMinCut
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:01:55.036285+00:00
 -- url     : https://prove2.me/theorems/68691047-d6b4-45bd-89e2-326fed840230
 -- title:

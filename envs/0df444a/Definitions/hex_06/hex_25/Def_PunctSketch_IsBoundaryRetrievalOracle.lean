@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_06.hex_25.Def_PunctSketch_IsBoundaryRetrievalOracle
 -- name    : PunctSketch_IsBoundaryRetrievalOracle
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:43:46.502192+00:00
 -- url     : https://prove2.me/theorems/06252aed-1ead-4bf8-be17-1fd2f242c4b0
 -- title:

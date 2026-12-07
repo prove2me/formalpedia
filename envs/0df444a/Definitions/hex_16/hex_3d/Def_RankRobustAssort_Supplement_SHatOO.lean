@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_16.hex_3d.Def_RankRobustAssort_Supplement_SHatOO
 -- name    : RankRobustAssort_Supplement_SHatOO
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-27T03:35:28.255808+00:00
 -- url     : https://prove2.me/theorems/163d9028-483d-4e43-a246-20a1e21c9128
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b7.hex_85.Def_BeyondDS_Sig
 -- name    : BeyondDS_Sig
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:06:00.92806+00:00
 -- url     : https://prove2.me/theorems/b785d50d-961e-4a32-8e13-d643688f4100
 -- title:

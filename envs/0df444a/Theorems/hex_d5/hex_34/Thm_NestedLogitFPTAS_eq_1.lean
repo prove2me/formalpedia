@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_d5.hex_34.Thm_NestedLogitFPTAS_eq_1
 -- name    : NestedLogitFPTAS.eq_1
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:26:42.027006+00:00
 -- url     : https://prove2.me/theorems/d5341046-315d-4de0-95e4-ca80fc83520b
 -- title:

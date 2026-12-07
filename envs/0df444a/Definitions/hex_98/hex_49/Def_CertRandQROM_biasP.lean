@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_98.hex_49.Def_CertRandQROM_biasP
 -- name    : CertRandQROM_biasP
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:30:19.612262+00:00
 -- url     : https://prove2.me/theorems/984969ea-6749-4a81-b0c7-2b0f32db7700
 -- title:

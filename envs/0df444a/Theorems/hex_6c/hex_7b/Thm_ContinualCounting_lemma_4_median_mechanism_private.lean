@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_6c.hex_7b.Thm_ContinualCounting_lemma_4_median_mechanism_private
 -- name    : ContinualCounting.lemma_4_median_mechanism_private
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:45:02.467237+00:00
 -- url     : https://prove2.me/theorems/6c7b7e27-8978-42ab-b22f-13b7da5bd4b0
 -- title:

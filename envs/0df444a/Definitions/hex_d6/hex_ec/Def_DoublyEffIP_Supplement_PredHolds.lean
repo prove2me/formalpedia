@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d6.hex_ec.Def_DoublyEffIP_Supplement_PredHolds
 -- name    : DoublyEffIP_Supplement_PredHolds
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T01:31:50.007786+00:00
 -- url     : https://prove2.me/theorems/d6ec04c7-d77f-42a5-8648-9fcce41227da
 -- title:

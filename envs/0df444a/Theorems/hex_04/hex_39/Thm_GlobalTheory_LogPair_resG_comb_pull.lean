@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_39.Thm_GlobalTheory_LogPair_resG_comb_pull
 -- name    : GlobalTheory.LogPair.resG_comb_pull
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:45:31.816924+00:00
 -- url     : https://prove2.me/theorems/0439b38b-d445-5d3d-be29-9935d3b43811

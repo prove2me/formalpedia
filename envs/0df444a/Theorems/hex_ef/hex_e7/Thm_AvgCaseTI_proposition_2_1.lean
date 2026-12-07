@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ef.hex_e7.Thm_AvgCaseTI_proposition_2_1
 -- name    : AvgCaseTI.proposition_2_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:42:16.724208+00:00
 -- url     : https://prove2.me/theorems/efe73a59-703f-443d-ad17-18c59976649f
 -- title:

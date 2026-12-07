@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9c.hex_87.Def_GaussDiffSVP_singleBudget
 -- name    : GaussDiffSVP_singleBudget
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T22:00:46.492455+00:00
 -- url     : https://prove2.me/theorems/9c879530-f556-4ad4-8344-9c201c5674d4
 -- title:

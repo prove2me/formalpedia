@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_eb.hex_5e.Def_GroupIsoPoly_enc3TI
 -- name    : GroupIsoPoly_enc3TI
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T02:53:30.469018+00:00
 -- url     : https://prove2.me/theorems/eb5e013b-a1c8-499e-a732-3c29e9c324da
 -- title:

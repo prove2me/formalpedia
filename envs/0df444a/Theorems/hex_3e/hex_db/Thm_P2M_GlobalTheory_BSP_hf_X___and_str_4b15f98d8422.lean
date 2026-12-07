@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_db.Thm_P2M_GlobalTheory_BSP_hf_X___and_str_4b15f98d8422
 -- name    : P2M_GlobalTheory_BSP_hf_X___and_str_4b15f98d8422
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:27:17.487961+00:00
 -- url     : https://prove2.me/theorems/3edb04d6-8e15-53ae-b0b4-3db31b51503e

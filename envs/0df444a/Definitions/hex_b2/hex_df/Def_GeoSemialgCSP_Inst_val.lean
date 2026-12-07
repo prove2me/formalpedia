@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b2.hex_df.Def_GeoSemialgCSP_Inst_val
 -- name    : GeoSemialgCSP_Inst_val
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:48:15.56978+00:00
 -- url     : https://prove2.me/theorems/b2dfd936-99d1-4e59-9d21-5de3ca622be9
 -- title:

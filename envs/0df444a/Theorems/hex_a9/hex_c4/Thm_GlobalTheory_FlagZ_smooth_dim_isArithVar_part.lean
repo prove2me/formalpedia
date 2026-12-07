@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_c4.Thm_GlobalTheory_FlagZ_smooth_dim_isArithVar_part
 -- name    : GlobalTheory.FlagZ.smooth_dim_isArithVar_part
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T00:36:28.245907+00:00
 -- url     : https://prove2.me/theorems/a9c452b6-815f-5f6b-981b-dbb2cc7e2287

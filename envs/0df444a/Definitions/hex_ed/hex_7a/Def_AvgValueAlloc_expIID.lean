@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ed.hex_7a.Def_AvgValueAlloc_expIID
 -- name    : AvgValueAlloc_expIID
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T11:39:12.828415+00:00
 -- url     : https://prove2.me/theorems/ed7a3cc8-96e2-4c83-a353-662b67a4d24b
 -- title:

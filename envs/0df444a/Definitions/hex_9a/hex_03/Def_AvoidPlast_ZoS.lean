@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9a.hex_03.Def_AvoidPlast_ZoS
 -- name    : AvoidPlast_ZoS
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T06:37:26.302754+00:00
 -- url     : https://prove2.me/theorems/9a03cba6-754a-4c31-82d5-23d72924695c
 -- title:

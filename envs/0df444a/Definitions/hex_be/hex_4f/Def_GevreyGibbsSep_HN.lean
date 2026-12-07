@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_be.hex_4f.Def_GevreyGibbsSep_HN
 -- name    : GevreyGibbsSep_HN
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T16:39:52.535921+00:00
 -- url     : https://prove2.me/theorems/be4f631d-7348-4498-91a4-5e0de597e94d
 -- title:

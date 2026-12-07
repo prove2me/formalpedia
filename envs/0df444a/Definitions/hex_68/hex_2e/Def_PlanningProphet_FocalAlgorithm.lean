@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_68.hex_2e.Def_PlanningProphet_FocalAlgorithm
 -- name    : PlanningProphet_FocalAlgorithm
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:12:35.648041+00:00
 -- url     : https://prove2.me/theorems/682e1015-63a2-465e-bc7d-b7847a7faa33
 -- title:

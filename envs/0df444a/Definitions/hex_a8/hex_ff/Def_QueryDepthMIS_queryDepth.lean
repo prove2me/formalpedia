@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a8.hex_ff.Def_QueryDepthMIS_queryDepth
 -- name    : QueryDepthMIS_queryDepth
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T22:31:49.347044+00:00
 -- url     : https://prove2.me/theorems/a8ff3a17-cf0c-4ee8-bad7-a59155a7b894
 -- title:

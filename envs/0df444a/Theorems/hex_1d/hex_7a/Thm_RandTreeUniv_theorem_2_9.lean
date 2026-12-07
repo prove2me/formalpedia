@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_1d.hex_7a.Thm_RandTreeUniv_theorem_2_9
 -- name    : RandTreeUniv.theorem_2_9
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T23:11:12.35526+00:00
 -- url     : https://prove2.me/theorems/1d7a2206-767a-4714-ad96-dc649392eded
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b7.hex_9b.Def_MatrixLeeSidford_Ladj
 -- name    : MatrixLeeSidford_Ladj
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:32:00.681418+00:00
 -- url     : https://prove2.me/theorems/b79b563f-2531-419b-88e8-893f2d78eaf5
 -- title:

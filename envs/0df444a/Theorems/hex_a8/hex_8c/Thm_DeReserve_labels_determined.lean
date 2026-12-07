@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_a8.hex_8c.Thm_DeReserve_labels_determined
 -- name    : DeReserve.labels_determined
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T20:23:20.303995+00:00
 -- url     : https://prove2.me/theorems/a88cee9b-5a4a-4e85-8695-fe52c7f398e0
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_cf.hex_95.Def_MatMulTimeLP_Supplement_LabeledRowQueryStructure
 -- name    : MatMulTimeLP_Supplement_LabeledRowQueryStructure
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-17T04:57:04.80482+00:00
 -- url     : https://prove2.me/theorems/cf95414d-db13-40b9-938a-531399565341
 -- title:

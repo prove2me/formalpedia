@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_38.hex_f6.Thm_CombOpt_MinCut_globalMinCut_eq_min_identify
 -- name    : CombOpt.MinCut.globalMinCut_eq_min_identify
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:02:49.942054+00:00
 -- url     : https://prove2.me/theorems/38f67f88-09db-47f1-aa59-38de08dff1e6
 -- title:

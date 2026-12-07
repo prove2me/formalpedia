@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_92.hex_9f.Def_PPSLattice_gadgetInv
 -- name    : PPSLattice_gadgetInv
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T22:32:50.617231+00:00
 -- url     : https://prove2.me/theorems/929f2f72-6cc6-4a23-a0e3-e41c7935653e
 -- title:

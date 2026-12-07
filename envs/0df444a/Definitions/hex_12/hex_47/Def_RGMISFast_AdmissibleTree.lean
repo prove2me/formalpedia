@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_12.hex_47.Def_RGMISFast_AdmissibleTree
 -- name    : RGMISFast_AdmissibleTree
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T11:28:42.219933+00:00
 -- url     : https://prove2.me/theorems/1247654d-361a-48ff-b044-39578dfeee99
 -- title:

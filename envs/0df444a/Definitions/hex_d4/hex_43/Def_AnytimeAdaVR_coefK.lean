@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d4.hex_43.Def_AnytimeAdaVR_coefK
 -- name    : AnytimeAdaVR_coefK
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:28:09.5431+00:00
 -- url     : https://prove2.me/theorems/d443c755-424d-44b8-91fd-e7eb30ff5f9e
 -- title:

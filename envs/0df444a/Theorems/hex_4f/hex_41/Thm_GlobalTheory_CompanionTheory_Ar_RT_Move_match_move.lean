@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_41.Thm_GlobalTheory_CompanionTheory_Ar_RT_Move_match_move
 -- name    : GlobalTheory.CompanionTheory.Ar.RT.Move.match_move
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:26:00.110148+00:00
 -- url     : https://prove2.me/theorems/4f415eb5-db16-51c6-a941-176827656f3e

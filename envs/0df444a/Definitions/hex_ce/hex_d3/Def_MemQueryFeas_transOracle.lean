@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ce.hex_d3.Def_MemQueryFeas_transOracle
 -- name    : MemQueryFeas_transOracle
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:36:34.152833+00:00
 -- url     : https://prove2.me/theorems/ced3c0ac-d035-49c3-a25b-d6391ed6676e
 -- title:

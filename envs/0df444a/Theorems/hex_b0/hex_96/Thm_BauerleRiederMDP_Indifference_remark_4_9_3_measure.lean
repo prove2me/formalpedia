@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_b0.hex_96.Thm_BauerleRiederMDP_Indifference_remark_4_9_3_measure
 -- name    : BauerleRiederMDP.Indifference.remark_4_9_3_measure
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:28:53.629942+00:00
 -- url     : https://prove2.me/theorems/b096db0b-dec6-4f4a-8025-23790f00738f
 -- title:

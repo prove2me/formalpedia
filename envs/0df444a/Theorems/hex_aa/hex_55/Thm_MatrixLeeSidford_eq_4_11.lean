@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_aa.hex_55.Thm_MatrixLeeSidford_eq_4_11
 -- name    : MatrixLeeSidford.eq_4_11
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:33:59.840297+00:00
 -- url     : https://prove2.me/theorems/aa55cf01-52d5-41f4-ae6c-eacc0cb6ef4c
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c2.hex_71.Def_NoPerfectRandComp_Supplement_gq
 -- name    : NoPerfectRandComp_Supplement_gq
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T10:06:51.310726+00:00
 -- url     : https://prove2.me/theorems/c2711d87-97a2-4a85-86f8-1cdab3915572
 -- title:

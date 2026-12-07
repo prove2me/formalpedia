@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_36.hex_ef.Def_NKtLB_pairEnc
 -- name    : NKtLB_pairEnc
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T06:01:25.847548+00:00
 -- url     : https://prove2.me/theorems/36efa339-c94f-4aa6-a0bd-d76a723a7c04
 -- title:

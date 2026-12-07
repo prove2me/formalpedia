@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_f4.Thm_PositivityTheory_AdelicQuotientData_LocalAlgebraPowers_antitone_pad
 -- name    : PositivityTheory.AdelicQuotientData.LocalAlgebraPowers.antitone_pad
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:28:37.589952+00:00
 -- url     : https://prove2.me/theorems/5ff4de60-f11f-59c3-81c1-888454500487

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_bf.hex_ab.Def_DecodablePOMDP_Code
 -- name    : DecodablePOMDP_Code
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:24:48.383669+00:00
 -- url     : https://prove2.me/theorems/bfabc987-b4d8-478d-b02a-1c67111e8241
 -- title:

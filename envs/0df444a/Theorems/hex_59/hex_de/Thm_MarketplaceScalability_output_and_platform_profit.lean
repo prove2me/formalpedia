@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_59.hex_de.Thm_MarketplaceScalability_output_and_platform_profit
 -- name    : MarketplaceScalability.output_and_platform_profit
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:51:17.898992+00:00
 -- url     : https://prove2.me/theorems/59de6869-938a-4dea-b5d8-ce02c8c0b8ce
 -- title:

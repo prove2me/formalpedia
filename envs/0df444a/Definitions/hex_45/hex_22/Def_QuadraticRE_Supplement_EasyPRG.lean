@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_45.hex_22.Def_QuadraticRE_Supplement_EasyPRG
 -- name    : QuadraticRE_Supplement_EasyPRG
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T12:51:51.09321+00:00
 -- url     : https://prove2.me/theorems/45221a9a-fb0f-48c1-bc89-758da2260866
 -- title:

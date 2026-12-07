@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a6.hex_45.Def_DeepQOperator_Family
 -- name    : DeepQOperator_Family
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-12T06:00:02.455085+00:00
 -- url     : https://prove2.me/theorems/a6450777-63c5-4fdd-96b3-f0d1c1d6591e
 -- title:

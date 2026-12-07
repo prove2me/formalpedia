@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_6a.Thm_GlobalTheory_T_frameReduction_eq_one_of_frameMatrix_congruent_one
 -- name    : GlobalTheory.T.frameReduction_eq_one_of_frameMatrix_congruent_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:09:19.980896+00:00
 -- url     : https://prove2.me/theorems/f56acaea-299a-582f-ab9d-a13683f92b15

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c4.hex_c1.Def_SConvexGS_argMaxTilt
 -- name    : SConvexGS_argMaxTilt
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T13:26:22.271584+00:00
 -- url     : https://prove2.me/theorems/c4c153cd-5973-417b-8d5d-1bfcb1b4a389
 -- title:

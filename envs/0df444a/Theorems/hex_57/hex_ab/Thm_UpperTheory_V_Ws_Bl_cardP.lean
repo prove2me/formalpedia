@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_ab.Thm_UpperTheory_V_Ws_Bl_cardP
 -- name    : UpperTheory.V.Ws.Bl.cardP
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:37:08.568104+00:00
 -- url     : https://prove2.me/theorems/57abd0fe-6003-5582-a17b-23d2e48aa899

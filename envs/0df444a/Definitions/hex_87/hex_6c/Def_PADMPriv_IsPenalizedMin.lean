@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_87.hex_6c.Def_PADMPriv_IsPenalizedMin
 -- name    : PADMPriv_IsPenalizedMin
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T03:07:08.330698+00:00
 -- url     : https://prove2.me/theorems/876cb911-be73-492c-9425-cb7529982a15
 -- title:

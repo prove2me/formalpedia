@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_c8.Thm_GlobalTheory_WtClass_coef_injective
 -- name    : GlobalTheory.WtClass.coef_injective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:23:30.447682+00:00
 -- url     : https://prove2.me/theorems/7cc8779e-bdfc-5d9e-bb3f-6c912bed8a59

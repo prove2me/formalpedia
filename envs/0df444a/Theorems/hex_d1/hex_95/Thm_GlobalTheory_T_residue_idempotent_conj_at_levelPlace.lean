@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_95.Thm_GlobalTheory_T_residue_idempotent_conj_at_levelPlace
 -- name    : GlobalTheory.T.residue_idempotent_conj_at_levelPlace
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-05T19:12:48.335676+00:00
 -- url     : https://prove2.me/theorems/d195f34e-d5b6-5a3e-bacd-6eac464b0b04

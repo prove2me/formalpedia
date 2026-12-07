@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_35.hex_cc.Def_NearOptOWF_nmCAPPNo
 -- name    : NearOptOWF_nmCAPPNo
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T23:50:22.189+00:00
 -- url     : https://prove2.me/theorems/35ccd304-1bc9-4690-92d4-89724b666523
 -- title:

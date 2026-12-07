@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9a.hex_f8.Def_BrionAntiAffine_Pic
 -- name    : BrionAntiAffine_Pic
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:32:03.219409+00:00
 -- url     : https://prove2.me/theorems/9af83a7a-aa31-4607-a007-7ed9a856065d
 -- title:

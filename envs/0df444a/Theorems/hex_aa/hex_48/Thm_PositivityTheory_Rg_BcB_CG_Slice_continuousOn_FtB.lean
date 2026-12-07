@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_48.Thm_PositivityTheory_Rg_BcB_CG_Slice_continuousOn_FtB
 -- name    : PositivityTheory.Rg.BcB.CG.Slice.continuousOn_FtB
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T07:08:45.119089+00:00
 -- url     : https://prove2.me/theorems/aa48aeb3-bf15-5a01-b1c3-387841ab2d72

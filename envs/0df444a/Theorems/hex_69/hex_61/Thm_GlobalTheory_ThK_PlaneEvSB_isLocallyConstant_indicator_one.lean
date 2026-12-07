@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_61.Thm_GlobalTheory_ThK_PlaneEvSB_isLocallyConstant_indicator_one
 -- name    : GlobalTheory.ThK.PlaneEvSB.isLocallyConstant_indicator_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:14:04.644982+00:00
 -- url     : https://prove2.me/theorems/696120cf-d3a4-503c-9436-b50624ef863b

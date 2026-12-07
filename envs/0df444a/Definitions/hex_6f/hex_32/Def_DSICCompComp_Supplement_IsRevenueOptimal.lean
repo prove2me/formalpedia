@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_6f.hex_32.Def_DSICCompComp_Supplement_IsRevenueOptimal
 -- name    : DSICCompComp_Supplement_IsRevenueOptimal
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T14:33:20.310132+00:00
 -- url     : https://prove2.me/theorems/6f32919c-392b-46c9-a296-537b3185c092
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0f.hex_00.Def_CircTrichotomy_IsStamp
 -- name    : CircTrichotomy_IsStamp
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:57:49.260016+00:00
 -- url     : https://prove2.me/theorems/0f00a5cc-6b01-481b-873e-5b0663fa6cf0
 -- title:

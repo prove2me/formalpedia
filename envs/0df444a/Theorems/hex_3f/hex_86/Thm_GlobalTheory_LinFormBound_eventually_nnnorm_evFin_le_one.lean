@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_86.Thm_GlobalTheory_LinFormBound_eventually_nnnorm_evFin_le_one
 -- name    : GlobalTheory.LinFormBound.eventually_nnnorm_evFin_le_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:43:54.307625+00:00
 -- url     : https://prove2.me/theorems/3f86e52c-7e3d-56d1-9f3e-00cb505a6ea0

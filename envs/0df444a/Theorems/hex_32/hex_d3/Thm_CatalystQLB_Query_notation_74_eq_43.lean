@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_32.hex_d3.Thm_CatalystQLB_Query_notation_74_eq_43
 -- name    : CatalystQLB.Query.notation_74_eq_43
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T20:24:27.630193+00:00
 -- url     : https://prove2.me/theorems/32d326b7-7787-4b0b-a748-07625a23481b
 -- title:

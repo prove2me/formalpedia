@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_be.hex_31.Thm_RGGDetect_lemma_8
 -- name    : RGGDetect.lemma_8
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:41:24.406196+00:00
 -- url     : https://prove2.me/theorems/be31733d-caba-4cd4-a063-78b8c577d33f
 -- title:

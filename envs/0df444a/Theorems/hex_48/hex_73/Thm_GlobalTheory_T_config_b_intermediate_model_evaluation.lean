@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_73.Thm_GlobalTheory_T_config_b_intermediate_model_evaluation
 -- name    : GlobalTheory.T.config_b_intermediate_model_evaluation
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T07:18:25.067481+00:00
 -- url     : https://prove2.me/theorems/48731590-64e5-5043-94cc-18a2d3f4324e

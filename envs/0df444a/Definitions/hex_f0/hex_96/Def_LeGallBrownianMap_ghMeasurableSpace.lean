@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f0.hex_96.Def_LeGallBrownianMap_ghMeasurableSpace
 -- name    : LeGallBrownianMap_ghMeasurableSpace
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:35:57.0289+00:00
 -- url     : https://prove2.me/theorems/f096db8a-c916-4b70-b520-148d68db0b9d
 -- title:

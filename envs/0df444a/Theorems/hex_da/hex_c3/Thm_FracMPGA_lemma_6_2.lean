@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_da.hex_c3.Thm_FracMPGA_lemma_6_2
 -- name    : FracMPGA.lemma_6_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:42:34.635965+00:00
 -- url     : https://prove2.me/theorems/dac3d12e-e364-4697-be9f-996e6e6a554a
 -- title:

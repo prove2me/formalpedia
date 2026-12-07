@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_9a.hex_cf.Thm_LeastMajorized_theorem_5_base_polyhedron_tfae
 -- name    : LeastMajorized.theorem_5_base_polyhedron_tfae
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:50:02.285552+00:00
 -- url     : https://prove2.me/theorems/9acf7f44-14d4-4f1f-b463-509041d157a8
 -- title:

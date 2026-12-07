@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7e.hex_83.Def_ProjFPOracle_Phi
 -- name    : ProjFPOracle_Phi
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:31:25.692686+00:00
 -- url     : https://prove2.me/theorems/7e8312f3-66ae-41ad-970a-0f32993228ca
 -- title:

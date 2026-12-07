@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a8.hex_b8.Def_IntADSat_CutSurj
 -- name    : IntADSat_CutSurj
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T12:50:55.999644+00:00
 -- url     : https://prove2.me/theorems/a8b8a143-9e20-482a-9e87-c95253757ca2
 -- title:

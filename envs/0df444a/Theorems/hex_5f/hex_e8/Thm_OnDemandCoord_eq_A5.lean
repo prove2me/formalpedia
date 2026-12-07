@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_5f.hex_e8.Thm_OnDemandCoord_eq_A5
 -- name    : OnDemandCoord.eq_A5
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:22:18.066107+00:00
 -- url     : https://prove2.me/theorems/5fe88ee2-977c-47c2-9633-4da5b7e9eac0
 -- title:

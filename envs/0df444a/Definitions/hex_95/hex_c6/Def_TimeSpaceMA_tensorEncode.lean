@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_95.hex_c6.Def_TimeSpaceMA_tensorEncode
 -- name    : TimeSpaceMA_tensorEncode
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:57:00.51721+00:00
 -- url     : https://prove2.me/theorems/95c6fcc9-5e65-42db-beb9-2d066da4ad10
 -- title:

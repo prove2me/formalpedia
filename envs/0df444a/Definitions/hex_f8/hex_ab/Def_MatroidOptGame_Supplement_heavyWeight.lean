@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f8.hex_ab.Def_MatroidOptGame_Supplement_heavyWeight
 -- name    : MatroidOptGame_Supplement_heavyWeight
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T06:48:23.817772+00:00
 -- url     : https://prove2.me/theorems/f8ab9553-3540-4c58-beb5-f893276a3ffc
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4c.hex_a3.Def_GradedReserve_bZero
 -- name    : GradedReserve_bZero
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:32:40.839769+00:00
 -- url     : https://prove2.me/theorems/4ca38d93-975e-4088-85e4-bf8170ea141c
 -- title:

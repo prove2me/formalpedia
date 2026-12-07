@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_3e.hex_12.Thm_AKSZigZag_section3_one_factor_split
 -- name    : AKSZigZag.section3_one_factor_split
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T07:18:50.303285+00:00
 -- url     : https://prove2.me/theorems/3e12df2e-402a-4e1f-88f2-68d7aaaaaf9f
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_f2.hex_fe.Thm_RGGDetect_lemma_3
 -- name    : RGGDetect.lemma_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:40:00.122238+00:00
 -- url     : https://prove2.me/theorems/f2fe19cc-dfc0-4a16-8a73-17d2e1a66627
 -- title:

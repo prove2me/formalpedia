@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_93.hex_d6.Thm_GaussDiffSVP_lemma_4_1
 -- name    : GaussDiffSVP.lemma_4_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T22:01:39.115687+00:00
 -- url     : https://prove2.me/theorems/93d672aa-bafa-4068-9fb4-8e541fdfe4d4
 -- title:

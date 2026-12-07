@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_18.hex_5d.Thm_LDPSelect_list_minimal
 -- name    : LDPSelect.list_minimal
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T15:56:08.844081+00:00
 -- url     : https://prove2.me/theorems/185d93a7-90fc-4ac3-a3d2-cb5b5edca658
 -- title:

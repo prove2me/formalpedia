@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3a.hex_9b.Def_WildeQIT_EntManip_IsOneWayLOCCBA
 -- name    : WildeQIT_EntManip_IsOneWayLOCCBA
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T18:36:19.786442+00:00
 -- url     : https://prove2.me/theorems/3a9b8f09-ffd4-4127-a7d4-d156662cfd73
 -- title:

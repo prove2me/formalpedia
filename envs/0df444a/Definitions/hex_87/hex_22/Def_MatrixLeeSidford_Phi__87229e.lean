@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_87.hex_22.Def_MatrixLeeSidford_Phi__87229e
 -- name    : MatrixLeeSidford_Phi
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:35:16.26412+00:00
 -- url     : https://prove2.me/theorems/87229e86-4bbc-490e-83a9-498a97d6238a
 -- title:

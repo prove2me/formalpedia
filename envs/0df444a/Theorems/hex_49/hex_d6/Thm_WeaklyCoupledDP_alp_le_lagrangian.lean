@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_49.hex_d6.Thm_WeaklyCoupledDP_alp_le_lagrangian
 -- name    : WeaklyCoupledDP.alp_le_lagrangian
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:14:18.829858+00:00
 -- url     : https://prove2.me/theorems/49d6f685-dcb8-4b3a-ab02-c622232a0643
 -- title:

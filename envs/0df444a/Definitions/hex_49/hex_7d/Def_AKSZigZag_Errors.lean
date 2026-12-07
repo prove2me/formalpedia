@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_49.hex_7d.Def_AKSZigZag_Errors
 -- name    : AKSZigZag_Errors
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T07:18:50.082701+00:00
 -- url     : https://prove2.me/theorems/497dcd11-680d-4ad6-919e-73ba12bd74c7
 -- title:

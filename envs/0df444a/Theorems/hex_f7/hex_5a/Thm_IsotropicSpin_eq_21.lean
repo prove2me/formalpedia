@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_f7.hex_5a.Thm_IsotropicSpin_eq_21
 -- name    : IsotropicSpin.eq_21
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T04:26:13.067319+00:00
 -- url     : https://prove2.me/theorems/f75ade92-51aa-4dfc-b115-03e149a6a19d
 -- title:

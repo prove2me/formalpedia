@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_1c.hex_77.Def_PolygonPack_canonBottom
 -- name    : PolygonPack_canonBottom
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:55:28.901463+00:00
 -- url     : https://prove2.me/theorems/1c774b4d-aa37-4782-bed0-cc9ff714cb29
 -- title:

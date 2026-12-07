@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5f.hex_65.Def_PhyloCSP_TransformationOfF
 -- name    : PhyloCSP_TransformationOfF
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T17:26:55.667308+00:00
 -- url     : https://prove2.me/theorems/5f65df6b-7ad9-4dd6-a22a-21e02f65e987
 -- title:

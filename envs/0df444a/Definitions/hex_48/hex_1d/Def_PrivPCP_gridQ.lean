@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_48.hex_1d.Def_PrivPCP_gridQ
 -- name    : PrivPCP_gridQ
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T21:42:47.547217+00:00
 -- url     : https://prove2.me/theorems/481dd463-02af-43e7-bea1-4ee1d7045dbc
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_41.hex_97.Def_OnlineColoringKYY_run
 -- name    : OnlineColoringKYY_run
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:28:29.772198+00:00
 -- url     : https://prove2.me/theorems/41973499-922f-43ea-bd4a-7d4736fe6720
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_78.hex_dd.Def_FuchsThesis_HonestExpert_KeepsHonest
 -- name    : FuchsThesis_HonestExpert_KeepsHonest
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T15:21:46.434861+00:00
 -- url     : https://prove2.me/theorems/78dd89b5-f01d-4cd3-8ab0-53061e575bee
 -- title:

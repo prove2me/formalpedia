@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_2c.hex_c9.Def_MonoidProdQ_ComputesBoundedError
 -- name    : MonoidProdQ_ComputesBoundedError
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T04:46:50.607776+00:00
 -- url     : https://prove2.me/theorems/2cc9604c-aeca-4d62-be69-045fdd2b4b81
 -- title:

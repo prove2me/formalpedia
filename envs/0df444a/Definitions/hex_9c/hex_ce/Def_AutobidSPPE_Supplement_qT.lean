@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9c.hex_ce.Def_AutobidSPPE_Supplement_qT
 -- name    : AutobidSPPE_Supplement_qT
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T02:59:52.296148+00:00
 -- url     : https://prove2.me/theorems/9ccec70c-a582-4f9e-8a86-0dd52eb4f23e
 -- title:

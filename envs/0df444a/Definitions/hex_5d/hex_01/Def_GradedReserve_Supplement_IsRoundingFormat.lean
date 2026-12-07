@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5d.hex_01.Def_GradedReserve_Supplement_IsRoundingFormat
 -- name    : GradedReserve_Supplement_IsRoundingFormat
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T03:49:34.692222+00:00
 -- url     : https://prove2.me/theorems/5d010cfa-8cb3-48fb-9b47-9febfc07f11f
 -- title:

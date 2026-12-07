@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_af.hex_8d.Def_PsdPermanent_entropy
 -- name    : PsdPermanent_entropy
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:30:42.887688+00:00
 -- url     : https://prove2.me/theorems/af8df410-fd5c-4616-835e-77975e6ab43e
 -- title:

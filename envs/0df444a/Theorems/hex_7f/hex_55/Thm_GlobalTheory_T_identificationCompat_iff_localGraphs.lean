@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_55.Thm_GlobalTheory_T_identificationCompat_iff_localGraphs
 -- name    : GlobalTheory.T.identificationCompat_iff_localGraphs
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T06:47:22.348562+00:00
 -- url     : https://prove2.me/theorems/7f55eb36-427e-591c-bbe7-1dfc8e311f72

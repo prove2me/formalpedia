@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_cd.hex_db.Def_ConstrSOSP_hessMat
 -- name    : ConstrSOSP_hessMat
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:57:41.550667+00:00
 -- url     : https://prove2.me/theorems/cddb15ea-fed0-46c2-bb94-3858bc26234f
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ea.hex_a1.Def_SkewMatching_Partition
 -- name    : SkewMatching_Partition
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T11:09:33.280482+00:00
 -- url     : https://prove2.me/theorems/eaa1952f-ab76-4007-ba6e-413f21067188
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_7f.hex_e1.Thm_FOMCMonDep_lemma_6_1
 -- name    : FOMCMonDep.lemma_6_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:24:32.852204+00:00
 -- url     : https://prove2.me/theorems/7fe146d2-8728-42a8-a5aa-e4b6278a5c12
 -- title:

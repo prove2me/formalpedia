@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_7f.Thm_GlobalTheory_FockMonoForm_form_monomial
 -- name    : GlobalTheory.FockMonoForm.form_monomial
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:35:50.991764+00:00
 -- url     : https://prove2.me/theorems/f57f41a4-668c-5f68-a3be-1d2a2d6e1783

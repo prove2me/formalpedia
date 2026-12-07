@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_64.hex_4e.Def_DQIShattered_Gibbs
 -- name    : DQIShattered_Gibbs
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T20:27:44.166792+00:00
 -- url     : https://prove2.me/theorems/644ebc42-2636-4361-a419-7ea7ddd67c6a
 -- title:

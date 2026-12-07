@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_62.hex_06.Def_TightClock_firstBest
 -- name    : TightClock_firstBest
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T04:38:22.57561+00:00
 -- url     : https://prove2.me/theorems/6206f939-d640-4839-b4f7-748c1a60c554
 -- title:

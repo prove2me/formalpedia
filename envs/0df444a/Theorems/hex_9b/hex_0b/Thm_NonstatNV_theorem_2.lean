@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_9b.hex_0b.Thm_NonstatNV_theorem_2
 -- name    : NonstatNV.theorem_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T14:05:34.998743+00:00
 -- url     : https://prove2.me/theorems/9b0bda62-7af4-4f46-92d4-49b423da4797
 -- title:

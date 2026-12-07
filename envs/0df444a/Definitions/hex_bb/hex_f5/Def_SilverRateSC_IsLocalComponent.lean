@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_bb.hex_f5.Def_SilverRateSC_IsLocalComponent
 -- name    : SilverRateSC_IsLocalComponent
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T03:45:28.829948+00:00
 -- url     : https://prove2.me/theorems/bbf5b195-0d68-4603-b9e7-c2a7c39a9fee
 -- title:

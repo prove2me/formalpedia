@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_ec.Thm_GlobalTheory_Core_Rk_UpInjWProof_upInjW_of_aForm
 -- name    : GlobalTheory.Core.Rk.UpInjWProof.upInjW_of_aForm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-05T22:58:19.486336+00:00
 -- url     : https://prove2.me/theorems/1ceced9c-6ac6-5161-9032-f609e1624c2a

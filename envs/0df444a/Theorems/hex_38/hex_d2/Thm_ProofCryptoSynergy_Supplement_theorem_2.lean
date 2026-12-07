@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_38.hex_d2.Thm_ProofCryptoSynergy_Supplement_theorem_2
 -- name    : ProofCryptoSynergy.Supplement.theorem_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T06:51:11.670714+00:00
 -- url     : https://prove2.me/theorems/38d21f6e-f8f3-4a48-baa0-a7a8eabb0f71
 -- title:

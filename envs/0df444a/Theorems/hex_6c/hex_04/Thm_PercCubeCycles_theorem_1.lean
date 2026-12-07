@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_6c.hex_04.Thm_PercCubeCycles_theorem_1
 -- name    : PercCubeCycles.theorem_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T06:33:50.472911+00:00
 -- url     : https://prove2.me/theorems/6c04c3eb-27e1-474d-8c6c-0287c4897686
 -- title:

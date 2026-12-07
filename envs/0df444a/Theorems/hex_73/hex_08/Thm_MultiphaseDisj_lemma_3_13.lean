@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_73.hex_08.Thm_MultiphaseDisj_lemma_3_13
 -- name    : MultiphaseDisj.lemma_3_13
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:30:47.561814+00:00
 -- url     : https://prove2.me/theorems/73088821-0c20-4065-b882-c6bfb39bac03
 -- title:

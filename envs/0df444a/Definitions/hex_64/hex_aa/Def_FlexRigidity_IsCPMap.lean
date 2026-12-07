@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_64.hex_aa.Def_FlexRigidity_IsCPMap
 -- name    : FlexRigidity_IsCPMap
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:14:31.302744+00:00
 -- url     : https://prove2.me/theorems/64aa50da-540f-4365-92e1-077c484a8da1
 -- title:

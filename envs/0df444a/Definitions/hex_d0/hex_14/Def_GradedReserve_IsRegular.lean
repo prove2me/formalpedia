@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d0.hex_14.Def_GradedReserve_IsRegular
 -- name    : GradedReserve_IsRegular
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:31:07.614365+00:00
 -- url     : https://prove2.me/theorems/d0143d02-081e-4142-88ed-5b2635d6bb23
 -- title:

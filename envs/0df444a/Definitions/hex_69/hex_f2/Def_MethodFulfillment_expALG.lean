@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_69.hex_f2.Def_MethodFulfillment_expALG
 -- name    : MethodFulfillment_expALG
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:13:39.279199+00:00
 -- url     : https://prove2.me/theorems/69f250f5-cfb3-43b5-a15f-2bab41f4ab7a
 -- title:

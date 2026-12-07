@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_02.Thm_GlobalTheory_RatDarbSurj_rat_surj
 -- name    : GlobalTheory.RatDarbSurj.rat_surj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:53:36.303072+00:00
 -- url     : https://prove2.me/theorems/500208b4-a1c2-59cd-adda-0b6dc1ef40a9

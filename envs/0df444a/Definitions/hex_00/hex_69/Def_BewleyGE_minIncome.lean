@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_00.hex_69.Def_BewleyGE_minIncome
 -- name    : BewleyGE_minIncome
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:28:27.655787+00:00
 -- url     : https://prove2.me/theorems/00693a8c-1977-4067-911e-c8269fbbf318
 -- title:

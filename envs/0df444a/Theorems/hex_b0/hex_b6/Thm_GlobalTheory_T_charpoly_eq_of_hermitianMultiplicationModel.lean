@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_b6.Thm_GlobalTheory_T_charpoly_eq_of_hermitianMultiplicationModel
 -- name    : GlobalTheory.T.charpoly_eq_of_hermitianMultiplicationModel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:04:05.151862+00:00
 -- url     : https://prove2.me/theorems/b0b678f5-0151-5ab2-932c-46bd7f9eb40b

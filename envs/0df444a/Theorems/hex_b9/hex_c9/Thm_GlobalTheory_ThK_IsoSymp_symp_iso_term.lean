@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_c9.Thm_GlobalTheory_ThK_IsoSymp_symp_iso_term
 -- name    : GlobalTheory.ThK.IsoSymp.symp_iso_term
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:13:51.991192+00:00
 -- url     : https://prove2.me/theorems/b9c92212-8059-550b-98c8-82dd125b59fb

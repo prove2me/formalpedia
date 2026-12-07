@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d0.hex_c5.Def_ReplicableOL_Supplement_dalr
 -- name    : ReplicableOL_Supplement_dalr
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T09:18:43.369384+00:00
 -- url     : https://prove2.me/theorems/d0c5082c-5e4d-4e9b-b016-3e27e9174c07
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5d.hex_6b.Def_GradedReserve_oppCdfInt
 -- name    : GradedReserve_oppCdfInt
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:30:49.822052+00:00
 -- url     : https://prove2.me/theorems/5d6bd60d-b3a3-4dbe-89a7-c8da2383f9d6
 -- title:

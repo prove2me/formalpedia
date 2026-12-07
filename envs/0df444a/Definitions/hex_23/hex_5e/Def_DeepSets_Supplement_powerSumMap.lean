@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_23.hex_5e.Def_DeepSets_Supplement_powerSumMap
 -- name    : DeepSets_Supplement_powerSumMap
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-27T04:25:29.380859+00:00
 -- url     : https://prove2.me/theorems/235e78aa-d673-539f-9e47-23a958ee3f2c
 -- title:

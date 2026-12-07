@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_83.Thm_UpperTheory_V_AlgRepEndIrreducible_algIsoLie
 -- name    : UpperTheory.V.AlgRepEndIrreducible.algIsoLie
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:36:31.455626+00:00
 -- url     : https://prove2.me/theorems/cb8378c1-23a9-5f83-aed5-30c6d6251ee9

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ad.hex_d4.Def_KallMayerSLP_Bonferroni_lpMin
 -- name    : KallMayerSLP_Bonferroni_lpMin
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:15:27.51386+00:00
 -- url     : https://prove2.me/theorems/add45a39-cae8-4aab-ab61-2e367573e48f
 -- title:

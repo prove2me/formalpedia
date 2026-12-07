@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_b7.Thm_GlobalTheory_Cyc_ClassBound_mem_HfD_of_isCob
 -- name    : GlobalTheory.Cyc.ClassBound.mem_HfD_of_isCob
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T05:07:41.275482+00:00
 -- url     : https://prove2.me/theorems/8db7387b-3ddb-505a-937c-86f0a6dd5afc

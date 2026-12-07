@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_6c.Thm_GlobalTheory_CoverDescSpan_orth_and_onto
 -- name    : GlobalTheory.CoverDescSpan.orth_and_onto
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T03:14:18.475209+00:00
 -- url     : https://prove2.me/theorems/db6ce80b-da0c-5bde-84a7-c7aa0ec246b9

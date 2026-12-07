@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_cc.hex_65.Def_MaskingHardness_Supplement_dualityGap
 -- name    : MaskingHardness_Supplement_dualityGap
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T05:31:27.773251+00:00
 -- url     : https://prove2.me/theorems/cc657390-9748-4e66-bd60-78317956ad71
 -- title:

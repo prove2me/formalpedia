@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_1b.hex_40.Thm_OptRobustCD_theorem_3_7
 -- name    : OptRobustCD.theorem_3_7
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T23:52:10.639059+00:00
 -- url     : https://prove2.me/theorems/1b405d02-9820-4762-8267-f71e67ac7e72
 -- title:

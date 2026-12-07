@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_67.hex_9c.Def_ExpConMinimax_SampleModel
 -- name    : ExpConMinimax_SampleModel
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:51:19.901238+00:00
 -- url     : https://prove2.me/theorems/679cc85e-e9af-4579-88b6-d6e527823b54
 -- title:

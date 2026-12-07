@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_97.hex_dc.Def_SteinerCutDominants_IsGluingAt
 -- name    : SteinerCutDominants_IsGluingAt
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:17:29.88002+00:00
 -- url     : https://prove2.me/theorems/97dc7b6b-b306-4576-96ec-719aa647d7cb
 -- title:

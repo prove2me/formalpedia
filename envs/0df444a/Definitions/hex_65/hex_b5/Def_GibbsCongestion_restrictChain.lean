@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_65.hex_b5.Def_GibbsCongestion_restrictChain
 -- name    : GibbsCongestion_restrictChain
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T12:00:24.365748+00:00
 -- url     : https://prove2.me/theorems/65b58e9a-032b-48ea-a327-aad455161de7
 -- title:

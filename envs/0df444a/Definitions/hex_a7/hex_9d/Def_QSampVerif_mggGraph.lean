@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a7.hex_9d.Def_QSampVerif_mggGraph
 -- name    : QSampVerif_mggGraph
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-11T08:28:19.59674+00:00
 -- url     : https://prove2.me/theorems/a79da64e-c53e-4c19-b1a7-009900b557c4
 -- title:

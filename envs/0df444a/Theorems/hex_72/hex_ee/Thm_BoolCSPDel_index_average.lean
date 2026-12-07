@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_72.hex_ee.Thm_BoolCSPDel_index_average
 -- name    : BoolCSPDel.index_average
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T15:53:13.239123+00:00
 -- url     : https://prove2.me/theorems/72ee924f-54e1-4c5c-b8b4-9500966baa67
 -- title:

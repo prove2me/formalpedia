@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_bd.Thm_GlobalTheory_CompanionTheory_KapOrbAE_kapOrbAE
 -- name    : GlobalTheory.CompanionTheory.KapOrbAE.kapOrbAE
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T07:23:49.69816+00:00
 -- url     : https://prove2.me/theorems/57bd6c98-de60-5c38-b989-e101afc3dbf1

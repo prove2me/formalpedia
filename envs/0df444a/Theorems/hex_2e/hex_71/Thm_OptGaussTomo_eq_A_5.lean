@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_2e.hex_71.Thm_OptGaussTomo_eq_A_5
 -- name    : OptGaussTomo.eq_A_5
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T04:06:07.286808+00:00
 -- url     : https://prove2.me/theorems/2e71c06d-758e-4fee-8408-d27d6eb7bd9e
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_43.hex_16.Def_SYKCavity_Supplement_IsingBitIO
 -- name    : SYKCavity_Supplement_IsingBitIO
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T14:46:54.467036+00:00
 -- url     : https://prove2.me/theorems/43160f81-2f0b-4c01-9378-e6e6fc1e78dd
 -- title:

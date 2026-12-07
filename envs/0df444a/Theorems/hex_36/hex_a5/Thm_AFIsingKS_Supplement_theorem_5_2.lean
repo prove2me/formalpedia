@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_36.hex_a5.Thm_AFIsingKS_Supplement_theorem_5_2
 -- name    : AFIsingKS.Supplement.theorem_5_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T00:23:18.011214+00:00
 -- url     : https://prove2.me/theorems/36a53017-5d86-418f-9a5b-c778279ae9af
 -- title:

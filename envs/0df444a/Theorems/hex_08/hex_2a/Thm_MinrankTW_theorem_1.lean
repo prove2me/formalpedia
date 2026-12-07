@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_08.hex_2a.Thm_MinrankTW_theorem_1
 -- name    : MinrankTW.theorem_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:34:52.812209+00:00
 -- url     : https://prove2.me/theorems/082a0f3f-a450-4368-b5c1-b0b401c2e15b
 -- title:

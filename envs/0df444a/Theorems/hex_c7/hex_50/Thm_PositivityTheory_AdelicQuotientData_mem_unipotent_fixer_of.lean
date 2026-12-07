@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_50.Thm_PositivityTheory_AdelicQuotientData_mem_unipotent_fixer_of
 -- name    : PositivityTheory.AdelicQuotientData.mem_unipotent_fixer_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:32:45.522726+00:00
 -- url     : https://prove2.me/theorems/c75046e7-3a56-523b-9165-401d62028d0d

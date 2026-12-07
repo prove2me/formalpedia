@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3c.hex_97.Def_TiltedCvx_lineRestrict
 -- name    : TiltedCvx_lineRestrict
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:39:17.619772+00:00
 -- url     : https://prove2.me/theorems/3c973320-cafa-430e-a753-72cee2c381e6
 -- title:

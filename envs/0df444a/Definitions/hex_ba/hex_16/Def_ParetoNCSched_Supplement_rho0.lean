@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ba.hex_16.Def_ParetoNCSched_Supplement_rho0
 -- name    : ParetoNCSched_Supplement_rho0
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T00:33:00.868308+00:00
 -- url     : https://prove2.me/theorems/ba16ddac-b22d-47e4-8b42-9586644b2a67
 -- title:

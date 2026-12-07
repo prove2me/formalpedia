@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c7.hex_8c.Thm_BSCvsBEC_theorem_4_1
 -- name    : BSCvsBEC.theorem_4_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T08:35:56.487285+00:00
 -- url     : https://prove2.me/theorems/c78ce8ed-4d00-4a69-af91-26d8c7497f91
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_8d.Thm_PositivityTheory_AdelicQuotientData_PoissonCutoffAlgebra_B_cont
 -- name    : PositivityTheory.AdelicQuotientData.PoissonCutoffAlgebra.B_cont
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:30:12.060586+00:00
 -- url     : https://prove2.me/theorems/0c8dd291-09fd-54f4-bcbc-85d7319df74f

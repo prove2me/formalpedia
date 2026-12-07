@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_2f.hex_39.Def_ShapleyNV_inDual
 -- name    : ShapleyNV_inDual
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:52:51.189511+00:00
 -- url     : https://prove2.me/theorems/2f391c6e-50cd-4d7e-b0c2-b75898288e3e
 -- title:

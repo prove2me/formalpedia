@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f3.hex_0f.Def_ScalarMultiRisk_InLinftyE
 -- name    : ScalarMultiRisk_InLinftyE
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:18:27.752305+00:00
 -- url     : https://prove2.me/theorems/f30fd891-3c2e-4a29-bd96-f9c28be1d558
 -- title:

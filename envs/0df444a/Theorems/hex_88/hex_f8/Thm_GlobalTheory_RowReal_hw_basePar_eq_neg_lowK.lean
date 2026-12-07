@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_f8.Thm_GlobalTheory_RowReal_hw_basePar_eq_neg_lowK
 -- name    : GlobalTheory.RowReal.hw_basePar_eq_neg_lowK
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T07:43:34.161491+00:00
 -- url     : https://prove2.me/theorems/88f8dcaf-0697-5fbd-a7d1-afed39c58b54

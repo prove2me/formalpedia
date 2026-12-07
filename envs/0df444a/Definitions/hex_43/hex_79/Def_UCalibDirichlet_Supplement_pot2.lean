@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_43.hex_79.Def_UCalibDirichlet_Supplement_pot2
 -- name    : UCalibDirichlet_Supplement_pot2
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T04:08:55.132414+00:00
 -- url     : https://prove2.me/theorems/4379d774-7d82-4af7-bcbb-788247bdd9bb
 -- title:

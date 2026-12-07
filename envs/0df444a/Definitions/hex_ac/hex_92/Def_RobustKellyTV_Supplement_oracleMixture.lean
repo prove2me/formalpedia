@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ac.hex_92.Def_RobustKellyTV_Supplement_oracleMixture
 -- name    : RobustKellyTV_Supplement_oracleMixture
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T14:31:34.249445+00:00
 -- url     : https://prove2.me/theorems/ac92cc3c-3154-4720-b5b4-339e530f07b6
 -- title:

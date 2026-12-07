@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_16.hex_72.Def_KnownFidelity_Rank_eigDesc
 -- name    : KnownFidelity_Rank_eigDesc
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T21:46:04.715341+00:00
 -- url     : https://prove2.me/theorems/1672e978-4ff1-4bba-bdad-3bb94c5ff9f8
 -- title:

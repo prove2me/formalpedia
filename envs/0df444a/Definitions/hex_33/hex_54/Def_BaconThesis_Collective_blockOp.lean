@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_33.hex_54.Def_BaconThesis_Collective_blockOp
 -- name    : BaconThesis_Collective_blockOp
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:12:55.374696+00:00
 -- url     : https://prove2.me/theorems/33541f9e-ffb8-4528-b400-1059bff33f62
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_e9.Thm_PositivityTheory_Rg_BcB_F_EigA_relIndex_conj_KL_ne_zero
 -- name    : PositivityTheory.Rg.BcB.F.EigA.relIndex_conj_KL_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:20:42.829896+00:00
 -- url     : https://prove2.me/theorems/cfe9123f-968c-5e66-a59f-3244fd407386

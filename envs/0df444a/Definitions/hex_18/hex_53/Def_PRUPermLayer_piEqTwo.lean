@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_18.hex_53.Def_PRUPermLayer_piEqTwo
 -- name    : PRUPermLayer_piEqTwo
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T07:26:06.542224+00:00
 -- url     : https://prove2.me/theorems/18538392-9c21-4c61-baad-8b36304ec184
 -- title:

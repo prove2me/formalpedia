@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_30.hex_10.Def_TreeEdgeRankPC_Circuit
 -- name    : TreeEdgeRankPC_Circuit
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T06:33:28.035433+00:00
 -- url     : https://prove2.me/theorems/30102a6a-443c-40df-bba7-e1d0b30fa024
 -- title:

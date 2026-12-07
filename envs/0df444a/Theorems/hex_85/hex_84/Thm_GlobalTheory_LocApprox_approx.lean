@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_84.Thm_GlobalTheory_LocApprox_approx
 -- name    : GlobalTheory.LocApprox.approx
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:43:52.322794+00:00
 -- url     : https://prove2.me/theorems/85845812-65e1-58e1-acfa-5e1c57274366

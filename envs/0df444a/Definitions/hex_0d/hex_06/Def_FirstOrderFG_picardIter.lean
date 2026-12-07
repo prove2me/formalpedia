@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0d.hex_06.Def_FirstOrderFG_picardIter
 -- name    : FirstOrderFG_picardIter
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:47:49.280804+00:00
 -- url     : https://prove2.me/theorems/0d06b629-15c8-4ec1-a13e-dcdc834c13f5
 -- title:

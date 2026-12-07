@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_5f.hex_d2.Thm_ApproxDegComp_Supplement_theorem_33
 -- name    : ApproxDegComp.Supplement.theorem_33
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T13:03:25.051208+00:00
 -- url     : https://prove2.me/theorems/5fd2c77f-6883-4894-b01d-cfc1680e1f40
 -- title:

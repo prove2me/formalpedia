@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_af.hex_59.Def_RecoveringBandits_IsRSRun
 -- name    : RecoveringBandits_IsRSRun
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T07:55:09.044341+00:00
 -- url     : https://prove2.me/theorems/af59f409-3196-4418-b95d-e1e0b1f4dc8c
 -- title:

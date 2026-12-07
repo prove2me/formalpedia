@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_c5.Thm_GlobalTheory_VacLocEig_isVac_iff_loc
 -- name    : GlobalTheory.VacLocEig.isVac_iff_loc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-05T23:13:17.914297+00:00
 -- url     : https://prove2.me/theorems/bac5dc3a-5a5e-5a00-978b-02eff799476d

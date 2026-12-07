@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_53.hex_fc.Thm_ConstrainedTrading_theorem_2_2_mnat_intersection_hull
 -- name    : ConstrainedTrading.theorem_2_2_mnat_intersection_hull
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:19:27.803473+00:00
 -- url     : https://prove2.me/theorems/53fc6c1e-ed28-4caf-839b-1465374c78a8
 -- title:

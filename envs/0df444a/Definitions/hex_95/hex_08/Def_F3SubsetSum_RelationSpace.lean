@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_95.hex_08.Def_F3SubsetSum_RelationSpace
 -- name    : F3SubsetSum_RelationSpace
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:29:53.646208+00:00
 -- url     : https://prove2.me/theorems/95089a9f-8711-4be5-be19-808508d0bf65
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_8a.hex_f5.Def_PrivOptTest_Supplement_IsNonInteractive
 -- name    : PrivOptTest_Supplement_IsNonInteractive
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T05:33:17.181193+00:00
 -- url     : https://prove2.me/theorems/8af550cc-1e08-4186-be75-6a76c88a113b
 -- title:

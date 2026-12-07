@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9d.hex_32.Def_FlexRigidity_Supplement_Decision
 -- name    : FlexRigidity_Supplement_Decision
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T22:10:20.496908+00:00
 -- url     : https://prove2.me/theorems/9d328505-d7a7-4023-a2f0-4815f12775e5
 -- title:

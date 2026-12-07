@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_bb.hex_42.Def_SysBathGibbs_Chain
 -- name    : SysBathGibbs_Chain
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:33:31.50307+00:00
 -- url     : https://prove2.me/theorems/bb424486-6f69-464d-9bb4-6465c05e436f
 -- title:

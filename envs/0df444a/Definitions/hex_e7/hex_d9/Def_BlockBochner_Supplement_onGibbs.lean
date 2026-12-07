@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e7.hex_d9.Def_BlockBochner_Supplement_onGibbs
 -- name    : BlockBochner_Supplement_onGibbs
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T08:28:13.136708+00:00
 -- url     : https://prove2.me/theorems/e7d917d1-5b2f-4c32-91dd-185efcd58523
 -- title:

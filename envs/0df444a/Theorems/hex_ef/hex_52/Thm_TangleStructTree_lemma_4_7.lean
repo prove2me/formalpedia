@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ef.hex_52.Thm_TangleStructTree_lemma_4_7
 -- name    : TangleStructTree.lemma_4_7
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:56:31.385483+00:00
 -- url     : https://prove2.me/theorems/ef52dd7c-6d47-4514-94d0-38263c42dd72
 -- title:

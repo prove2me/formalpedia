@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_5e.hex_8c.Thm_NewtonLCP_Supplement_theorem_7_17
 -- name    : NewtonLCP.Supplement.theorem_7_17
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T12:21:15.594028+00:00
 -- url     : https://prove2.me/theorems/5e8c395c-a7b2-4807-872f-e5d0f7c9f4e2
 -- title:

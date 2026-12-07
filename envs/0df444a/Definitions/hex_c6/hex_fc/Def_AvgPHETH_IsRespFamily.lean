@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c6.hex_fc.Def_AvgPHETH_IsRespFamily
 -- name    : AvgPHETH_IsRespFamily
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:33:04.113955+00:00
 -- url     : https://prove2.me/theorems/c6fc1e0a-2d04-4ff4-ab8c-ea960beceef7
 -- title:

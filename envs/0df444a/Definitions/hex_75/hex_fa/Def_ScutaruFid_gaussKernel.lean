@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_75.hex_fa.Def_ScutaruFid_gaussKernel
 -- name    : ScutaruFid_gaussKernel
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T17:56:07.708518+00:00
 -- url     : https://prove2.me/theorems/75fa7309-a21f-4262-874d-abf5b7892821
 -- title:

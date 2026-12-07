@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_1b.hex_77.Def_BauerleRiederMDP_NoArbitrage_expectedUtility
 -- name    : BauerleRiederMDP_NoArbitrage_expectedUtility
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:24:30.936214+00:00
 -- url     : https://prove2.me/theorems/1b77bfce-0582-4f40-80fe-d0f11ee36973
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d4.hex_a6.Def_NondetConn_Supplement_ippc
 -- name    : NondetConn_Supplement_ippc
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-17T04:07:32.24007+00:00
 -- url     : https://prove2.me/theorems/d4a6422c-4a4d-4cf8-9eb3-de3370d3a28e
 -- title:

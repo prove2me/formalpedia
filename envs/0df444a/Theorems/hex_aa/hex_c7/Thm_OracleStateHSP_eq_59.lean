@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_aa.hex_c7.Thm_OracleStateHSP_eq_59
 -- name    : OracleStateHSP.eq_59
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T11:32:38.109442+00:00
 -- url     : https://prove2.me/theorems/aac7ef65-1133-48f6-b53e-b9af0da6cbe1
 -- title:

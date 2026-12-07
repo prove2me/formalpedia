@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_dd.hex_97.Thm_QCSepTotal_theorem_1_4
 -- name    : QCSepTotal.theorem_1_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T08:41:59.944814+00:00
 -- url     : https://prove2.me/theorems/dd973bc6-892b-42d9-a897-72fe12fdeb2c
 -- title:

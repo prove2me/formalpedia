@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_eb.hex_0c.Def_GradedReserve_powM
 -- name    : GradedReserve_powM
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:28:49.858556+00:00
 -- url     : https://prove2.me/theorems/eb0cbb4e-a67e-45f7-8048-0d8d631df1db
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_94.hex_a8.Thm_ParallelSmallWorlds_SEU_calib_add
 -- name    : ParallelSmallWorlds.SEU.calib_add
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T18:53:47.241971+00:00
 -- url     : https://prove2.me/theorems/94a8258f-02f2-4381-b946-3dfbea3df66a
 -- title:

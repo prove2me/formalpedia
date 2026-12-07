@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_79.hex_3e.Thm_PricingStars_optimal_policy_linear
 -- name    : PricingStars.optimal_policy_linear
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T05:30:19.151606+00:00
 -- url     : https://prove2.me/theorems/793e7a40-ac63-4408-9835-d5c5315db3a2
 -- title:

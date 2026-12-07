@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_e7.Thm_GlobalTheory_T_rayClassFieldHostConductor_isRayClassField
 -- name    : GlobalTheory.T.rayClassFieldHostConductor_isRayClassField
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:10:18.533742+00:00
 -- url     : https://prove2.me/theorems/97e79197-601c-5615-aa55-e4c0c5f16ee8

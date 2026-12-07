@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5c.hex_9b.Def_LineVsPoint_LineTable
 -- name    : LineVsPoint_LineTable
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T08:04:00.254998+00:00
 -- url     : https://prove2.me/theorems/5c9bafa2-1a04-47f2-8501-25f091dec6a6
 -- title:

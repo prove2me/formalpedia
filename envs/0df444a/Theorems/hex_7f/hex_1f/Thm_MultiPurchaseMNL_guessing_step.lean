@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_7f.hex_1f.Thm_MultiPurchaseMNL_guessing_step
 -- name    : MultiPurchaseMNL.guessing_step
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:13:56.174196+00:00
 -- url     : https://prove2.me/theorems/7f1f014e-98d6-4c0e-93c0-65fc6d755029
 -- title:

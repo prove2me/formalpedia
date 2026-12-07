@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f9.hex_ed.Def_PelagicFF_Supplement_queryRun
 -- name    : PelagicFF_Supplement_queryRun
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T21:26:50.922578+00:00
 -- url     : https://prove2.me/theorems/f9edd429-5da5-45ef-8a67-1b95ed26a2f4
 -- title:

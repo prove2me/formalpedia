@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_d8.hex_6d.Thm_QuantumKtSoI_Supplement_theorem_D_34
 -- name    : QuantumKtSoI.Supplement.theorem_D_34
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-22T04:52:42.100811+00:00
 -- url     : https://prove2.me/theorems/d86d1294-b7c0-4bca-8a2e-3bc1d380a43e
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_10.hex_4a.Thm_PunctSketch_coordinator_queries
 -- name    : PunctSketch.coordinator_queries
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:46:19.2502+00:00
 -- url     : https://prove2.me/theorems/104a1d91-ed48-488f-b2c9-b0b78da324dd
 -- title:

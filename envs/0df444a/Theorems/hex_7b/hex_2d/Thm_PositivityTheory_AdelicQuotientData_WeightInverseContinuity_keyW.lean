@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_2d.Thm_PositivityTheory_AdelicQuotientData_WeightInverseContinuity_keyW
 -- name    : PositivityTheory.AdelicQuotientData.WeightInverseContinuity.keyW
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:30:19.807498+00:00
 -- url     : https://prove2.me/theorems/7b2de794-6504-5e04-820c-8b61678374b9

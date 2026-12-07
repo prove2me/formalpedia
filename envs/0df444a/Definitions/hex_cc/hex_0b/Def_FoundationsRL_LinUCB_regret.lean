@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_cc.hex_0b.Def_FoundationsRL_LinUCB_regret
 -- name    : FoundationsRL_LinUCB_regret
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:21:11.181578+00:00
 -- url     : https://prove2.me/theorems/cc0baa64-0c39-4a02-bb90-e9af92128158
 -- title:

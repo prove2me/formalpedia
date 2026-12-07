@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_7b.Thm_Kyprianou_Ch07_integratedFriendlyBoundsFromCompensatedWienerHopfV1
 -- name    : Kyprianou.Ch07.integratedFriendlyBoundsFromCompensatedWienerHopfV1
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-12-04T18:12:15.763002+00:00
 -- url     : https://prove2.me/theorems/587b0677-2379-5b96-9eef-d561d5dd8c3e

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ae.hex_86.Thm_AlgoPFR_claim_4_12_good_iteration
 -- name    : AlgoPFR.claim_4_12_good_iteration
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:45:13.915195+00:00
 -- url     : https://prove2.me/theorems/ae86fb9b-d97e-4324-81c1-2761b3d8a33a
 -- title:

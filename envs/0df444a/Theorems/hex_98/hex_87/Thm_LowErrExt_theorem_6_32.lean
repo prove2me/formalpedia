@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_98.hex_87.Thm_LowErrExt_theorem_6_32
 -- name    : LowErrExt.theorem_6_32
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:54:25.934424+00:00
 -- url     : https://prove2.me/theorems/9887122c-1d25-4405-9ccf-e797655e9e2e
 -- title:

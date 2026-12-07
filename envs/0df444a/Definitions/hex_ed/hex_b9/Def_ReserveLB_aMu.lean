@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ed.hex_b9.Def_ReserveLB_aMu
 -- name    : ReserveLB_aMu
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:29:24.210917+00:00
 -- url     : https://prove2.me/theorems/edb9d236-421f-4313-be32-f5e06d44b9d0
 -- title:

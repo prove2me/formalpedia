@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_66.hex_90.Def_CardinalMatching_IsApproxHZ
 -- name    : CardinalMatching_IsApproxHZ
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:26:41.686627+00:00
 -- url     : https://prove2.me/theorems/6690e6d0-1325-4109-9a66-68df187f9550
 -- title:

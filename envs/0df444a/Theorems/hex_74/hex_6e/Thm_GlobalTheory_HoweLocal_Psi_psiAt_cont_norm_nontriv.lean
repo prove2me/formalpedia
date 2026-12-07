@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_6e.Thm_GlobalTheory_HoweLocal_Psi_psiAt_cont_norm_nontriv
 -- name    : GlobalTheory.HoweLocal.Psi.psiAt_cont_norm_nontriv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:37:29.97252+00:00
 -- url     : https://prove2.me/theorems/746e3871-e9ab-5544-abeb-7baf16c2f63d

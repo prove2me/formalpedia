@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_31.Thm_GlobalTheory_DoublingRat_form_mulVec
 -- name    : GlobalTheory.DoublingRat.form_mulVec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:30:16.313348+00:00
 -- url     : https://prove2.me/theorems/3731faaa-4f36-551f-98a8-d94a10f1d267

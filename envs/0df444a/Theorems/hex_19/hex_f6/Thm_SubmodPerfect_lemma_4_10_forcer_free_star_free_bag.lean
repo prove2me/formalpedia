@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_19.hex_f6.Thm_SubmodPerfect_lemma_4_10_forcer_free_star_free_bag
 -- name    : SubmodPerfect.lemma_4_10_forcer_free_star_free_bag
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T07:52:00.330192+00:00
 -- url     : https://prove2.me/theorems/19f63c69-6bf4-4710-bb50-2054eb7bb186
 -- title:

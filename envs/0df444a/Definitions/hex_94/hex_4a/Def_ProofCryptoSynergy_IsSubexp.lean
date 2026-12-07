@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_94.hex_4a.Def_ProofCryptoSynergy_IsSubexp
 -- name    : ProofCryptoSynergy_IsSubexp
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T11:03:36.470396+00:00
 -- url     : https://prove2.me/theorems/944a938a-49b1-42f5-8b00-53b1e4bdc8a9
 -- title:

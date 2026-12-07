@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_80.hex_8d.Def_IntroDelayAMDP_pFinish
 -- name    : IntroDelayAMDP_pFinish
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T05:46:50.100487+00:00
 -- url     : https://prove2.me/theorems/808d68f8-6458-4bb0-afe9-25017a3e2af7
 -- title:

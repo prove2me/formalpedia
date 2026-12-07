@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3b.hex_17.Def_GibbsCongestion_logitStep
 -- name    : GibbsCongestion_logitStep
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T12:02:20.077999+00:00
 -- url     : https://prove2.me/theorems/3b175fd1-ec5a-4c41-b3c6-48e59805bb7a
 -- title:

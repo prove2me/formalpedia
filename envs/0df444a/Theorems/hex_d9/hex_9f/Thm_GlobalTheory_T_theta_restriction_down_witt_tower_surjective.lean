@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_9f.Thm_GlobalTheory_T_theta_restriction_down_witt_tower_surjective
 -- name    : GlobalTheory.T.theta_restriction_down_witt_tower_surjective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:10:25.476309+00:00
 -- url     : https://prove2.me/theorems/d99f046c-a019-5c31-91df-33814b093934

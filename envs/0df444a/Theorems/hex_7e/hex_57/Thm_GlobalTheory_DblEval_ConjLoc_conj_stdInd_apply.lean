@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7e.hex_57.Thm_GlobalTheory_DblEval_ConjLoc_conj_stdInd_apply
 -- name    : GlobalTheory.DblEval.ConjLoc.conj_stdInd_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:05:45.013915+00:00
 -- url     : https://prove2.me/theorems/7e579190-bac4-51e7-884d-7d01066e61e9

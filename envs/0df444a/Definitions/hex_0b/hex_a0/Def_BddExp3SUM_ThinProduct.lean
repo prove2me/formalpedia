@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0b.hex_a0.Def_BddExp3SUM_ThinProduct
 -- name    : BddExp3SUM_ThinProduct
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:56:33.713787+00:00
 -- url     : https://prove2.me/theorems/0ba0af35-882e-48c2-99f0-ec5a8a3a0182
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_96.hex_a0.Thm_CompetingAgents_lemma_31
 -- name    : CompetingAgents.lemma_31
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:26:34.262639+00:00
 -- url     : https://prove2.me/theorems/96a06189-00d9-4169-b3a8-38491574edc1
 -- title:

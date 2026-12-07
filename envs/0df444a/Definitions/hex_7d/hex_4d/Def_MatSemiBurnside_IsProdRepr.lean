@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7d.hex_4d.Def_MatSemiBurnside_IsProdRepr
 -- name    : MatSemiBurnside_IsProdRepr
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:37:24.79166+00:00
 -- url     : https://prove2.me/theorems/7d4ddb9d-160d-409c-8a18-57889f7fc3d2
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_1a.Thm_GlobalTheory_T_exists_splitPlaceBelowCMField
 -- name    : GlobalTheory.T.exists_splitPlaceBelowCMField
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-05T23:07:05.306309+00:00
 -- url     : https://prove2.me/theorems/dd1a61cf-bfdb-5579-808d-67e103481d58

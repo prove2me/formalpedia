@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_43.hex_a1.Thm_CalibeatBandit_sampling_conversion_C_1
 -- name    : CalibeatBandit.sampling_conversion_C_1
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T05:41:08.647377+00:00
 -- url     : https://prove2.me/theorems/43a1668e-66ae-4e5b-8aaf-ec081391b4d8
 -- title:

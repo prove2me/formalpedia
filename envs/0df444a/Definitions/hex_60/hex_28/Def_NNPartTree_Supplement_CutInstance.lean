@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_60.hex_28.Def_NNPartTree_Supplement_CutInstance
 -- name    : NNPartTree_Supplement_CutInstance
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T08:10:10.447673+00:00
 -- url     : https://prove2.me/theorems/6028dba2-b136-48b7-9913-e49bc13c35f0
 -- title:

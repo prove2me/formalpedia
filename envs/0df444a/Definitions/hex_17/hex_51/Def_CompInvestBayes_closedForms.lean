@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_17.hex_51.Def_CompInvestBayes_closedForms
 -- name    : CompInvestBayes_closedForms
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:03:46.157555+00:00
 -- url     : https://prove2.me/theorems/1751fb8c-e052-4eb9-9dd6-845dcd389dd6
 -- title:

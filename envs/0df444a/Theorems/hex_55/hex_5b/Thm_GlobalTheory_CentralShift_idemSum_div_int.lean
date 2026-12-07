@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_5b.Thm_GlobalTheory_CentralShift_idemSum_div_int
 -- name    : GlobalTheory.CentralShift.idemSum_div_int
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-05T23:28:17.963484+00:00
 -- url     : https://prove2.me/theorems/555be28c-0a02-5a98-ad74-1c3982128db5

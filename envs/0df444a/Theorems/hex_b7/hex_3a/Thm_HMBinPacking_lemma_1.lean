@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_b7.hex_3a.Thm_HMBinPacking_lemma_1
 -- name    : HMBinPacking.lemma_1
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T00:00:25.637846+00:00
 -- url     : https://prove2.me/theorems/b73a7b70-f59a-43c7-a4c9-d78629a3db80
 -- title:

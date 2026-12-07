@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9a.hex_9e.Def_QLocalCert_Supplement_SYM
 -- name    : QLocalCert_Supplement_SYM
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T06:39:19.732737+00:00
 -- url     : https://prove2.me/theorems/9a9ef9b0-e359-4e21-a4a5-84a6915b47b1
 -- title:

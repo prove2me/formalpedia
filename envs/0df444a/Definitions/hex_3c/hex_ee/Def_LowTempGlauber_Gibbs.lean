@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3c.hex_ee.Def_LowTempGlauber_Gibbs
 -- name    : LowTempGlauber_Gibbs
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:26:02.45604+00:00
 -- url     : https://prove2.me/theorems/3cee3f32-ddca-4087-ab3b-5e6165d9b16b
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c4.hex_89.Def_FracTruthSched_IsClassSymmetric
 -- name    : FracTruthSched_IsClassSymmetric
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:32:22.311586+00:00
 -- url     : https://prove2.me/theorems/c4896050-7bc2-4271-9c28-ee0ec0de3834
 -- title:

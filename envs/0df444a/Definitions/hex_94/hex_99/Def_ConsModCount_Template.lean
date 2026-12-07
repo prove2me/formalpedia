@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_94.hex_99.Def_ConsModCount_Template
 -- name    : ConsModCount_Template
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T07:26:28.036646+00:00
 -- url     : https://prove2.me/theorems/9499fda3-5604-4adf-9de4-291a42c9f0d3
 -- title:

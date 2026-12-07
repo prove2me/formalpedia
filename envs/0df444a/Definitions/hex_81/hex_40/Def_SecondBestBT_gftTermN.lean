@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_81.hex_40.Def_SecondBestBT_gftTermN
 -- name    : SecondBestBT_gftTermN
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:44:09.657224+00:00
 -- url     : https://prove2.me/theorems/8140effe-876e-411a-b8dd-fa1559cfbf59
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_30.hex_8f.Def_BaconOQEC_InT
 -- name    : BaconOQEC_InT
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:24:36.240137+00:00
 -- url     : https://prove2.me/theorems/308f32ad-bfcd-4767-b35c-629103b57993
 -- title:

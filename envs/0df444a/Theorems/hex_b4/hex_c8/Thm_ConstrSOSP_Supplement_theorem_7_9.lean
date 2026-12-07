@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_b4.hex_c8.Thm_ConstrSOSP_Supplement_theorem_7_9
 -- name    : ConstrSOSP.Supplement.theorem_7_9
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T10:29:02.711342+00:00
 -- url     : https://prove2.me/theorems/b4c821df-437c-450b-9222-7dfd14c94057
 -- title:

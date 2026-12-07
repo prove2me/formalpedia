@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_0f.Thm_GlobalTheory_HeckeLocStep_smul_mem_hat
 -- name    : GlobalTheory.HeckeLocStep.smul_mem_hat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:10:40.454994+00:00
 -- url     : https://prove2.me/theorems/490fb1e8-4409-56ba-a322-01efaea7875b

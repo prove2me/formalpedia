@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d7.hex_6f.Def_PersistQMem_CPInstrumentMeasure
 -- name    : PersistQMem_CPInstrumentMeasure
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T08:31:20.482184+00:00
 -- url     : https://prove2.me/theorems/d76ffbc8-07ca-4bcb-b4b7-76fe596bdb6d
 -- title:

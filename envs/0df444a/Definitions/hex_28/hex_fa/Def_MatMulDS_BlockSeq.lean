@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_28.hex_fa.Def_MatMulDS_BlockSeq
 -- name    : MatMulDS_BlockSeq
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:04:07.518884+00:00
 -- url     : https://prove2.me/theorems/28fa489f-7682-4ad4-a2e7-dfdc10ba6964
 -- title:

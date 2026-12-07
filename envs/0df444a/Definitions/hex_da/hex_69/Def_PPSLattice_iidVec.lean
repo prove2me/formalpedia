@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_da.hex_69.Def_PPSLattice_iidVec
 -- name    : PPSLattice_iidVec
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T22:32:17.190207+00:00
 -- url     : https://prove2.me/theorems/da694171-b630-4e03-b8dc-911d71f162c3
 -- title:

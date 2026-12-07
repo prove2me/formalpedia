@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_aa.hex_0a.Def_PlantedIQP_triForm
 -- name    : PlantedIQP_triForm
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T07:19:12.900205+00:00
 -- url     : https://prove2.me/theorems/aa0aabf6-6de4-4f1e-9a12-94398cb649f4
 -- title:

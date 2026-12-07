@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_49.hex_eb.Thm_BlockSSM_Supplement_theorem_16
 -- name    : BlockSSM.Supplement.theorem_16
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T05:08:27.692646+00:00
 -- url     : https://prove2.me/theorems/49eb4d5a-afe0-4166-a1a1-9f6d6726734b
 -- title:

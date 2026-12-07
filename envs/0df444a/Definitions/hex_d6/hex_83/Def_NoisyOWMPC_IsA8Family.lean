@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d6.hex_83.Def_NoisyOWMPC_IsA8Family
 -- name    : NoisyOWMPC_IsA8Family
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T07:45:34.882668+00:00
 -- url     : https://prove2.me/theorems/d6831fae-a7b6-4562-9e22-d8ac487cb538
 -- title:

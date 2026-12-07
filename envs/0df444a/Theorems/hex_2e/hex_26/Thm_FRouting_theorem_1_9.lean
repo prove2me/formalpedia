@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_2e.hex_26.Thm_FRouting_theorem_1_9
 -- name    : FRouting.theorem_1_9
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T11:11:27.384163+00:00
 -- url     : https://prove2.me/theorems/2e2632ee-2e9d-4729-b893-f29daafa1daa
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_98.hex_de.Thm_SplayDynOpt_lemma_35
 -- name    : SplayDynOpt.lemma_35
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:00:45.680704+00:00
 -- url     : https://prove2.me/theorems/98de62a3-2642-4439-bf99-549e04c15580
 -- title:

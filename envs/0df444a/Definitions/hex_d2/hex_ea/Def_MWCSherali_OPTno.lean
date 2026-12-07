@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d2.hex_ea.Def_MWCSherali_OPTno
 -- name    : MWCSherali_OPTno
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T12:14:56.645237+00:00
 -- url     : https://prove2.me/theorems/d2eab36e-cc5f-4c65-993f-c4967cc0ec81
 -- title:

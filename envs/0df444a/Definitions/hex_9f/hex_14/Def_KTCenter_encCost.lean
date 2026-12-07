@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9f.hex_14.Def_KTCenter_encCost
 -- name    : KTCenter_encCost
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T11:27:32.723927+00:00
 -- url     : https://prove2.me/theorems/9f141793-b25e-4d8e-b4c0-fe0b143d550d
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_91.Thm_GlobalTheory_CovDomGrp_nO_eq_nLam_coords
 -- name    : GlobalTheory.CovDomGrp.nO_eq_nLam_coords
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-05T20:17:24.253083+00:00
 -- url     : https://prove2.me/theorems/19912d12-1b5c-5859-9320-9d768022982d

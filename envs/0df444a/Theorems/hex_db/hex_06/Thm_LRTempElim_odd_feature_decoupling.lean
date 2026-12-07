@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_db.hex_06.Thm_LRTempElim_odd_feature_decoupling
 -- name    : LRTempElim.odd_feature_decoupling
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T03:27:06.895233+00:00
 -- url     : https://prove2.me/theorems/db068827-02de-4021-9b3d-eddd060debc9
 -- title:

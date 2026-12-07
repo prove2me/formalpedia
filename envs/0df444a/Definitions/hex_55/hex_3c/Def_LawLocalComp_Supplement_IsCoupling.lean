@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_55.hex_3c.Def_LawLocalComp_Supplement_IsCoupling
 -- name    : LawLocalComp_Supplement_IsCoupling
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T14:04:04.947391+00:00
 -- url     : https://prove2.me/theorems/553c0479-2c7a-4583-b381-c5c1cf596ae1
 -- title:

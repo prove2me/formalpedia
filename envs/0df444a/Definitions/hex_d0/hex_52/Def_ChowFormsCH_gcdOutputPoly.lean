@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d0.hex_52.Def_ChowFormsCH_gcdOutputPoly
 -- name    : ChowFormsCH_gcdOutputPoly
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:57:20.228386+00:00
 -- url     : https://prove2.me/theorems/d0524ee9-4fae-45d6-97e6-05807cde7dc0
 -- title:

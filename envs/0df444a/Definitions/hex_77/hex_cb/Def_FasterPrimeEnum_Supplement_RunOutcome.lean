@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_77.hex_cb.Def_FasterPrimeEnum_Supplement_RunOutcome
 -- name    : FasterPrimeEnum_Supplement_RunOutcome
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T05:46:11.995684+00:00
 -- url     : https://prove2.me/theorems/77cbdebe-fce3-4514-94cd-acf4fcab96e8
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_7e.Thm_MainStatements_WeightKernel_PArchGroup_isClosed_form
 -- name    : MainStatements.WeightKernel.PArchGroup.isClosed_form
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:28:58.392397+00:00
 -- url     : https://prove2.me/theorems/f17e44a6-fa65-55c6-a0a6-f23d7b0453ee

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_60.hex_00.Def_DuanEP_Pure_jointCoeff
 -- name    : DuanEP_Pure_jointCoeff
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T15:21:27.904471+00:00
 -- url     : https://prove2.me/theorems/60007fd0-d660-4cd9-a404-c67e637aa3fb
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_03.hex_39.Def_RandTreeUniv_StepPasses
 -- name    : RandTreeUniv_StepPasses
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T23:10:22.36419+00:00
 -- url     : https://prove2.me/theorems/0339d3ed-8ce0-4080-a9dd-7b90c490e3f2
 -- title:

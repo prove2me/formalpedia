@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_bf.hex_e2.Def_ProcNetStab_Supplement_WeightedKAnonymous
 -- name    : ProcNetStab_Supplement_WeightedKAnonymous
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-27T00:56:08.681329+00:00
 -- url     : https://prove2.me/theorems/bfe28945-8afd-4c2e-81bd-046585b87145
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_bd.hex_b3.Thm_ZeroOneIALM_theorem_6
 -- name    : ZeroOneIALM.theorem_6
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:31:11.115621+00:00
 -- url     : https://prove2.me/theorems/bdb3e8ab-a6b2-4074-a6ac-ca667016f30c
 -- title:

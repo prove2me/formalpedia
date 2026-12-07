@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_88.hex_56.Thm_DynTargetMV_claim_C_22
 -- name    : DynTargetMV.claim_C_22
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:44:47.273422+00:00
 -- url     : https://prove2.me/theorems/88568740-abd9-4ed8-b974-3227afbf9105
 -- title:

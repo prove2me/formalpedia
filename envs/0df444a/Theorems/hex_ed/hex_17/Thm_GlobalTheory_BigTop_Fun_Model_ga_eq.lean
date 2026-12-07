@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_17.Thm_GlobalTheory_BigTop_Fun_Model_ga_eq
 -- name    : GlobalTheory.BigTop.Fun.Model.ga_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-05T23:31:11.5582+00:00
 -- url     : https://prove2.me/theorems/ed17f4cf-695d-54b8-9a94-a95139824b86

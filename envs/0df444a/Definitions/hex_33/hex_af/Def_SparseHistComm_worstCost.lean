@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_33.hex_af.Def_SparseHistComm_worstCost
 -- name    : SparseHistComm_worstCost
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:38:10.575564+00:00
 -- url     : https://prove2.me/theorems/33af9f01-13f5-4f64-9275-171366f51d24
 -- title:

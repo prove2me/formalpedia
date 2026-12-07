@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ad.hex_07.Def_AutoQMem_Lindblad_Supplement_SPCA
 -- name    : AutoQMem_Lindblad_Supplement_SPCA
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T05:43:59.286946+00:00
 -- url     : https://prove2.me/theorems/ad0735c6-e031-43ec-ad33-d980a4cbb6e2
 -- title:

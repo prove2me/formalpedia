@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_93.Thm_GlobalTheory_LogFlat_exists_log_flat_pow_Bst
 -- name    : GlobalTheory.LogFlat.exists_log_flat_pow_Bst
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T04:16:20.565703+00:00
 -- url     : https://prove2.me/theorems/2893c56e-e3de-5eaa-924f-3689b49ab30c

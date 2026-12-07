@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ad.hex_7c.Thm_LearnCollude_harmonic_bounds
 -- name    : LearnCollude.harmonic_bounds
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T14:03:26.197687+00:00
 -- url     : https://prove2.me/theorems/ad7cf01c-a4db-48c2-bd10-d9dd6f12db7c
 -- title:

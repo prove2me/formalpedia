@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_5c.hex_ce.Thm_EDPMBandit_lemma_1_distance_bound
 -- name    : EDPMBandit.lemma_1_distance_bound
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:02:30.727478+00:00
 -- url     : https://prove2.me/theorems/5cced247-0ee5-436a-9ecc-901f4d17d538
 -- title:

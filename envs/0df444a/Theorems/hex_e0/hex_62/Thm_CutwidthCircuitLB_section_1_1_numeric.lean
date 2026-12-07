@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_e0.hex_62.Thm_CutwidthCircuitLB_section_1_1_numeric
 -- name    : CutwidthCircuitLB.section_1_1_numeric
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T07:25:37.382322+00:00
 -- url     : https://prove2.me/theorems/e062e3eb-9b37-4b2e-86b5-e2d92c441147
 -- title:

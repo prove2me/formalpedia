@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_39.hex_b8.Def_GrothendieckLB_Supplement_cqF
 -- name    : GrothendieckLB_Supplement_cqF
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T14:38:39.060584+00:00
 -- url     : https://prove2.me/theorems/39b8cece-0ec0-4662-b601-5b79d860b6c8
 -- title:

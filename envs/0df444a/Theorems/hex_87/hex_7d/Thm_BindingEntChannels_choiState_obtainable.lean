@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_87.hex_7d.Thm_BindingEntChannels_choiState_obtainable
 -- name    : BindingEntChannels.choiState_obtainable
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:40:56.178798+00:00
 -- url     : https://prove2.me/theorems/877d9172-5a04-4d54-b934-90260a8817a8
 -- title:

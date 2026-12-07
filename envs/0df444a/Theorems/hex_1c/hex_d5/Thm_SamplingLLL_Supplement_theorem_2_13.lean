@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_1c.hex_d5.Thm_SamplingLLL_Supplement_theorem_2_13
 -- name    : SamplingLLL.Supplement.theorem_2_13
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-22T04:56:53.696966+00:00
 -- url     : https://prove2.me/theorems/1cd55729-5d27-4796-9cc6-316d92162343
 -- title:

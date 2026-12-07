@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_56.hex_96.Thm_ApproxNashSet_lemma_4_10
 -- name    : ApproxNashSet.lemma_4_10
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:19:04.851039+00:00
 -- url     : https://prove2.me/theorems/56964fd9-8c8f-4e56-8386-3b2888b047ce
 -- title:

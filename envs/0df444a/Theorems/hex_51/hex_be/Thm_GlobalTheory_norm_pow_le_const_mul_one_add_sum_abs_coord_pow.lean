@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_be.Thm_GlobalTheory_norm_pow_le_const_mul_one_add_sum_abs_coord_pow
 -- name    : GlobalTheory.norm_pow_le_const_mul_one_add_sum_abs_coord_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:24:56.148378+00:00
 -- url     : https://prove2.me/theorems/51be0ac5-9e41-5d32-87c0-16d0d8df369f

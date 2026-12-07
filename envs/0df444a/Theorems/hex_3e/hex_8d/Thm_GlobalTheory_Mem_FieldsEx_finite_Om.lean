@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_8d.Thm_GlobalTheory_Mem_FieldsEx_finite_Om
 -- name    : GlobalTheory.Mem.FieldsEx.finite_Om
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-05T21:06:54.940591+00:00
 -- url     : https://prove2.me/theorems/3e8ded73-2796-554c-86d6-9e2b77cb5667

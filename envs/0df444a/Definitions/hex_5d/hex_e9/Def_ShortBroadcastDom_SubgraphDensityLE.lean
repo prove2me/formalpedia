@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5d.hex_e9.Def_ShortBroadcastDom_SubgraphDensityLE
 -- name    : ShortBroadcastDom_SubgraphDensityLE
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T07:25:25.571244+00:00
 -- url     : https://prove2.me/theorems/5de93fb9-b3eb-41e2-be7f-b940371c2319
 -- title:

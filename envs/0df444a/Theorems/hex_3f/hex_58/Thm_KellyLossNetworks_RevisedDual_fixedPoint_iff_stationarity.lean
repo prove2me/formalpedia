@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_58.Thm_KellyLossNetworks_RevisedDual_fixedPoint_iff_stationarity
 -- name    : KellyLossNetworks.RevisedDual.fixedPoint_iff_stationarity
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-06T11:09:12.043803+00:00
 -- url     : https://prove2.me/theorems/3f582051-b37f-444b-87c2-9f9a0a821033

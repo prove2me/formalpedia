@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_27.hex_41.Def_MosonyiPetz_blockAlgebra
 -- name    : MosonyiPetz_blockAlgebra
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:42:16.601805+00:00
 -- url     : https://prove2.me/theorems/2741f0ef-6e50-4621-85d0-85ef611968ad
 -- title:

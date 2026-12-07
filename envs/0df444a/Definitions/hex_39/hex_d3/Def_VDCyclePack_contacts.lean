@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_39.hex_d3.Def_VDCyclePack_contacts
 -- name    : VDCyclePack_contacts
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T13:06:12.211586+00:00
 -- url     : https://prove2.me/theorems/39d3122d-14c5-42a4-bf51-b875dc4a4c0b
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_aa.hex_fb.Thm_SimpleMechMRF_bundle_bound
 -- name    : SimpleMechMRF.bundle_bound
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:15:02.251341+00:00
 -- url     : https://prove2.me/theorems/aafbc941-8e3e-4818-8686-0133b220e20f
 -- title:

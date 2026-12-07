@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_93.Thm_GlobalTheory_T_low_rank_box_function_stable
 -- name    : GlobalTheory.T.low_rank_box_function_stable
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-05T19:11:51.429933+00:00
 -- url     : https://prove2.me/theorems/81931e58-6a00-5ccd-91e6-a83eeb7d174c

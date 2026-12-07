@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_2f.hex_31.Thm_ARTreeCover_lemma_14
 -- name    : ARTreeCover.lemma_14
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T20:57:58.877303+00:00
 -- url     : https://prove2.me/theorems/2f310c83-a4e7-4e66-bf34-c237549e068b
 -- title:

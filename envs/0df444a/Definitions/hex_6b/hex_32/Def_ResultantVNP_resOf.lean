@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_6b.hex_32.Def_ResultantVNP_resOf
 -- name    : ResultantVNP_resOf
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T22:36:17.362249+00:00
 -- url     : https://prove2.me/theorems/6b32f7d6-27f9-466e-b467-159298d7f0e3
 -- title:

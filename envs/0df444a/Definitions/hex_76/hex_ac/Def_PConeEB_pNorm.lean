@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_76.hex_ac.Def_PConeEB_pNorm
 -- name    : PConeEB_pNorm
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:31:53.647539+00:00
 -- url     : https://prove2.me/theorems/76ac3595-d184-4a53-a0a7-fe3ca220c69e
 -- title:

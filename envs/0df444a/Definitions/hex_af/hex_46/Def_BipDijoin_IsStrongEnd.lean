@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_af.hex_46.Def_BipDijoin_IsStrongEnd
 -- name    : BipDijoin_IsStrongEnd
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T21:47:06.756582+00:00
 -- url     : https://prove2.me/theorems/af463999-5b2c-4959-8452-baa4c60cf533
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5f.hex_37.Def_PCLAssort_xiShare
 -- name    : PCLAssort_xiShare
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:18:19.918632+00:00
 -- url     : https://prove2.me/theorems/5f377410-5dfa-4e08-aeaa-02994282c1f6
 -- title:

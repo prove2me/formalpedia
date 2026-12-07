@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b3.hex_2a.Def_BauerleRiederMDP_RegimeSwitching_eint
 -- name    : BauerleRiederMDP_RegimeSwitching_eint
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:22:53.57116+00:00
 -- url     : https://prove2.me/theorems/b32a3a15-262e-4576-ac38-64a8246d10d7
 -- title:

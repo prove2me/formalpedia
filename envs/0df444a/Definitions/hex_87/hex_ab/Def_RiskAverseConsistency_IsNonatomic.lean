@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_87.hex_ab.Def_RiskAverseConsistency_IsNonatomic
 -- name    : RiskAverseConsistency_IsNonatomic
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:21:01.354259+00:00
 -- url     : https://prove2.me/theorems/87ab3b39-b344-4cbc-bae0-77fc4c72e714
 -- title:

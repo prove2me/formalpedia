@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_35.hex_11.Def_QMAvsQCMAH_betaNoise
 -- name    : QMAvsQCMAH_betaNoise
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:15:02.891112+00:00
 -- url     : https://prove2.me/theorems/3511daa7-7158-4ac4-aa40-edec35bf8ad1
 -- title:

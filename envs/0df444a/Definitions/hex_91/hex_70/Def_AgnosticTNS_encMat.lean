@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_91.hex_70.Def_AgnosticTNS_encMat
 -- name    : AgnosticTNS_encMat
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T16:34:37.079197+00:00
 -- url     : https://prove2.me/theorems/9170b881-76c3-4661-831e-42a1fc4dea1d
 -- title:

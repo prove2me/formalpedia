@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_80.hex_09.Def_SilverRateLB_aOf
 -- name    : SilverRateLB_aOf
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:20:13.029791+00:00
 -- url     : https://prove2.me/theorems/80095cf0-eafa-409f-a073-f6f6802083e7
 -- title:

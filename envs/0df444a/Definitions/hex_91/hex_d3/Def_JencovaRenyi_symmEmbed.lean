@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_91.hex_d3.Def_JencovaRenyi_symmEmbed
 -- name    : JencovaRenyi_symmEmbed
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:40:31.38677+00:00
 -- url     : https://prove2.me/theorems/91d324d8-8ed1-44f5-bd61-9c291ea687fc
 -- title:

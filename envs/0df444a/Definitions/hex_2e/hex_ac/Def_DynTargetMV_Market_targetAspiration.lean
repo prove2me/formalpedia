@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_2e.hex_ac.Def_DynTargetMV_Market_targetAspiration
 -- name    : DynTargetMV_Market_targetAspiration
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:40:20.504009+00:00
 -- url     : https://prove2.me/theorems/2eac4020-be36-4c84-b6a9-94a84895fbb3
 -- title:

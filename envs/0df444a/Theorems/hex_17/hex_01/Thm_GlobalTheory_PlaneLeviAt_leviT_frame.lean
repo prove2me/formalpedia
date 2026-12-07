@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_01.Thm_GlobalTheory_PlaneLeviAt_leviT_frame
 -- name    : GlobalTheory.PlaneLeviAt.leviT_frame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:14:22.656254+00:00
 -- url     : https://prove2.me/theorems/17010d5e-002e-596a-a162-ee2a578e1dc1

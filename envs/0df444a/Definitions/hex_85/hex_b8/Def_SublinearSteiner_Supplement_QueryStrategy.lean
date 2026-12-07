@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_85.hex_b8.Def_SublinearSteiner_Supplement_QueryStrategy
 -- name    : SublinearSteiner_Supplement_QueryStrategy
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T10:00:17.084386+00:00
 -- url     : https://prove2.me/theorems/85b86847-0670-4e65-bcc7-1934e11cd4e0
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_6c.Thm_GlobalTheory_SchrGrowth_pointwise_le
 -- name    : GlobalTheory.SchrGrowth.pointwise_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:58:00.092827+00:00
 -- url     : https://prove2.me/theorems/5c6cb0b6-1fd3-5dd0-8f97-d4f3e407112e

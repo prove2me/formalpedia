@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_19.hex_87.Def_LearnVsOpt_Supplement_Forecaster
 -- name    : LearnVsOpt_Supplement_Forecaster
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T04:19:51.672837+00:00
 -- url     : https://prove2.me/theorems/19877e99-cacb-4a53-a95b-3cbcecbb1d93
 -- title:

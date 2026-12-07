@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_cd.hex_e4.Thm_PhyloCSP_lemma_9_2
 -- name    : PhyloCSP.lemma_9_2
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T17:23:54.359149+00:00
 -- url     : https://prove2.me/theorems/cde4accc-55fc-48a9-b4c0-eea9d4283287
 -- title:

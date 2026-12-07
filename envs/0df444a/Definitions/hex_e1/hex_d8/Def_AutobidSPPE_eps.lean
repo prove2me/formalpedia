@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e1.hex_d8.Def_AutobidSPPE_eps
 -- name    : AutobidSPPE_eps
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T18:03:02.728062+00:00
 -- url     : https://prove2.me/theorems/e1d8e250-ebc5-4dac-9931-7cab5bd53330
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_06.hex_ba.Def_DetCCHard_commCost
 -- name    : DetCCHard_commCost
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:35:42.968267+00:00
 -- url     : https://prove2.me/theorems/06ba066b-af55-421a-b742-b92972ab71f5
 -- title:

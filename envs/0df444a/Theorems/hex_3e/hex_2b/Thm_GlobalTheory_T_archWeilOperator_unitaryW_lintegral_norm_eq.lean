@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_2b.Thm_GlobalTheory_T_archWeilOperator_unitaryW_lintegral_norm_eq
 -- name    : GlobalTheory.T.archWeilOperator_unitaryW_lintegral_norm_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T03:15:54.975399+00:00
 -- url     : https://prove2.me/theorems/3e2b00fa-c4b3-578a-8cc9-d05e2fcd40d8

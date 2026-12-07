@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_30.hex_60.Def_BayesBAI_Bconf
 -- name    : BayesBAI_Bconf
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T07:52:54.862547+00:00
 -- url     : https://prove2.me/theorems/3060c388-6647-4562-9f46-81568e34ad4c
 -- title:

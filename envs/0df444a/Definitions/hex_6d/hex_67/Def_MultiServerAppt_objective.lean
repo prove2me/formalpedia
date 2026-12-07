@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_6d.hex_67.Def_MultiServerAppt_objective
 -- name    : MultiServerAppt_objective
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:02:21.847694+00:00
 -- url     : https://prove2.me/theorems/6d67a87a-6bca-4043-bd34-e4bfcb6ad19b
 -- title:

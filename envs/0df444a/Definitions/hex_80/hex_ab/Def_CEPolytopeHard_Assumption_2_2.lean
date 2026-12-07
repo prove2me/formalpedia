@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_80.hex_ab.Def_CEPolytopeHard_Assumption_2_2
 -- name    : CEPolytopeHard_Assumption_2_2
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T17:18:10.357357+00:00
 -- url     : https://prove2.me/theorems/80abe6bc-1739-4311-a78c-4d88a3020d68
 -- title:

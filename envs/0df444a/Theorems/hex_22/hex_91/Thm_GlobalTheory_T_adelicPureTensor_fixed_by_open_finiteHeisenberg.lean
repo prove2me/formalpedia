@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_91.Thm_GlobalTheory_T_adelicPureTensor_fixed_by_open_finiteHeisenberg
 -- name    : GlobalTheory.T.adelicPureTensor_fixed_by_open_finiteHeisenberg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:03:32.747562+00:00
 -- url     : https://prove2.me/theorems/22915bf1-c784-5c27-a864-d5f9b71881de

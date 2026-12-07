@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_8f.hex_0c.Def_BlockBochner_blk
 -- name    : BlockBochner_blk
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:35:44.389817+00:00
 -- url     : https://prove2.me/theorems/8f0cb569-b7f4-4fed-bdd9-9656ad33080a
 -- title:

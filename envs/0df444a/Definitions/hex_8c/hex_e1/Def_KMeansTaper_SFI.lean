@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_8c.hex_e1.Def_KMeansTaper_SFI
 -- name    : KMeansTaper_SFI
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T17:05:01.831909+00:00
 -- url     : https://prove2.me/theorems/8ce19de6-ab20-46ba-b977-2b01427ac404
 -- title:

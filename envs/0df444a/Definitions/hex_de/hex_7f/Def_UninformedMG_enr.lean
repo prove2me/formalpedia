@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_de.hex_7f.Def_UninformedMG_enr
 -- name    : UninformedMG_enr
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:38:00.30981+00:00
 -- url     : https://prove2.me/theorems/de7fd7dd-e4f4-44cc-9484-4eb636396a08
 -- title:

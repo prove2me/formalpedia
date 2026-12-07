@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0d.hex_d2.Def_MatroidOptGame_LegalMove
 -- name    : MatroidOptGame_LegalMove
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T12:50:58.18321+00:00
 -- url     : https://prove2.me/theorems/0dd2800a-2c49-4b1e-8964-3f2b91d7ef21
 -- title:

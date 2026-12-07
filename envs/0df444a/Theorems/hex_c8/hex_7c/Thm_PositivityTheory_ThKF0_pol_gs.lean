@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_7c.Thm_PositivityTheory_ThKF0_pol_gs
 -- name    : PositivityTheory.ThKF0.pol_gs
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T03:15:40.328578+00:00
 -- url     : https://prove2.me/theorems/c87c4b82-785b-50e4-81f0-2afdfd3a45eb

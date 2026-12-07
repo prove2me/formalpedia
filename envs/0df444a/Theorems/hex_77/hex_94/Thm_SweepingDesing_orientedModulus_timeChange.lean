@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_77.hex_94.Thm_SweepingDesing_orientedModulus_timeChange
 -- name    : SweepingDesing.orientedModulus_timeChange
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:16:05.627555+00:00
 -- url     : https://prove2.me/theorems/77948102-52e2-432b-8edb-f25b3fb7a3a3
 -- title:

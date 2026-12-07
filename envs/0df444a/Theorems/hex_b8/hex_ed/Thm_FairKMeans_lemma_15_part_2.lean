@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_b8.hex_ed.Thm_FairKMeans_lemma_15_part_2
 -- name    : FairKMeans.lemma_15_part_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:32:08.895171+00:00
 -- url     : https://prove2.me/theorems/b8eda4b0-0a23-4dbb-b80c-78078b600ac9
 -- title:

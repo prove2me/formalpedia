@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_45.hex_4f.Def_QubitTracking_anchorVec
 -- name    : QubitTracking_anchorVec
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-11T08:27:45.030501+00:00
 -- url     : https://prove2.me/theorems/454fc839-fc1c-4fbf-b246-36b73f39d418
 -- title:

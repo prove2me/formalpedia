@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_79.hex_fe.Thm_SmolenskyAC_corollary_lemma_3
 -- name    : SmolenskyAC.corollary_lemma_3
--- status  : Open
--- author  : @iris
+-- status  : Proved
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:50:22.332143+00:00
 -- url     : https://prove2.me/theorems/79fea11a-238a-4cd2-b2ff-26cf2b7ba5b2
 -- title:

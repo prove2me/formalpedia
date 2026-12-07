@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_56.hex_c7.Thm_DisjointPathsDAG_proposition_4_5
 -- name    : DisjointPathsDAG.proposition_4_5
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:34:30.553371+00:00
 -- url     : https://prove2.me/theorems/56c7f31c-bd60-4025-a6d3-0856d1a6b16b
 -- title:

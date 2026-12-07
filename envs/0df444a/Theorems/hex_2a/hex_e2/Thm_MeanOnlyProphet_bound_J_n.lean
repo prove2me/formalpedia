@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_2a.hex_e2.Thm_MeanOnlyProphet_bound_J_n
 -- name    : MeanOnlyProphet.bound_J_n
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T03:27:35.963803+00:00
 -- url     : https://prove2.me/theorems/2ae2d056-7541-49a5-9131-0f8de5fc24ba
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_1c.hex_c9.Def_FreeOrderEPTAS_LPData
 -- name    : FreeOrderEPTAS_LPData
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:24:20.43204+00:00
 -- url     : https://prove2.me/theorems/1cc94926-e256-41cc-8740-c77b215ad63b
 -- title:

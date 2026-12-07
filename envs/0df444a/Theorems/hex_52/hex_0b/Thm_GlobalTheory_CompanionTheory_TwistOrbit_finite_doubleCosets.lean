@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_0b.Thm_GlobalTheory_CompanionTheory_TwistOrbit_finite_doubleCosets
 -- name    : GlobalTheory.CompanionTheory.TwistOrbit.finite_doubleCosets
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:34:43.725629+00:00
 -- url     : https://prove2.me/theorems/520bcf08-51e1-5c4a-a5f0-b9d3a8ae4067

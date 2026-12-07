@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_40.hex_d1.Thm_KramerSaglam_lemma_3_13
 -- name    : KramerSaglam.lemma_3_13
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:04:13.775567+00:00
 -- url     : https://prove2.me/theorems/40d12eda-d10c-4ea8-9dd2-678c04127846
 -- title:

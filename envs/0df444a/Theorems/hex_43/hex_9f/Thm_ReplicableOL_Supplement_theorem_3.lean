@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_43.hex_9f.Thm_ReplicableOL_Supplement_theorem_3
 -- name    : ReplicableOL.Supplement.theorem_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T09:23:01.909212+00:00
 -- url     : https://prove2.me/theorems/439fe99a-8039-4503-ace7-5a292864e48b
 -- title:

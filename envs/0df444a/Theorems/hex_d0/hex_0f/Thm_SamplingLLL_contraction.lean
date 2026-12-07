@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_d0.hex_0f.Thm_SamplingLLL_contraction
 -- name    : SamplingLLL.contraction
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:00:08.963215+00:00
 -- url     : https://prove2.me/theorems/d00f7878-8bac-467f-b379-de6208b661cd
 -- title:

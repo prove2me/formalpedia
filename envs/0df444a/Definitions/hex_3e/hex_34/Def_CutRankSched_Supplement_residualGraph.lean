@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3e.hex_34.Def_CutRankSched_Supplement_residualGraph
 -- name    : CutRankSched_Supplement_residualGraph
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T09:48:24.116191+00:00
 -- url     : https://prove2.me/theorems/3e34a28d-2a6f-460f-af04-a8587d4521d8
 -- title:

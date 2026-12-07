@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d5.hex_ec.Def_ScutaruFid_fidelity
 -- name    : ScutaruFid_fidelity
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T17:57:14.477631+00:00
 -- url     : https://prove2.me/theorems/d5ec5329-ff37-47d4-8808-c2477649dfcc
 -- title:

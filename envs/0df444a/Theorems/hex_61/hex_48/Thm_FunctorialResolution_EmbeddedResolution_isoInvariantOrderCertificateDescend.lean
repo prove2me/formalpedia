@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_48.Thm_FunctorialResolution_EmbeddedResolution_isoInvariantOrderCertificateDescend
 -- name    : FunctorialResolution.EmbeddedResolution.isoInvariantOrderCertificateDescend
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T15:11:32.893881+00:00
 -- url     : https://prove2.me/theorems/614894b1-8a3f-54f2-aed1-9f7ed16fe222

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_32.Thm_GlobalTheory_LvT_Built_UK_pair_eq_of_deco
 -- name    : GlobalTheory.LvT.Built.UK.pair_eq_of_deco
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:44:35.550491+00:00
 -- url     : https://prove2.me/theorems/6632349d-a7db-57c2-a814-24e15427ae32

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ad.hex_68.Def_ReservationPolicy_Params
 -- name    : ReservationPolicy_Params
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T20:20:18.962532+00:00
 -- url     : https://prove2.me/theorems/ad68fed5-38bb-4f3d-9b67-922a28d3ba7f
 -- title:

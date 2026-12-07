@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_53.hex_ec.Def_ICSCompute_Supplement_permInvMat
 -- name    : ICSCompute_Supplement_permInvMat
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T15:06:50.605504+00:00
 -- url     : https://prove2.me/theorems/53ec912e-e79c-40f0-bfa5-265923faa191
 -- title:

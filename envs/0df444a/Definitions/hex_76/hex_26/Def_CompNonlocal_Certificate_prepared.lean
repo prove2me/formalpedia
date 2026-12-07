@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_76.hex_26.Def_CompNonlocal_Certificate_prepared
 -- name    : CompNonlocal_Certificate_prepared
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:45:23.200177+00:00
 -- url     : https://prove2.me/theorems/7626a391-de94-4f7d-a815-3415b0643766
 -- title:

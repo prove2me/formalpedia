@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_7c.hex_5e.Thm_SubmodPerfect_theorem_5_7_paw_friendly
 -- name    : SubmodPerfect.theorem_5_7_paw_friendly
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T07:51:17.949987+00:00
 -- url     : https://prove2.me/theorems/7c5e1151-eb51-4367-a98e-2454090c25c8
 -- title:

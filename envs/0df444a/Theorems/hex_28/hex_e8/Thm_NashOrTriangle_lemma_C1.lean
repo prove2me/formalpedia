@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_28.hex_e8.Thm_NashOrTriangle_lemma_C1
 -- name    : NashOrTriangle.lemma_C1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T21:50:56.953071+00:00
 -- url     : https://prove2.me/theorems/28e82417-cd89-4ff9-bc18-88706c75a91f
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c7.hex_1e.Thm_PWDB_proposition_4
 -- name    : PWDB.proposition_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T13:39:40.629643+00:00
 -- url     : https://prove2.me/theorems/c71e5a81-2a0b-44fa-a95a-ccc0f24ccff7
 -- title:

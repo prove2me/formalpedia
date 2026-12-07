@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f4.hex_e3.Def_BauerleRiederMDP_TransactionCosts_HomogeneousOfDegree
 -- name    : BauerleRiederMDP_TransactionCosts_HomogeneousOfDegree
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:25:23.079508+00:00
 -- url     : https://prove2.me/theorems/f4e3ecf3-cfae-44d0-a7c2-7147e0418a5d
 -- title:

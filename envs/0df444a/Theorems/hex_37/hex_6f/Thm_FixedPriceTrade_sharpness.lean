@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_37.hex_6f.Thm_FixedPriceTrade_sharpness
 -- name    : FixedPriceTrade.sharpness
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:42:27.327896+00:00
 -- url     : https://prove2.me/theorems/376f31d1-7d3d-4743-88e3-3151a5394830
 -- title:

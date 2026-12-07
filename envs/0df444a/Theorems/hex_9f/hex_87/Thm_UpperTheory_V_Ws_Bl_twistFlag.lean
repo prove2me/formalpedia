@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_87.Thm_UpperTheory_V_Ws_Bl_twistFlag
 -- name    : UpperTheory.V.Ws.Bl.twistFlag
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:39:14.922593+00:00
 -- url     : https://prove2.me/theorems/9f87d1b4-51d3-58e2-ba30-ec679f81d46c

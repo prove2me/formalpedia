@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_b4.Thm_GlobalTheory_ThK_EvUniq_finRel_of_ev
 -- name    : GlobalTheory.ThK.EvUniq.finRel_of_ev
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T00:59:41.140999+00:00
 -- url     : https://prove2.me/theorems/5cb4e55d-a460-5db4-9929-73f66557ac57

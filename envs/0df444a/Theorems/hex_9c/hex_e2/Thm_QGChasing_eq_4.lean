@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_9c.hex_e2.Thm_QGChasing_eq_4
 -- name    : QGChasing.eq_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:31:13.578523+00:00
 -- url     : https://prove2.me/theorems/9ce2337c-ab33-40cf-950f-504fc3875013
 -- title:

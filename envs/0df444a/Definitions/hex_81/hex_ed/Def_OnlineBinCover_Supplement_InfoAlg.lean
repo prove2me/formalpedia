@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_81.hex_ed.Def_OnlineBinCover_Supplement_InfoAlg
 -- name    : OnlineBinCover_Supplement_InfoAlg
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T23:36:42.825435+00:00
 -- url     : https://prove2.me/theorems/81ed5a96-1f7b-420d-8982-39548c6c3406
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_88.hex_d4.Def_MetricMatchingDistortion_Supplement_RSD
 -- name    : MetricMatchingDistortion_Supplement_RSD
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T02:02:07.258234+00:00
 -- url     : https://prove2.me/theorems/88d4dc14-2687-4ca9-b1b0-4f939d7229ef
 -- title:

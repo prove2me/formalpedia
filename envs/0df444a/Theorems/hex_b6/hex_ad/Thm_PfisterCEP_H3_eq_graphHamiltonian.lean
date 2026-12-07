@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_b6.hex_ad.Thm_PfisterCEP_H3_eq_graphHamiltonian
 -- name    : PfisterCEP.H3_eq_graphHamiltonian
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T15:26:53.479665+00:00
 -- url     : https://prove2.me/theorems/b6adb42c-efe3-4106-9e42-522a2ff0e732
 -- title:

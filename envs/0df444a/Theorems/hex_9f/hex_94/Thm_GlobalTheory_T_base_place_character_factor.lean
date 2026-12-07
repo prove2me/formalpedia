@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_94.Thm_GlobalTheory_T_base_place_character_factor
 -- name    : GlobalTheory.T.base_place_character_factor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T04:15:58.580488+00:00
 -- url     : https://prove2.me/theorems/9f94d2bc-28d4-5973-b739-9bee3ebfd4bd

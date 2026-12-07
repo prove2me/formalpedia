@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3d.hex_a3.Def_NashOrTriangle_gap
 -- name    : NashOrTriangle_gap
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T21:45:39.680981+00:00
 -- url     : https://prove2.me/theorems/3da31341-086f-4d7f-863b-ef8663f8d207
 -- title:

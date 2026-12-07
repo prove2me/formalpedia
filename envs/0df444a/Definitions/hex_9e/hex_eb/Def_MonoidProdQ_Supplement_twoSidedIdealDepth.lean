@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9e.hex_eb.Def_MonoidProdQ_Supplement_twoSidedIdealDepth
 -- name    : MonoidProdQ_Supplement_twoSidedIdealDepth
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T11:13:10.01921+00:00
 -- url     : https://prove2.me/theorems/9eebc5c8-b72a-49ca-87c7-8f74bf9618f8
 -- title:

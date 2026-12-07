@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_28.hex_44.Def_SingleInteraction_Gadget_Fexact
 -- name    : SingleInteraction_Gadget_Fexact
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T07:58:48.345734+00:00
 -- url     : https://prove2.me/theorems/28446b49-95d3-48c2-8f3b-ef69c5b1fe39
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5d.hex_5a.Def_NearOptOWF_SubexpIOExists
 -- name    : NearOptOWF_SubexpIOExists
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T23:14:57.781471+00:00
 -- url     : https://prove2.me/theorems/5d5aea5f-e095-4c09-9c52-42e9113673e3
 -- title:

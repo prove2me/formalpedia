@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b9.hex_37.Def_AbelianCayleyHDX_Supplement_IsWeightedCayleyComplex
 -- name    : AbelianCayleyHDX_Supplement_IsWeightedCayleyComplex
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T10:02:02.06246+00:00
 -- url     : https://prove2.me/theorems/b93743ee-6e3b-4e4e-97d5-93a093890b6e
 -- title:

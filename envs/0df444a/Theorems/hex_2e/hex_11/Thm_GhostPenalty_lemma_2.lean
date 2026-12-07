@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_2e.hex_11.Thm_GhostPenalty_lemma_2
 -- name    : GhostPenalty.lemma_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:36:56.190472+00:00
 -- url     : https://prove2.me/theorems/2e11de38-fed6-45be-8224-63a38c0a5388
 -- title:

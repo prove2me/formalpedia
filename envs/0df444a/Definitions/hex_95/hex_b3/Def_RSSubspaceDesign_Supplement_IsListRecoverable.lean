@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_95.hex_b3.Def_RSSubspaceDesign_Supplement_IsListRecoverable
 -- name    : RSSubspaceDesign_Supplement_IsListRecoverable
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T20:34:56.251754+00:00
 -- url     : https://prove2.me/theorems/95b350a8-7d77-4d26-afe5-798bc1fdb307
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_2f.Thm_GlobalTheory_T_deltaRingStructure_delta_frobenius_comm
 -- name    : GlobalTheory.T.deltaRingStructure_delta_frobenius_comm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:03:30.91961+00:00
 -- url     : https://prove2.me/theorems/0f2f5b5a-98ef-5a07-b828-e7df76a57539

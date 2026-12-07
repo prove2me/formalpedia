@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e8.hex_5b.Def_ConstrSOSP_Supplement_Violation
 -- name    : ConstrSOSP_Supplement_Violation
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T10:22:51.941798+00:00
 -- url     : https://prove2.me/theorems/e85ba0d5-df2a-4284-931d-e0dfe8a6bfc9
 -- title:

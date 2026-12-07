@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7b.hex_f0.Def_ShapleyNV_inWorst
 -- name    : ShapleyNV_inWorst
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:53:10.976815+00:00
 -- url     : https://prove2.me/theorems/7bf0ac97-bd7d-4731-a198-0aa168a59a23
 -- title:

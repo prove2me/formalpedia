@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_25.hex_56.Def_GreedyReusableNet_avgReward
 -- name    : GreedyReusableNet_avgReward
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T13:33:51.125983+00:00
 -- url     : https://prove2.me/theorems/2556d56c-ef19-4c63-9d76-00545c4ca2e0
 -- title:

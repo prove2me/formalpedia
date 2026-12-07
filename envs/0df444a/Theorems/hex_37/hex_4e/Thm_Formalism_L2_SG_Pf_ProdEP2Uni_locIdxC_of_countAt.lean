@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_4e.Thm_Formalism_L2_SG_Pf_ProdEP2Uni_locIdxC_of_countAt
 -- name    : Formalism.L2.SG.Pf.ProdEP2Uni.locIdxC_of_countAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:56:17.936504+00:00
 -- url     : https://prove2.me/theorems/374e5490-9b8d-5c08-bde6-d6bc00ddc50f

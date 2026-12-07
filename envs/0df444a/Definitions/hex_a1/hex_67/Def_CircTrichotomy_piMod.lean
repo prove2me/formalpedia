@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a1.hex_67.Def_CircTrichotomy_piMod
 -- name    : CircTrichotomy_piMod
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:57:54.855813+00:00
 -- url     : https://prove2.me/theorems/a167c268-aab2-4faa-8227-c9f5c63a3595
 -- title:

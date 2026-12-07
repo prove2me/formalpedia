@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_38.hex_c6.Thm_FourColorLinear_eq_2_3_4
 -- name    : FourColorLinear.eq_2_3_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:56:15.606227+00:00
 -- url     : https://prove2.me/theorems/38c63c50-feee-4dad-a711-e0297e8ff88d
 -- title:

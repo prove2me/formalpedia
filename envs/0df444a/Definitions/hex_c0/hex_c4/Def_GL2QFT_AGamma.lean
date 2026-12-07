@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c0.hex_c4.Def_GL2QFT_AGamma
 -- name    : GL2QFT_AGamma
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:18:38.333439+00:00
 -- url     : https://prove2.me/theorems/c0c48082-47b5-486c-8f48-f4dc2f99d646
 -- title:

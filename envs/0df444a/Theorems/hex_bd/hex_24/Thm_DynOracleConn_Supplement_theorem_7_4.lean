@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_bd.hex_24.Thm_DynOracleConn_Supplement_theorem_7_4
 -- name    : DynOracleConn.Supplement.theorem_7_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T22:49:41.455206+00:00
 -- url     : https://prove2.me/theorems/bd248fe1-5f62-4f5c-aad6-2a06e0964710
 -- title:

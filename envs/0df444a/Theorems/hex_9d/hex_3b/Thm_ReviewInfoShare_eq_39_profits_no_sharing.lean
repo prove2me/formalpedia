@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_9d.hex_3b.Thm_ReviewInfoShare_eq_39_profits_no_sharing
 -- name    : ReviewInfoShare.eq_39_profits_no_sharing
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T05:40:33.293195+00:00
 -- url     : https://prove2.me/theorems/9d3be477-7a89-45d7-955f-fde630a7fd78
 -- title:

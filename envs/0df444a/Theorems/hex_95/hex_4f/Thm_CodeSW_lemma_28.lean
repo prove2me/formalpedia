@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_95.hex_4f.Thm_CodeSW_lemma_28
 -- name    : CodeSW.lemma_28
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:28:20.758192+00:00
 -- url     : https://prove2.me/theorems/954fd5d5-e1ac-46d6-a90b-f174f5d10c32
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_6e.hex_dc.Def_CubeSampling_empCov
 -- name    : CubeSampling_empCov
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T12:16:01.629135+00:00
 -- url     : https://prove2.me/theorems/6edc6a30-8344-4305-876b-04173633c1c7
 -- title:

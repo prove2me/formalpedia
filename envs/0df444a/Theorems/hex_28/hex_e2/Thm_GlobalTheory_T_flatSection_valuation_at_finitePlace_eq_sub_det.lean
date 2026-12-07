@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_e2.Thm_GlobalTheory_T_flatSection_valuation_at_finitePlace_eq_sub_det
 -- name    : GlobalTheory.T.flatSection_valuation_at_finitePlace_eq_sub_det
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:06:24.150343+00:00
 -- url     : https://prove2.me/theorems/28e271fa-9457-56a7-a642-627864f12a02

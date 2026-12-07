@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_10.hex_00.Def_AvgCaseTI_AlgIso
 -- name    : AvgCaseTI_AlgIso
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:42:08.815549+00:00
 -- url     : https://prove2.me/theorems/10005bb2-bcf1-4782-b0bf-51490d9a08d9
 -- title:

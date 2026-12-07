@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_26.hex_90.Def_ICSCompute_Supplement_IsLinearCTCGenerator
 -- name    : ICSCompute_Supplement_IsLinearCTCGenerator
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T15:03:43.027851+00:00
 -- url     : https://prove2.me/theorems/2690b1ee-8eaa-42d6-9dea-b6fca3346bbf
 -- title:

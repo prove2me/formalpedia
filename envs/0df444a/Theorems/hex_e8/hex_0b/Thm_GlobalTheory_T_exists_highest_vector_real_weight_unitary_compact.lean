@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_0b.Thm_GlobalTheory_T_exists_highest_vector_real_weight_unitary_compact
 -- name    : GlobalTheory.T.exists_highest_vector_real_weight_unitary_compact
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:05:05.250422+00:00
 -- url     : https://prove2.me/theorems/e80b17dd-475b-52ba-a98a-58ad5121de3e

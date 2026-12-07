@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_dc.hex_93.Def_PermInvCC_Rpub
 -- name    : PermInvCC_Rpub
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T20:25:48.096947+00:00
 -- url     : https://prove2.me/theorems/dc9331ae-99c8-4778-b8d9-de98d14c896d
 -- title:

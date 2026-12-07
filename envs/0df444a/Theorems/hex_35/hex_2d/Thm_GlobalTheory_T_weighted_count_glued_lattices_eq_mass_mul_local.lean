@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_2d.Thm_GlobalTheory_T_weighted_count_glued_lattices_eq_mass_mul_local
 -- name    : GlobalTheory.T.weighted_count_glued_lattices_eq_mass_mul_local
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:24:33.894025+00:00
 -- url     : https://prove2.me/theorems/352dfefd-c762-5e05-92bd-d4a3d95ef4d2

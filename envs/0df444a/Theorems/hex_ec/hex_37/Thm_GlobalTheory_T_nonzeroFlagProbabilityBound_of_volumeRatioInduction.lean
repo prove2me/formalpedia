@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_37.Thm_GlobalTheory_T_nonzeroFlagProbabilityBound_of_volumeRatioInduction
 -- name    : GlobalTheory.T.nonzeroFlagProbabilityBound_of_volumeRatioInduction
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-05T19:12:02.799047+00:00
 -- url     : https://prove2.me/theorems/ec37dc7a-3c16-53f1-bec7-b0a553f8257c

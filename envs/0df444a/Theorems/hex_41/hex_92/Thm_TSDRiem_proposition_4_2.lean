@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_41.hex_92.Thm_TSDRiem_proposition_4_2
 -- name    : TSDRiem.proposition_4_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:30:53.043286+00:00
 -- url     : https://prove2.me/theorems/41924c19-eb87-4397-969f-2e651dbc208e
 -- title:

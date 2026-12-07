@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_19.Thm_GlobalTheory_UnipCompact_cT_cT
 -- name    : GlobalTheory.UnipCompact.cT_cT
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:25:57.733371+00:00
 -- url     : https://prove2.me/theorems/a4194af7-b921-5318-aa3a-bfa73b0539b7

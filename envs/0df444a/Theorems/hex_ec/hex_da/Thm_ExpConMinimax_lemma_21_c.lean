@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ec.hex_da.Thm_ExpConMinimax_lemma_21_c
 -- name    : ExpConMinimax.lemma_21_c
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:50:57.51135+00:00
 -- url     : https://prove2.me/theorems/ecdaff3d-508c-4781-ac8e-0061ea3a2918
 -- title:

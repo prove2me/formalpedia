@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_70.hex_cf.Def_SubmodSparsify_Supplement_cappedShare
 -- name    : SubmodSparsify_Supplement_cappedShare
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T00:07:58.052199+00:00
 -- url     : https://prove2.me/theorems/70cfe85a-e99a-437c-b5cb-80a93fccf2ff
 -- title:

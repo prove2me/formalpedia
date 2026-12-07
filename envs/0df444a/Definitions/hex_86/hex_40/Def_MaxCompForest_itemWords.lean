@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_86.hex_40.Def_MaxCompForest_itemWords
 -- name    : MaxCompForest_itemWords
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T06:33:54.391134+00:00
 -- url     : https://prove2.me/theorems/86409a8d-dfcb-47d0-8496-5f352a8dcd53
 -- title:

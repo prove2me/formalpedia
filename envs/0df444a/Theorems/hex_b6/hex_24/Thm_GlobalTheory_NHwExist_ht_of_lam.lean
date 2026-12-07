@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_24.Thm_GlobalTheory_NHwExist_ht_of_lam
 -- name    : GlobalTheory.NHwExist.ht_of_lam
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:50:06.09015+00:00
 -- url     : https://prove2.me/theorems/b624651f-1752-5168-8d23-f5b8b12c146b

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d9.hex_ac.Def_UncrowdedColoring_IsUniform
 -- name    : UncrowdedColoring_IsUniform
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:10:17.216316+00:00
 -- url     : https://prove2.me/theorems/d9acba57-0cbe-49a7-ba86-e0470b61d9db
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f0.hex_80.Def_BinaryQueryLB_IsAdvRun
 -- name    : BinaryQueryLB_IsAdvRun
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:47:56.63151+00:00
 -- url     : https://prove2.me/theorems/f080d654-83b2-43db-8452-016d676e209a
 -- title:

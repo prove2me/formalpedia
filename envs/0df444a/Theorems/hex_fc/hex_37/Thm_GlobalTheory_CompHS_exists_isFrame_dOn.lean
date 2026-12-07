@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_37.Thm_GlobalTheory_CompHS_exists_isFrame_dOn
 -- name    : GlobalTheory.CompHS.exists_isFrame_dOn
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-05T22:47:19.058588+00:00
 -- url     : https://prove2.me/theorems/fc3756f0-5371-5ef4-a928-1df194950172

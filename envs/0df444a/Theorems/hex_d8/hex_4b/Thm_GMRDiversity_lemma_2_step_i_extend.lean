@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_d8.hex_4b.Thm_GMRDiversity_lemma_2_step_i_extend
 -- name    : GMRDiversity.lemma_2_step_i_extend
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-12T06:39:41.7592+00:00
 -- url     : https://prove2.me/theorems/d84b0a86-8476-4faf-b21e-c8f7e904203b
 -- title:

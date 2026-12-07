@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_81.hex_8d.Thm_FWIterates_section_3_1_direction_choice
 -- name    : FWIterates.section_3_1_direction_choice
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:25:10.472957+00:00
 -- url     : https://prove2.me/theorems/818db36e-126e-46c0-96a5-75689908fa8a
 -- title:

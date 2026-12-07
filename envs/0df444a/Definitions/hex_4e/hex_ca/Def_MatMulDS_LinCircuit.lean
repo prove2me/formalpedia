@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4e.hex_ca.Def_MatMulDS_LinCircuit
 -- name    : MatMulDS_LinCircuit
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T01:59:29.237368+00:00
 -- url     : https://prove2.me/theorems/4ecab20b-8959-40d0-8f96-212f1d21b53b
 -- title:

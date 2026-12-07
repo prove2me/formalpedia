@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_45.hex_56.Thm_BilateralOptRegret_theorem_4_2
 -- name    : BilateralOptRegret.theorem_4_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T05:42:21.37618+00:00
 -- url     : https://prove2.me/theorems/455600ef-3380-4270-84ed-399fd9de4364
 -- title:

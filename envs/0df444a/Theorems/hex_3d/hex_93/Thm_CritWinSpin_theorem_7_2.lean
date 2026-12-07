@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_3d.hex_93.Thm_CritWinSpin_theorem_7_2
 -- name    : CritWinSpin.theorem_7_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:47:11.674401+00:00
 -- url     : https://prove2.me/theorems/3d930509-72a1-4867-938c-b24518a1b454
 -- title:

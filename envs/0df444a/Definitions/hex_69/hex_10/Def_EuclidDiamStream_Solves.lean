@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_69.hex_10.Def_EuclidDiamStream_Solves
 -- name    : EuclidDiamStream_Solves
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T07:57:25.024644+00:00
 -- url     : https://prove2.me/theorems/6910f061-3c03-4c2f-8eee-32087cff9226
 -- title:

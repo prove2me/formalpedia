@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_bc.hex_f0.Def_GapAgnosticGS_OracleAlg_outState
 -- name    : GapAgnosticGS_OracleAlg_outState
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:33:32.265598+00:00
 -- url     : https://prove2.me/theorems/bcf09c92-cb8d-479f-a89e-77b5fb1054b5
 -- title:

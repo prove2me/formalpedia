@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_f1.hex_80.Thm_SmolenskyAC_easy_NOT_MODp
 -- name    : SmolenskyAC.easy_NOT_MODp
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:49:56.810375+00:00
 -- url     : https://prove2.me/theorems/f1805cb2-5057-4dc5-8709-9919707f3dc6
 -- title:

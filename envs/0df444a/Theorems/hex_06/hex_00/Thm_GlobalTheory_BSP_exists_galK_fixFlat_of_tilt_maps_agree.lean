@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_00.Thm_GlobalTheory_BSP_exists_galK_fixFlat_of_tilt_maps_agree
 -- name    : GlobalTheory.BSP.exists_galK_fixFlat_of_tilt_maps_agree
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-05T20:13:29.011552+00:00
 -- url     : https://prove2.me/theorems/0600d544-d678-58b1-8768-dd53329c44f8

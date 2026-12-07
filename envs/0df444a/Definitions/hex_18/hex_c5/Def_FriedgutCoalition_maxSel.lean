@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_18.hex_c5.Def_FriedgutCoalition_maxSel
 -- name    : FriedgutCoalition_maxSel
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:34:41.039329+00:00
 -- url     : https://prove2.me/theorems/18c5254c-2835-4893-bcf4-1ed10847ca99
 -- title:

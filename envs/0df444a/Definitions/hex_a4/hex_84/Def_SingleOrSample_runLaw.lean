@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a4.hex_84.Def_SingleOrSample_runLaw
 -- name    : SingleOrSample_runLaw
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T20:48:21.896648+00:00
 -- url     : https://prove2.me/theorems/a484f390-5bbd-4726-b455-db59a235d9ab
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_15.hex_b9.Thm_MaskingHardness_Supplement_theorem_4_1
 -- name    : MaskingHardness.Supplement.theorem_4_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T05:36:30.175641+00:00
 -- url     : https://prove2.me/theorems/15b9dc2a-1793-4acf-bf53-45b80e0ad398
 -- title:

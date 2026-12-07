@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_d3.hex_3f.Thm_ProphetMatchingEFGT_theorem_5_3
 -- name    : ProphetMatchingEFGT.theorem_5_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T18:51:33.509152+00:00
 -- url     : https://prove2.me/theorems/d33f7d5f-c110-4b39-a97d-e53092762494
 -- title:

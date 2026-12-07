@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e4.hex_69.Def_RQCMoments_IsOPMeasure
 -- name    : RQCMoments_IsOPMeasure
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-11T04:08:08.376769+00:00
 -- url     : https://prove2.me/theorems/e4691c13-fcd0-4ad8-b783-042f18abe604
 -- title:

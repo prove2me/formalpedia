@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_86.hex_ac.Def_IncentiveFinNet_Supplement_negotiate
 -- name    : IncentiveFinNet_Supplement_negotiate
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-27T02:28:47.567424+00:00
 -- url     : https://prove2.me/theorems/86ac752c-53d3-547e-a4f8-25820edf80a0
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4e.hex_0d.Def_DynTargetMV_Market_phiGap
 -- name    : DynTargetMV_Market_phiGap
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:39:50.935043+00:00
 -- url     : https://prove2.me/theorems/4e0d3bcc-deb6-44d1-83b8-68f0ac18432a
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_eb.hex_1d.Def_ShapleyNV_PhatIn
 -- name    : ShapleyNV_PhatIn
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:51:56.164987+00:00
 -- url     : https://prove2.me/theorems/eb1d64c8-5448-49f3-952e-13b4a3fede9c
 -- title:

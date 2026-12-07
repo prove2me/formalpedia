@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_68.hex_a4.Thm_ZeroOneSimplex_claim_1
 -- name    : ZeroOneSimplex.claim_1
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:50:50.687095+00:00
 -- url     : https://prove2.me/theorems/68a4a09e-e0f3-4138-aab6-92c26c31d370
 -- title:

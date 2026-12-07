@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_75.hex_1a.Def_HeilmanPropeller_AchievesCk
 -- name    : HeilmanPropeller_AchievesCk
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:35:28.200429+00:00
 -- url     : https://prove2.me/theorems/751a8aa2-00e8-4039-a2eb-09a6237ffd38
 -- title:

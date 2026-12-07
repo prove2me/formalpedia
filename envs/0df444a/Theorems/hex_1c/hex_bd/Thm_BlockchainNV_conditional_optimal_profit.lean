@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_1c.hex_bd.Thm_BlockchainNV_conditional_optimal_profit
 -- name    : BlockchainNV.conditional_optimal_profit
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:43:13.251598+00:00
 -- url     : https://prove2.me/theorems/1cbd238a-8299-4fa2-8a9c-ac98ec26987b
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ef.hex_25.Thm_RankOneBTF_claim_4
 -- name    : RankOneBTF.claim_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:24:54.663791+00:00
 -- url     : https://prove2.me/theorems/ef250209-e779-4506-bac3-db4064a9e42a
 -- title:

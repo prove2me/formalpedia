@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_70.Thm_PositivityTheory_Rg_BcB_G3_count2_pf
 -- name    : PositivityTheory.Rg.BcB.G3.count2_pf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:34:13.223251+00:00
 -- url     : https://prove2.me/theorems/36704ea3-e04f-50a8-a9e6-6073d5472f6e

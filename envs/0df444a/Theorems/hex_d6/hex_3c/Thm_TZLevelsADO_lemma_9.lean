@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_d6.hex_3c.Thm_TZLevelsADO_lemma_9
 -- name    : TZLevelsADO.lemma_9
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T12:51:17.369208+00:00
 -- url     : https://prove2.me/theorems/d63c4ef0-5dc3-4567-ae14-eaba41e3cb0a
 -- title:

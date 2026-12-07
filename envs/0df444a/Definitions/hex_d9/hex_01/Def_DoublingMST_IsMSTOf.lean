@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d9.hex_01.Def_DoublingMST_IsMSTOf
 -- name    : DoublingMST_IsMSTOf
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:30:43.904918+00:00
 -- url     : https://prove2.me/theorems/d901e284-5693-46b5-8327-f5dfd572d565
 -- title:

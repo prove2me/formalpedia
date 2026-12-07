@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_02.Thm_GlobalTheory_T_exists_lintegral_sq_eq_mul_setLIntegral_thetaTransform
 -- name    : GlobalTheory.T.exists_lintegral_sq_eq_mul_setLIntegral_thetaTransform
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T07:44:19.245388+00:00
 -- url     : https://prove2.me/theorems/2302e6b1-513d-56de-8d3d-264bcb5e5058

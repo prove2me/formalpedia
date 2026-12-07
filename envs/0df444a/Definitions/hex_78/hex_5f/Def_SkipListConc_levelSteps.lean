@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_78.hex_5f.Def_SkipListConc_levelSteps
 -- name    : SkipListConc_levelSteps
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T12:49:57.092205+00:00
 -- url     : https://prove2.me/theorems/785fd52e-17f6-4b86-82f4-eadec01a9838
 -- title:

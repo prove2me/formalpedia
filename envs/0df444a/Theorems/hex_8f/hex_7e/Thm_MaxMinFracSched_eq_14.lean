@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_8f.hex_7e.Thm_MaxMinFracSched_eq_14
 -- name    : MaxMinFracSched.eq_14
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:24:09.559998+00:00
 -- url     : https://prove2.me/theorems/8f7ecec6-9575-459e-8f6c-a45a045971ea
 -- title:

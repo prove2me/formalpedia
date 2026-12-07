@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_87.hex_16.Def_OnlineCAP_OnlineHSInstance_OPT
 -- name    : OnlineCAP_OnlineHSInstance_OPT
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T07:24:25.931619+00:00
 -- url     : https://prove2.me/theorems/871666b9-b564-4518-88c9-a9625fb77ce6
 -- title:

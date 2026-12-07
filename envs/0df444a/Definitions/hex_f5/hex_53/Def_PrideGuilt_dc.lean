@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f5.hex_53.Def_PrideGuilt_dc
 -- name    : PrideGuilt_dc
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T18:54:44.268885+00:00
 -- url     : https://prove2.me/theorems/f553f25a-a54e-44ff-99c9-5d47cf4604f1
 -- title:

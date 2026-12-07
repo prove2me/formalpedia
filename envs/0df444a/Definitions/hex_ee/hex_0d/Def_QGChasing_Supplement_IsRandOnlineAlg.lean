@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ee.hex_0d.Def_QGChasing_Supplement_IsRandOnlineAlg
 -- name    : QGChasing_Supplement_IsRandOnlineAlg
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T07:26:49.600596+00:00
 -- url     : https://prove2.me/theorems/ee0dea1c-0173-45ea-84c4-57422bc4edc8
 -- title:

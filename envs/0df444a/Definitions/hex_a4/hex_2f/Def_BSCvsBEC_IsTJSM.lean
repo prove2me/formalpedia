@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a4.hex_2f.Def_BSCvsBEC_IsTJSM
 -- name    : BSCvsBEC_IsTJSM
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T08:29:36.60676+00:00
 -- url     : https://prove2.me/theorems/a42f4aeb-468e-4e3f-b6d0-32f7b9de9a35
 -- title:

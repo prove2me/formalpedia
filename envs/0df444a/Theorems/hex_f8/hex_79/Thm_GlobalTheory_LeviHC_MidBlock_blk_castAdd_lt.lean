@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f8.hex_79.Thm_GlobalTheory_LeviHC_MidBlock_blk_castAdd_lt
 -- name    : GlobalTheory.LeviHC.MidBlock.blk_castAdd_lt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T03:35:54.482534+00:00
 -- url     : https://prove2.me/theorems/f8795107-5ab4-5725-b889-06159716b4bd

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_8b.hex_13.Def_FTPLLinBandit_IsRegularDensity
 -- name    : FTPLLinBandit_IsRegularDensity
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T00:00:26.520344+00:00
 -- url     : https://prove2.me/theorems/8b133455-ec0c-40a3-9908-3187a34b9441
 -- title:

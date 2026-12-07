@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c5.hex_1b.Thm_PricingStars_proposition_1
 -- name    : PricingStars.proposition_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T05:30:14.774333+00:00
 -- url     : https://prove2.me/theorems/c51b144f-6c98-46bd-9816-9e43545f2ec6
 -- title:

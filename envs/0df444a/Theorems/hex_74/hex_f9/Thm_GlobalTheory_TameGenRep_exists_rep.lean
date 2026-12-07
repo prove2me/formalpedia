@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_f9.Thm_GlobalTheory_TameGenRep_exists_rep
 -- name    : GlobalTheory.TameGenRep.exists_rep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:17:48.770962+00:00
 -- url     : https://prove2.me/theorems/74f9c7f3-2c04-558c-b269-6061fc26c727

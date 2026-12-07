@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_33.Thm_GlobalTheory_DblDatumBox_star_addChar
 -- name    : GlobalTheory.DblDatumBox.star_addChar
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:30:16.285107+00:00
 -- url     : https://prove2.me/theorems/c233d6e7-0bb4-5ac9-8b22-6f629f440694

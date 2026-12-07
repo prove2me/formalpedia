@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_69.hex_1e.Def_AgnHalfMem_Supplement_coinStream
 -- name    : AgnHalfMem_Supplement_coinStream
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T04:55:49.869499+00:00
 -- url     : https://prove2.me/theorems/691e64c7-25b6-496b-9eb6-f46095fceaac
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_eb.hex_a5.Thm_ShallowShadows_ShadowNorm_theorem_7
 -- name    : ShallowShadows.ShadowNorm.theorem_7
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:35:54.087099+00:00
 -- url     : https://prove2.me/theorems/eba5b6c8-7624-4fac-b08b-ddfe7c3f168c
 -- title:

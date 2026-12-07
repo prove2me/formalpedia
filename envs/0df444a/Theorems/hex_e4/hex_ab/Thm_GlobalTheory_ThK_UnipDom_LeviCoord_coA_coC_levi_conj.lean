@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_ab.Thm_GlobalTheory_ThK_UnipDom_LeviCoord_coA_coC_levi_conj
 -- name    : GlobalTheory.ThK.UnipDom.LeviCoord.coA_coC_levi_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:13:59.309294+00:00
 -- url     : https://prove2.me/theorems/e4abfc8a-51a9-5781-a2f2-797d210ed750

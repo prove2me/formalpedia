@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_e7.hex_1a.Thm_DraftPoA_Supplement_theorem_5_1
 -- name    : DraftPoA.Supplement.theorem_5_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-17T00:27:43.789205+00:00
 -- url     : https://prove2.me/theorems/e71a6731-d7c8-4bb7-8ad2-d82d122908b0
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_6c.Thm_GlobalTheory_MovedSplitEq_isFrame_colLat
 -- name    : GlobalTheory.MovedSplitEq.isFrame_colLat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:55:02.46549+00:00
 -- url     : https://prove2.me/theorems/1d6c8880-1327-56de-8bca-492ee7c3eb4c

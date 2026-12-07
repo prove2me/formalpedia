@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_4b.hex_34.Thm_BorderD4_closure_extension
 -- name    : BorderD4.closure_extension
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:00:48.558006+00:00
 -- url     : https://prove2.me/theorems/4b34362b-b904-4a72-9030-889c1cc60ffa
 -- title:

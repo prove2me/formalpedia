@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_b4.Thm_GlobalTheory_BlockForms_Proj_exists_blockProj
 -- name    : GlobalTheory.BlockForms.Proj.exists_blockProj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T06:40:42.695343+00:00
 -- url     : https://prove2.me/theorems/d0b4c262-8c32-5fb3-b5cd-3919ac3e36ef

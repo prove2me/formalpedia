@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_65.hex_9d.Def_VDCyclePack_bigM
 -- name    : VDCyclePack_bigM
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T13:06:15.910194+00:00
 -- url     : https://prove2.me/theorems/659d47cf-4d6b-45de-a4b5-6c4034faac04
 -- title:

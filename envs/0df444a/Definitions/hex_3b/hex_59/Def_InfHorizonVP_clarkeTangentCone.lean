@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3b.hex_59.Def_InfHorizonVP_clarkeTangentCone
 -- name    : InfHorizonVP_clarkeTangentCone
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:16:54.64638+00:00
 -- url     : https://prove2.me/theorems/3b5926a1-3234-4bf0-a11a-e62fb0368093
 -- title:

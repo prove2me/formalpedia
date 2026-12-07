@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_27.hex_f9.Thm_CosDensity_bob_vectors
 -- name    : CosDensity.bob_vectors
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T11:39:42.434505+00:00
 -- url     : https://prove2.me/theorems/27f914ad-ea7c-47ae-a5f1-0a3e07d9acf6
 -- title:

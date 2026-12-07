@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_54.hex_21.Def_CoRSuccGap_Supplement_AnnotatedRelationalAlgebra
 -- name    : CoRSuccGap_Supplement_AnnotatedRelationalAlgebra
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-17T00:38:29.554814+00:00
 -- url     : https://prove2.me/theorems/5421c92b-fa1c-4e35-919d-182b58ac4e67
 -- title:

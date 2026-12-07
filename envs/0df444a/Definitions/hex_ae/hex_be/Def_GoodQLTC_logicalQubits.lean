@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ae.hex_be.Def_GoodQLTC_logicalQubits
 -- name    : GoodQLTC_logicalQubits
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T07:37:22.395644+00:00
 -- url     : https://prove2.me/theorems/aebed77a-3c46-4cf7-8315-e0825706bf35
 -- title:

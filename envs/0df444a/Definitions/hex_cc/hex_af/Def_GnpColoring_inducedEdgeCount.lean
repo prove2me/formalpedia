@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_cc.hex_af.Def_GnpColoring_inducedEdgeCount
 -- name    : GnpColoring_inducedEdgeCount
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:30:30.226206+00:00
 -- url     : https://prove2.me/theorems/ccaf2023-5e39-46e9-a241-9b8ec778c88b
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_1c.hex_bb.Def_RevRedSAT_Placeable
 -- name    : RevRedSAT_Placeable
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T04:46:39.074603+00:00
 -- url     : https://prove2.me/theorems/1cbb46cb-c595-415b-b2e8-d7a539b216fe
 -- title:

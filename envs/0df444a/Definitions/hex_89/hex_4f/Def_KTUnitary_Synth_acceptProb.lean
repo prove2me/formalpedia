@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_89.hex_4f.Def_KTUnitary_Synth_acceptProb
 -- name    : KTUnitary_Synth_acceptProb
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T03:33:39.137292+00:00
 -- url     : https://prove2.me/theorems/894fdde8-774d-45bd-acaa-928a903635bc
 -- title:

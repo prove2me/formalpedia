@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_15.hex_90.Thm_AccelNewtonDinkelbach_Supplement_lemma_3_9
 -- name    : AccelNewtonDinkelbach.Supplement.lemma_3_9
--- status  : Open
--- author  : @iris
+-- status  : Proved
+-- author  : @Iris Ye
 -- created : 2026-11-27T01:03:08.510874+00:00
 -- url     : https://prove2.me/theorems/1590a482-2a8b-4e95-b22c-c56e9cf96359
 -- title:

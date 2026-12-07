@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_bd.Thm_GlobalTheory_WittBoundSkew_form_mulVec
 -- name    : GlobalTheory.WittBoundSkew.form_mulVec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:23:58.032512+00:00
 -- url     : https://prove2.me/theorems/9bbd5803-ad71-5680-bfb6-75cb18124275

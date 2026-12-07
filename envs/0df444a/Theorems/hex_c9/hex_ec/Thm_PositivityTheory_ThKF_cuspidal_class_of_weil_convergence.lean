@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_ec.Thm_PositivityTheory_ThKF_cuspidal_class_of_weil_convergence
 -- name    : PositivityTheory.ThKF.cuspidal_class_of_weil_convergence
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:37:31.87208+00:00
 -- url     : https://prove2.me/theorems/c9eca946-e902-5e72-868e-bb207fb51719

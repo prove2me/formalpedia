@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e1.hex_d0.Def_KallMayerSLP_Multistage_xiBar
 -- name    : KallMayerSLP_Multistage_xiBar
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:16:04.203875+00:00
 -- url     : https://prove2.me/theorems/e1d0070c-e08e-45db-b69a-ddf35187d957
 -- title:

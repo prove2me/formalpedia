@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_33.hex_9e.Thm_FasterPrimeEnum_lemma_3_1
 -- name    : FasterPrimeEnum.lemma_3_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T10:38:57.638974+00:00
 -- url     : https://prove2.me/theorems/339e497c-67ce-456d-997e-48f8d8de3b09
 -- title:

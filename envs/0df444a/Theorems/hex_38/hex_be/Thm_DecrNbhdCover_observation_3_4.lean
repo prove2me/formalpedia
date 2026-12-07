@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_38.hex_be.Thm_DecrNbhdCover_observation_3_4
 -- name    : DecrNbhdCover.observation_3_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T11:04:33.708562+00:00
 -- url     : https://prove2.me/theorems/38be28dc-6fa6-42e5-8ebe-37822d33fe21
 -- title:

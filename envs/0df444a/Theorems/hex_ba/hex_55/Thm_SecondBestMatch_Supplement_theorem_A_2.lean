@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ba.hex_55.Thm_SecondBestMatch_Supplement_theorem_A_2
 -- name    : SecondBestMatch.Supplement.theorem_A_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T00:44:42.12394+00:00
 -- url     : https://prove2.me/theorems/ba55fa3f-6926-417b-b5f9-d6448d040089
 -- title:

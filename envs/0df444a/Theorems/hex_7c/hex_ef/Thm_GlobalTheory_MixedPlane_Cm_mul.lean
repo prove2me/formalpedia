@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_ef.Thm_GlobalTheory_MixedPlane_Cm_mul
 -- name    : GlobalTheory.MixedPlane.Cm_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:54:13.269575+00:00
 -- url     : https://prove2.me/theorems/7cefdac7-04c6-5a4a-b070-20904a4a44a8

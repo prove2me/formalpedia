@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_5a.Thm_GlobalTheory_ThetaProjEquiv_realDatum_coeffFlagLevelCharacter_eq_one
 -- name    : GlobalTheory.ThetaProjEquiv.realDatum_coeffFlagLevelCharacter_eq_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:41:46.141983+00:00
 -- url     : https://prove2.me/theorems/375ae98c-584d-562e-ba91-d95bbb7ebec3

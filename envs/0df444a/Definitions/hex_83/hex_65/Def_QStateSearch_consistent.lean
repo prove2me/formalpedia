@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_83.hex_65.Def_QStateSearch_consistent
 -- name    : QStateSearch_consistent
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T17:18:03.708876+00:00
 -- url     : https://prove2.me/theorems/8365d5bc-0e94-4472-a0d1-a3d372388696
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_4f.hex_82.Thm_KnapsackFPRAS_lemma_4_4
 -- name    : KnapsackFPRAS.lemma_4_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T08:37:27.129301+00:00
 -- url     : https://prove2.me/theorems/4f820af1-7c93-4a3d-a294-996f20968583
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_da.hex_bf.Thm_DQIShattered_erasure_recovery_iff
 -- name    : DQIShattered.erasure_recovery_iff
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T20:29:28.867412+00:00
 -- url     : https://prove2.me/theorems/dabfa9b2-9293-4a98-a234-990336109b6b
 -- title:

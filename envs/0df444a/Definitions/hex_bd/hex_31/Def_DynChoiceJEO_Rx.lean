@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_bd.hex_31.Def_DynChoiceJEO_Rx
 -- name    : DynChoiceJEO_Rx
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:39:10.66902+00:00
 -- url     : https://prove2.me/theorems/bd3199f9-5d9f-4a81-98d1-90535542b41b
 -- title:

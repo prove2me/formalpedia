@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_a4.hex_f9.Thm_StochAutoreg_Supplement_theorem_5_4
 -- name    : StochAutoreg.Supplement.theorem_5_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T03:24:51.536254+00:00
 -- url     : https://prove2.me/theorems/a4f9bee4-2bd4-40ab-860e-d4e6e3584bea
 -- title:

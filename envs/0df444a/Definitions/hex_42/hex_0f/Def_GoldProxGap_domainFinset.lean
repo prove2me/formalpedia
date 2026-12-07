@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_42.hex_0f.Def_GoldProxGap_domainFinset
 -- name    : GoldProxGap_domainFinset
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:21:50.020407+00:00
 -- url     : https://prove2.me/theorems/420f3511-5034-4d10-9c96-85dd5e9fab57
 -- title:

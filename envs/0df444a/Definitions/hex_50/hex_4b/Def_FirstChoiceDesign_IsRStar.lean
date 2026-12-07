@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_50.hex_4b.Def_FirstChoiceDesign_IsRStar
 -- name    : FirstChoiceDesign_IsRStar
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:25:22.100393+00:00
 -- url     : https://prove2.me/theorems/504bd177-a048-498c-bbe6-6fdcffd0b219
 -- title:

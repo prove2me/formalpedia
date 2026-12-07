@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_1c.hex_92.Def_IPMJumpLB_shortcutDemGap
 -- name    : IPMJumpLB_shortcutDemGap
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:30:55.459882+00:00
 -- url     : https://prove2.me/theorems/1c92444b-0313-444d-ad46-62df2514cc59
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_9c.Thm_GlobalTheory_FiniteHermitian_exists_mod_idempotent
 -- name    : GlobalTheory.FiniteHermitian.exists_mod_idempotent
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:34:42.369691+00:00
 -- url     : https://prove2.me/theorems/6c9c04ab-f98e-5260-9e23-0863dcfe1b4c

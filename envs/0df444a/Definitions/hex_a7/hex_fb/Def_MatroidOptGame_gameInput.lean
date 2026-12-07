@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a7.hex_fb.Def_MatroidOptGame_gameInput
 -- name    : MatroidOptGame_gameInput
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T12:50:08.990979+00:00
 -- url     : https://prove2.me/theorems/a7fb189c-bd5d-40b4-ba20-e83200013f5e
 -- title:

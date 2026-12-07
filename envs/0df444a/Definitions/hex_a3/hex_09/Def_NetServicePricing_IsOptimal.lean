@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a3.hex_09.Def_NetServicePricing_IsOptimal
 -- name    : NetServicePricing_IsOptimal
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:39:05.461897+00:00
 -- url     : https://prove2.me/theorems/a309aa6c-c755-4796-9778-0ba64b73694f
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_08.hex_3c.Def_SoftmaxAttnFD_softmax
 -- name    : SoftmaxAttnFD_softmax
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:01:36.737804+00:00
 -- url     : https://prove2.me/theorems/083c6c87-5626-4661-abcb-e472b61c9798
 -- title:

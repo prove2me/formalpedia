@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_7a.Thm_UpperTheory_V_Br_quadBC0_of_quadBaseChange
 -- name    : UpperTheory.V.Br.quadBC0_of_quadBaseChange
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:36:38.949326+00:00
 -- url     : https://prove2.me/theorems/fc7af972-6ceb-5a54-b224-610be584f487

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_10.hex_ac.Def_SKWeakPoincare_IsAugOriginal
 -- name    : SKWeakPoincare_IsAugOriginal
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T00:39:54.985512+00:00
 -- url     : https://prove2.me/theorems/10acdbe2-f235-4738-8ffb-da7b6e9dbe09
 -- title:

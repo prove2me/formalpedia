@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_3a.Thm_GlobalTheory_T_doubledGram_satisfies_xi_relation
 -- name    : GlobalTheory.T.doubledGram_satisfies_xi_relation
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:04:27.725248+00:00
 -- url     : https://prove2.me/theorems/4b3a5036-63a2-5a38-8d3a-212bffae19a8

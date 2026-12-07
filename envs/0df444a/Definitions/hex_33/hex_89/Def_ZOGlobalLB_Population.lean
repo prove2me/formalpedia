@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_33.hex_89.Def_ZOGlobalLB_Population
 -- name    : ZOGlobalLB_Population
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T03:50:41.267984+00:00
 -- url     : https://prove2.me/theorems/3389d78d-83e9-4d4c-bce3-7deb9e1ed034
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5d.hex_3b.Def_DRBatchBandit_Assumptions
 -- name    : DRBatchBandit_Assumptions
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:24:09.918463+00:00
 -- url     : https://prove2.me/theorems/5d3b89db-997f-41fc-a893-c38b46072c14
 -- title:

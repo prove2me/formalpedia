@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_32.Thm_GlobalTheory_Unfold_TermLocal_isTerm_move
 -- name    : GlobalTheory.Unfold.TermLocal.isTerm_move
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T06:53:01.396628+00:00
 -- url     : https://prove2.me/theorems/61324b96-54cb-5e5b-8d4f-2c61aec9473b

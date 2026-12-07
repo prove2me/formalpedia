@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0c.hex_25.Def_MultiServerAppt_phaseProd
 -- name    : MultiServerAppt_phaseProd
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T18:57:51.149723+00:00
 -- url     : https://prove2.me/theorems/0c25bb13-6151-4d49-a5b2-48debaf8e3a8
 -- title:

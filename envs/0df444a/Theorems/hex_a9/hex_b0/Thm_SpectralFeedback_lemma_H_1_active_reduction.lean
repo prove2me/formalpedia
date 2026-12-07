@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_a9.hex_b0.Thm_SpectralFeedback_lemma_H_1_active_reduction
 -- name    : SpectralFeedback.lemma_H_1_active_reduction
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T20:28:56.229307+00:00
 -- url     : https://prove2.me/theorems/a9b09343-ee60-4484-be03-3f8a888c3108
 -- title:

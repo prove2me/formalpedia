@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_50.hex_f1.Thm_WildeQIT_Hashing_property_14_3_3
 -- name    : WildeQIT.Hashing.property_14_3_3
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T17:20:36.767334+00:00
 -- url     : https://prove2.me/theorems/50f11891-6b20-4177-960b-ed413312ce85
 -- title:

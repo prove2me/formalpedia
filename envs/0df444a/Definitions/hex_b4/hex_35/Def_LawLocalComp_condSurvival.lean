@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b4.hex_35.Def_LawLocalComp_condSurvival
 -- name    : LawLocalComp_condSurvival
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T03:10:12.665788+00:00
 -- url     : https://prove2.me/theorems/b43527ca-5a0b-4e17-80b7-d56fbee4d593
 -- title:

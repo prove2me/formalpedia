@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_27.Thm_PositivityTheory_RgBcC_Bridge_atW_one
 -- name    : PositivityTheory.RgBcC.Bridge.atW_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:20:51.899773+00:00
 -- url     : https://prove2.me/theorems/7c27bed2-d0ec-5315-b856-6efc3934596d

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_52.hex_77.Def_SecondBestBT_uS
 -- name    : SecondBestBT_uS
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:43:44.012714+00:00
 -- url     : https://prove2.me/theorems/5277e38f-d170-4266-91fc-d2af6217ace1
 -- title:

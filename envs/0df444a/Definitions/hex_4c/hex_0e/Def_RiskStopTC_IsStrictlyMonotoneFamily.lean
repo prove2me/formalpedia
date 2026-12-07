@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4c.hex_0e.Def_RiskStopTC_IsStrictlyMonotoneFamily
 -- name    : RiskStopTC_IsStrictlyMonotoneFamily
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:34:23.664843+00:00
 -- url     : https://prove2.me/theorems/4c0edafb-fdcc-4db2-b78a-b536ed496c2d
 -- title:

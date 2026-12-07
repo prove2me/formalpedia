@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_0a.Thm_GlobalTheory_VacBridge_infAd_add
 -- name    : GlobalTheory.VacBridge.infAd_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:27:18.486637+00:00
 -- url     : https://prove2.me/theorems/380ae80c-fcae-5eeb-afda-9bb67c23d10d

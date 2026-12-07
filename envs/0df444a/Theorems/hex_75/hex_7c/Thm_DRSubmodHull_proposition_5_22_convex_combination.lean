@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_75.hex_7c.Thm_DRSubmodHull_proposition_5_22_convex_combination
 -- name    : DRSubmodHull.proposition_5_22_convex_combination
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:27:49.866981+00:00
 -- url     : https://prove2.me/theorems/757c455b-da87-4677-92e0-65350bc92505
 -- title:

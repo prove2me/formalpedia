@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_2d.hex_bd.Def_AvoidPlast_truthTable
 -- name    : AvoidPlast_truthTable
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T06:38:34.053036+00:00
 -- url     : https://prove2.me/theorems/2dbdd039-b15e-4848-bf1c-67204d5d41c3
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_cd.hex_04.Thm_HardyCausaloid_sufficient_exists
 -- name    : HardyCausaloid.sufficient_exists
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T17:17:47.393827+00:00
 -- url     : https://prove2.me/theorems/cd045681-e674-489c-8fe1-b9ee0525c2e9
 -- title:

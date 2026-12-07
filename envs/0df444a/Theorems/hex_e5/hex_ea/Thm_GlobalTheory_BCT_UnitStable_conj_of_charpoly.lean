@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_ea.Thm_GlobalTheory_BCT_UnitStable_conj_of_charpoly
 -- name    : GlobalTheory.BCT.UnitStable.conj_of_charpoly
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:21:45.2303+00:00
 -- url     : https://prove2.me/theorems/e5eac383-7fe7-59a9-8ebc-27f34c4d5417

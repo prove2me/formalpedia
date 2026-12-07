@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_59.hex_44.Def_BSCvsBEC_shannon
 -- name    : BSCvsBEC_shannon
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T08:29:34.165943+00:00
 -- url     : https://prove2.me/theorems/5944bbb3-3f94-4729-a54c-c8550e687cdb
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_78.Thm_GlobalTheory_T_arithSelfInter_constantShift_of_trivialWeightFormula
 -- name    : GlobalTheory.T.arithSelfInter_constantShift_of_trivialWeightFormula
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:01:38.684997+00:00
 -- url     : https://prove2.me/theorems/1e78ad50-b343-5ddc-8507-c340237b02ec

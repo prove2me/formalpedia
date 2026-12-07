@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_58.hex_6d.Thm_FairFlows_theorem_4_6
 -- name    : FairFlows.theorem_4_6
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:17:04.379563+00:00
 -- url     : https://prove2.me/theorems/586df9a2-e5da-4eda-a806-feaf5882480e
 -- title:

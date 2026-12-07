@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_86.hex_c6.Thm_SingularStopperVI_theorem_6_1
 -- name    : SingularStopperVI.theorem_6_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:38:55.313807+00:00
 -- url     : https://prove2.me/theorems/86c69cfc-bb82-42a3-a9e8-1f7db5e48474
 -- title:

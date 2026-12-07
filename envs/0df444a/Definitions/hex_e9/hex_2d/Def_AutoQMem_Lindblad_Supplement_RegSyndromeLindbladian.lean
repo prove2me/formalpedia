@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e9.hex_2d.Def_AutoQMem_Lindblad_Supplement_RegSyndromeLindbladian
 -- name    : AutoQMem_Lindblad_Supplement_RegSyndromeLindbladian
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T05:44:57.63659+00:00
 -- url     : https://prove2.me/theorems/e92d6d55-fb0c-4be8-b61a-aa92d26ab034
 -- title:

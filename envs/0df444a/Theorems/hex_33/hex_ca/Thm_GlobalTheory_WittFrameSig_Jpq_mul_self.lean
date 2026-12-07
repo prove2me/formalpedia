@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_ca.Thm_GlobalTheory_WittFrameSig_Jpq_mul_self
 -- name    : GlobalTheory.WittFrameSig.Jpq_mul_self
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:23:14.492006+00:00
 -- url     : https://prove2.me/theorems/33ca36b9-9498-5cd2-97ef-f1f6bcceedf1

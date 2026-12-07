@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_4d.Thm_GlobalTheory_T_symplectic_isotropic_embedded_vanishes_adelic
 -- name    : GlobalTheory.T.symplectic_isotropic_embedded_vanishes_adelic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T03:57:00.71651+00:00
 -- url     : https://prove2.me/theorems/874d2c84-c32e-569e-9dea-4936931f9136

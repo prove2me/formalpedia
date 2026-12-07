@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_cd.hex_a6.Def_DeltaSLearning_avgCost
 -- name    : DeltaSLearning_avgCost
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:07:33.029755+00:00
 -- url     : https://prove2.me/theorems/cda689bd-8ea5-4d95-bac3-f667a2cb9b44
 -- title:

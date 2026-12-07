@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_c3.Thm_GlobalTheory_ProjIdem_idem_main
 -- name    : GlobalTheory.ProjIdem.idem_main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:51:34.41659+00:00
 -- url     : https://prove2.me/theorems/34c39ddb-cb20-5136-a878-fbefbf22de08

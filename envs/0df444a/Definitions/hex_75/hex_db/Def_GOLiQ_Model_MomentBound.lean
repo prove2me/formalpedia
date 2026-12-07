@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_75.hex_db.Def_GOLiQ_Model_MomentBound
 -- name    : GOLiQ_Model_MomentBound
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:52:15.761194+00:00
 -- url     : https://prove2.me/theorems/75db7433-62dd-4cc4-a763-ec5fe2fec46c
 -- title:

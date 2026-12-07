@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_8a.hex_13.Thm_OptHedgeGames_Supplement_theorem_6_2
 -- name    : OptHedgeGames.Supplement.theorem_6_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T04:22:38.687295+00:00
 -- url     : https://prove2.me/theorems/8a13a5e1-b3d7-4e6e-89ae-43c430b02e9a
 -- title:

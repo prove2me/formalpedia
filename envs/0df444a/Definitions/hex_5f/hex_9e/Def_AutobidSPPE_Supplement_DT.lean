@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5f.hex_9e.Def_AutobidSPPE_Supplement_DT
 -- name    : AutobidSPPE_Supplement_DT
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T03:00:52.657347+00:00
 -- url     : https://prove2.me/theorems/5f9edf84-6fb0-4e4b-994a-768d0cae0444
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d7.hex_a3.Def_FourierEntropyApprox_majCompose
 -- name    : FourierEntropyApprox_majCompose
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:45:22.253908+00:00
 -- url     : https://prove2.me/theorems/d7a318ee-aca3-4cd3-bc74-0226e13dbc61
 -- title:

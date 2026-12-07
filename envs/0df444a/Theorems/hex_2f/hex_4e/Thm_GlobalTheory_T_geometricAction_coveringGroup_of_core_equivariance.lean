@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_4e.Thm_GlobalTheory_T_geometricAction_coveringGroup_of_core_equivariance
 -- name    : GlobalTheory.T.geometricAction_coveringGroup_of_core_equivariance
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:09:54.193485+00:00
 -- url     : https://prove2.me/theorems/2f4eaaf3-899e-59b6-b0ea-b6cebc2123a6

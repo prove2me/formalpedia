@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_1f.hex_9b.Thm_MatrixSpencer_theorem_1_3
 -- name    : MatrixSpencer.theorem_1_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:44:39.417046+00:00
 -- url     : https://prove2.me/theorems/1f9b53b7-6eb9-49f1-b8f8-af13be5461c3
 -- title:

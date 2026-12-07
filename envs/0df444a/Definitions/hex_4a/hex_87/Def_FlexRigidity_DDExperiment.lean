@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4a.hex_87.Def_FlexRigidity_DDExperiment
 -- name    : FlexRigidity_DDExperiment
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:17:47.97571+00:00
 -- url     : https://prove2.me/theorems/4a87afd2-caad-46fa-a49a-03b3df8fa691
 -- title:

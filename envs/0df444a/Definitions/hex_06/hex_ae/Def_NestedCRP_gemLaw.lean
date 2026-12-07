@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_06.hex_ae.Def_NestedCRP_gemLaw
 -- name    : NestedCRP_gemLaw
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:26:33.062486+00:00
 -- url     : https://prove2.me/theorems/06ae9523-cf0a-4b25-8151-deefb69bd48c
 -- title:

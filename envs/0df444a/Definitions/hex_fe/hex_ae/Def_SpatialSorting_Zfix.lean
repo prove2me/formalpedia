@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_fe.hex_ae.Def_SpatialSorting_Zfix
 -- name    : SpatialSorting_Zfix
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:42:48.496522+00:00
 -- url     : https://prove2.me/theorems/feaec5f9-2ef7-4b1f-939a-f62e358fdf51
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_b5.Thm_GlobalTheory_WittIso_exists_unitary_isotropic
 -- name    : GlobalTheory.WittIso.exists_unitary_isotropic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:22:04.692017+00:00
 -- url     : https://prove2.me/theorems/c5b5abca-9cea-574f-b7d8-b087d2cf6601

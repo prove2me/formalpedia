@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_69.hex_c4.Thm_MetricMinTest_theorem_3_1
 -- name    : MetricMinTest.theorem_3_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T03:11:02.405602+00:00
 -- url     : https://prove2.me/theorems/69c495fa-1a42-4069-91c7-132a2fa7ed69
 -- title:

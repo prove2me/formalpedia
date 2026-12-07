@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_d4.Thm_GlobalTheory_ConjFinArch_eInf_smul_conjU_sub_one
 -- name    : GlobalTheory.ConjFinArch.eInf_smul_conjU_sub_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:28:53.162405+00:00
 -- url     : https://prove2.me/theorems/bad4e359-9da5-5b63-b7fa-78020c491b63

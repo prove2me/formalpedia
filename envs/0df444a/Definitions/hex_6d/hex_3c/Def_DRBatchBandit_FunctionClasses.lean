@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_6d.hex_3c.Def_DRBatchBandit_FunctionClasses
 -- name    : DRBatchBandit_FunctionClasses
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:23:58.379541+00:00
 -- url     : https://prove2.me/theorems/6d3c14a7-63a1-4904-b8c0-cd622dee9f98
 -- title:

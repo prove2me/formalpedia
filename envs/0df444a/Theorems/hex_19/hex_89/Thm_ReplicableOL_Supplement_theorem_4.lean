@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_19.hex_89.Thm_ReplicableOL_Supplement_theorem_4
 -- name    : ReplicableOL.Supplement.theorem_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T09:24:12.322703+00:00
 -- url     : https://prove2.me/theorems/19891f61-6602-4dea-97fd-1522d6451133
 -- title:

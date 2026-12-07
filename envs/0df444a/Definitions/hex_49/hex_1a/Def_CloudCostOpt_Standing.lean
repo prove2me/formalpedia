@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_49.hex_1a.Def_CloudCostOpt_Standing
 -- name    : CloudCostOpt_Standing
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T12:01:01.458212+00:00
 -- url     : https://prove2.me/theorems/491a2f8d-f296-4077-9c12-356c95409968
 -- title:

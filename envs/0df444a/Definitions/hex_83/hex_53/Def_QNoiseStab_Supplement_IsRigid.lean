@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_83.hex_53.Def_QNoiseStab_Supplement_IsRigid
 -- name    : QNoiseStab_Supplement_IsRigid
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T00:20:51.692472+00:00
 -- url     : https://prove2.me/theorems/8353ac91-f0ee-4532-8f96-6715103f5d17
 -- title:

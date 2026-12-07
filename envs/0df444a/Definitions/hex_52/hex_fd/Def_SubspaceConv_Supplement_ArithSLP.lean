@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_52.hex_fd.Def_SubspaceConv_Supplement_ArithSLP
 -- name    : SubspaceConv_Supplement_ArithSLP
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T13:45:41.87887+00:00
 -- url     : https://prove2.me/theorems/52fdd714-4a8e-4790-b105-2f863a43e58c
 -- title:

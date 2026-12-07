@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_95.hex_00.Def_MetricMinTest_Supplement_IsTwoLaw
 -- name    : MetricMinTest_Supplement_IsTwoLaw
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T02:35:19.116201+00:00
 -- url     : https://prove2.me/theorems/95007c31-669f-4b64-9d7a-4238ddd3167a
 -- title:

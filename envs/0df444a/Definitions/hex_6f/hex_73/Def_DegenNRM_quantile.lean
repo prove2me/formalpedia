@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_6f.hex_73.Def_DegenNRM_quantile
 -- name    : DegenNRM_quantile
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T05:34:35.159728+00:00
 -- url     : https://prove2.me/theorems/6f73c37d-e1f1-45d5-aadb-d6d4137e3341
 -- title:

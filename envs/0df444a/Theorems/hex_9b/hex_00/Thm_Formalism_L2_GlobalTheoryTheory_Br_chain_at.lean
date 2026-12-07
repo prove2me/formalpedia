@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_00.Thm_Formalism_L2_GlobalTheoryTheory_Br_chain_at
 -- name    : Formalism.L2.GlobalTheoryTheory.Br.chain_at
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-05T18:47:59.401385+00:00
 -- url     : https://prove2.me/theorems/9b008ee9-fead-567f-af1b-f9e6c333ffdb

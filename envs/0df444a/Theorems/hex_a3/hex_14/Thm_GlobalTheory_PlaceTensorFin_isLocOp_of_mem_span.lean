@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_14.Thm_GlobalTheory_PlaceTensorFin_isLocOp_of_mem_span
 -- name    : GlobalTheory.PlaceTensorFin.isLocOp_of_mem_span
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-05T20:47:51.334255+00:00
 -- url     : https://prove2.me/theorems/a31473c5-97a7-50b3-bee3-40daf610a310

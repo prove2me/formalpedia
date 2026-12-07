@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_b9.hex_a4.Thm_RiskAverseConsistency_proposition_5
 -- name    : RiskAverseConsistency.proposition_5
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:23:15.097951+00:00
 -- url     : https://prove2.me/theorems/b9a40bc3-15a8-4ef7-aa4e-a45acbb28107
 -- title:

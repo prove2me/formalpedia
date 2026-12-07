@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_31.Thm_NuclearTensor_Membership_lemma_4_2
 -- name    : NuclearTensor.Membership.lemma_4_2
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-10T22:18:13.275966+00:00
 -- url     : https://prove2.me/theorems/46315b7a-5e51-4773-b3ab-160c2e1c2a24

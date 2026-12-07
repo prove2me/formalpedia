@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_10.hex_2e.Def_SparseDisc_wheel
 -- name    : SparseDisc_wheel
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:50:03.991378+00:00
 -- url     : https://prove2.me/theorems/102e1dec-1ea6-4a03-842a-238a97664011
 -- title:

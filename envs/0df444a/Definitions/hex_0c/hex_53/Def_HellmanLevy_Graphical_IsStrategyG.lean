@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0c.hex_53.Def_HellmanLevy_Graphical_IsStrategyG
 -- name    : HellmanLevy_Graphical_IsStrategyG
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T18:53:36.42079+00:00
 -- url     : https://prove2.me/theorems/0c535bd4-3ba0-43b3-94bf-3c46538cd97a
 -- title:

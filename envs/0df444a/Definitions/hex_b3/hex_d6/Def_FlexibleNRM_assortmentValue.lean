@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b3.hex_d6.Def_FlexibleNRM_assortmentValue
 -- name    : FlexibleNRM_assortmentValue
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:25:40.562075+00:00
 -- url     : https://prove2.me/theorems/b3d659e1-12c5-47dc-a994-6901f97816ba
 -- title:

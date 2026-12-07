@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d9.hex_f1.Def_CongruencyTU_Core
 -- name    : CongruencyTU_Core
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:44:00.825108+00:00
 -- url     : https://prove2.me/theorems/d9f13cea-50a1-4e12-b5ad-8194b4537e80
 -- title:

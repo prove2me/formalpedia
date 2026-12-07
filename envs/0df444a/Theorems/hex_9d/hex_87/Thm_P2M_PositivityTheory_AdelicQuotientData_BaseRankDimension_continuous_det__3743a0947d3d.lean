@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_87.Thm_P2M_PositivityTheory_AdelicQuotientData_BaseRankDimension_continuous_det__3743a0947d3d
 -- name    : P2M_PositivityTheory_AdelicQuotientData_BaseRankDimension_continuous_det__3743a0947d3d
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:26:14.967315+00:00
 -- url     : https://prove2.me/theorems/9d877fff-2352-5d51-bbeb-dc718980a4d3

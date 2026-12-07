@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_45.hex_f8.Def_HolevoEntropyGain_matrixCos
 -- name    : HolevoEntropyGain_matrixCos
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:16:50.781608+00:00
 -- url     : https://prove2.me/theorems/45f8fbaa-3d58-4b0e-a303-6e1d34d80b4d
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_f6.hex_80.Thm_KSATWindow_theorem_4_1
 -- name    : KSATWindow.theorem_4_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:31:46.1592+00:00
 -- url     : https://prove2.me/theorems/f6809c06-4437-4224-a376-c3f6e054f6db
 -- title:

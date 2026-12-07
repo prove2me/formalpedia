@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_38.Thm_GlobalTheory_T_pureTensor_innerProduct_eq_finprod_localInnerProducts
 -- name    : GlobalTheory.T.pureTensor_innerProduct_eq_finprod_localInnerProducts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T04:08:51.604554+00:00
 -- url     : https://prove2.me/theorems/39388627-3f24-5540-8ecb-7529048d7fbf

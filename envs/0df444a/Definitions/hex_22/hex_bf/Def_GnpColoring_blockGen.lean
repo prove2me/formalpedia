@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_22.hex_bf.Def_GnpColoring_blockGen
 -- name    : GnpColoring_blockGen
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:32:29.310963+00:00
 -- url     : https://prove2.me/theorems/22bf4ffc-f7ac-4c7b-8ed2-843ffdbf5c4b
 -- title:

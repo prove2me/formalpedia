@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_91.Thm_GlobalTheory_T_convolution_preserves_cuspidal
 -- name    : GlobalTheory.T.convolution_preserves_cuspidal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:04:09.720551+00:00
 -- url     : https://prove2.me/theorems/2591543f-3a39-5ced-a34e-872ea6c3cb5b

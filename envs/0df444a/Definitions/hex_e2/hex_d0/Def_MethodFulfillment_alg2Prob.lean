@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e2.hex_d0.Def_MethodFulfillment_alg2Prob
 -- name    : MethodFulfillment_alg2Prob
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:12:08.777879+00:00
 -- url     : https://prove2.me/theorems/e2d03f25-6d64-4413-a0b1-183ddf8ea61d
 -- title:

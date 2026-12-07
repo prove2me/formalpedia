@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_48.hex_83.Def_MinVolEllipsoid_Supplement_Cond11
 -- name    : MinVolEllipsoid_Supplement_Cond11
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-26T22:30:51.66888+00:00
 -- url     : https://prove2.me/theorems/488370c7-ba1c-4886-9692-2d1e755e1897
 -- title:

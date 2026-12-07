@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_aa.hex_2c.Def_InfoShareH2_Hardy
 -- name    : InfoShareH2_Hardy
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:28:43.462155+00:00
 -- url     : https://prove2.me/theorems/aa2cfa81-961f-465b-b090-feb1025dde75
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_32.Thm_GlobalTheory_T_eq_zero_of_adelicFourier_separatingChars_vanish
 -- name    : GlobalTheory.T.eq_zero_of_adelicFourier_separatingChars_vanish
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T06:48:26.180703+00:00
 -- url     : https://prove2.me/theorems/f532709c-8d32-5f57-b7b5-3ac88c9c7a21

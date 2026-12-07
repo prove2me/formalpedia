@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_fd.hex_c6.Def_RockafellianRelax_Supplement_etaRate
 -- name    : RockafellianRelax_Supplement_etaRate
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-27T03:12:04.575013+00:00
 -- url     : https://prove2.me/theorems/fdc69068-a31d-585e-b8ed-5ad9976294b3
 -- title:

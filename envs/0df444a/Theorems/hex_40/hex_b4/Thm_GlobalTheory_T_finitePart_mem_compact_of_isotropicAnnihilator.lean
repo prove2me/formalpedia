@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_b4.Thm_GlobalTheory_T_finitePart_mem_compact_of_isotropicAnnihilator
 -- name    : GlobalTheory.T.finitePart_mem_compact_of_isotropicAnnihilator
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-05T19:09:20.99524+00:00
 -- url     : https://prove2.me/theorems/40b4ba94-c4fd-5e52-9c23-95bff690ef23

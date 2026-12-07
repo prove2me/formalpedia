@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_cc.hex_a9.Thm_DesignTest_Supplement_theorem_6_9
 -- name    : DesignTest.Supplement.theorem_6_9
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T09:19:41.440199+00:00
 -- url     : https://prove2.me/theorems/cca90c04-d2fa-4da2-9b6e-720b20ab6140
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_37.Thm_GlobalTheory_WittBound_sum_mul_star_eq_zero
 -- name    : GlobalTheory.WittBound.sum_mul_star_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:22:33.729843+00:00
 -- url     : https://prove2.me/theorems/a437ffe8-a6d9-58e5-a9d8-29e9ab58834d

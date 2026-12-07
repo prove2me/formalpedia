@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f9.hex_d2.Def_SecondBestMatch_ordGFT
 -- name    : SecondBestMatch_ordGFT
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T17:18:07.357319+00:00
 -- url     : https://prove2.me/theorems/f9d230be-e8ab-4eef-86bb-02a40f88f5bc
 -- title:

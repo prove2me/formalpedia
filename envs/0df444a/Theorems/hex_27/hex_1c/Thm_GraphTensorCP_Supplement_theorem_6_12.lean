@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_27.hex_1c.Thm_GraphTensorCP_Supplement_theorem_6_12
 -- name    : GraphTensorCP.Supplement.theorem_6_12
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-17T04:27:02.984238+00:00
 -- url     : https://prove2.me/theorems/271c819a-04b4-4919-8f8f-9df6f2f56891
 -- title:

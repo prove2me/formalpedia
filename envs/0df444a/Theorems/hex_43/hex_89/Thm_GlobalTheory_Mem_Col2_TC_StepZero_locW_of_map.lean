@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_89.Thm_GlobalTheory_Mem_Col2_TC_StepZero_locW_of_map
 -- name    : GlobalTheory.Mem.Col2.TC.StepZero.locW_of_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:44:45.656717+00:00
 -- url     : https://prove2.me/theorems/4389afc8-4aba-5643-b20b-082d69003575

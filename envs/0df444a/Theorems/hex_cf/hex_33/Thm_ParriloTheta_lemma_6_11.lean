@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_cf.hex_33.Thm_ParriloTheta_lemma_6_11
 -- name    : ParriloTheta.lemma_6_11
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:29:00.65044+00:00
 -- url     : https://prove2.me/theorems/cf335f83-682f-474d-ab9a-e0f6f879453e
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_8e.hex_88.Def_LEDPCount_TwoRoundLocal
 -- name    : LEDPCount_TwoRoundLocal
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T04:06:20.609053+00:00
 -- url     : https://prove2.me/theorems/8e88f5b6-47e9-4b1a-961b-2e42b2389213
 -- title:

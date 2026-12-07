@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ee.hex_ed.Def_ImpactCopula_IsDistributionFunction
 -- name    : ImpactCopula_IsDistributionFunction
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:53:06.332691+00:00
 -- url     : https://prove2.me/theorems/eeed768a-1bfa-4cbd-99d4-ec5efa284201
 -- title:

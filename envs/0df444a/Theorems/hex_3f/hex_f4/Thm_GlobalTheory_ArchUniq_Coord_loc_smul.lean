@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_f4.Thm_GlobalTheory_ArchUniq_Coord_loc_smul
 -- name    : GlobalTheory.ArchUniq.Coord.loc_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:30:45.323491+00:00
 -- url     : https://prove2.me/theorems/3ff47083-8dd6-51e0-8adc-400175c7a44f

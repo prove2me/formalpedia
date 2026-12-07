@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4b.hex_a2.Def_GeomDRSub_Supplement_alphaOn
 -- name    : GeomDRSub_Supplement_alphaOn
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T18:46:08.063431+00:00
 -- url     : https://prove2.me/theorems/4ba28b26-7e1c-4c4c-b184-29e405b19ed0
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a9.hex_ec.Def_WolfAreaLaw_mutualInfo
 -- name    : WolfAreaLaw_mutualInfo
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:50:19.928987+00:00
 -- url     : https://prove2.me/theorems/a9eca5b0-201a-49da-9b51-e3ed98cc095e
 -- title:

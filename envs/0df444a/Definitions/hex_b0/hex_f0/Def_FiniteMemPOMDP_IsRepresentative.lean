@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b0.hex_f0.Def_FiniteMemPOMDP_IsRepresentative
 -- name    : FiniteMemPOMDP_IsRepresentative
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:33:42.14583+00:00
 -- url     : https://prove2.me/theorems/b0f0f155-86ae-4e7d-83ae-09bbaf89a0d2
 -- title:

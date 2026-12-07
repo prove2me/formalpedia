@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_13.hex_87.Def_SongZhangKLS_appellK
 -- name    : SongZhangKLS_appellK
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T23:07:23.165245+00:00
 -- url     : https://prove2.me/theorems/138713f2-033a-451a-86c5-f0fe1a31c66a
 -- title:

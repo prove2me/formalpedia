@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_18.hex_3a.Def_ZKSheafPCP_PCPSys
 -- name    : ZKSheafPCP_PCPSys
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:11:59.362283+00:00
 -- url     : https://prove2.me/theorems/183a4a58-0ee6-46d6-bf53-5067506b8a9c
 -- title:

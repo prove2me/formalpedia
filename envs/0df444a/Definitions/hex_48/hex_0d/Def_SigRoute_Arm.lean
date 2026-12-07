@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_48.hex_0d.Def_SigRoute_Arm
 -- name    : SigRoute_Arm
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-12T06:38:44.170696+00:00
 -- url     : https://prove2.me/theorems/480d8cb4-dada-4912-8aba-1710f51b136c
 -- title:

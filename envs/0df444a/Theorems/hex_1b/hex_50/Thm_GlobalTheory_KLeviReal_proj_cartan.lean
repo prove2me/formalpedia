@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_50.Thm_GlobalTheory_KLeviReal_proj_cartan
 -- name    : GlobalTheory.KLeviReal.proj_cartan
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T04:07:42.945513+00:00
 -- url     : https://prove2.me/theorems/1b502904-e419-51e3-9908-f8dda2310170

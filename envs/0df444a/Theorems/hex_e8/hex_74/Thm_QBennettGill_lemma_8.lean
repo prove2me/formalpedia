@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_e8.hex_74.Thm_QBennettGill_lemma_8
 -- name    : QBennettGill.lemma_8
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-11T04:11:22.437212+00:00
 -- url     : https://prove2.me/theorems/e8747692-deaf-4d39-94ab-ff5bd6e28c04
 -- title:

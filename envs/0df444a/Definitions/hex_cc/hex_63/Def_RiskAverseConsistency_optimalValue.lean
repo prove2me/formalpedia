@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_cc.hex_63.Def_RiskAverseConsistency_optimalValue
 -- name    : RiskAverseConsistency_optimalValue
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:21:27.907198+00:00
 -- url     : https://prove2.me/theorems/cc63d81c-d9bc-457a-9189-ed2108742175
 -- title:

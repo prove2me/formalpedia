@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_57.hex_5e.Thm_AvgValueAlloc_appendix_A1_horizon
 -- name    : AvgValueAlloc.appendix_A1_horizon
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T11:40:15.743621+00:00
 -- url     : https://prove2.me/theorems/575eff84-80d8-4596-9a8f-9a20cd21f457
 -- title:

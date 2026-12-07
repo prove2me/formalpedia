@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c4.hex_23.Def_ThinShellSampling_piOf
 -- name    : ThinShellSampling_piOf
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T04:46:14.852233+00:00
 -- url     : https://prove2.me/theorems/c423c4b5-846e-4dd9-873b-8936bf7c4589
 -- title:

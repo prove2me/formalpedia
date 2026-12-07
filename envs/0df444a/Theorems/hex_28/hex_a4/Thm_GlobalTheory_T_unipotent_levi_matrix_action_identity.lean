@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_a4.Thm_GlobalTheory_T_unipotent_levi_matrix_action_identity
 -- name    : GlobalTheory.T.unipotent_levi_matrix_action_identity
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-05T19:11:25.854211+00:00
 -- url     : https://prove2.me/theorems/28a4ba6b-5e99-5ec7-8bfb-3cda7f8ae23f

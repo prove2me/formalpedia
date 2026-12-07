@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4b.hex_bb.Def_XOSMax_Supplement_alg5
 -- name    : XOSMax_Supplement_alg5
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-27T01:32:50.619069+00:00
 -- url     : https://prove2.me/theorems/4bbb35ff-422c-4b34-a014-823cd3f9b180
 -- title:

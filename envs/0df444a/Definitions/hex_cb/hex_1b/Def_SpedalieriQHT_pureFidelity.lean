@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_cb.hex_1b.Def_SpedalieriQHT_pureFidelity
 -- name    : SpedalieriQHT_pureFidelity
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:47:02.949134+00:00
 -- url     : https://prove2.me/theorems/cb1b98e5-9470-4e0c-9c2a-9fd3acdeeb30
 -- title:

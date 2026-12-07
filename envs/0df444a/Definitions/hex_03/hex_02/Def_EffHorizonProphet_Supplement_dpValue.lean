@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_03.hex_02.Def_EffHorizonProphet_Supplement_dpValue
 -- name    : EffHorizonProphet_Supplement_dpValue
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T09:55:53.365356+00:00
 -- url     : https://prove2.me/theorems/03024e20-96fe-49fd-947a-3a9e45a2ff9d
 -- title:

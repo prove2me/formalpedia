@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_79.hex_13.Def_InvMarketMaking_LOB_dkwConfig
 -- name    : InvMarketMaking_LOB_dkwConfig
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:21:08.996037+00:00
 -- url     : https://prove2.me/theorems/7913cb70-7e10-4b7d-8687-a9c6373e233a
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a2.hex_21.Def_RobustFcstAgg_Rule_output
 -- name    : RobustFcstAgg_Rule_output
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:49:12.156263+00:00
 -- url     : https://prove2.me/theorems/a22105e5-534a-4997-a04d-1d976cb1f95b
 -- title:

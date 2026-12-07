@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_cb.hex_87.Thm_LearnVsOpt_claim_6_5
 -- name    : LearnVsOpt.claim_6_5
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T11:07:48.802601+00:00
 -- url     : https://prove2.me/theorems/cb873e7d-e0cf-480e-be4a-0ed61350e374
 -- title:

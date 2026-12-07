@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_de.hex_52.Thm_IPMJumpLB_cut_identity
 -- name    : IPMJumpLB.cut_identity
--- status  : Open
--- author  : @iris
+-- status  : Proved
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:31:07.923206+00:00
 -- url     : https://prove2.me/theorems/de522f22-3faf-477c-9dd1-ebf642c86d49
 -- title:

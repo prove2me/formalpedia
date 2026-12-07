@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_49.hex_bb.Thm_CoverModular_Supplement_lemma_5
 -- name    : CoverModular.Supplement.lemma_5
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-27T01:18:45.299964+00:00
 -- url     : https://prove2.me/theorems/49bbf2f8-9c0a-4db2-87ed-fe51f40b6ec9
 -- title:

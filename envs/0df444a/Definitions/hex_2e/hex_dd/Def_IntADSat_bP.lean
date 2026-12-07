@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_2e.hex_dd.Def_IntADSat_bP
 -- name    : IntADSat_bP
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T12:50:49.061556+00:00
 -- url     : https://prove2.me/theorems/2eddc0ab-ebab-4699-b077-2f79b5cab498
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9c.hex_60.Def_AutobidSPPE_endpointSpend
 -- name    : AutobidSPPE_endpointSpend
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T17:57:31.028116+00:00
 -- url     : https://prove2.me/theorems/9c60ccba-89dd-4c7a-8be0-d2e765d65cc7
 -- title:

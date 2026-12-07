@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4d.hex_3f.Def_PolySphereLP_harmonicSpaceC
 -- name    : PolySphereLP_harmonicSpaceC
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:57:13.16362+00:00
 -- url     : https://prove2.me/theorems/4d3f1253-8ba3-41cd-a20c-112cdb011748
 -- title:

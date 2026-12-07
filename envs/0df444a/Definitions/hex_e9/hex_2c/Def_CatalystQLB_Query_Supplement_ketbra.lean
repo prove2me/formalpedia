@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e9.hex_2c.Def_CatalystQLB_Query_Supplement_ketbra
 -- name    : CatalystQLB_Query_Supplement_ketbra
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T21:56:22.499657+00:00
 -- url     : https://prove2.me/theorems/e92cd6c6-0a77-4093-b3a5-44942f474a80
 -- title:

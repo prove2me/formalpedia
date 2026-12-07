@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_43.hex_82.Def_HeilmanMax3Cut_tau1
 -- name    : HeilmanMax3Cut_tau1
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:27:13.189749+00:00
 -- url     : https://prove2.me/theorems/4382fa3a-13d2-4ffc-b242-531dfa1e5148
 -- title:

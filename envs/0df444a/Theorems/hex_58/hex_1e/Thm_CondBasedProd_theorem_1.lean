@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_58.hex_1e.Thm_CondBasedProd_theorem_1
 -- name    : CondBasedProd.theorem_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T05:32:45.884846+00:00
 -- url     : https://prove2.me/theorems/581e15e2-2a7d-4495-ae1c-a0714d559050
 -- title:

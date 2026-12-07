@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9c.hex_93.Def_FuchsThesis_Chernoff_renyiOverlap
 -- name    : FuchsThesis_Chernoff_renyiOverlap
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T15:55:14.460583+00:00
 -- url     : https://prove2.me/theorems/9c9308b4-b4b6-4007-abc7-63cfb47f2252
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_63.hex_00.Def_QMAvsQCIP_yesOracle
 -- name    : QMAvsQCIP_yesOracle
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T02:53:22.580209+00:00
 -- url     : https://prove2.me/theorems/6300e203-ecf6-4a43-bae5-76b6c39a8545
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a2.hex_cf.Def_SumReLU_probeLaw
 -- name    : SumReLU_probeLaw
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T08:26:19.9002+00:00
 -- url     : https://prove2.me/theorems/a2cf49be-a672-4b6e-9205-2a96e3683898
 -- title:

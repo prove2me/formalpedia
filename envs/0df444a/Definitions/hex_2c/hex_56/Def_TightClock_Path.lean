@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_2c.hex_56.Def_TightClock_Path
 -- name    : TightClock_Path
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T04:52:12.572055+00:00
 -- url     : https://prove2.me/theorems/2c56e95a-dde9-461a-89d0-bb26fd9b4126
 -- title:

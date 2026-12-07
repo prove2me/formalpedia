@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_25.hex_fb.Thm_RandGraphStates_lemma_4_16
 -- name    : RandGraphStates.lemma_4_16
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T11:02:35.603848+00:00
 -- url     : https://prove2.me/theorems/25fbe224-ee56-4361-9a53-54e045122eed
 -- title:

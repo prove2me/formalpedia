@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b8.hex_b0.Def_RobustFcstAgg_IsDAGElicits
 -- name    : RobustFcstAgg_IsDAGElicits
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:51:25.791958+00:00
 -- url     : https://prove2.me/theorems/b8b0c5a5-0da1-4632-8b5a-db98432e05ee
 -- title:

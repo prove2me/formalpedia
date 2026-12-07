@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b1.hex_5a.Def_DynEdgeOrient_Hierarchy
 -- name    : DynEdgeOrient_Hierarchy
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:37:47.338282+00:00
 -- url     : https://prove2.me/theorems/b15ab346-f72f-4de5-ae54-d84c6152075e
 -- title:

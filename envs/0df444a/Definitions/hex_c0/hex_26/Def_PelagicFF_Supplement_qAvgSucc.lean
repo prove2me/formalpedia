@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c0.hex_26.Def_PelagicFF_Supplement_qAvgSucc
 -- name    : PelagicFF_Supplement_qAvgSucc
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T21:25:43.988397+00:00
 -- url     : https://prove2.me/theorems/c026209e-559a-434d-962f-20db80799b50
 -- title:

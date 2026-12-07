@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_10.Thm_GlobalTheory_UnipCompact_E1_mul_E3
 -- name    : GlobalTheory.UnipCompact.E1_mul_E3
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:24:30.407845+00:00
 -- url     : https://prove2.me/theorems/af1066a2-8f2c-591c-97ec-d216bd0046f0

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_89.Thm_PositivityTheory_ThKF0_Grow_core
 -- name    : PositivityTheory.ThKF0.Grow.core
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:36:24.24201+00:00
 -- url     : https://prove2.me/theorems/4289f2c0-99b5-534b-8522-f02d0e8ac023

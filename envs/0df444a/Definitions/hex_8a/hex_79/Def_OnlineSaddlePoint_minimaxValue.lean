@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_8a.hex_79.Def_OnlineSaddlePoint_minimaxValue
 -- name    : OnlineSaddlePoint_minimaxValue
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:12:15.464978+00:00
 -- url     : https://prove2.me/theorems/8a79b859-d634-4730-948d-46a7e380960b
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_0f.Thm_PositivityTheory_Rg_BcB_F_Eig_GluingInclusion_admissible_transport
 -- name    : PositivityTheory.Rg.BcB.F.Eig.GluingInclusion.admissible_transport
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:32:36.211469+00:00
 -- url     : https://prove2.me/theorems/a30f4867-4084-58bf-b328-64b5402e9e98

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_50.hex_d8.Def_GuardedSSSP_Thresholds
 -- name    : GuardedSSSP_Thresholds
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:47:03.46802+00:00
 -- url     : https://prove2.me/theorems/50d896af-f7d5-41ba-ad70-493f0acf2b56
 -- title:

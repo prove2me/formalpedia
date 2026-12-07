@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_82.Thm_PositivityTheory_AdelicQuotientData_HeightDropSingle_adelicNorm_drop
 -- name    : PositivityTheory.AdelicQuotientData.HeightDropSingle.adelicNorm_drop
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:26:29.11004+00:00
 -- url     : https://prove2.me/theorems/d78260c2-da72-5974-981e-281c6a4c9803

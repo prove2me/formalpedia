@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_20.hex_84.Def_AGProxGap_Me
 -- name    : AGProxGap_Me
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:35:56.533735+00:00
 -- url     : https://prove2.me/theorems/20848587-f35a-46f5-ad59-f095ed2dde8a
 -- title:

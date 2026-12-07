@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_83.hex_8a.Thm_SpectrumLB_lemma_6_11
 -- name    : SpectrumLB.lemma_6_11
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:42:01.603573+00:00
 -- url     : https://prove2.me/theorems/838a8149-466c-4cf9-bb21-931248297d10
 -- title:

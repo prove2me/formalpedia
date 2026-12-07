@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_60.hex_6f.Def_ScalarMultiRisk_LinftyFull
 -- name    : ScalarMultiRisk_LinftyFull
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:17:06.336163+00:00
 -- url     : https://prove2.me/theorems/606fc406-5406-4234-99c2-7931c906c4ac
 -- title:

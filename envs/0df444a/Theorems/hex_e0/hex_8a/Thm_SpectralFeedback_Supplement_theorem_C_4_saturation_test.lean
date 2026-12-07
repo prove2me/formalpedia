@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_e0.hex_8a.Thm_SpectralFeedback_Supplement_theorem_C_4_saturation_test
 -- name    : SpectralFeedback.Supplement.theorem_C_4_saturation_test
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T13:57:09.577304+00:00
 -- url     : https://prove2.me/theorems/e08abcd2-86bf-46ef-8dc8-97e87e6ee445
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_bd.hex_44.Def_LawLocalComp_clauseL1
 -- name    : LawLocalComp_clauseL1
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T03:13:41.389298+00:00
 -- url     : https://prove2.me/theorems/bd44c69f-cebd-4d20-b080-aeebf163f099
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c9.hex_a8.Thm_TimeScaleAvg_theorem_2
 -- name    : TimeScaleAvg.theorem_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:11:25.568561+00:00
 -- url     : https://prove2.me/theorems/c9a80c18-d2fc-4af1-9292-ccd5944e566c
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_02.Thm_GlobalTheory_EvAdm_indicator_coset_scaledInt_mem_SB
 -- name    : GlobalTheory.EvAdm.indicator_coset_scaledInt_mem_SB
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:08:32.78094+00:00
 -- url     : https://prove2.me/theorems/4702ab9d-e252-5ea1-b759-2a50166b0b66

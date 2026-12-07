@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_64.hex_4f.Def_BlockBochner_matC
 -- name    : BlockBochner_matC
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:36:11.050037+00:00
 -- url     : https://prove2.me/theorems/644f9c46-4d21-4eca-b68c-dcaf1960a5ee
 -- title:

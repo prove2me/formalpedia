@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_cb.Thm_GlobalTheory_CompanionTheory_RvRingPf_rvRing
 -- name    : GlobalTheory.CompanionTheory.RvRingPf.rvRing
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:26:03.882041+00:00
 -- url     : https://prove2.me/theorems/85cb43a0-122b-56ba-99b0-e7489640a32d

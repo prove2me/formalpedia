@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_fc.Thm_PositivityTheory_Rg_BcB_G3_FinCl2P_rep_mk
 -- name    : PositivityTheory.Rg.BcB.G3.FinCl2P.rep_mk
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:34:39.3713+00:00
 -- url     : https://prove2.me/theorems/68fcd7e4-7067-5723-9e8d-a059fe5e506c

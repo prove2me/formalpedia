@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c5.hex_1f.Def_MarkovCLTRate_Basic
 -- name    : MarkovCLTRate_Basic
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:24:46.056714+00:00
 -- url     : https://prove2.me/theorems/c51fed3f-c287-4e5c-888c-2fa1f6390b4a
 -- title:

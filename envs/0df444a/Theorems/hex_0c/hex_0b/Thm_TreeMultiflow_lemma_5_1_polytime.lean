@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_0c.hex_0b.Thm_TreeMultiflow_lemma_5_1_polytime
 -- name    : TreeMultiflow.lemma_5_1_polytime
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T00:01:58.844697+00:00
 -- url     : https://prove2.me/theorems/0c0bb2e4-28f0-43a2-8469-e86db561934f
 -- title:

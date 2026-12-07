@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ef.hex_ce.Def_NearOptOWF_Supplement_rawProb
 -- name    : NearOptOWF_Supplement_rawProb
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T07:04:49.2822+00:00
 -- url     : https://prove2.me/theorems/efcefd47-69a9-41ec-addb-0350d32fb827
 -- title:

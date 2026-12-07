@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_47.hex_bf.Def_DisjointPathsDAG_FirstEvent
 -- name    : DisjointPathsDAG_FirstEvent
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:30:38.778149+00:00
 -- url     : https://prove2.me/theorems/47bf14bb-f9b5-48cf-883e-ea55f78a3667
 -- title:

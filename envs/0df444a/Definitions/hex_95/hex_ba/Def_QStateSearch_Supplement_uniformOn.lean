@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_95.hex_ba.Def_QStateSearch_Supplement_uniformOn
 -- name    : QStateSearch_Supplement_uniformOn
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T00:28:06.71759+00:00
 -- url     : https://prove2.me/theorems/95ba58aa-4196-4266-8a18-c8570a0425b4
 -- title:

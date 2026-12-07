@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_04.hex_4c.Def_FourierRankQLB_haarO
 -- name    : FourierRankQLB_haarO
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T00:39:23.452581+00:00
 -- url     : https://prove2.me/theorems/044cc597-59e5-4e26-a93b-8ec415b080e7
 -- title:

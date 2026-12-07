@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_33.hex_60.Thm_AvgWorstGap_theorem_2_13_language_compression
 -- name    : AvgWorstGap.theorem_2_13_language_compression
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T04:50:07.574876+00:00
 -- url     : https://prove2.me/theorems/33605e57-e6f0-4f6f-b985-6e1ce82ff149
 -- title:

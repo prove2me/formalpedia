@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_eb.Thm_GlobalTheory_latAt_record
 -- name    : GlobalTheory.latAt_record
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-05T18:47:15.099331+00:00
 -- url     : https://prove2.me/theorems/19eb40de-3b15-54e6-a214-819bf25981f3

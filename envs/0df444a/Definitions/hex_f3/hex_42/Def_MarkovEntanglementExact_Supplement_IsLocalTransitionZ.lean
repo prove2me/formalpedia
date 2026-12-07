@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f3.hex_42.Def_MarkovEntanglementExact_Supplement_IsLocalTransitionZ
 -- name    : MarkovEntanglementExact_Supplement_IsLocalTransitionZ
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-27T00:49:59.544848+00:00
 -- url     : https://prove2.me/theorems/f3420ed5-371a-4417-ab01-cb7b368f0976
 -- title:

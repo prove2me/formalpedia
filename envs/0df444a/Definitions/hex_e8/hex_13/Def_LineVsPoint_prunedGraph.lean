@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e8.hex_13.Def_LineVsPoint_prunedGraph
 -- name    : LineVsPoint_prunedGraph
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T08:04:59.588843+00:00
 -- url     : https://prove2.me/theorems/e813054d-4f69-4aa4-a560-344543b682ec
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_ed.Thm_GlobalTheory_EvInj_ei_injective
 -- name    : GlobalTheory.EvInj.ei_injective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:30:54.859653+00:00
 -- url     : https://prove2.me/theorems/71edf0de-cf1c-5fbe-8dce-e3f23591a74c

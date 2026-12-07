@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_fc.hex_ef.Def_DHRUniq_IsUnitVec
 -- name    : DHRUniq_IsUnitVec
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:32:42.741192+00:00
 -- url     : https://prove2.me/theorems/fcefc98b-3fa5-46f1-a037-11e9f74a8c9e
 -- title:

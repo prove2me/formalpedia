@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7c.hex_30.Def_NonstatNV_Model_cost
 -- name    : NonstatNV_Model_cost
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T14:02:43.664983+00:00
 -- url     : https://prove2.me/theorems/7c305cbe-d47f-4707-9dbc-0b54d67c51fb
 -- title:

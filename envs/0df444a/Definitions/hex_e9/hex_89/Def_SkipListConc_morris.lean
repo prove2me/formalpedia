@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e9.hex_89.Def_SkipListConc_morris
 -- name    : SkipListConc_morris
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T12:49:54.561215+00:00
 -- url     : https://prove2.me/theorems/e989fdcf-1bbd-4498-b751-45b082a761d7
 -- title:

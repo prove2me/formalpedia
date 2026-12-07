@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_48.Thm_GlobalTheory_HeightMeanValueBounds_htLe_of_real
 -- name    : GlobalTheory.HeightMeanValueBounds.htLe_of_real
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:40:43.480028+00:00
 -- url     : https://prove2.me/theorems/5448df0b-c4ac-5d44-a252-049bc679bf6e

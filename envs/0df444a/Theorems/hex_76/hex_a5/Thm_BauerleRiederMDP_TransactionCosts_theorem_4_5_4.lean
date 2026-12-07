@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_76.hex_a5.Thm_BauerleRiederMDP_TransactionCosts_theorem_4_5_4
 -- name    : BauerleRiederMDP.TransactionCosts.theorem_4_5_4
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:33:12.373821+00:00
 -- url     : https://prove2.me/theorems/76a53807-a85b-45ad-9afa-25bea291e208
 -- title:

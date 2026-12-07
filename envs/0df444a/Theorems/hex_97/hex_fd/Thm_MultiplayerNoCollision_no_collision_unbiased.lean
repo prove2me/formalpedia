@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_97.hex_fd.Thm_MultiplayerNoCollision_no_collision_unbiased
 -- name    : MultiplayerNoCollision.no_collision_unbiased
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:23:47.563629+00:00
 -- url     : https://prove2.me/theorems/97fdaaf2-1724-45dd-8ea8-a67e363dc776
 -- title:

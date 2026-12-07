@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5a.hex_9a.Def_QuadPTFLearn_Supplement_SQ
 -- name    : QuadPTFLearn_Supplement_SQ
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T03:40:58.754211+00:00
 -- url     : https://prove2.me/theorems/5a9aaf43-4a11-422d-b685-689067cef2ea
 -- title:

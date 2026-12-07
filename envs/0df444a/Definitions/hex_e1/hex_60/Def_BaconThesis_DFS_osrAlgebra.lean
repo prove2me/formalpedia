@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e1.hex_60.Def_BaconThesis_DFS_osrAlgebra
 -- name    : BaconThesis_DFS_osrAlgebra
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T15:58:10.33047+00:00
 -- url     : https://prove2.me/theorems/e1605b5d-852a-496b-ae6a-0ce4b3656535
 -- title:

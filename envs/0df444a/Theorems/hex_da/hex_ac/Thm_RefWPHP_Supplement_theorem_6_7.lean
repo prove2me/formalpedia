@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_da.hex_ac.Thm_RefWPHP_Supplement_theorem_6_7
 -- name    : RefWPHP.Supplement.theorem_6_7
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T22:29:25.795202+00:00
 -- url     : https://prove2.me/theorems/daacc967-cbd8-44d9-9469-b97989de1881
 -- title:

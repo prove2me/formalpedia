@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b1.hex_a2.Def_CutwidthCircuitLB_ROBP_Unambiguous
 -- name    : CutwidthCircuitLB_ROBP_Unambiguous
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T07:28:38.527355+00:00
 -- url     : https://prove2.me/theorems/b1a2ab88-b0e4-401a-9628-1841a359e713
 -- title:

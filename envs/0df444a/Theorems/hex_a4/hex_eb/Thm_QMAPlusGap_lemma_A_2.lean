@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_a4.hex_eb.Thm_QMAPlusGap_lemma_A_2
 -- name    : QMAPlusGap.lemma_A_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T04:09:32.805567+00:00
 -- url     : https://prove2.me/theorems/a4eb2795-9085-43d5-a665-1ec2f9b6bf92
 -- title:

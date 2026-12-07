@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_5e.hex_45.Thm_MSetBandit_pinv_estimate
 -- name    : MSetBandit.pinv_estimate
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T00:41:44.315207+00:00
 -- url     : https://prove2.me/theorems/5e454eaa-95a8-4d3e-a2dd-b64ea4239a1d
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_2e.Thm_DenominatorLossAdditivity_GlobalTheory_CompanionTheory_FinDen_fin_at
 -- name    : DenominatorLossAdditivity.GlobalTheory.CompanionTheory.FinDen.fin_at
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-05T20:09:26.739832+00:00
 -- url     : https://prove2.me/theorems/492ee86e-a481-521c-9391-893843454cd2

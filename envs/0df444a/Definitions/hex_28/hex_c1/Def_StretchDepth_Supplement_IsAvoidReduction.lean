@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_28.hex_c1.Def_StretchDepth_Supplement_IsAvoidReduction
 -- name    : StretchDepth_Supplement_IsAvoidReduction
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T08:09:41.741101+00:00
 -- url     : https://prove2.me/theorems/28c1b88b-5e47-4b9e-8994-587e233d217d
 -- title:

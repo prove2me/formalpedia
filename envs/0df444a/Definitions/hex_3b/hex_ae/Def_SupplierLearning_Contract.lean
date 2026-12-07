@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3b.hex_ae.Def_SupplierLearning_Contract
 -- name    : SupplierLearning_Contract
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:43:50.256107+00:00
 -- url     : https://prove2.me/theorems/3baea7e4-8a23-4545-8bcb-80d883cd7c29
 -- title:

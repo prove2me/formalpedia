@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_9a.hex_f3.Thm_YuStrategic_Optimality_theorem_3_3
 -- name    : YuStrategic.Optimality.theorem_3_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:27:32.635201+00:00
 -- url     : https://prove2.me/theorems/9af3a9e7-1904-4b18-b6ad-380b04ab371e
 -- title:

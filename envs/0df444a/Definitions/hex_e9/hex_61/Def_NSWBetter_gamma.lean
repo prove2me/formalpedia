@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e9.hex_61.Def_NSWBetter_gamma
 -- name    : NSWBetter_gamma
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:48:38.064414+00:00
 -- url     : https://prove2.me/theorems/e9611473-f2c4-44e0-95ec-f79ad6e58242
 -- title:

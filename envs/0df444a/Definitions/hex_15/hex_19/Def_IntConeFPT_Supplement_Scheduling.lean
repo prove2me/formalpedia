@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_15.hex_19.Def_IntConeFPT_Supplement_Scheduling
 -- name    : IntConeFPT_Supplement_Scheduling
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T07:25:40.122598+00:00
 -- url     : https://prove2.me/theorems/15197c07-120b-4f4a-9d40-6ca4eef11b55
 -- title:

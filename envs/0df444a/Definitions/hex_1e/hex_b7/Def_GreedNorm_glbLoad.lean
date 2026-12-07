@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_1e.hex_b7.Def_GreedNorm_glbLoad
 -- name    : GreedNorm_glbLoad
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T21:44:33.747828+00:00
 -- url     : https://prove2.me/theorems/1eb78979-e38d-4fe4-9e0c-9a51cff12138
 -- title:

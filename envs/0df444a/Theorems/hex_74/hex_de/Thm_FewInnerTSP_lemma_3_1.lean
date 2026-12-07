@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_74.hex_de.Thm_FewInnerTSP_lemma_3_1
 -- name    : FewInnerTSP.lemma_3_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T03:34:05.500748+00:00
 -- url     : https://prove2.me/theorems/74def1e2-c0b2-43d5-808e-37bf31723a2b
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f5.hex_88.Def_MinimalAccess_AdjustedPriorities
 -- name    : MinimalAccess_AdjustedPriorities
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:41:58.44204+00:00
 -- url     : https://prove2.me/theorems/f58884a3-8bc1-438a-a4cf-32320176e8f0
 -- title:

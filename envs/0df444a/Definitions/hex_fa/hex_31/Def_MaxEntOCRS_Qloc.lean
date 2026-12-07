@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_fa.hex_31.Def_MaxEntOCRS_Qloc
 -- name    : MaxEntOCRS_Qloc
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:35:35.736122+00:00
 -- url     : https://prove2.me/theorems/fa310044-8486-475c-b839-3664ecfaf2e2
 -- title:

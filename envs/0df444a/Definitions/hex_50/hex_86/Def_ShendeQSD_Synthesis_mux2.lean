@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_50.hex_86.Def_ShendeQSD_Synthesis_mux2
 -- name    : ShendeQSD_Synthesis_mux2
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T17:17:32.567678+00:00
 -- url     : https://prove2.me/theorems/50869cc8-de39-40cc-91c2-4796c452b3de
 -- title:

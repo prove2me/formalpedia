@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_34.hex_6e.Def_GreedyReusableNet_Substitutability
 -- name    : GreedyReusableNet_Substitutability
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T13:34:42.949375+00:00
 -- url     : https://prove2.me/theorems/346eaeee-8e61-4fcc-ba62-fc8dd5d26130
 -- title:

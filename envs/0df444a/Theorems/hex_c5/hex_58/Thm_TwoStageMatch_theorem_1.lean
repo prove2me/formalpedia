@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c5.hex_58.Thm_TwoStageMatch_theorem_1
 -- name    : TwoStageMatch.theorem_1
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T05:33:50.663194+00:00
 -- url     : https://prove2.me/theorems/c55811b2-a7c4-45dd-aa8f-e2cd840e24a7
 -- title:

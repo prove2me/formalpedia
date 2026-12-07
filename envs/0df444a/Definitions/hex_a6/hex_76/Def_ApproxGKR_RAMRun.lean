@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a6.hex_76.Def_ApproxGKR_RAMRun
 -- name    : ApproxGKR_RAMRun
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T11:27:03.719665+00:00
 -- url     : https://prove2.me/theorems/a67611aa-6400-4992-9d8f-338cc181c6b6
 -- title:

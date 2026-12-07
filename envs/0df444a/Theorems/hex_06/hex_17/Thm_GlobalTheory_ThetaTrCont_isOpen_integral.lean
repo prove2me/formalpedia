@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_17.Thm_GlobalTheory_ThetaTrCont_isOpen_integral
 -- name    : GlobalTheory.ThetaTrCont.isOpen_integral
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:14:12.569384+00:00
 -- url     : https://prove2.me/theorems/06174cba-f2f4-5e12-b516-9b33421f2848

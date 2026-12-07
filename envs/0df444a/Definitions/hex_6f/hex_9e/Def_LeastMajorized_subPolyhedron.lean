@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_6f.hex_9e.Def_LeastMajorized_subPolyhedron
 -- name    : LeastMajorized_subPolyhedron
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:47:40.798427+00:00
 -- url     : https://prove2.me/theorems/6f9e8892-7e4d-420e-9638-bae63493216c
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0a.hex_27.Def_CFLOutliers_Phi
 -- name    : CFLOutliers_Phi
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:36:55.316759+00:00
 -- url     : https://prove2.me/theorems/0a27cb82-6a16-497a-8451-7d182b906d9c
 -- title:

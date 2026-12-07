@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_02.hex_64.Thm_CausalFailureRank_eq_24_dominates
 -- name    : CausalFailureRank.eq_24_dominates
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T11:15:38.757263+00:00
 -- url     : https://prove2.me/theorems/0264bc55-d76e-4fef-a78e-9b1086afb271
 -- title:

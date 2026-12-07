@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_09.Thm_GlobalTheory_RowTransport_span_natSet
 -- name    : GlobalTheory.RowTransport.span_natSet
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:58:47.83793+00:00
 -- url     : https://prove2.me/theorems/07090a0f-ab57-5782-95c3-c319f5c7372d

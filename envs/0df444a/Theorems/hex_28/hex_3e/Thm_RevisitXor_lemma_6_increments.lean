@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_28.hex_3e.Thm_RevisitXor_lemma_6_increments
 -- name    : RevisitXor.lemma_6_increments
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T17:07:25.153208+00:00
 -- url     : https://prove2.me/theorems/283e3e58-0fe8-4b25-8f25-b0cc53fae5eb
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_07.hex_27.Def_KSPolySign_pot
 -- name    : KSPolySign_pot
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T22:35:46.991313+00:00
 -- url     : https://prove2.me/theorems/07276d60-1e50-4bf5-a30a-33c9878613be
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_dd.hex_69.Thm_MinSumFPT_theorem_5
 -- name    : MinSumFPT.theorem_5
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T17:18:23.930508+00:00
 -- url     : https://prove2.me/theorems/dd692ac9-0ed0-491a-bf00-aff81b2538c0
 -- title:

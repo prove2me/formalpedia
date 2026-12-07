@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_64.hex_01.Def_QNoiseStab_Supplement_SpaceBoundedAlg_commitProb
 -- name    : QNoiseStab_Supplement_SpaceBoundedAlg_commitProb
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T00:19:09.886474+00:00
 -- url     : https://prove2.me/theorems/64013a8b-3f30-466a-b118-6ec03c30b04a
 -- title:

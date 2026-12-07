@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_1c.hex_4e.Def_OWFLocalDesc_Supplement_pKT
 -- name    : OWFLocalDesc_Supplement_pKT
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T12:41:34.009991+00:00
 -- url     : https://prove2.me/theorems/1c4e6d4c-c56a-4c5d-9700-7adf76124de3
 -- title:

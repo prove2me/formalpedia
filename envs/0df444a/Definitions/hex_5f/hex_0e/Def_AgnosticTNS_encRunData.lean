@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5f.hex_0e.Def_AgnosticTNS_encRunData
 -- name    : AgnosticTNS_encRunData
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T16:36:29.37006+00:00
 -- url     : https://prove2.me/theorems/5f0e14b1-d26f-4269-ae79-cdaef6d6d831
 -- title:

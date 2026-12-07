@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f5.hex_fa.Def_EffRobustLearn_Supplement_IsWIPFRun
 -- name    : EffRobustLearn_Supplement_IsWIPFRun
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T10:17:13.376515+00:00
 -- url     : https://prove2.me/theorems/f5fa5e77-8bc3-47c9-b307-d73618acd3be
 -- title:

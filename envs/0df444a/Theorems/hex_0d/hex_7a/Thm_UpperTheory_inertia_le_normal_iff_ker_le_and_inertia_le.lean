@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_7a.Thm_UpperTheory_inertia_le_normal_iff_ker_le_and_inertia_le
 -- name    : UpperTheory.inertia_le_normal_iff_ker_le_and_inertia_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:38:51.920104+00:00
 -- url     : https://prove2.me/theorems/0d7a6ed3-8077-56bc-b00a-f2eb29334174

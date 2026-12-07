@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e5.hex_73.Def_IntroDelayAMDP_AlgState
 -- name    : IntroDelayAMDP_AlgState
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T05:44:18.592407+00:00
 -- url     : https://prove2.me/theorems/e573f6ad-9600-4d30-9454-233457bd5f88
 -- title:

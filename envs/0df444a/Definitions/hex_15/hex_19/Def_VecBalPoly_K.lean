@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_15.hex_19.Def_VecBalPoly_K
 -- name    : VecBalPoly_K
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T23:09:33.654204+00:00
 -- url     : https://prove2.me/theorems/15198801-aca3-4c2d-91de-a6a84417854f
 -- title:

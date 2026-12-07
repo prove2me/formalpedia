@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_67.hex_75.Def_UnitaryQIPPSPACE_injKraus
 -- name    : UnitaryQIPPSPACE_injKraus
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:30:35.675506+00:00
 -- url     : https://prove2.me/theorems/67753f31-0b5c-4995-a331-caf4623b5937
 -- title:

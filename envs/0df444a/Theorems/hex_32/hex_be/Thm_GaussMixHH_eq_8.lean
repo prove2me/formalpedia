@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_32.hex_be.Thm_GaussMixHH_eq_8
 -- name    : GaussMixHH.eq_8
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:34:10.314196+00:00
 -- url     : https://prove2.me/theorems/32be988d-f81c-48c2-8052-b5b2f84001f2
 -- title:

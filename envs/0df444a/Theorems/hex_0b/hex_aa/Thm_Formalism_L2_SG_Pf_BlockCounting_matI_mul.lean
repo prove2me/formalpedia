@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_aa.Thm_Formalism_L2_SG_Pf_BlockCounting_matI_mul
 -- name    : Formalism.L2.SG.Pf.BlockCounting.matI_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:18:55.486217+00:00
 -- url     : https://prove2.me/theorems/0baa8ed4-ace0-56c5-b3f9-0e5204b6b06f

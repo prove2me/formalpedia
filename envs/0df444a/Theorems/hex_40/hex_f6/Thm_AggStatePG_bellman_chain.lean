@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_40.hex_f6.Thm_AggStatePG_bellman_chain
 -- name    : AggStatePG.bellman_chain
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T12:43:44.787017+00:00
 -- url     : https://prove2.me/theorems/40f60d81-f753-451a-b4d3-09b50641aa45
 -- title:

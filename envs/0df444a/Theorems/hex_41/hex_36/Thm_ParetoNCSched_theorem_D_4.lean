@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_41.hex_36.Thm_ParetoNCSched_theorem_D_4
 -- name    : ParetoNCSched.theorem_D_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T03:22:35.361785+00:00
 -- url     : https://prove2.me/theorems/41363cd7-9687-44ca-925c-b703c5236dd2
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3c.hex_f1.Def_LearnManip_IsOptimalPolicy
 -- name    : LearnManip_IsOptimalPolicy
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:00:37.706988+00:00
 -- url     : https://prove2.me/theorems/3cf1e1e5-265b-4d86-a5f3-146e526a208e
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ac.hex_64.Thm_ShortBroadcastDom_sec_1_1_planar_in_C3
 -- name    : ShortBroadcastDom.sec_1_1_planar_in_C3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T07:26:37.908482+00:00
 -- url     : https://prove2.me/theorems/ac6444e8-f1a1-40ed-be40-9eea4bb1ac99
 -- title:

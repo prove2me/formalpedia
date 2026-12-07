@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7e.hex_ae.Def_GeoQAC_var
 -- name    : GeoQAC_var
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T11:28:58.903625+00:00
 -- url     : https://prove2.me/theorems/7eae361e-c04d-48f9-868e-df36076a4167
 -- title:

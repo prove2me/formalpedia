@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_6b.Thm_GlobalTheory_T_distribHaarChar_supportedIdele_eq_localAbsValue
 -- name    : GlobalTheory.T.distribHaarChar_supportedIdele_eq_localAbsValue
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:50:40.78703+00:00
 -- url     : https://prove2.me/theorems/b96bf2b5-6fa3-5a5f-b070-b14edbda2d90

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_7d.hex_01.Thm_SteinerNav_expected_type3_edges
 -- name    : SteinerNav.expected_type3_edges
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:47:38.94182+00:00
 -- url     : https://prove2.me/theorems/7d01dc42-2205-414a-9f8b-5ea1dd644a2e
 -- title:

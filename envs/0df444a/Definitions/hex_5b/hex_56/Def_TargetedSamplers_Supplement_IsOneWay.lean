@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5b.hex_56.Def_TargetedSamplers_Supplement_IsOneWay
 -- name    : TargetedSamplers_Supplement_IsOneWay
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T02:12:29.551204+00:00
 -- url     : https://prove2.me/theorems/5b5680be-6a8b-4685-b754-766ec22928ac
 -- title:

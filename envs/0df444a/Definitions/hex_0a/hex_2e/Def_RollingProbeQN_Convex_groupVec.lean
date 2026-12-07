@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0a.hex_2e.Def_RollingProbeQN_Convex_groupVec
 -- name    : RollingProbeQN_Convex_groupVec
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:19:03.361659+00:00
 -- url     : https://prove2.me/theorems/0a2eadff-efbb-48fc-a54c-7646d28a9dba
 -- title:

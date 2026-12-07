@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_94.Thm_PositivityTheory_ThKF0_Grow_word_mult
 -- name    : PositivityTheory.ThKF0.Grow.word_mult
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:42:04.720274+00:00
 -- url     : https://prove2.me/theorems/bf94554f-fa1a-5d1f-89d3-fcaf981c9e14

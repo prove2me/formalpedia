@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_f4.hex_bd.Thm_SubmodPerfect_theorem_1_3_paw_friendly_tame
 -- name    : SubmodPerfect.theorem_1_3_paw_friendly_tame
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T07:51:26.87586+00:00
 -- url     : https://prove2.me/theorems/f4bd847e-9e71-44f9-854c-bf9b5dd02a43
 -- title:

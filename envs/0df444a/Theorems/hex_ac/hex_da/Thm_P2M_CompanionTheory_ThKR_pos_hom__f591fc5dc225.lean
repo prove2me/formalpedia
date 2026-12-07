@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_da.Thm_P2M_CompanionTheory_ThKR_pos_hom__f591fc5dc225
 -- name    : P2M_CompanionTheory_ThKR_pos_hom__f591fc5dc225
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:25:44.003954+00:00
 -- url     : https://prove2.me/theorems/acda8629-c841-5081-b7d5-3b6c54c870b7

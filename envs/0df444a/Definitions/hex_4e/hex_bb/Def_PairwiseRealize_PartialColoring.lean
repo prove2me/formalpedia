@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4e.hex_bb.Def_PairwiseRealize_PartialColoring
 -- name    : PairwiseRealize_PartialColoring
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:54:55.061595+00:00
 -- url     : https://prove2.me/theorems/4ebb5ee9-a9ab-4147-8a6a-72255c46e096
 -- title:

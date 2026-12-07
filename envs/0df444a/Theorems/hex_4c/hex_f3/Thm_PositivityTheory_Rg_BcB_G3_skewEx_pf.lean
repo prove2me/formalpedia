@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_f3.Thm_PositivityTheory_Rg_BcB_G3_skewEx_pf
 -- name    : PositivityTheory.Rg.BcB.G3.skewEx_pf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:33:20.108762+00:00
 -- url     : https://prove2.me/theorems/4cf33269-c30f-55cb-86b1-ce15f41c4460

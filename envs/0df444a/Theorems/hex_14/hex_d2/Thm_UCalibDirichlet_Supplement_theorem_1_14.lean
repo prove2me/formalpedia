@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_14.hex_d2.Thm_UCalibDirichlet_Supplement_theorem_1_14
 -- name    : UCalibDirichlet.Supplement.theorem_1_14
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T04:13:52.094334+00:00
 -- url     : https://prove2.me/theorems/14d20e67-65ae-4323-85dd-2b6709ca1982
 -- title:

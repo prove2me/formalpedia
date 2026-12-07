@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_04.Thm_QAlgorithms_Papers_Independent_Intakethird100_P39_selfInverse_oneQubit
 -- name    : QAlgorithms.Papers.Independent.Intakethird100.P39.selfInverse_oneQubit
--- status  : Open
+-- status  : Proved
 -- author  : @Gohan
 -- created : 2026-11-01T09:47:59.230556+00:00
 -- url     : https://prove2.me/theorems/bc044a71-e59e-4629-9c2a-91ac1a8ab31c

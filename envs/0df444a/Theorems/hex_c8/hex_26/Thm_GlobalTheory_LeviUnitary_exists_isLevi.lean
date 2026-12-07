@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_26.Thm_GlobalTheory_LeviUnitary_exists_isLevi
 -- name    : GlobalTheory.LeviUnitary.exists_isLevi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T00:38:19.725884+00:00
 -- url     : https://prove2.me/theorems/c826d729-725a-5548-8d7c-500c0076620a

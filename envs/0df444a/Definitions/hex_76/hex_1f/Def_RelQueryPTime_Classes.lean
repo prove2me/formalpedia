@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_76.hex_1f.Def_RelQueryPTime_Classes
 -- name    : RelQueryPTime_Classes
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:41:11.534606+00:00
 -- url     : https://prove2.me/theorems/761f6d7f-7d38-4827-80f6-186501ae4684
 -- title:

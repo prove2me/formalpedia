@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_96.Thm_PositivityTheory_ThKF_A_eInf_smul_of_at
 -- name    : PositivityTheory.ThKF.A.eInf_smul_of_at
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:36:45.612793+00:00
 -- url     : https://prove2.me/theorems/e69684fd-969d-5d67-ac0d-456026738b57

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_06.Thm_GlobalTheory_UnipMatch_mem_unipSp_iff
 -- name    : GlobalTheory.UnipMatch.mem_unipSp_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:18:55.194555+00:00
 -- url     : https://prove2.me/theorems/96068a48-a2d4-50a2-8697-26dac3e202a7

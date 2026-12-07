@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_43.Thm_GlobalTheory_TripleCplxAt_compAt_mapV
 -- name    : GlobalTheory.TripleCplxAt.compAt_mapV
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:18:02.583245+00:00
 -- url     : https://prove2.me/theorems/9343004b-f57d-58eb-aba7-500c6e79cb63

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_29.hex_2d.Def_DiagLinesLDT_AxisLine
 -- name    : DiagLinesLDT_AxisLine
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:50:00.120668+00:00
 -- url     : https://prove2.me/theorems/292d6344-789e-4d80-81bc-c053eaf9fbf9
 -- title:

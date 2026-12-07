@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d8.hex_2a.Def_MaxCompForest_Supplement_dNormSq
 -- name    : MaxCompForest_Supplement_dNormSq
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T02:08:14.935017+00:00
 -- url     : https://prove2.me/theorems/d82aa3f5-32e2-43fd-82b5-c6fb8e65e86d
 -- title:

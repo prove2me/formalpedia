@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_fa.hex_51.Thm_NashOrTriangle_lemma_C3
 -- name    : NashOrTriangle.lemma_C3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T21:49:53.945195+00:00
 -- url     : https://prove2.me/theorems/fa516f7e-0ac0-4ec2-8ec5-342e7f2cfe9a
 -- title:

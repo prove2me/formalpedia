@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_17.hex_0f.Thm_AutobidSPPE_lemma_2_12
 -- name    : AutobidSPPE.lemma_2_12
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T18:02:21.860284+00:00
 -- url     : https://prove2.me/theorems/170f8d15-0508-44a5-aee3-920597bb58e2
 -- title:

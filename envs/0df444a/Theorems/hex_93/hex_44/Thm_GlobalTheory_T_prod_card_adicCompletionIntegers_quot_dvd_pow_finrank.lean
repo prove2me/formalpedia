@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_44.Thm_GlobalTheory_T_prod_card_adicCompletionIntegers_quot_dvd_pow_finrank
 -- name    : GlobalTheory.T.prod_card_adicCompletionIntegers_quot_dvd_pow_finrank
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:10:15.759256+00:00
 -- url     : https://prove2.me/theorems/93441f17-c33d-5d47-9c3c-e2bdd0015ee9

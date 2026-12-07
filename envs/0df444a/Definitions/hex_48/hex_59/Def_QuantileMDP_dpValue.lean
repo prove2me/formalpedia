@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_48.hex_59.Def_QuantileMDP_dpValue
 -- name    : QuantileMDP_dpValue
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:42:03.141992+00:00
 -- url     : https://prove2.me/theorems/4859e761-913b-448b-a5bc-a19d03819353
 -- title:

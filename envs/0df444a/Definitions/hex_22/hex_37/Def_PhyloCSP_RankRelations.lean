@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_22.hex_37.Def_PhyloCSP_RankRelations
 -- name    : PhyloCSP_RankRelations
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T17:22:51.851529+00:00
 -- url     : https://prove2.me/theorems/22370334-3bf6-42b0-8859-fd78e36f13e1
 -- title:

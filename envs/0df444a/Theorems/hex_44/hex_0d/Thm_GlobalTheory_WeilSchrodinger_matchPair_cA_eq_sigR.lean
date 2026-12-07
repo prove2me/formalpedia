@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_0d.Thm_GlobalTheory_WeilSchrodinger_matchPair_cA_eq_sigR
 -- name    : GlobalTheory.WeilSchrodinger.matchPair_cA_eq_sigR
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:26:57.830864+00:00
 -- url     : https://prove2.me/theorems/440daa90-728e-5c45-bd1a-740d01894ace

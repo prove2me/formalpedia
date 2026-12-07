@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_28.hex_d7.Def_ShorAdditivityEquiv_constrainedHolevo
 -- name    : ShorAdditivityEquiv_constrainedHolevo
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T15:29:50.981975+00:00
 -- url     : https://prove2.me/theorems/28d7ff09-d18a-4a43-980b-f50e8be351e1
 -- title:

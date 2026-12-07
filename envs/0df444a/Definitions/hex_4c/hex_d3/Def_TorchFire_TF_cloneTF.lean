@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4c.hex_d3.Def_TorchFire_TF_cloneTF
 -- name    : TorchFire_TF_cloneTF
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-11T08:45:53.660035+00:00
 -- url     : https://prove2.me/theorems/4cd3c1c7-1ba6-466e-a0a2-bce9e4befa49
 -- title:

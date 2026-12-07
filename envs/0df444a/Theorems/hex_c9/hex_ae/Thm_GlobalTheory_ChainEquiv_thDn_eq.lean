@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_ae.Thm_GlobalTheory_ChainEquiv_thDn_eq
 -- name    : GlobalTheory.ChainEquiv.thDn_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:26:44.277808+00:00
 -- url     : https://prove2.me/theorems/c9aef1d3-b390-5c37-a615-0c55bf5064d2

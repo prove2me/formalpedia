@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d3.hex_c7.Def_DetCCHard_pow2
 -- name    : DetCCHard_pow2
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:35:06.06434+00:00
 -- url     : https://prove2.me/theorems/d3c722ad-f331-4fbc-8a79-569a2607e760
 -- title:

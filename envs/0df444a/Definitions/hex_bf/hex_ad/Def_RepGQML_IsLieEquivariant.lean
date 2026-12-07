@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_bf.hex_ad.Def_RepGQML_IsLieEquivariant
 -- name    : RepGQML_IsLieEquivariant
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:43:33.566163+00:00
 -- url     : https://prove2.me/theorems/bfade2a5-e63d-40a4-a58a-af7ff70fbca4
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_cc.hex_ac.Def_ContractionLemma_kernel
 -- name    : ContractionLemma_kernel
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T20:56:25.068921+00:00
 -- url     : https://prove2.me/theorems/ccacf241-ec54-4e32-9b82-7a2c0ef70e7b
 -- title:

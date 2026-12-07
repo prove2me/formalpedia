@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e5.hex_fc.Def_StaticProphetSec_gamma
 -- name    : StaticProphetSec_gamma
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:08:53.221005+00:00
 -- url     : https://prove2.me/theorems/e5fcb771-4566-4246-82d2-20408c14d299
 -- title:

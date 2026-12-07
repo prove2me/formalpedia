@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ec.hex_3d.Def_BddExp3SUM_CoefficientSampler
 -- name    : BddExp3SUM_CoefficientSampler
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:56:32.221982+00:00
 -- url     : https://prove2.me/theorems/ec3d72b1-8d70-4d06-91ee-c969b0cdb687
 -- title:

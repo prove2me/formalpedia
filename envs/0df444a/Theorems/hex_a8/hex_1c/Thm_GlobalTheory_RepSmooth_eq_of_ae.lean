@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_1c.Thm_GlobalTheory_RepSmooth_eq_of_ae
 -- name    : GlobalTheory.RepSmooth.eq_of_ae
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:53:58.596675+00:00
 -- url     : https://prove2.me/theorems/a81c8840-c863-5626-9903-c14b37fe0645

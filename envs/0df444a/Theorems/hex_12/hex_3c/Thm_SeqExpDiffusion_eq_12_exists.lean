@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_12.hex_3c.Thm_SeqExpDiffusion_eq_12_exists
 -- name    : SeqExpDiffusion.eq_12_exists
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:10:09.941626+00:00
 -- url     : https://prove2.me/theorems/123c8927-f6ed-4286-9980-e1423f6d76c5
 -- title:

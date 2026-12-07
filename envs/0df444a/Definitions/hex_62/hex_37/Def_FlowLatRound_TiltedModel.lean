@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_62.hex_37.Def_FlowLatRound_TiltedModel
 -- name    : FlowLatRound_TiltedModel
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T09:57:44.048033+00:00
 -- url     : https://prove2.me/theorems/62372484-935b-442a-9691-42b7880dd58b
 -- title:

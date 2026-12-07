@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_17.hex_87.Def_LowAccLTC_colorRestrict
 -- name    : LowAccLTC_colorRestrict
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:37:20.592389+00:00
 -- url     : https://prove2.me/theorems/178755ae-853e-4fa3-90af-c3322b44eb12
 -- title:

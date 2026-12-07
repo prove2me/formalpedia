@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_1a.hex_3f.Thm_SplitPMSGame_lemma_1
 -- name    : SplitPMSGame.lemma_1
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:13:53.124229+00:00
 -- url     : https://prove2.me/theorems/1a3f783a-fcc5-4263-838f-77971cd73f5e
 -- title:

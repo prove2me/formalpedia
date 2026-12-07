@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_a7.hex_ba.Thm_DeepSets_theorem_2_countable
 -- name    : DeepSets.theorem_2_countable
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:50:19.773517+00:00
 -- url     : https://prove2.me/theorems/a7bab77b-0e77-4fab-83de-9bf62cfcbda5
 -- title:

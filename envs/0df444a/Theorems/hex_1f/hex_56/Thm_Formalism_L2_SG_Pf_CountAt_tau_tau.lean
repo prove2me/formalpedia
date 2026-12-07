@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_56.Thm_Formalism_L2_SG_Pf_CountAt_tau_tau
 -- name    : Formalism.L2.SG.Pf.CountAt.tau_tau
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:01:25.339554+00:00
 -- url     : https://prove2.me/theorems/1f56b446-8b71-5355-be50-1522dbc13b7f

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_d2.hex_7b.Thm_PrivRobustStat_lemma_2
 -- name    : PrivRobustStat.lemma_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:49:17.155719+00:00
 -- url     : https://prove2.me/theorems/d27bc931-9697-410c-8808-79263d16e665
 -- title:

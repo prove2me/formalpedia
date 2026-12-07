@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_6c.hex_2e.Def_SimpleMenus_phiLow
 -- name    : SimpleMenus_phiLow
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T13:36:00.328102+00:00
 -- url     : https://prove2.me/theorems/6c2e81e1-a77e-4663-859b-2a48d07e7cbf
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_55.hex_67.Thm_ColumnRandLP_step_3_EC_13
 -- name    : ColumnRandLP.step_3_EC_13
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:24:50.398577+00:00
 -- url     : https://prove2.me/theorems/55673a96-e6f8-4b02-b975-57d9da98e152
 -- title:

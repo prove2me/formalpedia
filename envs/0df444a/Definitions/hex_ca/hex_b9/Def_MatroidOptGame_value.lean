@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ca.hex_b9.Def_MatroidOptGame_value
 -- name    : MatroidOptGame_value
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T12:58:39.983138+00:00
 -- url     : https://prove2.me/theorems/cab9eaef-ea49-463f-abb9-07699f39c7b0
 -- title:

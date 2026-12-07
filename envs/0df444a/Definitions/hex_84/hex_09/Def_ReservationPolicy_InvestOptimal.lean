@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_84.hex_09.Def_ReservationPolicy_InvestOptimal
 -- name    : ReservationPolicy_InvestOptimal
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T20:23:41.002492+00:00
 -- url     : https://prove2.me/theorems/840963e1-f0db-42f6-b555-a53362c3442c
 -- title:

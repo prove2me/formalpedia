@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_da.hex_4e.Def_HyperCheeger_Hypergraph_nu2
 -- name    : HyperCheeger_Hypergraph_nu2
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:02:35.28104+00:00
 -- url     : https://prove2.me/theorems/da4e7997-6b7f-4c0b-91fa-6c643a4573b7
 -- title:

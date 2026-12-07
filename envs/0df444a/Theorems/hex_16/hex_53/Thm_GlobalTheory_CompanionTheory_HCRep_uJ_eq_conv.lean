@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_53.Thm_GlobalTheory_CompanionTheory_HCRep_uJ_eq_conv
 -- name    : GlobalTheory.CompanionTheory.HCRep.uJ_eq_conv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-05T19:55:32.296302+00:00
 -- url     : https://prove2.me/theorems/165396bd-5afa-5bd3-984a-3112b6f01ea5

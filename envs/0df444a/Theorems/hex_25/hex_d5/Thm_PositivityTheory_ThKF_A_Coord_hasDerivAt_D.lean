@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_d5.Thm_PositivityTheory_ThKF_A_Coord_hasDerivAt_D
 -- name    : PositivityTheory.ThKF.A.Coord.hasDerivAt_D
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:35:56.11284+00:00
 -- url     : https://prove2.me/theorems/25d5fad4-69f6-5877-b67f-53bf25124eaa

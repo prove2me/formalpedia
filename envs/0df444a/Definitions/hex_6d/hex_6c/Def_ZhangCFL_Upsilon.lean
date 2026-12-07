@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_6d.hex_6c.Def_ZhangCFL_Upsilon
 -- name    : ZhangCFL_Upsilon
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:50:17.021222+00:00
 -- url     : https://prove2.me/theorems/6d6cd3e9-799a-49cf-939c-1f1129aad40e
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_bd.hex_75.Thm_SparseDisc_corollary_8_28
 -- name    : SparseDisc.corollary_8_28
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:54:39.627723+00:00
 -- url     : https://prove2.me/theorems/bd754e47-6a15-4ede-8552-2e1b089d17d9
 -- title:

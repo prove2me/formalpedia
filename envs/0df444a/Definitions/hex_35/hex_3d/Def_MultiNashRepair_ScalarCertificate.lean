@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_35.hex_3d.Def_MultiNashRepair_ScalarCertificate
 -- name    : MultiNashRepair_ScalarCertificate
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T22:26:40.522091+00:00
 -- url     : https://prove2.me/theorems/353dcfc6-f416-4bba-83d5-fc54a6bf3473
 -- title:

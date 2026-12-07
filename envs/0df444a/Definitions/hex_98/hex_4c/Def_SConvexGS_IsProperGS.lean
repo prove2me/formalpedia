@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_98.hex_4c.Def_SConvexGS_IsProperGS
 -- name    : SConvexGS_IsProperGS
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T13:28:07.401763+00:00
 -- url     : https://prove2.me/theorems/984cd4cf-1796-4747-b80a-6e2027044dac
 -- title:

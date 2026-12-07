@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9c.hex_dd.Def_NSWBetter_IsRationalScheme
 -- name    : NSWBetter_IsRationalScheme
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:51:27.516665+00:00
 -- url     : https://prove2.me/theorems/9cddb079-b5ed-4f99-8622-2ae19889a571
 -- title:

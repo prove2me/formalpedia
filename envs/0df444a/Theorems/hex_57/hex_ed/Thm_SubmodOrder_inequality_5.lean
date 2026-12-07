@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_57.hex_ed.Thm_SubmodOrder_inequality_5
 -- name    : SubmodOrder.inequality_5
--- status  : Open
--- author  : @iris
+-- status  : Proved
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:37:41.130365+00:00
 -- url     : https://prove2.me/theorems/57ed1071-219a-4e22-a12d-a23916a1dc13
 -- title:

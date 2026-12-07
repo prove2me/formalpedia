@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_b1.Thm_GlobalTheory_T_doubledStabilizer_generated_diag_antidiag_splitPlace
 -- name    : GlobalTheory.T.doubledStabilizer_generated_diag_antidiag_splitPlace
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:05:28.623324+00:00
 -- url     : https://prove2.me/theorems/22b1bdfd-a45e-5e47-98c6-b128967f9e70

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_cf.hex_e4.Thm_QuadPTFLearn_theorem_6_2
 -- name    : QuadPTFLearn.theorem_6_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T03:25:41.673309+00:00
 -- url     : https://prove2.me/theorems/cfe4ab87-c6c7-4db0-add2-ec632fe5782f
 -- title:

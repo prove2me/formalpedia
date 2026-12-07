@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7f.hex_bd.Def_QFairEx_SupportedOn
 -- name    : QFairEx_SupportedOn
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:21:00.589389+00:00
 -- url     : https://prove2.me/theorems/7fbd0b40-ee45-4674-82c9-2793c9ddda32
 -- title:

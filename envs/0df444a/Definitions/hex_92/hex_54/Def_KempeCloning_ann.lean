@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_92.hex_54.Def_KempeCloning_ann
 -- name    : KempeCloning_ann
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T15:23:10.223099+00:00
 -- url     : https://prove2.me/theorems/9254b06c-9510-4c95-8591-ac857419f916
 -- title:

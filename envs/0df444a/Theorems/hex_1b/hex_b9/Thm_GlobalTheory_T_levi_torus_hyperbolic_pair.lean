@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_b9.Thm_GlobalTheory_T_levi_torus_hyperbolic_pair
 -- name    : GlobalTheory.T.levi_torus_hyperbolic_pair
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T04:28:33.181305+00:00
 -- url     : https://prove2.me/theorems/1bb9ca1d-8f5b-5331-9f36-42d1b487a59a

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_27.hex_87.Thm_GlobalSinkhorn_Supplement_theorem_4_6
 -- name    : GlobalSinkhorn.Supplement.theorem_4_6
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T06:00:01.247267+00:00
 -- url     : https://prove2.me/theorems/278725f2-e67b-4837-8f17-f5e763bfde34
 -- title:

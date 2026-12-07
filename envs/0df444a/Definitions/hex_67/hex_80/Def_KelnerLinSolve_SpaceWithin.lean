@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_67.hex_80.Def_KelnerLinSolve_SpaceWithin
 -- name    : KelnerLinSolve_SpaceWithin
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T07:54:41.779191+00:00
 -- url     : https://prove2.me/theorems/6780d5cb-e4ed-40f1-811c-1ac691ff93f1
 -- title:

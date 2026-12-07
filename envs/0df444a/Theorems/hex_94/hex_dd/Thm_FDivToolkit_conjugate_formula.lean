@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_94.hex_dd.Thm_FDivToolkit_conjugate_formula
 -- name    : FDivToolkit.conjugate_formula
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:22:53.728994+00:00
 -- url     : https://prove2.me/theorems/94dde361-996e-46b9-9088-3df9736a3fdb
 -- title:

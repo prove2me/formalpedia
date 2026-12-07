@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_1d.hex_72.Thm_ConeL2G_lemma_4_1
 -- name    : ConeL2G.lemma_4_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T00:44:24.365278+00:00
 -- url     : https://prove2.me/theorems/1d72a276-81f1-4ef5-b036-65d301501c98
 -- title:

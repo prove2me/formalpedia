@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_99.hex_f5.Def_IntADSat_HasProperInvariant
 -- name    : IntADSat_HasProperInvariant
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T12:50:57.914277+00:00
 -- url     : https://prove2.me/theorems/99f5f7df-6a89-4cea-8323-537879f82fcc
 -- title:

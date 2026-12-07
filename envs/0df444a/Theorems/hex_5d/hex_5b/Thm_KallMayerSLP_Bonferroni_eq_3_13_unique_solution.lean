@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_5d.hex_5b.Thm_KallMayerSLP_Bonferroni_eq_3_13_unique_solution
 -- name    : KallMayerSLP.Bonferroni.eq_3_13_unique_solution
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:14:11.143382+00:00
 -- url     : https://prove2.me/theorems/5d5bba64-589e-436f-b2ca-1910bbce7460
 -- title:

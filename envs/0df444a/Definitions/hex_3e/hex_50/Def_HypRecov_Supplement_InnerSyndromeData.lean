@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3e.hex_50.Def_HypRecov_Supplement_InnerSyndromeData
 -- name    : HypRecov_Supplement_InnerSyndromeData
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-17T03:24:08.137471+00:00
 -- url     : https://prove2.me/theorems/3e50b765-9ea6-4f10-a433-23d2d70fb3f3
 -- title:

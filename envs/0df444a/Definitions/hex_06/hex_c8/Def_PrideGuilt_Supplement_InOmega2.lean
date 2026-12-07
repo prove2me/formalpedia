@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_06.hex_c8.Def_PrideGuilt_Supplement_InOmega2
 -- name    : PrideGuilt_Supplement_InOmega2
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-27T02:19:54.472168+00:00
 -- url     : https://prove2.me/theorems/06c872ea-449a-458f-bd26-5162f745d0c9
 -- title:

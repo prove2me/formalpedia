@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_cb.hex_40.Def_NearLinIsing_PortGraph
 -- name    : NearLinIsing_PortGraph
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T00:40:53.709813+00:00
 -- url     : https://prove2.me/theorems/cb40e19a-bf5d-4e93-9f52-d52a3c96c3a5
 -- title:

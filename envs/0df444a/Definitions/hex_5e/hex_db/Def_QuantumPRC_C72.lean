@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5e.hex_db.Def_QuantumPRC_C72
 -- name    : QuantumPRC_C72
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T11:38:57.851704+00:00
 -- url     : https://prove2.me/theorems/5edb7574-50b8-4370-b035-061c823c2a0f
 -- title:

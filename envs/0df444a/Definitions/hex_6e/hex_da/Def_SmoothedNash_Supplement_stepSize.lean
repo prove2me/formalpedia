@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_6e.hex_da.Def_SmoothedNash_Supplement_stepSize
 -- name    : SmoothedNash_Supplement_stepSize
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T23:04:45.549211+00:00
 -- url     : https://prove2.me/theorems/6eda146e-782c-4088-a877-70598dd8f6eb
 -- title:

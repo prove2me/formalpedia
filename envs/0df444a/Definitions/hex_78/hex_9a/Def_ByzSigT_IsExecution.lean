@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_78.hex_9a.Def_ByzSigT_IsExecution
 -- name    : ByzSigT_IsExecution
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T20:53:53.424886+00:00
 -- url     : https://prove2.me/theorems/789a4323-6489-4ba1-baee-0166b0940e3e
 -- title:

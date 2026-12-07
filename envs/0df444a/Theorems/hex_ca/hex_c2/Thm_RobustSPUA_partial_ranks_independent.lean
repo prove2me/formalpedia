@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ca.hex_c2.Thm_RobustSPUA_partial_ranks_independent
 -- name    : RobustSPUA.partial_ranks_independent
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T12:43:21.827032+00:00
 -- url     : https://prove2.me/theorems/cac2bb54-a510-487b-9ef8-ebf8077fc916
 -- title:

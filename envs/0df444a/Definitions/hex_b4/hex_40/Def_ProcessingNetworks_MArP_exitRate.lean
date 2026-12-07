@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b4.hex_40.Def_ProcessingNetworks_MArP_exitRate
 -- name    : ProcessingNetworks_MArP_exitRate
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T13:28:25.635689+00:00
 -- url     : https://prove2.me/theorems/b44055bb-b9c4-47d9-b0f5-9155b45d5cf6
 -- title:

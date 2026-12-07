@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_83.hex_c4.Def_LevyExtrema_SBA_LevyMeasureIntegrals
 -- name    : LevyExtrema_SBA_LevyMeasureIntegrals
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:39:07.824233+00:00
 -- url     : https://prove2.me/theorems/83c48b30-5fd1-412b-86e9-bd59e072aaf8
 -- title:

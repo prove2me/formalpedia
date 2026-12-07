@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d0.hex_69.Def_CatalystQLB_Query_OracleCircuit_bTerm
 -- name    : CatalystQLB_Query_OracleCircuit_bTerm
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T20:23:45.635799+00:00
 -- url     : https://prove2.me/theorems/d069e5a2-37b7-4376-b4ad-838b3142d991
 -- title:

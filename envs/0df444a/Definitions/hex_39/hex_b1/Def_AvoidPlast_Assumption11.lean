@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_39.hex_b1.Def_AvoidPlast_Assumption11
 -- name    : AvoidPlast_Assumption11
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T06:49:20.012469+00:00
 -- url     : https://prove2.me/theorems/39b17034-7532-480e-86fc-6e667aa37d19
 -- title:

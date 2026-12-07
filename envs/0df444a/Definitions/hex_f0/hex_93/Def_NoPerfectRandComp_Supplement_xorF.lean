@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f0.hex_93.Def_NoPerfectRandComp_Supplement_xorF
 -- name    : NoPerfectRandComp_Supplement_xorF
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T10:07:08.563067+00:00
 -- url     : https://prove2.me/theorems/f0936934-d9d1-487a-84a1-e3ff86ea1145
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_8f.hex_f8.Thm_DecodablePOMDP_section_4_3_parameters
 -- name    : DecodablePOMDP.section_4_3_parameters
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:29:27.547162+00:00
 -- url     : https://prove2.me/theorems/8ff8cccf-4ebf-45c5-812b-a729d77a20d8
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_47.hex_40.Thm_MaxEntSampling_maclaurin_step
 -- name    : MaxEntSampling.maclaurin_step
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T18:58:19.664018+00:00
 -- url     : https://prove2.me/theorems/4740582b-ce30-4ca4-8b7e-f29b3412bb9a
 -- title:

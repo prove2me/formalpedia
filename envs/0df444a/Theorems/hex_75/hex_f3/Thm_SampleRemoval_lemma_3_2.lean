@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_75.hex_f3.Thm_SampleRemoval_lemma_3_2
 -- name    : SampleRemoval.lemma_3_2
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T05:13:16.530841+00:00
 -- url     : https://prove2.me/theorems/75f3042d-d5a1-44b3-92d6-a0231de2e1a0
 -- title:

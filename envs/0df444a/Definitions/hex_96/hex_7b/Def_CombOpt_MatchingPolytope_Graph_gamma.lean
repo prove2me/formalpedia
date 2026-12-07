@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_96.hex_7b.Def_CombOpt_MatchingPolytope_Graph_gamma
 -- name    : CombOpt_MatchingPolytope_Graph_gamma
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:05:56.488953+00:00
 -- url     : https://prove2.me/theorems/967b14df-93f1-4f36-84c0-fc75647fdbc6
 -- title:

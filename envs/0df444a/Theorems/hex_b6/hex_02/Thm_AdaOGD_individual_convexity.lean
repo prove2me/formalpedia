@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_b6.hex_02.Thm_AdaOGD_individual_convexity
 -- name    : AdaOGD.individual_convexity
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:20:09.747737+00:00
 -- url     : https://prove2.me/theorems/b6023bed-5fa3-4f20-8413-cfb43a5b964e
 -- title:

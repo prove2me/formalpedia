@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_fe.hex_24.Def_SamplingLLL_responseGen
 -- name    : SamplingLLL_responseGen
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T15:52:33.858983+00:00
 -- url     : https://prove2.me/theorems/fe243b96-6e3d-442b-867a-86b22f213257
 -- title:

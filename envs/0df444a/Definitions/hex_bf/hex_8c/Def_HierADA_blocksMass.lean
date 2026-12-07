@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_bf.hex_8c.Def_HierADA_blocksMass
 -- name    : HierADA_blocksMass
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T17:57:50.788454+00:00
 -- url     : https://prove2.me/theorems/bf8c6e0b-7709-465e-9c75-eb545d1be81f
 -- title:

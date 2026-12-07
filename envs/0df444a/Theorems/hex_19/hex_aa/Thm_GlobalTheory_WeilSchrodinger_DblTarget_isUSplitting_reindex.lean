@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_aa.Thm_GlobalTheory_WeilSchrodinger_DblTarget_isUSplitting_reindex
 -- name    : GlobalTheory.WeilSchrodinger.DblTarget.isUSplitting_reindex
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-05T21:08:14.742816+00:00
 -- url     : https://prove2.me/theorems/19aaccce-44cc-5dac-ac4b-18e0f35cd90d

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_24.hex_41.Def_IntADSat_Supplement_natCode
 -- name    : IntADSat_Supplement_natCode
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T08:40:37.091128+00:00
 -- url     : https://prove2.me/theorems/24416a1b-41e0-40b2-92b4-375a25aa0955
 -- title:

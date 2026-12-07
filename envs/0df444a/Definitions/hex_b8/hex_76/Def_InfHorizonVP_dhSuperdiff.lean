@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b8.hex_76.Def_InfHorizonVP_dhSuperdiff
 -- name    : InfHorizonVP_dhSuperdiff
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:17:36.775955+00:00
 -- url     : https://prove2.me/theorems/b8763953-b379-4466-9d7d-1d205ace578a
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_89.hex_81.Def_AvoidPlast_Supplement_demiCs
 -- name    : AvoidPlast_Supplement_demiCs
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T09:04:32.45825+00:00
 -- url     : https://prove2.me/theorems/898124cb-8a1e-4e54-afa4-1cf3739d557f
 -- title:

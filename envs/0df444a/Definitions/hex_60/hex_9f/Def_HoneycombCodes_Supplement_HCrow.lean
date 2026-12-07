@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_60.hex_9f.Def_HoneycombCodes_Supplement_HCrow
 -- name    : HoneycombCodes_Supplement_HCrow
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T06:35:22.078177+00:00
 -- url     : https://prove2.me/theorems/609fa291-c236-45db-89e1-524b3265d0df
 -- title:

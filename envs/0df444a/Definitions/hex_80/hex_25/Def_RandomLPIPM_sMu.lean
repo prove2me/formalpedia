@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_80.hex_25.Def_RandomLPIPM_sMu
 -- name    : RandomLPIPM_sMu
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T03:10:14.687666+00:00
 -- url     : https://prove2.me/theorems/80259bd5-b768-496f-9903-c0a3ebbe0b3d
 -- title:

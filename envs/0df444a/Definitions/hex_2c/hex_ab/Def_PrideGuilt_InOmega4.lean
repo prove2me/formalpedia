@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_2c.hex_ab.Def_PrideGuilt_InOmega4
 -- name    : PrideGuilt_InOmega4
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T18:56:09.074048+00:00
 -- url     : https://prove2.me/theorems/2cab4163-77b3-4064-8efe-f217ad142d67
 -- title:

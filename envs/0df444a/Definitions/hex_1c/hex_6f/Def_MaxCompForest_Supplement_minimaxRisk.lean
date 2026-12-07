@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_1c.hex_6f.Def_MaxCompForest_Supplement_minimaxRisk
 -- name    : MaxCompForest_Supplement_minimaxRisk
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T02:11:38.575207+00:00
 -- url     : https://prove2.me/theorems/1c6faf8f-1b05-46a3-b9ec-872ddc99479b
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_27.hex_63.Thm_GroupIsoPoly_corollary_4_2
 -- name    : GroupIsoPoly.corollary_4_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T02:55:58.630362+00:00
 -- url     : https://prove2.me/theorems/27633ee1-2dba-4130-a54c-cf63b9b32e13
 -- title:

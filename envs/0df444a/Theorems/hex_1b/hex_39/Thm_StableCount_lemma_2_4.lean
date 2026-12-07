@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_1b.hex_39.Thm_StableCount_lemma_2_4
 -- name    : StableCount.lemma_2_4
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:48:53.184873+00:00
 -- url     : https://prove2.me/theorems/1b39ac47-1371-4113-ae06-f8d5dba354ad
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_85.hex_0a.Thm_IntervalToDynamic_sec32_curved_rate
 -- name    : IntervalToDynamic.sec32_curved_rate
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:21:30.995286+00:00
 -- url     : https://prove2.me/theorems/850a69e9-68a6-43b0-8510-bbf86007b73b
 -- title:

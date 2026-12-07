@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_dd.hex_19.Thm_SingleOrSample_Supplement_theorem_3_3
 -- name    : SingleOrSample.Supplement.theorem_3_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T02:35:37.323487+00:00
 -- url     : https://prove2.me/theorems/dd1934cd-ad85-4249-a02b-3f70165896b8
 -- title:

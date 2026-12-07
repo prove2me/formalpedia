@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_cc.hex_03.Thm_WildeQIT_EntBreaking_entanglementBreaking_iff_unitRank_kraus
 -- name    : WildeQIT.EntBreaking.entanglementBreaking_iff_unitRank_kraus
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T04:27:26.068617+00:00
 -- url     : https://prove2.me/theorems/cc03bcd4-d182-42a2-86cd-cc713234e44a
 -- title:

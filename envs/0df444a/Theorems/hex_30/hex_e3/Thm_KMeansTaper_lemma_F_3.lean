@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_30.hex_e3.Thm_KMeansTaper_lemma_F_3
 -- name    : KMeansTaper.lemma_F_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T17:07:14.675437+00:00
 -- url     : https://prove2.me/theorems/30e3518a-4750-4103-bed2-3e04fdb51596
 -- title:

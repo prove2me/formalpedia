@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_48.hex_6d.Def_DepthOneQExp_Supplement_IsUnitaryGroupExpander
 -- name    : DepthOneQExp_Supplement_IsUnitaryGroupExpander
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T21:35:13.75116+00:00
 -- url     : https://prove2.me/theorems/486d9dc6-85a9-4a7c-a139-31ddc4ca45a9
 -- title:

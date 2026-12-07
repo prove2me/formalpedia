@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b5.hex_19.Def_FairFacilityLoc_Supplement_uniformRatio
 -- name    : FairFacilityLoc_Supplement_uniformRatio
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-17T02:26:53.136022+00:00
 -- url     : https://prove2.me/theorems/b5199cca-e67e-4e25-b58b-1542615eba50
 -- title:

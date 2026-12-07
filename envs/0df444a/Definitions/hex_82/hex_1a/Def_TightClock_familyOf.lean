@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_82.hex_1a.Def_TightClock_familyOf
 -- name    : TightClock_familyOf
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T05:12:44.297805+00:00
 -- url     : https://prove2.me/theorems/821adad7-0510-4ba8-a639-a43162fe607c
 -- title:

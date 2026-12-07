@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b3.hex_94.Def_StabTestMem_rhoH
 -- name    : StabTestMem_rhoH
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T09:09:54.601611+00:00
 -- url     : https://prove2.me/theorems/b394e348-34a0-45dd-a4ff-ed57593dfbf4
 -- title:

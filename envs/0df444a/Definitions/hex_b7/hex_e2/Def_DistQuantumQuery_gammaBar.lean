@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b7.hex_e2.Def_DistQuantumQuery_gammaBar
 -- name    : DistQuantumQuery_gammaBar
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:14:49.537255+00:00
 -- url     : https://prove2.me/theorems/b7e21735-a719-4305-b0ee-da74b23e2573
 -- title:

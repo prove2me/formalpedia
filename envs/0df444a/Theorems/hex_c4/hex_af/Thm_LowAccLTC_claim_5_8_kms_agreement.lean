@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c4.hex_af.Thm_LowAccLTC_claim_5_8_kms_agreement
 -- name    : LowAccLTC.claim_5_8_kms_agreement
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:39:41.624791+00:00
 -- url     : https://prove2.me/theorems/c4af94c1-9c17-43eb-a3c3-672f7634dce0
 -- title:

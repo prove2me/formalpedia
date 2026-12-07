@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_79.hex_8c.Def_IntroDelayAMDP_alg1QLow
 -- name    : IntroDelayAMDP_alg1QLow
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T05:53:07.422203+00:00
 -- url     : https://prove2.me/theorems/798c353d-c92a-435e-8897-e0dffe4087cd
 -- title:

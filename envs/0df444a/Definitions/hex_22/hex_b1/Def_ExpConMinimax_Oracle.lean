@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_22.hex_b1.Def_ExpConMinimax_Oracle
 -- name    : ExpConMinimax_Oracle
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:50:31.148842+00:00
 -- url     : https://prove2.me/theorems/22b15593-62c7-4978-8383-925061c9675c
 -- title:

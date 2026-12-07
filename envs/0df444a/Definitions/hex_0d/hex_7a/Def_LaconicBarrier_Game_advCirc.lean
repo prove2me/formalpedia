@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0d.hex_7a.Def_LaconicBarrier_Game_advCirc
 -- name    : LaconicBarrier_Game_advCirc
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:42:37.302212+00:00
 -- url     : https://prove2.me/theorems/0d7a1305-1fd3-423d-8403-5108e15f71cb
 -- title:

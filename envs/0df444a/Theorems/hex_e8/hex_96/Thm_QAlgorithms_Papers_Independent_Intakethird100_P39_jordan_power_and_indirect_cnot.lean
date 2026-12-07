@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_96.Thm_QAlgorithms_Papers_Independent_Intakethird100_P39_jordan_power_and_indirect_cnot
 -- name    : QAlgorithms.Papers.Independent.Intakethird100.P39.jordan_power_and_indirect_cnot
--- status  : Open
+-- status  : Proved
 -- author  : @Gohan
 -- created : 2026-11-01T09:47:27.739476+00:00
 -- url     : https://prove2.me/theorems/e8969c22-c501-4d84-a122-faa48b114a6a

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_5c.hex_80.Thm_AbelianCayleyHDX_lemma_2_2
 -- name    : AbelianCayleyHDX.lemma_2_2
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T22:36:04.593201+00:00
 -- url     : https://prove2.me/theorems/5c8084aa-04bd-44fd-bdd2-349f311d499e
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_6b.Thm_GlobalTheory_T_finite_schwartz_set_integral_shift
 -- name    : GlobalTheory.T.finite_schwartz_set_integral_shift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T07:18:01.058284+00:00
 -- url     : https://prove2.me/theorems/086bd034-e23e-5137-9678-88ac7726e5f2

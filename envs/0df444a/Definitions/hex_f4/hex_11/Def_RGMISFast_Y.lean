@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f4.hex_11.Def_RGMISFast_Y
 -- name    : RGMISFast_Y
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T11:28:35.329205+00:00
 -- url     : https://prove2.me/theorems/f4113170-08e5-4367-ba95-ffd085828411
 -- title:

@@ -27416,7 +27416,7 @@
 {"parent": "Formalism.FourierDecayAlt.P.B2x6.iF_val", "child": "Formalism_HermitianCurvature_HermitianCurvatureProofs_HeisenbergLeviConjugationMeasure", "via": ["solution", "statement"]}
 {"parent": "Formalism.FourierDecayAlt.P.B2x6.iF_val", "child": "Formalism_HermitianCurvature_HermitianCurvatureProofs_UnipotentHeisenbergDecomposition", "via": ["solution", "statement"]}
 {"parent": "Formalism.FourierDecayAlt.P.B2x6.iF_val", "child": "Formalism_HermitianCurvature_WeylElementCommutesLevelOne", "via": ["solution", "statement"]}
-{"parent": "Formalism.FourierDecayAlt.P.B2x6.iL_val", "child": "Formalism.FourierDecayAlt.P.B2x5.iL_val", "via": ["statement"]}
+{"parent": "Formalism.FourierDecayAlt.P.B2x6.iL_val", "child": "Formalism.FourierDecayAlt.P.B2x5.iL_val", "via": ["solution", "statement"]}
 {"parent": "Formalism.FourierDecayAlt.P.B2x6.iL_val", "child": "Formalism_FormalDegreeBessel_FinalG", "via": ["solution", "statement"]}
 {"parent": "Formalism.FourierDecayAlt.P.B2x6.iL_val", "child": "Formalism_HermitianCurvature_HermitianCurvatureProofs_CompactGroupHaarExists", "via": ["solution", "statement"]}
 {"parent": "Formalism.FourierDecayAlt.P.B2x6.iL_val", "child": "Formalism_HermitianCurvature_HermitianCurvatureProofs_HeisenbergLeviConjugationMeasure", "via": ["solution", "statement"]}
@@ -27669,19 +27669,19 @@
 {"parent": "Formalism.FourierDecayAlt.P.B2x6.n_decomp", "child": "Formalism_HermitianCurvature_HermitianCurvatureProofs_HeisenbergLeviConjugationMeasure", "via": ["solution", "statement"]}
 {"parent": "Formalism.FourierDecayAlt.P.B2x6.n_decomp", "child": "Formalism_HermitianCurvature_HermitianCurvatureProofs_UnipotentHeisenbergDecomposition", "via": ["solution", "statement"]}
 {"parent": "Formalism.FourierDecayAlt.P.B2x6.n_decomp", "child": "Formalism_HermitianCurvature_WeylElementCommutesLevelOne", "via": ["solution", "statement"]}
-{"parent": "Formalism.FourierDecayAlt.P.B2x6.res_add", "child": "Formalism.FourierDecayAlt.P.B2x5.res_add", "via": ["statement"]}
+{"parent": "Formalism.FourierDecayAlt.P.B2x6.res_add", "child": "Formalism.FourierDecayAlt.P.B2x5.res_add", "via": ["solution", "statement"]}
 {"parent": "Formalism.FourierDecayAlt.P.B2x6.res_add", "child": "Formalism_FormalDegreeBessel_FinalG", "via": ["solution", "statement"]}
 {"parent": "Formalism.FourierDecayAlt.P.B2x6.res_add", "child": "Formalism_HermitianCurvature_HermitianCurvatureProofs_CompactGroupHaarExists", "via": ["solution", "statement"]}
 {"parent": "Formalism.FourierDecayAlt.P.B2x6.res_add", "child": "Formalism_HermitianCurvature_HermitianCurvatureProofs_HeisenbergLeviConjugationMeasure", "via": ["solution", "statement"]}
 {"parent": "Formalism.FourierDecayAlt.P.B2x6.res_add", "child": "Formalism_HermitianCurvature_HermitianCurvatureProofs_UnipotentHeisenbergDecomposition", "via": ["solution", "statement"]}
 {"parent": "Formalism.FourierDecayAlt.P.B2x6.res_add", "child": "Formalism_HermitianCurvature_WeylElementCommutesLevelOne", "via": ["solution", "statement"]}
-{"parent": "Formalism.FourierDecayAlt.P.B2x6.res_smul", "child": "Formalism.FourierDecayAlt.P.B2x5.res_smul", "via": ["statement"]}
+{"parent": "Formalism.FourierDecayAlt.P.B2x6.res_smul", "child": "Formalism.FourierDecayAlt.P.B2x5.res_smul", "via": ["solution", "statement"]}
 {"parent": "Formalism.FourierDecayAlt.P.B2x6.res_smul", "child": "Formalism_FormalDegreeBessel_FinalG", "via": ["solution", "statement"]}
 {"parent": "Formalism.FourierDecayAlt.P.B2x6.res_smul", "child": "Formalism_HermitianCurvature_HermitianCurvatureProofs_CompactGroupHaarExists", "via": ["solution", "statement"]}
 {"parent": "Formalism.FourierDecayAlt.P.B2x6.res_smul", "child": "Formalism_HermitianCurvature_HermitianCurvatureProofs_HeisenbergLeviConjugationMeasure", "via": ["solution", "statement"]}
 {"parent": "Formalism.FourierDecayAlt.P.B2x6.res_smul", "child": "Formalism_HermitianCurvature_HermitianCurvatureProofs_UnipotentHeisenbergDecomposition", "via": ["solution", "statement"]}
 {"parent": "Formalism.FourierDecayAlt.P.B2x6.res_smul", "child": "Formalism_HermitianCurvature_WeylElementCommutesLevelOne", "via": ["solution", "statement"]}
-{"parent": "Formalism.FourierDecayAlt.P.B2x6.res_sub", "child": "Formalism.FourierDecayAlt.P.B2x5.res_sub", "via": ["statement"]}
+{"parent": "Formalism.FourierDecayAlt.P.B2x6.res_sub", "child": "Formalism.FourierDecayAlt.P.B2x5.res_sub", "via": ["solution", "statement"]}
 {"parent": "Formalism.FourierDecayAlt.P.B2x6.res_sub", "child": "Formalism_FormalDegreeBessel_FinalG", "via": ["solution", "statement"]}
 {"parent": "Formalism.FourierDecayAlt.P.B2x6.res_sub", "child": "Formalism_HermitianCurvature_HermitianCurvatureProofs_CompactGroupHaarExists", "via": ["solution", "statement"]}
 {"parent": "Formalism.FourierDecayAlt.P.B2x6.res_sub", "child": "Formalism_HermitianCurvature_HermitianCurvatureProofs_HeisenbergLeviConjugationMeasure", "via": ["solution", "statement"]}
@@ -29071,7 +29071,7 @@
 {"parent": "Formalism.FourierDecayAlt.P.B2x9.assembleOneStep", "child": "Formalism_HermitianCurvature_HermitianCurvatureProofs_HermitianLeviVectorBaseOrthogonal", "via": ["solution", "statement"]}
 {"parent": "Formalism.FourierDecayAlt.P.B2x9.assembleOneStep", "child": "Formalism_HermitianCurvature_HermitianCurvatureProofs_OppositeWeylSubgroupClosed", "via": ["solution", "statement"]}
 {"parent": "Formalism.FourierDecayAlt.P.B2x9.assembleOneStep", "child": "Formalism_HermitianCurvature_WeylElementCommutesLevelOne", "via": ["solution", "statement"]}
-{"parent": "Formalism.FourierDecayAlt.P.B2x9.cone_eq", "child": "Formalism.FourierDecayAlt.P.B2x8.cone_eq", "via": ["statement"]}
+{"parent": "Formalism.FourierDecayAlt.P.B2x9.cone_eq", "child": "Formalism.FourierDecayAlt.P.B2x8.cone_eq", "via": ["solution", "statement"]}
 {"parent": "Formalism.FourierDecayAlt.P.B2x9.cone_eq", "child": "Formalism_HermitianCurvature_HermitianCurvatureProofs_CmHalfIntegralGeneratorMemAlgebraicClosure", "via": ["solution", "statement"]}
 {"parent": "Formalism.FourierDecayAlt.P.B2x9.cone_eq", "child": "Formalism_HermitianCurvature_HermitianCurvatureProofs_CompactGroupHaarExists", "via": ["solution", "statement"]}
 {"parent": "Formalism.FourierDecayAlt.P.B2x9.cone_eq", "child": "Formalism_HermitianCurvature_HermitianCurvatureProofs_ConjugationContinuousOnInvertible", "via": ["solution", "statement"]}
@@ -29088,8 +29088,8 @@
 {"parent": "Formalism.FourierDecayAlt.P.B2x9.detF_cont", "child": "Formalism_HermitianCurvature_HermitianCurvatureProofs_HermitianLeviVectorBaseOrthogonal", "via": ["solution", "statement"]}
 {"parent": "Formalism.FourierDecayAlt.P.B2x9.detF_cont", "child": "Formalism_HermitianCurvature_HermitianCurvatureProofs_OppositeWeylSubgroupClosed", "via": ["solution", "statement"]}
 {"parent": "Formalism.FourierDecayAlt.P.B2x9.detF_cont", "child": "Formalism_HermitianCurvature_WeylElementCommutesLevelOne", "via": ["solution", "statement"]}
-{"parent": "Formalism.FourierDecayAlt.P.B2x9.dual_base_vector_eq_single", "child": "Formalism.FourierDecayAlt.P.B2x5.dual_base_vector_eq_single", "via": ["statement"]}
-{"parent": "Formalism.FourierDecayAlt.P.B2x9.dual_base_vector_eq_single", "child": "Formalism.FourierDecayAlt.P.B2x8.dual_base_vector_eq_single", "via": ["statement"]}
+{"parent": "Formalism.FourierDecayAlt.P.B2x9.dual_base_vector_eq_single", "child": "Formalism.FourierDecayAlt.P.B2x5.dual_base_vector_eq_single", "via": ["solution", "statement"]}
+{"parent": "Formalism.FourierDecayAlt.P.B2x9.dual_base_vector_eq_single", "child": "Formalism.FourierDecayAlt.P.B2x8.dual_base_vector_eq_single", "via": ["solution", "statement"]}
 {"parent": "Formalism.FourierDecayAlt.P.B2x9.dual_base_vector_eq_single", "child": "Formalism_HermitianCurvature_HermitianCurvatureProofs_CmHalfIntegralGeneratorMemAlgebraicClosure", "via": ["solution", "statement"]}
 {"parent": "Formalism.FourierDecayAlt.P.B2x9.dual_base_vector_eq_single", "child": "Formalism_HermitianCurvature_HermitianCurvatureProofs_CompactGroupHaarExists", "via": ["solution", "statement"]}
 {"parent": "Formalism.FourierDecayAlt.P.B2x9.dual_base_vector_eq_single", "child": "Formalism_HermitianCurvature_HermitianCurvatureProofs_ConjugationContinuousOnInvertible", "via": ["solution", "statement"]}
@@ -41644,7 +41644,7 @@
 {"parent": "Formalism.FourierDecayAlt.P.FlagGramRestriction.cancel_right", "child": "Formalism_HermitianCurvature_HermitianCurvatureProofs_UnipotentUpperFacts", "via": ["solution", "statement"]}
 {"parent": "Formalism.FourierDecayAlt.P.FlagGramRestriction.col_V_mul", "child": "Formalism_HermitianCurvature_HermitianCurvatureProofs_FlagGramRestriction", "via": ["solution", "statement"]}
 {"parent": "Formalism.FourierDecayAlt.P.FlagGramRestriction.col_V_mul", "child": "Formalism_HermitianCurvature_HermitianCurvatureProofs_UnipotentUpperFacts", "via": ["solution", "statement"]}
-{"parent": "Formalism.FourierDecayAlt.P.FlagGramRestriction.col_mul", "child": "Formalism.QuantumDeterminants.WeylGroupFacts.col_mul", "via": ["statement"]}
+{"parent": "Formalism.FourierDecayAlt.P.FlagGramRestriction.col_mul", "child": "Formalism.QuantumDeterminants.WeylGroupFacts.col_mul", "via": ["solution", "statement"]}
 {"parent": "Formalism.FourierDecayAlt.P.FlagGramRestriction.col_mul", "child": "Formalism_HermitianCurvature_HermitianCurvatureProofs_FlagGramRestriction", "via": ["solution", "statement"]}
 {"parent": "Formalism.FourierDecayAlt.P.FlagGramRestriction.col_mul", "child": "Formalism_HermitianCurvature_HermitianCurvatureProofs_UnipotentUpperFacts", "via": ["solution", "statement"]}
 {"parent": "Formalism.FourierDecayAlt.P.FlagGramRestriction.flag_mem", "child": "Formalism_HermitianCurvature_HermitianCurvatureProofs_FlagGramRestriction", "via": ["solution", "statement"]}
@@ -65971,8 +65971,8 @@
 {"parent": "Formalism.FourierDecayAlt.P.QuantumMinorCommutation.skip_one_eq_succAbove", "child": "Formalism_RealPlaceAnalysis_RealPlaceTaylor_GeneratorCommutatorQuantumDet", "via": ["solution", "statement"]}
 {"parent": "Formalism.FourierDecayAlt.P.QuantumMinorCommutation.skip_one_eq_succAbove", "child": "Formalism_RealPlaceAnalysis_RealPlaceTaylor_QuantumDetHighestWeightHolds", "via": ["solution", "statement"]}
 {"parent": "Formalism.FourierDecayAlt.P.QuantumMinorCommutation.skip_one_eq_succAbove", "child": "Formalism_RealPlaceAnalysis_RealPlaceTaylor_ShiftedGeneratorEqIteSmulAdd", "via": ["solution", "statement"]}
-{"parent": "Formalism.FourierDecayAlt.P.QuantumMinorCommutation.skip_one_eq_succAbove", "child": "PI.QnCovHatW.skip_one_eq_succAbove", "via": ["statement"]}
-{"parent": "Formalism.FourierDecayAlt.P.QuantumMinorCommutation.skip_one_eq_succAbove", "child": "PI.QnZeroLevelWork.skip_one_eq_succAbove", "via": ["statement"]}
+{"parent": "Formalism.FourierDecayAlt.P.QuantumMinorCommutation.skip_one_eq_succAbove", "child": "PI.QnCovHatW.skip_one_eq_succAbove", "via": ["solution", "statement"]}
+{"parent": "Formalism.FourierDecayAlt.P.QuantumMinorCommutation.skip_one_eq_succAbove", "child": "PI.QnZeroLevelWork.skip_one_eq_succAbove", "via": ["solution", "statement"]}
 {"parent": "Formalism.FourierDecayAlt.P.QuantumMinorExpansion.EX_gl", "child": "Formalism_HermitianCurvature_HermitianCurvatureProofs_ChainRecursionFromSingleDescent", "via": ["solution", "statement"]}
 {"parent": "Formalism.FourierDecayAlt.P.QuantumMinorExpansion.EX_gl", "child": "Formalism_HermitianCurvature_HermitianCurvatureProofs_LemmaDDeterminantIdentity", "via": ["solution", "statement"]}
 {"parent": "Formalism.FourierDecayAlt.P.QuantumMinorExpansion.EX_gl", "child": "Formalism_HermitianCurvature_HermitianCurvatureProofs_QuantumMinorExpansion", "via": ["solution", "statement"]}
@@ -79987,7 +79987,7 @@
 {"parent": "Formalism.FourierDecayAlt.P.SignAntidiagonal.tau_esI", "child": "Formalism.FourierDecayAlt.Q.QRR.tau_esI", "via": ["statement"]}
 {"parent": "Formalism.FourierDecayAlt.P.SignAntidiagonal.tau_esI", "child": "Formalism_HermitianCurvature_HermitianCurvatureProofs_HermitianInsertionVectorOrthogonal", "via": ["solution", "statement"]}
 {"parent": "Formalism.FourierDecayAlt.P.SignAntidiagonal.tau_esI", "child": "Formalism_HermitianCurvature_HermitianCurvatureProofs_OneAddProjectionMemIsotropicSet", "via": ["solution", "statement"]}
-{"parent": "Formalism.FourierDecayAlt.P.SignAntidiagonal.tau_val", "child": "Formalism.FourierDecayAlt.Q.QRR.tau_val", "via": ["statement"]}
+{"parent": "Formalism.FourierDecayAlt.P.SignAntidiagonal.tau_val", "child": "Formalism.FourierDecayAlt.Q.QRR.tau_val", "via": ["solution", "statement"]}
 {"parent": "Formalism.FourierDecayAlt.P.SignAntidiagonal.tau_val", "child": "Formalism_HermitianCurvature_HermitianCurvatureProofs_DpsiIsDerivation", "via": ["solution", "statement"]}
 {"parent": "Formalism.FourierDecayAlt.P.SignAntidiagonal.tau_val", "child": "Formalism_HermitianCurvature_HermitianCurvatureProofs_TriangularFactorMiddleRow", "via": ["solution", "statement"]}
 {"parent": "Formalism.FourierDecayAlt.P.SignAntidiagonal.third_expansion_of_parts", "child": "Formalism.FourierDecayAlt.P.SignAntidiagonal.column_indicator_expansion", "via": ["solution"]}
@@ -93571,7 +93571,7 @@
 {"parent": "Formalism.FourierDecayAlt.P.Wd8.io_comm_vlet", "child": "Formalism_HermitianCurvature_HermitianCurvatureProofs_LiftMatrixTransferConjTransposeCommute", "via": ["solution", "statement"]}
 {"parent": "Formalism.FourierDecayAlt.P.Wd8.io_comm_vlet", "child": "Formalism_HermitianCurvature_HermitianCurvatureProofs_ScalarCommuteTransposedRMatrixEntry", "via": ["solution", "statement"]}
 {"parent": "Formalism.FourierDecayAlt.P.Wd8.io_comm_vlet", "child": "Formalism_HermitianCurvature_StatementWd", "via": ["solution", "statement"]}
-{"parent": "Formalism.FourierDecayAlt.P.Wd8.io_mul", "child": "Formalism.FourierDecayAlt.P.Wd6.io_mul", "via": ["statement"]}
+{"parent": "Formalism.FourierDecayAlt.P.Wd8.io_mul", "child": "Formalism.FourierDecayAlt.P.Wd6.io_mul", "via": ["solution", "statement"]}
 {"parent": "Formalism.FourierDecayAlt.P.Wd8.io_mul", "child": "Formalism_HermitianCurvature_HermitianCurvatureProofs_EntryCommuteTransposedRMatrix", "via": ["solution", "statement"]}
 {"parent": "Formalism.FourierDecayAlt.P.Wd8.io_mul", "child": "Formalism_HermitianCurvature_HermitianCurvatureProofs_LiftMatrixTransferConjTransposeCommute", "via": ["solution", "statement"]}
 {"parent": "Formalism.FourierDecayAlt.P.Wd8.io_mul", "child": "Formalism_HermitianCurvature_HermitianCurvatureProofs_ScalarCommuteTransposedRMatrixEntry", "via": ["solution", "statement"]}
@@ -96294,7 +96294,7 @@
 {"parent": "Formalism.FourierDecayAlt.P.WeakDominationMajorants.Orb.gN_n_bd", "child": "Formalism_HermitianCurvature_HermitianCurvatureProofs_SmoothnessOnGoodSet", "via": ["solution", "statement"]}
 {"parent": "Formalism.FourierDecayAlt.P.WeakDominationMajorants.Orb.gN_n_bd", "child": "Formalism_HermitianCurvature_HermitianCurvatureProofs_UnipotentHeisenbergDecomposition", "via": ["solution", "statement"]}
 {"parent": "Formalism.FourierDecayAlt.P.WeakDominationMajorants.Orb.gN_n_bd", "child": "Formalism_HermitianCurvature_StatementJF", "via": ["solution", "statement"]}
-{"parent": "Formalism.FourierDecayAlt.P.WeakDominationMajorants.Orb.gN_nonneg", "child": "Formalism.FourierDecayAlt.P.B6.gN_nonneg", "via": ["statement"]}
+{"parent": "Formalism.FourierDecayAlt.P.WeakDominationMajorants.Orb.gN_nonneg", "child": "Formalism.FourierDecayAlt.P.B6.gN_nonneg", "via": ["solution", "statement"]}
 {"parent": "Formalism.FourierDecayAlt.P.WeakDominationMajorants.Orb.gN_nonneg", "child": "Formalism_HermitianCurvature_HermitianCurvatureProofs_BetaSesquilinearity", "via": ["solution", "statement"]}
 {"parent": "Formalism.FourierDecayAlt.P.WeakDominationMajorants.Orb.gN_nonneg", "child": "Formalism_HermitianCurvature_HermitianCurvatureProofs_Block3MulBlocks", "via": ["solution", "statement"]}
 {"parent": "Formalism.FourierDecayAlt.P.WeakDominationMajorants.Orb.gN_nonneg", "child": "Formalism_HermitianCurvature_HermitianCurvatureProofs_ConjugationContinuousOnInvertible", "via": ["solution", "statement"]}

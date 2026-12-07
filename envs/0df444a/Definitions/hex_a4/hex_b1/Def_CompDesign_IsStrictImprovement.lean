@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a4.hex_b1.Def_CompDesign_IsStrictImprovement
 -- name    : CompDesign_IsStrictImprovement
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T05:55:26.530208+00:00
 -- url     : https://prove2.me/theorems/a4b19dcb-fce8-40bd-bedd-f86d48ac482f
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ce.hex_23.Def_StableVotingDistortion_Supplement_IsStableKLottery
 -- name    : StableVotingDistortion_Supplement_IsStableKLottery
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T01:54:23.129804+00:00
 -- url     : https://prove2.me/theorems/ce230c4c-e001-4a07-9e99-2b3f863747bf
 -- title:

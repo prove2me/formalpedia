@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_18.hex_8e.Def_DQIShattered_Machine
 -- name    : DQIShattered_Machine
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T20:27:53.248627+00:00
 -- url     : https://prove2.me/theorems/188e6973-6a3f-47c3-976c-7496a3595cec
 -- title:

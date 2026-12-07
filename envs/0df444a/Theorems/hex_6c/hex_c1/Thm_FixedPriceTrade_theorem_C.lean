@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_6c.hex_c1.Thm_FixedPriceTrade_theorem_C
 -- name    : FixedPriceTrade.theorem_C
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:43:48.49153+00:00
 -- url     : https://prove2.me/theorems/6cc12076-beda-4860-813d-dc9616a8600c
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_d7.Thm_GlobalTheory_SgInf_exists_isEll_DD
 -- name    : GlobalTheory.SgInf.exists_isEll_DD
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:00:08.878843+00:00
 -- url     : https://prove2.me/theorems/52d7a997-1342-50f7-ab9f-decb8abb3a57

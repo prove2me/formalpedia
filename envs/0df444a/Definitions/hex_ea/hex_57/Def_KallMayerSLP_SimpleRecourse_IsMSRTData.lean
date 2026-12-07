@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ea.hex_57.Def_KallMayerSLP_SimpleRecourse_IsMSRTData
 -- name    : KallMayerSLP_SimpleRecourse_IsMSRTData
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:12:24.980523+00:00
 -- url     : https://prove2.me/theorems/ea573579-0f4b-4c6a-b989-b09c35e9abd1
 -- title:

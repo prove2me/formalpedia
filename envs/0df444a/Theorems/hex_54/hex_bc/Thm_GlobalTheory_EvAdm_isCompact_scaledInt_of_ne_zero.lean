@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_bc.Thm_GlobalTheory_EvAdm_isCompact_scaledInt_of_ne_zero
 -- name    : GlobalTheory.EvAdm.isCompact_scaledInt_of_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:08:50.401286+00:00
 -- url     : https://prove2.me/theorems/54bc396b-3a56-5ba9-924a-70802e8ab194

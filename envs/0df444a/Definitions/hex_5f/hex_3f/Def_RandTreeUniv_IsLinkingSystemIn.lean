@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5f.hex_3f.Def_RandTreeUniv_IsLinkingSystemIn
 -- name    : RandTreeUniv_IsLinkingSystemIn
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T23:11:11.095415+00:00
 -- url     : https://prove2.me/theorems/5f3fa1f9-c604-48bc-82b7-97aa8273863e
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b3.hex_2c.Def_PrivGaussMS_Frames
 -- name    : PrivGaussMS_Frames
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T04:09:44.826168+00:00
 -- url     : https://prove2.me/theorems/b32cd0b9-40d3-44fa-858d-58a2b0c3f1e4
 -- title:

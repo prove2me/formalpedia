@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c7.hex_a5.Thm_ForecastAggLearn_lemma_1
 -- name    : ForecastAggLearn.lemma_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:27:18.692503+00:00
 -- url     : https://prove2.me/theorems/c7a546b5-0045-491a-a6cf-e7ce5c7503c3
 -- title:

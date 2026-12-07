@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5a.hex_33.Def_RandLatEnum_Supplement_prescribedChainCount
 -- name    : RandLatEnum_Supplement_prescribedChainCount
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T08:00:18.718207+00:00
 -- url     : https://prove2.me/theorems/5a338044-09cb-4cea-bc6c-84853e710e52
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_13.hex_29.Def_CoDecompFO_Lim
 -- name    : CoDecompFO_Lim
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T20:47:39.795978+00:00
 -- url     : https://prove2.me/theorems/1329ee2c-e18e-44d6-a999-e2642e88f7ce
 -- title:

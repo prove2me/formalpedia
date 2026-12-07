@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9f.hex_80.Def_MultiplayerNoCollision_profile
 -- name    : MultiplayerNoCollision_profile
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:23:02.61113+00:00
 -- url     : https://prove2.me/theorems/9f807195-0534-4307-b231-8555403a7abc
 -- title:

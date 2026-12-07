@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_9c.hex_03.Thm_StochHiddenConvex_lemma_2_2
 -- name    : StochHiddenConvex.lemma_2_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:53:36.091984+00:00
 -- url     : https://prove2.me/theorems/9c034cda-af39-4f9e-9868-7da4a5720878
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ba.hex_ec.Def_GaussPart_Trace
 -- name    : GaussPart_Trace
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T11:29:46.727212+00:00
 -- url     : https://prove2.me/theorems/baecda0c-ea16-4880-8374-3a5381c0b173
 -- title:

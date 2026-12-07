@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a3.hex_a6.Def_PCLAssort_fValue
 -- name    : PCLAssort_fValue
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:21:57.771994+00:00
 -- url     : https://prove2.me/theorems/a3a6dc62-c8e9-43b6-916d-729649ed51fd
 -- title:

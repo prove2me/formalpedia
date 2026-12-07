@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_a4.hex_19.Thm_HolevoCQ_capacity_le_entropy_bound
 -- name    : HolevoCQ.capacity_le_entropy_bound
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T03:17:42.928478+00:00
 -- url     : https://prove2.me/theorems/a419eb22-a41e-4536-aed4-a75ecc349a61
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_5a.Thm_GlobalTheory_MtRead_Red_castE_mem_iff
 -- name    : GlobalTheory.MtRead.Red.castE_mem_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:49:06.280694+00:00
 -- url     : https://prove2.me/theorems/f05ae781-ba27-526e-889f-e4f4cf3412e5

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_fe.hex_a8.Def_ParetoNCSched_Fs
 -- name    : ParetoNCSched_Fs
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T03:23:44.19729+00:00
 -- url     : https://prove2.me/theorems/fea80c1b-87cb-465e-9eaf-8203741e73ef
 -- title:

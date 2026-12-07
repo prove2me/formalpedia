@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_c1.Thm_GlobalTheory_WeilSchrodinger_rat_onto_of_rat_maps_F
 -- name    : GlobalTheory.WeilSchrodinger.rat_onto_of_rat_maps_F
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:27:48.751346+00:00
 -- url     : https://prove2.me/theorems/7cc13ad3-042f-5658-b820-3ad21dda022f

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f1.hex_2d.Def_LinSSWorst_Supplement_IsUpslice
 -- name    : LinSSWorst_Supplement_IsUpslice
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T12:44:51.71535+00:00
 -- url     : https://prove2.me/theorems/f12d4747-8ee2-41ae-80cd-a0a358d06a01
 -- title:

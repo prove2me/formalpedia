@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_6a.Thm_GlobalTheory_ThK_PlaneCo_LatDec_planeCoef_mulVec_smul_x_eq_zero_of_ne
 -- name    : GlobalTheory.ThK.PlaneCo.LatDec.planeCoef_mulVec_smul_x_eq_zero_of_ne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T04:29:59.357123+00:00
 -- url     : https://prove2.me/theorems/536a80a1-c0e1-5f9b-9249-26d7104dfff5

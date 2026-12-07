@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d0.hex_95.Def_AndOrSched_scaleD
 -- name    : AndOrSched_scaleD
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:27:00.605007+00:00
 -- url     : https://prove2.me/theorems/d0959c9a-8487-4374-b143-053fb628507b
 -- title:

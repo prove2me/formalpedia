@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dc.hex_ce.Thm_GlobalTheory_NHwExist_ht_eq
 -- name    : GlobalTheory.NHwExist.ht_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:49:36.773432+00:00
 -- url     : https://prove2.me/theorems/dcce8a01-36d0-5450-8d52-3a069f55dea9

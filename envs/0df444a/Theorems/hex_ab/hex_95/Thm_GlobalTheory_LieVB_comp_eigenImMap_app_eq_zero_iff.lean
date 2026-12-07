@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_95.Thm_GlobalTheory_LieVB_comp_eigenImMap_app_eq_zero_iff
 -- name    : GlobalTheory.LieVB.comp_eigenImMap_app_eq_zero_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:09:24.956518+00:00
 -- url     : https://prove2.me/theorems/ab950c55-c577-5f90-b4ea-3aa2d2c1031a

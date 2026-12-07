@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_e9.Thm_Formalism_MainStatements_RowRest_uniform_restriction_of_finite_energy
 -- name    : Formalism.MainStatements.RowRest.uniform_restriction_of_finite_energy
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T05:20:29.663099+00:00
 -- url     : https://prove2.me/theorems/f9e94584-d62e-5bf5-8ce7-09d37793db8d

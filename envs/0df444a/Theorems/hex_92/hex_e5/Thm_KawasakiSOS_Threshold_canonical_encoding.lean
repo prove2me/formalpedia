@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_92.hex_e5.Thm_KawasakiSOS_Threshold_canonical_encoding
 -- name    : KawasakiSOS.Threshold.canonical_encoding
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T21:11:24.479074+00:00
 -- url     : https://prove2.me/theorems/92e5aac0-5212-4d94-99a5-aec1bcf50c18
 -- title:

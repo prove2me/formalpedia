@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ab.hex_66.Def_DoublingMST_setDist
 -- name    : DoublingMST_setDist
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:25:55.563588+00:00
 -- url     : https://prove2.me/theorems/ab661908-7386-44e7-9670-d2e58af4d271
 -- title:

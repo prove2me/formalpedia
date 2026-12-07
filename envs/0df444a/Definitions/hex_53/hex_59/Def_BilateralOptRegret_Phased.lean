@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_53.hex_59.Def_BilateralOptRegret_Phased
 -- name    : BilateralOptRegret_Phased
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T05:41:16.962048+00:00
 -- url     : https://prove2.me/theorems/5359ea3b-3285-4c8f-a672-4878a5c81a48
 -- title:

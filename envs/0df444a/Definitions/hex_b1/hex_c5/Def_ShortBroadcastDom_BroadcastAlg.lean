@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b1.hex_c5.Def_ShortBroadcastDom_BroadcastAlg
 -- name    : ShortBroadcastDom_BroadcastAlg
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T07:25:33.38346+00:00
 -- url     : https://prove2.me/theorems/b1c5acd5-6e0f-460c-ad0d-0cc5e8181a69
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4d.hex_e0.Def_NearOptOWF_FunEquiv
 -- name    : NearOptOWF_FunEquiv
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T23:12:28.243609+00:00
 -- url     : https://prove2.me/theorems/4de00e8e-c292-4046-af77-de026f665f17
 -- title:

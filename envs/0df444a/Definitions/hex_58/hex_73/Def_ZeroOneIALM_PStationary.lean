@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_58.hex_73.Def_ZeroOneIALM_PStationary
 -- name    : ZeroOneIALM_PStationary
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:29:50.082068+00:00
 -- url     : https://prove2.me/theorems/58730df8-5f83-4650-9702-6c056fbef53c
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_b0.hex_48.Thm_SingleInteraction_Supplement_theorem_82
 -- name    : SingleInteraction.Supplement.theorem_82
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T06:17:19.333943+00:00
 -- url     : https://prove2.me/theorems/b048b2e2-9dad-44a8-ac7b-a130496503ad
 -- title:

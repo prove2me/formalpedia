@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_73.hex_88.Thm_LogLogJam_theorem_1_1
 -- name    : LogLogJam.theorem_1_1
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T20:27:24.653017+00:00
 -- url     : https://prove2.me/theorems/73884f7a-8e81-4b3e-a3f6-e4783bab98b4
 -- title:

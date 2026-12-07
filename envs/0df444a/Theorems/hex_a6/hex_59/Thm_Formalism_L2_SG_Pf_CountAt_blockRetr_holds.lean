@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a6.hex_59.Thm_Formalism_L2_SG_Pf_CountAt_blockRetr_holds
 -- name    : Formalism.L2.SG.Pf.CountAt.blockRetr_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:19:39.615356+00:00
 -- url     : https://prove2.me/theorems/a659d04a-b960-529a-9bbd-72401be8668b

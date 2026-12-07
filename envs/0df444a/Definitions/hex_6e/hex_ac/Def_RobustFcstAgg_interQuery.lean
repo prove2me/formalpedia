@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_6e.hex_ac.Def_RobustFcstAgg_interQuery
 -- name    : RobustFcstAgg_interQuery
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:47:16.210432+00:00
 -- url     : https://prove2.me/theorems/6eacb31f-642e-4ebf-bd0d-d05a8e86bbd5
 -- title:

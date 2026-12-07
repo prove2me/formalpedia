@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_68.hex_82.Def_BauerleRiederMDP_LQ_Supplement_Htil
 -- name    : BauerleRiederMDP_LQ_Supplement_Htil
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-26T22:56:03.919447+00:00
 -- url     : https://prove2.me/theorems/6882dd90-f1fd-5640-82c1-0eddf1c495d8
 -- title:

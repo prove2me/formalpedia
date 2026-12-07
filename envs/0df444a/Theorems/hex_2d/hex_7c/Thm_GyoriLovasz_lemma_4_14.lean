@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_2d.hex_7c.Thm_GyoriLovasz_lemma_4_14
 -- name    : GyoriLovasz.lemma_4_14
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:53:54.106667+00:00
 -- url     : https://prove2.me/theorems/2d7ce81a-10ba-4217-b9d1-80f935dccfb2
 -- title:

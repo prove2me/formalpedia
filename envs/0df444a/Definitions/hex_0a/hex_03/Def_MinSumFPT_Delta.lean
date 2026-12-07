@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0a.hex_03.Def_MinSumFPT_Delta
 -- name    : MinSumFPT_Delta
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T17:15:59.327536+00:00
 -- url     : https://prove2.me/theorems/0a03f204-e620-4cbd-a8a2-930cb8f16cd2
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7c.hex_b4.Def_MatchedUCLB_deltaC
 -- name    : MatchedUCLB_deltaC
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:29:23.314211+00:00
 -- url     : https://prove2.me/theorems/7cb47b45-f36d-4082-81cf-16826807e4a2
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ad.hex_ba.Thm_CombOpt_TJoin_char_vec_ineq_537
 -- name    : CombOpt.TJoin.char_vec_ineq_537
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:06:52.810986+00:00
 -- url     : https://prove2.me/theorems/adba6fa8-0f05-49ec-83e7-d93d9c3579f8
 -- title:

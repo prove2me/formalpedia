@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c9.hex_74.Thm_AnchoredEP_theorem_3_2
 -- name    : AnchoredEP.theorem_3_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:36:22.721963+00:00
 -- url     : https://prove2.me/theorems/c974b486-2a70-4215-a20d-a7aed9312064
 -- title:

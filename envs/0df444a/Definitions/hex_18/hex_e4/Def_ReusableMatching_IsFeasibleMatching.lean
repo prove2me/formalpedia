@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_18.hex_e4.Def_ReusableMatching_IsFeasibleMatching
 -- name    : ReusableMatching_IsFeasibleMatching
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T05:30:32.580479+00:00
 -- url     : https://prove2.me/theorems/18e4c39f-6230-4c07-9612-936cef9ed23c
 -- title:

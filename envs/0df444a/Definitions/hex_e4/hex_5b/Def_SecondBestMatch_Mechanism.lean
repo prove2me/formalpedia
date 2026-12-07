@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e4.hex_5b.Def_SecondBestMatch_Mechanism
 -- name    : SecondBestMatch_Mechanism
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T17:16:00.520878+00:00
 -- url     : https://prove2.me/theorems/e45becdd-792a-46ec-a496-b9b19d80bcab
 -- title:

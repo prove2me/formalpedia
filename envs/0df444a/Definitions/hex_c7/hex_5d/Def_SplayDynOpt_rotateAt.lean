@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c7.hex_5d.Def_SplayDynOpt_rotateAt
 -- name    : SplayDynOpt_rotateAt
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T15:57:28.013554+00:00
 -- url     : https://prove2.me/theorems/c75dfc8f-8ab9-4361-b818-c1116a646044
 -- title:

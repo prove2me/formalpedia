@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_29.hex_65.Def_MatrixLewis_dilation
 -- name    : MatrixLewis_dilation
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T03:13:10.964214+00:00
 -- url     : https://prove2.me/theorems/2965762c-1883-402d-ad9b-bafb3a47c84f
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ea.hex_d5.Def_TangleStructTree_Supplement_IsEfficientTree
 -- name    : TangleStructTree_Supplement_IsEfficientTree
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T04:06:26.875565+00:00
 -- url     : https://prove2.me/theorems/ead5e73c-519d-4578-b000-60c20ffb3774
 -- title:

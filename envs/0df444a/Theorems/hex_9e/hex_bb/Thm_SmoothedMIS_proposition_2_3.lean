@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_9e.hex_bb.Thm_SmoothedMIS_proposition_2_3
 -- name    : SmoothedMIS.proposition_2_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:47:53.948196+00:00
 -- url     : https://prove2.me/theorems/9ebb70bf-b444-431a-a83f-b86d19e6cc5d
 -- title:

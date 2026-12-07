@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_0f.Thm_GlobalTheory_HL_Cov0_realPoints_integralIsometries_subset_stabilizer
 -- name    : GlobalTheory.HL.Cov0.realPoints_integralIsometries_subset_stabilizer
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:36:58.061965+00:00
 -- url     : https://prove2.me/theorems/ce0f685c-60ec-5e1b-bdc5-9dcd1c9f9a15

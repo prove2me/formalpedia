@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_81.hex_f1.Def_JRCurvedQFT_Symmetries_IsSpectralGenerator
 -- name    : JRCurvedQFT_Symmetries_IsSpectralGenerator
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T07:01:09.998587+00:00
 -- url     : https://prove2.me/theorems/81f19fcb-e5b1-49cf-abf0-b260e65bd13f
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_a9.Thm_PositivityTheory_ThKCT_Line_contract
 -- name    : PositivityTheory.ThKCT.Line.contract
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T05:13:30.093622+00:00
 -- url     : https://prove2.me/theorems/7da9e81e-5693-5329-a4fd-be8283651fc6

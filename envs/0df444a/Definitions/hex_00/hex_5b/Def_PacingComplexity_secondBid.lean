@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_00.hex_5b.Def_PacingComplexity_secondBid
 -- name    : PacingComplexity_secondBid
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T13:26:20.79395+00:00
 -- url     : https://prove2.me/theorems/005bbda0-1009-4862-a2b4-d2423870c19c
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_19.hex_19.Thm_StreamColour_theorem_5_26
 -- name    : StreamColour.theorem_5_26
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T07:53:55.783785+00:00
 -- url     : https://prove2.me/theorems/1919497a-f1bf-4e9c-88a6-83c228b9b53c
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_6c.hex_76.Def_EuclidSPAgg_IsNormalized
 -- name    : EuclidSPAgg_IsNormalized
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:41:28.479271+00:00
 -- url     : https://prove2.me/theorems/6c768bf0-7e5e-4194-a750-15c71afb9f1a
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_94.Thm_GlobalTheory_FinComm_RhoPure_finprod_update_mul
 -- name    : GlobalTheory.FinComm.RhoPure.finprod_update_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:34:54.184235+00:00
 -- url     : https://prove2.me/theorems/8c949e1c-0853-5cd4-9948-afe3eba86a52

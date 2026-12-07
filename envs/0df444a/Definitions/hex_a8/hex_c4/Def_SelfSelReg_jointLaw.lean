@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a8.hex_c4.Def_SelfSelReg_jointLaw
 -- name    : SelfSelReg_jointLaw
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:45:35.703126+00:00
 -- url     : https://prove2.me/theorems/a8c4a01b-9a9c-4b6d-88f7-b4c10f3b5cbb
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_35.Thm_GlobalTheory_CartierHomotopy_cartier_projector_homotopic
 -- name    : GlobalTheory.CartierHomotopy.cartier_projector_homotopic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-05T23:27:07.451788+00:00
 -- url     : https://prove2.me/theorems/39358fb4-c511-5270-81a5-4b372849d138

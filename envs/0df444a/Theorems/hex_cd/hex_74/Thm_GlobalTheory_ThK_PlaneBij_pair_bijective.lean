@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_74.Thm_GlobalTheory_ThK_PlaneBij_pair_bijective
 -- name    : GlobalTheory.ThK.PlaneBij.pair_bijective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:14:48.944208+00:00
 -- url     : https://prove2.me/theorems/cd7441d9-f428-5192-b49c-c971cbba63d9

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0e.hex_63.Def_RelQueryPTime_TupleValue
 -- name    : RelQueryPTime_TupleValue
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:39:01.873791+00:00
 -- url     : https://prove2.me/theorems/0e63039c-2bc4-4251-a06b-04a7837b0705
 -- title:

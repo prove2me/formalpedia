@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_f6.Thm_PositivityTheory_Member_ZakTransform_Z_hasFDerivAt_ch
 -- name    : PositivityTheory.Member.ZakTransform.Z.hasFDerivAt_ch
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:29:44.909996+00:00
 -- url     : https://prove2.me/theorems/33f6aecc-79ed-5972-b40e-7b2daf7b324a

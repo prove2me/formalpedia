@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e7.hex_01.Def_ArbLindbladLearn_mass
 -- name    : ArbLindbladLearn_mass
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:27:30.761084+00:00
 -- url     : https://prove2.me/theorems/e7010e95-2b9b-4ad1-986d-04461c0c78eb
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9a.hex_1a.Def_AdvMultiplayer_protocol
 -- name    : AdvMultiplayer_protocol
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T21:05:52.430908+00:00
 -- url     : https://prove2.me/theorems/9a1ad336-6a2d-484a-8038-584d22b8f095
 -- title:

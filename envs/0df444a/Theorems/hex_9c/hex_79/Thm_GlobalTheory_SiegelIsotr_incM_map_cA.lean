@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_79.Thm_GlobalTheory_SiegelIsotr_incM_map_cA
 -- name    : GlobalTheory.SiegelIsotr.incM_map_cA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T00:52:55.576927+00:00
 -- url     : https://prove2.me/theorems/9c79073e-aee2-55e7-bf7a-5ddb8ab1e0f4

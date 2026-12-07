@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_44.hex_59.Def_NNPartTree_CutTree
 -- name    : NNPartTree_CutTree
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T11:09:09.771249+00:00
 -- url     : https://prove2.me/theorems/445903fd-f00b-4d7b-937e-c4ece75ff0d5
 -- title:

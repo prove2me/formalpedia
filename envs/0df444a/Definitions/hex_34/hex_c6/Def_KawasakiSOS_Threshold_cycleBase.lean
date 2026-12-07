@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_34.hex_c6.Def_KawasakiSOS_Threshold_cycleBase
 -- name    : KawasakiSOS_Threshold_cycleBase
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T21:03:00.343224+00:00
 -- url     : https://prove2.me/theorems/34c663dc-3152-44ab-893c-9911b193cb3b
 -- title:

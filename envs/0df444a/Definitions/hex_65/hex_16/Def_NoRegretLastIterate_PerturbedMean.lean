@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_65.hex_16.Def_NoRegretLastIterate_PerturbedMean
 -- name    : NoRegretLastIterate_PerturbedMean
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T13:32:51.280995+00:00
 -- url     : https://prove2.me/theorems/65163eb2-c773-49ea-8bc0-7ecf12547281
 -- title:

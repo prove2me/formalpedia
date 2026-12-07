@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a0.hex_04.Def_BinaryQueryLB_IsMinNormPoint
 -- name    : BinaryQueryLB_IsMinNormPoint
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:44:11.075976+00:00
 -- url     : https://prove2.me/theorems/a0047554-2655-4832-8129-28f6062fce49
 -- title:

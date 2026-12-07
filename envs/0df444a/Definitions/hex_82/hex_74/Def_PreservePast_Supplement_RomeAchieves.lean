@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_82.hex_74.Def_PreservePast_Supplement_RomeAchieves
 -- name    : PreservePast_Supplement_RomeAchieves
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-22T04:26:36.019122+00:00
 -- url     : https://prove2.me/theorems/8274fd5e-2afc-477e-a009-fd6e92c52b4d
 -- title:

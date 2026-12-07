@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_c2.Thm_GlobalTheory_CompanionTheory_CtS_ct_eq
 -- name    : GlobalTheory.CompanionTheory.CtS.ct_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T07:31:58.952112+00:00
 -- url     : https://prove2.me/theorems/fec2bffb-4726-5cee-bde7-4ba7c9bbf526

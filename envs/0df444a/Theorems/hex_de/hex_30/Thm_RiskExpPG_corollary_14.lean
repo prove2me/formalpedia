@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_de.hex_30.Thm_RiskExpPG_corollary_14
 -- name    : RiskExpPG.corollary_14
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T20:26:27.918998+00:00
 -- url     : https://prove2.me/theorems/de305506-f354-40bb-b1ec-4acce9ca4155
 -- title:

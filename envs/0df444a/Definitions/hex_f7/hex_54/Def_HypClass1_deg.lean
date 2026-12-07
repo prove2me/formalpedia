@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f7.hex_54.Def_HypClass1_deg
 -- name    : HypClass1_deg
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T07:15:45.210769+00:00
 -- url     : https://prove2.me/theorems/f754c3ef-67e0-4328-9975-3d444fa94059
 -- title:

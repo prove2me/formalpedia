@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_17.hex_53.Def_CSPIdealMem_GenIdeal
 -- name    : CSPIdealMem_GenIdeal
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T08:27:59.806876+00:00
 -- url     : https://prove2.me/theorems/17535949-9d6a-4a40-aeea-91c7ee6811d2
 -- title:

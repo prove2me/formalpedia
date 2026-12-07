@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_79.hex_3b.Def_PrideGuilt_Ubar
 -- name    : PrideGuilt_Ubar
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T18:56:39.87038+00:00
 -- url     : https://prove2.me/theorems/793be084-ca16-4979-9d41-2db4ea3d8837
 -- title:

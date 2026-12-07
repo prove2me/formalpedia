@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_b8.hex_28.Thm_ShorEBAdditivity_eq_28
 -- name    : ShorEBAdditivity.eq_28
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T03:19:51.465933+00:00
 -- url     : https://prove2.me/theorems/b8281797-8b5c-46e7-8421-49df7c4c7da2
 -- title:

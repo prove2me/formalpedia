@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ee.hex_a6.Def_DepthOneQExp_IsQuantumExpanderGap
 -- name    : DepthOneQExp_IsQuantumExpanderGap
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T02:46:19.704531+00:00
 -- url     : https://prove2.me/theorems/eea698f3-17f3-48c3-bf03-37a60d5445e8
 -- title:

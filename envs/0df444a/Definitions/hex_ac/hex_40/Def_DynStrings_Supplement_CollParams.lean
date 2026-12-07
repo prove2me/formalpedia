@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ac.hex_40.Def_DynStrings_Supplement_CollParams
 -- name    : DynStrings_Supplement_CollParams
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T05:50:17.887272+00:00
 -- url     : https://prove2.me/theorems/ac40c9fb-9ab0-44e3-be40-d3b8716a35d2
 -- title:

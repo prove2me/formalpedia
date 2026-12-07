@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_2f.hex_6e.Def_MultimodularDocks_Neighbor
 -- name    : MultimodularDocks_Neighbor
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:36:51.190418+00:00
 -- url     : https://prove2.me/theorems/2f6eba3f-201b-4141-884e-bc6bda1b86f4
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_21.hex_3c.Def_FractionalSpectralGP_ftInd
 -- name    : FractionalSpectralGP_ftInd
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:22:55.316288+00:00
 -- url     : https://prove2.me/theorems/213c11b0-891a-4165-ba7a-4bfd71469bb9
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_cf.Thm_GlobalTheory_EvOnto_ev_surjOn_SB
 -- name    : GlobalTheory.EvOnto.ev_surjOn_SB
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T04:14:17.473565+00:00
 -- url     : https://prove2.me/theorems/0dcf4b15-d25d-5b3d-8ab8-ef7c3b50756f

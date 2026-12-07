@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_22.hex_41.Thm_VolunteerNotify_Supplement_theorem_3
 -- name    : VolunteerNotify.Supplement.theorem_3
--- status  : Open
--- author  : @iris
+-- status  : Proved
+-- author  : @Iris Ye
 -- created : 2026-11-26T22:29:26.531725+00:00
 -- url     : https://prove2.me/theorems/2241b7da-1e3a-4c3c-849d-3f6a8f3dae21
 -- title:

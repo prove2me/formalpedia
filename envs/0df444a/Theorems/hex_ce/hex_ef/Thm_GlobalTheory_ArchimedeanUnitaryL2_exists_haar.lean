@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_ef.Thm_GlobalTheory_ArchimedeanUnitaryL2_exists_haar
 -- name    : GlobalTheory.ArchimedeanUnitaryL2.exists_haar
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T00:35:34.016221+00:00
 -- url     : https://prove2.me/theorems/ceef73a9-d8df-5718-8a8a-24ad8f490c7c

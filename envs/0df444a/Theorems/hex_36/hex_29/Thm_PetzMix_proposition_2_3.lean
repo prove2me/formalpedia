@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_36.hex_29.Thm_PetzMix_proposition_2_3
 -- name    : PetzMix.proposition_2_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-11T04:14:30.570554+00:00
 -- url     : https://prove2.me/theorems/36294893-0fd3-4340-97b2-2cc72e20e44d
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_ba.Thm_GlobalTheory_LagrInv_iso_span
 -- name    : GlobalTheory.LagrInv.iso_span
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:44:02.537589+00:00
 -- url     : https://prove2.me/theorems/c2babb74-afb6-5701-bc5b-a10add8886ee

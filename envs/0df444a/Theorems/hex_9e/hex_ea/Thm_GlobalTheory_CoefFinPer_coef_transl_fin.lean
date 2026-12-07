@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_ea.Thm_GlobalTheory_CoefFinPer_coef_transl_fin
 -- name    : GlobalTheory.CoefFinPer.coef_transl_fin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T05:49:25.029674+00:00
 -- url     : https://prove2.me/theorems/9eea5bba-7a86-5b69-9c26-2313fac06eba

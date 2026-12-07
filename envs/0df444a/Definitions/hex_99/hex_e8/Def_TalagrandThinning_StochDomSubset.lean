@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_99.hex_e8.Def_TalagrandThinning_StochDomSubset
 -- name    : TalagrandThinning_StochDomSubset
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-12T06:40:07.462194+00:00
 -- url     : https://prove2.me/theorems/99e823de-74da-46cc-8e93-b6b8d13b63e8
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_23.hex_b4.Def_SteurerHDX_facetGraph
 -- name    : SteurerHDX_facetGraph
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T11:31:11.560205+00:00
 -- url     : https://prove2.me/theorems/23b4013e-9697-49da-a9a7-0281fc549b80
 -- title:

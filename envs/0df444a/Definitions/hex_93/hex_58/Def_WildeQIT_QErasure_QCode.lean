@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_93.hex_58.Def_WildeQIT_QErasure_QCode
 -- name    : WildeQIT_QErasure_QCode
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T18:37:20.891971+00:00
 -- url     : https://prove2.me/theorems/9358fe37-0f9a-4768-b444-e67a56660f48
 -- title:

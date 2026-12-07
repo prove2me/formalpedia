@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_08.hex_0c.Def_FlexibleNRM_Substitutable
 -- name    : FlexibleNRM_Substitutable
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:24:33.877194+00:00
 -- url     : https://prove2.me/theorems/080cca06-2eaa-4ff7-a70b-bdd74cbee447
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c9.hex_f9.Def_SparseBatchBandit_LassoSelector
 -- name    : SparseBatchBandit_LassoSelector
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:30:07.557605+00:00
 -- url     : https://prove2.me/theorems/c9f9f855-26b0-4478-8278-becaac0328f0
 -- title:

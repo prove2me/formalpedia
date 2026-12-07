@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_8f.hex_5d.Thm_DynSetCover_Supplement_theorem_1_1
 -- name    : DynSetCover.Supplement.theorem_1_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T10:56:51.36947+00:00
 -- url     : https://prove2.me/theorems/8f5db4ac-ace9-4351-891d-ab7e6601d15f
 -- title:

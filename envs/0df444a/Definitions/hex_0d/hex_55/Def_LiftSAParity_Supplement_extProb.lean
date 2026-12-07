@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0d.hex_55.Def_LiftSAParity_Supplement_extProb
 -- name    : LiftSAParity_Supplement_extProb
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T14:13:01.216481+00:00
 -- url     : https://prove2.me/theorems/0d5537c0-c8c9-4043-bb0e-053e4feae0d2
 -- title:

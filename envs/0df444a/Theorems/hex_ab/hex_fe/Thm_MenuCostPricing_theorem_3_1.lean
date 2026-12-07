@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ab.hex_fe.Thm_MenuCostPricing_theorem_3_1
 -- name    : MenuCostPricing.theorem_3_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:38:21.017634+00:00
 -- url     : https://prove2.me/theorems/abfec511-a656-463f-8eb8-cca96ed3ce03
 -- title:

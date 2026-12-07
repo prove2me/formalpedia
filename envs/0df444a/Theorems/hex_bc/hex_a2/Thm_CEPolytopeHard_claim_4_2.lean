@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_bc.hex_a2.Thm_CEPolytopeHard_claim_4_2
 -- name    : CEPolytopeHard.claim_4_2
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T17:17:12.521373+00:00
 -- url     : https://prove2.me/theorems/bca2269d-bc4d-4d8e-a1c1-b14f18b0e92a
 -- title:

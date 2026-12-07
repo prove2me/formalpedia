@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_19.Thm_PositivityTheory_Rg_Rs_InducedTensorMap_ind_mem_Sm
 -- name    : PositivityTheory.Rg.Rs.InducedTensorMap.ind_mem_Sm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-05T19:57:22.433995+00:00
 -- url     : https://prove2.me/theorems/f6193cb3-9abd-5fff-a024-e5259c1a4fba

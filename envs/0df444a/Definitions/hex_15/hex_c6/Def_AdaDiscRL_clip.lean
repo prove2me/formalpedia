@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_15.hex_c6.Def_AdaDiscRL_clip
 -- name    : AdaDiscRL_clip
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:26:00.146644+00:00
 -- url     : https://prove2.me/theorems/15c61d9e-831b-4c31-8073-453295815d3b
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_1e.hex_45.Def_SupermodDRO_scenarioWorstCase
 -- name    : SupermodDRO_scenarioWorstCase
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T13:31:47.209102+00:00
 -- url     : https://prove2.me/theorems/1e450b06-f24b-49fb-8f33-81b089cf186e
 -- title:

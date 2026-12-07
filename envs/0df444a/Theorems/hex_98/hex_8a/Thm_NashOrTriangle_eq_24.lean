@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_98.hex_8a.Thm_NashOrTriangle_eq_24
 -- name    : NashOrTriangle.eq_24
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T21:46:34.200822+00:00
 -- url     : https://prove2.me/theorems/988a4a3a-7059-463b-ae4b-33cf7e881bf6
 -- title:

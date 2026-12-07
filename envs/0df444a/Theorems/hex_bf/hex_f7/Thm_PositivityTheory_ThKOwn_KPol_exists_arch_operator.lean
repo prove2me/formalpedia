@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_f7.Thm_PositivityTheory_ThKOwn_KPol_exists_arch_operator
 -- name    : PositivityTheory.ThKOwn.KPol.exists_arch_operator
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-05T23:12:36.995079+00:00
 -- url     : https://prove2.me/theorems/bff7b2fe-1b1d-5227-82fd-03aae02ae5e6

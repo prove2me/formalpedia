@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_4f.hex_20.Thm_HDXHitting_good_vertex
 -- name    : HDXHitting.good_vertex
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T17:59:03.679486+00:00
 -- url     : https://prove2.me/theorems/4f207efc-12cc-43ec-8fe1-c340250d66e9
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_d2.hex_c5.Thm_DelaunayStretch_corollary_4_10_sliding_disk
 -- name    : DelaunayStretch.corollary_4_10_sliding_disk
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T02:57:12.74397+00:00
 -- url     : https://prove2.me/theorems/d2c58f50-e2ac-4104-adc2-a78169a850e3
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_c9.Thm_GlobalTheory_T_higher_cohomology_growth_twist
 -- name    : GlobalTheory.T.higher_cohomology_growth_twist
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:05:33.73255+00:00
 -- url     : https://prove2.me/theorems/a3c9a689-dd1c-556b-a1c6-47d001b280ce

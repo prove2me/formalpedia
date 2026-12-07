@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_22.hex_19.Def_DHRUniq_P5dprime
 -- name    : DHRUniq_P5dprime
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:33:46.752283+00:00
 -- url     : https://prove2.me/theorems/2219b92d-7887-460c-bcb4-8c2501784cf1
 -- title:

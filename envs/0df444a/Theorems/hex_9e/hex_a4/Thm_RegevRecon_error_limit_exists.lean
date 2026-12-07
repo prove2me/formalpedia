@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_9e.hex_a4.Thm_RegevRecon_error_limit_exists
 -- name    : RegevRecon.error_limit_exists
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:05:01.522232+00:00
 -- url     : https://prove2.me/theorems/9ea40e7e-445b-40c3-8a4f-a53d3f84627e
 -- title:

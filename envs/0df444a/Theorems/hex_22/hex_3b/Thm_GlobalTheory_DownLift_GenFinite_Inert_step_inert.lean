@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_3b.Thm_GlobalTheory_DownLift_GenFinite_Inert_step_inert
 -- name    : GlobalTheory.DownLift.GenFinite.Inert.step_inert
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:31:14.191103+00:00
 -- url     : https://prove2.me/theorems/223b09e3-ac92-57d3-a979-5f4e3ab4cfe5

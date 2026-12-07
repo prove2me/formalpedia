@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_41.hex_43.Def_MeanBudgetXC_Supplement_liftedCount
 -- name    : MeanBudgetXC_Supplement_liftedCount
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T02:10:26.289608+00:00
 -- url     : https://prove2.me/theorems/4143036f-54e2-40af-a9c1-84e352a76cc9
 -- title:

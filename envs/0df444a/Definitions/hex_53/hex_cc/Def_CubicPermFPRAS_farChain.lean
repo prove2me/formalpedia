@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_53.hex_cc.Def_CubicPermFPRAS_farChain
 -- name    : CubicPermFPRAS_farChain
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T09:57:01.930249+00:00
 -- url     : https://prove2.me/theorems/53cc02c6-df7a-446b-a680-4859316e68af
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_20.Thm_GlobalTheory_GoodMetric_PureVirt_virt_pow
 -- name    : GlobalTheory.GoodMetric.PureVirt.virt_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:36:41.402091+00:00
 -- url     : https://prove2.me/theorems/3b20f9ad-969a-5a3a-a490-cd8122f44c8c

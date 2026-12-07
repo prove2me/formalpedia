@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_8d.Thm_GlobalTheory_Unfold_twOrb_unfold
 -- name    : GlobalTheory.Unfold.twOrb_unfold
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-05T19:14:39.539843+00:00
 -- url     : https://prove2.me/theorems/858d9483-dc10-5937-bbc4-56de2d6b69e6

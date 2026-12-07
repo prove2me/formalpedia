@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_99.hex_80.Def_MaxWeightInstab_kernel
 -- name    : MaxWeightInstab_kernel
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:15:16.505992+00:00
 -- url     : https://prove2.me/theorems/9980362c-6258-49f0-8e88-9595bcc868f5
 -- title:

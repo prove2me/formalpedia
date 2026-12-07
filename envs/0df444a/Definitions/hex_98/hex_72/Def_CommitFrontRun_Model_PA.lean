@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_98.hex_72.Def_CommitFrontRun_Model_PA
 -- name    : CommitFrontRun_Model_PA
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:39:18.572045+00:00
 -- url     : https://prove2.me/theorems/987261e5-afbf-4653-b917-d527b0c808ba
 -- title:

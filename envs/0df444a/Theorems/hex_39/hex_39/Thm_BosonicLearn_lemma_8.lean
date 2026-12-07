@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_39.hex_39.Thm_BosonicLearn_lemma_8
 -- name    : BosonicLearn.lemma_8
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T07:35:52.381293+00:00
 -- url     : https://prove2.me/theorems/393931b1-11b1-43f7-9834-8949bffada8d
 -- title:

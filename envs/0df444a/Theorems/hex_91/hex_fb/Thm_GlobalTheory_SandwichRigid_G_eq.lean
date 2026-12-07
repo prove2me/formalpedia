@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_fb.Thm_GlobalTheory_SandwichRigid_G_eq
 -- name    : GlobalTheory.SandwichRigid.G_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-05T23:07:35.135062+00:00
 -- url     : https://prove2.me/theorems/91fbc47d-ce75-512d-9d15-a03a29b8fdd0

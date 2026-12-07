@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_5c.hex_23.Thm_AGProxGap_theorem_3_1
 -- name    : AGProxGap.theorem_3_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:38:35.938206+00:00
 -- url     : https://prove2.me/theorems/5c235aeb-6ebb-479d-9916-b815ab7deeb4
 -- title:

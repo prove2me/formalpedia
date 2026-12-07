@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_01.hex_dc.Def_TSPSDPGap_integralityGapSDP2
 -- name    : TSPSDPGap_integralityGapSDP2
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:39:54.405393+00:00
 -- url     : https://prove2.me/theorems/01dc7217-13c6-4689-8777-a1565e777f64
 -- title:

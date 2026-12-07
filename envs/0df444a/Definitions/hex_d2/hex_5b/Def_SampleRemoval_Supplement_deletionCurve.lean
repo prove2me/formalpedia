@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d2.hex_5b.Def_SampleRemoval_Supplement_deletionCurve
 -- name    : SampleRemoval_Supplement_deletionCurve
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-17T02:14:20.395429+00:00
 -- url     : https://prove2.me/theorems/d25babb1-3135-4bc8-80b1-53e4feea59f1
 -- title:

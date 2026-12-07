@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_b7.hex_18.Thm_CompetitionComplexity_theorem_3
 -- name    : CompetitionComplexity.theorem_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:29:19.893294+00:00
 -- url     : https://prove2.me/theorems/b718d99b-859b-4d8f-bcea-c01fa5b593f1
 -- title:

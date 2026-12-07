@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_5e.Thm_GlobalTheory_SympRight_symp_mul_transpose_right
 -- name    : GlobalTheory.SympRight.symp_mul_transpose_right
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:15:09.417062+00:00
 -- url     : https://prove2.me/theorems/5f5e242b-d4ff-5631-b8c9-e7e1c387d840

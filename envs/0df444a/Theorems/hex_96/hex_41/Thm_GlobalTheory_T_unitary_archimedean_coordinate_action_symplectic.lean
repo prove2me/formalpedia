@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_41.Thm_GlobalTheory_T_unitary_archimedean_coordinate_action_symplectic
 -- name    : GlobalTheory.T.unitary_archimedean_coordinate_action_symplectic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T03:15:09.564615+00:00
 -- url     : https://prove2.me/theorems/96417f4e-e5d8-54b0-a7f3-b60b14217fc9

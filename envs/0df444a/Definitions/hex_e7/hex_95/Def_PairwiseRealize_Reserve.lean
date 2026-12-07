@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e7.hex_95.Def_PairwiseRealize_Reserve
 -- name    : PairwiseRealize_Reserve
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:54:53.286604+00:00
 -- url     : https://prove2.me/theorems/e7952de5-b00a-441e-af8b-55e6c44f0ad6
 -- title:

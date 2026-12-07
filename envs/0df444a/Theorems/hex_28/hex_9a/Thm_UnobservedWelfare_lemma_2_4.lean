@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_28.hex_9a.Thm_UnobservedWelfare_lemma_2_4
 -- name    : UnobservedWelfare.lemma_2_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:31:37.226754+00:00
 -- url     : https://prove2.me/theorems/289a4e93-8933-4ec5-8357-e429553b639b
 -- title:

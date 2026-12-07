@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_07.hex_e1.Thm_FamilyGenTest_threshold_equivalence
 -- name    : FamilyGenTest.threshold_equivalence
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:14:59.385777+00:00
 -- url     : https://prove2.me/theorems/07e1f8e5-8e53-42c6-b509-a7b0cd8d5cec
 -- title:

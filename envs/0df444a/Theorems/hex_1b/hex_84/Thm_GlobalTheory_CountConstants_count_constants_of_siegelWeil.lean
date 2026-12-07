@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_84.Thm_GlobalTheory_CountConstants_count_constants_of_siegelWeil
 -- name    : GlobalTheory.CountConstants.count_constants_of_siegelWeil
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T00:54:16.588374+00:00
 -- url     : https://prove2.me/theorems/1b844a1b-fb8f-52cd-81ae-86f9930511ed

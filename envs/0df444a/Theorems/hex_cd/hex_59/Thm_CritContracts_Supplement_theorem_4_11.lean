@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_cd.hex_59.Thm_CritContracts_Supplement_theorem_4_11
 -- name    : CritContracts.Supplement.theorem_4_11
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T06:00:34.323446+00:00
 -- url     : https://prove2.me/theorems/cd594aa5-e34e-4abb-bd58-464d2b9d4d4e
 -- title:

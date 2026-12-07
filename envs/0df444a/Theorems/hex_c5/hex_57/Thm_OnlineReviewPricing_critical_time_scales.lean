@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c5.hex_57.Thm_OnlineReviewPricing_critical_time_scales
 -- name    : OnlineReviewPricing.critical_time_scales
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T04:29:34.016061+00:00
 -- url     : https://prove2.me/theorems/c557e786-70e6-449d-9cb8-064db97a342b
 -- title:

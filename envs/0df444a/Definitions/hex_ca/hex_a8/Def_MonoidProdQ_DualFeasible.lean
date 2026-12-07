@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ca.hex_a8.Def_MonoidProdQ_DualFeasible
 -- name    : MonoidProdQ_DualFeasible
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T04:42:16.727935+00:00
 -- url     : https://prove2.me/theorems/caa85fc1-ad26-436f-a713-55f1b5ade137
 -- title:

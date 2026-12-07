@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_30.hex_10.Thm_BoundEntPPT_exists_inseparable_output_of_distillable
 -- name    : BoundEntPPT.exists_inseparable_output_of_distillable
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T16:02:01.728289+00:00
 -- url     : https://prove2.me/theorems/30108c74-0afb-4815-bec7-08f3835b2487
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c7.hex_e6.Thm_WildeQIT_QMemory_theorem_11_6_1
 -- name    : WildeQIT.QMemory.theorem_11_6_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T17:57:33.012358+00:00
 -- url     : https://prove2.me/theorems/c7e64f04-d11c-4c5f-a2fe-2e08236235d2
 -- title:

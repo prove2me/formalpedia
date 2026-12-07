@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_ff.Thm_GlobalTheory_T_adapted_plane_automorphic_function_twist
 -- name    : GlobalTheory.T.adapted_plane_automorphic_function_twist
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:59:53.497126+00:00
 -- url     : https://prove2.me/theorems/8cffe8e0-0b27-5a51-952d-d4775f2eda47

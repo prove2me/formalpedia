@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_7a.Thm_GlobalTheory_MixedPlane_colF_cols
 -- name    : GlobalTheory.MixedPlane.colF_cols
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:49:48.801838+00:00
 -- url     : https://prove2.me/theorems/ea7a24be-19ee-51c5-a028-c09c0e4efcfe

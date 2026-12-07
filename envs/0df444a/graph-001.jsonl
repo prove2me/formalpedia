@@ -48803,9 +48803,9 @@
 {"parent": "AvramDividend.Classical.avram_wave4_02_esscher_reflected_cylinder_content", "child": "AvramDividend.Classical.esscher_bounded_stop_density_probability", "via": ["solution", "statement"]}
 {"parent": "AvramDividend.Classical.avram_wave4_02_esscher_reflected_cylinder_content", "child": "AvramDividend_Classical_Reflection", "via": ["solution", "statement"]}
 {"parent": "AvramDividend.Classical.avram_wave4_02_esscher_reflected_cylinder_content", "child": "AvramDividend_Classical_SpectrallyNegativeLevy", "via": ["solution", "statement"]}
-{"parent": "AvramDividend.Classical.avram_wave4_02_esscher_reflected_cylinder_sigma_additive", "child": "AvramDividend.Classical.avram_wave4_02_esscher_reflected_cylinder_content", "via": ["statement"]}
-{"parent": "AvramDividend.Classical.avram_wave4_02_esscher_reflected_cylinder_sigma_additive", "child": "AvramDividend_Classical_Reflection", "via": ["statement"]}
-{"parent": "AvramDividend.Classical.avram_wave4_02_esscher_reflected_cylinder_sigma_additive", "child": "AvramDividend_Classical_SpectrallyNegativeLevy", "via": ["statement"]}
+{"parent": "AvramDividend.Classical.avram_wave4_02_esscher_reflected_cylinder_sigma_additive", "child": "AvramDividend.Classical.avram_wave4_02_esscher_reflected_cylinder_content", "via": ["solution", "statement"]}
+{"parent": "AvramDividend.Classical.avram_wave4_02_esscher_reflected_cylinder_sigma_additive", "child": "AvramDividend_Classical_Reflection", "via": ["solution", "statement"]}
+{"parent": "AvramDividend.Classical.avram_wave4_02_esscher_reflected_cylinder_sigma_additive", "child": "AvramDividend_Classical_SpectrallyNegativeLevy", "via": ["solution", "statement"]}
 {"parent": "AvramDividend.Classical.avram_wave4_02_esscher_reflected_finite_marginal_inner_regular", "child": "AvramDividend.Classical.barrierStrategy_adapted", "via": ["solution", "statement"]}
 {"parent": "AvramDividend.Classical.avram_wave4_02_esscher_reflected_finite_marginal_inner_regular", "child": "AvramDividend.Classical.barrierStrategy_self_eq_runningSup", "via": ["solution", "statement"]}
 {"parent": "AvramDividend.Classical.avram_wave4_02_esscher_reflected_finite_marginal_inner_regular", "child": "AvramDividend.Classical.esscher_bounded_stop_density_probability", "via": ["solution", "statement"]}
@@ -72328,7 +72328,7 @@
 {"parent": "BKAR.Forest.OrderedGrowth.params_mem_Icc_of_orderedSimplexParams_one", "child": "BKAR_OrderedSimplex", "via": ["solution", "statement"]}
 {"parent": "BKAR.Forest.OrderedGrowth.params_nil", "child": "BKAR_OrderedParams", "via": ["solution", "statement"]}
 {"parent": "BKAR.Forest.OrderedGrowth.params_nil", "child": "BKAR_OrderedSimplex", "via": ["solution", "statement"]}
-{"parent": "BKAR.Forest.OrderedGrowth.support_edges", "child": "BKAR.Forest.support_edges", "via": ["statement"]}
+{"parent": "BKAR.Forest.OrderedGrowth.support_edges", "child": "BKAR.Forest.support_edges", "via": ["solution", "statement"]}
 {"parent": "BKAR.Forest.OrderedGrowth.support_edges", "child": "BKAR_OrderedExpansion", "via": ["solution", "statement"]}
 {"parent": "BKAR.Forest.OrderedGrowth.support_edges", "child": "BKAR_OrderedForest", "via": ["solution", "statement"]}
 {"parent": "BKAR.Forest.OrderedGrowth.support_edges_eq_toFinset_union", "child": "BKAR.Forest.OrderedGrowth.edges_eq_toFinset_union", "via": ["solution"]}
@@ -72455,7 +72455,7 @@
 {"parent": "BKAR.Forest.TerminalGrowth.edges_eq_toFinset_union", "child": "BKAR_OrderedRemainder", "via": ["solution", "statement"]}
 {"parent": "BKAR.Forest.TerminalGrowth.edges_eq_toFinset_union", "child": "BKAR_OrderedTerminalGrowth", "via": ["solution", "statement"]}
 {"parent": "BKAR.Forest.TerminalGrowth.growth_derivativeOrder", "child": "BKAR.EdgePath.IsSimplePath.reverse", "via": ["solution", "statement"]}
-{"parent": "BKAR.Forest.TerminalGrowth.growth_derivativeOrder", "child": "BKAR.Forest.ActiveBranchData.growth_derivativeOrder", "via": ["statement"]}
+{"parent": "BKAR.Forest.TerminalGrowth.growth_derivativeOrder", "child": "BKAR.Forest.ActiveBranchData.growth_derivativeOrder", "via": ["solution", "statement"]}
 {"parent": "BKAR.Forest.TerminalGrowth.growth_derivativeOrder", "child": "BKAR_OrderedRemainder", "via": ["solution", "statement"]}
 {"parent": "BKAR.Forest.TerminalGrowth.growth_derivativeOrder", "child": "BKAR_OrderedTerminalGrowth", "via": ["solution", "statement"]}
 {"parent": "BKAR.Forest.TerminalGrowth.initial_edges_subset_edges", "child": "BKAR.Forest.OrderedGrowth.initial_edges_subset_edges", "via": ["solution", "statement"]}
@@ -72499,8 +72499,8 @@
 {"parent": "BKAR.Forest.TerminalGrowth.order_toFinset_subset_edges", "child": "BKAR.Forest.OrderedGrowth.order_toFinset_subset_edges", "via": ["solution", "statement"]}
 {"parent": "BKAR.Forest.TerminalGrowth.order_toFinset_subset_edges", "child": "BKAR_OrderedRemainder", "via": ["solution", "statement"]}
 {"parent": "BKAR.Forest.TerminalGrowth.order_toFinset_subset_edges", "child": "BKAR_OrderedTerminalGrowth", "via": ["solution", "statement"]}
-{"parent": "BKAR.Forest.TerminalGrowth.support_edges", "child": "BKAR.Forest.OrderedGrowth.support_edges", "via": ["statement"]}
-{"parent": "BKAR.Forest.TerminalGrowth.support_edges", "child": "BKAR.Forest.support_edges", "via": ["statement"]}
+{"parent": "BKAR.Forest.TerminalGrowth.support_edges", "child": "BKAR.Forest.OrderedGrowth.support_edges", "via": ["solution", "statement"]}
+{"parent": "BKAR.Forest.TerminalGrowth.support_edges", "child": "BKAR.Forest.support_edges", "via": ["solution", "statement"]}
 {"parent": "BKAR.Forest.TerminalGrowth.support_edges", "child": "BKAR_OrderedRemainder", "via": ["solution", "statement"]}
 {"parent": "BKAR.Forest.TerminalGrowth.support_edges", "child": "BKAR_OrderedTerminalGrowth", "via": ["solution", "statement"]}
 {"parent": "BKAR.Forest.TerminalGrowth.support_edges_eq_toFinset_emptyStart", "child": "BKAR.Forest.TerminalGrowth.support_edges_eq_toFinset_of_initial_edges_eq_empty", "via": ["solution"]}
@@ -87306,9 +87306,9 @@
 {"parent": "BaconOQEC.actsWithin_mem_span", "child": "BaconOQEC_pauliXZ", "via": ["statement"]}
 {"parent": "BaconOQEC.actsWithin_mem_span", "child": "BaconOQEC_site", "via": ["statement"]}
 {"parent": "BaconOQEC.actsWithin_mem_span", "child": "QAlgorithms_Defs_QECC", "via": ["statement"]}
-{"parent": "BaconOQEC.card_T_S", "child": "BaconOQEC_InCS", "via": ["statement"]}
-{"parent": "BaconOQEC.card_T_S", "child": "BaconOQEC_InT", "via": ["statement"]}
-{"parent": "BaconOQEC.card_T_S", "child": "BaconOQEC_SGroup", "via": ["statement"]}
+{"parent": "BaconOQEC.card_T_S", "child": "BaconOQEC_InCS", "via": ["solution", "statement"]}
+{"parent": "BaconOQEC.card_T_S", "child": "BaconOQEC_InT", "via": ["solution", "statement"]}
+{"parent": "BaconOQEC.card_T_S", "child": "BaconOQEC_SGroup", "via": ["solution", "statement"]}
 {"parent": "BaconOQEC.centralizer_T", "child": "BaconOQEC_InT", "via": ["statement"]}
 {"parent": "BaconOQEC.centralizer_T", "child": "BaconOQEC_SGroup", "via": ["statement"]}
 {"parent": "BaconOQEC.centralizer_T", "child": "BaconOQEC_symp", "via": ["statement"]}
@@ -96267,12 +96267,12 @@
 {"parent": "BanditExpDesign.ec_11", "child": "BanditPolicy", "via": ["statement"]}
 {"parent": "BanditExpDesign.ec_11", "child": "StochasticBandit", "via": ["statement"]}
 {"parent": "BanditExpDesign.ec_12", "child": "BanditExpDesign_EXP3EG", "via": ["solution", "statement"]}
-{"parent": "BanditExpDesign.ec_7", "child": "BanditExpDesign_EXP3EG", "via": ["statement"]}
-{"parent": "BanditExpDesign.ec_7", "child": "BanditPolicy", "via": ["statement"]}
-{"parent": "BanditExpDesign.ec_7", "child": "StochasticBandit", "via": ["statement"]}
-{"parent": "BanditExpDesign.increment_bound", "child": "BanditExpDesign_EXP3EG", "via": ["statement"]}
-{"parent": "BanditExpDesign.increment_bound", "child": "BanditPolicy", "via": ["statement"]}
-{"parent": "BanditExpDesign.increment_bound", "child": "StochasticBandit", "via": ["statement"]}
+{"parent": "BanditExpDesign.ec_7", "child": "BanditExpDesign_EXP3EG", "via": ["solution", "statement"]}
+{"parent": "BanditExpDesign.ec_7", "child": "BanditPolicy", "via": ["solution", "statement"]}
+{"parent": "BanditExpDesign.ec_7", "child": "StochasticBandit", "via": ["solution", "statement"]}
+{"parent": "BanditExpDesign.increment_bound", "child": "BanditExpDesign_EXP3EG", "via": ["solution", "statement"]}
+{"parent": "BanditExpDesign.increment_bound", "child": "BanditPolicy", "via": ["solution", "statement"]}
+{"parent": "BanditExpDesign.increment_bound", "child": "StochasticBandit", "via": ["solution", "statement"]}
 {"parent": "BanditExpDesign.ipw_martingale", "child": "BanditExpDesign_EXP3EG", "via": ["statement"]}
 {"parent": "BanditExpDesign.ipw_martingale", "child": "BanditPolicy", "via": ["statement"]}
 {"parent": "BanditExpDesign.ipw_martingale", "child": "StochasticBandit", "via": ["statement"]}
@@ -96282,9 +96282,9 @@
 {"parent": "BanditExpDesign.unbiased", "child": "BanditExpDesign_EXP3EG", "via": ["statement"]}
 {"parent": "BanditExpDesign.unbiased", "child": "BanditPolicy", "via": ["statement"]}
 {"parent": "BanditExpDesign.unbiased", "child": "StochasticBandit", "via": ["statement"]}
-{"parent": "BanditExpDesign.variance_proxy_bound", "child": "BanditExpDesign_EXP3EG", "via": ["statement"]}
-{"parent": "BanditExpDesign.variance_proxy_bound", "child": "BanditPolicy", "via": ["statement"]}
-{"parent": "BanditExpDesign.variance_proxy_bound", "child": "StochasticBandit", "via": ["statement"]}
+{"parent": "BanditExpDesign.variance_proxy_bound", "child": "BanditExpDesign_EXP3EG", "via": ["solution", "statement"]}
+{"parent": "BanditExpDesign.variance_proxy_bound", "child": "BanditPolicy", "via": ["solution", "statement"]}
+{"parent": "BanditExpDesign.variance_proxy_bound", "child": "StochasticBandit", "via": ["solution", "statement"]}
 {"parent": "BanditExpDesign_EXP3EG", "child": "BanditPolicy", "via": ["statement"]}
 {"parent": "BanditExpDesign_EXP3EG", "child": "StochasticBandit", "via": ["statement"]}
 {"parent": "BanditGD.Regret.eq_10", "child": "BanditGD_Regret_Setting", "via": ["solution", "statement"]}
@@ -96929,7 +96929,7 @@
 {"parent": "BatchStabilizer.Learning.lemma_4_4", "child": "BatchStabilizer_Learning_Target", "via": ["statement"]}
 {"parent": "BatchStabilizer.Learning.lemma_5_2", "child": "BatchStabilizer_Learning_Target", "via": ["statement"]}
 {"parent": "BatchStabilizer.Learning.lemma_5_4", "child": "BatchStabilizer_Learning_Target", "via": ["statement"]}
-{"parent": "BatchStabilizer.Learning.lemma_5_8", "child": "BatchStabilizer_Learning_Target", "via": ["statement"]}
+{"parent": "BatchStabilizer.Learning.lemma_5_8", "child": "BatchStabilizer_Learning_Target", "via": ["solution", "statement"]}
 {"parent": "BatchStabilizer.Learning.lemma_6_1", "child": "BatchStabilizer_Learning_Algorithms", "via": ["statement"]}
 {"parent": "BatchStabilizer.Learning.lemma_6_2", "child": "BatchStabilizer_Learning_Algorithms", "via": ["statement"]}
 {"parent": "BatchStabilizer.Learning.lemma_6_3", "child": "BatchStabilizer_Learning_Algorithms", "via": ["statement"]}
@@ -97160,16 +97160,16 @@
 {"parent": "BauerleRiederMDP.LPDuality.theorem_7_5_8", "child": "MDPFinance_LPDuality_LP", "via": ["solution", "statement"]}
 {"parent": "BauerleRiederMDP.LPDuality.theorem_7_5_8", "child": "MDPFinance_LPDuality_Model", "via": ["solution", "statement"]}
 {"parent": "BauerleRiederMDP.LPDuality.theorem_7_5_8", "child": "MDPFinance_LPDuality_Value", "via": ["solution", "statement"]}
-{"parent": "BauerleRiederMDP.LQ.Supplement.theorem_10_3_3", "child": "BauerleRiederMDP_LQ_Supplement_IsRelRankStoppingTime", "via": ["statement"]}
-{"parent": "BauerleRiederMDP.LQ.Supplement.theorem_10_3_3", "child": "BauerleRiederMDP_LQ_Supplement_secretaryH", "via": ["statement"]}
-{"parent": "BauerleRiederMDP.LQ.Supplement.theorem_10_3_3", "child": "BauerleRiederMDP_LQ_Supplement_secretaryKstar", "via": ["statement"]}
-{"parent": "BauerleRiederMDP.LQ.Supplement.theorem_10_3_3", "child": "BauerleRiederMDP_LQ_Supplement_secretaryRule", "via": ["statement"]}
-{"parent": "BauerleRiederMDP.LQ.Supplement.theorem_10_3_3", "child": "BauerleRiederMDP_LQ_Supplement_secretarySuccessProb", "via": ["statement"]}
-{"parent": "BauerleRiederMDP.LQ.Supplement.theorem_10_3_4", "child": "BauerleRiederMDP_LQ_Supplement_BayesStopping", "via": ["statement"]}
-{"parent": "BauerleRiederMDP.LQ.Supplement.theorem_10_3_4", "child": "BauerleRiederMDP_LQ_Supplement_BayesStopping_J", "via": ["statement"]}
-{"parent": "BauerleRiederMDP.LQ.Supplement.theorem_10_3_4", "child": "BauerleRiederMDP_LQ_Supplement_BayesStopping_cThr", "via": ["statement"]}
-{"parent": "BauerleRiederMDP.LQ.Supplement.theorem_10_3_4", "child": "BauerleRiederMDP_LQ_Supplement_BayesStopping_mdp", "via": ["statement"]}
-{"parent": "BauerleRiederMDP.LQ.Supplement.theorem_10_3_4", "child": "BauerleRiederMDP_LQ_Supplement_LROrder", "via": ["statement"]}
+{"parent": "BauerleRiederMDP.LQ.Supplement.theorem_10_3_3", "child": "BauerleRiederMDP_LQ_Supplement_IsRelRankStoppingTime", "via": ["solution", "statement"]}
+{"parent": "BauerleRiederMDP.LQ.Supplement.theorem_10_3_3", "child": "BauerleRiederMDP_LQ_Supplement_secretaryH", "via": ["solution", "statement"]}
+{"parent": "BauerleRiederMDP.LQ.Supplement.theorem_10_3_3", "child": "BauerleRiederMDP_LQ_Supplement_secretaryKstar", "via": ["solution", "statement"]}
+{"parent": "BauerleRiederMDP.LQ.Supplement.theorem_10_3_3", "child": "BauerleRiederMDP_LQ_Supplement_secretaryRule", "via": ["solution", "statement"]}
+{"parent": "BauerleRiederMDP.LQ.Supplement.theorem_10_3_3", "child": "BauerleRiederMDP_LQ_Supplement_secretarySuccessProb", "via": ["solution", "statement"]}
+{"parent": "BauerleRiederMDP.LQ.Supplement.theorem_10_3_4", "child": "BauerleRiederMDP_LQ_Supplement_BayesStopping", "via": ["solution", "statement"]}
+{"parent": "BauerleRiederMDP.LQ.Supplement.theorem_10_3_4", "child": "BauerleRiederMDP_LQ_Supplement_BayesStopping_J", "via": ["solution", "statement"]}
+{"parent": "BauerleRiederMDP.LQ.Supplement.theorem_10_3_4", "child": "BauerleRiederMDP_LQ_Supplement_BayesStopping_cThr", "via": ["solution", "statement"]}
+{"parent": "BauerleRiederMDP.LQ.Supplement.theorem_10_3_4", "child": "BauerleRiederMDP_LQ_Supplement_BayesStopping_mdp", "via": ["solution", "statement"]}
+{"parent": "BauerleRiederMDP.LQ.Supplement.theorem_10_3_4", "child": "BauerleRiederMDP_LQ_Supplement_LROrder", "via": ["solution", "statement"]}
 {"parent": "BauerleRiederMDP.LQ.Supplement.theorem_2_3_12", "child": "BauerleRiederMDP_FiniteHorizon_IntegrabilityAssumption", "via": ["statement"]}
 {"parent": "BauerleRiederMDP.LQ.Supplement.theorem_2_3_12", "child": "BauerleRiederMDP_FiniteHorizon_IsOptimal", "via": ["statement"]}
 {"parent": "BauerleRiederMDP.LQ.Supplement.theorem_2_3_12", "child": "BauerleRiederMDP_FiniteHorizon_Policy", "via": ["statement"]}
@@ -97206,28 +97206,28 @@
 {"parent": "BauerleRiederMDP.LQ.Supplement.theorem_2_4_10", "child": "MDPFinance_Contracting_Bounding", "via": ["statement"]}
 {"parent": "BauerleRiederMDP.LQ.Supplement.theorem_2_4_10", "child": "MDPFinance_Contracting_LsSet", "via": ["statement"]}
 {"parent": "BauerleRiederMDP.LQ.Supplement.theorem_2_4_10", "child": "MDPFinance_Contracting_Model", "via": ["statement"]}
-{"parent": "BauerleRiederMDP.LQ.Supplement.theorem_2_4_23", "child": "BauerleRiederMDP_ConvexModels_ConcaveOnVia", "via": ["statement"]}
-{"parent": "BauerleRiederMDP.LQ.Supplement.theorem_2_4_23", "child": "BauerleRiederMDP_ConvexModels_ConvexOnVia", "via": ["statement"]}
-{"parent": "BauerleRiederMDP.LQ.Supplement.theorem_2_4_23", "child": "BauerleRiederMDP_FiniteHorizon_IntegrabilityAssumption", "via": ["statement"]}
-{"parent": "BauerleRiederMDP.LQ.Supplement.theorem_2_4_23", "child": "BauerleRiederMDP_FiniteHorizon_IsOptimal", "via": ["statement"]}
-{"parent": "BauerleRiederMDP.LQ.Supplement.theorem_2_4_23", "child": "BauerleRiederMDP_FiniteHorizon_IsUpperBoundingFunction", "via": ["statement"]}
-{"parent": "BauerleRiederMDP.LQ.Supplement.theorem_2_4_23", "child": "BauerleRiederMDP_FiniteHorizon_Policy", "via": ["statement"]}
-{"parent": "BauerleRiederMDP.LQ.Supplement.theorem_2_4_23", "child": "BauerleRiederMDP_FiniteHorizon_StructureAssumption", "via": ["statement"]}
-{"parent": "BauerleRiederMDP.LQ.Supplement.theorem_2_4_23", "child": "BauerleRiederMDP_FiniteHorizon_TWellDefined", "via": ["statement"]}
-{"parent": "BauerleRiederMDP.LQ.Supplement.theorem_2_4_23", "child": "BauerleRiederMDP_FiniteHorizon_V", "via": ["statement"]}
-{"parent": "BauerleRiederMDP.LQ.Supplement.theorem_2_4_23", "child": "BauerleRiederMDP_FiniteHorizon_Vpi", "via": ["statement"]}
-{"parent": "BauerleRiederMDP.LQ.Supplement.theorem_2_4_23", "child": "BauerleRiederMDP_FiniteHorizon_deltaN", "via": ["statement"]}
-{"parent": "BauerleRiederMDP.LQ.Supplement.theorem_2_4_23", "child": "BauerleRiederMDP_FiniteHorizon_markovRule", "via": ["statement"]}
-{"parent": "BauerleRiederMDP.LQ.Supplement.theorem_2_4_23", "child": "BauerleRiederMDP_FiniteHorizon_pathKernel", "via": ["statement"]}
-{"parent": "BauerleRiederMDP.LQ.Supplement.theorem_2_4_23", "child": "BauerleRiederMDP_FiniteHorizon_pathReward", "via": ["statement"]}
-{"parent": "BauerleRiederMDP.LQ.Supplement.theorem_2_4_23", "child": "BauerleRiederMDP_FiniteHorizon_stepKernel", "via": ["statement"]}
-{"parent": "BauerleRiederMDP.LQ.Supplement.theorem_2_4_23", "child": "BauerleRiederMDP_LQ_Supplement_KernelOrderLE", "via": ["statement"]}
-{"parent": "BauerleRiederMDP.LQ.Supplement.theorem_2_4_23", "child": "MDPFinance_Bellman_History", "via": ["statement"]}
-{"parent": "BauerleRiederMDP.LQ.Supplement.theorem_2_4_23", "child": "MDPFinance_Bellman_Model", "via": ["statement"]}
-{"parent": "BauerleRiederMDP.LQ.Supplement.theorem_2_4_23", "child": "MDPFinance_Bellman_Operators", "via": ["statement"]}
-{"parent": "BauerleRiederMDP.LQ.Supplement.theorem_2_4_23", "child": "MDPFinance_Bellman_Policy", "via": ["statement"]}
-{"parent": "BauerleRiederMDP.LQ.Supplement.theorem_2_4_23", "child": "MDPFinance_Contracting_Bounding", "via": ["statement"]}
-{"parent": "BauerleRiederMDP.LQ.Supplement.theorem_2_4_23", "child": "MDPFinance_Contracting_Model", "via": ["statement"]}
+{"parent": "BauerleRiederMDP.LQ.Supplement.theorem_2_4_23", "child": "BauerleRiederMDP_ConvexModels_ConcaveOnVia", "via": ["solution", "statement"]}
+{"parent": "BauerleRiederMDP.LQ.Supplement.theorem_2_4_23", "child": "BauerleRiederMDP_ConvexModels_ConvexOnVia", "via": ["solution", "statement"]}
+{"parent": "BauerleRiederMDP.LQ.Supplement.theorem_2_4_23", "child": "BauerleRiederMDP_FiniteHorizon_IntegrabilityAssumption", "via": ["solution", "statement"]}
+{"parent": "BauerleRiederMDP.LQ.Supplement.theorem_2_4_23", "child": "BauerleRiederMDP_FiniteHorizon_IsOptimal", "via": ["solution", "statement"]}
+{"parent": "BauerleRiederMDP.LQ.Supplement.theorem_2_4_23", "child": "BauerleRiederMDP_FiniteHorizon_IsUpperBoundingFunction", "via": ["solution", "statement"]}
+{"parent": "BauerleRiederMDP.LQ.Supplement.theorem_2_4_23", "child": "BauerleRiederMDP_FiniteHorizon_Policy", "via": ["solution", "statement"]}
+{"parent": "BauerleRiederMDP.LQ.Supplement.theorem_2_4_23", "child": "BauerleRiederMDP_FiniteHorizon_StructureAssumption", "via": ["solution", "statement"]}
+{"parent": "BauerleRiederMDP.LQ.Supplement.theorem_2_4_23", "child": "BauerleRiederMDP_FiniteHorizon_TWellDefined", "via": ["solution", "statement"]}
+{"parent": "BauerleRiederMDP.LQ.Supplement.theorem_2_4_23", "child": "BauerleRiederMDP_FiniteHorizon_V", "via": ["solution", "statement"]}
+{"parent": "BauerleRiederMDP.LQ.Supplement.theorem_2_4_23", "child": "BauerleRiederMDP_FiniteHorizon_Vpi", "via": ["solution", "statement"]}
+{"parent": "BauerleRiederMDP.LQ.Supplement.theorem_2_4_23", "child": "BauerleRiederMDP_FiniteHorizon_deltaN", "via": ["solution", "statement"]}
+{"parent": "BauerleRiederMDP.LQ.Supplement.theorem_2_4_23", "child": "BauerleRiederMDP_FiniteHorizon_markovRule", "via": ["solution", "statement"]}
+{"parent": "BauerleRiederMDP.LQ.Supplement.theorem_2_4_23", "child": "BauerleRiederMDP_FiniteHorizon_pathKernel", "via": ["solution", "statement"]}
+{"parent": "BauerleRiederMDP.LQ.Supplement.theorem_2_4_23", "child": "BauerleRiederMDP_FiniteHorizon_pathReward", "via": ["solution", "statement"]}
+{"parent": "BauerleRiederMDP.LQ.Supplement.theorem_2_4_23", "child": "BauerleRiederMDP_FiniteHorizon_stepKernel", "via": ["solution", "statement"]}
+{"parent": "BauerleRiederMDP.LQ.Supplement.theorem_2_4_23", "child": "BauerleRiederMDP_LQ_Supplement_KernelOrderLE", "via": ["solution", "statement"]}
+{"parent": "BauerleRiederMDP.LQ.Supplement.theorem_2_4_23", "child": "MDPFinance_Bellman_History", "via": ["solution", "statement"]}
+{"parent": "BauerleRiederMDP.LQ.Supplement.theorem_2_4_23", "child": "MDPFinance_Bellman_Model", "via": ["solution", "statement"]}
+{"parent": "BauerleRiederMDP.LQ.Supplement.theorem_2_4_23", "child": "MDPFinance_Bellman_Operators", "via": ["solution", "statement"]}
+{"parent": "BauerleRiederMDP.LQ.Supplement.theorem_2_4_23", "child": "MDPFinance_Bellman_Policy", "via": ["solution", "statement"]}
+{"parent": "BauerleRiederMDP.LQ.Supplement.theorem_2_4_23", "child": "MDPFinance_Contracting_Bounding", "via": ["solution", "statement"]}
+{"parent": "BauerleRiederMDP.LQ.Supplement.theorem_2_4_23", "child": "MDPFinance_Contracting_Model", "via": ["solution", "statement"]}
 {"parent": "BauerleRiederMDP.LQ.Supplement.theorem_2_4_6", "child": "BauerleRiederMDP_FiniteHorizon_IntegrabilityAssumption", "via": ["statement"]}
 {"parent": "BauerleRiederMDP.LQ.Supplement.theorem_2_4_6", "child": "BauerleRiederMDP_FiniteHorizon_IsOptimal", "via": ["statement"]}
 {"parent": "BauerleRiederMDP.LQ.Supplement.theorem_2_4_6", "child": "BauerleRiederMDP_FiniteHorizon_IsUpperBoundingFunction", "via": ["statement"]}
@@ -97249,19 +97249,19 @@
 {"parent": "BauerleRiederMDP.LQ.Supplement.theorem_2_4_6", "child": "MDPFinance_Contracting_LsSet", "via": ["statement"]}
 {"parent": "BauerleRiederMDP.LQ.Supplement.theorem_2_4_6", "child": "MDPFinance_Contracting_Model", "via": ["statement"]}
 {"parent": "BauerleRiederMDP.LQ.Supplement.theorem_3_3_1", "child": "BauerleRiederMDP_LQ_Supplement_ConvergesWeaklyInD", "via": ["statement"]}
-{"parent": "BauerleRiederMDP.LQ.Supplement.theorem_4_2_11", "child": "BauerleRiederMDP_LQ_Supplement_TWMarket", "via": ["statement"]}
-{"parent": "BauerleRiederMDP.LQ.Supplement.theorem_4_2_11", "child": "BauerleRiederMDP_LQ_Supplement_TWMarket_D", "via": ["statement"]}
-{"parent": "BauerleRiederMDP.LQ.Supplement.theorem_4_2_11", "child": "BauerleRiederMDP_LQ_Supplement_TWMarket_FM", "via": ["statement"]}
-{"parent": "BauerleRiederMDP.LQ.Supplement.theorem_4_2_11", "child": "BauerleRiederMDP_LQ_Supplement_TWMarket_IsMaximizer", "via": ["statement"]}
-{"parent": "BauerleRiederMDP.LQ.Supplement.theorem_4_2_11", "child": "BauerleRiederMDP_LQ_Supplement_TWMarket_IsPolicy", "via": ["statement"]}
-{"parent": "BauerleRiederMDP.LQ.Supplement.theorem_4_2_11", "child": "BauerleRiederMDP_LQ_Supplement_TWMarket_V", "via": ["statement"]}
-{"parent": "BauerleRiederMDP.LQ.Supplement.theorem_4_2_11", "child": "BauerleRiederMDP_LQ_Supplement_TWMarket_Vpi", "via": ["statement"]}
-{"parent": "BauerleRiederMDP.LQ.Supplement.theorem_4_2_11", "child": "BauerleRiederMDP_LQ_Supplement_TWMarket_bellmanQ", "via": ["statement"]}
-{"parent": "BauerleRiederMDP.LQ.Supplement.theorem_4_2_11", "child": "BauerleRiederMDP_LQ_Supplement_TWMarket_powerValue", "via": ["statement"]}
-{"parent": "BauerleRiederMDP.LQ.Supplement.theorem_4_2_11", "child": "BauerleRiederMDP_LQ_Supplement_TWMarket_wealth", "via": ["statement"]}
-{"parent": "BauerleRiederMDP.LQ.Supplement.theorem_4_2_11", "child": "BauerleRiederMDP_NoArbitrage_IsUtilityFunction", "via": ["statement"]}
-{"parent": "BauerleRiederMDP.LQ.Supplement.theorem_4_2_11", "child": "BauerleRiederMDP_PartialObs_S0", "via": ["statement"]}
-{"parent": "BauerleRiederMDP.LQ.Supplement.theorem_4_2_11", "child": "BauerleRiederMDP_RegimeSwitching_eint", "via": ["statement"]}
+{"parent": "BauerleRiederMDP.LQ.Supplement.theorem_4_2_11", "child": "BauerleRiederMDP_LQ_Supplement_TWMarket", "via": ["solution", "statement"]}
+{"parent": "BauerleRiederMDP.LQ.Supplement.theorem_4_2_11", "child": "BauerleRiederMDP_LQ_Supplement_TWMarket_D", "via": ["solution", "statement"]}
+{"parent": "BauerleRiederMDP.LQ.Supplement.theorem_4_2_11", "child": "BauerleRiederMDP_LQ_Supplement_TWMarket_FM", "via": ["solution", "statement"]}
+{"parent": "BauerleRiederMDP.LQ.Supplement.theorem_4_2_11", "child": "BauerleRiederMDP_LQ_Supplement_TWMarket_IsMaximizer", "via": ["solution", "statement"]}
+{"parent": "BauerleRiederMDP.LQ.Supplement.theorem_4_2_11", "child": "BauerleRiederMDP_LQ_Supplement_TWMarket_IsPolicy", "via": ["solution", "statement"]}
+{"parent": "BauerleRiederMDP.LQ.Supplement.theorem_4_2_11", "child": "BauerleRiederMDP_LQ_Supplement_TWMarket_V", "via": ["solution", "statement"]}
+{"parent": "BauerleRiederMDP.LQ.Supplement.theorem_4_2_11", "child": "BauerleRiederMDP_LQ_Supplement_TWMarket_Vpi", "via": ["solution", "statement"]}
+{"parent": "BauerleRiederMDP.LQ.Supplement.theorem_4_2_11", "child": "BauerleRiederMDP_LQ_Supplement_TWMarket_bellmanQ", "via": ["solution", "statement"]}
+{"parent": "BauerleRiederMDP.LQ.Supplement.theorem_4_2_11", "child": "BauerleRiederMDP_LQ_Supplement_TWMarket_powerValue", "via": ["solution", "statement"]}
+{"parent": "BauerleRiederMDP.LQ.Supplement.theorem_4_2_11", "child": "BauerleRiederMDP_LQ_Supplement_TWMarket_wealth", "via": ["solution", "statement"]}
+{"parent": "BauerleRiederMDP.LQ.Supplement.theorem_4_2_11", "child": "BauerleRiederMDP_NoArbitrage_IsUtilityFunction", "via": ["solution", "statement"]}
+{"parent": "BauerleRiederMDP.LQ.Supplement.theorem_4_2_11", "child": "BauerleRiederMDP_PartialObs_S0", "via": ["solution", "statement"]}
+{"parent": "BauerleRiederMDP.LQ.Supplement.theorem_4_2_11", "child": "BauerleRiederMDP_RegimeSwitching_eint", "via": ["solution", "statement"]}
 {"parent": "BauerleRiederMDP.LQ.Supplement.theorem_4_2_2", "child": "BauerleRiederMDP_LQ_Supplement_TWMarket", "via": ["statement"]}
 {"parent": "BauerleRiederMDP.LQ.Supplement.theorem_4_2_2", "child": "BauerleRiederMDP_LQ_Supplement_TWMarket_D", "via": ["statement"]}
 {"parent": "BauerleRiederMDP.LQ.Supplement.theorem_4_2_2", "child": "BauerleRiederMDP_LQ_Supplement_TWMarket_FM", "via": ["statement"]}
@@ -97274,18 +97274,18 @@
 {"parent": "BauerleRiederMDP.LQ.Supplement.theorem_4_2_2", "child": "BauerleRiederMDP_NoArbitrage_IsUtilityFunction", "via": ["statement"]}
 {"parent": "BauerleRiederMDP.LQ.Supplement.theorem_4_2_2", "child": "BauerleRiederMDP_PartialObs_S0", "via": ["statement"]}
 {"parent": "BauerleRiederMDP.LQ.Supplement.theorem_4_2_2", "child": "BauerleRiederMDP_RegimeSwitching_eint", "via": ["statement"]}
-{"parent": "BauerleRiederMDP.LQ.Supplement.theorem_4_2_4", "child": "BauerleRiederMDP_LQ_Supplement_TWMarket", "via": ["statement"]}
-{"parent": "BauerleRiederMDP.LQ.Supplement.theorem_4_2_4", "child": "BauerleRiederMDP_LQ_Supplement_TWMarket_D", "via": ["statement"]}
-{"parent": "BauerleRiederMDP.LQ.Supplement.theorem_4_2_4", "child": "BauerleRiederMDP_LQ_Supplement_TWMarket_FM", "via": ["statement"]}
-{"parent": "BauerleRiederMDP.LQ.Supplement.theorem_4_2_4", "child": "BauerleRiederMDP_LQ_Supplement_TWMarket_IsMaximizer", "via": ["statement"]}
-{"parent": "BauerleRiederMDP.LQ.Supplement.theorem_4_2_4", "child": "BauerleRiederMDP_LQ_Supplement_TWMarket_IsPolicy", "via": ["statement"]}
-{"parent": "BauerleRiederMDP.LQ.Supplement.theorem_4_2_4", "child": "BauerleRiederMDP_LQ_Supplement_TWMarket_V", "via": ["statement"]}
-{"parent": "BauerleRiederMDP.LQ.Supplement.theorem_4_2_4", "child": "BauerleRiederMDP_LQ_Supplement_TWMarket_Vpi", "via": ["statement"]}
-{"parent": "BauerleRiederMDP.LQ.Supplement.theorem_4_2_4", "child": "BauerleRiederMDP_LQ_Supplement_TWMarket_bellmanQ", "via": ["statement"]}
-{"parent": "BauerleRiederMDP.LQ.Supplement.theorem_4_2_4", "child": "BauerleRiederMDP_LQ_Supplement_TWMarket_wealth", "via": ["statement"]}
-{"parent": "BauerleRiederMDP.LQ.Supplement.theorem_4_2_4", "child": "BauerleRiederMDP_NoArbitrage_IsUtilityFunction", "via": ["statement"]}
-{"parent": "BauerleRiederMDP.LQ.Supplement.theorem_4_2_4", "child": "BauerleRiederMDP_PartialObs_S0", "via": ["statement"]}
-{"parent": "BauerleRiederMDP.LQ.Supplement.theorem_4_2_4", "child": "BauerleRiederMDP_RegimeSwitching_eint", "via": ["statement"]}
+{"parent": "BauerleRiederMDP.LQ.Supplement.theorem_4_2_4", "child": "BauerleRiederMDP_LQ_Supplement_TWMarket", "via": ["solution", "statement"]}
+{"parent": "BauerleRiederMDP.LQ.Supplement.theorem_4_2_4", "child": "BauerleRiederMDP_LQ_Supplement_TWMarket_D", "via": ["solution", "statement"]}
+{"parent": "BauerleRiederMDP.LQ.Supplement.theorem_4_2_4", "child": "BauerleRiederMDP_LQ_Supplement_TWMarket_FM", "via": ["solution", "statement"]}
+{"parent": "BauerleRiederMDP.LQ.Supplement.theorem_4_2_4", "child": "BauerleRiederMDP_LQ_Supplement_TWMarket_IsMaximizer", "via": ["solution", "statement"]}
+{"parent": "BauerleRiederMDP.LQ.Supplement.theorem_4_2_4", "child": "BauerleRiederMDP_LQ_Supplement_TWMarket_IsPolicy", "via": ["solution", "statement"]}
+{"parent": "BauerleRiederMDP.LQ.Supplement.theorem_4_2_4", "child": "BauerleRiederMDP_LQ_Supplement_TWMarket_V", "via": ["solution", "statement"]}
+{"parent": "BauerleRiederMDP.LQ.Supplement.theorem_4_2_4", "child": "BauerleRiederMDP_LQ_Supplement_TWMarket_Vpi", "via": ["solution", "statement"]}
+{"parent": "BauerleRiederMDP.LQ.Supplement.theorem_4_2_4", "child": "BauerleRiederMDP_LQ_Supplement_TWMarket_bellmanQ", "via": ["solution", "statement"]}
+{"parent": "BauerleRiederMDP.LQ.Supplement.theorem_4_2_4", "child": "BauerleRiederMDP_LQ_Supplement_TWMarket_wealth", "via": ["solution", "statement"]}
+{"parent": "BauerleRiederMDP.LQ.Supplement.theorem_4_2_4", "child": "BauerleRiederMDP_NoArbitrage_IsUtilityFunction", "via": ["solution", "statement"]}
+{"parent": "BauerleRiederMDP.LQ.Supplement.theorem_4_2_4", "child": "BauerleRiederMDP_PartialObs_S0", "via": ["solution", "statement"]}
+{"parent": "BauerleRiederMDP.LQ.Supplement.theorem_4_2_4", "child": "BauerleRiederMDP_RegimeSwitching_eint", "via": ["solution", "statement"]}
 {"parent": "BauerleRiederMDP.LQ.Supplement.theorem_5_4_10", "child": "BauerleRiederMDP_LQ_Supplement_BayesModel", "via": ["statement"]}
 {"parent": "BauerleRiederMDP.LQ.Supplement.theorem_5_4_10", "child": "BauerleRiederMDP_LQ_Supplement_BayesModel_IntegrabilityAssumption", "via": ["statement"]}
 {"parent": "BauerleRiederMDP.LQ.Supplement.theorem_5_4_10", "child": "BauerleRiederMDP_LQ_Supplement_BayesModel_IsPolicy", "via": ["statement"]}
@@ -97360,11 +97360,11 @@
 {"parent": "BauerleRiederMDP.LQ.Supplement.theorem_5_4_8", "child": "MDPFinance_Bellman_Model", "via": ["statement"]}
 {"parent": "BauerleRiederMDP.LQ.Supplement.theorem_5_4_8", "child": "MDPFinance_Bellman_Operators", "via": ["statement"]}
 {"parent": "BauerleRiederMDP.LQ.Supplement.theorem_5_4_8", "child": "MDPFinance_Bellman_Policy", "via": ["statement"]}
-{"parent": "BauerleRiederMDP.LQ.Supplement.theorem_6_1_5", "child": "BauerleRiederMDP_LQ_Supplement_BinomBayes", "via": ["statement"]}
-{"parent": "BauerleRiederMDP.LQ.Supplement.theorem_6_1_5", "child": "BauerleRiederMDP_LQ_Supplement_BinomBayes_Phi", "via": ["statement"]}
-{"parent": "BauerleRiederMDP.LQ.Supplement.theorem_6_1_5", "child": "BauerleRiederMDP_LQ_Supplement_BinomBayes_dSeq", "via": ["statement"]}
-{"parent": "BauerleRiederMDP.LQ.Supplement.theorem_6_1_5", "child": "BauerleRiederMDP_LQ_Supplement_BinomBayes_obj", "via": ["statement"]}
-{"parent": "BauerleRiederMDP.LQ.Supplement.theorem_6_1_5", "child": "BauerleRiederMDP_LQ_Supplement_BinomBayes_posterior", "via": ["statement"]}
+{"parent": "BauerleRiederMDP.LQ.Supplement.theorem_6_1_5", "child": "BauerleRiederMDP_LQ_Supplement_BinomBayes", "via": ["solution", "statement"]}
+{"parent": "BauerleRiederMDP.LQ.Supplement.theorem_6_1_5", "child": "BauerleRiederMDP_LQ_Supplement_BinomBayes_Phi", "via": ["solution", "statement"]}
+{"parent": "BauerleRiederMDP.LQ.Supplement.theorem_6_1_5", "child": "BauerleRiederMDP_LQ_Supplement_BinomBayes_dSeq", "via": ["solution", "statement"]}
+{"parent": "BauerleRiederMDP.LQ.Supplement.theorem_6_1_5", "child": "BauerleRiederMDP_LQ_Supplement_BinomBayes_obj", "via": ["solution", "statement"]}
+{"parent": "BauerleRiederMDP.LQ.Supplement.theorem_6_1_5", "child": "BauerleRiederMDP_LQ_Supplement_BinomBayes_posterior", "via": ["solution", "statement"]}
 {"parent": "BauerleRiederMDP.LQ.Supplement.theorem_6_1_7", "child": "BauerleRiederMDP_LQ_Supplement_AtildePos", "via": ["statement"]}
 {"parent": "BauerleRiederMDP.LQ.Supplement.theorem_6_1_7", "child": "BauerleRiederMDP_LQ_Supplement_dLog", "via": ["statement"]}
 {"parent": "BauerleRiederMDP.LQ.Supplement.theorem_6_1_7", "child": "BauerleRiederMDP_LQ_Supplement_logObj", "via": ["statement"]}
@@ -97383,57 +97383,57 @@
 {"parent": "BauerleRiederMDP.LQ.Supplement.theorem_6_1_7", "child": "BauerleRiederMDP_PartialObs_twValue", "via": ["statement"]}
 {"parent": "BauerleRiederMDP.LQ.Supplement.theorem_6_1_7", "child": "BauerleRiederMDP_PartialObs_wealth", "via": ["statement"]}
 {"parent": "BauerleRiederMDP.LQ.Supplement.theorem_6_1_7", "child": "BauerleRiederMDP_RegimeSwitching_eint", "via": ["statement"]}
-{"parent": "BauerleRiederMDP.LQ.Supplement.theorem_6_2_2", "child": "BauerleRiederMDP_LQ_Supplement_qpValue", "via": ["statement"]}
-{"parent": "BauerleRiederMDP.LQ.Supplement.theorem_6_2_2", "child": "BauerleRiederMDP_PartialObs_Cmat", "via": ["statement"]}
-{"parent": "BauerleRiederMDP.LQ.Supplement.theorem_6_2_2", "child": "BauerleRiederMDP_PartialObs_FM62", "via": ["statement"]}
-{"parent": "BauerleRiederMDP.LQ.Supplement.theorem_6_2_2", "child": "BauerleRiederMDP_PartialObs_Market", "via": ["statement"]}
-{"parent": "BauerleRiederMDP.LQ.Supplement.theorem_6_2_2", "child": "BauerleRiederMDP_PartialObs_Market_Phi", "via": ["statement"]}
-{"parent": "BauerleRiederMDP.LQ.Supplement.theorem_6_2_2", "child": "BauerleRiederMDP_PartialObs_Market_filter", "via": ["statement"]}
-{"parent": "BauerleRiederMDP.LQ.Supplement.theorem_6_2_2", "child": "BauerleRiederMDP_PartialObs_Market_returnLaw", "via": ["statement"]}
-{"parent": "BauerleRiederMDP.LQ.Supplement.theorem_6_2_2", "child": "BauerleRiederMDP_PartialObs_S0", "via": ["statement"]}
-{"parent": "BauerleRiederMDP.LQ.Supplement.theorem_6_2_2", "child": "BauerleRiederMDP_PartialObs_dSeq", "via": ["statement"]}
-{"parent": "BauerleRiederMDP.LQ.Supplement.theorem_6_2_2", "child": "BauerleRiederMDP_PartialObs_dUnder", "via": ["statement"]}
-{"parent": "BauerleRiederMDP.LQ.Supplement.theorem_6_2_2", "child": "BauerleRiederMDP_PartialObs_ell", "via": ["statement"]}
-{"parent": "BauerleRiederMDP.LQ.Supplement.theorem_6_2_2", "child": "BauerleRiederMDP_PartialObs_markovStrategy", "via": ["statement"]}
-{"parent": "BauerleRiederMDP.LQ.Supplement.theorem_6_2_2", "child": "BauerleRiederMDP_PartialObs_markovWealth", "via": ["statement"]}
-{"parent": "BauerleRiederMDP.LQ.Supplement.theorem_6_2_2", "child": "BauerleRiederMDP_PartialObs_wealth", "via": ["statement"]}
+{"parent": "BauerleRiederMDP.LQ.Supplement.theorem_6_2_2", "child": "BauerleRiederMDP_LQ_Supplement_qpValue", "via": ["solution", "statement"]}
+{"parent": "BauerleRiederMDP.LQ.Supplement.theorem_6_2_2", "child": "BauerleRiederMDP_PartialObs_Cmat", "via": ["solution", "statement"]}
+{"parent": "BauerleRiederMDP.LQ.Supplement.theorem_6_2_2", "child": "BauerleRiederMDP_PartialObs_FM62", "via": ["solution", "statement"]}
+{"parent": "BauerleRiederMDP.LQ.Supplement.theorem_6_2_2", "child": "BauerleRiederMDP_PartialObs_Market", "via": ["solution", "statement"]}
+{"parent": "BauerleRiederMDP.LQ.Supplement.theorem_6_2_2", "child": "BauerleRiederMDP_PartialObs_Market_Phi", "via": ["solution", "statement"]}
+{"parent": "BauerleRiederMDP.LQ.Supplement.theorem_6_2_2", "child": "BauerleRiederMDP_PartialObs_Market_filter", "via": ["solution", "statement"]}
+{"parent": "BauerleRiederMDP.LQ.Supplement.theorem_6_2_2", "child": "BauerleRiederMDP_PartialObs_Market_returnLaw", "via": ["solution", "statement"]}
+{"parent": "BauerleRiederMDP.LQ.Supplement.theorem_6_2_2", "child": "BauerleRiederMDP_PartialObs_S0", "via": ["solution", "statement"]}
+{"parent": "BauerleRiederMDP.LQ.Supplement.theorem_6_2_2", "child": "BauerleRiederMDP_PartialObs_dSeq", "via": ["solution", "statement"]}
+{"parent": "BauerleRiederMDP.LQ.Supplement.theorem_6_2_2", "child": "BauerleRiederMDP_PartialObs_dUnder", "via": ["solution", "statement"]}
+{"parent": "BauerleRiederMDP.LQ.Supplement.theorem_6_2_2", "child": "BauerleRiederMDP_PartialObs_ell", "via": ["solution", "statement"]}
+{"parent": "BauerleRiederMDP.LQ.Supplement.theorem_6_2_2", "child": "BauerleRiederMDP_PartialObs_markovStrategy", "via": ["solution", "statement"]}
+{"parent": "BauerleRiederMDP.LQ.Supplement.theorem_6_2_2", "child": "BauerleRiederMDP_PartialObs_markovWealth", "via": ["solution", "statement"]}
+{"parent": "BauerleRiederMDP.LQ.Supplement.theorem_6_2_2", "child": "BauerleRiederMDP_PartialObs_wealth", "via": ["solution", "statement"]}
 {"parent": "BauerleRiederMDP.LQ.Supplement.theorem_7_4_3", "child": "BauerleRiederMDP_LQ_Supplement_ConvergenceAssumptionCNeg", "via": ["statement"]}
 {"parent": "BauerleRiederMDP.LQ.Supplement.theorem_7_4_3", "child": "BauerleRiederMDP_LQ_Supplement_IntegrabilityAssumptionNeg", "via": ["statement"]}
 {"parent": "BauerleRiederMDP.LQ.Supplement.theorem_7_4_3", "child": "BauerleRiederMDP_LQ_Supplement_IsUniversallyMeasurable", "via": ["statement"]}
 {"parent": "BauerleRiederMDP.LQ.Supplement.theorem_7_4_3", "child": "BauerleRiederMDP_LQ_Supplement_epsNeg", "via": ["statement"]}
 {"parent": "BauerleRiederMDP.LQ.Supplement.theorem_7_4_3", "child": "MDPFinance_Contracting_Model", "via": ["statement"]}
 {"parent": "BauerleRiederMDP.LQ.Supplement.theorem_7_4_3", "child": "MDPFinance_Contracting_Value", "via": ["statement"]}
-{"parent": "BauerleRiederMDP.LQ.Supplement.theorem_7_5_1", "child": "BauerleRiederMDP_Contracting_ConvergenceAssumptionC", "via": ["statement"]}
-{"parent": "BauerleRiederMDP.LQ.Supplement.theorem_7_5_1", "child": "MDPFinance_Contracting_Bounding", "via": ["statement"]}
-{"parent": "BauerleRiederMDP.LQ.Supplement.theorem_7_5_1", "child": "MDPFinance_Contracting_Model", "via": ["statement"]}
-{"parent": "BauerleRiederMDP.LQ.Supplement.theorem_7_5_1", "child": "MDPFinance_Contracting_Value", "via": ["statement"]}
-{"parent": "BauerleRiederMDP.LQ.Supplement.theorem_7_6_4", "child": "MDPFinance_InfiniteHorizonApplications_Casino", "via": ["statement"]}
-{"parent": "BauerleRiederMDP.LQ.Supplement.theorem_8_2_1", "child": "BauerleRiederMDP_LQ_Supplement_PDIntegrabilityA", "via": ["statement"]}
-{"parent": "BauerleRiederMDP.LQ.Supplement.theorem_8_2_1", "child": "BauerleRiederMDP_PDMDP_DecisionRule", "via": ["statement"]}
-{"parent": "BauerleRiederMDP.LQ.Supplement.theorem_8_2_1", "child": "BauerleRiederMDP_PDMDP_JumpModel", "via": ["statement"]}
-{"parent": "BauerleRiederMDP.LQ.Supplement.theorem_8_2_1", "child": "BauerleRiederMDP_PDMDP_JumpModel_Vinf", "via": ["statement"]}
-{"parent": "BauerleRiederMDP.LQ.Supplement.theorem_8_2_1", "child": "BauerleRiederMDP_PDMDP_JumpModel_relaxedStage", "via": ["statement"]}
-{"parent": "BauerleRiederMDP.LQ.Supplement.theorem_8_2_1", "child": "BauerleRiederMDP_PDMDP_Model", "via": ["statement"]}
-{"parent": "BauerleRiederMDP.LQ.Supplement.theorem_8_2_1", "child": "BauerleRiederMDP_PDMDP_StageModel", "via": ["statement"]}
-{"parent": "BauerleRiederMDP.LQ.Supplement.theorem_8_2_8", "child": "BauerleRiederMDP_LQ_Supplement_PDIsBounding", "via": ["statement"]}
-{"parent": "BauerleRiederMDP.LQ.Supplement.theorem_8_2_8", "child": "BauerleRiederMDP_PDMDP_ControlFn", "via": ["statement"]}
-{"parent": "BauerleRiederMDP.LQ.Supplement.theorem_8_2_8", "child": "BauerleRiederMDP_PDMDP_DecisionRule", "via": ["statement"]}
-{"parent": "BauerleRiederMDP.LQ.Supplement.theorem_8_2_8", "child": "BauerleRiederMDP_PDMDP_JumpModel", "via": ["statement"]}
-{"parent": "BauerleRiederMDP.LQ.Supplement.theorem_8_2_8", "child": "BauerleRiederMDP_PDMDP_JumpModel_Vinf", "via": ["statement"]}
-{"parent": "BauerleRiederMDP.LQ.Supplement.theorem_8_2_8", "child": "BauerleRiederMDP_PDMDP_JumpModel_relaxedStage", "via": ["statement"]}
-{"parent": "BauerleRiederMDP.LQ.Supplement.theorem_8_2_8", "child": "BauerleRiederMDP_PDMDP_Model", "via": ["statement"]}
-{"parent": "BauerleRiederMDP.LQ.Supplement.theorem_8_2_8", "child": "BauerleRiederMDP_PDMDP_RelaxedControl", "via": ["statement"]}
-{"parent": "BauerleRiederMDP.LQ.Supplement.theorem_8_2_8", "child": "BauerleRiederMDP_PDMDP_StageModel", "via": ["statement"]}
-{"parent": "BauerleRiederMDP.LQ.Supplement.theorem_8_2_8", "child": "MDPFinance_Contracting_Bounding", "via": ["statement"]}
-{"parent": "BauerleRiederMDP.LQ.Supplement.theorem_8_2_8", "child": "MDPFinance_Contracting_Model", "via": ["statement"]}
-{"parent": "BauerleRiederMDP.LQ.Supplement.theorem_8_2_8", "child": "MDPFinance_PDMDP_Core", "via": ["statement"]}
-{"parent": "BauerleRiederMDP.LQ.Supplement.theorem_8_3_2", "child": "BauerleRiederMDP_LQ_Supplement_finiteChainEmbJinf", "via": ["statement"]}
-{"parent": "BauerleRiederMDP.LQ.Supplement.theorem_8_3_2", "child": "BauerleRiederMDP_LQ_Supplement_finiteChainEmbStage", "via": ["statement"]}
-{"parent": "BauerleRiederMDP.LQ.Supplement.theorem_8_3_2", "child": "BauerleRiederMDP_LQ_Supplement_finiteChainIntegrabilityA", "via": ["statement"]}
-{"parent": "BauerleRiederMDP.LQ.Supplement.theorem_8_3_2", "child": "BauerleRiederMDP_PDMDP_DecisionRule", "via": ["statement"]}
-{"parent": "BauerleRiederMDP.LQ.Supplement.theorem_8_3_2", "child": "BauerleRiederMDP_PDMDP_FiniteChain", "via": ["statement"]}
-{"parent": "BauerleRiederMDP.LQ.Supplement.theorem_8_3_2", "child": "BauerleRiederMDP_PDMDP_RateModel", "via": ["statement"]}
-{"parent": "BauerleRiederMDP.LQ.Supplement.theorem_8_3_2", "child": "BauerleRiederMDP_PDMDP_StageModel", "via": ["statement"]}
+{"parent": "BauerleRiederMDP.LQ.Supplement.theorem_7_5_1", "child": "BauerleRiederMDP_Contracting_ConvergenceAssumptionC", "via": ["solution", "statement"]}
+{"parent": "BauerleRiederMDP.LQ.Supplement.theorem_7_5_1", "child": "MDPFinance_Contracting_Bounding", "via": ["solution", "statement"]}
+{"parent": "BauerleRiederMDP.LQ.Supplement.theorem_7_5_1", "child": "MDPFinance_Contracting_Model", "via": ["solution", "statement"]}
+{"parent": "BauerleRiederMDP.LQ.Supplement.theorem_7_5_1", "child": "MDPFinance_Contracting_Value", "via": ["solution", "statement"]}
+{"parent": "BauerleRiederMDP.LQ.Supplement.theorem_7_6_4", "child": "MDPFinance_InfiniteHorizonApplications_Casino", "via": ["solution", "statement"]}
+{"parent": "BauerleRiederMDP.LQ.Supplement.theorem_8_2_1", "child": "BauerleRiederMDP_LQ_Supplement_PDIntegrabilityA", "via": ["solution", "statement"]}
+{"parent": "BauerleRiederMDP.LQ.Supplement.theorem_8_2_1", "child": "BauerleRiederMDP_PDMDP_DecisionRule", "via": ["solution", "statement"]}
+{"parent": "BauerleRiederMDP.LQ.Supplement.theorem_8_2_1", "child": "BauerleRiederMDP_PDMDP_JumpModel", "via": ["solution", "statement"]}
+{"parent": "BauerleRiederMDP.LQ.Supplement.theorem_8_2_1", "child": "BauerleRiederMDP_PDMDP_JumpModel_Vinf", "via": ["solution", "statement"]}
+{"parent": "BauerleRiederMDP.LQ.Supplement.theorem_8_2_1", "child": "BauerleRiederMDP_PDMDP_JumpModel_relaxedStage", "via": ["solution", "statement"]}
+{"parent": "BauerleRiederMDP.LQ.Supplement.theorem_8_2_1", "child": "BauerleRiederMDP_PDMDP_Model", "via": ["solution", "statement"]}
+{"parent": "BauerleRiederMDP.LQ.Supplement.theorem_8_2_1", "child": "BauerleRiederMDP_PDMDP_StageModel", "via": ["solution", "statement"]}
+{"parent": "BauerleRiederMDP.LQ.Supplement.theorem_8_2_8", "child": "BauerleRiederMDP_LQ_Supplement_PDIsBounding", "via": ["solution", "statement"]}
+{"parent": "BauerleRiederMDP.LQ.Supplement.theorem_8_2_8", "child": "BauerleRiederMDP_PDMDP_ControlFn", "via": ["solution", "statement"]}
+{"parent": "BauerleRiederMDP.LQ.Supplement.theorem_8_2_8", "child": "BauerleRiederMDP_PDMDP_DecisionRule", "via": ["solution", "statement"]}
+{"parent": "BauerleRiederMDP.LQ.Supplement.theorem_8_2_8", "child": "BauerleRiederMDP_PDMDP_JumpModel", "via": ["solution", "statement"]}
+{"parent": "BauerleRiederMDP.LQ.Supplement.theorem_8_2_8", "child": "BauerleRiederMDP_PDMDP_JumpModel_Vinf", "via": ["solution", "statement"]}
+{"parent": "BauerleRiederMDP.LQ.Supplement.theorem_8_2_8", "child": "BauerleRiederMDP_PDMDP_JumpModel_relaxedStage", "via": ["solution", "statement"]}
+{"parent": "BauerleRiederMDP.LQ.Supplement.theorem_8_2_8", "child": "BauerleRiederMDP_PDMDP_Model", "via": ["solution", "statement"]}
+{"parent": "BauerleRiederMDP.LQ.Supplement.theorem_8_2_8", "child": "BauerleRiederMDP_PDMDP_RelaxedControl", "via": ["solution", "statement"]}
+{"parent": "BauerleRiederMDP.LQ.Supplement.theorem_8_2_8", "child": "BauerleRiederMDP_PDMDP_StageModel", "via": ["solution", "statement"]}
+{"parent": "BauerleRiederMDP.LQ.Supplement.theorem_8_2_8", "child": "MDPFinance_Contracting_Bounding", "via": ["solution", "statement"]}
+{"parent": "BauerleRiederMDP.LQ.Supplement.theorem_8_2_8", "child": "MDPFinance_Contracting_Model", "via": ["solution", "statement"]}
+{"parent": "BauerleRiederMDP.LQ.Supplement.theorem_8_2_8", "child": "MDPFinance_PDMDP_Core", "via": ["solution", "statement"]}
+{"parent": "BauerleRiederMDP.LQ.Supplement.theorem_8_3_2", "child": "BauerleRiederMDP_LQ_Supplement_finiteChainEmbJinf", "via": ["solution", "statement"]}
+{"parent": "BauerleRiederMDP.LQ.Supplement.theorem_8_3_2", "child": "BauerleRiederMDP_LQ_Supplement_finiteChainEmbStage", "via": ["solution", "statement"]}
+{"parent": "BauerleRiederMDP.LQ.Supplement.theorem_8_3_2", "child": "BauerleRiederMDP_LQ_Supplement_finiteChainIntegrabilityA", "via": ["solution", "statement"]}
+{"parent": "BauerleRiederMDP.LQ.Supplement.theorem_8_3_2", "child": "BauerleRiederMDP_PDMDP_DecisionRule", "via": ["solution", "statement"]}
+{"parent": "BauerleRiederMDP.LQ.Supplement.theorem_8_3_2", "child": "BauerleRiederMDP_PDMDP_FiniteChain", "via": ["solution", "statement"]}
+{"parent": "BauerleRiederMDP.LQ.Supplement.theorem_8_3_2", "child": "BauerleRiederMDP_PDMDP_RateModel", "via": ["solution", "statement"]}
+{"parent": "BauerleRiederMDP.LQ.Supplement.theorem_8_3_2", "child": "BauerleRiederMDP_PDMDP_StageModel", "via": ["solution", "statement"]}
 {"parent": "BauerleRiederMDP.LQ.Supplement.theorem_9_1_1", "child": "BauerleRiederMDP_LQ_Supplement_CIRandom", "via": ["statement"]}
 {"parent": "BauerleRiederMDP.LQ.Supplement.theorem_9_1_1", "child": "BauerleRiederMDP_LQ_Supplement_CIRandom_IsStrategy", "via": ["statement"]}
 {"parent": "BauerleRiederMDP.LQ.Supplement.theorem_9_1_1", "child": "BauerleRiederMDP_LQ_Supplement_CIRandom_markovWealth", "via": ["statement"]}
@@ -97488,23 +97488,23 @@
 {"parent": "BauerleRiederMDP.LQ.Supplement.theorem_9_3_4", "child": "BauerleRiederMDP_PDMDP_StageModel", "via": ["statement"]}
 {"parent": "BauerleRiederMDP.LQ.Supplement.theorem_9_3_4", "child": "BauerleRiederMDP_RegimeSwitching_IsUtilityFunction", "via": ["statement"]}
 {"parent": "BauerleRiederMDP.LQ.Supplement.theorem_9_3_4", "child": "MDPFinance_Contracting_LsSet", "via": ["statement"]}
-{"parent": "BauerleRiederMDP.LQ.Supplement.theorem_9_3_6", "child": "BauerleRiederMDP_LQ_Supplement_JMStrategy", "via": ["statement"]}
-{"parent": "BauerleRiederMDP.LQ.Supplement.theorem_9_3_6", "child": "BauerleRiederMDP_LQ_Supplement_JumpMarket", "via": ["statement"]}
-{"parent": "BauerleRiederMDP.LQ.Supplement.theorem_9_3_6", "child": "BauerleRiederMDP_LQ_Supplement_JumpMarket_Eset", "via": ["statement"]}
-{"parent": "BauerleRiederMDP.LQ.Supplement.theorem_9_3_6", "child": "BauerleRiederMDP_LQ_Supplement_JumpMarket_Jinf", "via": ["statement"]}
-{"parent": "BauerleRiederMDP.LQ.Supplement.theorem_9_3_6", "child": "BauerleRiederMDP_LQ_Supplement_JumpMarket_V", "via": ["statement"]}
-{"parent": "BauerleRiederMDP.LQ.Supplement.theorem_9_3_6", "child": "BauerleRiederMDP_LQ_Supplement_JumpMarket_Vstrat", "via": ["statement"]}
-{"parent": "BauerleRiederMDP.LQ.Supplement.theorem_9_3_6", "child": "BauerleRiederMDP_LQ_Supplement_JumpMarket_flow", "via": ["statement"]}
-{"parent": "BauerleRiederMDP.LQ.Supplement.theorem_9_3_6", "child": "BauerleRiederMDP_LQ_Supplement_JumpMarket_relaxedStage", "via": ["statement"]}
-{"parent": "BauerleRiederMDP.LQ.Supplement.theorem_9_3_6", "child": "BauerleRiederMDP_LQ_Supplement_JumpMarket_stage", "via": ["statement"]}
-{"parent": "BauerleRiederMDP.LQ.Supplement.theorem_9_3_6", "child": "BauerleRiederMDP_LQ_Supplement_JumpMarket_state", "via": ["statement"]}
-{"parent": "BauerleRiederMDP.LQ.Supplement.theorem_9_3_6", "child": "BauerleRiederMDP_LQ_Supplement_Ufrac", "via": ["statement"]}
-{"parent": "BauerleRiederMDP.LQ.Supplement.theorem_9_3_6", "child": "BauerleRiederMDP_LQ_Supplement_markovJMStrategy", "via": ["statement"]}
-{"parent": "BauerleRiederMDP.LQ.Supplement.theorem_9_3_6", "child": "BauerleRiederMDP_PDMDP_ControlFn", "via": ["statement"]}
-{"parent": "BauerleRiederMDP.LQ.Supplement.theorem_9_3_6", "child": "BauerleRiederMDP_PDMDP_DecisionRule", "via": ["statement"]}
-{"parent": "BauerleRiederMDP.LQ.Supplement.theorem_9_3_6", "child": "BauerleRiederMDP_PDMDP_RelaxedControl", "via": ["statement"]}
-{"parent": "BauerleRiederMDP.LQ.Supplement.theorem_9_3_6", "child": "BauerleRiederMDP_PDMDP_StageModel", "via": ["statement"]}
-{"parent": "BauerleRiederMDP.LQ.Supplement.theorem_9_3_6", "child": "BauerleRiederMDP_RegimeSwitching_IsUtilityFunction", "via": ["statement"]}
+{"parent": "BauerleRiederMDP.LQ.Supplement.theorem_9_3_6", "child": "BauerleRiederMDP_LQ_Supplement_JMStrategy", "via": ["solution", "statement"]}
+{"parent": "BauerleRiederMDP.LQ.Supplement.theorem_9_3_6", "child": "BauerleRiederMDP_LQ_Supplement_JumpMarket", "via": ["solution", "statement"]}
+{"parent": "BauerleRiederMDP.LQ.Supplement.theorem_9_3_6", "child": "BauerleRiederMDP_LQ_Supplement_JumpMarket_Eset", "via": ["solution", "statement"]}
+{"parent": "BauerleRiederMDP.LQ.Supplement.theorem_9_3_6", "child": "BauerleRiederMDP_LQ_Supplement_JumpMarket_Jinf", "via": ["solution", "statement"]}
+{"parent": "BauerleRiederMDP.LQ.Supplement.theorem_9_3_6", "child": "BauerleRiederMDP_LQ_Supplement_JumpMarket_V", "via": ["solution", "statement"]}
+{"parent": "BauerleRiederMDP.LQ.Supplement.theorem_9_3_6", "child": "BauerleRiederMDP_LQ_Supplement_JumpMarket_Vstrat", "via": ["solution", "statement"]}
+{"parent": "BauerleRiederMDP.LQ.Supplement.theorem_9_3_6", "child": "BauerleRiederMDP_LQ_Supplement_JumpMarket_flow", "via": ["solution", "statement"]}
+{"parent": "BauerleRiederMDP.LQ.Supplement.theorem_9_3_6", "child": "BauerleRiederMDP_LQ_Supplement_JumpMarket_relaxedStage", "via": ["solution", "statement"]}
+{"parent": "BauerleRiederMDP.LQ.Supplement.theorem_9_3_6", "child": "BauerleRiederMDP_LQ_Supplement_JumpMarket_stage", "via": ["solution", "statement"]}
+{"parent": "BauerleRiederMDP.LQ.Supplement.theorem_9_3_6", "child": "BauerleRiederMDP_LQ_Supplement_JumpMarket_state", "via": ["solution", "statement"]}
+{"parent": "BauerleRiederMDP.LQ.Supplement.theorem_9_3_6", "child": "BauerleRiederMDP_LQ_Supplement_Ufrac", "via": ["solution", "statement"]}
+{"parent": "BauerleRiederMDP.LQ.Supplement.theorem_9_3_6", "child": "BauerleRiederMDP_LQ_Supplement_markovJMStrategy", "via": ["solution", "statement"]}
+{"parent": "BauerleRiederMDP.LQ.Supplement.theorem_9_3_6", "child": "BauerleRiederMDP_PDMDP_ControlFn", "via": ["solution", "statement"]}
+{"parent": "BauerleRiederMDP.LQ.Supplement.theorem_9_3_6", "child": "BauerleRiederMDP_PDMDP_DecisionRule", "via": ["solution", "statement"]}
+{"parent": "BauerleRiederMDP.LQ.Supplement.theorem_9_3_6", "child": "BauerleRiederMDP_PDMDP_RelaxedControl", "via": ["solution", "statement"]}
+{"parent": "BauerleRiederMDP.LQ.Supplement.theorem_9_3_6", "child": "BauerleRiederMDP_PDMDP_StageModel", "via": ["solution", "statement"]}
+{"parent": "BauerleRiederMDP.LQ.Supplement.theorem_9_3_6", "child": "BauerleRiederMDP_RegimeSwitching_IsUtilityFunction", "via": ["solution", "statement"]}
 {"parent": "BauerleRiederMDP.LQ.Supplement.theorem_9_3_7", "child": "BauerleRiederMDP_LQ_Supplement_JMStrategy", "via": ["statement"]}
 {"parent": "BauerleRiederMDP.LQ.Supplement.theorem_9_3_7", "child": "BauerleRiederMDP_LQ_Supplement_JumpMarket", "via": ["statement"]}
 {"parent": "BauerleRiederMDP.LQ.Supplement.theorem_9_3_7", "child": "BauerleRiederMDP_LQ_Supplement_JumpMarket_Eset", "via": ["statement"]}
@@ -97530,15 +97530,15 @@
 {"parent": "BauerleRiederMDP.LQ.Supplement.theorem_9_3_7", "child": "BauerleRiederMDP_PDMDP_StageModel", "via": ["statement"]}
 {"parent": "BauerleRiederMDP.LQ.Supplement.theorem_9_3_7", "child": "BauerleRiederMDP_RegimeSwitching_IsUtilityFunction", "via": ["statement"]}
 {"parent": "BauerleRiederMDP.LQ.Supplement.theorem_9_3_7", "child": "MDPFinance_Contracting_LsSet", "via": ["statement"]}
-{"parent": "BauerleRiederMDP.LQ.Supplement.theorem_9_4_2", "child": "BauerleRiederMDP_LQ_Supplement_TradeExec", "via": ["statement"]}
-{"parent": "BauerleRiederMDP.LQ.Supplement.theorem_9_4_2", "child": "BauerleRiederMDP_LQ_Supplement_TradeExec_IMcx", "via": ["statement"]}
-{"parent": "BauerleRiederMDP.LQ.Supplement.theorem_9_4_2", "child": "BauerleRiederMDP_LQ_Supplement_TradeExec_Top", "via": ["statement"]}
-{"parent": "BauerleRiederMDP.LQ.Supplement.theorem_9_4_2", "child": "BauerleRiederMDP_LQ_Supplement_TradeExec_V", "via": ["statement"]}
-{"parent": "BauerleRiederMDP.LQ.Supplement.theorem_9_4_2", "child": "BauerleRiederMDP_LQ_Supplement_TradeExec_Vstrat", "via": ["statement"]}
-{"parent": "BauerleRiederMDP.LQ.Supplement.theorem_9_4_2", "child": "BauerleRiederMDP_LQ_Supplement_TradeExec_fstar", "via": ["statement"]}
-{"parent": "BauerleRiederMDP.LQ.Supplement.theorem_9_4_2", "child": "BauerleRiederMDP_LQ_Supplement_TradeExec_state", "via": ["statement"]}
-{"parent": "BauerleRiederMDP.LQ.Supplement.theorem_9_4_2", "child": "BauerleRiederMDP_LQ_Supplement_TradeStrategy", "via": ["statement"]}
-{"parent": "BauerleRiederMDP.LQ.Supplement.theorem_A_1_5", "child": "BauerleRiederMDP_LQ_Supplement_LsSet", "via": ["statement"]}
+{"parent": "BauerleRiederMDP.LQ.Supplement.theorem_9_4_2", "child": "BauerleRiederMDP_LQ_Supplement_TradeExec", "via": ["solution", "statement"]}
+{"parent": "BauerleRiederMDP.LQ.Supplement.theorem_9_4_2", "child": "BauerleRiederMDP_LQ_Supplement_TradeExec_IMcx", "via": ["solution", "statement"]}
+{"parent": "BauerleRiederMDP.LQ.Supplement.theorem_9_4_2", "child": "BauerleRiederMDP_LQ_Supplement_TradeExec_Top", "via": ["solution", "statement"]}
+{"parent": "BauerleRiederMDP.LQ.Supplement.theorem_9_4_2", "child": "BauerleRiederMDP_LQ_Supplement_TradeExec_V", "via": ["solution", "statement"]}
+{"parent": "BauerleRiederMDP.LQ.Supplement.theorem_9_4_2", "child": "BauerleRiederMDP_LQ_Supplement_TradeExec_Vstrat", "via": ["solution", "statement"]}
+{"parent": "BauerleRiederMDP.LQ.Supplement.theorem_9_4_2", "child": "BauerleRiederMDP_LQ_Supplement_TradeExec_fstar", "via": ["solution", "statement"]}
+{"parent": "BauerleRiederMDP.LQ.Supplement.theorem_9_4_2", "child": "BauerleRiederMDP_LQ_Supplement_TradeExec_state", "via": ["solution", "statement"]}
+{"parent": "BauerleRiederMDP.LQ.Supplement.theorem_9_4_2", "child": "BauerleRiederMDP_LQ_Supplement_TradeStrategy", "via": ["solution", "statement"]}
+{"parent": "BauerleRiederMDP.LQ.Supplement.theorem_A_1_5", "child": "BauerleRiederMDP_LQ_Supplement_LsSet", "via": ["solution", "statement"]}
 {"parent": "BauerleRiederMDP.LQ.one_step_minimizer", "child": "BauerleRiederMDP_LQ_Model", "via": ["statement"]}
 {"parent": "BauerleRiederMDP.LQ.one_step_minimizer", "child": "BauerleRiederMDP_LQ_Riccati", "via": ["statement"]}
 {"parent": "BauerleRiederMDP.LQ.structure_assumption_lq", "child": "BauerleRiederMDP_LQ_Model", "via": ["statement"]}
@@ -99273,8 +99273,8 @@
 {"parent": "BehrendWindows.noRelation_of_atMostTwoPerAP", "child": "BehrendWindows_NoRelation", "via": ["solution", "statement"]}
 {"parent": "BeliefDominance.Supplement.theorem_1", "child": "BeliefDominance_DecisionSpace", "via": ["solution", "statement"]}
 {"parent": "BeliefDominance.Supplement.theorem_1", "child": "BeliefDominance_Supplement_StronglyConsistent", "via": ["solution", "statement"]}
-{"parent": "BeliefDominance.Supplement.theorem_2", "child": "BeliefDominance_DecisionSpace", "via": ["statement"]}
-{"parent": "BeliefDominance.Supplement.theorem_2", "child": "BeliefDominance_Supplement_StronglyConsistent", "via": ["statement"]}
+{"parent": "BeliefDominance.Supplement.theorem_2", "child": "BeliefDominance_DecisionSpace", "via": ["solution", "statement"]}
+{"parent": "BeliefDominance.Supplement.theorem_2", "child": "BeliefDominance_Supplement_StronglyConsistent", "via": ["solution", "statement"]}
 {"parent": "BeliefDominance.Supplement.theorem_4", "child": "BeliefDominance_DecisionSpace", "via": ["solution", "statement"]}
 {"parent": "BeliefDominance.Supplement.theorem_4", "child": "BeliefDominance_Supplement_StronglyConsistent", "via": ["solution", "statement"]}
 {"parent": "BeliefDominance.branch_identity", "child": "BeliefDominance_Problem", "via": ["solution", "statement"]}

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b1.hex_fd.Def_RISRO_LopAdj
 -- name    : RISRO_LopAdj
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T10:31:43.438107+00:00
 -- url     : https://prove2.me/theorems/b1fd3b0c-b863-4862-a381-1f46b064b0ce
 -- title:

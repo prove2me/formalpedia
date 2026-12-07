@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_07.hex_3a.Def_CFLOutliers_MergeSpec
 -- name    : CFLOutliers_MergeSpec
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:37:18.138491+00:00
 -- url     : https://prove2.me/theorems/073a4493-c038-4e63-b1d9-daed32d437e7
 -- title:

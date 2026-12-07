@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_1e.hex_1e.Def_CSPIdealMem_Indicator
 -- name    : CSPIdealMem_Indicator
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T08:28:51.639723+00:00
 -- url     : https://prove2.me/theorems/1e1e7843-4205-482c-bec5-aeabc94919eb
 -- title:

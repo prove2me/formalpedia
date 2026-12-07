@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_8d.hex_4d.Def_SamplingLLL_ProductCSP
 -- name    : SamplingLLL_ProductCSP
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T15:52:32.903133+00:00
 -- url     : https://prove2.me/theorems/8d4d3e8a-510a-4210-9e28-7d4b4c9ab4fe
 -- title:

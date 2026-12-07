@@ -12303,15 +12303,15 @@
 {"parent": "HaagerupReduction.Dyadic.theorem_2_1", "child": "FiniteFactor", "via": ["statement"]}
 {"parent": "HaagerupReduction.Dyadic.theorem_2_1", "child": "HaagerupReduction_Dyadic_Model", "via": ["statement"]}
 {"parent": "HaagerupReduction_Dyadic_Model", "child": "BoundedRecovery", "via": ["statement"]}
-{"parent": "HaahQSP.Decomp.eq_6_det_leading", "child": "HaahQSP_Decomp_Setting", "via": ["statement"]}
+{"parent": "HaahQSP.Decomp.eq_6_det_leading", "child": "HaahQSP_Decomp_Setting", "via": ["solution", "statement"]}
 {"parent": "HaahQSP.Decomp.eq_7_leading_orth", "child": "HaahQSP_Decomp_Setting", "via": ["solution", "statement"]}
 {"parent": "HaahQSP.Decomp.eq_8_reduce_degree", "child": "HaahQSP_Decomp_Setting", "via": ["statement"]}
 {"parent": "HaahQSP.Decomp.induction_step_unique", "child": "HaahQSP_Decomp_Setting", "via": ["statement"]}
-{"parent": "HaahQSP.Decomp.leading_ne_zero_iff", "child": "HaahQSP_Decomp_Setting", "via": ["statement"]}
+{"parent": "HaahQSP.Decomp.leading_ne_zero_iff", "child": "HaahQSP_Decomp_Setting", "via": ["solution", "statement"]}
 {"parent": "HaahQSP.Decomp.mul_dagger_inv_eq_one", "child": "HaahQSP_Decomp_Setting", "via": ["solution", "statement"]}
 {"parent": "HaahQSP.Decomp.prim_mem_E1", "child": "HaahQSP_Decomp_Setting", "via": ["solution", "statement"]}
 {"parent": "HaahQSP.Decomp.theorem_2", "child": "HaahQSP_Decomp_Setting", "via": ["statement"]}
-{"parent": "HaahQSP.Decomp.theorem_2_product_mem", "child": "HaahQSP_Decomp_Setting", "via": ["statement"]}
+{"parent": "HaahQSP.Decomp.theorem_2_product_mem", "child": "HaahQSP_Decomp_Setting", "via": ["solution", "statement"]}
 {"parent": "HaarMeasure_HaarChar_AddEquiv", "child": "Mathlib_MeasureTheory_Constructions_BorelSpace_RestrictedProduct", "via": ["statement"]}
 {"parent": "HaarMeasure_HaarChar_AddEquiv", "child": "Mathlib_MeasureTheory_Group_Measure", "via": ["statement"]}
 {"parent": "HaarMeasure_HaarChar_AddEquiv", "child": "Mathlib_Topology_Algebra_RestrictedProduct_TopologicalSpace", "via": ["statement"]}
@@ -25176,19 +25176,19 @@
 {"parent": "HedgeInv.Value.derivative_at_zero", "child": "HedgeInv_Value_Model", "via": ["solution", "statement"]}
 {"parent": "HedgeInv_Order_Model", "child": "MDPFinance_FinancialMarkets_Utility", "via": ["statement"]}
 {"parent": "HedgeInv_Value_Model", "child": "HedgeInv_Order_Model", "via": ["statement"]}
-{"parent": "HedgePSNV.Supplement.lemma_ec_10", "child": "HedgePSNV_Supplement_SectionMax", "via": ["statement"]}
-{"parent": "HedgePSNV.Supplement.lemma_ec_10", "child": "StochasticOrders_Usual_UsualOrder", "via": ["statement"]}
-{"parent": "HedgePSNV.Supplement.lemma_ec_12", "child": "HedgePSNV_Supplement_PayoffAssumptions", "via": ["statement"]}
-{"parent": "HedgePSNV.Supplement.lemma_ec_12", "child": "StochasticOrders_Multivariate_MultivariateOrder_v2", "via": ["statement"]}
+{"parent": "HedgePSNV.Supplement.lemma_ec_10", "child": "HedgePSNV_Supplement_SectionMax", "via": ["solution", "statement"]}
+{"parent": "HedgePSNV.Supplement.lemma_ec_10", "child": "StochasticOrders_Usual_UsualOrder", "via": ["solution", "statement"]}
+{"parent": "HedgePSNV.Supplement.lemma_ec_12", "child": "HedgePSNV_Supplement_PayoffAssumptions", "via": ["solution", "statement"]}
+{"parent": "HedgePSNV.Supplement.lemma_ec_12", "child": "StochasticOrders_Multivariate_MultivariateOrder_v2", "via": ["solution", "statement"]}
 {"parent": "HedgePSNV.Supplement.lemma_ec_13", "child": "HedgePSNV_Supplement_GenHedging", "via": ["statement"]}
 {"parent": "HedgePSNV.Supplement.lemma_ec_13", "child": "HedgePSNV_Supplement_PayoffAssumptions", "via": ["statement"]}
-{"parent": "HedgePSNV.Supplement.lemma_ec_8", "child": "HedgePSNV_Supplement_SectionMax", "via": ["statement"]}
-{"parent": "HedgePSNV.Supplement.lemma_ec_8", "child": "StochasticOrders_Usual_UsualOrder", "via": ["statement"]}
+{"parent": "HedgePSNV.Supplement.lemma_ec_8", "child": "HedgePSNV_Supplement_SectionMax", "via": ["solution", "statement"]}
+{"parent": "HedgePSNV.Supplement.lemma_ec_8", "child": "StochasticOrders_Usual_UsualOrder", "via": ["solution", "statement"]}
 {"parent": "HedgePSNV.Supplement.lemma_ec_9", "child": "HedgePSNV_Hedging", "via": ["statement"]}
 {"parent": "HedgePSNV.Supplement.lemma_ec_9", "child": "HedgePSNV_Supplement_SectionMax", "via": ["statement"]}
 {"parent": "HedgePSNV.Supplement.lemma_ec_9", "child": "StochasticOrders_Usual_UsualOrder", "via": ["statement"]}
-{"parent": "HedgePSNV.Supplement.proposition_6", "child": "HedgePSNV_Model", "via": ["statement"]}
-{"parent": "HedgePSNV.Supplement.proposition_6", "child": "StochasticOrders_Usual_UsualOrder", "via": ["statement"]}
+{"parent": "HedgePSNV.Supplement.proposition_6", "child": "HedgePSNV_Model", "via": ["solution", "statement"]}
+{"parent": "HedgePSNV.Supplement.proposition_6", "child": "StochasticOrders_Usual_UsualOrder", "via": ["solution", "statement"]}
 {"parent": "HedgePSNV.Supplement.proposition_7", "child": "HedgePSNV_Hedging", "via": ["statement"]}
 {"parent": "HedgePSNV.Supplement.theorem_1_iii", "child": "HedgePSNV_Hedging", "via": ["statement"]}
 {"parent": "HedgePSNV.Supplement.theorem_3", "child": "HedgePSNV_Hedging", "via": ["statement"]}
@@ -25198,8 +25198,8 @@
 {"parent": "HedgePSNV.Supplement.theorem_ec_1", "child": "HedgePSNV_Supplement_PayoffAssumptions", "via": ["statement"]}
 {"parent": "HedgePSNV.Supplement.theorem_ec_1", "child": "StochasticOrders_Multivariate_MultivariateOrder_v2", "via": ["statement"]}
 {"parent": "HedgePSNV.Supplement.theorem_ec_2", "child": "HedgePSNV_Supplement_GenHedging", "via": ["statement"]}
-{"parent": "HedgePSNV.Supplement.theorem_ec_3", "child": "HedgePSNV_Supplement_PayoffAssumptions", "via": ["statement"]}
-{"parent": "HedgePSNV.Supplement.theorem_ec_3", "child": "StochasticOrders_Multivariate_MultivariateOrder_v2", "via": ["statement"]}
+{"parent": "HedgePSNV.Supplement.theorem_ec_3", "child": "HedgePSNV_Supplement_PayoffAssumptions", "via": ["solution", "statement"]}
+{"parent": "HedgePSNV.Supplement.theorem_ec_3", "child": "StochasticOrders_Multivariate_MultivariateOrder_v2", "via": ["solution", "statement"]}
 {"parent": "HedgePSNV.asset_price_riskneutral_martingale", "child": "EthierKurtz_HasBrownianItoIntegral", "via": ["solution"]}
 {"parent": "HedgePSNV.asset_price_riskneutral_martingale", "child": "EthierKurtz_IsStandardBrownian", "via": ["solution"]}
 {"parent": "HedgePSNV.asset_price_riskneutral_martingale", "child": "EthierKurtz_completedBrownianPast", "via": ["solution"]}
@@ -29330,8 +29330,8 @@
 {"parent": "HiddenPartition.lemma_3_3", "child": "HiddenPartition_IsLocallyCoherent", "via": ["solution", "statement"]}
 {"parent": "HiddenPartition.lemma_3_4", "child": "HiddenPartition_IsDomainPartition", "via": ["solution", "statement"]}
 {"parent": "HiddenPartition.lemma_3_4", "child": "HiddenPartition_IsLocallyCoherent", "via": ["solution", "statement"]}
-{"parent": "HiddenPartition.lemma_3_5", "child": "HiddenPartition_IsDomainPartition", "via": ["statement"]}
-{"parent": "HiddenPartition.lemma_3_5", "child": "HiddenPartition_IsLocallyCoherent", "via": ["statement"]}
+{"parent": "HiddenPartition.lemma_3_5", "child": "HiddenPartition_IsDomainPartition", "via": ["solution", "statement"]}
+{"parent": "HiddenPartition.lemma_3_5", "child": "HiddenPartition_IsLocallyCoherent", "via": ["solution", "statement"]}
 {"parent": "HiddenPartition.lemma_4_1", "child": "HiddenPartition_IsDomainPartition", "via": ["statement"]}
 {"parent": "HiddenPartition.lemma_4_1", "child": "HiddenPartition_IsLocallyCoherent", "via": ["statement"]}
 {"parent": "HiddenPartition.lemma_4_1", "child": "HiddenPartition_bMax", "via": ["statement"]}
@@ -30268,12 +30268,12 @@
 {"parent": "HighUncertHT_Game_Strategy", "child": "HighUncertHT_Game_Skorokhod", "via": ["statement"]}
 {"parent": "HighUncertHT_Game_Strategy", "child": "HighUncertHT_Game_System", "via": ["statement"]}
 {"parent": "HighUncertHT_Game_System", "child": "HighUncertHT_Game_Setting", "via": ["statement"]}
-{"parent": "HighVarianceRM.approx_le_optimal", "child": "HighVarianceRM_PolicyRun", "via": ["statement"]}
-{"parent": "HighVarianceRM.availability_lower_bound", "child": "HighVarianceRM_PolicyRun", "via": ["statement"]}
-{"parent": "HighVarianceRM.demand_dominates_capacity", "child": "HighVarianceRM_PolicyRun", "via": ["statement"]}
+{"parent": "HighVarianceRM.approx_le_optimal", "child": "HighVarianceRM_PolicyRun", "via": ["solution", "statement"]}
+{"parent": "HighVarianceRM.availability_lower_bound", "child": "HighVarianceRM_PolicyRun", "via": ["solution", "statement"]}
+{"parent": "HighVarianceRM.demand_dominates_capacity", "child": "HighVarianceRM_PolicyRun", "via": ["solution", "statement"]}
 {"parent": "HighVarianceRM.eq_6", "child": "HighVarianceRM_PolicyRun", "via": ["statement"]}
-{"parent": "HighVarianceRM.lemma_B1", "child": "HighVarianceRM_Instance", "via": ["statement"]}
-{"parent": "HighVarianceRM.theorem_5_1", "child": "HighVarianceRM_PolicyRun", "via": ["statement"]}
+{"parent": "HighVarianceRM.lemma_B1", "child": "HighVarianceRM_Instance", "via": ["solution", "statement"]}
+{"parent": "HighVarianceRM.theorem_5_1", "child": "HighVarianceRM_PolicyRun", "via": ["solution", "statement"]}
 {"parent": "HighVarianceRM_PolicyRun", "child": "HighVarianceRM_Instance", "via": ["statement"]}
 {"parent": "HigherComm.additivity", "child": "HigherComm.centralAt_iff_le", "via": ["solution"]}
 {"parent": "HigherComm.additivity", "child": "HigherComm.centralAt_of_centralAt", "via": ["solution"]}

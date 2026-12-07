@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_7e.Thm_GlobalTheory_SkewSplitDual_isIntegral_iff_mem_range
 -- name    : GlobalTheory.SkewSplitDual.isIntegral_iff_mem_range
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:01:33.112706+00:00
 -- url     : https://prove2.me/theorems/d97ec9c3-19d5-5818-8272-110250e10f20

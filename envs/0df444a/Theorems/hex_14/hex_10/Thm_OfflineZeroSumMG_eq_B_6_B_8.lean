@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_14.hex_10.Thm_OfflineZeroSumMG_eq_B_6_B_8
 -- name    : OfflineZeroSumMG.eq_B_6_B_8
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:28:40.381992+00:00
 -- url     : https://prove2.me/theorems/14107052-de40-4dfa-82b6-0b02b69bdcdf
 -- title:

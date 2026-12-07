@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dc.hex_19.Thm_GlobalTheory_GalLift_ProjLift_exists_isProjOf_five
 -- name    : GlobalTheory.GalLift.ProjLift.exists_isProjOf_five
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:35:32.579401+00:00
 -- url     : https://prove2.me/theorems/dc19fb9f-c47a-5fe5-8dae-9c34a9796f9b

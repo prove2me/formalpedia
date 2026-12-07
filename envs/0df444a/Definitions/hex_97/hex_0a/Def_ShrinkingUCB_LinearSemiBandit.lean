@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_97.hex_0a.Def_ShrinkingUCB_LinearSemiBandit
 -- name    : ShrinkingUCB_LinearSemiBandit
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:16:35.296956+00:00
 -- url     : https://prove2.me/theorems/970af81b-4115-4677-bbf6-2de285f9d9f6
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_31.Thm_PositivityTheory_AdelicQuotientData_HermitianFormNormLemmas_measurable_mt_mul
 -- name    : PositivityTheory.AdelicQuotientData.HermitianFormNormLemmas.measurable_mt_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:30:37.709004+00:00
 -- url     : https://prove2.me/theorems/d331423c-6e84-5b0d-98ec-d93b90a116e5

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_25.hex_3f.Def_SSNonExt_Supplement_shrN
 -- name    : SSNonExt_Supplement_shrN
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T18:56:33.425773+00:00
 -- url     : https://prove2.me/theorems/253f1899-5ffa-454e-8f21-3edafdc91f4d
 -- title:

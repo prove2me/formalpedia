@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_e1.hex_31.Thm_CongruencyTU_theorem_2
 -- name    : CongruencyTU.theorem_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:45:09.625053+00:00
 -- url     : https://prove2.me/theorems/e1318536-6c01-4c92-aa22-317f39c4f2c0
 -- title:

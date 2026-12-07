@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_d1.hex_92.Thm_SinkhornHall_step2_output_exists
 -- name    : SinkhornHall.step2_output_exists
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:38:40.578874+00:00
 -- url     : https://prove2.me/theorems/d192ca75-014b-4f00-8a0d-3cb2e5b12c98
 -- title:

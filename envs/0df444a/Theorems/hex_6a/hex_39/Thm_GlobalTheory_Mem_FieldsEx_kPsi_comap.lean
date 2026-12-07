@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_39.Thm_GlobalTheory_Mem_FieldsEx_kPsi_comap
 -- name    : GlobalTheory.Mem.FieldsEx.kPsi_comap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:45:47.014868+00:00
 -- url     : https://prove2.me/theorems/6a391c6f-584b-56a6-989e-a9728af0effe

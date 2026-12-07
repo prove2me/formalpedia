@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_1f.hex_00.Def_CompNonlocal_Certificate_baseline
 -- name    : CompNonlocal_Certificate_baseline
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:46:50.238095+00:00
 -- url     : https://prove2.me/theorems/1f000938-bcc0-4b38-b780-d17b3f5f1cd6
 -- title:

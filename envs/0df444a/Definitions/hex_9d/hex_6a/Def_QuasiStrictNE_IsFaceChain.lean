@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9d.hex_6a.Def_QuasiStrictNE_IsFaceChain
 -- name    : QuasiStrictNE_IsFaceChain
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T13:06:00.080257+00:00
 -- url     : https://prove2.me/theorems/9d6a4b85-fd4b-4b06-ab15-4c1a836c5366
 -- title:

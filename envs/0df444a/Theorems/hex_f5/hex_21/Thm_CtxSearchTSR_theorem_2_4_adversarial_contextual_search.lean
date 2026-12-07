@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_f5.hex_21.Thm_CtxSearchTSR_theorem_2_4_adversarial_contextual_search
 -- name    : CtxSearchTSR.theorem_2_4_adversarial_contextual_search
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:36:20.569719+00:00
 -- url     : https://prove2.me/theorems/f5217a64-1afd-4fa1-bac4-8bc55a8d3f1a
 -- title:

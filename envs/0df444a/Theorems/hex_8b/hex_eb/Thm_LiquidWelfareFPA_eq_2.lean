@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_8b.hex_eb.Thm_LiquidWelfareFPA_eq_2
 -- name    : LiquidWelfareFPA.eq_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T05:36:17.941532+00:00
 -- url     : https://prove2.me/theorems/8beb1998-b932-4057-b749-6c19c6ba61d8
 -- title:

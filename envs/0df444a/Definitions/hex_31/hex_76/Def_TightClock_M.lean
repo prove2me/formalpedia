@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_31.hex_76.Def_TightClock_M
 -- name    : TightClock_M
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T04:38:37.68931+00:00
 -- url     : https://prove2.me/theorems/317646db-da1a-41fe-a47c-671138fdf7fc
 -- title:

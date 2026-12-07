@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ae.hex_89.Def_HellmanLevy_Bayes_mixedPayoff
 -- name    : HellmanLevy_Bayes_mixedPayoff
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T18:54:32.379998+00:00
 -- url     : https://prove2.me/theorems/ae894a6e-47cc-4f62-9c54-7b37dcbc8f19
 -- title:

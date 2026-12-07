@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_11.hex_79.Def_DoublyEffIP_Supplement_DeltaCClose
 -- name    : DoublyEffIP_Supplement_DeltaCClose
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T01:34:17.710614+00:00
 -- url     : https://prove2.me/theorems/11790b3e-2bac-4a83-92a9-a0408bed9c62
 -- title:

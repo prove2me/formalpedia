@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_5a.hex_b3.Thm_DualTwoStageRO_theorem_1
 -- name    : DualTwoStageRO.theorem_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:51:03.749989+00:00
 -- url     : https://prove2.me/theorems/5ab38494-76f7-48c7-b49d-b2a9154da9f8
 -- title:

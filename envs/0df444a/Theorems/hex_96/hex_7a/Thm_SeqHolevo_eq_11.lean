@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_96.hex_7a.Thm_SeqHolevo_eq_11
 -- name    : SeqHolevo.eq_11
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T18:02:37.124887+00:00
 -- url     : https://prove2.me/theorems/967ab1ed-af33-45d9-afa5-85056a35714e
 -- title:

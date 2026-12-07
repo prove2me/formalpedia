@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_b8.hex_ab.Thm_CongestionApproxPNE_g2_tendsto_zero
 -- name    : CongestionApproxPNE.g2_tendsto_zero
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:17:13.405001+00:00
 -- url     : https://prove2.me/theorems/b8ab920f-40f2-4468-9142-a27875b40d28
 -- title:

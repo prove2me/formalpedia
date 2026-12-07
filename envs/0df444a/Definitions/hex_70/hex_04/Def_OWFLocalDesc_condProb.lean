@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_70.hex_04.Def_OWFLocalDesc_condProb
 -- name    : OWFLocalDesc_condProb
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:43:29.089885+00:00
 -- url     : https://prove2.me/theorems/7004a627-5f6b-4bd6-8995-31c8e2e2a18c
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_24.hex_1e.Def_AgnGaussTomo_dispOp
 -- name    : AgnGaussTomo_dispOp
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T20:20:49.131856+00:00
 -- url     : https://prove2.me/theorems/241ef86e-f390-41ea-ab38-d9ce4cbd59ea
 -- title:

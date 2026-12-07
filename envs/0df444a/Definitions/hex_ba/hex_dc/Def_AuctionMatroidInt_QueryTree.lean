@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ba.hex_dc.Def_AuctionMatroidInt_QueryTree
 -- name    : AuctionMatroidInt_QueryTree
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:25:14.528595+00:00
 -- url     : https://prove2.me/theorems/badc892e-d7d8-4d46-b672-19ddd98c4c46
 -- title:

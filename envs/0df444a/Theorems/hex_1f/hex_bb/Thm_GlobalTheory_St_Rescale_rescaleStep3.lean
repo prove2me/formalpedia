@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_bb.Thm_GlobalTheory_St_Rescale_rescaleStep3
 -- name    : GlobalTheory.St.Rescale.rescaleStep3
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:02:09.012656+00:00
 -- url     : https://prove2.me/theorems/1fbb001d-d430-512d-956c-b011b46c0959

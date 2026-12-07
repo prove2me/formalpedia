@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_7e.hex_dd.Thm_StochDepartSec_observation_6
 -- name    : StochDepartSec.observation_6
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T18:59:35.45699+00:00
 -- url     : https://prove2.me/theorems/7edda926-ae45-4278-97d2-7f39bc246d89
 -- title:

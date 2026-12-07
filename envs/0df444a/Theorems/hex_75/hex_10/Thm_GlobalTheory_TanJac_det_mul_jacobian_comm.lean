@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_10.Thm_GlobalTheory_TanJac_det_mul_jacobian_comm
 -- name    : GlobalTheory.TanJac.det_mul_jacobian_comm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:16:00.891428+00:00
 -- url     : https://prove2.me/theorems/75103ecb-6f10-5363-8454-4f8ac504d9f2

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_68.hex_31.Def_PPSLattice_uniformMat
 -- name    : PPSLattice_uniformMat
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T22:33:19.752033+00:00
 -- url     : https://prove2.me/theorems/68310c95-63a4-4c29-94cb-b08c0005c636
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_e8.hex_83.Thm_LDPSelect_Supplement_theorem_4
 -- name    : LDPSelect.Supplement.theorem_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T04:05:12.258351+00:00
 -- url     : https://prove2.me/theorems/e883ff32-3225-4bb9-9098-834132badc2f
 -- title:

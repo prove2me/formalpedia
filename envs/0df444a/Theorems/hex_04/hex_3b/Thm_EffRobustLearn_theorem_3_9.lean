@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_04.hex_3b.Thm_EffRobustLearn_theorem_3_9
 -- name    : EffRobustLearn.theorem_3_9
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:41:56.80707+00:00
 -- url     : https://prove2.me/theorems/043b5a35-1496-4026-b597-cc0b0e9ef012
 -- title:

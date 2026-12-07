@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_dd.hex_f4.Def_MetricMatchingDistortion_Supplement_optCost
 -- name    : MetricMatchingDistortion_Supplement_optCost
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T02:01:42.34135+00:00
 -- url     : https://prove2.me/theorems/ddf47cfe-1c98-40bf-beae-9d2c3ecf42cd
 -- title:

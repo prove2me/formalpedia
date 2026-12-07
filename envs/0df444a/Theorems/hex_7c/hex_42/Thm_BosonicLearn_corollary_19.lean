@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_7c.hex_42.Thm_BosonicLearn_corollary_19
 -- name    : BosonicLearn.corollary_19
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T07:35:55.433916+00:00
 -- url     : https://prove2.me/theorems/7c42caea-22f5-4e2c-af0a-01125a73637e
 -- title:

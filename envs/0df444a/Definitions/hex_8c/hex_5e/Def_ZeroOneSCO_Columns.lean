@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_8c.hex_5e.Def_ZeroOneSCO_Columns
 -- name    : ZeroOneSCO_Columns
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:51:27.375747+00:00
 -- url     : https://prove2.me/theorems/8c5e83ed-1e90-457a-af4e-2b27845c4330
 -- title:

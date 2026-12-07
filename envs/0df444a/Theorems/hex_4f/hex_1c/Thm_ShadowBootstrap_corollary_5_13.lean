@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_4f.hex_1c.Thm_ShadowBootstrap_corollary_5_13
 -- name    : ShadowBootstrap.corollary_5_13
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:25:55.603276+00:00
 -- url     : https://prove2.me/theorems/4f1c9bd4-93a4-43c4-86ff-945cf1ff938d
 -- title:

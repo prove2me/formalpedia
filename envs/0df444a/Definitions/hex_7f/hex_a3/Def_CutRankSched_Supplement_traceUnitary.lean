@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7f.hex_a3.Def_CutRankSched_Supplement_traceUnitary
 -- name    : CutRankSched_Supplement_traceUnitary
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T09:40:10.807568+00:00
 -- url     : https://prove2.me/theorems/7fa3c897-0bdf-4747-8b94-9d3ffcfd219d
 -- title:

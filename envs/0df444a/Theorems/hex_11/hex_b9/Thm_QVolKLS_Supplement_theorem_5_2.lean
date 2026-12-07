@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_11.hex_b9.Thm_QVolKLS_Supplement_theorem_5_2
 -- name    : QVolKLS.Supplement.theorem_5_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-17T03:35:41.623969+00:00
 -- url     : https://prove2.me/theorems/11b9bc52-eeb4-4fb6-b586-a3b24b3d621d
 -- title:

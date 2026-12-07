@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_96.hex_84.Def_CryptoMiningMFG_Control
 -- name    : CryptoMiningMFG_Control
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T18:57:34.990164+00:00
 -- url     : https://prove2.me/theorems/968463e4-3896-4c45-afd4-55ebe7f7ca98
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_00.hex_ea.Def_RiskBargaining_Instance_split
 -- name    : RiskBargaining_Instance_split
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T20:25:56.333995+00:00
 -- url     : https://prove2.me/theorems/00ea6b5a-d03b-4250-a438-6cf81ef82398
 -- title:

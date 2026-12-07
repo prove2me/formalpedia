@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_04.hex_df.Def_NewtonLCP_Embedding
 -- name    : NewtonLCP_Embedding
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:27:58.544638+00:00
 -- url     : https://prove2.me/theorems/04dfd360-cca1-4074-b473-0eed0cf247c5
 -- title:

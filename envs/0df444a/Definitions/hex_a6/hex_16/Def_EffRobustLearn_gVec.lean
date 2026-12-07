@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a6.hex_16.Def_EffRobustLearn_gVec
 -- name    : EffRobustLearn_gVec
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:35:59.604324+00:00
 -- url     : https://prove2.me/theorems/a61662a8-365d-41ed-b577-5afe6562876d
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_48.hex_af.Def_BauerleRiederMDP_LQ_Supplement_BinomBayes_obj
 -- name    : BauerleRiederMDP_LQ_Supplement_BinomBayes_obj
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-26T23:02:29.644962+00:00
 -- url     : https://prove2.me/theorems/48af1ded-791f-4242-9043-e6a294e01416
 -- title:

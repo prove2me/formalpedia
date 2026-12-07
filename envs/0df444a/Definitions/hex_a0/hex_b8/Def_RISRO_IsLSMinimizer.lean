@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a0.hex_b8.Def_RISRO_IsLSMinimizer
 -- name    : RISRO_IsLSMinimizer
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T10:32:04.480995+00:00
 -- url     : https://prove2.me/theorems/a0b8e3dd-5b5a-4c9c-8d5e-3bb80ba73722
 -- title:

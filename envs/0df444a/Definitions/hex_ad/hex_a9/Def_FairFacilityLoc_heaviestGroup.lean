@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ad.hex_a9.Def_FairFacilityLoc_heaviestGroup
 -- name    : FairFacilityLoc_heaviestGroup
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T11:12:17.534206+00:00
 -- url     : https://prove2.me/theorems/ada96d88-ce2c-4446-80a3-8983833b613a
 -- title:

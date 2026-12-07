@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a8.hex_69.Def_KashUpgrade_jointTerm
 -- name    : KashUpgrade_jointTerm
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:19:54.059515+00:00
 -- url     : https://prove2.me/theorems/a8691360-8af7-492e-8a3a-0eff4ecf1ea5
 -- title:

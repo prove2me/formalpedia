@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_25.hex_24.Thm_DynConnWC_lemma_24
 -- name    : DynConnWC.lemma_24
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:41:43.685648+00:00
 -- url     : https://prove2.me/theorems/2524338f-340a-4b52-9161-c320e2fac74a
 -- title:

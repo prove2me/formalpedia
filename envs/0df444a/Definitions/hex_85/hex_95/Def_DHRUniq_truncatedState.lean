@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_85.hex_95.Def_DHRUniq_truncatedState
 -- name    : DHRUniq_truncatedState
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:32:55.403773+00:00
 -- url     : https://prove2.me/theorems/85951ee2-3c30-448b-afb0-5479616c6725
 -- title:

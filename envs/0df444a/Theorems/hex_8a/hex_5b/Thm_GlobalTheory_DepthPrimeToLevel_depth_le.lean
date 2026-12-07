@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_5b.Thm_GlobalTheory_DepthPrimeToLevel_depth_le
 -- name    : GlobalTheory.DepthPrimeToLevel.depth_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-05T22:50:14.585567+00:00
 -- url     : https://prove2.me/theorems/8a5b5cd0-2054-5f31-bc0d-b86d85a3c79a

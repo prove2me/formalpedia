@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_47.hex_2f.Thm_RandModSubsetSum_theorem_3_2
 -- name    : RandModSubsetSum.theorem_3_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T22:02:22.866362+00:00
 -- url     : https://prove2.me/theorems/472f14e9-2efb-4eea-8be6-45aeebd292fd
 -- title:

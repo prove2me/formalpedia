@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_56.hex_27.Def_RandomLPIPM_algo1Step
 -- name    : RandomLPIPM_algo1Step
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T03:08:14.24766+00:00
 -- url     : https://prove2.me/theorems/5627ec6a-6b71-4d55-a714-15c87218521f
 -- title:

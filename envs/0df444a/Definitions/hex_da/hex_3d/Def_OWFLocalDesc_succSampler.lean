@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_da.hex_3d.Def_OWFLocalDesc_succSampler
 -- name    : OWFLocalDesc_succSampler
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:49:28.398704+00:00
 -- url     : https://prove2.me/theorems/da3d594b-a0e6-45db-a7a7-93e4adb6d1fa
 -- title:

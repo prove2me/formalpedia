@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_96.Thm_GlobalTheory_RowTransport_mem_good
 -- name    : GlobalTheory.RowTransport.mem_good
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:58:10.571604+00:00
 -- url     : https://prove2.me/theorems/18962277-0dba-57ee-9991-24f5cf8f2e05

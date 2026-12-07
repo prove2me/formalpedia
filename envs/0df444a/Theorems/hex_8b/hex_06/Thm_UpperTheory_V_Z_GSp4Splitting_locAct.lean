@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_06.Thm_UpperTheory_V_Z_GSp4Splitting_locAct
 -- name    : UpperTheory.V.Z.GSp4Splitting.locAct
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T05:46:14.459684+00:00
 -- url     : https://prove2.me/theorems/8b06b9e5-db08-5209-8e9a-379525b341a7

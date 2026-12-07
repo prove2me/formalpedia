@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_32.hex_32.Def_SupplyCorr_MonotoneSet
 -- name    : SupplyCorr_MonotoneSet
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:26:24.880458+00:00
 -- url     : https://prove2.me/theorems/32324622-3def-4b68-a9f6-970396eca1d4
 -- title:

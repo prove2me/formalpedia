@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_94.Thm_GlobalTheory_LocRatPt_locPt_val
 -- name    : GlobalTheory.LocRatPt.locPt_val
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-05T22:54:57.278175+00:00
 -- url     : https://prove2.me/theorems/c794092e-5d49-5679-8a23-58202aa2899b

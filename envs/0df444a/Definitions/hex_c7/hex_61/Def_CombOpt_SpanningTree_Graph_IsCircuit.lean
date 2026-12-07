@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c7.hex_61.Def_CombOpt_SpanningTree_Graph_IsCircuit
 -- name    : CombOpt_SpanningTree_Graph_IsCircuit
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:03:09.755725+00:00
 -- url     : https://prove2.me/theorems/c761a4a0-430a-4f04-9ed3-56f4d130591a
 -- title:

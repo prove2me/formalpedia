@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_69.hex_80.Def_ManipPotential_Supplement_irvScore
 -- name    : ManipPotential_Supplement_irvScore
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T01:02:53.305059+00:00
 -- url     : https://prove2.me/theorems/6980803a-da39-4be9-87af-8a6e9e0ea2b9
 -- title:

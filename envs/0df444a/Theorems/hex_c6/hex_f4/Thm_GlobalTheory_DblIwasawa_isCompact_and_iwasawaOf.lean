@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_f4.Thm_GlobalTheory_DblIwasawa_isCompact_and_iwasawaOf
 -- name    : GlobalTheory.DblIwasawa.isCompact_and_iwasawaOf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T05:00:14.05817+00:00
 -- url     : https://prove2.me/theorems/c6f4ebe2-56c3-56c8-ba58-d8a6c8936653

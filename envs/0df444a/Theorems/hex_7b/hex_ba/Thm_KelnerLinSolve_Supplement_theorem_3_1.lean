@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_7b.hex_ba.Thm_KelnerLinSolve_Supplement_theorem_3_1
 -- name    : KelnerLinSolve.Supplement.theorem_3_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T07:35:25.999207+00:00
 -- url     : https://prove2.me/theorems/7bba1d88-5e5b-4360-8f0a-b1af50002a34
 -- title:

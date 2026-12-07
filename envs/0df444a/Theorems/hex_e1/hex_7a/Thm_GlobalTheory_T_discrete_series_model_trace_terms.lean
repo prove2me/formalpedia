@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_7a.Thm_GlobalTheory_T_discrete_series_model_trace_terms
 -- name    : GlobalTheory.T.discrete_series_model_trace_terms
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T07:26:55.266211+00:00
 -- url     : https://prove2.me/theorems/e17ab02f-9cf0-5751-9e67-cac7563083bd

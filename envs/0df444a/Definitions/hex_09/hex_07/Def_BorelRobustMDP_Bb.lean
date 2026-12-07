@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_09.hex_07.Def_BorelRobustMDP_Bb
 -- name    : BorelRobustMDP_Bb
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:10:17.785497+00:00
 -- url     : https://prove2.me/theorems/0907787b-4b31-41f2-a99d-528b768e06e8
 -- title:

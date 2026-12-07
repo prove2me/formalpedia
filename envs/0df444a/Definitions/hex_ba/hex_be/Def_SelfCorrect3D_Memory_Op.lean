@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ba.hex_be.Def_SelfCorrect3D_Memory_Op
 -- name    : SelfCorrect3D_Memory_Op
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:30:42.825692+00:00
 -- url     : https://prove2.me/theorems/babe5da4-8290-4c45-ac99-b9bda1d2efec
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_93.Thm_GlobalTheory_FinPull_pullback_mem_SB
 -- name    : GlobalTheory.FinPull.pullback_mem_SB
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:34:10.554045+00:00
 -- url     : https://prove2.me/theorems/3193004e-9c28-5d8f-9e92-1c89e9b851b3

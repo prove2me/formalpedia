@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_1e.hex_4d.Def_RepairSched_Model_IsFeasible
 -- name    : RepairSched_Model_IsFeasible
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:47:16.70522+00:00
 -- url     : https://prove2.me/theorems/1e4d0f90-adae-4fdf-8e92-56f660054ad0
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_97.hex_d9.Thm_GaussPart_claim_3_20
 -- name    : GaussPart.claim_3_20
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T11:29:06.75538+00:00
 -- url     : https://prove2.me/theorems/97d91ae4-571d-46f3-985e-7b1905d26eb9
 -- title:

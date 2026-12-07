@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_5e.hex_9b.Thm_IllCondRegMem_lemma_28
 -- name    : IllCondRegMem.lemma_28
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T09:55:27.222719+00:00
 -- url     : https://prove2.me/theorems/5e9b9bfb-ea86-458c-944e-26fd1ef3c323
 -- title:

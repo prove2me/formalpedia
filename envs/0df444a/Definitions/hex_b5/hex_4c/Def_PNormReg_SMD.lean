@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b5.hex_4c.Def_PNormReg_SMD
 -- name    : PNormReg_SMD
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T05:40:27.690277+00:00
 -- url     : https://prove2.me/theorems/b54ca60a-bf89-4292-9e69-31b477912dda
 -- title:

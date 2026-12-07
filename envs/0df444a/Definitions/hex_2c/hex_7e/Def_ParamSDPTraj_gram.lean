@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_2c.hex_7e.Def_ParamSDPTraj_gram
 -- name    : ParamSDPTraj_gram
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:12:24.263982+00:00
 -- url     : https://prove2.me/theorems/2c7ea13a-a528-4003-806b-1c623f0d306c
 -- title:

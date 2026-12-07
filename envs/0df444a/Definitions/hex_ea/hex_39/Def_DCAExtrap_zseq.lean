@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ea.hex_39.Def_DCAExtrap_zseq
 -- name    : DCAExtrap_zseq
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:23:24.08369+00:00
 -- url     : https://prove2.me/theorems/ea39dea6-cc9c-438f-91b3-4933e1849ce9
 -- title:

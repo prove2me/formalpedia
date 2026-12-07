@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_36.hex_39.Def_FourierRankQLB_angleCount
 -- name    : FourierRankQLB_angleCount
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T00:44:28.427194+00:00
 -- url     : https://prove2.me/theorems/3639e7b5-db78-4a4d-9c15-8667deb383e1
 -- title:

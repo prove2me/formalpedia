@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_26.Thm_GlobalTheory_Slice_coefAt_pderiv
 -- name    : GlobalTheory.Slice.coefAt_pderiv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:59:20.109038+00:00
 -- url     : https://prove2.me/theorems/4126b78d-b63b-5986-ab67-18afe1023420

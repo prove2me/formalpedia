@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b6.hex_ce.Def_BBPSSW_Distill_bxor
 -- name    : BBPSSW_Distill_bxor
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T03:16:26.374847+00:00
 -- url     : https://prove2.me/theorems/b6ce89af-0fbe-41e1-974e-87b283fe45a7
 -- title:

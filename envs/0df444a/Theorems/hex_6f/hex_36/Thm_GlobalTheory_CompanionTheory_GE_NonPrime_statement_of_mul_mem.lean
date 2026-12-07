@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_36.Thm_GlobalTheory_CompanionTheory_GE_NonPrime_statement_of_mul_mem
 -- name    : GlobalTheory.CompanionTheory.GE.NonPrime.statement_of_mul_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-05T20:14:32.631116+00:00
 -- url     : https://prove2.me/theorems/6f36cfff-5c24-506c-b7dc-b8965754d99b

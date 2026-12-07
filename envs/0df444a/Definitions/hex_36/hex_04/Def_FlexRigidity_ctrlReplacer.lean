@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_36.hex_04.Def_FlexRigidity_ctrlReplacer
 -- name    : FlexRigidity_ctrlReplacer
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:15:01.124195+00:00
 -- url     : https://prove2.me/theorems/3604f020-bbc6-472a-b6ce-dc8998e513ea
 -- title:

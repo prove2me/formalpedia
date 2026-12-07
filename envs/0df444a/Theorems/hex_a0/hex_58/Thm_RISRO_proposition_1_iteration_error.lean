@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_a0.hex_58.Thm_RISRO_proposition_1_iteration_error
 -- name    : RISRO.proposition_1_iteration_error
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T10:34:57.543731+00:00
 -- url     : https://prove2.me/theorems/a058536a-479c-43ac-beb0-a37955df9caa
 -- title:

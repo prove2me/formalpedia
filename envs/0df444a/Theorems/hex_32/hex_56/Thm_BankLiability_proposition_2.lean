@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_32.hex_56.Thm_BankLiability_proposition_2
 -- name    : BankLiability.proposition_2
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:50:24.133927+00:00
 -- url     : https://prove2.me/theorems/32561d17-64ca-44d1-bab3-05f58cb7f4bb
 -- title:

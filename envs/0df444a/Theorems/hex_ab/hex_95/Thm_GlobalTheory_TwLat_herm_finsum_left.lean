@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_95.Thm_GlobalTheory_TwLat_herm_finsum_left
 -- name    : GlobalTheory.TwLat.herm_finsum_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:24:47.434511+00:00
 -- url     : https://prove2.me/theorems/ab950f1d-a00f-537c-8591-1c299decca69

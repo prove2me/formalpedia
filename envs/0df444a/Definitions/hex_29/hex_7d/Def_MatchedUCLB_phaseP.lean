@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_29.hex_7d.Def_MatchedUCLB_phaseP
 -- name    : MatchedUCLB_phaseP
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:29:34.183502+00:00
 -- url     : https://prove2.me/theorems/297d7b1c-54c7-4128-bc31-7bf707101416
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_0f.hex_56.Thm_RobustToDynamics_rational_linear_system_polytime
 -- name    : RobustToDynamics.rational_linear_system_polytime
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:40:50.344008+00:00
 -- url     : https://prove2.me/theorems/0f56fb6e-fbe8-493b-b4d8-3d363df35129
 -- title:

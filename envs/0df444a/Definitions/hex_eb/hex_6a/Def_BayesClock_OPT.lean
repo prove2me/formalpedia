@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_eb.hex_6a.Def_BayesClock_OPT
 -- name    : BayesClock_OPT
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:12:10.323546+00:00
 -- url     : https://prove2.me/theorems/eb6a069e-13e6-4171-9081-b3de412fe618
 -- title:

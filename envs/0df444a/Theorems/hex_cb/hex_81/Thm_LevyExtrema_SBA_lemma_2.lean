@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_cb.hex_81.Thm_LevyExtrema_SBA_lemma_2
 -- name    : LevyExtrema.SBA.lemma_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:45:33.579987+00:00
 -- url     : https://prove2.me/theorems/cb81d64c-9b21-42a6-9839-e63dd6aa9155
 -- title:

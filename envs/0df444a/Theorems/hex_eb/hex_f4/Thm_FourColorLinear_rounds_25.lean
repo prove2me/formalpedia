@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_eb.hex_f4.Thm_FourColorLinear_rounds_25
 -- name    : FourColorLinear.rounds_25
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:52:15.498199+00:00
 -- url     : https://prove2.me/theorems/ebf4729e-1d3c-4c44-9197-817072868680
 -- title:

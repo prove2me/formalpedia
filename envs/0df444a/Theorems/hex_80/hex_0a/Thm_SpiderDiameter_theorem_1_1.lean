@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_80.hex_0a.Thm_SpiderDiameter_theorem_1_1
 -- name    : SpiderDiameter.theorem_1_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:37:52.833741+00:00
 -- url     : https://prove2.me/theorems/800a8442-a184-41ab-aebc-42af8cb46687
 -- title:

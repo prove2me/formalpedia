@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_1e.hex_6f.Def_QueryDepthMIS_bNum
 -- name    : QueryDepthMIS_bNum
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T22:26:36.400668+00:00
 -- url     : https://prove2.me/theorems/1e6ffb18-e515-4c3b-a95e-b19dd7d64fd6
 -- title:

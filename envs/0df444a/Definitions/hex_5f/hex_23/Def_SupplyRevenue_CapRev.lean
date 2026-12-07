@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5f.hex_23.Def_SupplyRevenue_CapRev
 -- name    : SupplyRevenue_CapRev
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T05:46:24.80309+00:00
 -- url     : https://prove2.me/theorems/5f2342af-7194-4dda-9233-85b0f21de8da
 -- title:

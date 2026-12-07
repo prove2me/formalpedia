@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_96.hex_af.Thm_SmoothedMIS_Supplement_theorem_5_1
 -- name    : SmoothedMIS.Supplement.theorem_5_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T03:39:08.926212+00:00
 -- url     : https://prove2.me/theorems/96af3e60-8666-4b6a-ab94-dc00b5bcd875
 -- title:

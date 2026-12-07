@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_6a.Thm_PositivityTheory_Rg_BcB_CG_Slice_continuous_St
 -- name    : PositivityTheory.Rg.BcB.CG.Slice.continuous_St
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:59:39.998132+00:00
 -- url     : https://prove2.me/theorems/a76ab382-cc6e-5bbf-830d-c164f3693ed1

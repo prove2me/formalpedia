@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_11.hex_8f.Def_LIPAlgorithm_Resolved
 -- name    : LIPAlgorithm_Resolved
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T15:53:49.183143+00:00
 -- url     : https://prove2.me/theorems/118fdaec-4466-47c6-b217-75dd4b2ea109
 -- title:

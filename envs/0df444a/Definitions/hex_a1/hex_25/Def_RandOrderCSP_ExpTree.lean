@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a1.hex_25.Def_RandOrderCSP_ExpTree
 -- name    : RandOrderCSP_ExpTree
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:09:05.260616+00:00
 -- url     : https://prove2.me/theorems/a1257c67-0490-4314-b6c4-4539d66614fe
 -- title:

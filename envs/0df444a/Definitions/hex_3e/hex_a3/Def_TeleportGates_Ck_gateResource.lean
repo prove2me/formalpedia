@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3e.hex_a3.Def_TeleportGates_Ck_gateResource
 -- name    : TeleportGates_Ck_gateResource
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T03:14:14.027409+00:00
 -- url     : https://prove2.me/theorems/3ea35a4f-a262-488b-9594-1e327a20017d
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_54.hex_b4.Thm_MonDepMW_lemma_6_1
 -- name    : MonDepMW.lemma_6_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:53:01.899044+00:00
 -- url     : https://prove2.me/theorems/54b46abe-d131-4dce-821a-06bb8d500c86
 -- title:

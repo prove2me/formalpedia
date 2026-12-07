@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_77.hex_08.Thm_PelagicFF_transcript_rectangle
 -- name    : PelagicFF.transcript_rectangle
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T09:55:00.925533+00:00
 -- url     : https://prove2.me/theorems/770807a8-1f28-476c-94e8-4f1d2cdab6a3
 -- title:

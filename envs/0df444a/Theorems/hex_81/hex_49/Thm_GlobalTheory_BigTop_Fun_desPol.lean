@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_49.Thm_GlobalTheory_BigTop_Fun_desPol
 -- name    : GlobalTheory.BigTop.Fun.desPol
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-05T23:30:38.426046+00:00
 -- url     : https://prove2.me/theorems/8149a464-c6ce-58d3-999f-07caa64c6fc0

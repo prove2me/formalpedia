@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7f.hex_b4.Def_HardCoreBochner_hcChain
 -- name    : HardCoreBochner_hcChain
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T17:30:16.850436+00:00
 -- url     : https://prove2.me/theorems/7fb4d440-1b0e-4a07-aaa5-ea3fa6e9a683
 -- title:

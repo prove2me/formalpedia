@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0c.hex_f3.Def_SuperlatSVP_lat
 -- name    : SuperlatSVP_lat
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T21:44:22.592833+00:00
 -- url     : https://prove2.me/theorems/0cf36577-9cfe-4421-a3c4-e4840b8e18ec
 -- title:

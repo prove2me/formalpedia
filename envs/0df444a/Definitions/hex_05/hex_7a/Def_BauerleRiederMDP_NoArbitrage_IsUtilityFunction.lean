@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_05.hex_7a.Def_BauerleRiederMDP_NoArbitrage_IsUtilityFunction
 -- name    : BauerleRiederMDP_NoArbitrage_IsUtilityFunction
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:22:50.786201+00:00
 -- url     : https://prove2.me/theorems/057a5270-b710-47b7-a565-1c804a635cb0
 -- title:

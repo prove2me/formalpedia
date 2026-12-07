@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d9.hex_8f.Def_JRCurvedQFT_Symmetries_spectralExpI
 -- name    : JRCurvedQFT_Symmetries_spectralExpI
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T07:01:17.369607+00:00
 -- url     : https://prove2.me/theorems/d98ff9d3-9a80-4484-8f9f-a534cc78a637
 -- title:

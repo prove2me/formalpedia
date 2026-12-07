@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7f.hex_04.Def_TIESharp_WeakStarTendsto
 -- name    : TIESharp_WeakStarTendsto
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:35:55.555213+00:00
 -- url     : https://prove2.me/theorems/7f04d646-e22f-41b2-9077-c2f21f52816e
 -- title:

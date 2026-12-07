@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_55.hex_25.Def_RestrictedDec_famObs
 -- name    : RestrictedDec_famObs
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T12:53:05.361688+00:00
 -- url     : https://prove2.me/theorems/5525f592-1428-46f8-9f35-c6a6ebaf33a0
 -- title:

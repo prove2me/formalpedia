@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f4.hex_e0.Def_MatchedUCLB_HolderBound
 -- name    : MatchedUCLB_HolderBound
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:28:22.237905+00:00
 -- url     : https://prove2.me/theorems/f4e0b757-536d-4f1a-9cb9-8f7132c79804
 -- title:

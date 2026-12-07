@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_5c.Thm_GlobalTheory_AdTh_MinorWeight_detPlus_diagonal
 -- name    : GlobalTheory.AdTh.MinorWeight.detPlus_diagonal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:38:59.375483+00:00
 -- url     : https://prove2.me/theorems/f55c5e83-9a07-5b4b-a041-a1e688d2f674

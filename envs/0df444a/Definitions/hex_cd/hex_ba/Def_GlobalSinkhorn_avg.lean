@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_cd.hex_ba.Def_GlobalSinkhorn_avg
 -- name    : GlobalSinkhorn_avg
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T04:21:22.457227+00:00
 -- url     : https://prove2.me/theorems/cdbac499-212e-4d7e-8b90-9ff20b910c12
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_70.hex_4f.Thm_QCollLB_lemma_5_18
 -- name    : QCollLB.lemma_5_18
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T09:18:38.599195+00:00
 -- url     : https://prove2.me/theorems/704f7eef-1a28-494e-a95f-3bc968bac9d9
 -- title:

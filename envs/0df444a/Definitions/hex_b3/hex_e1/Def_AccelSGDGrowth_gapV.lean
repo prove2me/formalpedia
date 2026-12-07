@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b3.hex_e1.Def_AccelSGDGrowth_gapV
 -- name    : AccelSGDGrowth_gapV
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:32:38.762251+00:00
 -- url     : https://prove2.me/theorems/b3e10e95-468d-41a8-a403-eb9122aaba00
 -- title:

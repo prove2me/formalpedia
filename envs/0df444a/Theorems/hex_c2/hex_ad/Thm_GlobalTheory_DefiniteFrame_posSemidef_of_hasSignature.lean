@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_ad.Thm_GlobalTheory_DefiniteFrame_posSemidef_of_hasSignature
 -- name    : GlobalTheory.DefiniteFrame.posSemidef_of_hasSignature
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:30:40.522764+00:00
 -- url     : https://prove2.me/theorems/c2ad1c12-208f-51a4-9eb2-4bfcbc4618d7

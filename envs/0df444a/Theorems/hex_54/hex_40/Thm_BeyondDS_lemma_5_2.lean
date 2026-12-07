@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_54.hex_40.Thm_BeyondDS_lemma_5_2
 -- name    : BeyondDS.lemma_5_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:14:31.085265+00:00
 -- url     : https://prove2.me/theorems/5440d05e-690e-4cc6-a46f-94394ed90947
 -- title:

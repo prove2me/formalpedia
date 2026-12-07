@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d7.hex_f1.Def_FullPriceTime_Plan
 -- name    : FullPriceTime_Plan
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:46:05.847826+00:00
 -- url     : https://prove2.me/theorems/d7f1ff6f-3c57-4b56-bd7c-be4abe5125eb
 -- title:

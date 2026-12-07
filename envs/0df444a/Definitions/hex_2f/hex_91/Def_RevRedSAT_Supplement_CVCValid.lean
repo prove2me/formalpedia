@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_2f.hex_91.Def_RevRedSAT_Supplement_CVCValid
 -- name    : RevRedSAT_Supplement_CVCValid
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T10:54:53.327206+00:00
 -- url     : https://prove2.me/theorems/2f91f829-3d1b-4b8d-8d18-4c434083bd7a
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_35.hex_64.Thm_BlockchainNV_theorem_1
 -- name    : BlockchainNV.theorem_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:43:22.181924+00:00
 -- url     : https://prove2.me/theorems/356445a9-136a-47aa-9967-6f720a182769
 -- title:

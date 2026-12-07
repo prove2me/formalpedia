@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_20.Thm_P2M_GlobalTheory_LieVB_mono_dualIm__99ac7343811f
 -- name    : P2M_GlobalTheory_LieVB_mono_dualIm__99ac7343811f
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:26:58.460674+00:00
 -- url     : https://prove2.me/theorems/8a208f16-1f58-5305-b554-c7a38d92beca

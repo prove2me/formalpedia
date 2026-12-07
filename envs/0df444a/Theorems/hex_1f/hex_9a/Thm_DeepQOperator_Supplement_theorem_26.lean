@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_1f.hex_9a.Thm_DeepQOperator_Supplement_theorem_26
 -- name    : DeepQOperator.Supplement.theorem_26
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T13:49:11.243201+00:00
 -- url     : https://prove2.me/theorems/1f9a9511-7219-4bde-8f40-0830998baa67
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_12.Thm_GlobalTheory_T_weilRepresentation_placeByPlace_on_pureTensors
 -- name    : GlobalTheory.T.weilRepresentation_placeByPlace_on_pureTensors
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T04:21:38.627174+00:00
 -- url     : https://prove2.me/theorems/1112a6a1-8983-5e9b-9277-b752b05b4b4d

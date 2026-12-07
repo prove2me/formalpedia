@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_74.hex_cb.Def_OptRobustCD_treeOPT
 -- name    : OptRobustCD_treeOPT
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T23:49:59.675506+00:00
 -- url     : https://prove2.me/theorems/74cbd7a6-6b58-4e7a-95b8-93359b2f8e97
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0d.hex_f7.Def_MMSDelta2_LexMaxSAT
 -- name    : MMSDelta2_LexMaxSAT
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:58:23.876726+00:00
 -- url     : https://prove2.me/theorems/0df735a4-dc33-40b1-988a-de49e721ed7c
 -- title:

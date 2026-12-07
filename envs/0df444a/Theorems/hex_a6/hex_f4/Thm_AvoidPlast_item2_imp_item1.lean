@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_a6.hex_f4.Thm_AvoidPlast_item2_imp_item1
 -- name    : AvoidPlast.item2_imp_item1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T06:51:23.452208+00:00
 -- url     : https://prove2.me/theorems/a6f4cb2b-32db-4c68-a536-1feb766438a3
 -- title:

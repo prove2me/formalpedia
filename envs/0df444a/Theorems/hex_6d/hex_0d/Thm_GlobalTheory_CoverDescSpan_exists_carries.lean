@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_0d.Thm_GlobalTheory_CoverDescSpan_exists_carries
 -- name    : GlobalTheory.CoverDescSpan.exists_carries
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T03:15:51.277732+00:00
 -- url     : https://prove2.me/theorems/6d0df3af-6b88-5af0-a4b5-893ef53ccbce

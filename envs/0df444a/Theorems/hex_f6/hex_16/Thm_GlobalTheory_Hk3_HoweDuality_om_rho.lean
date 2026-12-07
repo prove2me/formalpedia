@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_16.Thm_GlobalTheory_Hk3_HoweDuality_om_rho
 -- name    : GlobalTheory.Hk3.HoweDuality.om_rho
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:40:06.361263+00:00
 -- url     : https://prove2.me/theorems/f6166f19-0781-51a1-82b9-f9cdd382c7b8

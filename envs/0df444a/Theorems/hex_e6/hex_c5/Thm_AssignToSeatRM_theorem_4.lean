@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_e6.hex_c5.Thm_AssignToSeatRM_theorem_4
 -- name    : AssignToSeatRM.theorem_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:27:45.372686+00:00
 -- url     : https://prove2.me/theorems/e6c5708b-e303-4b68-81fc-707cd2ccdce9
 -- title:

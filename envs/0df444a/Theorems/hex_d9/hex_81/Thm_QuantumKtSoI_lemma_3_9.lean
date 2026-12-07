@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_d9.hex_81.Thm_QuantumKtSoI_lemma_3_9
 -- name    : QuantumKtSoI.lemma_3_9
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-11T08:41:20.179181+00:00
 -- url     : https://prove2.me/theorems/d9813657-5335-4f24-9e84-e79f8ac3d367
 -- title:

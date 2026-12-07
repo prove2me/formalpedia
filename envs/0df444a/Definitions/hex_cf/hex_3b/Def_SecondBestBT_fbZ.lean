@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_cf.hex_3b.Def_SecondBestBT_fbZ
 -- name    : SecondBestBT_fbZ
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:43:05.648512+00:00
 -- url     : https://prove2.me/theorems/cf3b5ece-6c80-4ee3-87f8-9f5181fbb171
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_85.Thm_P2M_GlobalTheory_RealFreq_trace_baseChange_tmul__c5b078e643c7
 -- name    : P2M_GlobalTheory_RealFreq_trace_baseChange_tmul__c5b078e643c7
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:34:45.028493+00:00
 -- url     : https://prove2.me/theorems/01852609-a1e8-5a9b-b92c-b1f6a8d5d1b7

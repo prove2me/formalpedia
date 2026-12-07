@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_83.hex_7f.Def_DisjointPathsDAG_Graph
 -- name    : DisjointPathsDAG_Graph
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:29:39.458664+00:00
 -- url     : https://prove2.me/theorems/837fa40e-279a-439d-bcd9-fafeaa7ef1fa
 -- title:

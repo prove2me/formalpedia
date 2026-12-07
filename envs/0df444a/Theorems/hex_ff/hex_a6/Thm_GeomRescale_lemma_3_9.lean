@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ff.hex_a6.Thm_GeomRescale_lemma_3_9
 -- name    : GeomRescale.lemma_3_9
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:20:43.772101+00:00
 -- url     : https://prove2.me/theorems/ffa63009-400c-4b55-9aeb-1105d87e4bae
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_51.hex_4b.Def_BauerleRiederMDP_AmericanPut_BinomialMarket_exerciseRegion
 -- name    : BauerleRiederMDP_AmericanPut_BinomialMarket_exerciseRegion
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:34:31.974513+00:00
 -- url     : https://prove2.me/theorems/514b63ec-c855-4b7a-891f-52a48d9665e6
 -- title:

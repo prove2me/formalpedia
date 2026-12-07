@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dc.hex_85.Thm_GlobalTheory_LoopVol_act_isLoUni_map
 -- name    : GlobalTheory.LoopVol.act_isLoUni_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:45:46.611415+00:00
 -- url     : https://prove2.me/theorems/dc852f1d-f6c3-5dd8-98ba-629c6acef511

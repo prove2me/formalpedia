@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_77.hex_42.Thm_ArbLindbladLearn_lemma_3_3
 -- name    : ArbLindbladLearn.lemma_3_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:28:08.563083+00:00
 -- url     : https://prove2.me/theorems/7742f934-1ff8-4bc4-a581-988a0c46c364
 -- title:

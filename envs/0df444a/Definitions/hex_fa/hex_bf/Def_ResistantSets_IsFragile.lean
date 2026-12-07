@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_fa.hex_bf.Def_ResistantSets_IsFragile
 -- name    : ResistantSets_IsFragile
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:27:23.460554+00:00
 -- url     : https://prove2.me/theorems/fabfb485-59b6-41e2-b610-39073e88e719
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_d5.hex_84.Thm_PureDPQR_running_time
 -- name    : PureDPQR.running_time
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T08:00:58.441212+00:00
 -- url     : https://prove2.me/theorems/d584199f-bafe-4034-bea9-3b393af9af57
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c5.hex_69.Thm_OmniThreshold_lemma_1
 -- name    : OmniThreshold.lemma_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T05:35:38.833284+00:00
 -- url     : https://prove2.me/theorems/c5692a39-d562-4c93-80a3-da3f77c2787b
 -- title:

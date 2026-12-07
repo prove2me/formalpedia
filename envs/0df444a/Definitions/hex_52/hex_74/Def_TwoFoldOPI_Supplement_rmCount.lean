@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_52.hex_74.Def_TwoFoldOPI_Supplement_rmCount
 -- name    : TwoFoldOPI_Supplement_rmCount
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T13:54:18.468057+00:00
 -- url     : https://prove2.me/theorems/5274ba15-25ce-41f9-a3f9-37fabde7b636
 -- title:

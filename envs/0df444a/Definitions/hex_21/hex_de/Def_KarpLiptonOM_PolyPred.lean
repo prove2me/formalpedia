@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_21.hex_de.Def_KarpLiptonOM_PolyPred
 -- name    : KarpLiptonOM_PolyPred
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:37:59.050558+00:00
 -- url     : https://prove2.me/theorems/21deb778-4131-42b6-82ac-53da31554f31
 -- title:

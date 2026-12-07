@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_84.hex_a4.Def_ResolvingPricing_Run
 -- name    : ResolvingPricing_Run
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:25:42.032514+00:00
 -- url     : https://prove2.me/theorems/84a4707f-2073-40d6-b26d-de01b740457b
 -- title:

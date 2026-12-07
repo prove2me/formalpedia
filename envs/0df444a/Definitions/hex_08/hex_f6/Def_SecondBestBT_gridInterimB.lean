@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_08.hex_f6.Def_SecondBestBT_gridInterimB
 -- name    : SecondBestBT_gridInterimB
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:42:45.437563+00:00
 -- url     : https://prove2.me/theorems/08f68dfa-ab01-4286-9912-6f5134cccf9c
 -- title:

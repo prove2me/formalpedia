@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_b6.Thm_DealerDissem_RankFree_theorem_1_sup_reached
 -- name    : DealerDissem.RankFree.theorem_1_sup_reached
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-21T05:02:14.844835+00:00
 -- url     : https://prove2.me/theorems/adb65bd3-3fbc-484f-8ff0-0cbbf3fcec18

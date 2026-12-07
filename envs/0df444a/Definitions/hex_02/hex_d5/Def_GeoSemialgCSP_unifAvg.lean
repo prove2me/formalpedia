@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_02.hex_d5.Def_GeoSemialgCSP_unifAvg
 -- name    : GeoSemialgCSP_unifAvg
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:46:58.399032+00:00
 -- url     : https://prove2.me/theorems/02d52050-e92f-41b1-af7a-6c5fb01af41c
 -- title:

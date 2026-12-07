@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ff.hex_21.Def_MobilePromo_regret
 -- name    : MobilePromo_regret
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:17:52.427763+00:00
 -- url     : https://prove2.me/theorems/ff219b2a-191f-48a9-b868-7313c83c0c36
 -- title:

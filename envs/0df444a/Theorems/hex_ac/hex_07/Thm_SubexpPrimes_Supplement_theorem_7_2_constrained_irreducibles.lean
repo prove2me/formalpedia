@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ac.hex_07.Thm_SubexpPrimes_Supplement_theorem_7_2_constrained_irreducibles
 -- name    : SubexpPrimes.Supplement.theorem_7_2_constrained_irreducibles
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T04:47:54.581856+00:00
 -- url     : https://prove2.me/theorems/ac07f59b-35c5-4e93-b44b-24c1c87bb7fa
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_f5.Thm_GlobalTheory_IntTerm_gvalL_eq
 -- name    : GlobalTheory.IntTerm.gvalL_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:39:34.765219+00:00
 -- url     : https://prove2.me/theorems/00f567c1-33d9-5b65-ae48-a990916ea0a0

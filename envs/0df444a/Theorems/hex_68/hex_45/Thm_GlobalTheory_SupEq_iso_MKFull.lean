@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_45.Thm_GlobalTheory_SupEq_iso_MKFull
 -- name    : GlobalTheory.SupEq.iso_MKFull
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:04:49.045479+00:00
 -- url     : https://prove2.me/theorems/6845f298-704c-571d-ab07-5ab0d38ee277

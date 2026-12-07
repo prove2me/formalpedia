@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_cc.hex_a3.Thm_OptHedgeGames_lemma_A_2
 -- name    : OptHedgeGames.lemma_A_2
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T05:39:33.891725+00:00
 -- url     : https://prove2.me/theorems/cca36c18-16e7-458d-b3b7-fe8d49762b26
 -- title:

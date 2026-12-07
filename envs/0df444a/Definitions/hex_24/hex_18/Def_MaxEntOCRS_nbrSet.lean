@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_24.hex_18.Def_MaxEntOCRS_nbrSet
 -- name    : MaxEntOCRS_nbrSet
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:30:24.058182+00:00
 -- url     : https://prove2.me/theorems/24184fb5-2cd8-4578-bbb2-a0543e7c3a69
 -- title:

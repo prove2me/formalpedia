@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_53.hex_30.Def_VertexSampleCSP_OPT
 -- name    : VertexSampleCSP_OPT
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T15:54:26.448396+00:00
 -- url     : https://prove2.me/theorems/5330a30e-6d27-48e7-882e-61f48bd8ceac
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_d0.Thm_GlobalTheory_CompanionTheory_ResidueInvolution_eq_zero_of_forall_pow
 -- name    : GlobalTheory.CompanionTheory.ResidueInvolution.eq_zero_of_forall_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:27:22.279483+00:00
 -- url     : https://prove2.me/theorems/85d0163d-360e-50e1-af1b-284edfdb228f

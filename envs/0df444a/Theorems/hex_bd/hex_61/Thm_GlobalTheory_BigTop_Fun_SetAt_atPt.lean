@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_61.Thm_GlobalTheory_BigTop_Fun_SetAt_atPt
 -- name    : GlobalTheory.BigTop.Fun.SetAt.atPt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:42:13.432182+00:00
 -- url     : https://prove2.me/theorems/bd61b5e1-7ed3-5556-b5ad-c268e31a175f

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_83.hex_da.Thm_GapAgnosticGS_lemma_3_3
 -- name    : GapAgnosticGS.lemma_3_3
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:29:11.821124+00:00
 -- url     : https://prove2.me/theorems/83da4988-31be-4195-ad8b-8e9808645476
 -- title:

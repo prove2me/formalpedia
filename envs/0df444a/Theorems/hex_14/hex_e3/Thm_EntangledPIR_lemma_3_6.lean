@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_14.hex_e3.Thm_EntangledPIR_lemma_3_6
 -- name    : EntangledPIR.lemma_3_6
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T11:11:05.367131+00:00
 -- url     : https://prove2.me/theorems/14e332b8-ae10-4827-b678-408f2755196e
 -- title:

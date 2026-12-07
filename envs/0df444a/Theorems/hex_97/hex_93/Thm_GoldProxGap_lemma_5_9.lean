@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_97.hex_93.Thm_GoldProxGap_lemma_5_9
 -- name    : GoldProxGap.lemma_5_9
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:24:55.134748+00:00
 -- url     : https://prove2.me/theorems/97932f5e-ed0a-4dfb-b1a4-5b71ad5f7ead
 -- title:

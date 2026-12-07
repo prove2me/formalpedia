@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ed.hex_2b.Thm_WassChanceCvx_lemma_8_shift
 -- name    : WassChanceCvx.lemma_8_shift
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T08:26:12.674197+00:00
 -- url     : https://prove2.me/theorems/ed2bddc5-bcf5-4deb-8353-4eb344ac2acb
 -- title:

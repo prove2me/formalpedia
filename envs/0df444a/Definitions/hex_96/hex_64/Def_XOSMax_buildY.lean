@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_96.hex_64.Def_XOSMax_buildY
 -- name    : XOSMax_buildY
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:24:23.385285+00:00
 -- url     : https://prove2.me/theorems/9664f038-b30b-4afc-ade1-abd4c4c9d45c
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ec.hex_e6.Thm_GOLiQ_lemma_6
 -- name    : GOLiQ.lemma_6
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:52:53.415355+00:00
 -- url     : https://prove2.me/theorems/ece6dc52-f9a7-487e-8984-514c09653e84
 -- title:

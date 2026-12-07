@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_69.hex_ce.Def_NoPerfectRandComp_Chat
 -- name    : NoPerfectRandComp_Chat
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:43:08.267475+00:00
 -- url     : https://prove2.me/theorems/69ce9cfc-8e30-433e-a653-e7923ff2da36
 -- title:

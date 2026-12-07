@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5e.hex_f4.Def_DualRCD_IsConjMaximizer
 -- name    : DualRCD_IsConjMaximizer
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:44:31.961414+00:00
 -- url     : https://prove2.me/theorems/5ef42e5d-0f9c-49ae-94ba-1bb851d9ab52
 -- title:

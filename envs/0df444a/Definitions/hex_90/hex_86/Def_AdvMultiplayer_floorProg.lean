@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_90.hex_86.Def_AdvMultiplayer_floorProg
 -- name    : AdvMultiplayer_floorProg
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:53:18.792617+00:00
 -- url     : https://prove2.me/theorems/90865b88-8a45-4f39-948a-c0a2f044d3f2
 -- title:

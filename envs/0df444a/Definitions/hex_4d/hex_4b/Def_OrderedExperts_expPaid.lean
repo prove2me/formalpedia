@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4d.hex_4b.Def_OrderedExperts_expPaid
 -- name    : OrderedExperts_expPaid
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:37:49.096809+00:00
 -- url     : https://prove2.me/theorems/4d4ba375-6080-4d17-a4dd-acd241415e25
 -- title:

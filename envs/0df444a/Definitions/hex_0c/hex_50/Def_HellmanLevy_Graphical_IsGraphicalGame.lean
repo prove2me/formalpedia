@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0c.hex_50.Def_HellmanLevy_Graphical_IsGraphicalGame
 -- name    : HellmanLevy_Graphical_IsGraphicalGame
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T18:55:23.815186+00:00
 -- url     : https://prove2.me/theorems/0c506a1e-f58c-47a8-a3e5-94b1498ad76c
 -- title:

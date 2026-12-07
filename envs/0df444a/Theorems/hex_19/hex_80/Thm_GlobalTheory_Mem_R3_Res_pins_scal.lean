@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_80.Thm_GlobalTheory_Mem_R3_Res_pins_scal
 -- name    : GlobalTheory.Mem.R3.Res.pins_scal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:45:06.817304+00:00
 -- url     : https://prove2.me/theorems/1980e93e-26fe-5944-879a-a9c20430fb32

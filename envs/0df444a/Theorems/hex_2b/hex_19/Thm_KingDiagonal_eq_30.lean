@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_2b.hex_19.Thm_KingDiagonal_eq_30
 -- name    : KingDiagonal.eq_30
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T03:16:30.501011+00:00
 -- url     : https://prove2.me/theorems/2b19d1f6-5d39-4a75-9bba-b0d432848011
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_cd.Thm_GlobalTheory_T_valued_two_eq_one_inertPlace_cmField
 -- name    : GlobalTheory.T.valued_two_eq_one_inertPlace_cmField
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:15:10.431937+00:00
 -- url     : https://prove2.me/theorems/5ecd8530-75ad-5e5f-a15a-992681a2eb30

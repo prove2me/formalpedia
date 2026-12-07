@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_29.hex_7a.Thm_GenSwitchHT_eq_42
 -- name    : GenSwitchHT.eq_42
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:20:46.45209+00:00
 -- url     : https://prove2.me/theorems/297a596d-ccbe-48b6-b4b0-2e0aa96a9127
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_93.Thm_GlobalTheory_T_trace_dual_at_place
 -- name    : GlobalTheory.T.trace_dual_at_place
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:18:08.847775+00:00
 -- url     : https://prove2.me/theorems/57939a23-754b-507b-b83a-2a41c22e5717

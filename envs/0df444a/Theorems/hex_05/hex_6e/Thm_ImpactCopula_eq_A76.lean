@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_05.hex_6e.Thm_ImpactCopula_eq_A76
 -- name    : ImpactCopula.eq_A76
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:57:40.875523+00:00
 -- url     : https://prove2.me/theorems/056ebfec-326d-4ea8-84c7-01402526d46f
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_d1.Thm_GlobalTheory_SplitSvN_evI_idem_mul
 -- name    : GlobalTheory.SplitSvN.evI_idem_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:01:51.98488+00:00
 -- url     : https://prove2.me/theorems/3ed1c172-534d-5cb5-bb1e-e6fde712666a

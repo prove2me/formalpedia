@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_68.Thm_GlobalTheory_TameResRead_tameVal_eq_of_tameRep
 -- name    : GlobalTheory.TameResRead.tameVal_eq_of_tameRep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T04:17:37.345346+00:00
 -- url     : https://prove2.me/theorems/5868fc40-88c6-52c0-979d-eea5af5d5ec0

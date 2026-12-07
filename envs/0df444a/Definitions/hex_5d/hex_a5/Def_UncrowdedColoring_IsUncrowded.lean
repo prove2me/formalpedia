@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5d.hex_a5.Def_UncrowdedColoring_IsUncrowded
 -- name    : UncrowdedColoring_IsUncrowded
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:10:15.02375+00:00
 -- url     : https://prove2.me/theorems/5da5e60b-4114-413a-a2fe-fc3959a5c541
 -- title:

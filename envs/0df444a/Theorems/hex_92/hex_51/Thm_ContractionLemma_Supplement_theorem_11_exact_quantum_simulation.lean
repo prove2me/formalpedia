@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_92.hex_51.Thm_ContractionLemma_Supplement_theorem_11_exact_quantum_simulation
 -- name    : ContractionLemma.Supplement.theorem_11_exact_quantum_simulation
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T04:27:39.320441+00:00
 -- url     : https://prove2.me/theorems/92515373-327d-4ac9-b013-d4eed9d22382
 -- title:

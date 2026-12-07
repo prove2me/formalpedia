@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_24.hex_af.Thm_MultiplayerNoCollision_lemma_5
 -- name    : MultiplayerNoCollision.lemma_5
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:24:49.930546+00:00
 -- url     : https://prove2.me/theorems/24afc09a-6a10-4b38-93ec-240166cd9fd5
 -- title:

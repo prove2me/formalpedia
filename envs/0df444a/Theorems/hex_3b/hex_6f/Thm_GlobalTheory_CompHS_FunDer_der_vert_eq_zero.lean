@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_6f.Thm_GlobalTheory_CompHS_FunDer_der_vert_eq_zero
 -- name    : GlobalTheory.CompHS.FunDer.der_vert_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:24:40.487729+00:00
 -- url     : https://prove2.me/theorems/3b6fe6b8-0cc1-5c14-8eb7-09a6980c2c9c

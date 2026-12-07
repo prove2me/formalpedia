@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a6.hex_27.Thm_GlobalTheory_T_local_matrix_integral
 -- name    : GlobalTheory.T.local_matrix_integral
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:07:56.652562+00:00
 -- url     : https://prove2.me/theorems/a6278e79-2b0d-52b7-a9d4-2a81aed4bc5b

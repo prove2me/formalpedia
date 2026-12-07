@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_82.hex_ad.Def_GeomRescale_width
 -- name    : GeomRescale_width
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:14:08.015994+00:00
 -- url     : https://prove2.me/theorems/82ad1a68-f565-4166-84c8-7a0027b79e5d
 -- title:

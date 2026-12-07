@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_95.hex_b9.Thm_SumReLU_theorem_1_3
 -- name    : SumReLU.theorem_1_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T08:27:42.654456+00:00
 -- url     : https://prove2.me/theorems/95b97841-854b-4421-a606-5793061e560a
 -- title:

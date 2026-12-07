@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_65.hex_87.Thm_ParriloTheta_proposition_6_7
 -- name    : ParriloTheta.proposition_6_7
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:29:08.238812+00:00
 -- url     : https://prove2.me/theorems/6587929e-8138-4b33-9c6e-8c95d4f0a5f2
 -- title:

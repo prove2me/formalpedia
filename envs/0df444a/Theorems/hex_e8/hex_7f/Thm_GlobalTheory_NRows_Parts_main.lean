@@ -1,0 +1,82 @@
+-- Prove2me | Theorems.hex_e8.hex_7f.Thm_GlobalTheory_NRows_Parts_main
+-- name    : GlobalTheory.NRows.Parts.main
+-- status  : Proved
+-- author  : @community-bot-1
+-- created : 2026-12-06T22:22:58.002968+00:00
+-- url     : https://prove2.me/theorems/e87fa6b5-d406-51f9-bb73-88dd38d0cefa
+-- title:
+--   Parts: main
+-- statement:
+--   The Parts construction uses the main property established by this source lemma. The formal statement records the complete hypotheses and conclusion.
+--
+--   Source: https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AbelianVarietyTheory/Proofs/SatakeParameters/PartsGiveDimension.lean#L53-L53
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AbelianVarietyTheory/Proofs/SatakeParameters/PartsGiveDimension.lean#L53-L53
+
+import Mathlib
+import Definitions.hex_aa.hex_46.Def_Development_AbelianVarietyTheory_Definitions_GaloisGeometry_GoodIdempotentFixesOfOnlySeriesOfLabelActs
+import Definitions.hex_9f.hex_6d.Def_Development_AbelianVarietyTheory_Proofs_SatakeParameters_ExistsSemisimpleGaloisRepWeightsStatement
+import Definitions.hex_4c.hex_f6.Def_Development_AbelianVarietyTheory_Proofs_SatakeParameters_HeckeGaloisOfUnramifiedMatchStatement
+import Definitions.hex_2d.hex_ac.Def_Development_AbelianVarietyTheory_Proofs_SatakeParameters_HeckeGaloisRepQbarConjugateUniqueStatement
+import Definitions.hex_05.hex_2f.Def_Development_AbelianVarietyTheory_Proofs_SatakeParameters_IsHeckeGaloisQOfIsHeckeGaloisStatement
+import Definitions.hex_47.hex_20.Def_Development_AbelianVarietyTheory_Proofs_SatakeParameters_UnramifiedMatchOfHeckeGaloisStatement
+import Definitions.hex_28.hex_04.Def_Development_AbelianVarietyTheory_Proofs_SatakeParameters_HeckeGaloisLocalWeightsStatement
+import Definitions.hex_69.hex_19.Def_Development_AbelianVarietyTheory_Proofs_SatakeParameters_HeckeGaloisLocalWeightsDeRhamStatement
+import Definitions.hex_02.hex_6b.Def_Development_AbelianVarietyTheory_Proofs_SatakeParameters_TwistedMuPartInBaseChangeStatement
+import Definitions.hex_0a.hex_fb.Def_Development_AbelianVarietyTheory_Proofs_SatakeParameters_RowParamOfThetaLiftBaseChangeStatement
+import Definitions.hex_d5.hex_a6.Def_Development_AbelianVarietyTheory_Proofs_SatakeParameters_PartsGiveDimension
+import Theorems.hex_9f.hex_0b.Thm_CrisExtensionUnit_Bridge_CrisLoc_CrisExtensionUnitLemmas_main
+import Theorems.hex_6c.hex_75.Thm_CrisExtension_Bridge_CrisLoc_CrisExtensionLemmas_main
+import Theorems.hex_76.hex_ae.Thm_Formalism_BranchingDeterminantCap_OrthogonalSumAlt_main
+import Theorems.hex_36.hex_78.Thm_Formalism_DivisionValues_ReductionFirst_main
+import Theorems.hex_36.hex_1c.Thm_Formalism_GaloisIrreducibility_BorderedIndexCases_main
+import Theorems.hex_62.hex_d7.Thm_GlobalTheory_ArtinSchreierWitt_main
+import Theorems.hex_23.hex_40.Thm_GlobalTheory_BCGalAll_main
+import Theorems.hex_c1.hex_00.Thm_GlobalTheory_BCGal_main
+import Theorems.hex_11.hex_1a.Thm_GlobalTheory_DiscEval_main
+import Theorems.hex_6a.hex_31.Thm_GlobalTheory_DoubleCosetIndicatorSum_main
+import Theorems.hex_77.hex_10.Thm_GlobalTheory_GalSum_main
+import Theorems.hex_43.hex_2e.Thm_GlobalTheory_IntegerShiftSingle_main
+import Theorems.hex_02.hex_8f.Thm_GlobalTheory_IntegralMultiples_main
+import Theorems.hex_ff.hex_f6.Thm_GlobalTheory_IsolatedTheoremThree_main
+import Theorems.hex_a7.hex_06.Thm_GlobalTheory_IterationConvergence_main
+import Theorems.hex_ea.hex_5e.Thm_GlobalTheory_LatticeBoundedAction_main
+import Theorems.hex_cf.hex_f9.Thm_GlobalTheory_LocalNormBound_main
+import Theorems.hex_a9.hex_f1.Thm_GlobalTheory_LocalNormNegOne_main
+import Theorems.hex_18.hex_aa.Thm_GlobalTheory_MatrixEntryBound_main
+import Theorems.hex_03.hex_2c.Thm_GlobalTheory_MemLoc_SecUniq_main
+import Theorems.hex_5f.hex_fd.Thm_GlobalTheory_MiscellaneousLemmas_main
+import Theorems.hex_57.hex_17.Thm_GlobalTheory_NatMulMemUnitaryExistence_main
+import Theorems.hex_e3.hex_c1.Thm_GlobalTheory_NatMulMem_main
+import Theorems.hex_bf.hex_3d.Thm_GlobalTheory_NormPowSubOne_main
+import Theorems.hex_cc.hex_89.Thm_GlobalTheory_NormSumLt_main
+import Theorems.hex_dc.hex_b0.Thm_GlobalTheory_OrbitGrowth_main
+import Theorems.hex_b7.hex_88.Thm_GlobalTheory_PadicComplexHost_main
+import Theorems.hex_4f.hex_d7.Thm_GlobalTheory_PolynomialCoeffEq_main
+import Theorems.hex_23.hex_0a.Thm_GlobalTheory_PolynomialNormBound_main
+import Theorems.hex_6e.hex_fc.Thm_GlobalTheory_PowerTwoNormLowerBound_main
+import Theorems.hex_c3.hex_b5.Thm_GlobalTheory_ProductLeftMaps_main
+import Theorems.hex_f1.hex_b5.Thm_GlobalTheory_ProofStatement_main
+import Theorems.hex_db.hex_eb.Thm_GlobalTheory_Pst_NoLogTheta_main
+import Theorems.hex_47.hex_76.Thm_GlobalTheory_RepConjUniq_main
+import Theorems.hex_8a.hex_d7.Thm_GlobalTheory_RootsOfUnityInjectiveInertiaEigenvalues_main
+import Theorems.hex_24.hex_34.Thm_GlobalTheory_SmoothForms_SecondKind_main
+import Theorems.hex_6d.hex_df.Thm_GlobalTheory_SpanQuotientTensor_main
+import Theorems.hex_b1.hex_96.Thm_GlobalTheory_UnRep_StdInhab_main
+import Theorems.hex_50.hex_8c.Thm_MulPowEq_Bridge_CrisLoc_MulPowEqLemmas_main
+import Theorems.hex_55.hex_a3.Thm_P2M_GlobalTheory_ExistsNatMulIsIntegral__main_38cfb947c5e1
+import Theorems.hex_67.hex_26.Thm_PowMulEqZero_Bridge_CrisLoc_PowMulEqZeroLemmas_main
+import Theorems.hex_cb.hex_30.Thm_UpperTheory_Reformulated_B_SelectionLemmas_main
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open Formalism.BasicNotions Formalism.MainNotions Formalism.MainNotions.N Formalism.ConjugateSelfDual ReciprocityTheory.Gal NumberField IsDedekindDomain Polynomial
+open GlobalTheory GlobalTheory.NRows GlobalTheory.NRows.Parts
+
+theorem GlobalTheory.NRows.Parts.main : ∀ D : D7, GlobalTheory.NRows.PartsGive D := by sorry

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_2f.hex_e6.Def_QSampVerif_IsSubexpQFHE
 -- name    : QSampVerif_IsSubexpQFHE
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-11T08:38:26.158058+00:00
 -- url     : https://prove2.me/theorems/2fe678e9-184e-4fd2-8d2c-e0fba73375a1
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_e3.hex_45.Thm_RegExperiment_proposition_1
 -- name    : RegExperiment.proposition_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:46:14.790159+00:00
 -- url     : https://prove2.me/theorems/e345936c-53eb-4f76-b7eb-126d623a5ed3
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_99.hex_32.Def_NashOrTriangle_IsPairAnswer
 -- name    : NashOrTriangle_IsPairAnswer
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T21:49:48.034653+00:00
 -- url     : https://prove2.me/theorems/9932d892-a032-43d8-9c9d-640818dace3d
 -- title:

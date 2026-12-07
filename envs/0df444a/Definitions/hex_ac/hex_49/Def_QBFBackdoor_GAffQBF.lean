@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ac.hex_49.Def_QBFBackdoor_GAffQBF
 -- name    : QBFBackdoor_GAffQBF
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T11:32:17.284291+00:00
 -- url     : https://prove2.me/theorems/ac49769e-7a0c-4549-8681-20a3098a8c1b
 -- title:

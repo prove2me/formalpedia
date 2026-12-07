@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_fa.hex_b4.Thm_RobustBoolPCSP_Supplement_theorem_5_19
 -- name    : RobustBoolPCSP.Supplement.theorem_5_19
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T01:33:52.658592+00:00
 -- url     : https://prove2.me/theorems/fab41692-3a49-432d-99c9-dfc54db3dcf4
 -- title:

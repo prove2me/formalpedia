@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_bb.Thm_GlobalTheory_T_extremalWeight_eq_character_exponent_add
 -- name    : GlobalTheory.T.extremalWeight_eq_character_exponent_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:06:29.934353+00:00
 -- url     : https://prove2.me/theorems/27bb9bca-b465-56bd-ad12-df85f9cd547c

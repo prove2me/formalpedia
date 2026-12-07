@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_36.Thm_GlobalTheory_OrbitIsoBasis_pairVec_dot
 -- name    : GlobalTheory.OrbitIsoBasis.pairVec_dot
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:50:01.786562+00:00
 -- url     : https://prove2.me/theorems/d836770c-1fbe-5b05-bef4-a302c6fc7680

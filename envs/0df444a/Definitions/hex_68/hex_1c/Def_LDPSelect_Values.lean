@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_68.hex_1c.Def_LDPSelect_Values
 -- name    : LDPSelect_Values
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T15:57:13.13979+00:00
 -- url     : https://prove2.me/theorems/681c5051-67bc-46c2-a9c6-3f29e47efc0a
 -- title:

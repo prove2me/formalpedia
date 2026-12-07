@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_e4.Thm_GlobalTheory_T_exists_injective_dualWeylTensor_cuspForms_rationalPoint
 -- name    : GlobalTheory.T.exists_injective_dualWeylTensor_cuspForms_rationalPoint
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:10:03.794654+00:00
 -- url     : https://prove2.me/theorems/ade43b77-0f81-5db3-b873-bba8a511c827

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_94.hex_e5.Def_LiquidWelfareFPA_lambertW
 -- name    : LiquidWelfareFPA_lambertW
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T05:30:52.592108+00:00
 -- url     : https://prove2.me/theorems/94e5be3d-23ee-47e9-b2a6-d30244dfb773
 -- title:

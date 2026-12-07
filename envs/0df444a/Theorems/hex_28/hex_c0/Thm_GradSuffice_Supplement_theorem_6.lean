@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_28.hex_c0.Thm_GradSuffice_Supplement_theorem_6
 -- name    : GradSuffice.Supplement.theorem_6
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T20:29:59.851023+00:00
 -- url     : https://prove2.me/theorems/28c0e153-c3af-42a1-897b-469151cb28b5
 -- title:

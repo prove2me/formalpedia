@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_83.hex_6c.Thm_AndOrSched_lemma_1
 -- name    : AndOrSched.lemma_1
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:32:27.185423+00:00
 -- url     : https://prove2.me/theorems/836cf655-97a8-43cc-8197-6819b3711c4c
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ee.hex_00.Def_LearnManip_coeffK
 -- name    : LearnManip_coeffK
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T18:55:53.782601+00:00
 -- url     : https://prove2.me/theorems/ee00b1a7-4092-4726-abc1-5bc061f63b2f
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_0a.Thm_PositivityTheory_AdelicQuotientData_TransformEmbeddingBlocks_mir_blkU
 -- name    : PositivityTheory.AdelicQuotientData.TransformEmbeddingBlocks.mir_blkU
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:27:51.660521+00:00
 -- url     : https://prove2.me/theorems/d40a5479-6819-5bb7-831a-62f99f47db1d

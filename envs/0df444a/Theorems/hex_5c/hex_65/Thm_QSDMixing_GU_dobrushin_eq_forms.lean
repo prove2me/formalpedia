@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_5c.hex_65.Thm_QSDMixing_GU_dobrushin_eq_forms
 -- name    : QSDMixing.GU.dobrushin_eq_forms
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:53:55.406483+00:00
 -- url     : https://prove2.me/theorems/5c658ff4-339b-4270-a475-6136162c4a39
 -- title:

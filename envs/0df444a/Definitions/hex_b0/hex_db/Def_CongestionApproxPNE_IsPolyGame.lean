@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b0.hex_db.Def_CongestionApproxPNE_IsPolyGame
 -- name    : CongestionApproxPNE_IsPolyGame
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:15:56.924429+00:00
 -- url     : https://prove2.me/theorems/b0dba149-62f1-4828-85ac-0f8387893280
 -- title:

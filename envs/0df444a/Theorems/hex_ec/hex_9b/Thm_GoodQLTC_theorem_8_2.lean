@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ec.hex_9b.Thm_GoodQLTC_theorem_8_2
 -- name    : GoodQLTC.theorem_8_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T07:55:04.080569+00:00
 -- url     : https://prove2.me/theorems/ec9b9a85-5a0f-477b-b37b-b53ed8ff6110
 -- title:

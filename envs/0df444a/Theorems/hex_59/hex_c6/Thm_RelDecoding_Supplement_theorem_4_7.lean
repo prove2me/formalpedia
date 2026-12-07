@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_59.hex_c6.Thm_RelDecoding_Supplement_theorem_4_7
 -- name    : RelDecoding.Supplement.theorem_4_7
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T14:15:12.032494+00:00
 -- url     : https://prove2.me/theorems/59c6a016-52b5-4218-bbf1-9c657c6d9339
 -- title:

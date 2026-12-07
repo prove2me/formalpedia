@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b4.hex_f5.Def_ParetoNCSched_Supplement_Rstar
 -- name    : ParetoNCSched_Supplement_Rstar
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T00:32:45.559924+00:00
 -- url     : https://prove2.me/theorems/b4f52968-7551-4a81-bacf-e4b343ffc3c4
 -- title:

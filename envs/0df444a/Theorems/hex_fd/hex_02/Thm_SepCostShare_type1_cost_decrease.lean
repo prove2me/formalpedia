@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_fd.hex_02.Thm_SepCostShare_type1_cost_decrease
 -- name    : SepCostShare.type1_cost_decrease
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:08:54.889551+00:00
 -- url     : https://prove2.me/theorems/fd02546a-d7a9-4090-8f47-970170b62ad6
 -- title:

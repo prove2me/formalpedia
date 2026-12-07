@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_b0.Thm_GlobalTheory_EulerAbs_cptPart_le_self_term
 -- name    : GlobalTheory.EulerAbs.cptPart_le_self_term
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:31:02.504039+00:00
 -- url     : https://prove2.me/theorems/fdb00b0d-4825-5bf3-b74c-a6f5c7d61059

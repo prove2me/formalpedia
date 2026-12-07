@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9d.hex_fa.Def_PacingComplexity_IsApproxPE
 -- name    : PacingComplexity_IsApproxPE
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T13:27:14.898483+00:00
 -- url     : https://prove2.me/theorems/9dfa529c-6a5c-4be3-a9f3-66b09641ed30
 -- title:

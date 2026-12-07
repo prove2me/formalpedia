@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c3.hex_88.Def_BauerleRiederMDP_RegimeSwitching_ciModel
 -- name    : BauerleRiederMDP_RegimeSwitching_ciModel
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:23:51.920207+00:00
 -- url     : https://prove2.me/theorems/c3885416-8485-40d7-bc9c-2d7a99d1fb68
 -- title:

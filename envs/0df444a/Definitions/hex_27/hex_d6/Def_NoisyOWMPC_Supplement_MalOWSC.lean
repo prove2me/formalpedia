@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_27.hex_d6.Def_NoisyOWMPC_Supplement_MalOWSC
 -- name    : NoisyOWMPC_Supplement_MalOWSC
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T08:01:53.133201+00:00
 -- url     : https://prove2.me/theorems/27d6786b-c84d-4f37-930f-ef5630af8e2d
 -- title:

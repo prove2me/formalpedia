@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_50.Thm_GlobalTheory_EnvShape_envRel_triangular
 -- name    : GlobalTheory.EnvShape.envRel_triangular
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T06:24:03.130775+00:00
 -- url     : https://prove2.me/theorems/4850eb5c-da45-58ba-9d5c-b6ac340217ac

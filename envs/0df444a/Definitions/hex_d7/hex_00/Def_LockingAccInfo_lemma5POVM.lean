@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d7.hex_00.Def_LockingAccInfo_lemma5POVM
 -- name    : LockingAccInfo_lemma5POVM
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:41:04.135208+00:00
 -- url     : https://prove2.me/theorems/d700030a-cc16-4d94-b9f2-54c1f299ee97
 -- title:

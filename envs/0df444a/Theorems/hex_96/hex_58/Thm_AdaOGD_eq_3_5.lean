@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_96.hex_58.Thm_AdaOGD_eq_3_5
 -- name    : AdaOGD.eq_3_5
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:20:47.357244+00:00
 -- url     : https://prove2.me/theorems/96580da1-9cd5-454c-8d92-0c74c62d8cb7
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b3.hex_54.Def_PrivLittlestone_weight
 -- name    : PrivLittlestone_weight
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T03:29:28.966677+00:00
 -- url     : https://prove2.me/theorems/b3545053-2da1-403f-b82a-44bed69a42a2
 -- title:

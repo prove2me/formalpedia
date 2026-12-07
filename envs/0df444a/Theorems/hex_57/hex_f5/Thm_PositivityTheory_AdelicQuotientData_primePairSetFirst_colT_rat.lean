@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_f5.Thm_PositivityTheory_AdelicQuotientData_primePairSetFirst_colT_rat
 -- name    : PositivityTheory.AdelicQuotientData.primePairSetFirst.colT_rat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:40:11.581544+00:00
 -- url     : https://prove2.me/theorems/57f51b0b-9bc7-5c5e-a811-edc093fcd949

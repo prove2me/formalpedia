@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_31.hex_cc.Thm_SamplingLLL_Supplement_theorem_2_19
 -- name    : SamplingLLL.Supplement.theorem_2_19
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-22T04:58:50.398471+00:00
 -- url     : https://prove2.me/theorems/31cc7dab-01b3-44ab-82b8-f379bfb9ba78
 -- title:

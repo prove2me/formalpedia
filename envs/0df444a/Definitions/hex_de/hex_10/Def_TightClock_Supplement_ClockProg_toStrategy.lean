@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_de.hex_10.Def_TightClock_Supplement_ClockProg_toStrategy
 -- name    : TightClock_Supplement_ClockProg_toStrategy
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T18:04:14.191046+00:00
 -- url     : https://prove2.me/theorems/de1014fc-c67d-4bc9-abf5-6a7e4a8782ce
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_da.Thm_GlobalTheory_OffVTrig_zero_mem_freq
 -- name    : GlobalTheory.OffVTrig.zero_mem_freq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:55:32.492867+00:00
 -- url     : https://prove2.me/theorems/3bda6f67-947b-5c11-b5aa-071c4f87b179

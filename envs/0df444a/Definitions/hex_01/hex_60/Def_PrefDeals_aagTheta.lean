@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_01.hex_60.Def_PrefDeals_aagTheta
 -- name    : PrefDeals_aagTheta
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:20:16.063295+00:00
 -- url     : https://prove2.me/theorems/016021ee-b2b8-4e36-a28b-a966f4418521
 -- title:

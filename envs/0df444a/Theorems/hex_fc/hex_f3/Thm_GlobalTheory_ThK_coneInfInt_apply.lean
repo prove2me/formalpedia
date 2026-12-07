@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_f3.Thm_GlobalTheory_ThK_coneInfInt_apply
 -- name    : GlobalTheory.ThK.coneInfInt_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:25:50.241989+00:00
 -- url     : https://prove2.me/theorems/fcf3c856-afd3-5cb8-8a88-cfc07ac60ed4

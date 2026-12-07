@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_32.Thm_GlobalTheory_T_cohomological_local_component_exponents
 -- name    : GlobalTheory.T.cohomological_local_component_exponents
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T03:39:22.311834+00:00
 -- url     : https://prove2.me/theorems/05329c32-f597-540c-8a55-dac015c33849

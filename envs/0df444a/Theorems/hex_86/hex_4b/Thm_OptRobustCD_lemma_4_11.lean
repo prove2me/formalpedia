@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_86.hex_4b.Thm_OptRobustCD_lemma_4_11
 -- name    : OptRobustCD.lemma_4_11
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T23:50:58.020943+00:00
 -- url     : https://prove2.me/theorems/864bed7c-91cc-4c71-b42d-f968e13c57cc
 -- title:

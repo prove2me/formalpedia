@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_64.Thm_GlobalTheory_T_elliptic_charpoly_local_realisation
 -- name    : GlobalTheory.T.elliptic_charpoly_local_realisation
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T03:30:05.521093+00:00
 -- url     : https://prove2.me/theorems/666416c7-5c10-54d7-9008-d07502747183

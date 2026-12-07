@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e6.hex_e6.Def_ByzSigT_Secure
 -- name    : ByzSigT_Secure
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T20:55:13.965286+00:00
 -- url     : https://prove2.me/theorems/e6e6c3b7-37fc-47bc-b0fa-536d08c8c241
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_9d.hex_b9.Thm_TransvectionMixing_lemma_4_1_disjoint_path_routing
 -- name    : TransvectionMixing.lemma_4_1_disjoint_path_routing
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:20:01.017565+00:00
 -- url     : https://prove2.me/theorems/9db9aa4f-fc68-4805-8343-88ae4753ceba
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_3c.hex_ca.Thm_SamplingAC0_lemma_12
 -- name    : SamplingAC0.lemma_12
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:48:40.579746+00:00
 -- url     : https://prove2.me/theorems/3ccaada4-88b8-4f38-bd2e-caabf31084da
 -- title:

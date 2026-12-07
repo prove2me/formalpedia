@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_bc.hex_c7.Def_EulerSparsify_NestedConst
 -- name    : EulerSparsify_NestedConst
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:39:06.459341+00:00
 -- url     : https://prove2.me/theorems/bcc77bfe-01da-452c-a43a-d2ca1eddc86d
 -- title:

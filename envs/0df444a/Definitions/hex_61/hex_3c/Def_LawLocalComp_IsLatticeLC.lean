@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_61.hex_3c.Def_LawLocalComp_IsLatticeLC
 -- name    : LawLocalComp_IsLatticeLC
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T03:12:17.438326+00:00
 -- url     : https://prove2.me/theorems/613c92b4-e7b3-41e4-bf09-7c0ff79f7857
 -- title:

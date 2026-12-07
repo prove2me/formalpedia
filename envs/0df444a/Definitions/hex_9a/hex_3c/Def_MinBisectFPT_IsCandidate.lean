@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9a.hex_3c.Def_MinBisectFPT_IsCandidate
 -- name    : MinBisectFPT_IsCandidate
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T15:53:28.040335+00:00
 -- url     : https://prove2.me/theorems/9a3c6615-16bf-4ba3-9503-ad2480107169
 -- title:

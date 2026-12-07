@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_f9.hex_1e.Thm_ProdMomentConc_lemma_2_5
 -- name    : ProdMomentConc.lemma_2_5
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T09:12:16.674391+00:00
 -- url     : https://prove2.me/theorems/f91e0c9b-d708-4860-ab51-bc1b694ea0fb
 -- title:

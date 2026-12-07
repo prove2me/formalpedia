@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_40.hex_f4.Thm_MatMulTimeLP_theorem_4_1
 -- name    : MatMulTimeLP.theorem_4_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T05:48:55.385886+00:00
 -- url     : https://prove2.me/theorems/40f47465-965e-4f91-9bef-43b95eba0822
 -- title:

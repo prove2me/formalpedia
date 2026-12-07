@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_58.Thm_GlobalTheory_ThK_FixIsoAct_exists_matrix
 -- name    : GlobalTheory.ThK.FixIsoAct.exists_matrix
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T04:19:10.967698+00:00
 -- url     : https://prove2.me/theorems/6158d4e8-f4c6-526a-a8b0-5586e9407ccc

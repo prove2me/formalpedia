@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_64.hex_63.Def_StochAutoreg_lastToken
 -- name    : StochAutoreg_lastToken
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:11:33.165805+00:00
 -- url     : https://prove2.me/theorems/6463d927-1189-4495-8e95-3eaf091de314
 -- title:

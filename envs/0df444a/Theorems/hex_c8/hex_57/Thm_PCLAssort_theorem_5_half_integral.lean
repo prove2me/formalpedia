@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c8.hex_57.Thm_PCLAssort_theorem_5_half_integral
 -- name    : PCLAssort.theorem_5_half_integral
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:17:53.535182+00:00
 -- url     : https://prove2.me/theorems/c857ed34-44d3-4ec7-9726-3ad7d7a19419
 -- title:

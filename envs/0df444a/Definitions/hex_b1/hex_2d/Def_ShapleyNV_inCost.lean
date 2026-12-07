@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b1.hex_2d.Def_ShapleyNV_inCost
 -- name    : ShapleyNV_inCost
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:52:03.814049+00:00
 -- url     : https://prove2.me/theorems/b12da188-858b-4709-82f7-736b59e9b66e
 -- title:

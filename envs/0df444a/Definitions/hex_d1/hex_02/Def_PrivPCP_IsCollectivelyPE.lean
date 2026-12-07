@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d1.hex_02.Def_PrivPCP_IsCollectivelyPE
 -- name    : PrivPCP_IsCollectivelyPE
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T21:43:06.960032+00:00
 -- url     : https://prove2.me/theorems/d1021828-3f40-43e7-ba0b-8dde922aa40a
 -- title:

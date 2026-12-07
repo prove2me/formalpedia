@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_d3.hex_da.Thm_PRUMicrocrypt_lemma_3_1
 -- name    : PRUMicrocrypt.lemma_3_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T22:29:37.014726+00:00
 -- url     : https://prove2.me/theorems/d3dabf63-841d-4601-939c-586160903cbb
 -- title:

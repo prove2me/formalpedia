@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_2f.hex_c3.Thm_ReplicableOL_proposition_A_17
 -- name    : ReplicableOL.proposition_A_17
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T05:51:00.710289+00:00
 -- url     : https://prove2.me/theorems/2fc3c2a0-96b8-4215-9d7a-0674951522ba
 -- title:

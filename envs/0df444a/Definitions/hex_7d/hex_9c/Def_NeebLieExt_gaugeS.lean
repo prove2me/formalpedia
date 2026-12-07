@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7d.hex_9c.Def_NeebLieExt_gaugeS
 -- name    : NeebLieExt_gaugeS
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T17:18:16.999804+00:00
 -- url     : https://prove2.me/theorems/7d9c1b41-35e8-4a24-ba2f-cfa76f13876e
 -- title:

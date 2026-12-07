@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_55.Thm_GlobalTheory_WeilAdm_fintrans
 -- name    : GlobalTheory.WeilAdm.fintrans
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-05T23:12:20.565808+00:00
 -- url     : https://prove2.me/theorems/155573ae-8ab5-5cfa-a15d-cf2416b69e12

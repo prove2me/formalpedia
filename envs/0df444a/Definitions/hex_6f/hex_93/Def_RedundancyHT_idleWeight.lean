@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_6f.hex_93.Def_RedundancyHT_idleWeight
 -- name    : RedundancyHT_idleWeight
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:27:44.324145+00:00
 -- url     : https://prove2.me/theorems/6f93c18f-61b4-46a6-be17-04cbe9b41967
 -- title:

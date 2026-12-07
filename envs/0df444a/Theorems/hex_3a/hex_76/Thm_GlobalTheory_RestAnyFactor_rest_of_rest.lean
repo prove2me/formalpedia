@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_76.Thm_GlobalTheory_RestAnyFactor_rest_of_rest
 -- name    : GlobalTheory.RestAnyFactor.rest_of_rest
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:40:22.829547+00:00
 -- url     : https://prove2.me/theorems/3a761a86-c512-5540-87f1-b57919133e63

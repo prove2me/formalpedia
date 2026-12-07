@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_4f.Thm_GlobalTheory_TateConvBasis_norm_le_evI
 -- name    : GlobalTheory.TateConvBasis.norm_le_evI
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:14:42.855113+00:00
 -- url     : https://prove2.me/theorems/494f5888-4e8b-584c-83bc-bae96787ce72

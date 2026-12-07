@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_53.Thm_GlobalTheory_CompanionTheory_SatAe_eventually_exists_hasSat
 -- name    : GlobalTheory.CompanionTheory.SatAe.eventually_exists_hasSat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-05T20:54:55.104751+00:00
 -- url     : https://prove2.me/theorems/2e53a11a-e6d3-57f2-829c-89d9bc4229b9

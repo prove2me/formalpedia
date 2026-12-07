@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_29.hex_4e.Thm_PDSEquiv_lemma_7_4
 -- name    : PDSEquiv.lemma_7_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:00:33.161886+00:00
 -- url     : https://prove2.me/theorems/294e9c25-cc35-4037-93e4-53b270c33974
 -- title:

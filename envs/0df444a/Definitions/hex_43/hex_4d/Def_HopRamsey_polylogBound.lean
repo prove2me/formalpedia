@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_43.hex_4d.Def_HopRamsey_polylogBound
 -- name    : HopRamsey_polylogBound
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T21:43:50.023554+00:00
 -- url     : https://prove2.me/theorems/434dade4-cf72-42cb-b5eb-10a48622cde3
 -- title:

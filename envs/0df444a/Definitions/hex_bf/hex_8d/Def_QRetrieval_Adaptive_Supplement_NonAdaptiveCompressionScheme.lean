@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_bf.hex_8d.Def_QRetrieval_Adaptive_Supplement_NonAdaptiveCompressionScheme
 -- name    : QRetrieval_Adaptive_Supplement_NonAdaptiveCompressionScheme
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T04:58:43.784754+00:00
 -- url     : https://prove2.me/theorems/bf8daae8-a6e6-4916-8cb3-ab0b31645e1c
 -- title:

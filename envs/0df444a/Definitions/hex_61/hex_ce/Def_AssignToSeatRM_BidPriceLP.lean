@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_61.hex_ce.Def_AssignToSeatRM_BidPriceLP
 -- name    : AssignToSeatRM_BidPriceLP
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:26:05.463295+00:00
 -- url     : https://prove2.me/theorems/61cea4f2-791e-4658-8618-5839f941ccc8
 -- title:

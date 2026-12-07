@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c1.hex_dc.Thm_CausalFailureRank_lower_bound
 -- name    : CausalFailureRank.lower_bound
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T11:16:12.893524+00:00
 -- url     : https://prove2.me/theorems/c1dcf4f5-20c8-4daf-9d7a-0a7e3e382ceb
 -- title:

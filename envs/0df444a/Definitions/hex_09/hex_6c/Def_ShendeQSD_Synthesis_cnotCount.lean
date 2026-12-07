@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_09.hex_6c.Def_ShendeQSD_Synthesis_cnotCount
 -- name    : ShendeQSD_Synthesis_cnotCount
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T17:18:47.606081+00:00
 -- url     : https://prove2.me/theorems/096c679f-31b0-475c-a37a-c83c5b137165
 -- title:

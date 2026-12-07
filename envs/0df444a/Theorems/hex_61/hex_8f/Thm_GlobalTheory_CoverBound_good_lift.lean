@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_8f.Thm_GlobalTheory_CoverBound_good_lift
 -- name    : GlobalTheory.CoverBound.good_lift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T03:15:24.413707+00:00
 -- url     : https://prove2.me/theorems/618febea-029b-5130-b1fa-b7c71714d9f7

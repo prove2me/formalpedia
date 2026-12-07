@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_d3.hex_0e.Thm_MosonyiPetz_transposeMap_properties
 -- name    : MosonyiPetz.transposeMap_properties
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:44:22.50476+00:00
 -- url     : https://prove2.me/theorems/d30efa45-5ab7-4d21-96ad-efdcf3999b23
 -- title:

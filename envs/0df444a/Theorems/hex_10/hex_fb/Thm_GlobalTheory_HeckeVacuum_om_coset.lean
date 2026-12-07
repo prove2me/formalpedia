@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_fb.Thm_GlobalTheory_HeckeVacuum_om_coset
 -- name    : GlobalTheory.HeckeVacuum.om_coset
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T04:18:59.447295+00:00
 -- url     : https://prove2.me/theorems/10fb97d6-5a05-5f36-aa25-81241d201f89

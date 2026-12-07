@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_b7.Thm_GlobalTheory_T_exists_besselMap_rankOne_factorisation_translateSpan
 -- name    : GlobalTheory.T.exists_besselMap_rankOne_factorisation_translateSpan
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:03:05.623033+00:00
 -- url     : https://prove2.me/theorems/4db7c2b2-7bf2-5484-b09a-2d047d737141

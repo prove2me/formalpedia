@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_79.hex_53.Thm_BaconOQEC_T_acts_on_gauge
 -- name    : BaconOQEC.T_acts_on_gauge
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:26:17.978479+00:00
 -- url     : https://prove2.me/theorems/7953c86d-a78d-40cc-9a3a-c97862e55191
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_22.Thm_GlobalTheory_SmallHeisFix_exists_natCast_mem
 -- name    : GlobalTheory.SmallHeisFix.exists_natCast_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:53:35.912212+00:00
 -- url     : https://prove2.me/theorems/26223351-d0df-52ab-9e1c-26a52610b3fe

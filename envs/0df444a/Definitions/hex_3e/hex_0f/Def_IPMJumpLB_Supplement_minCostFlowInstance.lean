@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3e.hex_0f.Def_IPMJumpLB_Supplement_minCostFlowInstance
 -- name    : IPMJumpLB_Supplement_minCostFlowInstance
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T17:49:20.666575+00:00
 -- url     : https://prove2.me/theorems/3e0f21dc-449d-4ed2-86c4-697c9b2643d0
 -- title:

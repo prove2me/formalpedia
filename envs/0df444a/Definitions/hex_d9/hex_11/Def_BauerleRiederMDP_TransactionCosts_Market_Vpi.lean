@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d9.hex_11.Def_BauerleRiederMDP_TransactionCosts_Market_Vpi
 -- name    : BauerleRiederMDP_TransactionCosts_Market_Vpi
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:27:19.396132+00:00
 -- url     : https://prove2.me/theorems/d911c9f0-59ab-4096-9bf3-3a94de4a5ce5
 -- title:

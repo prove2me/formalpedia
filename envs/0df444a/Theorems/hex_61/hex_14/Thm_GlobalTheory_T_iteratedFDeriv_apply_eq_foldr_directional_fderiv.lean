@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_14.Thm_GlobalTheory_T_iteratedFDeriv_apply_eq_foldr_directional_fderiv
 -- name    : GlobalTheory.T.iteratedFDeriv_apply_eq_foldr_directional_fderiv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:07:46.244829+00:00
 -- url     : https://prove2.me/theorems/61147b57-ee44-53a3-9c76-06c540c07632

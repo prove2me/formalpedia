@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_31.Thm_GlobalTheory_BlockRealLine_isRealLine_blockEmb_exp
 -- name    : GlobalTheory.BlockRealLine.isRealLine_blockEmb_exp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T06:50:23.373885+00:00
 -- url     : https://prove2.me/theorems/6b317fc0-cae1-50ad-b78d-a799c5f38345

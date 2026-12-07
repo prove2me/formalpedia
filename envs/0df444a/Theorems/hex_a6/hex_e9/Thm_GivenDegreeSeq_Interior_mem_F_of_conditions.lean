@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a6.hex_e9.Thm_GivenDegreeSeq_Interior_mem_F_of_conditions
 -- name    : GivenDegreeSeq.Interior.mem_F_of_conditions
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-07T04:52:25.360883+00:00
 -- url     : https://prove2.me/theorems/a6e9eb7d-51fc-45fa-9a55-54f40a27be51

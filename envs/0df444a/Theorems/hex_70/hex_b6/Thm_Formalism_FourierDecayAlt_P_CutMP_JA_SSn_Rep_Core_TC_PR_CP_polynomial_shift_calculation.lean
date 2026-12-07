@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_b6.Thm_Formalism_FourierDecayAlt_P_CutMP_JA_SSn_Rep_Core_TC_PR_CP_polynomial_shift_calculation
 -- name    : Formalism.FourierDecayAlt.P.CutMP.JA.SSn.Rep.Core.TC.PR.CP.polynomial_shift_calculation
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-05T23:27:32.530205+00:00
 -- url     : https://prove2.me/theorems/70b6be43-b072-56fb-9536-bc29f97decef

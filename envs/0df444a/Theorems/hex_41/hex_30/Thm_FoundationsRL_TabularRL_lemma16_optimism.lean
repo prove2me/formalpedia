@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_41.hex_30.Thm_FoundationsRL_TabularRL_lemma16_optimism
 -- name    : FoundationsRL.TabularRL.lemma16_optimism
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:21:32.815666+00:00
 -- url     : https://prove2.me/theorems/4130d10d-078e-4f30-954f-725a1fcc610c
 -- title:

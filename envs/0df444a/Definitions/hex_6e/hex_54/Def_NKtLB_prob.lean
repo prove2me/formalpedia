@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_6e.hex_54.Def_NKtLB_prob
 -- name    : NKtLB_prob
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T05:56:04.47746+00:00
 -- url     : https://prove2.me/theorems/6e54ecd5-23bd-471c-8f6b-6ad896864aec
 -- title:

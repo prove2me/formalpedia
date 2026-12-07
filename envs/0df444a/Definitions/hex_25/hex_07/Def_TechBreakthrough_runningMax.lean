@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_25.hex_07.Def_TechBreakthrough_runningMax
 -- name    : TechBreakthrough_runningMax
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:32:34.935311+00:00
 -- url     : https://prove2.me/theorems/250734a4-794b-44b9-ada9-73d9c50044ee
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_10.Thm_GlobalTheory_ThK_Dbl_conv_of_cpt
 -- name    : GlobalTheory.ThK.Dbl.conv_of_cpt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:17:07.84521+00:00
 -- url     : https://prove2.me/theorems/6810282c-9439-5efc-bfb4-a36f12c104b9

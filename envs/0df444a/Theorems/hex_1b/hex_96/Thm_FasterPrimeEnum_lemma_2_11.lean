@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_1b.hex_96.Thm_FasterPrimeEnum_lemma_2_11
 -- name    : FasterPrimeEnum.lemma_2_11
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T10:37:54.362448+00:00
 -- url     : https://prove2.me/theorems/1b96ed90-c9f9-48d0-a832-550b1264897a
 -- title:

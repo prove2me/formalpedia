@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_8b.hex_9f.Def_ICSCompute_Supplement_IsUnitaryChannel
 -- name    : ICSCompute_Supplement_IsUnitaryChannel
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T15:01:44.793455+00:00
 -- url     : https://prove2.me/theorems/8b9fd3eb-f09a-4111-b269-dbad004fdf6c
 -- title:

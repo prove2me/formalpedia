@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_80.Thm_GlobalTheory_ThK_PlaneCo_VacSB_vacS_mem_SB
 -- name    : GlobalTheory.ThK.PlaneCo.VacSB.vacS_mem_SB
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:12:22.255981+00:00
 -- url     : https://prove2.me/theorems/8e803ba5-8e3e-5389-bfdf-dd50e861c606

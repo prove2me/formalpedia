@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_6a.Thm_GlobalTheory_T_stabilizer_commutes_majorant
 -- name    : GlobalTheory.T.stabilizer_commutes_majorant
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T04:38:17.70735+00:00
 -- url     : https://prove2.me/theorems/896a6143-fb57-5346-ba22-6cd36eff3caf

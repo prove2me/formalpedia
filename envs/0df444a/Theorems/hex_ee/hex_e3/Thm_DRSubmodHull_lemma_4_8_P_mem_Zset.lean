@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ee.hex_e3.Thm_DRSubmodHull_lemma_4_8_P_mem_Zset
 -- name    : DRSubmodHull.lemma_4_8_P_mem_Zset
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:25:51.70674+00:00
 -- url     : https://prove2.me/theorems/eee3aed8-3e6f-49b8-a193-774a62ae5429
 -- title:

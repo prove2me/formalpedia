@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_43.hex_5f.Def_FourColorLinear_MarkedPlane
 -- name    : FourColorLinear_MarkedPlane
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:53:39.126406+00:00
 -- url     : https://prove2.me/theorems/435f9398-0266-4ae3-85e3-3cd7d9bc0953
 -- title:

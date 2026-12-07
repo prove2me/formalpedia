@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_52.hex_d2.Def_TwoWayCVQKD_eVar
 -- name    : TwoWayCVQKD_eVar
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:44:00.708839+00:00
 -- url     : https://prove2.me/theorems/52d2a824-2ff2-48e6-b79d-453cc9ae7c38
 -- title:

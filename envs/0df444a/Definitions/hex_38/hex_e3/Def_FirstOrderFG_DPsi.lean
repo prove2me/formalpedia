@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_38.hex_e3.Def_FirstOrderFG_DPsi
 -- name    : FirstOrderFG_DPsi
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:46:43.008468+00:00
 -- url     : https://prove2.me/theorems/38e30da9-97b7-449a-9c5e-0e280bb9dc8f
 -- title:

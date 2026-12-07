@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_10.Thm_GlobalTheory_ThetaSobolevBase_exists_l2_bound_heisenberg_word
 -- name    : GlobalTheory.ThetaSobolevBase.exists_l2_bound_heisenberg_word
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T03:01:32.324198+00:00
 -- url     : https://prove2.me/theorems/41106812-df98-5700-b709-f23916cc7839

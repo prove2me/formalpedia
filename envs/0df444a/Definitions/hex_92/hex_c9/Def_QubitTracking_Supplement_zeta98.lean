@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_92.hex_c9.Def_QubitTracking_Supplement_zeta98
 -- name    : QubitTracking_Supplement_zeta98
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T00:14:51.511225+00:00
 -- url     : https://prove2.me/theorems/92c96708-de0e-4a6c-9a58-3f7aceaed03e
 -- title:

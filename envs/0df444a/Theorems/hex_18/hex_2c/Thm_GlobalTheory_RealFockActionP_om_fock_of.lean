@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_2c.Thm_GlobalTheory_RealFockActionP_om_fock_of
 -- name    : GlobalTheory.RealFockActionP.om_fock_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:56:20.695153+00:00
 -- url     : https://prove2.me/theorems/182c6585-87f3-5347-866f-618f298c3fd0

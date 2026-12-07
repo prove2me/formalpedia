@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_68.hex_c5.Def_AutobidSPPE_Supplement_spendPoly
 -- name    : AutobidSPPE_Supplement_spendPoly
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T02:44:13.698259+00:00
 -- url     : https://prove2.me/theorems/68c5998c-f252-4b86-bb04-1c9cc367e814
 -- title:

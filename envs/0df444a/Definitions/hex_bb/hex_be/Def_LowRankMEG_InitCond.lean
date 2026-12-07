@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_bb.hex_be.Def_LowRankMEG_InitCond
 -- name    : LowRankMEG_InitCond
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:50:27.208872+00:00
 -- url     : https://prove2.me/theorems/bbbe876c-d672-4228-83b7-f81cf6b9d435
 -- title:

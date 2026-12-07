@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c6.hex_f5.Thm_TalagrandThinning_theorem_1_2
 -- name    : TalagrandThinning.theorem_1_2
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-12T06:43:29.796577+00:00
 -- url     : https://prove2.me/theorems/c6f5397a-c503-40a9-af2c-d960f490936e
 -- title:

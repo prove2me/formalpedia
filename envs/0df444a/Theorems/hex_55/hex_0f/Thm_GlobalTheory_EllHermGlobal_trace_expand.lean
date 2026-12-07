@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_0f.Thm_GlobalTheory_EllHermGlobal_trace_expand
 -- name    : GlobalTheory.EllHermGlobal.trace_expand
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:34:38.960614+00:00
 -- url     : https://prove2.me/theorems/550f45d6-2ac9-5de1-a94f-9675b2a28861

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_59.hex_4b.Def_QuasiStrictNE_Nash
 -- name    : QuasiStrictNE_Nash
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T13:08:07.374994+00:00
 -- url     : https://prove2.me/theorems/594bdda6-d380-48cd-8c45-55f77d890ee6
 -- title:

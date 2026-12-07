@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_d1.Thm_GlobalTheory_SourceOperatorLemmas_span_bound
 -- name    : GlobalTheory.SourceOperatorLemmas.span_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:59:48.966507+00:00
 -- url     : https://prove2.me/theorems/c2d18c5e-1e4f-5ec9-8e7a-5a8dfa4f8672

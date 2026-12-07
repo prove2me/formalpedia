@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_7b.Thm_GlobalTheory_Mem_FieldsEx_rootOne_mem_ray
 -- name    : GlobalTheory.Mem.FieldsEx.rootOne_mem_ray
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-05T21:04:57.176995+00:00
 -- url     : https://prove2.me/theorems/097bf07f-71a2-5725-a411-4e8bfec7955a

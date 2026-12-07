@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_24.hex_c0.Thm_EuclidDiamStream_rank_band_bound
 -- name    : EuclidDiamStream.rank_band_bound
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T07:58:17.944195+00:00
 -- url     : https://prove2.me/theorems/24c035c2-c681-4526-9ebf-3e40df36fdd3
 -- title:

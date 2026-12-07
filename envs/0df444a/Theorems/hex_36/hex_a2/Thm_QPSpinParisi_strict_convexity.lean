@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_36.hex_a2.Thm_QPSpinParisi_strict_convexity
 -- name    : QPSpinParisi.strict_convexity
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:20:55.625981+00:00
 -- url     : https://prove2.me/theorems/36a2779f-7a13-423e-a5d0-18e6e83aef31
 -- title:

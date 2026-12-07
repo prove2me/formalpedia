@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0b.hex_99.Def_CoDecompFO_Sig
 -- name    : CoDecompFO_Sig
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T20:46:19.443943+00:00
 -- url     : https://prove2.me/theorems/0b998f5a-18cb-4c6d-af7f-0644879ca44f
 -- title:

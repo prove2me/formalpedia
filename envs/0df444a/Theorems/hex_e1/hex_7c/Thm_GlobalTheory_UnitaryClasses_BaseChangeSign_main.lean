@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_7c.Thm_GlobalTheory_UnitaryClasses_BaseChangeSign_main
 -- name    : GlobalTheory.UnitaryClasses.BaseChangeSign.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T00:34:52.637479+00:00
 -- url     : https://prove2.me/theorems/e17cdbfa-c199-586b-8ade-dcbfe7d15a0f

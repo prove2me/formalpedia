@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ad.hex_99.Thm_CongestionApproxPNE_display_4
 -- name    : CongestionApproxPNE.display_4
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:18:31.281276+00:00
 -- url     : https://prove2.me/theorems/ad99350b-50ea-4067-aaa8-63045bd95620
 -- title:

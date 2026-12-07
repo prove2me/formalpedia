@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b8.hex_92.Def_GreedyReusableNet_NonOverlappingActivation
 -- name    : GreedyReusableNet_NonOverlappingActivation
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T13:34:37.888595+00:00
 -- url     : https://prove2.me/theorems/b8929f48-da2d-4a06-9d7c-4b8046634d6f
 -- title:

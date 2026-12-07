@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_63.hex_c6.Def_SelectiveDPT_Qdist
 -- name    : SelectiveDPT_Qdist
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T12:51:01.63998+00:00
 -- url     : https://prove2.me/theorems/63c685ba-b3db-44b4-91c6-32fc4e9937bc
 -- title:

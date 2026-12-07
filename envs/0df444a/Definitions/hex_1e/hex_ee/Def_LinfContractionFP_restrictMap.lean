@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_1e.hex_ee.Def_LinfContractionFP_restrictMap
 -- name    : LinfContractionFP_restrictMap
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T12:15:20.227597+00:00
 -- url     : https://prove2.me/theorems/1eee0e4f-7168-429a-9b96-51d350285bb3
 -- title:

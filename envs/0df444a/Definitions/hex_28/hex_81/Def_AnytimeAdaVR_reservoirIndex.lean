@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_28.hex_81.Def_AnytimeAdaVR_reservoirIndex
 -- name    : AnytimeAdaVR_reservoirIndex
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:26:47.464351+00:00
 -- url     : https://prove2.me/theorems/28814139-529a-4399-8e70-bc5536cec1e5
 -- title:

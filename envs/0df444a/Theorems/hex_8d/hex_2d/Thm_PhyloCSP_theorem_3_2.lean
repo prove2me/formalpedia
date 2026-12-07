@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_8d.hex_2d.Thm_PhyloCSP_theorem_3_2
 -- name    : PhyloCSP.theorem_3_2
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T17:26:49.011821+00:00
 -- url     : https://prove2.me/theorems/8d2dd0a4-fcd7-4a84-8671-9055903414a3
 -- title:

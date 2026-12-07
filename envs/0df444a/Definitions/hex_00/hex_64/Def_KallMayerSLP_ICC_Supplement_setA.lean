@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_00.hex_64.Def_KallMayerSLP_ICC_Supplement_setA
 -- name    : KallMayerSLP_ICC_Supplement_setA
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-27T02:39:52.436288+00:00
 -- url     : https://prove2.me/theorems/00648b75-f405-49b5-9fe7-312584b02a64
 -- title:

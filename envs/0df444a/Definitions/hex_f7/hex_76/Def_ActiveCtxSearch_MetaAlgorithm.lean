@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f7.hex_76.Def_ActiveCtxSearch_MetaAlgorithm
 -- name    : ActiveCtxSearch_MetaAlgorithm
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T14:43:05.459754+00:00
 -- url     : https://prove2.me/theorems/f776039f-e718-4cef-87f4-e1598688b8f3
 -- title:

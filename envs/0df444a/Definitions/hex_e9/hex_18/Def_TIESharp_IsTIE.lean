@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e9.hex_18.Def_TIESharp_IsTIE
 -- name    : TIESharp_IsTIE
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:37:45.699161+00:00
 -- url     : https://prove2.me/theorems/e918148c-7fd0-42df-baf0-33567c24698d
 -- title:

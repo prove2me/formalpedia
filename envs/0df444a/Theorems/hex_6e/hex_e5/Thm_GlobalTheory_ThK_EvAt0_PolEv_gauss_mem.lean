@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_e5.Thm_GlobalTheory_ThK_EvAt0_PolEv_gauss_mem
 -- name    : GlobalTheory.ThK.EvAt0.PolEv.gauss_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T06:23:05.226316+00:00
 -- url     : https://prove2.me/theorems/6ee5bb38-352f-5671-9833-7c7dd03c75b7

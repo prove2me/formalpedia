@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b8.hex_5c.Def_OracleStateHSP_queryComplexity
 -- name    : OracleStateHSP_queryComplexity
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T11:34:19.402842+00:00
 -- url     : https://prove2.me/theorems/b85c1889-18b3-42cd-8615-a0c2d66b6527
 -- title:

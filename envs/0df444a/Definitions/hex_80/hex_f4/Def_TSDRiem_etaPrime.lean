@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_80.hex_f4.Def_TSDRiem_etaPrime
 -- name    : TSDRiem_etaPrime
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:26:33.227959+00:00
 -- url     : https://prove2.me/theorems/80f48b05-cc0b-44c0-9d84-c8ff2ec28f19
 -- title:

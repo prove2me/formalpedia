@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_81.hex_77.Thm_KallMayerSLP_NormalCC_eq_2_36
 -- name    : KallMayerSLP.NormalCC.eq_2_36
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:10:57.174994+00:00
 -- url     : https://prove2.me/theorems/81775fc5-ca1e-4e6a-8fd5-93c452a6bf4f
 -- title:

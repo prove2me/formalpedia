@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_25.hex_69.Thm_MantriCVQ_claim_5_4
 -- name    : MantriCVQ.claim_5_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T11:12:41.532129+00:00
 -- url     : https://prove2.me/theorems/25696add-e3ec-4081-bf2a-7bb4732f6efe
 -- title:

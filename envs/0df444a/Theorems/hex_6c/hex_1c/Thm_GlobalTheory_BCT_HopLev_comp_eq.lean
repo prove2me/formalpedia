@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_1c.Thm_GlobalTheory_BCT_HopLev_comp_eq
 -- name    : GlobalTheory.BCT.HopLev.comp_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T00:51:59.894474+00:00
 -- url     : https://prove2.me/theorems/6c1c44be-2827-5e8a-b54a-512919f18308

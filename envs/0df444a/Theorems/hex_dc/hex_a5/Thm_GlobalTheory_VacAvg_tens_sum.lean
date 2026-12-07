@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dc.hex_a5.Thm_GlobalTheory_VacAvg_tens_sum
 -- name    : GlobalTheory.VacAvg.tens_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:29:31.9614+00:00
 -- url     : https://prove2.me/theorems/dca5eb3b-c0fe-5bc8-b7b5-87c984011f59

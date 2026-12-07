@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_60.hex_f7.Def_MaxEntOCRS_incProb
 -- name    : MaxEntOCRS_incProb
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:30:08.516602+00:00
 -- url     : https://prove2.me/theorems/60f77b4b-9d20-4405-b450-7e1e694dce25
 -- title:

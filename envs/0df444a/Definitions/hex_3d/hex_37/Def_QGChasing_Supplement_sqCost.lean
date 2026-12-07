@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3d.hex_37.Def_QGChasing_Supplement_sqCost
 -- name    : QGChasing_Supplement_sqCost
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T07:26:08.423686+00:00
 -- url     : https://prove2.me/theorems/3d374a5d-2649-4e84-a038-f8c2859ec75c
 -- title:

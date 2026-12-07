@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_f8.hex_95.Thm_SupplyCorr_theorem_1_profit_const
 -- name    : SupplyCorr.theorem_1_profit_const
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:27:41.112718+00:00
 -- url     : https://prove2.me/theorems/f895e4ee-31c7-4637-93ab-2d4f18b17860
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_cc.Thm_GlobalTheory_CuspDbl_exists_ht_le_two_mul_qht
 -- name    : GlobalTheory.CuspDbl.exists_ht_le_two_mul_qht
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:27:33.255506+00:00
 -- url     : https://prove2.me/theorems/facc195c-334e-5d2c-bcc5-af5e98f848e3

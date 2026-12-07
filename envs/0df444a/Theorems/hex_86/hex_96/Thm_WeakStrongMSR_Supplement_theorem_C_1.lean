@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_86.hex_96.Thm_WeakStrongMSR_Supplement_theorem_C_1
 -- name    : WeakStrongMSR.Supplement.theorem_C_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T04:36:00.144095+00:00
 -- url     : https://prove2.me/theorems/8696fcf4-cf2d-4815-95f8-d99f73cfd09f
 -- title:

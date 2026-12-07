@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_92.hex_83.Def_PersuadeFly_empiricalDist
 -- name    : PersuadeFly_empiricalDist
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:28:12.701997+00:00
 -- url     : https://prove2.me/theorems/928311ec-1efc-4826-beab-36f70aa54fc1
 -- title:

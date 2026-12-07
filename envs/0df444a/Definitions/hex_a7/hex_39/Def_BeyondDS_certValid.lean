@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a7.hex_39.Def_BeyondDS_certValid
 -- name    : BeyondDS_certValid
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:09:02.299847+00:00
 -- url     : https://prove2.me/theorems/a7397e75-d59d-4009-aa2c-4b8e0d5bcc05
 -- title:

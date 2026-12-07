@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e3.hex_c5.Def_AnchoredEP_Supplement_newtonStepSize
 -- name    : AnchoredEP_Supplement_newtonStepSize
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T07:08:19.011329+00:00
 -- url     : https://prove2.me/theorems/e3c5543c-354d-4837-9651-97b23906ad07
 -- title:

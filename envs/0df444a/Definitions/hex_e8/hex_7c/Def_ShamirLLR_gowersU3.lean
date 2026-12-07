@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e8.hex_7c.Def_ShamirLLR_gowersU3
 -- name    : ShamirLLR_gowersU3
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T08:25:59.729165+00:00
 -- url     : https://prove2.me/theorems/e87c6692-0289-4f7b-8eb1-5d7d41ed384c
 -- title:

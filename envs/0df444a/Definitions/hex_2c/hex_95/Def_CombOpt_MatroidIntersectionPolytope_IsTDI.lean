@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_2c.hex_95.Def_CombOpt_MatroidIntersectionPolytope_IsTDI
 -- name    : CombOpt_MatroidIntersectionPolytope_IsTDI
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:40:51.273282+00:00
 -- url     : https://prove2.me/theorems/2c95932a-1d28-4120-8915-3239eedf3389
 -- title:

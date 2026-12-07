@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_16.hex_65.Def_HypClass1_binomProb
 -- name    : HypClass1_binomProb
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T07:24:48.662292+00:00
 -- url     : https://prove2.me/theorems/1665682e-f3ce-44be-96b2-44f7548f1a90
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_24.hex_e5.Def_PrivLittlestone_Uth
 -- name    : PrivLittlestone_Uth
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T03:27:28.377242+00:00
 -- url     : https://prove2.me/theorems/24e584d9-f890-4015-b0ac-e8f8ed43f3c5
 -- title:

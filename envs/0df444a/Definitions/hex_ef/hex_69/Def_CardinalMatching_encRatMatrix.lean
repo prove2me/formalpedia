@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ef.hex_69.Def_CardinalMatching_encRatMatrix
 -- name    : CardinalMatching_encRatMatrix
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:26:53.164635+00:00
 -- url     : https://prove2.me/theorems/ef6974e2-a17a-4ca6-95c7-505c489c41d7
 -- title:

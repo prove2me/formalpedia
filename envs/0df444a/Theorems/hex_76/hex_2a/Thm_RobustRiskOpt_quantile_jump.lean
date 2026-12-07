@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_76.hex_2a.Thm_RobustRiskOpt_quantile_jump
 -- name    : RobustRiskOpt.quantile_jump
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:43:23.599205+00:00
 -- url     : https://prove2.me/theorems/762afe52-cb8f-432e-8b0a-f1b628151893
 -- title:

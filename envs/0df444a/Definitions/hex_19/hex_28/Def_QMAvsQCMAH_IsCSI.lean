@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_19.hex_28.Def_QMAvsQCMAH_IsCSI
 -- name    : QMAvsQCMAH_IsCSI
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:18:47.52793+00:00
 -- url     : https://prove2.me/theorems/192863f9-5e9f-4ce2-b221-5589c844baf7
 -- title:

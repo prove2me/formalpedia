@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_5c.hex_88.Thm_LovaszECCKernel_Supplement_theorem_2
 -- name    : LovaszECCKernel.Supplement.theorem_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T06:11:33.781205+00:00
 -- url     : https://prove2.me/theorems/5c8834da-3020-47de-baaa-198db92bad31
 -- title:

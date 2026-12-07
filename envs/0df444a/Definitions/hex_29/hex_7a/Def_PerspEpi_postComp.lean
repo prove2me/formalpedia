@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_29.hex_7a.Def_PerspEpi_postComp
 -- name    : PerspEpi_postComp
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:49:36.136926+00:00
 -- url     : https://prove2.me/theorems/297a5d44-0b2d-4fa7-a6f6-4e4cc93d2538
 -- title:

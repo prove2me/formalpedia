@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ef.hex_33.Thm_LowTempGlauber_Supplement_theorem_3
 -- name    : LowTempGlauber.Supplement.theorem_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T06:29:22.527203+00:00
 -- url     : https://prove2.me/theorems/ef33a828-6dbb-4caf-80fb-8f2b20a6bd90
 -- title:

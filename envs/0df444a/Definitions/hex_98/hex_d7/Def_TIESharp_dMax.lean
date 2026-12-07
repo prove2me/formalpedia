@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_98.hex_d7.Def_TIESharp_dMax
 -- name    : TIESharp_dMax
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:37:50.926198+00:00
 -- url     : https://prove2.me/theorems/98d711b2-147f-4c1c-9b88-f4f156998d48
 -- title:

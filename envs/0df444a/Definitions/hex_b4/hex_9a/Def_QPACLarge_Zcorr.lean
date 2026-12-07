@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b4.hex_9a.Def_QPACLarge_Zcorr
 -- name    : QPACLarge_Zcorr
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:07:20.804984+00:00
 -- url     : https://prove2.me/theorems/b49a8fa5-1a16-43b1-86a4-bd4b8f14d6fa
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_81.Thm_PositivityTheory_SiegelWeilFormula_Act_C5_section_w1_siegel_invariant_of_hyp
 -- name    : PositivityTheory.SiegelWeilFormula.Act.C5.section_w1_siegel_invariant_of_hyp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T06:45:29.147731+00:00
 -- url     : https://prove2.me/theorems/9681d732-c00c-5081-aa2e-4594d3343879

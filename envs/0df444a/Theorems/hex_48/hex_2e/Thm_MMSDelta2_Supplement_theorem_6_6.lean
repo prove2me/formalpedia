@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_48.hex_2e.Thm_MMSDelta2_Supplement_theorem_6_6
 -- name    : MMSDelta2.Supplement.theorem_6_6
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T07:07:38.515553+00:00
 -- url     : https://prove2.me/theorems/482e5f83-9e5b-4cad-8b71-8cd814d3b58c
 -- title:

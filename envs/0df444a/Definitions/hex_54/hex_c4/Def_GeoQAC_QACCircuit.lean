@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_54.hex_c4.Def_GeoQAC_QACCircuit
 -- name    : GeoQAC_QACCircuit
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T11:28:57.854022+00:00
 -- url     : https://prove2.me/theorems/54c4f3ca-0179-49fd-9dcc-3d4f6689ef87
 -- title:

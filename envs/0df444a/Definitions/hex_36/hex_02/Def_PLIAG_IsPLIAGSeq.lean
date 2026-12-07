@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_36.hex_02.Def_PLIAG_IsPLIAGSeq
 -- name    : PLIAG_IsPLIAGSeq
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:28:22.062269+00:00
 -- url     : https://prove2.me/theorems/36020780-24fc-4cab-b258-ab3451bf9d07
 -- title:

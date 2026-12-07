@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_14.Thm_GlobalTheory_sq_le_sum_enorm_sq_lintegral_bound
 -- name    : GlobalTheory.sq_le_sum_enorm_sq_lintegral_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:25:09.495709+00:00
 -- url     : https://prove2.me/theorems/ba148e64-bec5-5aa5-83a0-7cf8c076f0dc

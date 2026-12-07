@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_36.hex_1c.Thm_QPSpinParisi_theorem_1
 -- name    : QPSpinParisi.theorem_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:21:25.504202+00:00
 -- url     : https://prove2.me/theorems/361c2686-2103-49d9-b439-aefa0a403a06
 -- title:

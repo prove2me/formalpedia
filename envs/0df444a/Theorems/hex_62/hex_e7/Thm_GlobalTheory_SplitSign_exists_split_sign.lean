@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_e7.Thm_GlobalTheory_SplitSign_exists_split_sign
 -- name    : GlobalTheory.SplitSign.exists_split_sign
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:03:15.221378+00:00
 -- url     : https://prove2.me/theorems/62e75f50-9622-58cd-b6c6-66eb2fe88896

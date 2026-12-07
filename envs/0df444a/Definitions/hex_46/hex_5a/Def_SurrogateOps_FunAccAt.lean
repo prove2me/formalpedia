@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_46.hex_5a.Def_SurrogateOps_FunAccAt
 -- name    : SurrogateOps_FunAccAt
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T18:49:56.176982+00:00
 -- url     : https://prove2.me/theorems/465a4593-f38a-4363-8c70-4e496293b3b0
 -- title:

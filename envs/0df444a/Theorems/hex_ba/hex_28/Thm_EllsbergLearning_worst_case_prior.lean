@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ba.hex_28.Thm_EllsbergLearning_worst_case_prior
 -- name    : EllsbergLearning.worst_case_prior
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T20:22:31.102156+00:00
 -- url     : https://prove2.me/theorems/ba28a976-b3a4-457b-bde0-609917b09e4f
 -- title:

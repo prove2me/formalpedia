@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_85.hex_b7.Thm_ChanTomoNB_lemma_A_1
 -- name    : ChanTomoNB.lemma_A_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T11:32:25.064204+00:00
 -- url     : https://prove2.me/theorems/85b7aeb1-aa5d-4646-80f3-2e158e154b42
 -- title:

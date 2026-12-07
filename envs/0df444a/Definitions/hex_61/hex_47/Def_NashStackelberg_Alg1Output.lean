@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_61.hex_47.Def_NashStackelberg_Alg1Output
 -- name    : NashStackelberg_Alg1Output
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:18:23.665476+00:00
 -- url     : https://prove2.me/theorems/6147c331-d97b-494b-822c-a7060cd50930
 -- title:

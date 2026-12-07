@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_27.hex_0e.Def_ArbLindbladLearn_Halted
 -- name    : ArbLindbladLearn_Halted
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:22:40.675242+00:00
 -- url     : https://prove2.me/theorems/270eeff3-e36c-46b4-9218-c4c9681120b6
 -- title:

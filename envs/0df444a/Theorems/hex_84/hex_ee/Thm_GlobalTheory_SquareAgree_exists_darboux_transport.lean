@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_ee.Thm_GlobalTheory_SquareAgree_exists_darboux_transport
 -- name    : GlobalTheory.SquareAgree.exists_darboux_transport
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:01:47.975675+00:00
 -- url     : https://prove2.me/theorems/84ee793e-6b2e-550d-88ea-5e4fc3a50591

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_7f.Thm_GlobalTheory_PolDense_pol_dense
 -- name    : GlobalTheory.PolDense.pol_dense
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T07:00:46.523258+00:00
 -- url     : https://prove2.me/theorems/477f6430-bc91-5c34-ba87-704e37b29330

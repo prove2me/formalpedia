@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_de.hex_af.Thm_RandomRateMSQ_corollary_1
 -- name    : RandomRateMSQ.corollary_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T08:28:02.452702+00:00
 -- url     : https://prove2.me/theorems/deaf733f-f8d5-45d3-8a86-7bca671d1f92
 -- title:

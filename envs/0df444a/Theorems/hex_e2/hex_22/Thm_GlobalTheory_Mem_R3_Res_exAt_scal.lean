@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_22.Thm_GlobalTheory_Mem_R3_Res_exAt_scal
 -- name    : GlobalTheory.Mem.R3.Res.exAt_scal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:46:16.119269+00:00
 -- url     : https://prove2.me/theorems/e2221d24-4f6a-5947-9d86-9d291057d5ba

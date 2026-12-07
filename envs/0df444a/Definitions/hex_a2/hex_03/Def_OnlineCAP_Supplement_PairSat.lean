@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a2.hex_03.Def_OnlineCAP_Supplement_PairSat
 -- name    : OnlineCAP_Supplement_PairSat
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T07:20:25.344689+00:00
 -- url     : https://prove2.me/theorems/a203ce44-6620-43c0-b1d2-934636170f96
 -- title:

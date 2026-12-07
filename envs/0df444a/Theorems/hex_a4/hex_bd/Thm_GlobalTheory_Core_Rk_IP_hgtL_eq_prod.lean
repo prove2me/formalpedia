@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_bd.Thm_GlobalTheory_Core_Rk_IP_hgtL_eq_prod
 -- name    : GlobalTheory.Core.Rk.IP.hgtL_eq_prod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:05:39.682659+00:00
 -- url     : https://prove2.me/theorems/a4bd6ad7-7d11-5aff-9d50-cbd0a14bcbc7

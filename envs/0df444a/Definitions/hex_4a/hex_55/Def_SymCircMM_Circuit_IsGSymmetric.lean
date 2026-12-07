@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4a.hex_55.Def_SymCircMM_Circuit_IsGSymmetric
 -- name    : SymCircMM_Circuit_IsGSymmetric
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T17:31:23.111023+00:00
 -- url     : https://prove2.me/theorems/4a555bc2-0f7e-426e-965a-7d39ddcc35f2
 -- title:

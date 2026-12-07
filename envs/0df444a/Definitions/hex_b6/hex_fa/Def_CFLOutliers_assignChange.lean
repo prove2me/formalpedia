@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b6.hex_fa.Def_CFLOutliers_assignChange
 -- name    : CFLOutliers_assignChange
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:38:08.246796+00:00
 -- url     : https://prove2.me/theorems/b6fa5839-6a8e-44f0-b06e-737b8fd38eb6
 -- title:

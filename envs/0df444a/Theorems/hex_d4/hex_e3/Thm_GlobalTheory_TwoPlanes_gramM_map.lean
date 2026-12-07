@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_e3.Thm_GlobalTheory_TwoPlanes_gramM_map
 -- name    : GlobalTheory.TwoPlanes.gramM_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:22:54.342644+00:00
 -- url     : https://prove2.me/theorems/d4e3e367-a0f2-5426-9264-024a556f4d55

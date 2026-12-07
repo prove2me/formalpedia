@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_ce.Thm_GlobalTheory_T_monic_divisor_sign_sum
 -- name    : GlobalTheory.T.monic_divisor_sign_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T03:36:38.861863+00:00
 -- url     : https://prove2.me/theorems/cbce27ea-9ebd-571a-81b1-f07734d5e368

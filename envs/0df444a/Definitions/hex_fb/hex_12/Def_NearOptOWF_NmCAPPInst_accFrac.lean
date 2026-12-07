@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_fb.hex_12.Def_NearOptOWF_NmCAPPInst_accFrac
 -- name    : NearOptOWF_NmCAPPInst_accFrac
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T23:14:20.666539+00:00
 -- url     : https://prove2.me/theorems/fb126148-f7e5-407c-b4c0-ff6445a8505b
 -- title:

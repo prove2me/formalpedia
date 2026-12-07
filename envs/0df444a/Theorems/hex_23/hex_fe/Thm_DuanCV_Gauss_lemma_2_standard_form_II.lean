@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_23.hex_fe.Thm_DuanCV_Gauss_lemma_2_standard_form_II
 -- name    : DuanCV.Gauss.lemma_2_standard_form_II
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T15:57:35.334185+00:00
 -- url     : https://prove2.me/theorems/23fe9301-0150-4aff-9b08-fe45311574c5
 -- title:

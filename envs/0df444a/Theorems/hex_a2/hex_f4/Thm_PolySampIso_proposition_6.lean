@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_a2.hex_f4.Thm_PolySampIso_proposition_6
 -- name    : PolySampIso.proposition_6
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:27:19.229541+00:00
 -- url     : https://prove2.me/theorems/a2f44353-77a5-4938-8f5b-c29f6a721ae4
 -- title:

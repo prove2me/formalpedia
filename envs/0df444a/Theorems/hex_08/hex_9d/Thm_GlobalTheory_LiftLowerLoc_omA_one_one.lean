@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_9d.Thm_GlobalTheory_LiftLowerLoc_omA_one_one
 -- name    : GlobalTheory.LiftLowerLoc.omA_one_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:44:02.702533+00:00
 -- url     : https://prove2.me/theorems/089d9fe3-3e39-5d11-936e-8e5104bc0b93

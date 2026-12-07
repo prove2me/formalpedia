@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_ed.Thm_GlobalTheory_DblBox_hO_dbl
 -- name    : GlobalTheory.DblBox.hO_dbl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:36:18.327669+00:00
 -- url     : https://prove2.me/theorems/60edeb56-6320-5423-b380-0a60123e640d

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_af.hex_bb.Thm_AssignToSeatRM_theorem_2_strongly_nse_iff
 -- name    : AssignToSeatRM.theorem_2_strongly_nse_iff
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:26:59.63479+00:00
 -- url     : https://prove2.me/theorems/afbb9c3e-f68a-4959-97c3-9688e8005eaf
 -- title:

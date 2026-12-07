@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_7e.hex_78.Thm_NeebLieExt_theorem_II_7
 -- name    : NeebLieExt.theorem_II_7
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T17:19:46.129655+00:00
 -- url     : https://prove2.me/theorems/7e78b560-12b5-4322-8975-92d8bf53d5c9
 -- title:

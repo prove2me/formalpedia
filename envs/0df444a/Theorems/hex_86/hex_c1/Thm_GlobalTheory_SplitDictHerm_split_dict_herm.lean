@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_c1.Thm_GlobalTheory_SplitDictHerm_split_dict_herm
 -- name    : GlobalTheory.SplitDictHerm.split_dict_herm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:02:44.858456+00:00
 -- url     : https://prove2.me/theorems/86c1cc33-c160-5f79-83f1-2eafe852c4ba

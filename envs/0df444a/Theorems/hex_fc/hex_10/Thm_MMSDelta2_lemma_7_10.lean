@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_fc.hex_10.Thm_MMSDelta2_lemma_7_10
 -- name    : MMSDelta2.lemma_7_10
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T17:02:10.442281+00:00
 -- url     : https://prove2.me/theorems/fc103cef-d8d2-4c86-ba01-c89805c6808a
 -- title:

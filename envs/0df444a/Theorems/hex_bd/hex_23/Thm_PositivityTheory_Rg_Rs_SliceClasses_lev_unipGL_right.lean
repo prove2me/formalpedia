@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_23.Thm_PositivityTheory_Rg_Rs_SliceClasses_lev_unipGL_right
 -- name    : PositivityTheory.Rg.Rs.SliceClasses.lev_unipGL_right
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:32:12.236866+00:00
 -- url     : https://prove2.me/theorems/bd237367-8eee-5b84-ba30-a5e0630a7c90

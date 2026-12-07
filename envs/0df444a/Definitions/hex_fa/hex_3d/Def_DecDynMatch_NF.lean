@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_fa.hex_3d.Def_DecDynMatch_NF
 -- name    : DecDynMatch_NF
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T09:56:17.728195+00:00
 -- url     : https://prove2.me/theorems/fa3dbef5-eb3d-4bb7-a256-f23b2bfbaa73
 -- title:

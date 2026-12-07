@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_81.Thm_GlobalTheory_CoefLatIso_mem_dualFr_iff
 -- name    : GlobalTheory.CoefLatIso.mem_dualFr_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:24:22.739056+00:00
 -- url     : https://prove2.me/theorems/df81b9cf-dd31-5bb2-bd27-a9ccf6827a41

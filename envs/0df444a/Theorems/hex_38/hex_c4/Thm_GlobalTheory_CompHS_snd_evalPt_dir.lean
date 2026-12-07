@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_c4.Thm_GlobalTheory_CompHS_snd_evalPt_dir
 -- name    : GlobalTheory.CompHS.snd_evalPt_dir
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:27:44.936375+00:00
 -- url     : https://prove2.me/theorems/38c4bced-449b-5d3c-9f11-fa16bfe37770

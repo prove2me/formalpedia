@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c2.hex_88.Def_CompNonlocal_Supplement_CheatCommitter
 -- name    : CompNonlocal_Supplement_CheatCommitter
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T06:02:45.569483+00:00
 -- url     : https://prove2.me/theorems/c28895b9-95f7-464b-9fd5-294930caa39e
 -- title:

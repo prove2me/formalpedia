@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_67.hex_82.Def_HellmanLevy_Graphical_mixedPayoffG
 -- name    : HellmanLevy_Graphical_mixedPayoffG
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T18:53:38.028184+00:00
 -- url     : https://prove2.me/theorems/67821e23-483a-4820-ac27-74145dd537dc
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_08.hex_81.Def_QiOPoQ_Supplement_refExpect
 -- name    : QiOPoQ_Supplement_refExpect
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T05:09:29.686361+00:00
 -- url     : https://prove2.me/theorems/088187fa-c7ca-4d47-ab38-8ccc71d63cbb
 -- title:

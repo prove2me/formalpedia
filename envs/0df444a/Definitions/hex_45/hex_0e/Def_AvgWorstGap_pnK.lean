@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_45.hex_0e.Def_AvgWorstGap_pnK
 -- name    : AvgWorstGap_pnK
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T04:49:01.332224+00:00
 -- url     : https://prove2.me/theorems/450e7e49-aa14-437b-bac8-df67348f4ad6
 -- title:

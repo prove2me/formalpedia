@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a4.hex_ee.Def_IIDMatchHard_Reduction
 -- name    : IIDMatchHard_Reduction
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T08:06:26.943336+00:00
 -- url     : https://prove2.me/theorems/a4ee75f3-a915-40d6-b83f-d68642f96d3e
 -- title:

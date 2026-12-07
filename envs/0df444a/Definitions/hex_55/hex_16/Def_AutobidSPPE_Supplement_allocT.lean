@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_55.hex_16.Def_AutobidSPPE_Supplement_allocT
 -- name    : AutobidSPPE_Supplement_allocT
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T02:38:13.895195+00:00
 -- url     : https://prove2.me/theorems/5516af6e-cfdd-41a7-a8dc-c230576ebf18
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d7.hex_50.Def_MetricMinTest_oneStreamStat
 -- name    : MetricMinTest_oneStreamStat
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T03:05:00.30241+00:00
 -- url     : https://prove2.me/theorems/d7500157-b93c-452a-86a3-46c8bc22a358
 -- title:

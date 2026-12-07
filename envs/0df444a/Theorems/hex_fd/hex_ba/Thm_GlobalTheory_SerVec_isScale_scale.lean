@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_ba.Thm_GlobalTheory_SerVec_isScale_scale
 -- name    : GlobalTheory.SerVec.isScale_scale
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:56:26.02651+00:00
 -- url     : https://prove2.me/theorems/fdbacf4f-83b8-579a-92c2-23236386529f

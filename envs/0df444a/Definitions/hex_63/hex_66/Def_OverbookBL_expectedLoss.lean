@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_63.hex_66.Def_OverbookBL_expectedLoss
 -- name    : OverbookBL_expectedLoss
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:54:43.870697+00:00
 -- url     : https://prove2.me/theorems/63660348-9b59-4d7e-a9dd-a5a532a34426
 -- title:

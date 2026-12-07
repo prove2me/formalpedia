@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ca.hex_83.Def_UltrametricFit_errLayer
 -- name    : UltrametricFit_errLayer
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:45:30.880204+00:00
 -- url     : https://prove2.me/theorems/ca8352db-1821-4003-950c-ca7b96ac804f
 -- title:

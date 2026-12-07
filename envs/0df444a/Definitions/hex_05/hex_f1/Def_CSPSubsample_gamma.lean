@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_05.hex_f1.Def_CSPSubsample_gamma
 -- name    : CSPSubsample_gamma
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T07:28:12.971102+00:00
 -- url     : https://prove2.me/theorems/05f15171-984d-4e28-88ea-5dfe15ca5cf6
 -- title:

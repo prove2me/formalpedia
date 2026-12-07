@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_12.hex_8e.Def_BundleGerbeStable_StablyIsomorphic
 -- name    : BundleGerbeStable_StablyIsomorphic
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:46:03.070755+00:00
 -- url     : https://prove2.me/theorems/128eef7c-e9b6-4be2-b0dd-f906bfa8b4be
 -- title:

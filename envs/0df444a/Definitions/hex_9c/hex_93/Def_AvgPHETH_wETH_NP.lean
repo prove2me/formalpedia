@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9c.hex_93.Def_AvgPHETH_wETH_NP
 -- name    : AvgPHETH_wETH_NP
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:32:54.03621+00:00
 -- url     : https://prove2.me/theorems/9c9361bf-624d-4af6-adbe-b19276c3ad65
 -- title:

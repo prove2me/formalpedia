@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_23.hex_b3.Thm_BoundEntPPT_distillable_exists_inseparable_compression
 -- name    : BoundEntPPT.distillable_exists_inseparable_compression
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T16:02:05.64299+00:00
 -- url     : https://prove2.me/theorems/23b30d55-7abb-4779-94cd-c07603d91865
 -- title:

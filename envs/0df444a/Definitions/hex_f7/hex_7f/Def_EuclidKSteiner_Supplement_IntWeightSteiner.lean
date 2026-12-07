@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f7.hex_7f.Def_EuclidKSteiner_Supplement_IntWeightSteiner
 -- name    : EuclidKSteiner_Supplement_IntWeightSteiner
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T00:56:03.301907+00:00
 -- url     : https://prove2.me/theorems/f77f5181-3483-40ea-a4a9-09873dcfd02d
 -- title:

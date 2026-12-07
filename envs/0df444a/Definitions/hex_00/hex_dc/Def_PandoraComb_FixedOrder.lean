@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_00.hex_dc.Def_PandoraComb_FixedOrder
 -- name    : PandoraComb_FixedOrder
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:09:33.819185+00:00
 -- url     : https://prove2.me/theorems/00dca68b-736d-4374-b612-4c64a515417f
 -- title:

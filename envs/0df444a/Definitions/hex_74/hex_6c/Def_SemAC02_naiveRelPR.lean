@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_74.hex_6c.Def_SemAC02_naiveRelPR
 -- name    : SemAC02_naiveRelPR
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T11:28:41.849481+00:00
 -- url     : https://prove2.me/theorems/746cfc4a-504f-4e22-876d-08b9d245638e
 -- title:

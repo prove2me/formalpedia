@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b7.hex_b6.Def_EulerSparsify_encVertexLists
 -- name    : EulerSparsify_encVertexLists
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:32:28.073284+00:00
 -- url     : https://prove2.me/theorems/b7b61c2d-f59a-4e71-ace2-05203d022628
 -- title:

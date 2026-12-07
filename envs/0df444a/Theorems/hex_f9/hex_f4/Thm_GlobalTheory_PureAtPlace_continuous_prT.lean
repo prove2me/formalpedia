@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_f4.Thm_GlobalTheory_PureAtPlace_continuous_prT
 -- name    : GlobalTheory.PureAtPlace.continuous_prT
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:56:19.06266+00:00
 -- url     : https://prove2.me/theorems/f9f4cd87-240e-5ff1-ae87-626cf22f67a3

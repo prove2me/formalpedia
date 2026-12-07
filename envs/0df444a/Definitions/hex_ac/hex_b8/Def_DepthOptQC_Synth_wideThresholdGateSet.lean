@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ac.hex_b8.Def_DepthOptQC_Synth_wideThresholdGateSet
 -- name    : DepthOptQC_Synth_wideThresholdGateSet
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-11T04:16:25.975783+00:00
 -- url     : https://prove2.me/theorems/acb88c0a-f309-481d-87b8-074b8a2a11f6
 -- title:

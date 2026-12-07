@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_44.Thm_GlobalTheory_CoverFrameRead_congr_of_mul
 -- name    : GlobalTheory.CoverFrameRead.congr_of_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:31:11.442539+00:00
 -- url     : https://prove2.me/theorems/4f44b866-bafa-5904-add4-d845baf8b975

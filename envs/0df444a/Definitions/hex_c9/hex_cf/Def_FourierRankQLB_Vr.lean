@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c9.hex_cf.Def_FourierRankQLB_Vr
 -- name    : FourierRankQLB_Vr
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T00:42:06.739797+00:00
 -- url     : https://prove2.me/theorems/c9cfb206-81f2-4fd1-bce2-032d381c500c
 -- title:

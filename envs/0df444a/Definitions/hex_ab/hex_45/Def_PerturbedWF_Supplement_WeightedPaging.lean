@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ab.hex_45.Def_PerturbedWF_Supplement_WeightedPaging
 -- name    : PerturbedWF_Supplement_WeightedPaging
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T03:06:25.867745+00:00
 -- url     : https://prove2.me/theorems/ab4536d1-7df1-44bc-b8c0-101bfaf46e8e
 -- title:

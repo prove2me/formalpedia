@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0b.hex_2a.Def_InfHorizonVP_gelfandSetIntegral
 -- name    : InfHorizonVP_gelfandSetIntegral
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:18:05.044302+00:00
 -- url     : https://prove2.me/theorems/0b2a9072-5a6a-4094-97e0-477c3cc6bd9d
 -- title:

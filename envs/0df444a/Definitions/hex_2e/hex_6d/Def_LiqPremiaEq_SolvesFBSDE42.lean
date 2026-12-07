@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_2e.hex_6d.Def_LiqPremiaEq_SolvesFBSDE42
 -- name    : LiqPremiaEq_SolvesFBSDE42
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:03:18.296153+00:00
 -- url     : https://prove2.me/theorems/2e6d8db3-182c-47d5-bc7f-f64c284c0ac2
 -- title:

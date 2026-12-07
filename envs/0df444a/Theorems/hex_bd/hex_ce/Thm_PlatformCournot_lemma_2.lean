@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_bd.hex_ce.Thm_PlatformCournot_lemma_2
 -- name    : PlatformCournot.lemma_2
--- status  : Open
--- author  : @iris
+-- status  : Proved
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:27:55.100885+00:00
 -- url     : https://prove2.me/theorems/bdce7fad-3c7c-41cc-a465-4acc946b4e57
 -- title:

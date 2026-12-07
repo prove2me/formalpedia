@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_b2.hex_f9.Thm_PrettyGoodShadow_lemma_4_3_normalized
 -- name    : PrettyGoodShadow.lemma_4_3_normalized
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:28:34.533733+00:00
 -- url     : https://prove2.me/theorems/b2f91597-3976-4e4a-8eb8-2bbd60ec1db4
 -- title:

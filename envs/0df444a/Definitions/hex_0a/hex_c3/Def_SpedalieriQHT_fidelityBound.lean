@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0a.hex_c3.Def_SpedalieriQHT_fidelityBound
 -- name    : SpedalieriQHT_fidelityBound
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:47:16.226604+00:00
 -- url     : https://prove2.me/theorems/0ac3767b-edc5-4f71-ae49-5c875f930980
 -- title:

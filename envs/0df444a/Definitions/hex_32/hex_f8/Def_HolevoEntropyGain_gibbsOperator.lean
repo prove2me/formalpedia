@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_32.hex_f8.Def_HolevoEntropyGain_gibbsOperator
 -- name    : HolevoEntropyGain_gibbsOperator
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:17:00.421198+00:00
 -- url     : https://prove2.me/theorems/32f8e244-4a8a-4df1-a713-0a4a4a97b9fe
 -- title:

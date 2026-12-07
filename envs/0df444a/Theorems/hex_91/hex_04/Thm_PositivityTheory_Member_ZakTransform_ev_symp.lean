@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_04.Thm_PositivityTheory_Member_ZakTransform_ev_symp
 -- name    : PositivityTheory.Member.ZakTransform.ev_symp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T00:34:31.629986+00:00
 -- url     : https://prove2.me/theorems/9104ac11-3fc0-58c4-bafb-983bfdabc8a1

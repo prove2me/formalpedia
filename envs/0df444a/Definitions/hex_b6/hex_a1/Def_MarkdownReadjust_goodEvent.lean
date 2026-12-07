@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b6.hex_a1.Def_MarkdownReadjust_goodEvent
 -- name    : MarkdownReadjust_goodEvent
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:15:49.794083+00:00
 -- url     : https://prove2.me/theorems/b6a1c891-943c-462e-9998-797694724799
 -- title:

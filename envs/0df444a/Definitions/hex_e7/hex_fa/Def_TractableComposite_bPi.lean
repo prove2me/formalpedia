@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e7.hex_fa.Def_TractableComposite_bPi
 -- name    : TractableComposite_bPi
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:52:15.381407+00:00
 -- url     : https://prove2.me/theorems/e7fad8df-ac40-4eba-bc73-d951b3b89d15
 -- title:

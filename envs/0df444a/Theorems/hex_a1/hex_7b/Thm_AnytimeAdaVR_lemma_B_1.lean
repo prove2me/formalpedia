@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_a1.hex_7b.Thm_AnytimeAdaVR_lemma_B_1
 -- name    : AnytimeAdaVR.lemma_B_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:29:21.41823+00:00
 -- url     : https://prove2.me/theorems/a17b82e3-cbc3-4fcc-8708-4246b893d57a
 -- title:

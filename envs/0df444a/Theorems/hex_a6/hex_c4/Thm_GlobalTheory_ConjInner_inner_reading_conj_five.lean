@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a6.hex_c4.Thm_GlobalTheory_ConjInner_inner_reading_conj_five
 -- name    : GlobalTheory.ConjInner.inner_reading_conj_five
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:28:47.924511+00:00
 -- url     : https://prove2.me/theorems/a6c43564-2f27-5699-9aa5-8774fbdd79b0

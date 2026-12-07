@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_9b.Thm_CvxComposite_Conj_theorem_12_a
 -- name    : CvxComposite.Conj.theorem_12_a
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-18T22:14:42.069341+00:00
 -- url     : https://prove2.me/theorems/829b5032-283f-4b62-afbc-88d937b874d3

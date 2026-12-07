@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d0.hex_06.Def_SupplierLearning_Params_separatingHigh
 -- name    : SupplierLearning_Params_separatingHigh
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:44:35.556086+00:00
 -- url     : https://prove2.me/theorems/d0061096-2809-42cb-bf5f-682c313d169f
 -- title:

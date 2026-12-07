@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_92.hex_a8.Def_FourierRankQLB_predictorSuccess
 -- name    : FourierRankQLB_predictorSuccess
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T00:43:04.712456+00:00
 -- url     : https://prove2.me/theorems/92a8158b-be98-4167-a142-21dcc839307a
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_e0.hex_50.Thm_PhaseEncodedQGE_Supplement_theorem_A_16
 -- name    : PhaseEncodedQGE.Supplement.theorem_A_16
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T10:32:03.225021+00:00
 -- url     : https://prove2.me/theorems/e0507c9a-4fc4-434f-a795-72a06c2b0483
 -- title:

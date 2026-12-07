@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_0f.hex_e5.Thm_DSICHardRev_lemma_3_6
 -- name    : DSICHardRev.lemma_3_6
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T11:36:05.967704+00:00
 -- url     : https://prove2.me/theorems/0fe58e35-822b-4e91-9593-c2be76c865cd
 -- title:

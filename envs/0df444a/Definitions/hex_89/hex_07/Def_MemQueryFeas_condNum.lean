@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_89.hex_07.Def_MemQueryFeas_condNum
 -- name    : MemQueryFeas_condNum
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:34:32.878202+00:00
 -- url     : https://prove2.me/theorems/89077e0e-4ff1-4fda-b5ce-4c18c12df8d2
 -- title:

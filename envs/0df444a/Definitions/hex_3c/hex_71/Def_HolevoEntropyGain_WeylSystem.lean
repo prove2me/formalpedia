@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3c.hex_71.Def_HolevoEntropyGain_WeylSystem
 -- name    : HolevoEntropyGain_WeylSystem
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:16:46.047524+00:00
 -- url     : https://prove2.me/theorems/3c719570-85d6-4861-9885-4615ff96e793
 -- title:

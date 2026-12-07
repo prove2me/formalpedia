@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_61.hex_0e.Def_AffDisp4n_IsAndOp
 -- name    : AffDisp4n_IsAndOp
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T07:55:36.859907+00:00
 -- url     : https://prove2.me/theorems/610e778f-b9c8-485c-97f9-eb7c27fcbba1
 -- title:

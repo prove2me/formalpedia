@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_73.Thm_MinColorPath_MinorFree_lemma_3_2
 -- name    : MinColorPath.MinorFree.lemma_3_2
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-11-10T04:11:49.411204+00:00
 -- url     : https://prove2.me/theorems/3273e7d7-99bd-4bcb-a8f7-f75e0f66e273

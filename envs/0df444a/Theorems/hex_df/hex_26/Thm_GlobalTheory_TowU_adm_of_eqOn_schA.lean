@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_26.Thm_GlobalTheory_TowU_adm_of_eqOn_schA
 -- name    : GlobalTheory.TowU.adm_of_eqOn_schA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:29:54.404135+00:00
 -- url     : https://prove2.me/theorems/df266d9e-da90-528c-8f83-6bb98f8dafe0

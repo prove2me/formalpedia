@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_78.Thm_GlobalTheory_T_hyperbolic_basis_matrix_gram
 -- name    : GlobalTheory.T.hyperbolic_basis_matrix_gram
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T06:13:34.831186+00:00
 -- url     : https://prove2.me/theorems/3578707a-ce13-57af-89b0-b448828a4f64

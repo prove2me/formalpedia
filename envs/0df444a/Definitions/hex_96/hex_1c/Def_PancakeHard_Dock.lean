@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_96.hex_1c.Def_PancakeHard_Dock
 -- name    : PancakeHard_Dock
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T07:01:14.015027+00:00
 -- url     : https://prove2.me/theorems/961c6c26-2109-4717-aa2a-8b4ee3043562
 -- title:

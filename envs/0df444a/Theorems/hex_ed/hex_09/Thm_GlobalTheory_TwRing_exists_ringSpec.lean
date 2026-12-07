@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_09.Thm_GlobalTheory_TwRing_exists_ringSpec
 -- name    : GlobalTheory.TwRing.exists_ringSpec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:43:08.084769+00:00
 -- url     : https://prove2.me/theorems/ed09a090-4428-5003-91cb-e62f510658a7

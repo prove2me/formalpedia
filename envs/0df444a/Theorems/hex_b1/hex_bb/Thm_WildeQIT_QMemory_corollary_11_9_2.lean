@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_b1.hex_bb.Thm_WildeQIT_QMemory_corollary_11_9_2
 -- name    : WildeQIT.QMemory.corollary_11_9_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T17:57:02.935536+00:00
 -- url     : https://prove2.me/theorems/b1bbaeaf-e923-4286-afa1-282391595686
 -- title:

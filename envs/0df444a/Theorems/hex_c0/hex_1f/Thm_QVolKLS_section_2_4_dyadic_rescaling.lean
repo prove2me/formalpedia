@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c0.hex_1f.Thm_QVolKLS_section_2_4_dyadic_rescaling
 -- name    : QVolKLS.section_2_4_dyadic_rescaling
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:37:37.787212+00:00
 -- url     : https://prove2.me/theorems/c01f7cec-f734-412c-a802-e4d7ad557bfa
 -- title:

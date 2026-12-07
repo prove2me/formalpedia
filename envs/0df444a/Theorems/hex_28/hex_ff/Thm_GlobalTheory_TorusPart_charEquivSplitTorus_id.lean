@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_ff.Thm_GlobalTheory_TorusPart_charEquivSplitTorus_id
 -- name    : GlobalTheory.TorusPart.charEquivSplitTorus_id
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:42:41.062691+00:00
 -- url     : https://prove2.me/theorems/28ffe837-4d6c-5f3b-b55c-b787450d3673

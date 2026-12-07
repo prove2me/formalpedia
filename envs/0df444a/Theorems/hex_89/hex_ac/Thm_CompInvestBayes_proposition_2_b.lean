@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_89.hex_ac.Thm_CompInvestBayes_proposition_2_b
 -- name    : CompInvestBayes.proposition_2_b
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:08:43.066365+00:00
 -- url     : https://prove2.me/theorems/89acf8e9-dac2-4899-8600-bf2a75e260e3
 -- title:

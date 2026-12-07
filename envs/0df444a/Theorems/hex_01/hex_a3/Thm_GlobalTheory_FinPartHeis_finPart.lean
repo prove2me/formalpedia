@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_a3.Thm_GlobalTheory_FinPartHeis_finPart
 -- name    : GlobalTheory.FinPartHeis.finPart
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T07:14:54.840685+00:00
 -- url     : https://prove2.me/theorems/01a3e471-e7c4-5b74-9671-85a8d1d8e04f

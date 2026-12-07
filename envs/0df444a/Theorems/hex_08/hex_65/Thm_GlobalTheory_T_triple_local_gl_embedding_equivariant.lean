@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_65.Thm_GlobalTheory_T_triple_local_gl_embedding_equivariant
 -- name    : GlobalTheory.T.triple_local_gl_embedding_equivariant
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T03:09:23.689488+00:00
 -- url     : https://prove2.me/theorems/0865c8fb-58dd-5d70-a584-de5afa49e93e

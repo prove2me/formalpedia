@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4d.hex_7e.Def_GreedNorm_Supplement_BudgMachine
 -- name    : GreedNorm_Supplement_BudgMachine
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T04:51:47.106215+00:00
 -- url     : https://prove2.me/theorems/4d7e3edb-5647-4bcf-8f91-15853aece456
 -- title:

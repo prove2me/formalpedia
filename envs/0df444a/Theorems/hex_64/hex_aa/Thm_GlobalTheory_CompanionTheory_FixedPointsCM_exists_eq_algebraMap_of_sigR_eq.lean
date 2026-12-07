@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_aa.Thm_GlobalTheory_CompanionTheory_FixedPointsCM_exists_eq_algebraMap_of_sigR_eq
 -- name    : GlobalTheory.CompanionTheory.FixedPointsCM.exists_eq_algebraMap_of_sigR_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:25:42.969098+00:00
 -- url     : https://prove2.me/theorems/64aa5ce1-5cc9-5a27-818d-4dfb11c5114b

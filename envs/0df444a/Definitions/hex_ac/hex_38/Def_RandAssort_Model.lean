@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ac.hex_38.Def_RandAssort_Model
 -- name    : RandAssort_Model
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T10:30:30.406996+00:00
 -- url     : https://prove2.me/theorems/ac384495-b788-4fa5-88ca-501c88d34249
 -- title:

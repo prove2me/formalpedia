@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_55.hex_3e.Def_PathRecording_Supplement_matOracle
 -- name    : PathRecording_Supplement_matOracle
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T04:28:27.451227+00:00
 -- url     : https://prove2.me/theorems/553e94aa-3230-4e40-a1d1-0764ecd5e892
 -- title:

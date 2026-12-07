@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c4.hex_67.Def_RBMSensitivity_Data_coneAlong
 -- name    : RBMSensitivity_Data_coneAlong
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:31:55.201994+00:00
 -- url     : https://prove2.me/theorems/c467fee9-4678-49bc-95ee-6587a9ac3ddd
 -- title:

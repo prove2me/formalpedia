@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_4a.hex_f4.Thm_FirstChoiceDesign_case_2a
 -- name    : FirstChoiceDesign.case_2a
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:26:20.8478+00:00
 -- url     : https://prove2.me/theorems/4af49161-01ad-4fa4-b24c-5e021d7570ab
 -- title:

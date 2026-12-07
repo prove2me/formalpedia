@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a4.hex_19.Def_MatchedUCLB_a0
 -- name    : MatchedUCLB_a0
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:28:23.858206+00:00
 -- url     : https://prove2.me/theorems/a419e210-34d9-4d18-b582-0a29c98a5bc9
 -- title:

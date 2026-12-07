@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_a6.hex_3b.Thm_AdaDiscRL_theorem_4_1
 -- name    : AdaDiscRL.theorem_4_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:31:08.430138+00:00
 -- url     : https://prove2.me/theorems/a63bb343-f6dc-4f51-a1f5-deb93f0624e3
 -- title:

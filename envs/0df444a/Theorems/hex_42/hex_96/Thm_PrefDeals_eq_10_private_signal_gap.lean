@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_42.hex_96.Thm_PrefDeals_eq_10_private_signal_gap
 -- name    : PrefDeals.eq_10_private_signal_gap
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:19:23.501102+00:00
 -- url     : https://prove2.me/theorems/429698fe-ed6a-4685-ac4a-d722fa769fd8
 -- title:

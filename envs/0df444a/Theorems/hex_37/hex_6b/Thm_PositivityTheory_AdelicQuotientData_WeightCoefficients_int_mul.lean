@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_6b.Thm_PositivityTheory_AdelicQuotientData_WeightCoefficients_int_mul
 -- name    : PositivityTheory.AdelicQuotientData.WeightCoefficients.int_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:32:29.850205+00:00
 -- url     : https://prove2.me/theorems/376b1b4e-9230-5540-bee8-9dff8c6fe98e

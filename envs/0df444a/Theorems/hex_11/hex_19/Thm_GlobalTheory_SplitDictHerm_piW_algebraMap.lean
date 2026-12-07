@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_19.Thm_GlobalTheory_SplitDictHerm_piW_algebraMap
 -- name    : GlobalTheory.SplitDictHerm.piW_algebraMap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:03:07.13413+00:00
 -- url     : https://prove2.me/theorems/1119c248-c2a6-58a4-a159-ff8b6015c7fe

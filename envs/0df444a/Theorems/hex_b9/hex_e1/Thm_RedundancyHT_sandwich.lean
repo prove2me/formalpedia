@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_b9.hex_e1.Thm_RedundancyHT_sandwich
 -- name    : RedundancyHT.sandwich
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:28:49.835857+00:00
 -- url     : https://prove2.me/theorems/b9e1458e-67af-4ad5-b263-04373c420aa9
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7c.hex_dd.Def_PlanarDFVSKernel_sigma
 -- name    : PlanarDFVSKernel_sigma
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:34:36.181257+00:00
 -- url     : https://prove2.me/theorems/7cddd271-8994-4e23-8fe7-05bf8bc0517c
 -- title:

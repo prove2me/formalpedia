@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_29.hex_f2.Def_JakulinBratko_I
 -- name    : JakulinBratko_I
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T16:02:32.216996+00:00
 -- url     : https://prove2.me/theorems/29f2f6c5-cf1b-428e-9ef4-a2724344a8af
 -- title:

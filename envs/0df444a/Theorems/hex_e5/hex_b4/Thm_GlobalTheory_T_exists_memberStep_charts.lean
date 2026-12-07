@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_b4.Thm_GlobalTheory_T_exists_memberStep_charts
 -- name    : GlobalTheory.T.exists_memberStep_charts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:05:50.863268+00:00
 -- url     : https://prove2.me/theorems/e5b44d34-b5c5-524e-91c5-a6235afaeb3e

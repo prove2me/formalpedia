@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_2d.hex_94.Def_KSPolySign_numB
 -- name    : KSPolySign_numB
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T22:33:11.418306+00:00
 -- url     : https://prove2.me/theorems/2d94adc1-88f9-4bf2-b382-ebd37d032df4
 -- title:

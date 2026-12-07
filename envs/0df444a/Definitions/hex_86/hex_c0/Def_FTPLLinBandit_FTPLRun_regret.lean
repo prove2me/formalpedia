@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_86.hex_c0.Def_FTPLLinBandit_FTPLRun_regret
 -- name    : FTPLLinBandit_FTPLRun_regret
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T00:09:31.68794+00:00
 -- url     : https://prove2.me/theorems/86c073f3-d0d9-43bb-b1ef-d21b9a059476
 -- title:

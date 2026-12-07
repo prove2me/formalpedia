@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_8d.hex_6e.Def_DynSort_Sec
 -- name    : DynSort_Sec
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:33:12.485726+00:00
 -- url     : https://prove2.me/theorems/8d6ed35e-d31b-4844-8bc9-eac088659a51
 -- title:

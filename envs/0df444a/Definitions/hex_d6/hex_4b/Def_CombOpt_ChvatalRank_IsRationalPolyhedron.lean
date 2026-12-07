@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d6.hex_4b.Def_CombOpt_ChvatalRank_IsRationalPolyhedron
 -- name    : CombOpt_ChvatalRank_IsRationalPolyhedron
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:05:47.922043+00:00
 -- url     : https://prove2.me/theorems/d64bd7cb-f30e-4af7-9cab-bcc99f21906c
 -- title:

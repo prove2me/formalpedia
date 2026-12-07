@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_40.hex_c2.Def_TreeCoverLB_padMetric
 -- name    : TreeCoverLB_padMetric
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:22:01.795211+00:00
 -- url     : https://prove2.me/theorems/40c269fe-ffc8-4ef7-8c10-1d2c57a67f6b
 -- title:

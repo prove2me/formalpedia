@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_15.hex_ed.Thm_SpectralFeedback_lidskii_reverse_order
 -- name    : SpectralFeedback.lidskii_reverse_order
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T20:27:34.131608+00:00
 -- url     : https://prove2.me/theorems/15ed1810-2ab4-4b11-9468-5a72a5e1c5b5
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_51.hex_76.Def_AggCG_IP
 -- name    : AggCG_IP
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:06:19.415375+00:00
 -- url     : https://prove2.me/theorems/51767f6d-871f-4c00-9742-ab059e972ba2
 -- title:

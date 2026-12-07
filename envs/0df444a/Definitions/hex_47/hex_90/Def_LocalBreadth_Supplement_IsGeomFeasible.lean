@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_47.hex_90.Def_LocalBreadth_Supplement_IsGeomFeasible
 -- name    : LocalBreadth_Supplement_IsGeomFeasible
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T08:21:19.146047+00:00
 -- url     : https://prove2.me/theorems/4790bcc4-08d0-4269-b730-441ee5b6b410
 -- title:

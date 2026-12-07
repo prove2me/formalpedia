@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_71.Thm_GlobalTheory_HoweOne_matRep_ren
 -- name    : GlobalTheory.HoweOne.matRep_ren
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:36:47.320046+00:00
 -- url     : https://prove2.me/theorems/be7194a3-1515-5381-98c9-37df845f5456

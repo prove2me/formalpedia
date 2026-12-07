@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_16.hex_3a.Def_MMSDelta2_Supplement_ChoresLangOn
 -- name    : MMSDelta2_Supplement_ChoresLangOn
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T07:06:46.573498+00:00
 -- url     : https://prove2.me/theorems/163a0429-696f-4f23-b713-d1938bfd068a
 -- title:

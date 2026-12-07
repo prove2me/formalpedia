@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4e.hex_c0.Def_WeightedCongestionBR_runCosts
 -- name    : WeightedCongestionBR_runCosts
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:16:13.587206+00:00
 -- url     : https://prove2.me/theorems/4ec0f00a-e26c-493c-9535-2dda425fe8c8
 -- title:

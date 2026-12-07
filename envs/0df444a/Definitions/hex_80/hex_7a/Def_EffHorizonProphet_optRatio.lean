@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_80.hex_7a.Def_EffHorizonProphet_optRatio
 -- name    : EffHorizonProphet_optRatio
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T05:41:09.225207+00:00
 -- url     : https://prove2.me/theorems/807abfa6-3355-4d0d-b02d-49841f0a0322
 -- title:

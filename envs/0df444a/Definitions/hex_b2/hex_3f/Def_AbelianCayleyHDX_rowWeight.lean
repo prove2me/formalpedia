@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b2.hex_3f.Def_AbelianCayleyHDX_rowWeight
 -- name    : AbelianCayleyHDX_rowWeight
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T22:30:15.839782+00:00
 -- url     : https://prove2.me/theorems/b23fe6af-c550-44d8-ad97-20a2c6d39f37
 -- title:

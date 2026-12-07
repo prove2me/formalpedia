@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_db.Thm_GlobalTheory_SplitConjPar_symmetricScalarBlockMatrix_mul_diagonalColumns
 -- name    : GlobalTheory.SplitConjPar.symmetricScalarBlockMatrix_mul_diagonalColumns
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:01:33.760719+00:00
 -- url     : https://prove2.me/theorems/1bdbf2e2-5f08-5924-a7f8-14be391573e7

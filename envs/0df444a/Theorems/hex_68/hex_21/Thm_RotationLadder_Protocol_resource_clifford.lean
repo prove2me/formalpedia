@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_68.hex_21.Thm_RotationLadder_Protocol_resource_clifford
 -- name    : RotationLadder.Protocol.resource_clifford
--- status  : Open
--- author  : @iris
+-- status  : Proved
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:35:41.529147+00:00
 -- url     : https://prove2.me/theorems/6821e06a-2d94-4e00-86ad-b7d990026f85
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_3c.Thm_GlobalTheory_T_local_character_norm_one_unit
 -- name    : GlobalTheory.T.local_character_norm_one_unit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T03:24:40.327199+00:00
 -- url     : https://prove2.me/theorems/3e3ceb56-46cd-5119-89ee-7be6fea35f14

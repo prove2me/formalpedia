@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_69.Thm_GlobalTheory_T_cuspMultiplicity_completion_eq_discreteSeriesModel
 -- name    : GlobalTheory.T.cuspMultiplicity_completion_eq_discreteSeriesModel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T07:41:58.285754+00:00
 -- url     : https://prove2.me/theorems/5d69707e-dd06-567c-9b82-9a5db7e24cf3

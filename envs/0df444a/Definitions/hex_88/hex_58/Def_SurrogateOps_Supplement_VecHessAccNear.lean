@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_88.hex_58.Def_SurrogateOps_Supplement_VecHessAccNear
 -- name    : SurrogateOps_Supplement_VecHessAccNear
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-27T00:37:24.058049+00:00
 -- url     : https://prove2.me/theorems/8858099d-1b9f-4d37-8929-a4c8c85a314a
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_11.Thm_GlobalTheory_GaussFockJ_actsD_Phi
 -- name    : GlobalTheory.GaussFockJ.actsD_Phi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:50:53.666988+00:00
 -- url     : https://prove2.me/theorems/5611cc5e-c38a-5025-a5a7-ef5ad2fa2da9

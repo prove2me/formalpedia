@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_58.hex_39.Thm_DeReserve_daBT_openFirst
 -- name    : DeReserve.daBT_openFirst
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T20:21:30.271995+00:00
 -- url     : https://prove2.me/theorems/58395af2-0d00-429f-b9ac-fe54f7b63e5b
 -- title:

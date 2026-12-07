@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ee.hex_f9.Thm_MinrankTW_eq_24_25
 -- name    : MinrankTW.eq_24_25
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:33:14.062273+00:00
 -- url     : https://prove2.me/theorems/eef9aced-09bb-4b7c-92b8-9a82b1a315ad
 -- title:

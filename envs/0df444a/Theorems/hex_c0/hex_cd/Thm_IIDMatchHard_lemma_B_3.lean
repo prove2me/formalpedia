@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c0.hex_cd.Thm_IIDMatchHard_lemma_B_3
 -- name    : IIDMatchHard.lemma_B_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T08:07:17.192691+00:00
 -- url     : https://prove2.me/theorems/c0cde816-b931-409e-834c-e926d45eb466
 -- title:

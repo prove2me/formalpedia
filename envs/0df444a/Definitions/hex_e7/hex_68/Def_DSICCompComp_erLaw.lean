@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e7.hex_68.Def_DSICCompComp_erLaw
 -- name    : DSICCompComp_erLaw
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T13:29:06.388588+00:00
 -- url     : https://prove2.me/theorems/e7684a35-579a-461e-9fc9-66db0bdb3783
 -- title:

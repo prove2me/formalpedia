@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_2f.hex_9d.Def_MultiSelectPandora_stFloor
 -- name    : MultiSelectPandora_stFloor
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:01:59.359245+00:00
 -- url     : https://prove2.me/theorems/2f9dd6d4-09f5-4cde-b2ad-90e39717217e
 -- title:

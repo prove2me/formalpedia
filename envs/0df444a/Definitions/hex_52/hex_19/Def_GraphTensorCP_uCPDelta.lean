@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_52.hex_19.Def_GraphTensorCP_uCPDelta
 -- name    : GraphTensorCP_uCPDelta
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T17:04:19.205034+00:00
 -- url     : https://prove2.me/theorems/52196720-99b8-4208-b055-583d22e9729c
 -- title:

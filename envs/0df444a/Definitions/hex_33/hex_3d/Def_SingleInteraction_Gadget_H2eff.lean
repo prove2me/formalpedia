@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_33.hex_3d.Def_SingleInteraction_Gadget_H2eff
 -- name    : SingleInteraction_Gadget_H2eff
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T07:57:18.277199+00:00
 -- url     : https://prove2.me/theorems/333d59f7-c7a7-42a8-95cf-fca1358e1c4f
 -- title:

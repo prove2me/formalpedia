@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_8a.hex_63.Def_EnvelopeMSLP_exceptionalSet
 -- name    : EnvelopeMSLP_exceptionalSet
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:24:50.408574+00:00
 -- url     : https://prove2.me/theorems/8a6312af-1295-45df-ae8a-4ef86e7a19f9
 -- title:

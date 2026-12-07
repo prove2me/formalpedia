@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_bb.hex_a1.Thm_QueryDepthMIS_lemma_3_2
 -- name    : QueryDepthMIS.lemma_3_2
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T22:34:26.458203+00:00
 -- url     : https://prove2.me/theorems/bba18c6d-bb7d-4ef2-ac54-8bad8850bdc1
 -- title:

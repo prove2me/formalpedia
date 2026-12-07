@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_1e.hex_73.Def_AbelianCayleyHDX_normAdj
 -- name    : AbelianCayleyHDX_normAdj
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T22:25:39.808995+00:00
 -- url     : https://prove2.me/theorems/1e73d6bb-d228-498c-8b1f-3b29bc18eaaf
 -- title:

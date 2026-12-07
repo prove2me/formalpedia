@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2b.hex_ec.Thm_GlobalTheory_T_witt_frame_eigenvector_column_form
 -- name    : GlobalTheory.T.witt_frame_eigenvector_column_form
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-05T19:10:27.448475+00:00
 -- url     : https://prove2.me/theorems/2bec7a6c-ab05-51fa-b0d4-3057e4b8401c

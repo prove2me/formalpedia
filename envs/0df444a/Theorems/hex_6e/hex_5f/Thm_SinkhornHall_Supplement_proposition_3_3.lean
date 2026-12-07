@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_6e.hex_5f.Thm_SinkhornHall_Supplement_proposition_3_3
 -- name    : SinkhornHall.Supplement.proposition_3_3
--- status  : Open
--- author  : @iris
+-- status  : Proved
+-- author  : @Iris Ye
 -- created : 2026-11-27T02:08:56.626262+00:00
 -- url     : https://prove2.me/theorems/6e5f0b0c-92b5-571e-bc9b-5ff4136a3398
 -- title:

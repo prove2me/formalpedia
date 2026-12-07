@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_6f.hex_3f.Thm_FreeReplExchange_theorem_13
 -- name    : FreeReplExchange.theorem_13
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T23:19:25.382726+00:00
 -- url     : https://prove2.me/theorems/6f3fa3ae-150d-4252-960e-7bb2eac444cf
 -- title:

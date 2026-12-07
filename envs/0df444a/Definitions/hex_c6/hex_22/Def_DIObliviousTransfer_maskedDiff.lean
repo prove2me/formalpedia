@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c6.hex_22.Def_DIObliviousTransfer_maskedDiff
 -- name    : DIObliviousTransfer_maskedDiff
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-11T09:03:52.970465+00:00
 -- url     : https://prove2.me/theorems/c6226ccb-00cd-4d57-93c6-81a97cab0a0a
 -- title:

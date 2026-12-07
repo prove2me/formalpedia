@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_33.hex_a4.Def_TabooRegen_Supplement_Additive
 -- name    : TabooRegen_Supplement_Additive
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-27T01:42:39.286276+00:00
 -- url     : https://prove2.me/theorems/33a43907-4a4f-550b-8c9e-7038759922f9
 -- title:

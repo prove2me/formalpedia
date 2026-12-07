@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_11.Thm_GlobalTheory_StdFrameExist_stdFrame_rowPsi
 -- name    : GlobalTheory.StdFrameExist.stdFrame_rowPsi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-05T18:47:06.450779+00:00
 -- url     : https://prove2.me/theorems/6a117b06-23dd-5592-a03c-cb3b0e105a4a

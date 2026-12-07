@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_12.hex_99.Thm_ScutaruFid_density_kernel_conditions
 -- name    : ScutaruFid.density_kernel_conditions
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T17:57:59.792379+00:00
 -- url     : https://prove2.me/theorems/1299b6c1-64c0-4cc9-bac2-957d57582d65
 -- title:

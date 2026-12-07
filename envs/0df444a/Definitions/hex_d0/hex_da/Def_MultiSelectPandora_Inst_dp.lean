@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d0.hex_da.Def_MultiSelectPandora_Inst_dp
 -- name    : MultiSelectPandora_Inst_dp
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:09:46.004597+00:00
 -- url     : https://prove2.me/theorems/d0dad32f-f263-468d-8073-fc637dfdd910
 -- title:

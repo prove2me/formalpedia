@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_81.hex_7b.Thm_LowErrExt_Supplement_theorem_6_14
 -- name    : LowErrExt.Supplement.theorem_6_14
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T05:37:34.620889+00:00
 -- url     : https://prove2.me/theorems/817b8c75-f482-4d1b-a531-172518d745a6
 -- title:

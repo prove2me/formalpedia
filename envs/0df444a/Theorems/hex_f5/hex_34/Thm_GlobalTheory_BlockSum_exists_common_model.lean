@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_34.Thm_GlobalTheory_BlockSum_exists_common_model
 -- name    : GlobalTheory.BlockSum.exists_common_model
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:02:09.553272+00:00
 -- url     : https://prove2.me/theorems/f534bde2-5e7f-557b-aab7-b2d70fd13098

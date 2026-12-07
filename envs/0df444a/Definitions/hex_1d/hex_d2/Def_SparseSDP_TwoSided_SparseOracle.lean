@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_1d.hex_d2.Def_SparseSDP_TwoSided_SparseOracle
 -- name    : SparseSDP_TwoSided_SparseOracle
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:55:22.904197+00:00
 -- url     : https://prove2.me/theorems/1dd23c89-7741-49a5-b95c-77b43128514e
 -- title:

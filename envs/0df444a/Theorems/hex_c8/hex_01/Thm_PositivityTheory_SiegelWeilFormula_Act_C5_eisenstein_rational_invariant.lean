@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_01.Thm_PositivityTheory_SiegelWeilFormula_Act_C5_eisenstein_rational_invariant
 -- name    : PositivityTheory.SiegelWeilFormula.Act.C5.eisenstein_rational_invariant
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T06:52:10.376567+00:00
 -- url     : https://prove2.me/theorems/c8018e6b-90be-578f-b322-67abcb2aefd2

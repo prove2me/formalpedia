@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_d4.Thm_GlobalTheory_T_weightZeroSection_value_on_markedPeriodSpace
 -- name    : GlobalTheory.T.weightZeroSection_value_on_markedPeriodSpace
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T06:09:05.015919+00:00
 -- url     : https://prove2.me/theorems/fed47a49-86b3-5e71-981d-3150f3a1a110

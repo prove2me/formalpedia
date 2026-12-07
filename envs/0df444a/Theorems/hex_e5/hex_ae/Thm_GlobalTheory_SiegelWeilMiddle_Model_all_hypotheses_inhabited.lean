@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_ae.Thm_GlobalTheory_SiegelWeilMiddle_Model_all_hypotheses_inhabited
 -- name    : GlobalTheory.SiegelWeilMiddle.Model.all_hypotheses_inhabited
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-05T23:09:26.51743+00:00
 -- url     : https://prove2.me/theorems/e5aeab6b-1495-5053-9d4d-1fe06b15301c

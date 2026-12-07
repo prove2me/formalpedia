@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b0.hex_dc.Def_BorelRobustMDP_MarkovNature
 -- name    : BorelRobustMDP_MarkovNature
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:14:05.36286+00:00
 -- url     : https://prove2.me/theorems/b0dcb38e-57fc-4695-a228-ec43ca3ac612
 -- title:

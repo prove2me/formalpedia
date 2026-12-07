@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_97.hex_31.Def_CondGeoVerif_Supplement_Mhalf
 -- name    : CondGeoVerif_Supplement_Mhalf
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T02:10:20.276594+00:00
 -- url     : https://prove2.me/theorems/97315f5c-e844-4382-9c8e-cfc205d74a40
 -- title:

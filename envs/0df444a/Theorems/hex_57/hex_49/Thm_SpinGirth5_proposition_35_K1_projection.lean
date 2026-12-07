@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_57.hex_49.Thm_SpinGirth5_proposition_35_K1_projection
 -- name    : SpinGirth5.proposition_35_K1_projection
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:12:43.193912+00:00
 -- url     : https://prove2.me/theorems/57495a0c-a055-4072-bb9f-103317688247
 -- title:

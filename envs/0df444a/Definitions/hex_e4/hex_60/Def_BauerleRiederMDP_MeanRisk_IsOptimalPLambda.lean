@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e4.hex_60.Def_BauerleRiederMDP_MeanRisk_IsOptimalPLambda
 -- name    : BauerleRiederMDP_MeanRisk_IsOptimalPLambda
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:29:18.75381+00:00
 -- url     : https://prove2.me/theorems/e460f2f3-a71c-421c-a41b-9288afd55ffb
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_8a.hex_6e.Def_RockafellianRelax_Supplement_splitPerturbation
 -- name    : RockafellianRelax_Supplement_splitPerturbation
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-27T03:14:02.485599+00:00
 -- url     : https://prove2.me/theorems/8a6e9325-462c-5cd1-872d-f150da309458
 -- title:

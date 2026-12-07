@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_de.hex_6b.Def_ReserveLB_Tsig
 -- name    : ReserveLB_Tsig
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:29:55.357105+00:00
 -- url     : https://prove2.me/theorems/de6b5e56-fefc-4eb8-8f09-06d25fe4a007
 -- title:

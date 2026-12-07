@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_96.hex_2d.Thm_CubeSampling_lemma_4_2
 -- name    : CubeSampling.lemma_4_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T12:19:25.762712+00:00
 -- url     : https://prove2.me/theorems/962d9cf4-a248-416f-abc0-af2fc0d28349
 -- title:

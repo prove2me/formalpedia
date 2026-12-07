@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_73.hex_c1.Def_CalibeatBandit_Supplement_robustPolicy
 -- name    : CalibeatBandit_Supplement_robustPolicy
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T06:28:46.138207+00:00
 -- url     : https://prove2.me/theorems/73c1d560-927a-4593-bd01-ec4f5a83bdf1
 -- title:

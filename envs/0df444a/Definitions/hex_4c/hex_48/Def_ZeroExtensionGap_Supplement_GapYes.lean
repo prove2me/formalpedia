@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4c.hex_48.Def_ZeroExtensionGap_Supplement_GapYes
 -- name    : ZeroExtensionGap_Supplement_GapYes
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T01:23:41.190786+00:00
 -- url     : https://prove2.me/theorems/4c480439-05f1-4d89-beae-7c8a5a5e7ab0
 -- title:

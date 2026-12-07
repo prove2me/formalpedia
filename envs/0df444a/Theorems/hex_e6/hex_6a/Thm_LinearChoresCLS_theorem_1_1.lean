@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_e6.hex_6a.Thm_LinearChoresCLS_theorem_1_1
 -- name    : LinearChoresCLS.theorem_1_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T21:48:02.303465+00:00
 -- url     : https://prove2.me/theorems/e66a2536-a1d7-4dee-982d-27b8e520444e
 -- title:

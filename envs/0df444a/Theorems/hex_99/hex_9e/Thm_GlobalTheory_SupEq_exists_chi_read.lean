@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_9e.Thm_GlobalTheory_SupEq_exists_chi_read
 -- name    : GlobalTheory.SupEq.exists_chi_read
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:02:56.785772+00:00
 -- url     : https://prove2.me/theorems/999ebf59-0b16-5d59-b271-eb197b4786e1

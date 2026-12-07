@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f8.hex_5a.Thm_GlobalTheory_T_split_torus_in_levi_parabolic
 -- name    : GlobalTheory.T.split_torus_in_levi_parabolic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:10:55.019477+00:00
 -- url     : https://prove2.me/theorems/f85af0e0-80b5-5872-9816-a0693d677472

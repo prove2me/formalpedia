@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_3b.Thm_GlobalTheory_TransUnit_exists_trUnit
 -- name    : GlobalTheory.TransUnit.exists_trUnit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:44:42.671485+00:00
 -- url     : https://prove2.me/theorems/ae3beda0-26cd-537c-8609-0510a884ef6d

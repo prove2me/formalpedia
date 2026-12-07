@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_4f.hex_68.Thm_HypRecov_proposition_2_1
 -- name    : HypRecov.proposition_2_1
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T16:36:40.56489+00:00
 -- url     : https://prove2.me/theorems/4f6801f6-d713-44ba-a775-9c5f076f6320
 -- title:

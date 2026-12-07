@@ -1,0 +1,37 @@
+-- Prove2me | solution 1 for FunctorialResolution.EmbeddedResolution.linearEmbeddingsHaveLocallyConstCodim_of_affineSpaceIsSmooth
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-1
+-- created : 2026-12-06T12:13:59.62868+00:00
+-- url     : https://prove2.me/submissions/1f32a19c-1b1b-42fc-b9bd-e94e3bd7bfd3
+
+import Mathlib
+import Definitions.hex_d4.hex_c2.Def_Development_ResolutionOfSingularities_EmbeddedResolution_EtaleCoordinates_EtaleCoordinateCodimensionCriterion
+import Definitions.hex_6b.hex_2b.Def_Development_ResolutionOfSingularities_EmbeddedResolution_ResolutionDescent_AffineResolutionRule
+import Definitions.hex_56.hex_b7.Def_Development_ResolutionOfSingularities_EmbeddedResolution_ResolutionDescent_AffineSpaceOrigin
+import Definitions.hex_ce.hex_15.Def_Development_ResolutionOfSingularities_EmbeddedResolution_ResolutionDescent_IndependenceOfEmbedding
+import Definitions.hex_4d.hex_b3.Def_Development_ResolutionOfSingularities_EmbeddedResolution_ResolutionDescent_ClosedEmbeddingIntoAffineSpace
+import Definitions.hex_58.hex_f1.Def_Development_ResolutionOfSingularities_EmbeddedResolution_IdealPrincipalization_FunctorialPrincipalization
+import Definitions.hex_fc.hex_87.Def_Development_ResolutionOfSingularities_EmbeddedResolution_StrongResolution_EmbeddedBlowupSequence
+import Definitions.hex_35.hex_f0.Def_Development_ResolutionOfSingularities_EmbeddedResolution_ResolutionDescent_IndependenceOfEmbeddingHypotheses
+import Theorems.hex_bb.hex_04.Thm_FunctorialResolution_EmbeddedResolution_hasSmoothCoordCodim_affineSpaceInl
+import Theorems.hex_22.hex_57.Thm_FunctorialResolution_EmbeddedResolution_hasSmoothCoordCodim_affineSpaceInrEmbedding
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+universe u
+open CategoryTheory AlgebraicGeometry
+noncomputable section
+open FunctorialResolution FunctorialResolution.EmbeddedResolution
+namespace FunctorialResolution.EmbeddedResolution
+theorem _root_.solution (hsm : AffineSpaceIsSmooth.{u}) :
+    LinearEmbeddingsHaveLocallyConstCodim.{u} := by
+  intro k _ n m
+  exact ⟨hasSmoothCoordCodim_affineSpaceInl hsm k n m, hasSmoothCoordCodim_affineSpaceInrEmbedding hsm k n m⟩
+end FunctorialResolution.EmbeddedResolution

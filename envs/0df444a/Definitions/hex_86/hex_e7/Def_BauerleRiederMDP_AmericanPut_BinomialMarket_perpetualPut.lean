@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_86.hex_e7.Def_BauerleRiederMDP_AmericanPut_BinomialMarket_perpetualPut
 -- name    : BauerleRiederMDP_AmericanPut_BinomialMarket_perpetualPut
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:33:25.577136+00:00
 -- url     : https://prove2.me/theorems/86e78c4b-88d8-456f-924b-545dd884b8ba
 -- title:

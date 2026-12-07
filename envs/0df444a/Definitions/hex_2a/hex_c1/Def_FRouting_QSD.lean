@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_2a.hex_c1.Def_FRouting_QSD
 -- name    : FRouting_QSD
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T11:11:59.254101+00:00
 -- url     : https://prove2.me/theorems/2ac11f59-0d6a-482a-b5e4-c0d5a1b02c95
 -- title:

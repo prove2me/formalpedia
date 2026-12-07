@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_62.Thm_GlobalTheory_LeviPlaneSection_leviSection
 -- name    : GlobalTheory.LeviPlaneSection.leviSection
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-05T22:51:26.207845+00:00
 -- url     : https://prove2.me/theorems/d862d221-3493-5ada-a547-837e3d26814d

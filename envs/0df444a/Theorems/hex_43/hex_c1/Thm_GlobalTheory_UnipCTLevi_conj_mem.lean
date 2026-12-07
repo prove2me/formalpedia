@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_c1.Thm_GlobalTheory_UnipCTLevi_conj_mem
 -- name    : GlobalTheory.UnipCTLevi.conj_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:19:14.825047+00:00
 -- url     : https://prove2.me/theorems/43c12a90-bd19-59c7-ab1d-912381bd1c76

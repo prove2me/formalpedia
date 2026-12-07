@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c4.hex_89.Def_HolevoEntropyGain_complexArccot
 -- name    : HolevoEntropyGain_complexArccot
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:17:06.353839+00:00
 -- url     : https://prove2.me/theorems/c48952d1-ce11-469c-b87a-1e61bb594526
 -- title:

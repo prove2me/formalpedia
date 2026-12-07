@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_2b.hex_cd.Def_EnvelopeMSLP_FreeOptimal
 -- name    : EnvelopeMSLP_FreeOptimal
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:25:39.902692+00:00
 -- url     : https://prove2.me/theorems/2bcda49c-a60a-4138-8098-a9426f8dca0d
 -- title:

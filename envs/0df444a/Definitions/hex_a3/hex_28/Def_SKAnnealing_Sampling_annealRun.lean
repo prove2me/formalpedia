@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a3.hex_28.Def_SKAnnealing_Sampling_annealRun
 -- name    : SKAnnealing_Sampling_annealRun
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:16:35.66431+00:00
 -- url     : https://prove2.me/theorems/a3285b0f-dcb3-40e1-aefa-79592df671ff
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_fe.hex_6c.Def_QiOPoQ_qptExpect
 -- name    : QiOPoQ_qptExpect
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:02:42.435978+00:00
 -- url     : https://prove2.me/theorems/fe6c6bad-8a45-43a8-a4cc-b627e8fc3457
 -- title:

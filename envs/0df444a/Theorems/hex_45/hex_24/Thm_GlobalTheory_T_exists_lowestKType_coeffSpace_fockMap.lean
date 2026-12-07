@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_24.Thm_GlobalTheory_T_exists_lowestKType_coeffSpace_fockMap
 -- name    : GlobalTheory.T.exists_lowestKType_coeffSpace_fockMap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T07:18:43.005241+00:00
 -- url     : https://prove2.me/theorems/452453c0-51bf-52a3-b03f-2a668928e958

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5c.hex_e5.Def_QMAvsQCIP_CVerifier
 -- name    : QMAvsQCIP_CVerifier
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T02:46:40.152812+00:00
 -- url     : https://prove2.me/theorems/5ce578bf-d981-415f-85bc-bba589100b60
 -- title:

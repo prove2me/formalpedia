@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b3.hex_dd.Def_TightClock_Supplement_fourBranch
 -- name    : TightClock_Supplement_fourBranch
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T18:23:07.512956+00:00
 -- url     : https://prove2.me/theorems/b3dd8743-a4f6-49f9-8e74-106380e0dcae
 -- title:

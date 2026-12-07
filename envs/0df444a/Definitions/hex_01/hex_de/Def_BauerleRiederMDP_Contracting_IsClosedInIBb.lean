@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_01.hex_de.Def_BauerleRiederMDP_Contracting_IsClosedInIBb
 -- name    : BauerleRiederMDP_Contracting_IsClosedInIBb
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:27:51.316396+00:00
 -- url     : https://prove2.me/theorems/01dec194-e586-472d-a302-3e61617c35c2
 -- title:

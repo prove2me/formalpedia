@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_41.hex_23.Thm_CodeSW_lemma_18
 -- name    : CodeSW.lemma_18
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:27:26.90986+00:00
 -- url     : https://prove2.me/theorems/4123d47a-dbe8-468c-a363-76f6b45fe4ce
 -- title:

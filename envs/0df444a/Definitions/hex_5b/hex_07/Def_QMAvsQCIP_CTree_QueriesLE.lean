@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5b.hex_07.Def_QMAvsQCIP_CTree_QueriesLE
 -- name    : QMAvsQCIP_CTree_QueriesLE
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T02:47:06.234172+00:00
 -- url     : https://prove2.me/theorems/5b072a86-f5d5-4986-a7c1-6feda8b09ca7
 -- title:

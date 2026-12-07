@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ec.hex_ee.Def_DRSub4633_Supplement_HEnd
 -- name    : DRSub4633_Supplement_HEnd
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T18:34:46.384213+00:00
 -- url     : https://prove2.me/theorems/ecee7392-acc1-445e-b264-bad16428bb07
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_b1.Thm_UpperTheory_centerU_action_commute_rightTranslation
 -- name    : UpperTheory.centerU_action_commute_rightTranslation
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:38:20.664098+00:00
 -- url     : https://prove2.me/theorems/63b1541b-df53-5e8d-b6bb-b3ff083f176e

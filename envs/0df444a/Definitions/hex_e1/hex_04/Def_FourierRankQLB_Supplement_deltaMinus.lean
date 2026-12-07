@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e1.hex_04.Def_FourierRankQLB_Supplement_deltaMinus
 -- name    : FourierRankQLB_Supplement_deltaMinus
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T23:17:07.681402+00:00
 -- url     : https://prove2.me/theorems/e1040a08-db26-4f2c-ae99-353f16303c91
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_cf.Thm_GlobalTheory_EX_eq_rowPt
 -- name    : GlobalTheory.EX.eq_rowPt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:35:43.681181+00:00
 -- url     : https://prove2.me/theorems/facf3a4e-25b3-510b-8766-ac98c553d4dc

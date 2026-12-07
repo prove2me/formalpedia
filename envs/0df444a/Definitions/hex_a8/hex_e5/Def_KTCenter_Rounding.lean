@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a8.hex_e5.Def_KTCenter_Rounding
 -- name    : KTCenter_Rounding
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T11:29:54.049377+00:00
 -- url     : https://prove2.me/theorems/a8e5100a-5595-4182-a395-9733d4f2a2f7
 -- title:

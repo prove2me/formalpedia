@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_b2.Thm_GlobalTheory_ThK_UnipDom_PlaneRatC_form_swap
 -- name    : GlobalTheory.ThK.UnipDom.PlaneRatC.form_swap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:16:32.709587+00:00
 -- url     : https://prove2.me/theorems/1eb2daf3-830e-5854-b22b-caac06830b66

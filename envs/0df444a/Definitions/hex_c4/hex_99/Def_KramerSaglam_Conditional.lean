@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c4.hex_99.Def_KramerSaglam_Conditional
 -- name    : KramerSaglam_Conditional
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:04:14.790291+00:00
 -- url     : https://prove2.me/theorems/c49962a4-cfec-4f33-95f4-33a95f2d0801
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a0.hex_a3.Def_MultimodularDocks_IsBikeOptimal
 -- name    : MultimodularDocks_IsBikeOptimal
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:36:21.389911+00:00
 -- url     : https://prove2.me/theorems/a0a343d2-9b78-4963-be79-5138fe9d7725
 -- title:

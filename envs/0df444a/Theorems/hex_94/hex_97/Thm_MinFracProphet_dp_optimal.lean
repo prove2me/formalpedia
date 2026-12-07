@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_94.hex_97.Thm_MinFracProphet_dp_optimal
 -- name    : MinFracProphet.dp_optimal
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:36:21.510311+00:00
 -- url     : https://prove2.me/theorems/9497be7a-0b1d-44aa-ab59-2f46c859ab1d
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_f5.Thm_GlobalTheory_TorusPart_isSpec_iff
 -- name    : GlobalTheory.TorusPart.isSpec_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:45:12.477412+00:00
 -- url     : https://prove2.me/theorems/3ff51bd1-9330-5513-a9e1-c124303aa423

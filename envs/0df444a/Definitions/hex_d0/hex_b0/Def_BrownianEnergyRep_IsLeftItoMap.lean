@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d0.hex_b0.Def_BrownianEnergyRep_IsLeftItoMap
 -- name    : BrownianEnergyRep_IsLeftItoMap
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T07:02:44.776205+00:00
 -- url     : https://prove2.me/theorems/d0b0bca2-79a1-4703-a345-3220fe107b98
 -- title:

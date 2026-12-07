@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0e.hex_21.Def_PlugInRisk_SatisfiesA3
 -- name    : PlugInRisk_SatisfiesA3
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:25:41.767156+00:00
 -- url     : https://prove2.me/theorems/0e21d301-8e48-4f82-83f3-700774c5ebb5
 -- title:

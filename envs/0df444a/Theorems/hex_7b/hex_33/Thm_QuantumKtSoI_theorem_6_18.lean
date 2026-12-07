@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_7b.hex_33.Thm_QuantumKtSoI_theorem_6_18
 -- name    : QuantumKtSoI.theorem_6_18
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-11T08:42:02.331332+00:00
 -- url     : https://prove2.me/theorems/7b33f15b-5e89-4094-8a0e-d4f0225e6793
 -- title:

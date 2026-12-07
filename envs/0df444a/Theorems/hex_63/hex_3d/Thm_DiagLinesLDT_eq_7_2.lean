@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_63.hex_3d.Thm_DiagLinesLDT_eq_7_2
 -- name    : DiagLinesLDT.eq_7_2
--- status  : Open
--- author  : @iris
+-- status  : Proved
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:54:39.783318+00:00
 -- url     : https://prove2.me/theorems/633d0099-f2ae-4cd4-a581-f85a43f21515
 -- title:

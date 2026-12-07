@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_30.hex_e2.Def_PushInfoShare_profit
 -- name    : PushInfoShare_profit
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:47:07.761194+00:00
 -- url     : https://prove2.me/theorems/30e2f0d5-5fde-4751-ac78-1ea4a0643cba
 -- title:

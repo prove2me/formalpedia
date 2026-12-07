@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_68.hex_dd.Thm_PreprocOWS_display_5_6
 -- name    : PreprocOWS.display_5_6
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T07:32:27.613203+00:00
 -- url     : https://prove2.me/theorems/68dd3f3c-33c0-4f6d-8dbf-c44f38d8e131
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_bc.Thm_PositivityTheory_AdelicQuotientData_ExponentialDecomposition_isOpen_G0
 -- name    : PositivityTheory.AdelicQuotientData.ExponentialDecomposition.isOpen_G0
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:25:08.192404+00:00
 -- url     : https://prove2.me/theorems/afbc4e34-f2ca-5968-aee8-1c67f7e59541

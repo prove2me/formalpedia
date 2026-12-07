@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_84.hex_3a.Def_OptLocalHamSim_IsNN
 -- name    : OptLocalHamSim_IsNN
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:33:55.255807+00:00
 -- url     : https://prove2.me/theorems/843a6ef1-679f-4443-8b12-63924650db00
 -- title:

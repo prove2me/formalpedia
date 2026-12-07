@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5b.hex_1f.Def_PushInfoShare_IsSignalModel
 -- name    : PushInfoShare_IsSignalModel
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:44:48.697677+00:00
 -- url     : https://prove2.me/theorems/5b1fded9-7f43-4839-8da6-96bbdec8c555
 -- title:

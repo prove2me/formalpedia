@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_89.Thm_GlobalTheory_WittBound_add_le
 -- name    : GlobalTheory.WittBound.add_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:21:29.175554+00:00
 -- url     : https://prove2.me/theorems/9d8998e8-fc89-5c51-af7a-4527401dfaaf

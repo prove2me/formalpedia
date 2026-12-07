@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_b3.Thm_PositivityTheory_Rg_BcB_F_Eig_GluingInclusion_relIndex_transport
 -- name    : PositivityTheory.Rg.BcB.F.Eig.GluingInclusion.relIndex_transport
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:33:21.193431+00:00
 -- url     : https://prove2.me/theorems/0cb330fd-8b0e-5ce2-b9b6-a1114fc59201

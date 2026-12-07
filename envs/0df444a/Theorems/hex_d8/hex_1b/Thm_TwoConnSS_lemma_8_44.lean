@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_d8.hex_1b.Thm_TwoConnSS_lemma_8_44
 -- name    : TwoConnSS.lemma_8_44
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T04:48:59.419547+00:00
 -- url     : https://prove2.me/theorems/d81b28d7-7f5d-40a8-a83e-dd07e1301e00
 -- title:

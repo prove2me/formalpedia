@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_35.hex_17.Thm_SeqHolevo_typical_projector_properties
 -- name    : SeqHolevo.typical_projector_properties
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T18:00:15.724098+00:00
 -- url     : https://prove2.me/theorems/3517b905-b60e-412b-9741-cda451a1d164
 -- title:

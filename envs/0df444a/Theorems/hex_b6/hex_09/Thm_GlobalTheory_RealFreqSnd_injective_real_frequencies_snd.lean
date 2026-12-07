@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_09.Thm_GlobalTheory_RealFreqSnd_injective_real_frequencies_snd
 -- name    : GlobalTheory.RealFreqSnd.injective_real_frequencies_snd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:55:23.425561+00:00
 -- url     : https://prove2.me/theorems/b6097585-fc6a-5fa3-acba-cfb873cd70de

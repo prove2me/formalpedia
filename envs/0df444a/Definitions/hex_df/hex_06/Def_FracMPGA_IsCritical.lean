@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_df.hex_06.Def_FracMPGA_IsCritical
 -- name    : FracMPGA_IsCritical
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:40:41.24982+00:00
 -- url     : https://prove2.me/theorems/df06ff30-739e-46d1-a16b-b6911de3c303
 -- title:

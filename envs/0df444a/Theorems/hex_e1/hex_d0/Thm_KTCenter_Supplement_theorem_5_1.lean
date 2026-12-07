@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_e1.hex_d0.Thm_KTCenter_Supplement_theorem_5_1
 -- name    : KTCenter.Supplement.theorem_5_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T02:07:10.07382+00:00
 -- url     : https://prove2.me/theorems/e1d0ce38-4362-42db-bb4d-293a1339cd9e
 -- title:

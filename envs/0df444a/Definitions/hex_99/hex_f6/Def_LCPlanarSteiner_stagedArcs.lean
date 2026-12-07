@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_99.hex_f6.Def_LCPlanarSteiner_stagedArcs
 -- name    : LCPlanarSteiner_stagedArcs
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T17:04:54.542518+00:00
 -- url     : https://prove2.me/theorems/99f690ee-c5f0-4f2c-8b23-c79aa54f1413
 -- title:

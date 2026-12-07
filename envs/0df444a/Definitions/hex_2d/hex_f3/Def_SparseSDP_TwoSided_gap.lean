@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_2d.hex_f3.Def_SparseSDP_TwoSided_gap
 -- name    : SparseSDP_TwoSided_gap
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:52:30.4415+00:00
 -- url     : https://prove2.me/theorems/2df35ea9-6fb1-47ab-8e47-c945a2e67c86
 -- title:

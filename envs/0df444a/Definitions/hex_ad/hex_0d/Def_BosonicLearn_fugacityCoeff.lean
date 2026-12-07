@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ad.hex_0d.Def_BosonicLearn_fugacityCoeff
 -- name    : BosonicLearn_fugacityCoeff
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T07:21:38.885639+00:00
 -- url     : https://prove2.me/theorems/ad0df7c9-bce7-4cad-a3fd-9f45a81111fa
 -- title:

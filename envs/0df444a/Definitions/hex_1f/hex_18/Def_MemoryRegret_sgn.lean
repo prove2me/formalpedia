@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_1f.hex_18.Def_MemoryRegret_sgn
 -- name    : MemoryRegret_sgn
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T05:38:25.727637+00:00
 -- url     : https://prove2.me/theorems/1f18c7e8-77f6-4ffa-9267-93159effcbc2
 -- title:

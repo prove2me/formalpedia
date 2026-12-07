@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_2a.hex_6e.Thm_MFCLearn_lemma_2_2
 -- name    : MFCLearn.lemma_2_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:45:14.470997+00:00
 -- url     : https://prove2.me/theorems/2a6e3f84-88f1-4a41-9ce0-8c4db1917bf2
 -- title:

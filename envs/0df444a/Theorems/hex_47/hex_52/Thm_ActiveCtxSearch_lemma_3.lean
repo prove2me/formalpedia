@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_47.hex_52.Thm_ActiveCtxSearch_lemma_3
 -- name    : ActiveCtxSearch.lemma_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T14:42:50.615983+00:00
 -- url     : https://prove2.me/theorems/47521a68-49bb-46e4-aa20-2b2894c5a90c
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_81.hex_05.Thm_BaconOQEC_S_props
 -- name    : BaconOQEC.S_props
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:25:56.486794+00:00
 -- url     : https://prove2.me/theorems/81058854-1746-42e7-bc69-5bacf1bb3e18
 -- title:

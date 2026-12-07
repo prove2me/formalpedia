@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_9e.Thm_PositivityTheory_FTA_ZFC_tst_mem
 -- name    : PositivityTheory.FTA.ZFC.tst_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:32:09.872567+00:00
 -- url     : https://prove2.me/theorems/449e5e39-1803-5682-9bb5-c42e7ac85dd4

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_9c.Thm_GlobalTheory_StabLineLevi_unitary_compress
 -- name    : GlobalTheory.StabLineLevi.unitary_compress
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:44:49.295249+00:00
 -- url     : https://prove2.me/theorems/9d9c8acd-289b-52cd-85fa-6ac05834a3d9

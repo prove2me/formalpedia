@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b7.hex_b9.Def_GreedyReusableNet_greedyStep
 -- name    : GreedyReusableNet_greedyStep
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T13:35:30.376823+00:00
 -- url     : https://prove2.me/theorems/b7b9bfdf-0726-4f12-ab96-687f909899eb
 -- title:

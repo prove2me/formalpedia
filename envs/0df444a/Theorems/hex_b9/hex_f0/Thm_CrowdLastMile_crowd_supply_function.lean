@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_b9.hex_f0.Thm_CrowdLastMile_crowd_supply_function
 -- name    : CrowdLastMile.crowd_supply_function
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T20:24:25.945998+00:00
 -- url     : https://prove2.me/theorems/b9f0e709-0f20-4cca-8dce-e8a5af3e02b6
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ca.hex_7e.Def_HellmanLevy_CBER_IsSmooth
 -- name    : HellmanLevy_CBER_IsSmooth
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T18:53:34.205148+00:00
 -- url     : https://prove2.me/theorems/ca7eb2b1-36a5-4e15-82c1-6fb439931ef8
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_ec.Thm_PositivityTheory_Rg_Sw_Glob_dCalc
 -- name    : PositivityTheory.Rg.Sw.Glob.dCalc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T05:23:05.065244+00:00
 -- url     : https://prove2.me/theorems/6eec377b-37d8-53e5-a649-b61e49ea29c8

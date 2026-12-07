@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_2e.hex_72.Thm_MosonyiPetz_lemma_1
 -- name    : MosonyiPetz.lemma_1
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:46:50.107947+00:00
 -- url     : https://prove2.me/theorems/2e727558-e56e-41f4-a404-42634a599a5f
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_8c.hex_49.Def_PricingStars_Model
 -- name    : PricingStars_Model
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T05:29:34.49425+00:00
 -- url     : https://prove2.me/theorems/8c49032a-b4be-454c-b311-1fa172659271
 -- title:

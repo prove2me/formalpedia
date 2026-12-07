@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_fe.hex_aa.Thm_GMRDiversity_theorem_3
 -- name    : GMRDiversity.theorem_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-12T06:42:50.139003+00:00
 -- url     : https://prove2.me/theorems/feaa0ebf-fc29-4bdb-9e9e-33ef289a2be7
 -- title:

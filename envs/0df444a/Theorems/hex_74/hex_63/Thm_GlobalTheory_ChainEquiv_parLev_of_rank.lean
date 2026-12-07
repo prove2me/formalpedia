@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_63.Thm_GlobalTheory_ChainEquiv_parLev_of_rank
 -- name    : GlobalTheory.ChainEquiv.parLev_of_rank
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:27:49.452614+00:00
 -- url     : https://prove2.me/theorems/7463d6b0-b337-5757-814e-3b587337cb5b

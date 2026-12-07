@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_44.hex_95.Def_WeightedCongestionBR_smoothSet
 -- name    : WeightedCongestionBR_smoothSet
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:16:39.266597+00:00
 -- url     : https://prove2.me/theorems/4495dc6c-1574-4133-8b12-b32952c07dfe
 -- title:

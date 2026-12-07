@@ -1,0 +1,18 @@
+-- Prove2me | solution 2 for DedekindZeta.Theta.traceFormLin_mixedEmbedding
+-- status  : ACCEPTED   (prove)
+-- author  : @もち
+-- created : 2026-12-07T15:46:16.166922+00:00
+-- url     : https://prove2.me/submissions/57540994-2663-491c-a8ac-29b1fc81fcbb
+
+import Mathlib
+import Definitions.hex_09.hex_26.Def_DedekindZeta_PoissonSummation
+import Definitions.hex_18.hex_7e.Def_DedekindZeta_Theta
+set_option autoImplicit true
+open NumberField NumberField.mixedEmbedding NumberField.InfinitePlace
+open scoped Real nonZeroDivisors Classical FourierTransform RealInnerProductSpace ContDiff
+open DedekindZeta DedekindZeta.Theta
+variable (K : Type*) [Field K] [NumberField K]
+noncomputable section
+theorem solution (η : mixedSpace K) (a : K) :
+    traceFormLin K η (mixedEmbedding K a) = traceForm K η a := by 
+  first | rfl | exact Iff.rfl | (ext; rfl) | simp

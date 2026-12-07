@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_fb.hex_d4.Thm_ForecastAggLearn_hstar_norm_bound
 -- name    : ForecastAggLearn.hstar_norm_bound
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:26:33.284998+00:00
 -- url     : https://prove2.me/theorems/fbd480e5-cb45-4e54-b84e-f88a207e8558
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_33.hex_17.Def_QKPSDP_IsRegularFOSP
 -- name    : QKPSDP_IsRegularFOSP
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:49:52.597431+00:00
 -- url     : https://prove2.me/theorems/3317fe58-6ee8-46fb-94c1-2694afadefbb
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_8b.hex_77.Thm_FrechetPrefs_utility_expansion
 -- name    : FrechetPrefs.utility_expansion
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:04:15.827102+00:00
 -- url     : https://prove2.me/theorems/8b771524-9a9c-4a40-a39b-7e217aaba1d7
 -- title:

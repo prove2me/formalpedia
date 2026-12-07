@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_0a.hex_35.Thm_StabTestMem_Supplement_optimal_learning_bounds
 -- name    : StabTestMem.Supplement.optimal_learning_bounds
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T22:42:41.056257+00:00
 -- url     : https://prove2.me/theorems/0a3584dd-2c5b-422c-998b-fc5a883f3c08
 -- title:

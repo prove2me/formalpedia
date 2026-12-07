@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_da.hex_f4.Def_NondualOpt_offsetClass
 -- name    : NondualOpt_offsetClass
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T23:58:56.363449+00:00
 -- url     : https://prove2.me/theorems/daf4e7de-2249-421a-9d49-1cab7b954720
 -- title:

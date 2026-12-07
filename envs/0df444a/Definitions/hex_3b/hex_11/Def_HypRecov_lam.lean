@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3b.hex_11.Def_HypRecov_lam
 -- name    : HypRecov_lam
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T16:36:26.92634+00:00
 -- url     : https://prove2.me/theorems/3b11af4a-e114-4b92-aeec-d609c7e85d94
 -- title:

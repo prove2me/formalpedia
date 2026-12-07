@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_62.hex_fc.Thm_DynPricingCov_theorem_1
 -- name    : DynPricingCov.theorem_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T14:04:37.590197+00:00
 -- url     : https://prove2.me/theorems/62fcdcb9-bede-469c-afa4-4a136af6fc92
 -- title:

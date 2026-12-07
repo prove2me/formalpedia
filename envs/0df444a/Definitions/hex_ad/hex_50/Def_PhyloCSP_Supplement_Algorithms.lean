@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ad.hex_50.Def_PhyloCSP_Supplement_Algorithms
 -- name    : PhyloCSP_Supplement_Algorithms
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T12:23:51.913617+00:00
 -- url     : https://prove2.me/theorems/ad503f01-a41f-4171-a789-2961713d8cff
 -- title:

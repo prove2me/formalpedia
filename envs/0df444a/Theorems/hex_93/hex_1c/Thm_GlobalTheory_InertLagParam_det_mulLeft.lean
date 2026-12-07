@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_1c.Thm_GlobalTheory_InertLagParam_det_mulLeft
 -- name    : GlobalTheory.InertLagParam.det_mulLeft
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:42:37.76077+00:00
 -- url     : https://prove2.me/theorems/931cfb1a-baf2-5406-ac4b-b70447be2011

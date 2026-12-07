@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_35.hex_d2.Def_RankRobustAssort_Supplement_systemEC14
 -- name    : RankRobustAssort_Supplement_systemEC14
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-27T03:32:37.119748+00:00
 -- url     : https://prove2.me/theorems/35d209f0-8880-4791-9429-9c865ae1ef2f
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_e6.Thm_GlobalTheory_BRing_pow_gen
 -- name    : GlobalTheory.BRing.pow_gen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:03:26.610678+00:00
 -- url     : https://prove2.me/theorems/a0e68347-2257-5a54-aa9a-d627b052c3fd

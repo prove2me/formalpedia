@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e7.hex_15.Def_UncrowdedColoring_degree
 -- name    : UncrowdedColoring_degree
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:10:22.89219+00:00
 -- url     : https://prove2.me/theorems/e715d606-3e0b-4856-be2b-4de50ced30cd
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_36.hex_47.Def_SilverRateLB_gapMass
 -- name    : SilverRateLB_gapMass
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:20:20.931078+00:00
 -- url     : https://prove2.me/theorems/3647f118-4e35-4f14-bdbd-4b62b11673cd
 -- title:

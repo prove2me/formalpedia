@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_15.Thm_P2M_GlobalTheory_GlueCount_rank_Vp__3db65df08482
 -- name    : P2M_GlobalTheory_GlueCount_rank_Vp__3db65df08482
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:31:12.231491+00:00
 -- url     : https://prove2.me/theorems/03157f1c-d4fd-5a62-a544-890eb7d5f92c

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_be.hex_e1.Def_DetParamSVP_RSConstruction
 -- name    : DetParamSVP_RSConstruction
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:49:46.506494+00:00
 -- url     : https://prove2.me/theorems/bee14e47-39a6-4cda-a5d2-f42393c92c8b
 -- title:

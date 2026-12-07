@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_76.hex_a8.Def_FreeOrderEPTAS_IPFeasible
 -- name    : FreeOrderEPTAS_IPFeasible
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:24:20.106112+00:00
 -- url     : https://prove2.me/theorems/76a8be0a-23a2-4e24-a08c-c01e97b98b72
 -- title:

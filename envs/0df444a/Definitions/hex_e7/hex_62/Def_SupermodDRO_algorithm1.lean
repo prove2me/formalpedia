@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e7.hex_62.Def_SupermodDRO_algorithm1
 -- name    : SupermodDRO_algorithm1
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T13:31:52.02299+00:00
 -- url     : https://prove2.me/theorems/e762ca2e-5413-496a-a5fe-ccbfcab3c85c
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_f6.hex_f4.Thm_GraphTensorCP_theorem_4_10
 -- name    : GraphTensorCP.theorem_4_10
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T17:05:00.972219+00:00
 -- url     : https://prove2.me/theorems/f6f4231d-2f28-4fe2-a78f-54af9ecf0dce
 -- title:

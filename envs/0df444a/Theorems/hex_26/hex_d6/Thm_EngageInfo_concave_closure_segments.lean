@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_26.hex_d6.Thm_EngageInfo_concave_closure_segments
 -- name    : EngageInfo.concave_closure_segments
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:19:28.91043+00:00
 -- url     : https://prove2.me/theorems/26d66bfc-bd3c-431f-9fe6-8cfa0f1a235d
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_94.hex_db.Def_CorrelatedLocalSearch_Hm
 -- name    : CorrelatedLocalSearch_Hm
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T11:38:18.111057+00:00
 -- url     : https://prove2.me/theorems/94db95b4-b0ae-4220-a0c5-6fc23630a050
 -- title:

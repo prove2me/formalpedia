@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_87.hex_46.Thm_FirstOrderFG_Supplement_theorem_4_2
 -- name    : FirstOrderFG.Supplement.theorem_4_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-17T04:02:28.773006+00:00
 -- url     : https://prove2.me/theorems/8746d271-f190-46c0-942c-12f411e81523
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_40.Thm_PositivityTheory_Rg_BcB_CG_GelP_act_contDiffOn_of_mult
 -- name    : PositivityTheory.Rg.BcB.CG.GelP.act_contDiffOn_of_mult
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:49:40.81248+00:00
 -- url     : https://prove2.me/theorems/2c40dbed-5ac7-528b-9a72-070661808ad6

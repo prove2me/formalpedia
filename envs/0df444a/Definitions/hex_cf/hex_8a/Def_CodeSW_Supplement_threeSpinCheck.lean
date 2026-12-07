@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_cf.hex_8a.Def_CodeSW_Supplement_threeSpinCheck
 -- name    : CodeSW_Supplement_threeSpinCheck
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T05:49:38.741842+00:00
 -- url     : https://prove2.me/theorems/cf8ae2b7-b375-4506-8d67-81bb8cc5b3cc
 -- title:

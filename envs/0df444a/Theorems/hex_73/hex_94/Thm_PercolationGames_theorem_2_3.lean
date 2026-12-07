@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_73.hex_94.Thm_PercolationGames_theorem_2_3
 -- name    : PercolationGames.theorem_2_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:24:44.651683+00:00
 -- url     : https://prove2.me/theorems/7394f1ed-ca16-4af3-8496-3c59a3e99872
 -- title:

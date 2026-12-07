@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7d.hex_7d.Def_RBMSensitivity_Data_IsRBMFamily
 -- name    : RBMSensitivity_Data_IsRBMFamily
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:34:17.402909+00:00
 -- url     : https://prove2.me/theorems/7d7dcfad-d250-4643-8e32-7d9428540dfa
 -- title:

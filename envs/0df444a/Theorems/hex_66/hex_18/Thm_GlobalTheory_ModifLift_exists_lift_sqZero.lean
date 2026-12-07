@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_18.Thm_GlobalTheory_ModifLift_exists_lift_sqZero
 -- name    : GlobalTheory.ModifLift.exists_lift_sqZero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:54:02.808572+00:00
 -- url     : https://prove2.me/theorems/66184657-800f-5e86-a352-6b697ced7fda

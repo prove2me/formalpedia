@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_bf.Thm_GlobalTheory_T_nonzero_matrix_intertwiner_descends_to_subfield
 -- name    : GlobalTheory.T.nonzero_matrix_intertwiner_descends_to_subfield
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:09:24.784655+00:00
 -- url     : https://prove2.me/theorems/46bfe291-9a12-5ba5-abb7-3d8c00915c7a

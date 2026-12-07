@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_d3.hex_c3.Thm_BoolCSPDel_claim_A_20
 -- name    : BoolCSPDel.claim_A_20
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T15:57:30.999994+00:00
 -- url     : https://prove2.me/theorems/d3c35d5e-8849-4fae-87bf-883b1dd0730d
 -- title:

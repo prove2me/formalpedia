@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_40.hex_32.Def_CompPermOracle_swapOp
 -- name    : CompPermOracle_swapOp
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T20:48:06.373163+00:00
 -- url     : https://prove2.me/theorems/4032d361-328b-4f17-9cbd-87e4b91d6a26
 -- title:

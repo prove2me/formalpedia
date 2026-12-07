@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_58.hex_0b.Thm_MetricTSPSublinear_theorem_1
 -- name    : MetricTSPSublinear.theorem_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T22:24:25.05597+00:00
 -- url     : https://prove2.me/theorems/580bc9ab-c42a-40e6-b8d9-2ead9dbd8130
 -- title:

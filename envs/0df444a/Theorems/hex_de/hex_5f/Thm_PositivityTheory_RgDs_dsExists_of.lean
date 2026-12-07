@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_5f.Thm_PositivityTheory_RgDs_dsExists_of
 -- name    : PositivityTheory.RgDs.dsExists_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:36:31.362645+00:00
 -- url     : https://prove2.me/theorems/de5fc2f5-5307-5cb1-b737-06b3c51f5eb5

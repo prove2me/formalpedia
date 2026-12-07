@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_1f.hex_d8.Def_ProofCryptoSynergy_HasSimulator
 -- name    : ProofCryptoSynergy_HasSimulator
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T11:06:49.822198+00:00
 -- url     : https://prove2.me/theorems/1fd88441-67a6-4cb2-b0f3-438afc73bc65
 -- title:

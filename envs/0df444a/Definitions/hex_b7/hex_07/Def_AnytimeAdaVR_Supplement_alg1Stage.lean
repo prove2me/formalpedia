@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b7.hex_07.Def_AnytimeAdaVR_Supplement_alg1Stage
 -- name    : AnytimeAdaVR_Supplement_alg1Stage
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T07:29:18.121438+00:00
 -- url     : https://prove2.me/theorems/b707e699-41c1-463c-94b8-526eb10a5cfb
 -- title:

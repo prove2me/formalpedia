@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_2f.hex_4c.Def_RestrictedDec_Supplement_kcFail
 -- name    : RestrictedDec_Supplement_kcFail
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T13:29:18.993255+00:00
 -- url     : https://prove2.me/theorems/2f4c2c3d-587e-4562-b97c-a46fd215f12c
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_3d.hex_91.Thm_DualMirrorAlloc_theorem_1
 -- name    : DualMirrorAlloc.theorem_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T14:03:52.618086+00:00
 -- url     : https://prove2.me/theorems/3d9181f4-c7f0-4ef0-b71f-0583e672a312
 -- title:

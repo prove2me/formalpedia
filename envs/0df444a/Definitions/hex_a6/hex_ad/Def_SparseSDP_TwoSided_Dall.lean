@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a6.hex_ad.Def_SparseSDP_TwoSided_Dall
 -- name    : SparseSDP_TwoSided_Dall
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:54:04.83241+00:00
 -- url     : https://prove2.me/theorems/a6ad0659-95bd-4f6e-8a73-bfc0266cf7a8
 -- title:

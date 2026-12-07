@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_97.hex_50.Def_AddXnor_Supplement_ideal
 -- name    : AddXnor_Supplement_ideal
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-17T01:30:45.374561+00:00
 -- url     : https://prove2.me/theorems/9750ee9a-3fff-441c-8462-eaf619060323
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_c1.Thm_GlobalTheory_T_hermitianColumns_generators_baseLattices_functionals
 -- name    : GlobalTheory.T.hermitianColumns_generators_baseLattices_functionals
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:05:27.284487+00:00
 -- url     : https://prove2.me/theorems/37c12524-f58a-56e9-a01a-b66376a2d0a2

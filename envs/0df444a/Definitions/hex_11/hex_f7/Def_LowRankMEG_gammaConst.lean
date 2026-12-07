@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_11.hex_f7.Def_LowRankMEG_gammaConst
 -- name    : LowRankMEG_gammaConst
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:50:26.991037+00:00
 -- url     : https://prove2.me/theorems/11f72b08-d5ae-45ab-a012-986f8d9b2c3b
 -- title:

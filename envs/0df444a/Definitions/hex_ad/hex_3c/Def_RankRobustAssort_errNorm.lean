@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ad.hex_3c.Def_RankRobustAssort_errNorm
 -- name    : RankRobustAssort_errNorm
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:24:56.836723+00:00
 -- url     : https://prove2.me/theorems/ad3cbbb0-fa67-4f76-b9e7-075c44f432d5
 -- title:

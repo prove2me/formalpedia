@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_24.Thm_GlobalTheory_SplitDict_locComp_agree
 -- name    : GlobalTheory.SplitDict.locComp_agree
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:02:37.865125+00:00
 -- url     : https://prove2.me/theorems/c1242f5c-7386-5300-8002-52f63d55ef8d

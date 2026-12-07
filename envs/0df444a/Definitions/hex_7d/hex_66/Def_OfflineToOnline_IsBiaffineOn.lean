@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7d.hex_66.Def_OfflineToOnline_IsBiaffineOn
 -- name    : OfflineToOnline_IsBiaffineOn
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:32:59.291831+00:00
 -- url     : https://prove2.me/theorems/7d66e803-88f1-4416-a587-743c69e5a105
 -- title:

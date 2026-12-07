@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_28.hex_5e.Def_HolevoEntropyGain_arccotTrace
 -- name    : HolevoEntropyGain_arccotTrace
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:17:51.574914+00:00
 -- url     : https://prove2.me/theorems/285e0ff4-5d4f-4122-b865-8810f2528ec8
 -- title:

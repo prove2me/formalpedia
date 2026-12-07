@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_7e.Thm_GlobalTheory_IntegralDetModule_exists_bound
 -- name    : GlobalTheory.IntegralDetModule.exists_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T03:06:02.675133+00:00
 -- url     : https://prove2.me/theorems/f17ea7e0-6428-5d48-bf67-ffa8bf2c0d8a

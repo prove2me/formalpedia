@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_cc.hex_14.Def_ParallelSmallWorlds_SEU_Gamble
 -- name    : ParallelSmallWorlds_SEU_Gamble
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T18:50:38.703935+00:00
 -- url     : https://prove2.me/theorems/cc14441b-e8d3-4e64-b735-410c990068b5
 -- title:

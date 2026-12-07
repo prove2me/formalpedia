@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_24.Thm_GlobalTheory_ClassSumIdentity_lvlE_lvlOp
 -- name    : GlobalTheory.ClassSumIdentity.lvlE_lvlOp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T03:24:03.26554+00:00
 -- url     : https://prove2.me/theorems/db2447a9-8e93-5d7f-9368-e4ecf376cae6

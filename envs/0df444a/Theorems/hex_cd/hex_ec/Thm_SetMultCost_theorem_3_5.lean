@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_cd.hex_ec.Thm_SetMultCost_theorem_3_5
 -- name    : SetMultCost.theorem_3_5
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T15:56:09.215219+00:00
 -- url     : https://prove2.me/theorems/cdec262f-7f94-4078-8292-1ba4d4f86555
 -- title:

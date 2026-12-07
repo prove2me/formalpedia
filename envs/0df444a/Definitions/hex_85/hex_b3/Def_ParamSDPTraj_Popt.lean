@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_85.hex_b3.Def_ParamSDPTraj_Popt
 -- name    : ParamSDPTraj_Popt
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:14:24.522711+00:00
 -- url     : https://prove2.me/theorems/85b30ae4-eab9-466a-95a2-368d0e2f6f22
 -- title:

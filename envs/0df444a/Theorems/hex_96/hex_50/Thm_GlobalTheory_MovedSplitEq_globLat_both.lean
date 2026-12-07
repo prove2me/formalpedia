@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_50.Thm_GlobalTheory_MovedSplitEq_globLat_both
 -- name    : GlobalTheory.MovedSplitEq.globLat_both
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:53:57.897698+00:00
 -- url     : https://prove2.me/theorems/965049aa-811d-5f9d-8f7d-a7a7ebc6bb1d

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_26.hex_90.Thm_ChoresEFX_lemma_3_5
 -- name    : ChoresEFX.lemma_3_5
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:08:52.78639+00:00
 -- url     : https://prove2.me/theorems/26901b17-4c84-4f27-bb0a-e992506a7880
 -- title:

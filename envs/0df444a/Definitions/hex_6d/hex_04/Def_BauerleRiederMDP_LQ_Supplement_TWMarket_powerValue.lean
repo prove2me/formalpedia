@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_6d.hex_04.Def_BauerleRiederMDP_LQ_Supplement_TWMarket_powerValue
 -- name    : BauerleRiederMDP_LQ_Supplement_TWMarket_powerValue
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-26T23:37:32.654876+00:00
 -- url     : https://prove2.me/theorems/6d04bad8-7d58-51fe-bf18-a45f846f72ff
 -- title:

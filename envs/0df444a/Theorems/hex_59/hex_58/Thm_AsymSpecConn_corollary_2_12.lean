@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_59.hex_58.Thm_AsymSpecConn_corollary_2_12
 -- name    : AsymSpecConn.corollary_2_12
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T06:41:03.444955+00:00
 -- url     : https://prove2.me/theorems/59588d8d-bc6a-4970-abd6-d5299bcc5144
 -- title:

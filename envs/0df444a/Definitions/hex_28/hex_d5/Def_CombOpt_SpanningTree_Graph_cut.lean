@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_28.hex_d5.Def_CombOpt_SpanningTree_Graph_cut
 -- name    : CombOpt_SpanningTree_Graph_cut
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:00:58.693389+00:00
 -- url     : https://prove2.me/theorems/28d5d2b1-295d-4b74-8edc-f448faaf7979
 -- title:

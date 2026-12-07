@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_51.Thm_GlobalTheory_PlaceAbove_exists_sep
 -- name    : GlobalTheory.PlaceAbove.exists_sep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:51:23.301478+00:00
 -- url     : https://prove2.me/theorems/6a515191-6cb4-51ee-bb9f-6143c6402307

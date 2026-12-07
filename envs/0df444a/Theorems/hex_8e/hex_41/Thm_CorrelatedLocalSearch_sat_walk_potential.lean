@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_8e.hex_41.Thm_CorrelatedLocalSearch_sat_walk_potential
 -- name    : CorrelatedLocalSearch.sat_walk_potential
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T11:40:14.9443+00:00
 -- url     : https://prove2.me/theorems/8e419190-caf6-4d04-8391-9c90492e4282
 -- title:

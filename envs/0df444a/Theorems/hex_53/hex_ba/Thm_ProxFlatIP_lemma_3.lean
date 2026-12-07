@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_53.hex_ba.Thm_ProxFlatIP_lemma_3
 -- name    : ProxFlatIP.lemma_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:15:28.623201+00:00
 -- url     : https://prove2.me/theorems/53ba972f-0bb9-42f4-8a7f-a2514db3bc74
 -- title:

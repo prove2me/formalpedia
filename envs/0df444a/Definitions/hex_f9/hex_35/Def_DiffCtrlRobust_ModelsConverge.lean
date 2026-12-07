@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f9.hex_35.Def_DiffCtrlRobust_ModelsConverge
 -- name    : DiffCtrlRobust_ModelsConverge
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:47:25.428745+00:00
 -- url     : https://prove2.me/theorems/f935d38d-b436-4ede-a016-0e65bbf5f784
 -- title:

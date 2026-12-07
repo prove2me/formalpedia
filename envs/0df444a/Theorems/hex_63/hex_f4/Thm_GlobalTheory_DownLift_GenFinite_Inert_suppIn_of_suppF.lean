@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_f4.Thm_GlobalTheory_DownLift_GenFinite_Inert_suppIn_of_suppF
 -- name    : GlobalTheory.DownLift.GenFinite.Inert.suppIn_of_suppF
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:30:43.504618+00:00
 -- url     : https://prove2.me/theorems/63f4a9a3-f514-547a-ac2b-f311dd9933ce

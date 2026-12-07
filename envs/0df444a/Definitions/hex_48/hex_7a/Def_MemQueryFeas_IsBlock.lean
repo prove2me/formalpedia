@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_48.hex_7a.Def_MemQueryFeas_IsBlock
 -- name    : MemQueryFeas_IsBlock
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:35:25.6491+00:00
 -- url     : https://prove2.me/theorems/487a4c2a-04aa-4fd5-9be6-dd1e8e4b6d2f
 -- title:

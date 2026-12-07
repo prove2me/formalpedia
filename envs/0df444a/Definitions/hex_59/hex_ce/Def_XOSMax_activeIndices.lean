@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_59.hex_ce.Def_XOSMax_activeIndices
 -- name    : XOSMax_activeIndices
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:23:40.80299+00:00
 -- url     : https://prove2.me/theorems/59ce33db-fe38-40e8-8dea-4a57c13d002a
 -- title:

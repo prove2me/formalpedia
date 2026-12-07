@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_85.hex_e9.Def_UniqueOptScores_ceOpen
 -- name    : UniqueOptScores_ceOpen
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T07:27:09.18008+00:00
 -- url     : https://prove2.me/theorems/85e99e45-e503-4479-a7e4-7f9a6bdd5aa7
 -- title:

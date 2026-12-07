@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d6.hex_31.Thm_SqrtLogHier_Main_lemma_9_8
 -- name    : SqrtLogHier.Main.lemma_9_8
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-11-11T05:58:01.891868+00:00
 -- url     : https://prove2.me/theorems/d631443b-efa2-4218-ad72-c6127aafeed5

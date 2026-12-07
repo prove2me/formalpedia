@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_92.Thm_GlobalTheory_SchrGrowth_norm_phase_le
 -- name    : GlobalTheory.SchrGrowth.norm_phase_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:57:47.320646+00:00
 -- url     : https://prove2.me/theorems/a99211e5-ddc6-5d08-b18f-cf22f63d9782

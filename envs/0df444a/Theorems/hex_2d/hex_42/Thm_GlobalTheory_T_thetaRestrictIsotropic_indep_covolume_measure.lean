@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_42.Thm_GlobalTheory_T_thetaRestrictIsotropic_indep_covolume_measure
 -- name    : GlobalTheory.T.thetaRestrictIsotropic_indep_covolume_measure
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:10:47.955743+00:00
 -- url     : https://prove2.me/theorems/2d420131-283b-5efd-accf-c496cf44005b

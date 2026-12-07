@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_43.hex_de.Thm_FairFlows_decMin_iff_narrow_box
 -- name    : FairFlows.decMin_iff_narrow_box
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:15:16.996679+00:00
 -- url     : https://prove2.me/theorems/43de5320-5d19-4d04-9398-049f15c23a30
 -- title:

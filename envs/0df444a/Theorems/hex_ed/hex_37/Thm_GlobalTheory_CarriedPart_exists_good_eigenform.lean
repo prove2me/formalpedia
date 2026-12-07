@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_37.Thm_GlobalTheory_CarriedPart_exists_good_eigenform
 -- name    : GlobalTheory.CarriedPart.exists_good_eigenform
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T06:22:57.215545+00:00
 -- url     : https://prove2.me/theorems/ed3759a9-a633-5a28-97cc-ca1f2b70aefc

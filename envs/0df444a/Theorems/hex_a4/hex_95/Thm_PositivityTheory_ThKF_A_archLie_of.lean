@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_95.Thm_PositivityTheory_ThKF_A_archLie_of
 -- name    : PositivityTheory.ThKF.A.archLie_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:36:04.936368+00:00
 -- url     : https://prove2.me/theorems/a4953d57-72ef-54a5-ba48-7d53fb8c106d

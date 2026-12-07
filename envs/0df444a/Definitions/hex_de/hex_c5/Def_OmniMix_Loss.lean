@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_de.hex_c5.Def_OmniMix_Loss
 -- name    : OmniMix_Loss
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:38:16.763305+00:00
 -- url     : https://prove2.me/theorems/dec5e8be-1be7-469d-9770-2ab1c81126eb
 -- title:

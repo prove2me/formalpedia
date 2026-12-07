@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_42.hex_6a.Def_SamplingAC0_R
 -- name    : SamplingAC0_R
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:46:31.814456+00:00
 -- url     : https://prove2.me/theorems/426a2d2e-827b-40cc-81ab-6d6e5cf515b3
 -- title:

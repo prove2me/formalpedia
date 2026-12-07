@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4f.hex_28.Def_PermInvCC_DensDist
 -- name    : PermInvCC_DensDist
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T20:22:59.571344+00:00
 -- url     : https://prove2.me/theorems/4f28f316-d82d-45b4-895f-82a1d9034983
 -- title:

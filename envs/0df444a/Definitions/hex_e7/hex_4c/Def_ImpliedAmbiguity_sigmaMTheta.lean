@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e7.hex_4c.Def_ImpliedAmbiguity_sigmaMTheta
 -- name    : ImpliedAmbiguity_sigmaMTheta
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T18:06:19.236985+00:00
 -- url     : https://prove2.me/theorems/e74cff42-3104-4202-beef-6a3ca862cec2
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d5.hex_0e.Def_QMAvsQCMAH_IsSparseAgreeing
 -- name    : QMAvsQCMAH_IsSparseAgreeing
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:19:15.976927+00:00
 -- url     : https://prove2.me/theorems/d50e31da-b7fd-4ad7-94ca-09414b249854
 -- title:

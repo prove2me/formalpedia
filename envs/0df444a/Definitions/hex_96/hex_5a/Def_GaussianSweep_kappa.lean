@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_96.hex_5a.Def_GaussianSweep_kappa
 -- name    : GaussianSweep_kappa
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T07:53:52.307938+00:00
 -- url     : https://prove2.me/theorems/965a7ffc-fee2-4fe6-934e-2de1b71fcacb
 -- title:

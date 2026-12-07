@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_cb.hex_ea.Def_VertexSampleCSP_weightedFlatten
 -- name    : VertexSampleCSP_weightedFlatten
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T15:56:43.130193+00:00
 -- url     : https://prove2.me/theorems/cbea9784-6e1c-4c8d-b8d7-40c6f37b7d4d
 -- title:

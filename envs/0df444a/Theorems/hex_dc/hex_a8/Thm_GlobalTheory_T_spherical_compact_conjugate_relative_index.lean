@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dc.hex_a8.Thm_GlobalTheory_T_spherical_compact_conjugate_relative_index
 -- name    : GlobalTheory.T.spherical_compact_conjugate_relative_index
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T06:56:39.323488+00:00
 -- url     : https://prove2.me/theorems/dca8bd8d-f6a3-5e05-a0d2-bacd16313f4b

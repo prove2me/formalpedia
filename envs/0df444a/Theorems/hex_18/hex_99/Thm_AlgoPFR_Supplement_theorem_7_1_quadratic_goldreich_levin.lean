@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_18.hex_99.Thm_AlgoPFR_Supplement_theorem_7_1_quadratic_goldreich_levin
 -- name    : AlgoPFR.Supplement.theorem_7_1_quadratic_goldreich_levin
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T22:36:59.461907+00:00
 -- url     : https://prove2.me/theorems/189977fa-2fff-4897-9e99-a48f1b12070a
 -- title:

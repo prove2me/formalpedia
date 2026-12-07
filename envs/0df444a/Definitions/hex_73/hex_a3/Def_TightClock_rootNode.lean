@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_73.hex_a3.Def_TightClock_rootNode
 -- name    : TightClock_rootNode
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T05:05:33.646209+00:00
 -- url     : https://prove2.me/theorems/73a3213b-36a6-41fb-a442-36dcad7c2d4c
 -- title:

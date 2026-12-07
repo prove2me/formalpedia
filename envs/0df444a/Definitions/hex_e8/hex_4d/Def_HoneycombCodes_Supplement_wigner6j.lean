@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e8.hex_4d.Def_HoneycombCodes_Supplement_wigner6j
 -- name    : HoneycombCodes_Supplement_wigner6j
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T06:34:09.701227+00:00
 -- url     : https://prove2.me/theorems/e84d0f1c-0f01-4f3c-96ea-c924bbea45f4
 -- title:

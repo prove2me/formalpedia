@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_99.hex_46.Thm_UninformedMG_lemma_B_5
 -- name    : UninformedMG.lemma_B_5
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:42:11.370458+00:00
 -- url     : https://prove2.me/theorems/9946275d-4107-4c41-846f-2e355ca0928f
 -- title:

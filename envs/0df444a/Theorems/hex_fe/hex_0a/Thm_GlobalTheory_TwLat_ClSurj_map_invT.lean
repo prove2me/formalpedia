@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_0a.Thm_GlobalTheory_TwLat_ClSurj_map_invT
 -- name    : GlobalTheory.TwLat.ClSurj.map_invT
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:24:14.375224+00:00
 -- url     : https://prove2.me/theorems/fe0a4ee5-b4c3-5295-847d-01116abc881b

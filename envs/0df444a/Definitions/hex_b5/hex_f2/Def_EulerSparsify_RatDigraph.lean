@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b5.hex_f2.Def_EulerSparsify_RatDigraph
 -- name    : EulerSparsify_RatDigraph
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:32:24.278216+00:00
 -- url     : https://prove2.me/theorems/b5f23305-9636-4e2f-9204-f51a402794cb
 -- title:

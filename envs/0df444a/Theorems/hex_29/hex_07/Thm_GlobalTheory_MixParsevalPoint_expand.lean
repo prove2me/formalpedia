@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_07.Thm_GlobalTheory_MixParsevalPoint_expand
 -- name    : GlobalTheory.MixParsevalPoint.expand
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:49:07.746618+00:00
 -- url     : https://prove2.me/theorems/2907867d-eff5-5ee4-884c-4ef00b25bfb1

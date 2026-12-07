@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_72.hex_fd.Thm_HuberSNSDP_theorem_3
 -- name    : HuberSNSDP.theorem_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:24:24.53153+00:00
 -- url     : https://prove2.me/theorems/72fd6cfb-ad24-4051-a663-8b83f4f05982
 -- title:

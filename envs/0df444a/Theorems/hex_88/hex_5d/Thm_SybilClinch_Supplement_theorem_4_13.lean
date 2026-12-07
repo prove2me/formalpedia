@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_88.hex_5d.Thm_SybilClinch_Supplement_theorem_4_13
 -- name    : SybilClinch.Supplement.theorem_4_13
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-17T04:19:05.683645+00:00
 -- url     : https://prove2.me/theorems/885d6fb3-e9aa-4b97-bf08-4c92fb1128ac
 -- title:

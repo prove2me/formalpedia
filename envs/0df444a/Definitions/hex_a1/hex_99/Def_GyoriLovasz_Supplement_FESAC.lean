@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a1.hex_99.Def_GyoriLovasz_Supplement_FESAC
 -- name    : GyoriLovasz_Supplement_FESAC
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T07:11:53.266873+00:00
 -- url     : https://prove2.me/theorems/a1998d91-3470-42cf-8eeb-01826521f7c0
 -- title:

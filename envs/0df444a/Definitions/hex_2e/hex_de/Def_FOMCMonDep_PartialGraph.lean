@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_2e.hex_de.Def_FOMCMonDep_PartialGraph
 -- name    : FOMCMonDep_PartialGraph
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:23:04.387635+00:00
 -- url     : https://prove2.me/theorems/2edecec7-a3fd-4ffb-8662-f946e9c1fdec
 -- title:

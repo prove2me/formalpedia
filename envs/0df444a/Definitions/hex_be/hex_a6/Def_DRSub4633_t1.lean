@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_be.hex_a6.Def_DRSub4633_t1
 -- name    : DRSub4633_t1
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T23:57:34.075798+00:00
 -- url     : https://prove2.me/theorems/bea660ad-7c66-4b5f-8fd0-08f29c3e720a
 -- title:

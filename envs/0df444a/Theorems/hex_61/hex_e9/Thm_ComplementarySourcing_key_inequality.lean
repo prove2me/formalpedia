@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_61.hex_e9.Thm_ComplementarySourcing_key_inequality
 -- name    : ComplementarySourcing.key_inequality
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:07:48.477+00:00
 -- url     : https://prove2.me/theorems/61e9f1a8-763b-4421-bedc-2e10f9b9de5c
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_62.hex_7b.Thm_LaconicBarrier_hardness_implies_secure
 -- name    : LaconicBarrier.hardness_implies_secure
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:47:27.568199+00:00
 -- url     : https://prove2.me/theorems/627bc739-f6ed-44a0-bcbf-f47603890ccc
 -- title:

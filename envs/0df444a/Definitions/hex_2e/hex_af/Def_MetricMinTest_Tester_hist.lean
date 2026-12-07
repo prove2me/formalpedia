@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_2e.hex_af.Def_MetricMinTest_Tester_hist
 -- name    : MetricMinTest_Tester_hist
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T03:05:50.893245+00:00
 -- url     : https://prove2.me/theorems/2eafdbbe-1b31-4842-a48c-e842b5e2b084
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_de.hex_ad.Thm_WagerFairDiv_theorem_1_wager_of_alloc
 -- name    : WagerFairDiv.theorem_1_wager_of_alloc
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:15:52.187808+00:00
 -- url     : https://prove2.me/theorems/dead737a-f5ca-457f-bcd3-6037e45bc33c
 -- title:

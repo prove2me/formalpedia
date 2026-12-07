@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c9.hex_5e.Def_CorrelatedLocalSearch_SourceClass
 -- name    : CorrelatedLocalSearch_SourceClass
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T11:37:40.125824+00:00
 -- url     : https://prove2.me/theorems/c95e53d7-08c9-4c0d-962f-df212dd92b89
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_df.hex_a8.Def_MaxEntOCRS_coverProb
 -- name    : MaxEntOCRS_coverProb
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:31:28.633169+00:00
 -- url     : https://prove2.me/theorems/dfa8af3d-5922-4e19-80a7-1730a0f6e778
 -- title:

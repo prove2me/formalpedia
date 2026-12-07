@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_30.hex_78.Def_BewleyGE_IsEqFamily
 -- name    : BewleyGE_IsEqFamily
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:34:44.715478+00:00
 -- url     : https://prove2.me/theorems/30781e29-1093-4c2a-89c3-ebf573f6f6d2
 -- title:

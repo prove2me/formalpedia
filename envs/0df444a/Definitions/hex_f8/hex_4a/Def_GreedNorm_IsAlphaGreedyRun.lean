@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f8.hex_4a.Def_GreedNorm_IsAlphaGreedyRun
 -- name    : GreedNorm_IsAlphaGreedyRun
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T21:45:47.15219+00:00
 -- url     : https://prove2.me/theorems/f84a3fb3-0993-497f-8705-729e2c23a3d3
 -- title:

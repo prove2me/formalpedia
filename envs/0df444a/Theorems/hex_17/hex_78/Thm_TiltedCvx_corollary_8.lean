@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_17.hex_78.Thm_TiltedCvx_corollary_8
 -- name    : TiltedCvx.corollary_8
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:44:13.191833+00:00
 -- url     : https://prove2.me/theorems/177830e1-884d-40b2-bd4c-96fdc3446d0f
 -- title:

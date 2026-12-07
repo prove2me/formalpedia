@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_cb.hex_e1.Def_SymNormLoad_Phi__cbe170
 -- name    : SymNormLoad_Phi
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:29:36.024059+00:00
 -- url     : https://prove2.me/theorems/cbe17042-2d5b-40fe-9ea3-caaa5c69c94c
 -- title:

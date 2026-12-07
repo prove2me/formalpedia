@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4e.hex_98.Def_NKtLB_Supplement_OCircuit
 -- name    : NKtLB_Supplement_OCircuit
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T05:33:38.427031+00:00
 -- url     : https://prove2.me/theorems/4e987d76-bef0-42e7-9e93-0efa0595d0fd
 -- title:

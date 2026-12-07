@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_e6.Thm_GlobalTheory_TowU_FourWeyl_admissibleFunctional_comp_compSignMul
 -- name    : GlobalTheory.TowU.FourWeyl.admissibleFunctional_comp_compSignMul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:15:52.059861+00:00
 -- url     : https://prove2.me/theorems/a1e6460a-5658-5ddd-b34b-e6c43fbbb97d

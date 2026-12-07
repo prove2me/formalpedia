@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_80.hex_49.Def_DotySW_Deranged_WB
 -- name    : DotySW_Deranged_WB
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:33:05.160644+00:00
 -- url     : https://prove2.me/theorems/80491e10-701b-46da-a253-4d2b1cd22a3e
 -- title:

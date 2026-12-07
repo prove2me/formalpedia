@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_72.Thm_P2M_GlobalTheory_DoubledPlaneEmb_incM_mulVec__27f5d61c70d3
 -- name    : P2M_GlobalTheory_DoubledPlaneEmb_incM_mulVec__27f5d61c70d3
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:26:23.196473+00:00
 -- url     : https://prove2.me/theorems/1372fd91-74f2-5ec7-ab32-84725b5971be

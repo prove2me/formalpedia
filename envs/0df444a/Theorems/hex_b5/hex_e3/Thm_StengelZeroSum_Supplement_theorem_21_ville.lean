@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_b5.hex_e3.Thm_StengelZeroSum_Supplement_theorem_21_ville
 -- name    : StengelZeroSum.Supplement.theorem_21_ville
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-27T03:27:53.947203+00:00
 -- url     : https://prove2.me/theorems/b5e37c17-29e8-41f2-a8fb-5fe522a3400f
 -- title:

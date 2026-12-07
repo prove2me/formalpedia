@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_40.Thm_GlobalTheory_PureLinear_finite_ne_of_eq_off
 -- name    : GlobalTheory.PureLinear.finite_ne_of_eq_off
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:52:45.062918+00:00
 -- url     : https://prove2.me/theorems/0e4027ac-0c2f-5742-979c-2771b830b13f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_d3.Thm_PositivityTheory_Rg_Sw_Glob_FTP_psi_eq_of_fin
 -- name    : PositivityTheory.Rg.Sw.Glob.FTP.psi_eq_of_fin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:34:23.328325+00:00
 -- url     : https://prove2.me/theorems/29d325cb-4e99-5f59-95bf-590f0cfd5161

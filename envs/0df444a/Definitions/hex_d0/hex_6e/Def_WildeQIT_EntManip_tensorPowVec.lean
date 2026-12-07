@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d0.hex_6e.Def_WildeQIT_EntManip_tensorPowVec
 -- name    : WildeQIT_EntManip_tensorPowVec
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T18:36:12.367838+00:00
 -- url     : https://prove2.me/theorems/d06ef16b-b030-4df7-8ac9-94c33e2709d3
 -- title:

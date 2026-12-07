@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5b.hex_fd.Def_UnivAccel_regObj
 -- name    : UnivAccel_regObj
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:18:05.226997+00:00
 -- url     : https://prove2.me/theorems/5bfd975b-e242-45a2-acd5-d7649ae31225
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_95.hex_57.Def_CubeSampling_IsRadial
 -- name    : CubeSampling_IsRadial
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T12:16:42.928875+00:00
 -- url     : https://prove2.me/theorems/9557bc3a-25ee-4e15-9a53-2a5e0e50f917
 -- title:

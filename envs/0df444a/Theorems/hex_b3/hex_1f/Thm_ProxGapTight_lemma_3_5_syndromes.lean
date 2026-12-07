@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_b3.hex_1f.Thm_ProxGapTight_lemma_3_5_syndromes
 -- name    : ProxGapTight.lemma_3_5_syndromes
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T07:52:47.990904+00:00
 -- url     : https://prove2.me/theorems/b31fe786-3963-4072-a30a-005d2239c5e6
 -- title:

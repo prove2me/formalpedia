@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_2f.Thm_GlobalTheory_T_resultant_ne_zero_of_monic_of_separable_mul
 -- name    : GlobalTheory.T.resultant_ne_zero_of_monic_of_separable_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:09:14.275079+00:00
 -- url     : https://prove2.me/theorems/4c2f1bd8-913e-5218-bcb0-c62ca8a9f74f

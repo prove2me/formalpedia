@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_10.hex_a3.Def_MalleableSched_Pseudoforest
 -- name    : MalleableSched_Pseudoforest
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:34:18.379427+00:00
 -- url     : https://prove2.me/theorems/10a39c19-7a8c-4108-be4f-97545b84b565
 -- title:

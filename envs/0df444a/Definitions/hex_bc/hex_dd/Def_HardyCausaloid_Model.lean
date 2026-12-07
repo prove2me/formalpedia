@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_bc.hex_dd.Def_HardyCausaloid_Model
 -- name    : HardyCausaloid_Model
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T17:16:59.690979+00:00
 -- url     : https://prove2.me/theorems/bcdd67a7-912d-4daa-b310-199c5025f621
 -- title:

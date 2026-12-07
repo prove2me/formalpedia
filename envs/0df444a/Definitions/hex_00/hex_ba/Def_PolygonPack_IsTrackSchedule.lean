@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_00.hex_ba.Def_PolygonPack_IsTrackSchedule
 -- name    : PolygonPack_IsTrackSchedule
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:58:13.970046+00:00
 -- url     : https://prove2.me/theorems/00ba90e0-7b7b-48f4-aab2-605e19c66f54
 -- title:

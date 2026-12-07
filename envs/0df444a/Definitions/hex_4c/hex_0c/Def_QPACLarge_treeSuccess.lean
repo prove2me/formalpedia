@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4c.hex_0c.Def_QPACLarge_treeSuccess
 -- name    : QPACLarge_treeSuccess
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:05:16.388508+00:00
 -- url     : https://prove2.me/theorems/4c0cbd4f-b90a-4627-8251-9842368c2aa6
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_bc.Thm_GlobalTheory_RowTransport_fockT_neg
 -- name    : GlobalTheory.RowTransport.fockT_neg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:58:41.152015+00:00
 -- url     : https://prove2.me/theorems/50bcbfcc-924f-596a-89f8-16b05ea59624

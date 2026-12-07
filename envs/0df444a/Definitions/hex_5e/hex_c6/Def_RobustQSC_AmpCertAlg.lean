@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5e.hex_c6.Def_RobustQSC_AmpCertAlg
 -- name    : RobustQSC_AmpCertAlg
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T20:49:37.965465+00:00
 -- url     : https://prove2.me/theorems/5ec6d17f-4563-4e88-8422-53f1e0a200a2
 -- title:

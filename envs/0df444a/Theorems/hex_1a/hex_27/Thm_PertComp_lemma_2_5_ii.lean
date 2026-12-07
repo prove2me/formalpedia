@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_1a.hex_27.Thm_PertComp_lemma_2_5_ii
 -- name    : PertComp.lemma_2_5_ii
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:13:35.138012+00:00
 -- url     : https://prove2.me/theorems/1a27b315-ebce-410b-8dc9-f06249d89333
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e6.hex_17.Def_IncentiveFinNet_matC
 -- name    : IncentiveFinNet_matC
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:17:16.226202+00:00
 -- url     : https://prove2.me/theorems/e6171ba4-c10b-40d2-9f30-df1a076a8eff
 -- title:

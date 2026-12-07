@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_31.Thm_GlobalTheory_DimFull_count
 -- name    : GlobalTheory.DimFull.count
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:29:59.878485+00:00
 -- url     : https://prove2.me/theorems/71315e16-c95a-59c0-9a94-67d302790035

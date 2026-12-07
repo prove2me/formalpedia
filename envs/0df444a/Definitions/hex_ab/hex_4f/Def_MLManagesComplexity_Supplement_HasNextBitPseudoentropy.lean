@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ab.hex_4f.Def_MLManagesComplexity_Supplement_HasNextBitPseudoentropy
 -- name    : MLManagesComplexity_Supplement_HasNextBitPseudoentropy
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T04:07:02.672891+00:00
 -- url     : https://prove2.me/theorems/ab4f7cfc-05ec-4d64-b768-740fdec22922
 -- title:

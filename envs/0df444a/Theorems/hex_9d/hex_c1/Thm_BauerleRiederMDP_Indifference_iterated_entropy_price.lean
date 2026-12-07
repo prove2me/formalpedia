@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_9d.hex_c1.Thm_BauerleRiederMDP_Indifference_iterated_entropy_price
 -- name    : BauerleRiederMDP.Indifference.iterated_entropy_price
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:31:00.197129+00:00
 -- url     : https://prove2.me/theorems/9dc16bc1-4a9e-4dab-8976-55a604a765c9
 -- title:

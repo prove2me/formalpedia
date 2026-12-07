@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_31.Thm_GlobalTheory_ArchFamily_exists_family
 -- name    : GlobalTheory.ArchFamily.exists_family
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T05:19:52.616687+00:00
 -- url     : https://prove2.me/theorems/6731a05d-5460-5381-9ff8-e620d19a6df9

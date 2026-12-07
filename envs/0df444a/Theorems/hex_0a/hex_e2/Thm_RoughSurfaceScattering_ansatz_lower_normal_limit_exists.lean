@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0a.hex_e2.Thm_RoughSurfaceScattering_ansatz_lower_normal_limit_exists
 -- name    : RoughSurfaceScattering.ansatz_lower_normal_limit_exists
--- status  : Open
+-- status  : Proved
 -- author  : @もち
 -- created : 2026-12-03T16:54:56.26013+00:00
 -- url     : https://prove2.me/theorems/0ae23190-96bc-56d9-a6ee-c18cafa321fb

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_39.Thm_GlobalTheory_ThK_SoPolSplit_exists_sum_of_mem_span
 -- name    : GlobalTheory.ThK.SoPolSplit.exists_sum_of_mem_span
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:17:25.370484+00:00
 -- url     : https://prove2.me/theorems/f339e666-8f24-5d79-a91f-591733ebaae7

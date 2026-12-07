@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_9b.Thm_GlobalTheory_EX_shW_eq_lamX
 -- name    : GlobalTheory.EX.shW_eq_lamX
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:30:44.877824+00:00
 -- url     : https://prove2.me/theorems/879b2761-7b4c-5984-98e3-bb38e9bcfb47

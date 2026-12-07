@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d1.hex_b8.Def_AffDisp4n_encSimpleInput
 -- name    : AffDisp4n_encSimpleInput
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T07:56:15.964066+00:00
 -- url     : https://prove2.me/theorems/d1b85674-76fa-4ce2-887e-a7a85bce6a0c
 -- title:

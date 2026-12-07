@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_01.hex_6d.Def_RobustFcstAgg_Rule_toRand
 -- name    : RobustFcstAgg_Rule_toRand
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:51:30.275354+00:00
 -- url     : https://prove2.me/theorems/016dfbfc-2bc3-4366-9cbc-4bcabe270a35
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_37.hex_c0.Def_CircTrichotomy_blockStar
 -- name    : CircTrichotomy_blockStar
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:57:58.511108+00:00
 -- url     : https://prove2.me/theorems/37c0864c-1176-47d6-8f68-bdb25c0165ab
 -- title:

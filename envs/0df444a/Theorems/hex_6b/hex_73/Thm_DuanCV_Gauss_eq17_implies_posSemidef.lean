@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_6b.hex_73.Thm_DuanCV_Gauss_eq17_implies_posSemidef
 -- name    : DuanCV.Gauss.eq17_implies_posSemidef
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T15:56:37.284971+00:00
 -- url     : https://prove2.me/theorems/6b73d4d5-2efa-4686-992a-c83476cd0e79
 -- title:

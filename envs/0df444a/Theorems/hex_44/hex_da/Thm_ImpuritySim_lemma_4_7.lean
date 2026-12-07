@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_44.hex_da.Thm_ImpuritySim_lemma_4_7
 -- name    : ImpuritySim.lemma_4_7
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-11T08:36:12.308688+00:00
 -- url     : https://prove2.me/theorems/44dabbed-6e79-4e76-ae35-3cd3e3c9a007
 -- title:

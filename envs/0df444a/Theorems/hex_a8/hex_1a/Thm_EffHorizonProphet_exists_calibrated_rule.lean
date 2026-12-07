@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_a8.hex_1a.Thm_EffHorizonProphet_exists_calibrated_rule
 -- name    : EffHorizonProphet.exists_calibrated_rule
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T05:44:02.851855+00:00
 -- url     : https://prove2.me/theorems/a81a7614-1ffe-46a2-89c3-fc45dadf7bc3
 -- title:

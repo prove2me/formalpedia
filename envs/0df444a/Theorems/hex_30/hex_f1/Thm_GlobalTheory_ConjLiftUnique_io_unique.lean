@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_f1.Thm_GlobalTheory_ConjLiftUnique_io_unique
 -- name    : GlobalTheory.ConjLiftUnique.io_unique
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-05T22:26:16.02832+00:00
 -- url     : https://prove2.me/theorems/30f1d044-20b6-537d-8229-fd45f47e0ab4

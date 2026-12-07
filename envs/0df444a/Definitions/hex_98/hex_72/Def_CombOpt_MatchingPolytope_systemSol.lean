@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_98.hex_72.Def_CombOpt_MatchingPolytope_systemSol
 -- name    : CombOpt_MatchingPolytope_systemSol
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:04:19.286214+00:00
 -- url     : https://prove2.me/theorems/98728d31-935a-4ef4-809d-ae64836cadce
 -- title:

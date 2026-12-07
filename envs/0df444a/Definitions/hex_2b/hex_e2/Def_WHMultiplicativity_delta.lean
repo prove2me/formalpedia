@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_2b.hex_e2.Def_WHMultiplicativity_delta
 -- name    : WHMultiplicativity_delta
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T15:25:31.336972+00:00
 -- url     : https://prove2.me/theorems/2be232f6-2e73-4801-b097-3ead7d01dbfc
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b7.hex_31.Def_PPSLattice_PPS_PayloadHiding
 -- name    : PPSLattice_PPS_PayloadHiding
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T22:38:19.098347+00:00
 -- url     : https://prove2.me/theorems/b7312e2d-9a4c-4949-baf7-7890e1715c93
 -- title:

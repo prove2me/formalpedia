@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_50.Thm_GlobalTheory_BSP_SeedT_isUnit_natCast
 -- name    : GlobalTheory.BSP.SeedT.isUnit_natCast
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-05T21:06:20.738208+00:00
 -- url     : https://prove2.me/theorems/0550f62e-f654-5ee6-bf2d-ab13880801d4

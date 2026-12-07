@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_2b.hex_9b.Thm_HOTrap_Supplement_theorem_6_5
 -- name    : HOTrap.Supplement.theorem_6_5
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-17T04:32:24.59821+00:00
 -- url     : https://prove2.me/theorems/2b9b6c80-1843-4106-a191-54a494477bfd
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_65.hex_71.Def_AdvMultiplayer_SetLaw
 -- name    : AdvMultiplayer_SetLaw
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:54:35.422198+00:00
 -- url     : https://prove2.me/theorems/65716b3c-231c-40df-8efd-775c912d00f5
 -- title:

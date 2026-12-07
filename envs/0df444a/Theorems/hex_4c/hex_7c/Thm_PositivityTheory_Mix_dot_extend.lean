@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_7c.Thm_PositivityTheory_Mix_dot_extend
 -- name    : PositivityTheory.Mix.dot_extend
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:40:34.163854+00:00
 -- url     : https://prove2.me/theorems/4c7c4186-5dd2-518d-a5b7-3ce852ee7b19

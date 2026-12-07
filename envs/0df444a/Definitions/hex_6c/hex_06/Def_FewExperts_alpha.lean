@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_6c.hex_06.Def_FewExperts_alpha
 -- name    : FewExperts_alpha
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:52:12.455458+00:00
 -- url     : https://prove2.me/theorems/6c062a8a-4e8c-4bbf-97fc-a06a765104eb
 -- title:

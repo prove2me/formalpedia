@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3e.hex_17.Def_SelfCorrect3D_Memory_singleQubitPaulis
 -- name    : SelfCorrect3D_Memory_singleQubitPaulis
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:32:36.717096+00:00
 -- url     : https://prove2.me/theorems/3e177f54-0f2f-418d-a5cf-95ab10189a7e
 -- title:

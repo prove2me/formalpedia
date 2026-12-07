@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_40.hex_20.Def_MeanBudgetXC_HostV
 -- name    : MeanBudgetXC_HostV
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T05:39:31.947837+00:00
 -- url     : https://prove2.me/theorems/4020f135-8600-49b1-95c2-6c012cedc2f4
 -- title:

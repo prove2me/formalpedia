@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ad.hex_17.Def_HDXConc_walkOp
 -- name    : HDXConc_walkOp
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T15:59:11.986504+00:00
 -- url     : https://prove2.me/theorems/ad176dee-75de-47a5-8abc-d8249f204aa8
 -- title:

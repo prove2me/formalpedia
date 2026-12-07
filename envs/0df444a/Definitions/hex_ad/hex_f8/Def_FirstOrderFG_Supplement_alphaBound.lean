@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ad.hex_f8.Def_FirstOrderFG_Supplement_alphaBound
 -- name    : FirstOrderFG_Supplement_alphaBound
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-17T03:46:39.137578+00:00
 -- url     : https://prove2.me/theorems/adf81a1e-f9db-4d87-87f8-b386fc9cf2be
 -- title:

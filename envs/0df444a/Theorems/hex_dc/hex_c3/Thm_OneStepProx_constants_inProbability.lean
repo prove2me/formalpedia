@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_dc.hex_c3.Thm_OneStepProx_constants_inProbability
 -- name    : OneStepProx.constants_inProbability
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:09:50.5169+00:00
 -- url     : https://prove2.me/theorems/dcc3be0b-0b3b-4cb2-b536-593209a9e1f5
 -- title:

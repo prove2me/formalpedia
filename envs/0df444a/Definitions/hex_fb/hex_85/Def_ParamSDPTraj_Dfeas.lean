@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_fb.hex_85.Def_ParamSDPTraj_Dfeas
 -- name    : ParamSDPTraj_Dfeas
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:12:33.500104+00:00
 -- url     : https://prove2.me/theorems/fb859675-4feb-44f2-a4e1-e9ac6e9aa064
 -- title:

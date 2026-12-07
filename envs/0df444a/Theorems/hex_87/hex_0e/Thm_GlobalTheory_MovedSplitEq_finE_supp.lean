@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_0e.Thm_GlobalTheory_MovedSplitEq_finE_supp
 -- name    : GlobalTheory.MovedSplitEq.finE_supp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:54:41.984308+00:00
 -- url     : https://prove2.me/theorems/870eba22-b7f4-54df-80c3-7494576d260e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_a7.Thm_GlobalTheory_FrameChange_coef_comp
 -- name    : GlobalTheory.FrameChange.coef_comp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:36:11.246164+00:00
 -- url     : https://prove2.me/theorems/cba7aaf0-c367-5fe7-aa76-b4396b943cbb

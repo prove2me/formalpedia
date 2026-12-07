@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_1e.hex_d4.Thm_ParallelHAC_lemma_15_potential_nonincreasing
 -- name    : ParallelHAC.lemma_15_potential_nonincreasing
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T11:30:19.567832+00:00
 -- url     : https://prove2.me/theorems/1ed42bf9-dba1-4971-b399-0b9d34c023dc
 -- title:

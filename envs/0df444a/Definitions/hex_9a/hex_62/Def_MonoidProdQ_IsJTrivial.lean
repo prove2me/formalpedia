@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9a.hex_62.Def_MonoidProdQ_IsJTrivial
 -- name    : MonoidProdQ_IsJTrivial
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T04:41:16.459196+00:00
 -- url     : https://prove2.me/theorems/9a62a579-74e0-4a72-81ae-e16a9f0fa763
 -- title:

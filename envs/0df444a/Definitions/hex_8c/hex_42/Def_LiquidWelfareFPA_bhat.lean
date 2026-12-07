@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_8c.hex_42.Def_LiquidWelfareFPA_bhat
 -- name    : LiquidWelfareFPA_bhat
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T05:32:30.5353+00:00
 -- url     : https://prove2.me/theorems/8c42c149-2d98-42dd-a037-cd91b54ca14a
 -- title:

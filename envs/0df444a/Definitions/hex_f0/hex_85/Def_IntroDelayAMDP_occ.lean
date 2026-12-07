@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f0.hex_85.Def_IntroDelayAMDP_occ
 -- name    : IntroDelayAMDP_occ
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T05:45:17.991053+00:00
 -- url     : https://prove2.me/theorems/f085878f-cc13-4c64-abf4-0776237da35b
 -- title:

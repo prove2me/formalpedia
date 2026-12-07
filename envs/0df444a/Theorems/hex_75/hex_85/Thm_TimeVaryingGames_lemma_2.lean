@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_75.hex_85.Thm_TimeVaryingGames_lemma_2
 -- name    : TimeVaryingGames.lemma_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T13:31:12.315832+00:00
 -- url     : https://prove2.me/theorems/7585d8da-c0d9-441b-baf7-4b4c42ed0b03
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_78.hex_da.Def_FixedMachinePrec_Supplement_EvalEncoding
 -- name    : FixedMachinePrec_Supplement_EvalEncoding
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T06:57:53.929942+00:00
 -- url     : https://prove2.me/theorems/78da4ab4-8b42-477d-85e9-5f24a2a195d3
 -- title:

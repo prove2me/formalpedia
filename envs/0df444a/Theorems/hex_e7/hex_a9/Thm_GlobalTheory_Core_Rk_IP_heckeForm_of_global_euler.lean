@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_a9.Thm_GlobalTheory_Core_Rk_IP_heckeForm_of_global_euler
 -- name    : GlobalTheory.Core.Rk.IP.heckeForm_of_global_euler
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T05:37:27.422986+00:00
 -- url     : https://prove2.me/theorems/e7a9afdf-3ed5-5a65-b31f-1faa87df3d08

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_27.hex_45.Thm_CongestionTaxes_display_16
 -- name    : CongestionTaxes.display_16
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T13:33:00.773737+00:00
 -- url     : https://prove2.me/theorems/27457f3a-b76a-470e-8d0f-834ebe713a56
 -- title:

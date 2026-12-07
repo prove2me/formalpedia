@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_af.hex_82.Def_BeyondDS_Fail
 -- name    : BeyondDS_Fail
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:10:06.672196+00:00
 -- url     : https://prove2.me/theorems/af82cde3-2748-432f-a8d0-8c1ed1ef11ed
 -- title:

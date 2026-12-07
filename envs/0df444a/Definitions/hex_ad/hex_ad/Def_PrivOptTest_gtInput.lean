@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ad.hex_ad.Def_PrivOptTest_gtInput
 -- name    : PrivOptTest_gtInput
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:56:55.419986+00:00
 -- url     : https://prove2.me/theorems/adad048f-cbf0-469c-bc69-aaf14e2da5ca
 -- title:

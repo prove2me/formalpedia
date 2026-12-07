@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_a5.Thm_GlobalTheory_TwLat_ClSurj_PhiU_inv_val
 -- name    : GlobalTheory.TwLat.ClSurj.PhiU_inv_val
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:25:00.602082+00:00
 -- url     : https://prove2.me/theorems/36a5612d-d551-53c9-8738-c45bedeb2042

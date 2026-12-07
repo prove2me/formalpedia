@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_37.hex_a7.Thm_NonlocalFK_lemma_A_3
 -- name    : NonlocalFK.lemma_A_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:44:53.040053+00:00
 -- url     : https://prove2.me/theorems/37a777e6-47c6-45fe-afe9-0ea480bffd17
 -- title:

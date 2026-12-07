@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_55.hex_c0.Thm_PrivBayesTest_theorem_3_1
 -- name    : PrivBayesTest.theorem_3_1
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T07:26:52.713718+00:00
 -- url     : https://prove2.me/theorems/55c06c65-7f85-45be-bc11-40a2909c55e2
 -- title:

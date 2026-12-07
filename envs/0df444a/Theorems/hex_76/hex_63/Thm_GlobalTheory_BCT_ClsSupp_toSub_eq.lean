@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_63.Thm_GlobalTheory_BCT_ClsSupp_toSub_eq
 -- name    : GlobalTheory.BCT.ClsSupp.toSub_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T03:22:08.085021+00:00
 -- url     : https://prove2.me/theorems/76630521-7932-5ef8-89c3-a5ea0d7ce8ec

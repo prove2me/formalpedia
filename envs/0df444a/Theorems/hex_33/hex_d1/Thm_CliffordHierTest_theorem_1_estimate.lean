@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_33.hex_d1.Thm_CliffordHierTest_theorem_1_estimate
 -- name    : CliffordHierTest.theorem_1_estimate
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:24:31.015353+00:00
 -- url     : https://prove2.me/theorems/33d1879d-177b-40f3-9eec-edf21fcb72a2
 -- title:

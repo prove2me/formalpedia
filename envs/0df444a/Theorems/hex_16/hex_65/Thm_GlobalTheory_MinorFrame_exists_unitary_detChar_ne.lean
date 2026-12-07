@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_65.Thm_GlobalTheory_MinorFrame_exists_unitary_detChar_ne
 -- name    : GlobalTheory.MinorFrame.exists_unitary_detChar_ne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:50:43.651197+00:00
 -- url     : https://prove2.me/theorems/1665d1da-e438-5603-8024-6ef9a2725011

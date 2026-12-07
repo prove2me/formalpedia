@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_76.hex_f4.Def_ProcessingNetworks_PathCompact_diniLowerRight
 -- name    : ProcessingNetworks_PathCompact_diniLowerRight
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T13:29:27.56259+00:00
 -- url     : https://prove2.me/theorems/76f44f14-a925-478b-b576-b54c1b0e5372
 -- title:

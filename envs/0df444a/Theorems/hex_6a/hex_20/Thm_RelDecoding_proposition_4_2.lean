@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_6a.hex_20.Thm_RelDecoding_proposition_4_2
 -- name    : RelDecoding.proposition_4_2
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T06:25:56.410213+00:00
 -- url     : https://prove2.me/theorems/6a209b5d-6fee-49a1-b645-c892f4d12ee0
 -- title:

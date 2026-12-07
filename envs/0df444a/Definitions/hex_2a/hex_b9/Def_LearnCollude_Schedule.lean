@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_2a.hex_b9.Def_LearnCollude_Schedule
 -- name    : LearnCollude_Schedule
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T14:03:20.763037+00:00
 -- url     : https://prove2.me/theorems/2ab9cf51-3845-4973-9cba-23f55dfec9e9
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_51.hex_af.Def_DRBaseline_IsNormalUseOptimal
 -- name    : DRBaseline_IsNormalUseOptimal
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:41:22.908899+00:00
 -- url     : https://prove2.me/theorems/51af0cc2-c493-46c4-a336-3c0f32b88870
 -- title:

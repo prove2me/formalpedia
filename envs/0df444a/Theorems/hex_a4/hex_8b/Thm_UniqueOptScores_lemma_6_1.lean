@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_a4.hex_8b.Thm_UniqueOptScores_lemma_6_1
 -- name    : UniqueOptScores.lemma_6_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T07:29:43.434481+00:00
 -- url     : https://prove2.me/theorems/a48b3931-4942-43f9-b9f8-eb2ffd676037
 -- title:

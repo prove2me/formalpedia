@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_bc.Thm_UpperTheory_V_Pa_levUp
 -- name    : UpperTheory.V.Pa.levUp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:35:59.741956+00:00
 -- url     : https://prove2.me/theorems/70bcfbb4-664c-528c-b1e2-79b4d8d69cd0

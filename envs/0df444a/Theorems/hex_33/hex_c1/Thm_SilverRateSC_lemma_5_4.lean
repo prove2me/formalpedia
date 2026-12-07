@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_33.hex_c1.Thm_SilverRateSC_lemma_5_4
 -- name    : SilverRateSC.lemma_5_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T03:46:36.357438+00:00
 -- url     : https://prove2.me/theorems/33c1e3cf-7113-4399-ad84-6229740982bd
 -- title:

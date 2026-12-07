@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_66.hex_bc.Def_FractionalSpectralGP_Omega
 -- name    : FractionalSpectralGP_Omega
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:23:11.711213+00:00
 -- url     : https://prove2.me/theorems/66bc5eb0-2b6d-462a-b735-735ab36cc6f9
 -- title:

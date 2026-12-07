@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_eb.Thm_GlobalTheory_DoubledPlaneEmb_Ua_mul_self
 -- name    : GlobalTheory.DoubledPlaneEmb.Ua_mul_self
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:31:00.771481+00:00
 -- url     : https://prove2.me/theorems/f9eb9c36-9872-57a9-8b74-7b42e4a13ab5

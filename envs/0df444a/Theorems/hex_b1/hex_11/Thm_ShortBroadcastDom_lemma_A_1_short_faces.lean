@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_b1.hex_11.Thm_ShortBroadcastDom_lemma_A_1_short_faces
 -- name    : ShortBroadcastDom.lemma_A_1_short_faces
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T07:26:41.892+00:00
 -- url     : https://prove2.me/theorems/b111a2f6-112b-4627-9f4a-543f498395e9
 -- title:

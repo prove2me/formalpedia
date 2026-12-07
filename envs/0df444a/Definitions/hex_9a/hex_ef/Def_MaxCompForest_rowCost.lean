@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9a.hex_ef.Def_MaxCompForest_rowCost
 -- name    : MaxCompForest_rowCost
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T06:33:11.104795+00:00
 -- url     : https://prove2.me/theorems/9aef467b-3205-46b0-855b-8f6f3066428d
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_3a.hex_5e.Thm_ZKSheafPCP_theorem_7_16
 -- name    : ZKSheafPCP.theorem_7_16
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:13:35.230203+00:00
 -- url     : https://prove2.me/theorems/3a5e8d2f-f671-4f96-ae3b-fe7cc881f745
 -- title:

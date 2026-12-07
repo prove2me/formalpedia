@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_9e.hex_4c.Thm_DecrNbhdCover_lemma_6_1
 -- name    : DecrNbhdCover.lemma_6_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T11:03:53.092989+00:00
 -- url     : https://prove2.me/theorems/9e4cd720-4278-41c3-92b1-a7dc6602fe38
 -- title:

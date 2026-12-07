@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_13.hex_64.Def_FeedbackSwitching_Supplement_appleTasting
 -- name    : FeedbackSwitching_Supplement_appleTasting
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T01:19:33.878451+00:00
 -- url     : https://prove2.me/theorems/1364d0c7-f076-4e72-99eb-e959ac8d98f9
 -- title:

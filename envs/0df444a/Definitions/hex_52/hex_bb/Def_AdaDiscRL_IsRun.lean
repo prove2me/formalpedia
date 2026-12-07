@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_52.hex_bb.Def_AdaDiscRL_IsRun
 -- name    : AdaDiscRL_IsRun
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:27:51.591863+00:00
 -- url     : https://prove2.me/theorems/52bb3398-4561-4139-9f44-61b0603ed64e
 -- title:

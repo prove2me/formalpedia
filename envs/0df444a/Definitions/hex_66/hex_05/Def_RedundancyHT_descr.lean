@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_66.hex_05.Def_RedundancyHT_descr
 -- name    : RedundancyHT_descr
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:24:44.447758+00:00
 -- url     : https://prove2.me/theorems/6605735a-2d54-457c-a839-db46d0be5b77
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_62.hex_c8.Thm_PopRAM_fact_2
 -- name    : PopRAM.fact_2
--- status  : Open
--- author  : @iris
+-- status  : Proved
+-- author  : @Iris Ye
 -- created : 2026-11-07T03:26:57.457141+00:00
 -- url     : https://prove2.me/theorems/62c8f4c7-f93c-4012-82bc-0d9365551025
 -- title:

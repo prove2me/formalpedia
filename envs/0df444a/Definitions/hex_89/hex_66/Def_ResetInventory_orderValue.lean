@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_89.hex_66.Def_ResetInventory_orderValue
 -- name    : ResetInventory_orderValue
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:20:44.983737+00:00
 -- url     : https://prove2.me/theorems/8966178b-ba02-4186-8ccf-06aacad147ea
 -- title:

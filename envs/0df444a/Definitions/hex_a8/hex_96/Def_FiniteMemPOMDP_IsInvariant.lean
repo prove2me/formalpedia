@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a8.hex_96.Def_FiniteMemPOMDP_IsInvariant
 -- name    : FiniteMemPOMDP_IsInvariant
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:30:52.932418+00:00
 -- url     : https://prove2.me/theorems/a8964433-a488-4955-9828-b7521a917805
 -- title:

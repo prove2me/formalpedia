@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_6b.Thm_GlobalTheory_WeilAdm_HaarSplit_splitE_add_finE
 -- name    : GlobalTheory.WeilAdm.HaarSplit.splitE_add_finE
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:21:56.56156+00:00
 -- url     : https://prove2.me/theorems/336b4c09-0359-54d0-a51e-4d3b3da974b9

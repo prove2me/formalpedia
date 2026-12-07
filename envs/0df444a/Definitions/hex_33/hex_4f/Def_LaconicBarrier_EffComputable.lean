@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_33.hex_4f.Def_LaconicBarrier_EffComputable
 -- name    : LaconicBarrier_EffComputable
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:41:30.326452+00:00
 -- url     : https://prove2.me/theorems/334f6827-6899-4e2d-b0ce-ea2c8ab405ed
 -- title:

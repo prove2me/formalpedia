@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_77.hex_44.Def_CombOpt_HeldKarp_Graph_reducedCost
 -- name    : CombOpt_HeldKarp_Graph_reducedCost
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:06:41.178057+00:00
 -- url     : https://prove2.me/theorems/77446631-0d8b-4bbc-b313-9ffacdd1505c
 -- title:

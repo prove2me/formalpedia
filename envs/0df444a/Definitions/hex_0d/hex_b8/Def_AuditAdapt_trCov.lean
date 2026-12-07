@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0d.hex_b8.Def_AuditAdapt_trCov
 -- name    : AuditAdapt_trCov
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-12T06:03:42.395218+00:00
 -- url     : https://prove2.me/theorems/0db83095-565d-41be-9ea4-0e3381299769
 -- title:

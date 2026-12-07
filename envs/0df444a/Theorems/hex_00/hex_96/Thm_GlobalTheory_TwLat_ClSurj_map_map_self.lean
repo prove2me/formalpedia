@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_96.Thm_GlobalTheory_TwLat_ClSurj_map_map_self
 -- name    : GlobalTheory.TwLat.ClSurj.map_map_self
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:24:28.983745+00:00
 -- url     : https://prove2.me/theorems/00969ebc-a6ba-5ed9-bf6a-14b255348a13

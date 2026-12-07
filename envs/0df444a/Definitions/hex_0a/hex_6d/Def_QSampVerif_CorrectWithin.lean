@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0a.hex_6d.Def_QSampVerif_CorrectWithin
 -- name    : QSampVerif_CorrectWithin
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-11T08:33:16.857054+00:00
 -- url     : https://prove2.me/theorems/0a6de0f8-1045-4b10-bd05-2cc0663f8a60
 -- title:

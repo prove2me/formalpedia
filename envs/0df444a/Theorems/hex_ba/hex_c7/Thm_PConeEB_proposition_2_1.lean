@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ba.hex_c7.Thm_PConeEB_proposition_2_1
 -- name    : PConeEB.proposition_2_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:33:03.065581+00:00
 -- url     : https://prove2.me/theorems/bac70491-7883-4d60-a718-c7b2b51d2ee5
 -- title:

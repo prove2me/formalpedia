@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_25.Thm_GlobalTheory_TwLat_ClSurj_PhiU_mul_self_val
 -- name    : GlobalTheory.TwLat.ClSurj.PhiU_mul_self_val
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:24:52.336372+00:00
 -- url     : https://prove2.me/theorems/50252b04-a32c-5197-9195-a439d9c8a7df

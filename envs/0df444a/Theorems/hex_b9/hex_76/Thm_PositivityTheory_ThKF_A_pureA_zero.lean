@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_76.Thm_PositivityTheory_ThKF_A_pureA_zero
 -- name    : PositivityTheory.ThKF.A.pureA_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:21:01.260737+00:00
 -- url     : https://prove2.me/theorems/b976bc7c-62d9-57d6-8707-3749d8a3b621

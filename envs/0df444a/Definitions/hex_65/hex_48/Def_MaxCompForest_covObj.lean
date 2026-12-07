@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_65.hex_48.Def_MaxCompForest_covObj
 -- name    : MaxCompForest_covObj
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T06:39:31.097205+00:00
 -- url     : https://prove2.me/theorems/6548ffa1-780f-4f5e-981b-cb0f27fa6422
 -- title:

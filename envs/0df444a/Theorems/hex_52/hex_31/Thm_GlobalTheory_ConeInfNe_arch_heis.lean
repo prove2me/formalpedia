@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_31.Thm_GlobalTheory_ConeInfNe_arch_heis
 -- name    : GlobalTheory.ConeInfNe.arch_heis
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T07:02:18.977478+00:00
 -- url     : https://prove2.me/theorems/523148c3-1c1c-5517-9ed1-0bec31a0e7ae

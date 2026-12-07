@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_e2.hex_7f.Thm_HalfIndMatch_eq_4
 -- name    : HalfIndMatch.eq_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:13:33.085116+00:00
 -- url     : https://prove2.me/theorems/e27f6eff-84cb-4203-9015-8da4baa0bb38
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3c.hex_c6.Def_StrategicObfuscation_IsBestResponse
 -- name    : StrategicObfuscation_IsBestResponse
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T18:50:03.718991+00:00
 -- url     : https://prove2.me/theorems/3cc6c63f-7b87-4371-9626-d3b9562f2b55
 -- title:

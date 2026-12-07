@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_fd.Thm_GlobalTheory_BCT_HopLev2_relIndex_globLev
 -- name    : GlobalTheory.BCT.HopLev2.relIndex_globLev
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:19:34.634608+00:00
 -- url     : https://prove2.me/theorems/49fd65db-e990-5782-b48f-fd4057ca02e6

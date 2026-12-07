@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_bc.hex_55.Def_BernoulliPoA_worstPPoA
 -- name    : BernoulliPoA_worstPPoA
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T12:45:58.243986+00:00
 -- url     : https://prove2.me/theorems/bc5520b1-bc3e-45da-b5c2-966c3820135a
 -- title:

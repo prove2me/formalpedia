@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_5e.Thm_GlobalTheory_LeviRatHerm_levi_one_mem_ratU
 -- name    : GlobalTheory.LeviRatHerm.levi_one_mem_ratU
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:33:56.551827+00:00
 -- url     : https://prove2.me/theorems/a45eecee-db14-5674-ab07-ff8ee5545ef3

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_66.hex_6e.Def_VRAccelCLT_specRad
 -- name    : VRAccelCLT_specRad
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:20:08.713987+00:00
 -- url     : https://prove2.me/theorems/666ec3d2-568f-4c27-80cc-e74e21a19008
 -- title:

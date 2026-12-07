@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_93.Thm_GlobalTheory_LogDR_latModel_logAt_isFiniteQC
 -- name    : GlobalTheory.LogDR.latModel_logAt_isFiniteQC
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:42:46.245487+00:00
 -- url     : https://prove2.me/theorems/3e93711e-6601-511e-b0de-a0cde8f502b4

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e8.hex_f2.Def_GevreyGibbsSep_partitionFn
 -- name    : GevreyGibbsSep_partitionFn
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T16:35:41.170729+00:00
 -- url     : https://prove2.me/theorems/e8f2275f-b3e3-4651-9431-47ca2fcf9300
 -- title:

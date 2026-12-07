@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_37.Thm_GlobalTheory_TwFour_symplO_isoPart_zero
 -- name    : GlobalTheory.TwFour.symplO_isoPart_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:25:04.594263+00:00
 -- url     : https://prove2.me/theorems/34373417-b3c9-5cda-94db-cb1ea41d8b86

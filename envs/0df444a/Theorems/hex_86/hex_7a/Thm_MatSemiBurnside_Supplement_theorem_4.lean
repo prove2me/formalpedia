@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_86.hex_7a.Thm_MatSemiBurnside_Supplement_theorem_4
 -- name    : MatSemiBurnside.Supplement.theorem_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T05:47:44.773204+00:00
 -- url     : https://prove2.me/theorems/867a6586-e00d-4373-aff9-8cac8b43b861
 -- title:

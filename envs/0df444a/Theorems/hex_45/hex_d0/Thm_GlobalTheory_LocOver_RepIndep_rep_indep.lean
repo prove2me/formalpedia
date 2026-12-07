@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_d0.Thm_GlobalTheory_LocOver_RepIndep_rep_indep
 -- name    : GlobalTheory.LocOver.RepIndep.rep_indep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T06:48:46.668597+00:00
 -- url     : https://prove2.me/theorems/45d0f9e9-f705-5fe8-8a4f-78e78a2759eb

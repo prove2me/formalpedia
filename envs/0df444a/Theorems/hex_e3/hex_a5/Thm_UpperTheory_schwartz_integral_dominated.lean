@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_a5.Thm_UpperTheory_schwartz_integral_dominated
 -- name    : UpperTheory.schwartz_integral_dominated
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:40:03.11735+00:00
 -- url     : https://prove2.me/theorems/e3a58a78-4a8f-5991-8480-45f02a9cfe74

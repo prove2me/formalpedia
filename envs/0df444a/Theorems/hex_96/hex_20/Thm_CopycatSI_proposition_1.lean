@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_96.hex_20.Thm_CopycatSI_proposition_1
 -- name    : CopycatSI.proposition_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:47:00.388594+00:00
 -- url     : https://prove2.me/theorems/9620eb69-d2bb-4175-9ca7-c9684f8b6800
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a8.hex_21.Def_MonoidProdQ_productBreadth
 -- name    : MonoidProdQ_productBreadth
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T04:41:49.480767+00:00
 -- url     : https://prove2.me/theorems/a8219852-0be8-411c-bb2a-8610453901d2
 -- title:

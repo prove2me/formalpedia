@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_24.hex_94.Thm_PrefDeals_claim_1
 -- name    : PrefDeals.claim_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:22:10.428045+00:00
 -- url     : https://prove2.me/theorems/2494ce14-fb3f-413d-84d8-585d3a90e125
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e9.hex_89.Def_ReplicableOL_epochLen
 -- name    : ReplicableOL_epochLen
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T05:44:18.487686+00:00
 -- url     : https://prove2.me/theorems/e989234c-4505-47b3-a01c-3199ac8585a5
 -- title:

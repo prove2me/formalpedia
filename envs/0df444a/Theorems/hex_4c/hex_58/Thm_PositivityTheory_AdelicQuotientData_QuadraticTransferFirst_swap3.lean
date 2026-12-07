@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_58.Thm_PositivityTheory_AdelicQuotientData_QuadraticTransferFirst_swap3
 -- name    : PositivityTheory.AdelicQuotientData.QuadraticTransferFirst.swap3
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:31:10.93316+00:00
 -- url     : https://prove2.me/theorems/4c586c76-719d-5021-8114-69ef1804ef2f

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_e7.hex_3b.Thm_OnlineMatchFrameworks_probeFreq_star_le_opt
 -- name    : OnlineMatchFrameworks.probeFreq_star_le_opt
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T05:31:54.450386+00:00
 -- url     : https://prove2.me/theorems/e73b4eb8-4d60-4070-b364-e33e53b0be60
 -- title:

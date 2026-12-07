@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ea.hex_69.Thm_KMPMixing_Supplement_theorem_1_2
 -- name    : KMPMixing.Supplement.theorem_1_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T02:56:24.862228+00:00
 -- url     : https://prove2.me/theorems/ea6966aa-1d2b-4757-a6f9-7406d9203b78
 -- title:

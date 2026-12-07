@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c3.hex_c8.Def_IntroDelayAMDP_tapeFilt
 -- name    : IntroDelayAMDP_tapeFilt
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T05:46:00.752895+00:00
 -- url     : https://prove2.me/theorems/c3c87186-b8b3-4105-a3b6-efc7ff71c40d
 -- title:

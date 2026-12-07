@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_8b.hex_70.Def_LovaszECCKernel_Lb
 -- name    : LovaszECCKernel_Lb
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:55:38.943456+00:00
 -- url     : https://prove2.me/theorems/8b70e851-8308-47ee-b6a2-201528d620ea
 -- title:

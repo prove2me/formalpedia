@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_84.Thm_GlobalTheory_EllHermGlobal_exists_charpoly_herm
 -- name    : GlobalTheory.EllHermGlobal.exists_charpoly_herm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:09:56.203482+00:00
 -- url     : https://prove2.me/theorems/8084b0da-e735-5fb0-b376-6febd3086e68

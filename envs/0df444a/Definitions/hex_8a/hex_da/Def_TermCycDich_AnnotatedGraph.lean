@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_8a.hex_da.Def_TermCycDich_AnnotatedGraph
 -- name    : TermCycDich_AnnotatedGraph
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T21:42:35.05443+00:00
 -- url     : https://prove2.me/theorems/8ada6626-7b69-42a6-b826-5b818a66d201
 -- title:

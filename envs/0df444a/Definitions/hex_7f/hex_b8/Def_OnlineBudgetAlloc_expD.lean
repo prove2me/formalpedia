@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7f.hex_b8.Def_OnlineBudgetAlloc_expD
 -- name    : OnlineBudgetAlloc_expD
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:30:42.866194+00:00
 -- url     : https://prove2.me/theorems/7fb80568-e158-4b6e-8d51-8abdf973c159
 -- title:

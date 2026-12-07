@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_95.Thm_GlobalTheory_T_evaluationMap_trueChain_forms_to_forms
 -- name    : GlobalTheory.T.evaluationMap_trueChain_forms_to_forms
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:04:22.840354+00:00
 -- url     : https://prove2.me/theorems/cc9587db-6c3c-522e-9b69-c21eda427ab8

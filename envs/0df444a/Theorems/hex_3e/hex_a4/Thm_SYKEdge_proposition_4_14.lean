@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_3e.hex_a4.Thm_SYKEdge_proposition_4_14
 -- name    : SYKEdge.proposition_4_14
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T13:07:58.176203+00:00
 -- url     : https://prove2.me/theorems/3ea4b6dd-3b64-4d48-816b-a981ed1e4a28
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_39.hex_db.Def_QuasiStrictNE_FixSearch
 -- name    : QuasiStrictNE_FixSearch
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T13:08:17.420206+00:00
 -- url     : https://prove2.me/theorems/39db5162-3a01-4cc4-a0a2-db4de1a13882
 -- title:

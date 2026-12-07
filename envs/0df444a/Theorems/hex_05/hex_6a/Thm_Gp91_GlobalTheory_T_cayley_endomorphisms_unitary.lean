@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_6a.Thm_Gp91_GlobalTheory_T_cayley_endomorphisms_unitary
 -- name    : Gp91.GlobalTheory.T.cayley_endomorphisms_unitary
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:53:12.592501+00:00
 -- url     : https://prove2.me/theorems/056af3a9-3abe-5384-9f53-5538c4d99398

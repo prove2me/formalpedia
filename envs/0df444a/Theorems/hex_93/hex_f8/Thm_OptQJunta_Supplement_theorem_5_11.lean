@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_93.hex_f8.Thm_OptQJunta_Supplement_theorem_5_11
 -- name    : OptQJunta.Supplement.theorem_5_11
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T00:19:35.482221+00:00
 -- url     : https://prove2.me/theorems/93f8b947-af2c-43cb-9918-262a9ecf536a
 -- title:

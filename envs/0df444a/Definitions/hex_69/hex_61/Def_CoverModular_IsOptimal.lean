@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_69.hex_61.Def_CoverModular_IsOptimal
 -- name    : CoverModular_IsOptimal
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:14:36.738788+00:00
 -- url     : https://prove2.me/theorems/6961bf58-0f25-4bf3-86d7-fc4b9bba275c
 -- title:

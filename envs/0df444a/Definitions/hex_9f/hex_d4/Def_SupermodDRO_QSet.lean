@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9f.hex_d4.Def_SupermodDRO_QSet
 -- name    : SupermodDRO_QSet
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T13:30:54.463301+00:00
 -- url     : https://prove2.me/theorems/9fd4637c-6bce-4a13-801c-176d617be6ea
 -- title:

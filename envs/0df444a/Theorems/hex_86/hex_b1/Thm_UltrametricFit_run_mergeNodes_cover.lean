@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_86.hex_b1.Thm_UltrametricFit_run_mergeNodes_cover
 -- name    : UltrametricFit.run_mergeNodes_cover
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:46:24.4992+00:00
 -- url     : https://prove2.me/theorems/86b1dd73-31c5-44b8-a47f-fd3ba51db892
 -- title:

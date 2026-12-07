@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a2.hex_16.Def_SecondBestMatch_Supplement_activityBound
 -- name    : SecondBestMatch_Supplement_activityBound
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T00:41:10.970191+00:00
 -- url     : https://prove2.me/theorems/a216bbdf-3e78-4d83-89a4-541bda3aa56f
 -- title:

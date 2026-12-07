@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_56.hex_41.Def_HousingRI_IsStrongCore
 -- name    : HousingRI_IsStrongCore
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:10:51.868996+00:00
 -- url     : https://prove2.me/theorems/56418679-2137-4623-be45-5944c9cfb3e2
 -- title:

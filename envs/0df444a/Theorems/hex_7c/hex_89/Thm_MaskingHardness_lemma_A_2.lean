@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_7c.hex_89.Thm_MaskingHardness_lemma_A_2
 -- name    : MaskingHardness.lemma_A_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T02:52:18.163299+00:00
 -- url     : https://prove2.me/theorems/7c890251-adae-481d-8fee-ce6b52f830f1
 -- title:

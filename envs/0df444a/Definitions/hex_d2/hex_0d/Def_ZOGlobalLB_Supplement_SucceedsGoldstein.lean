@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d2.hex_0d.Def_ZOGlobalLB_Supplement_SucceedsGoldstein
 -- name    : ZOGlobalLB_Supplement_SucceedsGoldstein
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-17T01:49:07.326522+00:00
 -- url     : https://prove2.me/theorems/d20d0d5c-20b7-4665-aa8d-20ea84ad7b9a
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e8.hex_e1.Def_IncentiveFinNet_Supplement_matK
 -- name    : IncentiveFinNet_Supplement_matK
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-27T02:29:38.409419+00:00
 -- url     : https://prove2.me/theorems/e8e15553-6542-55cd-beb6-37be45fac68c
 -- title:

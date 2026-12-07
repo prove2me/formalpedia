@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for RoughSurfaceScattering.upper_ansatz_strip_bc1
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @もち
 -- created : 2026-12-04T00:26:28.903587+00:00
 -- url     : https://prove2.me/submissions/ca98b999-cd1b-470d-b35b-f32dd5dcf6ec
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Mathlib
 import Definitions.hex_93.hex_e2.Def_RoughSurfaceScattering_Basic

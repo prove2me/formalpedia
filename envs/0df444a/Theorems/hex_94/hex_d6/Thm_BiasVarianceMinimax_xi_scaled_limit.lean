@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_94.hex_d6.Thm_BiasVarianceMinimax_xi_scaled_limit
 -- name    : BiasVarianceMinimax.xi_scaled_limit
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:31:37.853846+00:00
 -- url     : https://prove2.me/theorems/94d6755a-6766-4e99-942a-d8133a1ef29f
 -- title:

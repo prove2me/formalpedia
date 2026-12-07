@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_52.hex_ff.Def_Holant3Dich_Ann
 -- name    : Holant3Dich_Ann
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T04:43:35.289257+00:00
 -- url     : https://prove2.me/theorems/52ff8be6-7729-4ccd-8641-11d07e845e80
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c3.hex_06.Def_ABPOnline_steerSign
 -- name    : ABPOnline_steerSign
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:54:40.078696+00:00
 -- url     : https://prove2.me/theorems/c30620e7-9e7c-4e12-ab4a-79cd09de5f4d
 -- title:

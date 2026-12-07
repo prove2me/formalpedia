@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7d.hex_a2.Def_RecruitSmaller_optEx
 -- name    : RecruitSmaller_optEx
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T12:11:15.215468+00:00
 -- url     : https://prove2.me/theorems/7da236d1-a633-4646-be2a-af600e87fa96
 -- title:

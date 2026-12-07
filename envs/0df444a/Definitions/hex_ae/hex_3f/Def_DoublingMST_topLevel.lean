@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ae.hex_3f.Def_DoublingMST_topLevel
 -- name    : DoublingMST_topLevel
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:28:00.80219+00:00
 -- url     : https://prove2.me/theorems/ae3f0d60-206c-4ec2-b679-bb31170bc192
 -- title:

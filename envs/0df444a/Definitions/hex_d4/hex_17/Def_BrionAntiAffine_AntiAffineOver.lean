@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d4.hex_17.Def_BrionAntiAffine_AntiAffineOver
 -- name    : BrionAntiAffine_AntiAffineOver
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:31:46.633241+00:00
 -- url     : https://prove2.me/theorems/d4172e6d-821c-4be3-a306-d8b676c4db38
 -- title:

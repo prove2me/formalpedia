@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_a6.Thm_Formalism_L2_SG_Pf_BlockCounting_sameBlock_iff
 -- name    : Formalism.L2.SG.Pf.BlockCounting.sameBlock_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:18:56.611028+00:00
 -- url     : https://prove2.me/theorems/69a6d44b-2a77-525b-978d-188c2693fe9a

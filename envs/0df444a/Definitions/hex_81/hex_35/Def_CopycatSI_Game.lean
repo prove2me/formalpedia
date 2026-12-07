@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_81.hex_35.Def_CopycatSI_Game
 -- name    : CopycatSI_Game
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:46:21.473738+00:00
 -- url     : https://prove2.me/theorems/8135bd97-38e4-4d19-b01d-c364d42ebddd
 -- title:

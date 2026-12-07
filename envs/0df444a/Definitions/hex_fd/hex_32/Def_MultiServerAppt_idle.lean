@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_fd.hex_32.Def_MultiServerAppt_idle
 -- name    : MultiServerAppt_idle
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:00:53.438458+00:00
 -- url     : https://prove2.me/theorems/fd326839-04eb-400a-97b7-6d09effdb933
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_14.hex_93.Thm_SparseMatchingDesign_theorem_3_proof_final_display
 -- name    : SparseMatchingDesign.theorem_3_proof_final_display
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:18:48.804509+00:00
 -- url     : https://prove2.me/theorems/1493dbc3-5803-4d41-b47c-048a0c9570a5
 -- title:

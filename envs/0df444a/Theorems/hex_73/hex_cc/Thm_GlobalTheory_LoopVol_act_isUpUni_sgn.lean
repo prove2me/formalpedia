@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_cc.Thm_GlobalTheory_LoopVol_act_isUpUni_sgn
 -- name    : GlobalTheory.LoopVol.act_isUpUni_sgn
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:09:50.179508+00:00
 -- url     : https://prove2.me/theorems/73ccbdbd-d09d-556c-82dc-4689ee561ad1

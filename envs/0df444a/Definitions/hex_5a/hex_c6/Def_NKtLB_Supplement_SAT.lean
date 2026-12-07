@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5a.hex_c6.Def_NKtLB_Supplement_SAT
 -- name    : NKtLB_Supplement_SAT
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T05:34:58.575211+00:00
 -- url     : https://prove2.me/theorems/5ac60fe2-dd80-413d-8a12-fa8da6f9597d
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_58.hex_96.Thm_RockafellianRelax_Supplement_proposition_3_5
 -- name    : RockafellianRelax.Supplement.proposition_3_5
--- status  : Open
--- author  : @iris
+-- status  : Proved
+-- author  : @Iris Ye
 -- created : 2026-11-27T03:18:47.897492+00:00
 -- url     : https://prove2.me/theorems/58966791-3d5c-5716-b16e-944520f31520
 -- title:

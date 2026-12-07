@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_ac.Thm_PositivityTheory_Rg_Rs_SliceClasses_eisenstein_constant_term_span
 -- name    : PositivityTheory.Rg.Rs.SliceClasses.eisenstein_constant_term_span
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:32:39.534352+00:00
 -- url     : https://prove2.me/theorems/27acb7f8-7de2-57ce-b4e9-3543575506aa

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_44.hex_51.Thm_SecondBestMatch_proposition_3_3
 -- name    : SecondBestMatch.proposition_3_3
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T17:23:16.243192+00:00
 -- url     : https://prove2.me/theorems/4451d2d4-d9a1-46d3-8a2a-ec84d17cdc26
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_84.hex_8a.Thm_XOSMax_Supplement_theorem_1
 -- name    : XOSMax.Supplement.theorem_1
--- status  : Open
--- author  : @iris
+-- status  : Proved
+-- author  : @Iris Ye
 -- created : 2026-11-27T01:34:16.026682+00:00
 -- url     : https://prove2.me/theorems/848a45dc-0d7d-5178-aa0d-2f276e3a5780
 -- title:

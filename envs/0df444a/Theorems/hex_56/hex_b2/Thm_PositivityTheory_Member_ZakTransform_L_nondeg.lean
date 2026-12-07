@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_b2.Thm_PositivityTheory_Member_ZakTransform_L_nondeg
 -- name    : PositivityTheory.Member.ZakTransform.L_nondeg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T00:59:54.512841+00:00
 -- url     : https://prove2.me/theorems/56b28ba3-6269-5ce3-b075-edb58671cbd1

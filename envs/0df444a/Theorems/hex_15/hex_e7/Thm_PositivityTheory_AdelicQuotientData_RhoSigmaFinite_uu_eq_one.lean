@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_e7.Thm_PositivityTheory_AdelicQuotientData_RhoSigmaFinite_uu_eq_one
 -- name    : PositivityTheory.AdelicQuotientData.RhoSigmaFinite.uu_eq_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:29:44.893214+00:00
 -- url     : https://prove2.me/theorems/15e7f145-9e12-5c61-8e7b-2564a69655a1

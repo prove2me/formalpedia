@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_36.hex_c6.Def_SoftmaxAttnFD_Envelope
 -- name    : SoftmaxAttnFD_Envelope
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:01:36.053074+00:00
 -- url     : https://prove2.me/theorems/36c6cfc2-a20c-4f45-aacb-4579b8af7213
 -- title:

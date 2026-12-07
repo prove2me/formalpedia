@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_89.hex_8d.Thm_DynOracleConn_Supplement_theorem_3
 -- name    : DynOracleConn.Supplement.theorem_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T22:47:41.723621+00:00
 -- url     : https://prove2.me/theorems/898d0716-bea1-4935-9c49-223c1fb41723
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e8.hex_b6.Def_TFNPRom_Supplement_LonelyReduction
 -- name    : TFNPRom_Supplement_LonelyReduction
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T04:27:58.38647+00:00
 -- url     : https://prove2.me/theorems/e8b676cd-fbcc-404e-8f4d-65432b117b21
 -- title:

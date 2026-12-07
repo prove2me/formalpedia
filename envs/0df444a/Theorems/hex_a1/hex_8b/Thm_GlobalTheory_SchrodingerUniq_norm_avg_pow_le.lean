@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_8b.Thm_GlobalTheory_SchrodingerUniq_norm_avg_pow_le
 -- name    : GlobalTheory.SchrodingerUniq.norm_avg_pow_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:56:51.540514+00:00
 -- url     : https://prove2.me/theorems/a18bd3ca-f7d1-5ae6-ac0c-388937c73fe1

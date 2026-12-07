@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c6.hex_d6.Thm_MemQueryFeas_lemma_17
 -- name    : MemQueryFeas.lemma_17
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:32:43.11739+00:00
 -- url     : https://prove2.me/theorems/c6d663d8-dfdc-49a9-8f48-aaf7d246f9d1
 -- title:

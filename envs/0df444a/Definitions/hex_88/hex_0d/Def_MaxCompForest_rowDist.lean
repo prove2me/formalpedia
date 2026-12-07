@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_88.hex_0d.Def_MaxCompForest_rowDist
 -- name    : MaxCompForest_rowDist
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T06:33:08.789897+00:00
 -- url     : https://prove2.me/theorems/880d5350-8069-4baf-be6b-7b0d62929727
 -- title:

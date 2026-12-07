@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_91.Thm_UpperTheory_ConvolutionTheory_R2_C_testEx
 -- name    : UpperTheory.ConvolutionTheory.R2.C.testEx
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:02:42.308581+00:00
 -- url     : https://prove2.me/theorems/84918e56-7582-5b06-8a09-d40244f3835d

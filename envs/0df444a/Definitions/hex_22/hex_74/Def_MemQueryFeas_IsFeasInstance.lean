@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_22.hex_74.Def_MemQueryFeas_IsFeasInstance
 -- name    : MemQueryFeas_IsFeasInstance
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:33:34.2142+00:00
 -- url     : https://prove2.me/theorems/22743668-a3c3-4a87-bf54-184ef07f2702
 -- title:

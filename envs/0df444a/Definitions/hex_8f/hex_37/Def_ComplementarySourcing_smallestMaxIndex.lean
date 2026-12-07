@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_8f.hex_37.Def_ComplementarySourcing_smallestMaxIndex
 -- name    : ComplementarySourcing_smallestMaxIndex
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:05:32.400992+00:00
 -- url     : https://prove2.me/theorems/8f37cd3f-1ec2-4438-85e3-5e7b6da96bd6
 -- title:

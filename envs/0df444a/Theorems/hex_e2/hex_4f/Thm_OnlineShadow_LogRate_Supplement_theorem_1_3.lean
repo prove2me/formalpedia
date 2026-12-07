@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_e2.hex_4f.Thm_OnlineShadow_LogRate_Supplement_theorem_1_3
 -- name    : OnlineShadow.LogRate.Supplement.theorem_1_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T02:56:04.03564+00:00
 -- url     : https://prove2.me/theorems/e24f8f73-169c-422d-9fe6-4a48fb93a49d
 -- title:

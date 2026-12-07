@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_56.hex_2b.Def_MaxMinFracSched_frac
 -- name    : MaxMinFracSched_frac
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:19:38.006605+00:00
 -- url     : https://prove2.me/theorems/562b13c5-659c-425b-a77c-70f1d8ff81fa
 -- title:

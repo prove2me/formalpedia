@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_d5.hex_35.Thm_QMAPlusGap_theorem_A_4
 -- name    : QMAPlusGap.theorem_A_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T04:09:20.793184+00:00
 -- url     : https://prove2.me/theorems/d535d396-b15b-4a8b-89c1-2722c5cf1cfc
 -- title:

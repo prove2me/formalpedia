@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_3f.Thm_GlobalTheory_ZH_GoodOut_exists_out_dim_one
 -- name    : GlobalTheory.ZH.GoodOut.exists_out_dim_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T12:03:41.082374+00:00
 -- url     : https://prove2.me/theorems/c23f4ae0-09bb-5bb2-b7d3-4946af9c87f3

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_04.hex_60.Def_QuadBogolyubov_HasRankAtLeast
 -- name    : QuadBogolyubov_HasRankAtLeast
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:02:42.243801+00:00
 -- url     : https://prove2.me/theorems/0460e897-6b59-41b9-b0e2-05fe1773952f
 -- title:

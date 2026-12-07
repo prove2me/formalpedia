@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_bf.hex_c0.Thm_StochAutoreg_eq_7_7
 -- name    : StochAutoreg.eq_7_7
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:25:54.614066+00:00
 -- url     : https://prove2.me/theorems/bfc02678-907c-438f-92da-7f2869988094
 -- title:

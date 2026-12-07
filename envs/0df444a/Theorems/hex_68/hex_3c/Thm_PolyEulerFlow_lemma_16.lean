@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_68.hex_3c.Thm_PolyEulerFlow_lemma_16
 -- name    : PolyEulerFlow.lemma_16
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T07:22:50.696915+00:00
 -- url     : https://prove2.me/theorems/683c7edc-cf58-496f-ab08-c010f581c9e0
 -- title:

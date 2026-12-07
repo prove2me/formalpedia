@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_86.hex_0f.Def_BauerleRiederMDP_PartialObs_dSeq
 -- name    : BauerleRiederMDP_PartialObs_dSeq
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T07:03:13.65906+00:00
 -- url     : https://prove2.me/theorems/860f1c4b-e8ad-4c72-9ee9-93432bf6137d
 -- title:

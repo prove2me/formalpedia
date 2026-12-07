@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_05.hex_2d.Def_KMeansTaper_coefP
 -- name    : KMeansTaper_coefP
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T17:04:09.256183+00:00
 -- url     : https://prove2.me/theorems/052d1135-3419-45f0-80f4-ec365645e66c
 -- title:

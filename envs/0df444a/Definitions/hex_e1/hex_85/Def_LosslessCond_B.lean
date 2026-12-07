@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e1.hex_85.Def_LosslessCond_B
 -- name    : LosslessCond_B
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T11:33:26.655214+00:00
 -- url     : https://prove2.me/theorems/e1851686-ce83-4a31-ba58-48fdf71be6d5
 -- title:

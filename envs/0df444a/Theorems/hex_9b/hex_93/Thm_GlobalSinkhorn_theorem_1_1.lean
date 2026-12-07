@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_9b.hex_93.Thm_GlobalSinkhorn_theorem_1_1
 -- name    : GlobalSinkhorn.theorem_1_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T04:23:39.896571+00:00
 -- url     : https://prove2.me/theorems/9b93982b-38b3-4da9-b9aa-6bbb42d06e43
 -- title:

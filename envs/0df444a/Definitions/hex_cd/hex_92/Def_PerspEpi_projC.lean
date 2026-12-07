@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_cd.hex_92.Def_PerspEpi_projC
 -- name    : PerspEpi_projC
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:49:31.09893+00:00
 -- url     : https://prove2.me/theorems/cd925e14-04b6-4c54-9b74-3456d5638191
 -- title:

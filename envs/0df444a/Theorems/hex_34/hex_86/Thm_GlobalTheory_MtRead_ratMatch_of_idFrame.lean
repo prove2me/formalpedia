@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_86.Thm_GlobalTheory_MtRead_ratMatch_of_idFrame
 -- name    : GlobalTheory.MtRead.ratMatch_of_idFrame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:49:46.555649+00:00
 -- url     : https://prove2.me/theorems/348632eb-dd49-55d9-9572-cff486636b99

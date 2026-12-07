@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_be.hex_d0.Def_AbelianCayleyHDX_colWeight
 -- name    : AbelianCayleyHDX_colWeight
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T22:30:37.581307+00:00
 -- url     : https://prove2.me/theorems/bed01498-89b6-4158-ba91-416fbbbf0406
 -- title:

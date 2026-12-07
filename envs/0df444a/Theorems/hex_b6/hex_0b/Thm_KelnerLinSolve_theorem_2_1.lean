@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_b6.hex_0b.Thm_KelnerLinSolve_theorem_2_1
 -- name    : KelnerLinSolve.theorem_2_1
--- status  : Open
--- author  : @iris
+-- status  : Proved
+-- author  : @Iris Ye
 -- created : 2026-11-07T07:55:22.201642+00:00
 -- url     : https://prove2.me/theorems/b60b230a-3104-4e95-85f1-a2f98f3599b3
 -- title:

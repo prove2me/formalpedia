@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_37.hex_82.Thm_MatchVec3_lemma_4_1
 -- name    : MatchVec3.lemma_4_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:41:30.66681+00:00
 -- url     : https://prove2.me/theorems/3782789c-5db8-462b-991b-12758ca79e73
 -- title:

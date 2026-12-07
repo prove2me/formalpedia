@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_86.hex_21.Def_ReservationPolicy_IsInvestCandidate
 -- name    : ReservationPolicy_IsInvestCandidate
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T20:24:43.994697+00:00
 -- url     : https://prove2.me/theorems/86210aec-080c-4d5a-ae0f-f2ac0e89e92e
 -- title:

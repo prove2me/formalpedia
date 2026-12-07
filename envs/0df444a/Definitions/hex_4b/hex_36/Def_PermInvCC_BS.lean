@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4b.hex_36.Def_PermInvCC_BS
 -- name    : PermInvCC_BS
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T20:24:11.611992+00:00
 -- url     : https://prove2.me/theorems/4b36d1df-6c05-4b4a-a9cb-d401b824eafb
 -- title:

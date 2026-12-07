@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ff.hex_4a.Def_QDSGibbs_Op
 -- name    : QDSGibbs_Op
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:32:27.455515+00:00
 -- url     : https://prove2.me/theorems/ff4ae67e-5f03-4855-bd3e-1926bc324f38
 -- title:

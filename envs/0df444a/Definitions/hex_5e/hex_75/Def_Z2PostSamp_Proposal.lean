@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5e.hex_75.Def_Z2PostSamp_Proposal
 -- name    : Z2PostSamp_Proposal
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T13:06:24.872203+00:00
 -- url     : https://prove2.me/theorems/5e750079-d104-4914-9ead-89251847ab42
 -- title:

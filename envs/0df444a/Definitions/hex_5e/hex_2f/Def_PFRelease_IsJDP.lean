@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5e.hex_2f.Def_PFRelease_IsJDP
 -- name    : PFRelease_IsJDP
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:46:10.644867+00:00
 -- url     : https://prove2.me/theorems/5e2faef1-5ef6-44cf-9629-6559912cea05
 -- title:

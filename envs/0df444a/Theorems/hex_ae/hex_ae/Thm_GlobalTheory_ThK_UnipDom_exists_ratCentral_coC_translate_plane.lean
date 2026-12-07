@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_ae.Thm_GlobalTheory_ThK_UnipDom_exists_ratCentral_coC_translate_plane
 -- name    : GlobalTheory.ThK.UnipDom.exists_ratCentral_coC_translate_plane
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:13:27.01523+00:00
 -- url     : https://prove2.me/theorems/aeae226b-2fa5-5b8b-bdef-8a9f75ad1d3d

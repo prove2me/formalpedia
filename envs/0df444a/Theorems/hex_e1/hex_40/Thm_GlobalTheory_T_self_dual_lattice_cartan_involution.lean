@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_40.Thm_GlobalTheory_T_self_dual_lattice_cartan_involution
 -- name    : GlobalTheory.T.self_dual_lattice_cartan_involution
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T05:22:00.749693+00:00
 -- url     : https://prove2.me/theorems/e140c5d9-249e-5bb0-afcb-3fabc4a866f4

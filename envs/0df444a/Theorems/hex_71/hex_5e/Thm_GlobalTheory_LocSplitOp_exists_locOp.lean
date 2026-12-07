@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_5e.Thm_GlobalTheory_LocSplitOp_exists_locOp
 -- name    : GlobalTheory.LocSplitOp.exists_locOp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:44:50.109485+00:00
 -- url     : https://prove2.me/theorems/715e936a-7281-5eb6-8ceb-226083df37c7

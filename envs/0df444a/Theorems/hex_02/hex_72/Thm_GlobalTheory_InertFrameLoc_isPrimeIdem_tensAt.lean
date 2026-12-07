@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_72.Thm_GlobalTheory_InertFrameLoc_isPrimeIdem_tensAt
 -- name    : GlobalTheory.InertFrameLoc.isPrimeIdem_tensAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-05T21:05:59.522105+00:00
 -- url     : https://prove2.me/theorems/0272cc61-f6a6-5d85-b53c-8e5fa8f3ec69

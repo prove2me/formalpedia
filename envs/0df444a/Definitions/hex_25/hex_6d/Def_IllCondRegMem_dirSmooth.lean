@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_25.hex_6d.Def_IllCondRegMem_dirSmooth
 -- name    : IllCondRegMem_dirSmooth
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T09:56:00.116191+00:00
 -- url     : https://prove2.me/theorems/256de7b4-c20e-4c64-b4ba-efbaa8f2cf5c
 -- title:

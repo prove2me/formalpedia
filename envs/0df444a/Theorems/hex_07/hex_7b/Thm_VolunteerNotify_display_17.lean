@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_07.hex_7b.Thm_VolunteerNotify_display_17
 -- name    : VolunteerNotify.display_17
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T05:38:53.566541+00:00
 -- url     : https://prove2.me/theorems/077b84e1-02a1-4bc9-a306-b0315c75b2a9
 -- title:

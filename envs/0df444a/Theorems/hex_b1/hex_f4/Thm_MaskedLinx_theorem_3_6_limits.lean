@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_b1.hex_f4.Thm_MaskedLinx_theorem_3_6_limits
 -- name    : MaskedLinx.theorem_3_6_limits
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:42:10.061305+00:00
 -- url     : https://prove2.me/theorems/b1f4c051-85fa-43f9-a026-58959d811205
 -- title:

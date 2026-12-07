@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_24.hex_eb.Def_MaxCompForest_Supplement_IsConnPartition
 -- name    : MaxCompForest_Supplement_IsConnPartition
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T02:13:26.223251+00:00
 -- url     : https://prove2.me/theorems/24ebfca0-c6a5-4da3-99b7-a0256e484e38
 -- title:

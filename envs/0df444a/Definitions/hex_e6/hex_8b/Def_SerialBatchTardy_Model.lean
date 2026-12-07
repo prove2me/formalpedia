@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e6.hex_8b.Def_SerialBatchTardy_Model
 -- name    : SerialBatchTardy_Model
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T07:52:08.391094+00:00
 -- url     : https://prove2.me/theorems/e68b4ce1-63d8-4f78-80e4-44cf0e8b5dfd
 -- title:

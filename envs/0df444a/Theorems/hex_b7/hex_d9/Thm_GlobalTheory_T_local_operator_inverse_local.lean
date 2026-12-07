@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_d9.Thm_GlobalTheory_T_local_operator_inverse_local
 -- name    : GlobalTheory.T.local_operator_inverse_local
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T04:32:17.482259+00:00
 -- url     : https://prove2.me/theorems/b7d966e1-7143-54c8-9486-1c7cadf1d66f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_8f.Thm_GlobalTheory_CoverBound_shortValAt_of_map
 -- name    : GlobalTheory.CoverBound.shortValAt_of_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T03:13:15.418334+00:00
 -- url     : https://prove2.me/theorems/ea8f272a-5656-5532-a9b6-25e12318e5f1

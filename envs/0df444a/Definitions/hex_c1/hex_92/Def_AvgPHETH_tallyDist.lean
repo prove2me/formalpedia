@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c1.hex_92.Def_AvgPHETH_tallyDist
 -- name    : AvgPHETH_tallyDist
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:26:13.319736+00:00
 -- url     : https://prove2.me/theorems/c1929303-14c6-4f41-b71f-28b919d78bb1
 -- title:

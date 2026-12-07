@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9f.hex_e9.Def_SupplierLearning_Params_ConditionA3
 -- name    : SupplierLearning_Params_ConditionA3
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:43:20.105013+00:00
 -- url     : https://prove2.me/theorems/9fe9326e-f7d7-4ea1-b691-05e7c38e8751
 -- title:

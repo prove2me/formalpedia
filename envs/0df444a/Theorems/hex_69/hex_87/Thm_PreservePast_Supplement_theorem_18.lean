@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_69.hex_87.Thm_PreservePast_Supplement_theorem_18
 -- name    : PreservePast.Supplement.theorem_18
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-22T04:42:13.428873+00:00
 -- url     : https://prove2.me/theorems/69878152-1489-48a6-82de-b1ba61485dfa
 -- title:

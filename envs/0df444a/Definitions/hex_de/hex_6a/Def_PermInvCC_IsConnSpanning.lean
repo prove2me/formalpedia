@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_de.hex_6a.Def_PermInvCC_IsConnSpanning
 -- name    : PermInvCC_IsConnSpanning
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T20:24:17.922198+00:00
 -- url     : https://prove2.me/theorems/de6a5787-e6a3-4884-8db3-e126e6f93e9b
 -- title:

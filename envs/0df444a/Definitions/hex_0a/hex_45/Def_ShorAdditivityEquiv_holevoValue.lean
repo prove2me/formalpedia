@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0a.hex_45.Def_ShorAdditivityEquiv_holevoValue
 -- name    : ShorAdditivityEquiv_holevoValue
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T15:28:55.417994+00:00
 -- url     : https://prove2.me/theorems/0a45cfc2-5e02-4689-86cc-9dd12bd6dd79
 -- title:

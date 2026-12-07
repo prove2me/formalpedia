@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_40.hex_13.Def_AlmostMMS_Supplement_fracTauH
 -- name    : AlmostMMS_Supplement_fracTauH
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T05:28:01.740214+00:00
 -- url     : https://prove2.me/theorems/4013c15e-8d31-4e8f-99b5-f9f7e2f0001f
 -- title:

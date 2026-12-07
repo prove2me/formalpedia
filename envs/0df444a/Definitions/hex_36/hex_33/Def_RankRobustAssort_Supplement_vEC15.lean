@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_36.hex_33.Def_RankRobustAssort_Supplement_vEC15
 -- name    : RankRobustAssort_Supplement_vEC15
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-27T03:31:44.487662+00:00
 -- url     : https://prove2.me/theorems/3633c024-0648-4773-ba75-bc1d56a5bf6a
 -- title:

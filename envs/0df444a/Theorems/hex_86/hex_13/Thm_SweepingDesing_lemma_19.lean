@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_86.hex_13.Thm_SweepingDesing_lemma_19
 -- name    : SweepingDesing.lemma_19
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:17:07.763064+00:00
 -- url     : https://prove2.me/theorems/86135c56-6851-4223-9043-b7b743bf4d50
 -- title:

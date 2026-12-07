@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ce.hex_bb.Def_BalancedKneser_AcceptsEF
 -- name    : BalancedKneser_AcceptsEF
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:43:48.1432+00:00
 -- url     : https://prove2.me/theorems/cebb0c30-0536-4866-b2b2-9e1ef3ff34dd
 -- title:

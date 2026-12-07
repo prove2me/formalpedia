@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9f.hex_d0.Def_CompNonlocal_ASP
 -- name    : CompNonlocal_ASP
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:43:08.401876+00:00
 -- url     : https://prove2.me/theorems/9fd036dd-7c31-4c00-86f8-e782dc5655fc
 -- title:

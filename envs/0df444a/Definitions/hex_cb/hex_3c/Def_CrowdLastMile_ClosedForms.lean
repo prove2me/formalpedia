@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_cb.hex_3c.Def_CrowdLastMile_ClosedForms
 -- name    : CrowdLastMile_ClosedForms
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T20:23:35.84359+00:00
 -- url     : https://prove2.me/theorems/cb3cfa6e-3137-4f41-8bd0-77d8efa5dce3
 -- title:

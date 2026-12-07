@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_65.hex_a2.Def_StochAutoreg_labelLaw
 -- name    : StochAutoreg_labelLaw
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:16:15.938567+00:00
 -- url     : https://prove2.me/theorems/65a29614-1eef-447b-b9ba-fa44ffcb3f86
 -- title:

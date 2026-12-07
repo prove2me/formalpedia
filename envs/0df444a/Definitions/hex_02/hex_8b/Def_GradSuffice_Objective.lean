@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_02.hex_8b.Def_GradSuffice_Objective
 -- name    : GradSuffice_Objective
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:18:19.776094+00:00
 -- url     : https://prove2.me/theorems/028b7dea-1767-4bbb-aa29-7397beb29e13
 -- title:

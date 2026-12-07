@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_b3.hex_5f.Thm_InfHorizonVP_bellman_principle
 -- name    : InfHorizonVP.bellman_principle
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:19:12.876108+00:00
 -- url     : https://prove2.me/theorems/b35fdcb9-a5b0-49a8-8f49-42e3997c96a5
 -- title:

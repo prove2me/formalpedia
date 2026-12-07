@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_32.Thm_GlobalTheory_T_hermitian_form_polynomial_in
 -- name    : GlobalTheory.T.hermitian_form_polynomial_in
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T05:18:18.740384+00:00
 -- url     : https://prove2.me/theorems/b5326a11-50f4-58b4-a52d-137d1b173355

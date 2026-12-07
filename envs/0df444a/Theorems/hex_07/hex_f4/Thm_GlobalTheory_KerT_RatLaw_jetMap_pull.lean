@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_f4.Thm_GlobalTheory_KerT_RatLaw_jetMap_pull
 -- name    : GlobalTheory.KerT.RatLaw.jetMap_pull
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-03T21:03:44.976737+00:00
 -- url     : https://prove2.me/theorems/07f4d87d-bf28-53a3-a5a9-bbe33d3da9f7

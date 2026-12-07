@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_cc.hex_e6.Def_QuantumKtSoI_Supplement_simLaw
 -- name    : QuantumKtSoI_Supplement_simLaw
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-22T04:32:35.51886+00:00
 -- url     : https://prove2.me/theorems/cce69607-f093-402d-abb3-536b6cceae6f
 -- title:

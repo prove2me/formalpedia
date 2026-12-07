@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_4b.hex_bc.Thm_DirTeleMC_lemma_B_2
 -- name    : DirTeleMC.lemma_B_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T11:33:50.785207+00:00
 -- url     : https://prove2.me/theorems/4bbc13ba-3efe-4c48-b9f3-9f3e7ade5627
 -- title:

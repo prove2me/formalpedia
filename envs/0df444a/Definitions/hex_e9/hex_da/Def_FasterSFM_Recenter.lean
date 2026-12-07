@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e9.hex_da.Def_FasterSFM_Recenter
 -- name    : FasterSFM_Recenter
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:35:39.168561+00:00
 -- url     : https://prove2.me/theorems/e9da98e9-1e1d-4458-b582-580632b76fdb
 -- title:

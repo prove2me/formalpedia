@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_59.hex_78.Def_UnionVolEst_goodVolume
 -- name    : UnionVolEst_goodVolume
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T08:04:33.427394+00:00
 -- url     : https://prove2.me/theorems/5978eee3-514c-4a7f-826f-24ad39f403a9
 -- title:

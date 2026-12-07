@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_b7.Thm_GlobalTheory_HolDS_raisingSpan_eq_span_words
 -- name    : GlobalTheory.HolDS.raisingSpan_eq_span_words
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:40:44.400394+00:00
 -- url     : https://prove2.me/theorems/95b718d4-eb3b-59b7-ab21-625b807cb7db

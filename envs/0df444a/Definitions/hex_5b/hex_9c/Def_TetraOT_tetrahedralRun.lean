@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5b.hex_9c.Def_TetraOT_tetrahedralRun
 -- name    : TetraOT_tetrahedralRun
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T22:26:35.488699+00:00
 -- url     : https://prove2.me/theorems/5b9c52c3-82a2-4fdf-97c7-a40e7d35f9ae
 -- title:

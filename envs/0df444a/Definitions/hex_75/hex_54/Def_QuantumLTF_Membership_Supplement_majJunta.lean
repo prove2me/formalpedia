@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_75.hex_54.Def_QuantumLTF_Membership_Supplement_majJunta
 -- name    : QuantumLTF_Membership_Supplement_majJunta
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T10:31:55.375821+00:00
 -- url     : https://prove2.me/theorems/7554eeb5-52db-4d49-9a69-ca469a736538
 -- title:

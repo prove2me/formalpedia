@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9c.hex_61.Def_MinrankTW_Supplement_thm7Input
 -- name    : MinrankTW_Supplement_thm7Input
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T13:06:05.520865+00:00
 -- url     : https://prove2.me/theorems/9c61b8f0-53ce-4311-97be-e968008180d7
 -- title:

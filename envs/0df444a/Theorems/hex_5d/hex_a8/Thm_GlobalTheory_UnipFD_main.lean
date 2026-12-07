@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_a8.Thm_GlobalTheory_UnipFD_main
 -- name    : GlobalTheory.UnipFD.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T03:39:47.615482+00:00
 -- url     : https://prove2.me/theorems/5da82dff-e9a4-53f3-92d5-b7ca2f460adf

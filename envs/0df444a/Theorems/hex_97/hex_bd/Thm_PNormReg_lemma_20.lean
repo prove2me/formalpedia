@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_97.hex_bd.Thm_PNormReg_lemma_20
 -- name    : PNormReg.lemma_20
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T05:41:32.914112+00:00
 -- url     : https://prove2.me/theorems/97bd4074-e4a0-459d-a963-062329f99853
 -- title:

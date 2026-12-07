@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_6a.hex_60.Thm_MMSDelta2_lemma_5_2
 -- name    : MMSDelta2.lemma_5_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:57:39.771315+00:00
 -- url     : https://prove2.me/theorems/6a60209c-952e-47c0-8bbc-16ce7ab41921
 -- title:

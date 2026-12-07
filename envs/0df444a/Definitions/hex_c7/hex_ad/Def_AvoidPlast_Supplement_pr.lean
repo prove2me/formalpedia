@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c7.hex_ad.Def_AvoidPlast_Supplement_pr
 -- name    : AvoidPlast_Supplement_pr
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T08:56:01.485069+00:00
 -- url     : https://prove2.me/theorems/c7ad8887-0d25-4a20-94f1-b01102b6efec
 -- title:

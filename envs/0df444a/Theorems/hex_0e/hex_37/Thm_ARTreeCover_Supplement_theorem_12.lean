@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_0e.hex_37.Thm_ARTreeCover_Supplement_theorem_12
 -- name    : ARTreeCover.Supplement.theorem_12
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T04:03:59.533518+00:00
 -- url     : https://prove2.me/theorems/0e37399e-5f92-4ab0-9a6c-3f05a7048f45
 -- title:

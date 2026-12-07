@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_cf.hex_60.Thm_RiskDistMDP_DPP_lemma_5_3
 -- name    : RiskDistMDP.DPP.lemma_5_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T21:01:08.564799+00:00
 -- url     : https://prove2.me/theorems/cf60a5b5-4fb9-4fca-9951-9aaabf8355b8
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_5f.Thm_GlobalTheory_ThetaSiegelRat_stab_blocks
 -- name    : GlobalTheory.ThetaSiegelRat.stab_blocks
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:15:51.472695+00:00
 -- url     : https://prove2.me/theorems/765fd464-ae75-5c7f-b4c7-40737a35495a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_f6.Thm_GlobalTheory_GalOne_PhaseAt_toG_minorP
 -- name    : GlobalTheory.GalOne.PhaseAt.toG_minorP
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:37:50.424616+00:00
 -- url     : https://prove2.me/theorems/35f6f654-7ef6-5f2f-8d84-48d2d766a3ed

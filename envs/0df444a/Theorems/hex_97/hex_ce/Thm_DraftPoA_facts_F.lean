@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_97.hex_ce.Thm_DraftPoA_facts_F
 -- name    : DraftPoA.facts_F
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T11:38:57.856227+00:00
 -- url     : https://prove2.me/theorems/97cefcd6-2916-4e06-9021-b56de082ef41
 -- title:

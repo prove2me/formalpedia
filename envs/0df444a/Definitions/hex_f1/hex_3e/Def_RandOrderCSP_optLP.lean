@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f1.hex_3e.Def_RandOrderCSP_optLP
 -- name    : RandOrderCSP_optLP
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:07:59.988708+00:00
 -- url     : https://prove2.me/theorems/f13e040c-4ee3-40bb-b141-60f10aa0fe1f
 -- title:

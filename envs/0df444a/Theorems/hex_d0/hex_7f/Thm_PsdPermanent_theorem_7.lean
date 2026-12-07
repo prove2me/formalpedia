@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_d0.hex_7f.Thm_PsdPermanent_theorem_7
 -- name    : PsdPermanent.theorem_7
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:33:43.219708+00:00
 -- url     : https://prove2.me/theorems/d07f8e1c-fe35-41d1-95ea-4645c8eb0a4b
 -- title:

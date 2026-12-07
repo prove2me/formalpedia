@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5d.hex_3f.Def_NoisyOWMPC_Negligible
 -- name    : NoisyOWMPC_Negligible
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T07:38:23.599942+00:00
 -- url     : https://prove2.me/theorems/5d3fe9d0-27a2-4ddc-b3f9-ed4e2828a76c
 -- title:

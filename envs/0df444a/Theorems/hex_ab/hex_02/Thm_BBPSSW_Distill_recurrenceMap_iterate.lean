@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ab.hex_02.Thm_BBPSSW_Distill_recurrenceMap_iterate
 -- name    : BBPSSW.Distill.recurrenceMap_iterate
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T03:16:15.647555+00:00
 -- url     : https://prove2.me/theorems/ab02a2bf-ac0f-4330-b975-1ab78228bcde
 -- title:

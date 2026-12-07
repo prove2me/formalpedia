@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_e4.Thm_GlobalTheory_DoubledPlaneEmb_coef_mul_Ua
 -- name    : GlobalTheory.DoubledPlaneEmb.coef_mul_Ua
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:29:35.536279+00:00
 -- url     : https://prove2.me/theorems/8ee413f6-be58-5cd9-b4af-cd01e8186f46

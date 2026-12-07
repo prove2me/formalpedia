@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e9.hex_48.Def_RainsSep_Distill_AchievableSepRate
 -- name    : RainsSep_Distill_AchievableSepRate
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T15:57:33.842839+00:00
 -- url     : https://prove2.me/theorems/e948447c-53f0-4cfd-8bde-04cd9ef96b47
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f8.hex_a8.Thm_GlobalTheory_RealisationValues_Proportional_mem_range_of_valV_le_one
 -- name    : GlobalTheory.RealisationValues.Proportional.mem_range_of_valV_le_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:16:34.750259+00:00
 -- url     : https://prove2.me/theorems/f8a885e4-37c5-5cdb-beaa-cf2f69a6f5d4

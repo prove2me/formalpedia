@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_05.hex_5b.Def_AvgCostLP_Policy
 -- name    : AvgCostLP_Policy
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:28:21.815507+00:00
 -- url     : https://prove2.me/theorems/055b5041-2b71-4cf6-847c-810ef5c4031d
 -- title:

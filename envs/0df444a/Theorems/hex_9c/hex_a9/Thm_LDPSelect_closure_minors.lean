@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_9c.hex_a9.Thm_LDPSelect_closure_minors
 -- name    : LDPSelect.closure_minors
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T15:56:04.27924+00:00
 -- url     : https://prove2.me/theorems/9ca9c050-575a-47ed-8efb-47ea0876ad7f
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_b1.hex_74.Thm_RobustCtxPricing_definition_3_2_median_exists
 -- name    : RobustCtxPricing.definition_3_2_median_exists
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T23:58:53.13221+00:00
 -- url     : https://prove2.me/theorems/b174904e-071b-418a-80bf-112f5b9554f4
 -- title:

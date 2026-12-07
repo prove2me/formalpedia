@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_04.Thm_GlobalTheory_WittBoundSkew_le_of_isotropic_sig
 -- name    : GlobalTheory.WittBoundSkew.le_of_isotropic_sig
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:21:54.929409+00:00
 -- url     : https://prove2.me/theorems/88041c66-6e32-5873-9045-7f6273a3baea

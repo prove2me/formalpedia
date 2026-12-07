@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_96.hex_c3.Def_RobersonCx_InCl
 -- name    : RobersonCx_InCl
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T23:12:31.915328+00:00
 -- url     : https://prove2.me/theorems/96c39d98-8717-424b-bb06-2a905078ad88
 -- title:

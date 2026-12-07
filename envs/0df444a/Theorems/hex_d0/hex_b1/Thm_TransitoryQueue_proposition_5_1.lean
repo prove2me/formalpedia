@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_d0.hex_b1.Thm_TransitoryQueue_proposition_5_1
 -- name    : TransitoryQueue.proposition_5_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:00:25.754008+00:00
 -- url     : https://prove2.me/theorems/d0b17737-e871-4d03-aba2-af4cd293fde8
 -- title:

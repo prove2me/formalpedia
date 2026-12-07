@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_96.hex_82.Def_UCalibDirichlet_Supplement_IsRegVarSeq
 -- name    : UCalibDirichlet_Supplement_IsRegVarSeq
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T04:11:09.674266+00:00
 -- url     : https://prove2.me/theorems/96826f10-a515-45df-9f4f-83688666b269
 -- title:

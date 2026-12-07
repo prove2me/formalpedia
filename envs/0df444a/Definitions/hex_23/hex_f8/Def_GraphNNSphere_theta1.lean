@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_23.hex_f8.Def_GraphNNSphere_theta1
 -- name    : GraphNNSphere_theta1
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T06:42:26.910877+00:00
 -- url     : https://prove2.me/theorems/23f81b9f-eaf9-4c04-932c-14f73f42ad07
 -- title:

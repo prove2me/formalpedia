@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_9f.Thm_GlobalTheory_ThK_PlaneCo_Rat_planeT_incM
 -- name    : GlobalTheory.ThK.PlaneCo.Rat.planeT_incM
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:12:37.375082+00:00
 -- url     : https://prove2.me/theorems/489f0843-8813-5cf7-9d70-cf5e53074a44

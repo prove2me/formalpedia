@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_8f.hex_c5.Thm_FracTruthSched_Supplement_theorem_3
 -- name    : FracTruthSched.Supplement.theorem_3
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T21:17:30.190799+00:00
 -- url     : https://prove2.me/theorems/8fc56fab-fb24-4dc1-a90b-db5f093d865f
 -- title:

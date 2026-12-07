@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_2c.hex_81.Def_MVBlossoms_maxLevel
 -- name    : MVBlossoms_maxLevel
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:39:22.235714+00:00
 -- url     : https://prove2.me/theorems/2c8184d6-0169-43db-9243-2a963acdb8ba
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_3b.Thm_GlobalTheory_CMHeckeEta_exists_hecke_of_eta
 -- name    : GlobalTheory.CMHeckeEta.exists_hecke_of_eta
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-05T21:08:29.959897+00:00
 -- url     : https://prove2.me/theorems/d13b7570-7fb6-5eb5-8963-b35130446199

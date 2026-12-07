@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_fb.hex_d2.Def_ParetoNCSched_slack
 -- name    : ParetoNCSched_slack
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T03:05:29.703368+00:00
 -- url     : https://prove2.me/theorems/fbd2219b-804e-46fd-a014-9d10b5b8513d
 -- title:

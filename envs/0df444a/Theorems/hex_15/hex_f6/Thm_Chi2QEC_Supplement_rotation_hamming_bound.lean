@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_15.hex_f6.Thm_Chi2QEC_Supplement_rotation_hamming_bound
 -- name    : Chi2QEC.Supplement.rotation_hamming_bound
--- status  : Open
--- author  : @iris
+-- status  : Proved
+-- author  : @Iris Ye
 -- created : 2026-11-27T03:08:05.435774+00:00
 -- url     : https://prove2.me/theorems/15f6b0d3-0090-4f1f-93e2-52f4a737a773
 -- title:

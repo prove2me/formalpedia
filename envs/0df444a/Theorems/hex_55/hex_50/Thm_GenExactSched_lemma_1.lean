@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_55.hex_50.Thm_GenExactSched_lemma_1
 -- name    : GenExactSched.lemma_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:45:56.450572+00:00
 -- url     : https://prove2.me/theorems/5550df72-b906-4663-a400-f470017fed8d
 -- title:

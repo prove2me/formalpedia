@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_eb.hex_8c.Def_DerandSq_NCPoly_eval
 -- name    : DerandSq_NCPoly_eval
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T06:01:45.472787+00:00
 -- url     : https://prove2.me/theorems/eb8c25e6-d498-44d2-befe-d5b0756cdbd7
 -- title:

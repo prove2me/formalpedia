@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_a1.Thm_GlobalTheory_FlipRun_exists_classes_path
 -- name    : GlobalTheory.FlipRun.exists_classes_path
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:38:06.255795+00:00
 -- url     : https://prove2.me/theorems/b5a13d73-6b56-5024-bb32-e2e66bda5687

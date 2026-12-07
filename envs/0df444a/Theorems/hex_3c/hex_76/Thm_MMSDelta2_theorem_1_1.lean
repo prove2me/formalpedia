@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_3c.hex_76.Thm_MMSDelta2_theorem_1_1
 -- name    : MMSDelta2.theorem_1_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:59:25.660202+00:00
 -- url     : https://prove2.me/theorems/3c76ed5a-9f61-4297-b28e-4a81c690198e
 -- title:

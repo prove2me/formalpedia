@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ea.hex_0f.Def_FirstOrderFG_indepNumber
 -- name    : FirstOrderFG_indepNumber
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:44:31.911384+00:00
 -- url     : https://prove2.me/theorems/ea0f80e6-fa5e-4a58-8e8a-5ad6414fc28d
 -- title:

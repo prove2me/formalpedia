@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_a6.Thm_GlobalTheory_LeviRatHerm_det_low_ne_zero
 -- name    : GlobalTheory.LeviRatHerm.det_low_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:35:19.294564+00:00
 -- url     : https://prove2.me/theorems/6ba616f3-54d5-540e-be51-371e59bcbeb2

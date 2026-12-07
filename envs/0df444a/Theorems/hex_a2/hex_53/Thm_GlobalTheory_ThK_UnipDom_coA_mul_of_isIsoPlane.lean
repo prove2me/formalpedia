@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_53.Thm_GlobalTheory_ThK_UnipDom_coA_mul_of_isIsoPlane
 -- name    : GlobalTheory.ThK.UnipDom.coA_mul_of_isIsoPlane
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:13:23.095475+00:00
 -- url     : https://prove2.me/theorems/a253dc84-d63d-5f4c-926e-8e18b130a5ae

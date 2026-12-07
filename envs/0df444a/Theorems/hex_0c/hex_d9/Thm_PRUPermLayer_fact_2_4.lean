@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_0c.hex_d9.Thm_PRUPermLayer_fact_2_4
 -- name    : PRUPermLayer.fact_2_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T07:27:56.167418+00:00
 -- url     : https://prove2.me/theorems/0cd9726c-0654-433c-9be0-dfc64f8a0515
 -- title:

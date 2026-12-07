@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_e0.Thm_GlobalTheory_T_pureTensor_linear_in_factor_and_heisenbergDeriv_real
 -- name    : GlobalTheory.T.pureTensor_linear_in_factor_and_heisenbergDeriv_real
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-05T22:47:39.830097+00:00
 -- url     : https://prove2.me/theorems/85e0ab17-e2d2-5a0c-a9c2-579b94ad5cce

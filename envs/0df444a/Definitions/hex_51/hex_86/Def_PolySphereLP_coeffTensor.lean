@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_51.hex_86.Def_PolySphereLP_coeffTensor
 -- name    : PolySphereLP_coeffTensor
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:57:19.827917+00:00
 -- url     : https://prove2.me/theorems/5186b4e5-7cd4-438c-b3e7-46a5ecd16861
 -- title:

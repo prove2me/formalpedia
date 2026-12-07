@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_6b.hex_8f.Def_FTPLLinBandit_FTPLRun_thetaHat
 -- name    : FTPLLinBandit_FTPLRun_thetaHat
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T00:08:10.577035+00:00
 -- url     : https://prove2.me/theorems/6b8fcfb4-ffd7-4283-a0a9-0ed084f1518e
 -- title:

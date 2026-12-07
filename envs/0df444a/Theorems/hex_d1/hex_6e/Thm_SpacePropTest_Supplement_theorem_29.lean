@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_d1.hex_6e.Thm_SpacePropTest_Supplement_theorem_29
 -- name    : SpacePropTest.Supplement.theorem_29
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T01:42:53.634043+00:00
 -- url     : https://prove2.me/theorems/d16e2230-f75c-4f89-9243-3990407aa057
 -- title:

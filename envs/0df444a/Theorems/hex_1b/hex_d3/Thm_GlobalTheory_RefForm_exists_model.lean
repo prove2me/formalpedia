@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_d3.Thm_GlobalTheory_RefForm_exists_model
 -- name    : GlobalTheory.RefForm.exists_model
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-05T21:09:21.991237+00:00
 -- url     : https://prove2.me/theorems/1bd38996-b234-5fd5-8c19-abc887aa2c86

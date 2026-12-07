@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_36.hex_0c.Def_SATotalCoeffLB_Supplement_DependsOnAtMostFromW
 -- name    : SATotalCoeffLB_Supplement_DependsOnAtMostFromW
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T03:31:20.579505+00:00
 -- url     : https://prove2.me/theorems/360c6411-c6e5-47b2-8c94-a0522052b3f8
 -- title:

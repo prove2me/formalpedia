@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_95.hex_ac.Def_PlatformCournot_IsNash
 -- name    : PlatformCournot_IsNash
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:24:59.745251+00:00
 -- url     : https://prove2.me/theorems/95acf87d-595f-4907-854c-35fc73c93930
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_f9.hex_d9.Thm_TwoConnSS_display_29_30
 -- name    : TwoConnSS.display_29_30
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T04:48:38.014195+00:00
 -- url     : https://prove2.me/theorems/f9d9a084-4200-48ef-86e4-01647c122310
 -- title:

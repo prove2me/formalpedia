@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d0.hex_5f.Def_SingleOrSample_swr
 -- name    : SingleOrSample_swr
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T20:46:38.504482+00:00
 -- url     : https://prove2.me/theorems/d05f657b-0626-4870-925a-53c65b6cdcbd
 -- title:

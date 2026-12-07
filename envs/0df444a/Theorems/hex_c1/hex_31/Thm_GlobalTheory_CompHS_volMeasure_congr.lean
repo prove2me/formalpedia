@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_31.Thm_GlobalTheory_CompHS_volMeasure_congr
 -- name    : GlobalTheory.CompHS.volMeasure_congr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:38:15.398462+00:00
 -- url     : https://prove2.me/theorems/c13106bc-6e41-510d-a0f3-84061a6f8d4c

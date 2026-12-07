@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_1d.hex_2d.Def_BauerleRiederMDP_FiniteHorizon_Vpi
 -- name    : BauerleRiederMDP_FiniteHorizon_Vpi
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:25:08.189003+00:00
 -- url     : https://prove2.me/theorems/1d2ddf9e-983c-455c-af20-bacfce4978ab
 -- title:

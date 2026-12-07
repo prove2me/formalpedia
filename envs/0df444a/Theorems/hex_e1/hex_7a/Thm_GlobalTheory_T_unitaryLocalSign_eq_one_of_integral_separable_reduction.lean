@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_7a.Thm_GlobalTheory_T_unitaryLocalSign_eq_one_of_integral_separable_reduction
 -- name    : GlobalTheory.T.unitaryLocalSign_eq_one_of_integral_separable_reduction
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:10:29.620313+00:00
 -- url     : https://prove2.me/theorems/e17a26be-91ae-5152-be07-a8fbeee5f69f

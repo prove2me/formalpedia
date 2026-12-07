@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_59.hex_96.Def_PSDPolyApprox_prob
 -- name    : PSDPolyApprox_prob
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T07:49:53.702983+00:00
 -- url     : https://prove2.me/theorems/5996d7be-16bd-4d68-84d8-1ff8093c123a
 -- title:

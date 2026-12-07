@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_9e.hex_d7.Thm_TiltedCvx_theorem_13
 -- name    : TiltedCvx.theorem_13
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:43:21.838995+00:00
 -- url     : https://prove2.me/theorems/9ed7d02f-a790-4043-921e-640a477c01f7
 -- title:

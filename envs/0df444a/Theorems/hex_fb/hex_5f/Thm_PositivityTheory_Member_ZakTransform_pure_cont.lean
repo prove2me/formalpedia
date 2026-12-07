@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_5f.Thm_PositivityTheory_Member_ZakTransform_pure_cont
 -- name    : PositivityTheory.Member.ZakTransform.pure_cont
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:40:01.661051+00:00
 -- url     : https://prove2.me/theorems/fb5f21aa-34b6-5aad-b3b0-e5067fdcd86d

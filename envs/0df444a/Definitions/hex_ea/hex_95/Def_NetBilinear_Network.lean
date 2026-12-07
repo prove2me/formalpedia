@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ea.hex_95.Def_NetBilinear_Network
 -- name    : NetBilinear_Network
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:41:10.611867+00:00
 -- url     : https://prove2.me/theorems/ea955f6a-1013-4d99-ae01-526a1d00ef6c
 -- title:

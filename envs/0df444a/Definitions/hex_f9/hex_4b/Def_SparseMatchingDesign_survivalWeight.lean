@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f9.hex_4b.Def_SparseMatchingDesign_survivalWeight
 -- name    : SparseMatchingDesign_survivalWeight
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:14:36.343504+00:00
 -- url     : https://prove2.me/theorems/f94b6c48-6ecb-4644-b833-c11f37d671e2
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_70.hex_c6.Thm_DecDepSO_eq_7_5
 -- name    : DecDepSO.eq_7_5
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:17:10.03201+00:00
 -- url     : https://prove2.me/theorems/70c6277a-b902-4fe9-9da0-cecaa6ff775a
 -- title:

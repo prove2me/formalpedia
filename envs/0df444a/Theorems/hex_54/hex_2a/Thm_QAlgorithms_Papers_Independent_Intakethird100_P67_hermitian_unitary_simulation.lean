@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_2a.Thm_QAlgorithms_Papers_Independent_Intakethird100_P67_hermitian_unitary_simulation
 -- name    : QAlgorithms.Papers.Independent.Intakethird100.P67.hermitian_unitary_simulation
--- status  : Open
+-- status  : Proved
 -- author  : @Gohan
 -- created : 2026-11-01T08:59:44.959588+00:00
 -- url     : https://prove2.me/theorems/542aa716-479b-4f18-88d9-a275314c3d89

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_06.hex_6a.Def_OnlineSaddlePoint_cumPayoff
 -- name    : OnlineSaddlePoint_cumPayoff
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:12:13.331907+00:00
 -- url     : https://prove2.me/theorems/066a7fce-a912-42dd-a5ec-3d6bd0859509
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_10.hex_e4.Thm_PopularMixed_theorem_4_1
 -- name    : PopularMixed.theorem_4_1
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T18:55:35.126979+00:00
 -- url     : https://prove2.me/theorems/10e4f4b3-6078-4bd4-a208-b37888e47600
 -- title:

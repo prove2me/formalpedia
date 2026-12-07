@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_88.hex_16.Def_IndefPOMFG_Riccati
 -- name    : IndefPOMFG_Riccati
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:14:22.297017+00:00
 -- url     : https://prove2.me/theorems/881694d8-a75d-4f69-93e6-2faa2e1cda4d
 -- title:

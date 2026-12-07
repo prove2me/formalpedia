@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c7.hex_51.Def_DelayedGamesMAO_Supplement_boldRounds
 -- name    : DelayedGamesMAO_Supplement_boldRounds
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T03:51:08.950191+00:00
 -- url     : https://prove2.me/theorems/c751d105-7029-49b6-8205-398f099b4a02
 -- title:

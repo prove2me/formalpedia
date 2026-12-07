@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_60.hex_5b.Thm_KMeansTaper_theorem_F_1
 -- name    : KMeansTaper.theorem_F_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T17:06:39.38122+00:00
 -- url     : https://prove2.me/theorems/605be79f-f326-4c03-9c7e-d5b69bf062dc
 -- title:

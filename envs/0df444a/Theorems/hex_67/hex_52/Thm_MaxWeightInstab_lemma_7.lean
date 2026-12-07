@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_67.hex_52.Thm_MaxWeightInstab_lemma_7
 -- name    : MaxWeightInstab.lemma_7
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:19:11.73532+00:00
 -- url     : https://prove2.me/theorems/67528af4-70ee-4f62-9f60-9faf68c82183
 -- title:

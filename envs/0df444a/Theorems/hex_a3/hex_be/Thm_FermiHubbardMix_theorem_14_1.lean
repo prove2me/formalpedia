@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_a3.hex_be.Thm_FermiHubbardMix_theorem_14_1
 -- name    : FermiHubbardMix.theorem_14_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:36:07.303809+00:00
 -- url     : https://prove2.me/theorems/a3bebf26-ad83-40fc-86d2-d6a909528b5f
 -- title:

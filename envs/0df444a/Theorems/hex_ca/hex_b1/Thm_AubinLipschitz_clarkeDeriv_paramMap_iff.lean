@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ca.hex_b1.Thm_AubinLipschitz_clarkeDeriv_paramMap_iff
 -- name    : AubinLipschitz.clarkeDeriv_paramMap_iff
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T18:52:04.17976+00:00
 -- url     : https://prove2.me/theorems/cab12689-8519-465f-81ac-0f3f4495fac6
 -- title:

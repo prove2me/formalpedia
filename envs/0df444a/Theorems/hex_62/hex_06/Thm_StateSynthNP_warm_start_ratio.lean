@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_62.hex_06.Thm_StateSynthNP_warm_start_ratio
 -- name    : StateSynthNP.warm_start_ratio
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-12T06:48:47.589818+00:00
 -- url     : https://prove2.me/theorems/62064160-dd8e-4b30-8c5f-a45d38999936
 -- title:

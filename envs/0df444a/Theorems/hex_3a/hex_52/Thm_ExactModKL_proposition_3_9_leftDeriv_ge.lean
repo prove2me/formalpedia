@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_3a.hex_52.Thm_ExactModKL_proposition_3_9_leftDeriv_ge
 -- name    : ExactModKL.proposition_3_9_leftDeriv_ge
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T07:57:36.932965+00:00
 -- url     : https://prove2.me/theorems/3a527087-2cef-4ad4-b1e6-543eb7fca934
 -- title:

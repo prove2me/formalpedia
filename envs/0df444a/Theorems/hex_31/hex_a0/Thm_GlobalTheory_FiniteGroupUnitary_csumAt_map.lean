@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_a0.Thm_GlobalTheory_FiniteGroupUnitary_csumAt_map
 -- name    : GlobalTheory.FiniteGroupUnitary.csumAt_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:38:20.393564+00:00
 -- url     : https://prove2.me/theorems/31a07324-02b6-520b-a64e-ab32eb12075a

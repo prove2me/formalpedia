@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_5e.Thm_GlobalTheory_SplitAnnF_exists_finset_ann_le
 -- name    : GlobalTheory.SplitAnnF.exists_finset_ann_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T07:18:44.983674+00:00
 -- url     : https://prove2.me/theorems/1f5ee8da-da63-5260-aaff-ff287516a4d4

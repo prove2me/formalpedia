@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_36.hex_c0.Thm_FuchsThesis_Coding_theorem_2_8
 -- name    : FuchsThesis.Coding.theorem_2_8
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T15:22:27.037978+00:00
 -- url     : https://prove2.me/theorems/36c035c3-2e27-4006-a58d-640f86b47cae
 -- title:

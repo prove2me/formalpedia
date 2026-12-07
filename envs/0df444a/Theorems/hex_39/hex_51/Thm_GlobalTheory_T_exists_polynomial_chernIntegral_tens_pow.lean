@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_51.Thm_GlobalTheory_T_exists_polynomial_chernIntegral_tens_pow
 -- name    : GlobalTheory.T.exists_polynomial_chernIntegral_tens_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:05:25.823928+00:00
 -- url     : https://prove2.me/theorems/39516d25-f9c5-5033-841f-7a72ea5b72e2

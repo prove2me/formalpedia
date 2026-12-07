@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d0.hex_1d.Def_RepairSched_Model_invWork
 -- name    : RepairSched_Model_invWork
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:45:51.00438+00:00
 -- url     : https://prove2.me/theorems/d01d7203-a768-49f7-9d43-9050f0d8718d
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_d7.hex_35.Thm_OfflineRLFastRates_b0_bound
 -- name    : OfflineRLFastRates.b0_bound
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:27:39.79993+00:00
 -- url     : https://prove2.me/theorems/d73539a8-f90d-44aa-bbe5-7a44c090c88b
 -- title:

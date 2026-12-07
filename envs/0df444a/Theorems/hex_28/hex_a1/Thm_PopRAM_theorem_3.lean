@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_28.hex_a1.Thm_PopRAM_theorem_3
 -- name    : PopRAM.theorem_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T03:28:59.406201+00:00
 -- url     : https://prove2.me/theorems/28a19161-9e50-4af6-963c-7939ec8a091b
 -- title:

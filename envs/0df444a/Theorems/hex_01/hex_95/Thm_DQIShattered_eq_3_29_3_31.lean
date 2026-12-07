@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_01.hex_95.Thm_DQIShattered_eq_3_29_3_31
 -- name    : DQIShattered.eq_3_29_3_31
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T20:29:23.16612+00:00
 -- url     : https://prove2.me/theorems/0195724b-ac43-4eff-b7f8-026750986926
 -- title:

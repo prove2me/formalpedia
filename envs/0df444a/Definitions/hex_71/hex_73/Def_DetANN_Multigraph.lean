@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_71.hex_73.Def_DetANN_Multigraph
 -- name    : DetANN_Multigraph
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:25:47.970892+00:00
 -- url     : https://prove2.me/theorems/717317b5-2f3e-406f-8077-685277267eaf
 -- title:

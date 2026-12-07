@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_6f.hex_f0.Thm_PConeEB_exposing_vector
 -- name    : PConeEB.exposing_vector
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:34:18.07454+00:00
 -- url     : https://prove2.me/theorems/6ff0d488-18a6-47ee-a77f-2fcd3df85b5e
 -- title:

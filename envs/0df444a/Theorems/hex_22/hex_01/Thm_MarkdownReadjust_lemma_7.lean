@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_22.hex_01.Thm_MarkdownReadjust_lemma_7
 -- name    : MarkdownReadjust.lemma_7
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:13:46.837228+00:00
 -- url     : https://prove2.me/theorems/2201a85c-ed9f-4c6d-8570-ca1a8559aae8
 -- title:

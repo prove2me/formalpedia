@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_2b.hex_0e.Thm_NonlocalFK_eq_A_16
 -- name    : NonlocalFK.eq_A_16
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:44:38.230025+00:00
 -- url     : https://prove2.me/theorems/2b0e14a5-ff53-4a64-bf57-72eb40a4d5f5
 -- title:

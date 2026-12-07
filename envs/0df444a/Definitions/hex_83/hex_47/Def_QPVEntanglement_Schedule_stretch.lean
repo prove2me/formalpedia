@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_83.hex_47.Def_QPVEntanglement_Schedule_stretch
 -- name    : QPVEntanglement_Schedule_stretch
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-11T08:30:24.410053+00:00
 -- url     : https://prove2.me/theorems/83472467-e479-4f6d-9533-233271255bef
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_63.hex_72.Def_IterRoundDet_Relaxation
 -- name    : IterRoundDet_Relaxation
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T15:53:22.215201+00:00
 -- url     : https://prove2.me/theorems/6372ea1c-5e60-484a-b263-6c13053340fa
 -- title:

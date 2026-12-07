@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_18.hex_b0.Def_FASTournament_IsFAS
 -- name    : FASTournament_IsFAS
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:32:22.275382+00:00
 -- url     : https://prove2.me/theorems/18b0e2f2-9958-490f-8c19-eaf71d72f5ef
 -- title:

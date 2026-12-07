@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_13.hex_e0.Thm_EffRobustLearn_Supplement_theorem_4_10
 -- name    : EffRobustLearn.Supplement.theorem_4_10
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T10:20:24.323881+00:00
 -- url     : https://prove2.me/theorems/13e02175-daa2-4eba-93d6-0c09b48e3753
 -- title:

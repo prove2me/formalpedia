@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_5a.hex_4c.Thm_SubmodOrder_large_singleton_case
 -- name    : SubmodOrder.large_singleton_case
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:38:48.898394+00:00
 -- url     : https://prove2.me/theorems/5a4c645b-fae8-4406-b8fa-9b3c707f12f6
 -- title:

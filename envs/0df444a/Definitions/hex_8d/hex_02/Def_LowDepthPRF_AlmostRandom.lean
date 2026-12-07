@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_8d.hex_02.Def_LowDepthPRF_AlmostRandom
 -- name    : LowDepthPRF_AlmostRandom
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:36:37.547312+00:00
 -- url     : https://prove2.me/theorems/8d02d838-f2f8-496d-af9b-f42ae7f9604e
 -- title:

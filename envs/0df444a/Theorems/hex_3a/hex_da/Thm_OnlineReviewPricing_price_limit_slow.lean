@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_3a.hex_da.Thm_OnlineReviewPricing_price_limit_slow
 -- name    : OnlineReviewPricing.price_limit_slow
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T04:28:37.007641+00:00
 -- url     : https://prove2.me/theorems/3adac587-f88b-45f7-bb66-b10bab121110
 -- title:

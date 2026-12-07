@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_89.hex_9e.Def_PersuadeFly_IsRai
 -- name    : PersuadeFly_IsRai
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:31:26.354375+00:00
 -- url     : https://prove2.me/theorems/899eb800-0ee9-4004-8237-6c44fcbc47dc
 -- title:

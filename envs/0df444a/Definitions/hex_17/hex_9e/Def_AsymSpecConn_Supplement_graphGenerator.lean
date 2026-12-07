@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_17.hex_9e.Def_AsymSpecConn_Supplement_graphGenerator
 -- name    : AsymSpecConn_Supplement_graphGenerator
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-17T01:21:16.679304+00:00
 -- url     : https://prove2.me/theorems/179eebe9-da87-40c4-966e-3e32af08b851
 -- title:

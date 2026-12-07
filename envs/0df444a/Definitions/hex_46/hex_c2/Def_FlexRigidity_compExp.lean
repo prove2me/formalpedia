@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_46.hex_c2.Def_FlexRigidity_compExp
 -- name    : FlexRigidity_compExp
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:18:35.027592+00:00
 -- url     : https://prove2.me/theorems/46c251e4-80de-4656-9407-5dde4f26df7f
 -- title:

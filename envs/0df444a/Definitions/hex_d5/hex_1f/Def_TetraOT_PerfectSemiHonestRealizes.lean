@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d5.hex_1f.Def_TetraOT_PerfectSemiHonestRealizes
 -- name    : TetraOT_PerfectSemiHonestRealizes
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T22:25:06.275074+00:00
 -- url     : https://prove2.me/theorems/d51f77d5-4cd7-429b-a373-ddaba9067b47
 -- title:

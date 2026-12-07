@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ea.hex_97.Def_AgnosticTNS_decodeMat
 -- name    : AgnosticTNS_decodeMat
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T16:36:03.065735+00:00
 -- url     : https://prove2.me/theorems/ea97afd2-d116-414a-b128-6fbb3149e434
 -- title:

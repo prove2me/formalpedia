@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_88.hex_c0.Def_RiskStopTC_IsStopTimeFrom
 -- name    : RiskStopTC_IsStopTimeFrom
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:34:23.981414+00:00
 -- url     : https://prove2.me/theorems/88c01dd9-7ab7-4006-811c-478dcac43bb7
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_8f.hex_73.Thm_KallMayerSLP_ProbConstr_eq_2_13
 -- name    : KallMayerSLP.ProbConstr.eq_2_13
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:12:06.697002+00:00
 -- url     : https://prove2.me/theorems/8f733f17-f0f4-4f0b-8059-522c1b2a0c3b
 -- title:

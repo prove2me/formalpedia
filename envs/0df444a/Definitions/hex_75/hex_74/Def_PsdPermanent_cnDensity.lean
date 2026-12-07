@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_75.hex_74.Def_PsdPermanent_cnDensity
 -- name    : PsdPermanent_cnDensity
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:30:46.240681+00:00
 -- url     : https://prove2.me/theorems/7574235b-ca90-4799-9831-62457ceab66f
 -- title:

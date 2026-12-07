@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_87.hex_04.Def_NetServicePricing_consumption
 -- name    : NetServicePricing_consumption
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:37:07.536097+00:00
 -- url     : https://prove2.me/theorems/87043ffc-9a0b-4fd9-9c97-ce136f9169f3
 -- title:

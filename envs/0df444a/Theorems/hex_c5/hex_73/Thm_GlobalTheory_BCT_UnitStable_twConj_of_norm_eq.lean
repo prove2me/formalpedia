@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_73.Thm_GlobalTheory_BCT_UnitStable_twConj_of_norm_eq
 -- name    : GlobalTheory.BCT.UnitStable.twConj_of_norm_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:21:24.19216+00:00
 -- url     : https://prove2.me/theorems/c57309d5-d7b5-56b1-95e0-f2df08fe0bbf

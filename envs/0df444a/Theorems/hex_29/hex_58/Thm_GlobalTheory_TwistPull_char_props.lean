@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_58.Thm_GlobalTheory_TwistPull_char_props
 -- name    : GlobalTheory.TwistPull.char_props
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:21:31.652483+00:00
 -- url     : https://prove2.me/theorems/2958ae66-65f2-5af2-b199-61e118f95a02

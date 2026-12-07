@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_47.hex_9a.Def_CongestionTaxes_poissonValue
 -- name    : CongestionTaxes_poissonValue
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T13:31:45.356711+00:00
 -- url     : https://prove2.me/theorems/479af170-11e3-4b73-81d3-3e9b1b575eb8
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ad.hex_8c.Def_SurrogateOps_Supplement_VecHessAccAt
 -- name    : SurrogateOps_Supplement_VecHessAccAt
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-27T00:37:10.565257+00:00
 -- url     : https://prove2.me/theorems/ad8c220e-59b7-5b50-99b1-3ecac9daa6ae
 -- title:

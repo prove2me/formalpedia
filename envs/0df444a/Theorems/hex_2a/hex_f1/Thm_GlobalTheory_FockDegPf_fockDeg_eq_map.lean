@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_f1.Thm_GlobalTheory_FockDegPf_fockDeg_eq_map
 -- name    : GlobalTheory.FockDegPf.fockDeg_eq_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T07:41:36.17048+00:00
 -- url     : https://prove2.me/theorems/2af1e57a-c055-55cb-924c-8b88c61394af

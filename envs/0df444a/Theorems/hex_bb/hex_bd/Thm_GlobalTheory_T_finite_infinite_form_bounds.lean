@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_bd.Thm_GlobalTheory_T_finite_infinite_form_bounds
 -- name    : GlobalTheory.T.finite_infinite_form_bounds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T07:46:55.088662+00:00
 -- url     : https://prove2.me/theorems/bbbd7929-9f19-5241-a202-d6c93109e35b

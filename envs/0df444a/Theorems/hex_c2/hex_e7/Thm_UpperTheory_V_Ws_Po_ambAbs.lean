@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_e7.Thm_UpperTheory_V_Ws_Po_ambAbs
 -- name    : UpperTheory.V.Ws.Po.ambAbs
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:37:36.440335+00:00
 -- url     : https://prove2.me/theorems/c2e7931f-b377-5e2c-b093-b3406fe3d321

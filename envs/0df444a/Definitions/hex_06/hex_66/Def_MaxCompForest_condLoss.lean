@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_06.hex_66.Def_MaxCompForest_condLoss
 -- name    : MaxCompForest_condLoss
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T06:34:01.976844+00:00
 -- url     : https://prove2.me/theorems/06663789-838c-4d2a-b6e5-8d46d365eae9
 -- title:

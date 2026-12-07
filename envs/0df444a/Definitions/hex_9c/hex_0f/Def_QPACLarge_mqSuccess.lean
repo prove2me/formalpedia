@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9c.hex_0f.Def_QPACLarge_mqSuccess
 -- name    : QPACLarge_mqSuccess
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:05:25.828434+00:00
 -- url     : https://prove2.me/theorems/9c0f4ef0-a4df-43c7-8076-914430706ec9
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_94.hex_e2.Def_ReplicableDecisions_forcedDist
 -- name    : ReplicableDecisions_forcedDist
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:01:16.531048+00:00
 -- url     : https://prove2.me/theorems/94e2a201-7d28-468d-93c2-5be47d60a4e4
 -- title:

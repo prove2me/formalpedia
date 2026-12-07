@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_f1.hex_5e.Thm_RedundancyHT_theorem_2
 -- name    : RedundancyHT.theorem_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:29:24.985194+00:00
 -- url     : https://prove2.me/theorems/f15e3f20-3d4b-406a-bff7-89832bedc7d5
 -- title:

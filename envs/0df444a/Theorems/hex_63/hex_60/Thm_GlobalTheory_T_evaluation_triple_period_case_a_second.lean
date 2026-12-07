@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_60.Thm_GlobalTheory_T_evaluation_triple_period_case_a_second
 -- name    : GlobalTheory.T.evaluation_triple_period_case_a_second
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T07:31:52.0105+00:00
 -- url     : https://prove2.me/theorems/6360e387-f110-5ccc-aae8-33d93a286c08

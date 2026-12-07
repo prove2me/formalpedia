@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_53.hex_6c.Thm_FoundationsRL_OnlineLearning_eq_1_33
 -- name    : FoundationsRL.OnlineLearning.eq_1_33
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:19:43.167518+00:00
 -- url     : https://prove2.me/theorems/536cf670-b2a9-407f-a4a4-5b19c6b94624
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d4.hex_f2.Def_WildeQIT_AFW_traceMiddle
 -- name    : WildeQIT_AFW_traceMiddle
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T18:35:59.733224+00:00
 -- url     : https://prove2.me/theorems/d4f2bf5f-9f26-463f-8b64-2e003fb12769
 -- title:

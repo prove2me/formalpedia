@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_ec.Thm_GlobalTheory_DoubledPlaneEmb_rotG_mul_inv
 -- name    : GlobalTheory.DoubledPlaneEmb.rotG_mul_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:33:50.817514+00:00
 -- url     : https://prove2.me/theorems/38ec0e75-a756-56d1-8cae-bf1a8fc39477

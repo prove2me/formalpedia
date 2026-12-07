@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_3e.Thm_PositivityTheory_ThKF0_vac_line
 -- name    : PositivityTheory.ThKF0.vac_line
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-05T21:17:31.160521+00:00
 -- url     : https://prove2.me/theorems/c03eb8a1-a620-5c96-9f44-e350d47303a4

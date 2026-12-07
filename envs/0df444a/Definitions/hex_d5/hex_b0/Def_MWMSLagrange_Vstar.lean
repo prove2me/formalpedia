@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d5.hex_b0.Def_MWMSLagrange_Vstar
 -- name    : MWMSLagrange_Vstar
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:06:00.863158+00:00
 -- url     : https://prove2.me/theorems/d5b0f156-d98b-4b01-9941-6bd4aebccb47
 -- title:

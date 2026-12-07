@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_38.Thm_GlobalTheory_ArchRec_PairOfTens_pairLaw_of_tensLaw
 -- name    : GlobalTheory.ArchRec.PairOfTens.pairLaw_of_tensLaw
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-05T23:28:23.903529+00:00
 -- url     : https://prove2.me/theorems/a438ec19-a97a-5153-93f7-37f1a3986201

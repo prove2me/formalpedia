@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_52.Thm_GlobalTheory_ThK_IsoPhase_hTens_pure
 -- name    : GlobalTheory.ThK.IsoPhase.hTens_pure
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:11:56.872096+00:00
 -- url     : https://prove2.me/theorems/6a52b1ba-a2dd-5a2e-90e1-8378a3da10d7

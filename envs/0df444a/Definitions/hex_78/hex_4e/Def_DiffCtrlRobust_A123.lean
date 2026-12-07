@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_78.hex_4e.Def_DiffCtrlRobust_A123
 -- name    : DiffCtrlRobust_A123
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:47:22.893458+00:00
 -- url     : https://prove2.me/theorems/784e8b0a-ce90-4e43-b50b-7e526f58d6df
 -- title:

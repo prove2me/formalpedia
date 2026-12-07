@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0e.hex_44.Def_BinaryQueryLB_Box
 -- name    : BinaryQueryLB_Box
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:42:52.377241+00:00
 -- url     : https://prove2.me/theorems/0e44ed22-9367-4af4-a8c9-a7822c8305ab
 -- title:

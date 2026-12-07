@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_40.hex_cd.Thm_DerandLDT_Supplement_theorem_7_1
 -- name    : DerandLDT.Supplement.theorem_7_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T08:37:32.848474+00:00
 -- url     : https://prove2.me/theorems/40cd9d44-7c3c-4d4d-89f2-7a2c8a07f60a
 -- title:

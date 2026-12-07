@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_9c.Thm_GlobalTheory_HermCoords_nondegenerate_hermBil
 -- name    : GlobalTheory.HermCoords.nondegenerate_hermBil
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T03:32:38.31242+00:00
 -- url     : https://prove2.me/theorems/b39cf9c3-1d70-4282-9b33-47190eb9d6a0

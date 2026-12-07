@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_25.hex_ac.Thm_EvasivePatterns_hhs_upper_bound
 -- name    : EvasivePatterns.hhs_upper_bound
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T22:28:06.724956+00:00
 -- url     : https://prove2.me/theorems/25ac046c-c3ca-46b7-b1bc-9c031d46e00f
 -- title:

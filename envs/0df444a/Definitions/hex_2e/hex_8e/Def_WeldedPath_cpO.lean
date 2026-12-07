@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_2e.hex_8e.Def_WeldedPath_cpO
 -- name    : WeldedPath_cpO
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T06:00:54.701983+00:00
 -- url     : https://prove2.me/theorems/2e8ebebb-1be4-4552-bd28-d583dc7c357f
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_b3.Thm_GlobalTheory_UnipLine_pow_mulVec_shear
 -- name    : GlobalTheory.UnipLine.pow_mulVec_shear
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:19:02.321315+00:00
 -- url     : https://prove2.me/theorems/ecb3f104-4037-561f-9bb7-9c1bbc191e61

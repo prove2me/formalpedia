@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_47.Thm_GlobalTheory_RowTransport_mulSingle_mem
 -- name    : GlobalTheory.RowTransport.mulSingle_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:58:50.436716+00:00
 -- url     : https://prove2.me/theorems/79470829-2008-55ff-b14c-6bd4799adc38

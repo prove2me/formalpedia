@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_50.Thm_GlobalTheory_T_realSubfield_heckeChar_finitePart_eq_one
 -- name    : GlobalTheory.T.realSubfield_heckeChar_finitePart_eq_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:10:26.515284+00:00
 -- url     : https://prove2.me/theorems/d850dd2e-1576-57c3-af61-a42a58a25cd5

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_25.hex_47.Thm_CombOpt_TJoin_theorem_5_13
 -- name    : CombOpt.TJoin.theorem_5_13
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:07:21.865637+00:00
 -- url     : https://prove2.me/theorems/25476bf3-22e8-47f0-9bef-29f41c059c1a
 -- title:

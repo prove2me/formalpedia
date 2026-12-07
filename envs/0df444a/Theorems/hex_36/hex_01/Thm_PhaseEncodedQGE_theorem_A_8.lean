@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_36.hex_01.Thm_PhaseEncodedQGE_theorem_A_8
 -- name    : PhaseEncodedQGE.theorem_A_8
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-12T06:51:31.121394+00:00
 -- url     : https://prove2.me/theorems/360126c4-6768-4963-b9fd-0aba13c016fa
 -- title:

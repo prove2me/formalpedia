@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_7a.Thm_PositivityTheory_AdelicQuotientData_LocalAlgebraPowers_rpow_cpow_eq
 -- name    : PositivityTheory.AdelicQuotientData.LocalAlgebraPowers.rpow_cpow_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:34:36.657734+00:00
 -- url     : https://prove2.me/theorems/b37a871a-bb6f-534b-8bdf-d3687ccb1230

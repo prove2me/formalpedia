@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_11.Thm_GlobalTheory_RunJoin_lamwAt_absolute
 -- name    : GlobalTheory.RunJoin.lamwAt_absolute
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-05T19:06:47.015588+00:00
 -- url     : https://prove2.me/theorems/f9119400-c5d2-5868-89ec-0cb257d79d99

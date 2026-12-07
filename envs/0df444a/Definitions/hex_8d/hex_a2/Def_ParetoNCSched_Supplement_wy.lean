@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_8d.hex_a2.Def_ParetoNCSched_Supplement_wy
 -- name    : ParetoNCSched_Supplement_wy
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T00:33:43.212791+00:00
 -- url     : https://prove2.me/theorems/8da2292b-82bc-485f-8790-13c83cf6ab8e
 -- title:

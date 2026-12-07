@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_cd.Thm_GlobalTheory_SerIntLetters_io_eq_phase_smul_harmLetters
 -- name    : GlobalTheory.SerIntLetters.io_eq_phase_smul_harmLetters
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T04:19:15.211694+00:00
 -- url     : https://prove2.me/theorems/5bcd02e6-c8a1-5771-944a-ea0a571384de

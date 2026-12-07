@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_db.Thm_PositivityTheory_LocInh_uB_algebraMap
 -- name    : PositivityTheory.LocInh.uB_algebraMap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T00:56:57.367922+00:00
 -- url     : https://prove2.me/theorems/dfdb1eed-0a50-5499-9c7d-cb56d1d11493

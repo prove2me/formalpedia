@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_af.hex_20.Thm_DRORSEquiv_boundary_Z0
 -- name    : DRORSEquiv.boundary_Z0
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T13:37:43.926444+00:00
 -- url     : https://prove2.me/theorems/af200219-f703-43a0-a390-f7f1c7fe26c3
 -- title:

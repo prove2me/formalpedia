@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0d.hex_9a.Def_MemQueryFeas_truncSeq
 -- name    : MemQueryFeas_truncSeq
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:34:17.23224+00:00
 -- url     : https://prove2.me/theorems/0d9a8c30-caa3-4435-a83c-c4e65f229cc8
 -- title:

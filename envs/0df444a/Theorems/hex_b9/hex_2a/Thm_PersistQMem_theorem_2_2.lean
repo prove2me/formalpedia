@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_b9.hex_2a.Thm_PersistQMem_theorem_2_2
 -- name    : PersistQMem.theorem_2_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T08:37:49.422002+00:00
 -- url     : https://prove2.me/theorems/b92a0796-f4cd-462f-8b1a-042b4b423f1d
 -- title:

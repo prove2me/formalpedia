@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_1a.hex_76.Def_StretchDepth_Supplement_FPNPProc
 -- name    : StretchDepth_Supplement_FPNPProc
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T08:09:11.354474+00:00
 -- url     : https://prove2.me/theorems/1a76eb2d-3b43-414b-a44b-c122d6b3f5b7
 -- title:

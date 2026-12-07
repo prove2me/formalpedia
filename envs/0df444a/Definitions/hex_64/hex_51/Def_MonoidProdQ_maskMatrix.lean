@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_64.hex_51.Def_MonoidProdQ_maskMatrix
 -- name    : MonoidProdQ_maskMatrix
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T04:42:06.332352+00:00
 -- url     : https://prove2.me/theorems/6451ff72-bff4-4089-a31e-bf743417d066
 -- title:

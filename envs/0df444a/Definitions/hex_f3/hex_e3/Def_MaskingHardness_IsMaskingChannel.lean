@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f3.hex_e3.Def_MaskingHardness_IsMaskingChannel
 -- name    : MaskingHardness_IsMaskingChannel
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T02:49:19.419075+00:00
 -- url     : https://prove2.me/theorems/f3e37239-147f-43e8-bff6-f92f393ab055
 -- title:

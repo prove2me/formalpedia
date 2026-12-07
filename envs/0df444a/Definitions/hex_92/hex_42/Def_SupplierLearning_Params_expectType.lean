@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_92.hex_42.Def_SupplierLearning_Params_expectType
 -- name    : SupplierLearning_Params_expectType
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:44:00.486069+00:00
 -- url     : https://prove2.me/theorems/924236ca-9a48-4f03-a3c4-25dfcd221981
 -- title:

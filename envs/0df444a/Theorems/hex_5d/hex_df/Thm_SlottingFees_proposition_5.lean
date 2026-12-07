@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_5d.hex_df.Thm_SlottingFees_proposition_5
 -- name    : SlottingFees.proposition_5
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T18:53:06.58323+00:00
 -- url     : https://prove2.me/theorems/5ddf4c05-aac0-4671-8a95-c13017b7ff88
 -- title:

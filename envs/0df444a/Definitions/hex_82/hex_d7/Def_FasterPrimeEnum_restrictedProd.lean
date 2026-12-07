@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_82.hex_d7.Def_FasterPrimeEnum_restrictedProd
 -- name    : FasterPrimeEnum_restrictedProd
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T10:37:49.751232+00:00
 -- url     : https://prove2.me/theorems/82d7a860-394c-4260-8d3c-793542765211
 -- title:

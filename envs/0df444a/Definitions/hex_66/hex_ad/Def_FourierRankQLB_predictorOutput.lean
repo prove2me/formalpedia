@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_66.hex_ad.Def_FourierRankQLB_predictorOutput
 -- name    : FourierRankQLB_predictorOutput
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T00:40:16.081047+00:00
 -- url     : https://prove2.me/theorems/66ad6d4c-b651-43d3-9ff2-63c0004009cc
 -- title:

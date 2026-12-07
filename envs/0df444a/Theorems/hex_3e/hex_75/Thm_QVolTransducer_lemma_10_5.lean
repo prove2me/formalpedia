@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_3e.hex_75.Thm_QVolTransducer_lemma_10_5
 -- name    : QVolTransducer.lemma_10_5
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:23:36.086204+00:00
 -- url     : https://prove2.me/theorems/3e75794f-2bec-4991-8207-991068a2afc0
 -- title:

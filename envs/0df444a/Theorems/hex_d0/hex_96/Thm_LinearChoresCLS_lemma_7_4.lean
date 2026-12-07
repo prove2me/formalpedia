@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_d0.hex_96.Thm_LinearChoresCLS_lemma_7_4
 -- name    : LinearChoresCLS.lemma_7_4
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T21:52:09.434205+00:00
 -- url     : https://prove2.me/theorems/d096e151-0048-47ce-b8c1-fbd7ccacf5e2
 -- title:

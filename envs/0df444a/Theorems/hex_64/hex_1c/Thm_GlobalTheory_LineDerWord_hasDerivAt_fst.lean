@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_1c.Thm_GlobalTheory_LineDerWord_hasDerivAt_fst
 -- name    : GlobalTheory.LineDerWord.hasDerivAt_fst
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:11:28.621945+00:00
 -- url     : https://prove2.me/theorems/641ca685-7b5a-52da-a374-a4ecf9419def

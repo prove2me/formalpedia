@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_40.hex_9b.Thm_KMeansTaper_coefficients_identities
 -- name    : KMeansTaper.coefficients_identities
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T17:04:57.500887+00:00
 -- url     : https://prove2.me/theorems/409bb938-ac78-4bd7-adc4-aae93f195266
 -- title:

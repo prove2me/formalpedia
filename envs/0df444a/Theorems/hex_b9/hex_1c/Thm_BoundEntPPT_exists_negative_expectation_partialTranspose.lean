@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_b9.hex_1c.Thm_BoundEntPPT_exists_negative_expectation_partialTranspose
 -- name    : BoundEntPPT.exists_negative_expectation_partialTranspose
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T15:25:10.251927+00:00
 -- url     : https://prove2.me/theorems/b91cb39a-f155-448a-82ee-209077f78f43
 -- title:

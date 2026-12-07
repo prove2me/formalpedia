@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_94.hex_40.Def_PrefDeals_IsResidual
 -- name    : PrefDeals_IsResidual
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:18:38.232317+00:00
 -- url     : https://prove2.me/theorems/94403d57-ad31-420e-b188-9b9b235fae16
 -- title:

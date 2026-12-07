@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_01.hex_c7.Thm_LockingAccInfo_lemma2_accessible_information_bound
 -- name    : LockingAccInfo.lemma2_accessible_information_bound
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:43:21.265969+00:00
 -- url     : https://prove2.me/theorems/01c7bcc0-4a32-4fb7-ad79-560eec8c2629
 -- title:

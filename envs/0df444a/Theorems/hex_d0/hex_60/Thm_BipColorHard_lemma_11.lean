@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_d0.hex_60.Thm_BipColorHard_lemma_11
 -- name    : BipColorHard.lemma_11
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T06:36:21.845505+00:00
 -- url     : https://prove2.me/theorems/d06039db-8f00-41c8-a4aa-206fa3ad95f8
 -- title:

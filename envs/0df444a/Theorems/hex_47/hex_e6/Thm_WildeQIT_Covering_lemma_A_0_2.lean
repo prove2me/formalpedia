@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_47.hex_e6.Thm_WildeQIT_Covering_lemma_A_0_2
 -- name    : WildeQIT.Covering.lemma_A_0_2
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T18:35:53.725029+00:00
 -- url     : https://prove2.me/theorems/47e6aff9-1382-44f4-ba09-23d83f3965f0
 -- title:

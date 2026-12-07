@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9e.hex_8c.Def_PRUPermLayer_deltaEq
 -- name    : PRUPermLayer_deltaEq
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T07:28:11.367366+00:00
 -- url     : https://prove2.me/theorems/9e8ca212-3bbe-4196-a95b-5886926fa21c
 -- title:

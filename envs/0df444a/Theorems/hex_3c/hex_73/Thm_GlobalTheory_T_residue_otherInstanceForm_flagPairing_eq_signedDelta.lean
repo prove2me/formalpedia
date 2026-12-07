@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_73.Thm_GlobalTheory_T_residue_otherInstanceForm_flagPairing_eq_signedDelta
 -- name    : GlobalTheory.T.residue_otherInstanceForm_flagPairing_eq_signedDelta
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:10:35.227812+00:00
 -- url     : https://prove2.me/theorems/3c73ea90-f8f0-595e-87dc-91dc3f2f0067

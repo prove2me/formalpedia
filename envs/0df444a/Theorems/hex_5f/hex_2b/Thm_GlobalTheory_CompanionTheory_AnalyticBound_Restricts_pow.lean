@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_2b.Thm_GlobalTheory_CompanionTheory_AnalyticBound_Restricts_pow
 -- name    : GlobalTheory.CompanionTheory.AnalyticBound.Restricts.pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-05T23:30:59.947207+00:00
 -- url     : https://prove2.me/theorems/5f2bd887-5555-5290-9a98-8bca79314321

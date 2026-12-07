@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_45.Thm_GlobalTheory_T_exists_adelicUnitary_factor_finiteSetOfPlaces
 -- name    : GlobalTheory.T.exists_adelicUnitary_factor_finiteSetOfPlaces
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T06:28:05.887397+00:00
 -- url     : https://prove2.me/theorems/0c45cb89-8e1f-5284-a524-27c3c2886e6f

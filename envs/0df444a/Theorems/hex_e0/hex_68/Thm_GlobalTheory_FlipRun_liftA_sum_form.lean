@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_68.Thm_GlobalTheory_FlipRun_liftA_sum_form
 -- name    : GlobalTheory.FlipRun.liftA_sum_form
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:35:33.269459+00:00
 -- url     : https://prove2.me/theorems/e068034e-9f47-55d7-8c14-e5e14c8bf98e

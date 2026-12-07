@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e5.hex_b4.Def_ThinShellSampling_Supplement_psExpAttempt
 -- name    : ThinShellSampling_Supplement_psExpAttempt
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T07:38:41.368195+00:00
 -- url     : https://prove2.me/theorems/e5b4cf49-546d-4e31-bc76-ba7976edb5ef
 -- title:

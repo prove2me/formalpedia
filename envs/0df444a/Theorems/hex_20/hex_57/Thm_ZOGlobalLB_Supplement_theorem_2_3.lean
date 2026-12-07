@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_20.hex_57.Thm_ZOGlobalLB_Supplement_theorem_2_3
 -- name    : ZOGlobalLB.Supplement.theorem_2_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-17T01:51:01.350849+00:00
 -- url     : https://prove2.me/theorems/2057fb1e-9823-4e58-9094-f0a483fa3e38
 -- title:

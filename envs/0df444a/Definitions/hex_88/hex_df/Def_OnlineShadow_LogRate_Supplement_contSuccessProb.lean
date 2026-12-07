@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_88.hex_df.Def_OnlineShadow_LogRate_Supplement_contSuccessProb
 -- name    : OnlineShadow_LogRate_Supplement_contSuccessProb
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T02:54:51.763003+00:00
 -- url     : https://prove2.me/theorems/88dfd1f2-0515-4f13-b594-cd84dbbb98c6
 -- title:

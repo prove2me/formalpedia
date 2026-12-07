@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_1c.Thm_GlobalTheory_T_covolume_integralStabiliser_normalisedHaar
 -- name    : GlobalTheory.T.covolume_integralStabiliser_normalisedHaar
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:04:38.535954+00:00
 -- url     : https://prove2.me/theorems/051c36ce-f409-5fbb-8160-4c7c284e5990

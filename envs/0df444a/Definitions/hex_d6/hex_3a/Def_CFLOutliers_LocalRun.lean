@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d6.hex_3a.Def_CFLOutliers_LocalRun
 -- name    : CFLOutliers_LocalRun
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:39:28.20451+00:00
 -- url     : https://prove2.me/theorems/d63ac9fd-5afd-4712-809d-5af4f2619256
 -- title:

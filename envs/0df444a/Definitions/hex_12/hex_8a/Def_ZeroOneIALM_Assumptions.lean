@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_12.hex_8a.Def_ZeroOneIALM_Assumptions
 -- name    : ZeroOneIALM_Assumptions
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:27:53.904439+00:00
 -- url     : https://prove2.me/theorems/128a053f-24d4-4612-808f-fa1f3fae9114
 -- title:

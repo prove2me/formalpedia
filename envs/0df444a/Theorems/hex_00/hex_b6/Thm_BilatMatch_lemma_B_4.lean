@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_00.hex_b6.Thm_BilatMatch_lemma_B_4
 -- name    : BilatMatch.lemma_B_4
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T04:11:04.353972+00:00
 -- url     : https://prove2.me/theorems/00b6eba5-2fb4-463f-900c-4c15e4a2b5a6
 -- title:

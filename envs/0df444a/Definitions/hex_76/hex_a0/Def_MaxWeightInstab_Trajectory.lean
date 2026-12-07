@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_76.hex_a0.Def_MaxWeightInstab_Trajectory
 -- name    : MaxWeightInstab_Trajectory
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:15:52.778368+00:00
 -- url     : https://prove2.me/theorems/76a01089-4c12-41cd-8682-4bd4cd737314
 -- title:

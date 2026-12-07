@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_0e.hex_4f.Thm_GroupIsoPoly_bcq12_coset
 -- name    : GroupIsoPoly.bcq12_coset
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T02:54:03.341571+00:00
 -- url     : https://prove2.me/theorems/0e4fb7e5-0969-4cd6-9bf8-9271ea916da9
 -- title:

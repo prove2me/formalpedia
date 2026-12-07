@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_db.hex_c5.Def_SubspaceConv_Supplement_layoutWidth
 -- name    : SubspaceConv_Supplement_layoutWidth
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T13:47:08.544204+00:00
 -- url     : https://prove2.me/theorems/dbc5bf61-4f5f-474c-9564-01d91d43e1fd
 -- title:

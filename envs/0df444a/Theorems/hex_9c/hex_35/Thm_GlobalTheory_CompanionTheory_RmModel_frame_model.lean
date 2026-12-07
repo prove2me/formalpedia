@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_35.Thm_GlobalTheory_CompanionTheory_RmModel_frame_model
 -- name    : GlobalTheory.CompanionTheory.RmModel.frame_model
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T05:10:57.532482+00:00
 -- url     : https://prove2.me/theorems/9c35dc8d-c740-5045-ab8f-8d0f70af3b84

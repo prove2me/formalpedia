@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_4f.hex_ff.Thm_SelfSelReg_lemma_5_7
 -- name    : SelfSelReg.lemma_5_7
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:48:25.741199+00:00
 -- url     : https://prove2.me/theorems/4fff4dec-246c-4f8b-9fb2-6ca50b823b92
 -- title:

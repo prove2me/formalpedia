@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_74.hex_78.Def_QWildMatch_Supplement_CorrectMin
 -- name    : QWildMatch_Supplement_CorrectMin
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T10:18:23.187871+00:00
 -- url     : https://prove2.me/theorems/74783945-bed7-4694-bae8-b42efc219bc6
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_41.hex_a4.Def_WeakStrongMSR_Supplement_QueryAlg
 -- name    : WeakStrongMSR_Supplement_QueryAlg
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T04:33:48.672111+00:00
 -- url     : https://prove2.me/theorems/41a477a1-8f88-46d9-92de-d54da36f9838
 -- title:

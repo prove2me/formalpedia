@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a7.hex_9b.Def_RecruitSmaller_psi
 -- name    : RecruitSmaller_psi
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T12:09:43.837329+00:00
 -- url     : https://prove2.me/theorems/a79b16a2-7a1d-4955-9eee-4f6af9294422
 -- title:

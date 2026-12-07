@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_2f.hex_77.Thm_CrowdLastMile_proposition_1
 -- name    : CrowdLastMile.proposition_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T20:24:38.429733+00:00
 -- url     : https://prove2.me/theorems/2f7750c1-18d3-48ef-8f2c-3da2e06a5cbf
 -- title:

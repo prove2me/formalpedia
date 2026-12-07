@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_96.hex_18.Def_MatroidOptGame_LegalHistory
 -- name    : MatroidOptGame_LegalHistory
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T12:53:08.723554+00:00
 -- url     : https://prove2.me/theorems/961883fc-69ca-4794-9a6b-883833baac1a
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9f.hex_6f.Def_AvoidPlast_Config
 -- name    : AvoidPlast_Config
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T06:39:43.552107+00:00
 -- url     : https://prove2.me/theorems/9f6fbad4-1ff7-468c-a50d-5cc14911d4fe
 -- title:

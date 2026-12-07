@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_43.hex_f7.Thm_RandomOrderCRS_theorem_3_all_inputs
 -- name    : RandomOrderCRS.theorem_3_all_inputs
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:21:03.95243+00:00
 -- url     : https://prove2.me/theorems/43f73849-ed0b-4405-8912-5a8d7726259f
 -- title:

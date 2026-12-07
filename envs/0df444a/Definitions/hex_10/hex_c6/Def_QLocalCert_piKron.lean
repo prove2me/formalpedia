@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_10.hex_c6.Def_QLocalCert_piKron
 -- name    : QLocalCert_piKron
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:39:18.166558+00:00
 -- url     : https://prove2.me/theorems/10c6eb1d-d6f3-4790-b9dc-121cc9daa3f7
 -- title:

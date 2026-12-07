@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_53.hex_99.Def_AvgPHETH_Kt
 -- name    : AvgPHETH_Kt
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:27:52.236339+00:00
 -- url     : https://prove2.me/theorems/539922c4-d3bb-4dd6-b185-5c33f77ceedf
 -- title:

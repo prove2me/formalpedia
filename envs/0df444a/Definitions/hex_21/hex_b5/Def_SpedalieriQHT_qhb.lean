@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_21.hex_b5.Def_SpedalieriQHT_qhb
 -- name    : SpedalieriQHT_qhb
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:48:40.355381+00:00
 -- url     : https://prove2.me/theorems/21b59584-8ed0-4049-a297-e24d576364b4
 -- title:

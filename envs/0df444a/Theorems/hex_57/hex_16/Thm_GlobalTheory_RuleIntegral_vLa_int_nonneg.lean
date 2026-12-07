@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_16.Thm_GlobalTheory_RuleIntegral_vLa_int_nonneg
 -- name    : GlobalTheory.RuleIntegral.vLa_int_nonneg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:59:51.133579+00:00
 -- url     : https://prove2.me/theorems/57167f90-3681-5438-88d8-4cbab7aba009

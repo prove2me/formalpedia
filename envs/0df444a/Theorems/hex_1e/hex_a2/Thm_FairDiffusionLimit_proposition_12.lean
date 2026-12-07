@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_1e.hex_a2.Thm_FairDiffusionLimit_proposition_12
 -- name    : FairDiffusionLimit.proposition_12
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:29:29.596328+00:00
 -- url     : https://prove2.me/theorems/1ea278a5-4555-4843-958f-ea8e37dee850
 -- title:

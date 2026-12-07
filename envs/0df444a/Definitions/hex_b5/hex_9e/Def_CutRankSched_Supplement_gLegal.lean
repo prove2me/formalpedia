@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b5.hex_9e.Def_CutRankSched_Supplement_gLegal
 -- name    : CutRankSched_Supplement_gLegal
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T09:44:17.043217+00:00
 -- url     : https://prove2.me/theorems/b59ebcc3-ad44-4488-9ec9-bf2aafb0cae7
 -- title:

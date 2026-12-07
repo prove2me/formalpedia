@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_3a.hex_a6.Thm_GaussianGLOCC_one_local_necessity
 -- name    : GaussianGLOCC.one_local_necessity
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T15:24:55.686316+00:00
 -- url     : https://prove2.me/theorems/3aa6df36-5ea3-4f7b-aa02-eaad0509c86f
 -- title:

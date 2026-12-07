@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_4e.Thm_GlobalTheory_T_local_hermitian_class_second
 -- name    : GlobalTheory.T.local_hermitian_class_second
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:09:34.311662+00:00
 -- url     : https://prove2.me/theorems/be4e22dd-c462-5c9d-b068-3e0e74815977

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_cd.hex_c0.Def_ArbLindbladLearn_MState
 -- name    : ArbLindbladLearn_MState
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:21:36.771113+00:00
 -- url     : https://prove2.me/theorems/cdc076da-cbda-41fc-8062-84d169ba4cc8
 -- title:

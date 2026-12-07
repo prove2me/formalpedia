@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_0f.Thm_GlobalTheory_PolMatchLin_polMatch_smul_add
 -- name    : GlobalTheory.PolMatchLin.polMatch_smul_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-05T22:36:20.231771+00:00
 -- url     : https://prove2.me/theorems/0f0fc4d9-cf65-5aa8-aeb1-378982484fcf

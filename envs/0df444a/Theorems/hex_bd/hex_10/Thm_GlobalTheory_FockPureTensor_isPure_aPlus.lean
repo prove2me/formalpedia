@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_10.Thm_GlobalTheory_FockPureTensor_isPure_aPlus
 -- name    : GlobalTheory.FockPureTensor.isPure_aPlus
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:07:41.369061+00:00
 -- url     : https://prove2.me/theorems/bd105b3f-d66a-5198-b912-0c0df91affb3

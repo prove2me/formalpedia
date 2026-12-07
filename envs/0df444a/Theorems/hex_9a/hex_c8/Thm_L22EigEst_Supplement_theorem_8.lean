@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_9a.hex_c8.Thm_L22EigEst_Supplement_theorem_8
 -- name    : L22EigEst.Supplement.theorem_8
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T12:37:19.876203+00:00
 -- url     : https://prove2.me/theorems/9ac834c1-17b7-43ea-a4f3-f0c56fd81558
 -- title:

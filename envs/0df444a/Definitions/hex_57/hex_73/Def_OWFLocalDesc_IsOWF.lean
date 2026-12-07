@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_57.hex_73.Def_OWFLocalDesc_IsOWF
 -- name    : OWFLocalDesc_IsOWF
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:42:55.214651+00:00
 -- url     : https://prove2.me/theorems/5773ac81-7109-4787-a5c5-b21161e9b4ab
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_01.hex_32.Def_MaskingHardness_Supplement_IsUniformizing
 -- name    : MaskingHardness_Supplement_IsUniformizing
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T05:29:51.169427+00:00
 -- url     : https://prove2.me/theorems/01322337-a88d-4291-903a-70c19d09f21b
 -- title:

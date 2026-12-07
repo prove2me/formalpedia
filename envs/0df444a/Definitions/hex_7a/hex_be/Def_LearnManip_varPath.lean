@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7a.hex_be.Def_LearnManip_varPath
 -- name    : LearnManip_varPath
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T18:55:39.991126+00:00
 -- url     : https://prove2.me/theorems/7abed46e-2c53-45f4-863a-67d1f3a7934a
 -- title:

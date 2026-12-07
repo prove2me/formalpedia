@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_13.Thm_GlobalTheory_ArchFactorFin_comm_heisA
 -- name    : GlobalTheory.ArchFactorFin.comm_heisA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T00:53:57.41+00:00
 -- url     : https://prove2.me/theorems/ef136c48-9de0-50f6-af40-dd493b4e94b2

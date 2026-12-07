@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_08.hex_ff.Def_SQMeanEstimation_lqNorm
 -- name    : SQMeanEstimation_lqNorm
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:15:57.264326+00:00
 -- url     : https://prove2.me/theorems/08ff1f12-7f85-4bb2-bb57-bcf5739d48f8
 -- title:

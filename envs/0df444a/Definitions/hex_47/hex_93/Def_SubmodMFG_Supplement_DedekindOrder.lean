@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_47.hex_93.Def_SubmodMFG_Supplement_DedekindOrder
 -- name    : SubmodMFG_Supplement_DedekindOrder
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-27T01:19:48.591557+00:00
 -- url     : https://prove2.me/theorems/4793f1b8-d900-4a4a-98df-c39815da628b
 -- title:

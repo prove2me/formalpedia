@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_30.hex_c7.Def_MinSumFPT_Supplement_InputMachine
 -- name    : MinSumFPT_Supplement_InputMachine
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T01:16:06.984627+00:00
 -- url     : https://prove2.me/theorems/30c7f518-c3fc-4d69-8c84-fc0547ed7f86
 -- title:

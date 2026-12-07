@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a5.hex_d6.Def_EffHorizonProphet_acceptProb
 -- name    : EffHorizonProphet_acceptProb
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T05:42:34.244333+00:00
 -- url     : https://prove2.me/theorems/a5d611d6-f8fc-4305-9df2-77019d080756
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_e7.hex_da.Thm_LocalPush_Supplement_theorem_7_4
 -- name    : LocalPush.Supplement.theorem_7_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T03:22:43.000209+00:00
 -- url     : https://prove2.me/theorems/e7da570b-1522-41ae-8cef-13ad5bf67a81
 -- title:

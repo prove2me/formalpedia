@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_ad.Thm_GlobalTheory_CompanionTheory_ResidueInvolution_sigma_sigma
 -- name    : GlobalTheory.CompanionTheory.ResidueInvolution.sigma_sigma
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:28:05.936047+00:00
 -- url     : https://prove2.me/theorems/90ad70cd-44e5-504b-a560-b2eac28c1891

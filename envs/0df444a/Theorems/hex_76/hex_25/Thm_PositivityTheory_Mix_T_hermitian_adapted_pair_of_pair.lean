@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_25.Thm_PositivityTheory_Mix_T_hermitian_adapted_pair_of_pair
 -- name    : PositivityTheory.Mix.T.hermitian_adapted_pair_of_pair
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:41:39.555507+00:00
 -- url     : https://prove2.me/theorems/7625767e-5206-5ace-ad19-20085b3726b0

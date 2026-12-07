@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_fa.hex_27.Def_ArbLindbladLearn_xPart
 -- name    : ArbLindbladLearn_xPart
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:21:32.944515+00:00
 -- url     : https://prove2.me/theorems/fa27d75c-f673-4207-ae92-05c45b96ac9e
 -- title:

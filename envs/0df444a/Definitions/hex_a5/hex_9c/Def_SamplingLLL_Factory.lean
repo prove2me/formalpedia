@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a5.hex_9c.Def_SamplingLLL_Factory
 -- name    : SamplingLLL_Factory
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T15:54:54.302667+00:00
 -- url     : https://prove2.me/theorems/a59ca3e8-a019-4a57-b8d2-cfaa472145a9
 -- title:

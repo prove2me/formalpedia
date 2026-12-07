@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_e3.Thm_UpperTheory_GalS_charP_res
 -- name    : UpperTheory.GalS.charP_res
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:19:02.020266+00:00
 -- url     : https://prove2.me/theorems/a8e3c854-8f45-5ff6-a76d-8d281f0a1266

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_7d.hex_54.Thm_FixpReciprocal_solution_exists
 -- name    : FixpReciprocal.solution_exists
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:49:44.125206+00:00
 -- url     : https://prove2.me/theorems/7d549852-4720-4eda-8fb9-a51a84de5492
 -- title:

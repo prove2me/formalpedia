@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c2.hex_7c.Def_FreeSpencer_lift
 -- name    : FreeSpencer_lift
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:02:59.28226+00:00
 -- url     : https://prove2.me/theorems/c27ccd7d-e6c7-4784-95de-d6a9c1de5886
 -- title:

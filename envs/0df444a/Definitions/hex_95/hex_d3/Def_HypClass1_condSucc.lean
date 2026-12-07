@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_95.hex_d3.Def_HypClass1_condSucc
 -- name    : HypClass1_condSucc
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T07:17:48.914195+00:00
 -- url     : https://prove2.me/theorems/95d34022-d46c-427a-9cad-e990d162c3b7
 -- title:

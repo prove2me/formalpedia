@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_b1.hex_db.Thm_DeReserve_daBT_withholding_never_helps
 -- name    : DeReserve.daBT_withholding_never_helps
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T20:23:10.198934+00:00
 -- url     : https://prove2.me/theorems/b1db5c62-bb62-4ff5-8748-7c81eedc321f
 -- title:

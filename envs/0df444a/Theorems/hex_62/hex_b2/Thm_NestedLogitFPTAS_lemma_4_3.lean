@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_62.hex_b2.Thm_NestedLogitFPTAS_lemma_4_3
 -- name    : NestedLogitFPTAS.lemma_4_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:27:52.418061+00:00
 -- url     : https://prove2.me/theorems/62b218a6-09af-45d0-abcf-cc2332c9d15c
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_96.hex_f2.Def_TightClock_treeExpect
 -- name    : TightClock_treeExpect
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T05:13:02.128714+00:00
 -- url     : https://prove2.me/theorems/96f23fbf-3d8a-4d7f-868c-0b6ba5456b36
 -- title:

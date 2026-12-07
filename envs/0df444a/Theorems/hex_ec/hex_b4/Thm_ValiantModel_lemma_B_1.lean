@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ec.hex_b4.Thm_ValiantModel_lemma_B_1
 -- name    : ValiantModel.lemma_B_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T06:38:39.515199+00:00
 -- url     : https://prove2.me/theorems/ecb4930c-d5b1-4ca2-8a29-8507ec8c3713
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_bf.hex_ae.Thm_BilateralProfitMHR_lemma_5_6
 -- name    : BilateralProfitMHR.lemma_5_6
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-13T19:19:40.377896+00:00
 -- url     : https://prove2.me/theorems/bfae04fe-41bb-40d5-a82f-c36ff02aea40
 -- title:

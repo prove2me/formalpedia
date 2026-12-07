@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_6b.hex_71.Def_OnlineUBSR_ubsr
 -- name    : OnlineUBSR_ubsr
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:18:52.604686+00:00
 -- url     : https://prove2.me/theorems/6b71180f-226a-4a7a-8ebc-6ab85d6337b7
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_02.hex_21.Def_DPVerify_MaxInfoLE
 -- name    : DPVerify_MaxInfoLE
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T07:53:11.719262+00:00
 -- url     : https://prove2.me/theorems/0221ef0f-607a-4903-9197-0f650a58f488
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_eb.hex_5d.Def_GaussDiffSVP_coolKernel
 -- name    : GaussDiffSVP_coolKernel
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T22:02:16.572516+00:00
 -- url     : https://prove2.me/theorems/eb5d0418-6ad7-40ba-bde4-94fd59745496
 -- title:

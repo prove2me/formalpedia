@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_92.hex_b7.Def_MWCSherali_FT
 -- name    : MWCSherali_FT
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T12:10:12.307945+00:00
 -- url     : https://prove2.me/theorems/92b7d88d-d7b0-45da-b42a-74bd2d9bd2f7
 -- title:

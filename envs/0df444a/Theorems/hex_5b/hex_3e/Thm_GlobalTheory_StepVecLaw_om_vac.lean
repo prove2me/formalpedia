@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_3e.Thm_GlobalTheory_StepVecLaw_om_vac
 -- name    : GlobalTheory.StepVecLaw.om_vac
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-05T22:36:53.989098+00:00
 -- url     : https://prove2.me/theorems/5b3e65f8-3ac5-571a-b539-2d1ba4dd4f03

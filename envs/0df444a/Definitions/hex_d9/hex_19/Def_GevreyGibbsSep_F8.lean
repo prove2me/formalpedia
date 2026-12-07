@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d9.hex_19.Def_GevreyGibbsSep_F8
 -- name    : GevreyGibbsSep_F8
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T16:34:45.575207+00:00
 -- url     : https://prove2.me/theorems/d919a827-1b2d-4cca-b167-def9b904c505
 -- title:

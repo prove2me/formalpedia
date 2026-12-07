@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_3c.Thm_GlobalTheory_ThKLineCusp_x_ne_zero
 -- name    : GlobalTheory.ThKLineCusp.x_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:15:50.549963+00:00
 -- url     : https://prove2.me/theorems/0f3c18b6-4652-5f39-aa90-c1c957a035ca

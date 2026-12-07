@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e2.hex_a5.Def_ClusterDecomp_Conductance
 -- name    : ClusterDecomp_Conductance
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:07:27.544195+00:00
 -- url     : https://prove2.me/theorems/e2a592a6-4ddf-469f-9dde-de5009e52a5c
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_3c.hex_cc.Thm_LowRankMEG_eq_26
 -- name    : LowRankMEG.eq_26
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:51:02.21245+00:00
 -- url     : https://prove2.me/theorems/3cccd36f-94f8-48cf-bca9-73e4014abfb8
 -- title:

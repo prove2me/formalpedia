@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ed.hex_64.Def_KashUpgrade_virtualValue
 -- name    : KashUpgrade_virtualValue
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:20:12.831879+00:00
 -- url     : https://prove2.me/theorems/ed645d78-aa2a-424d-b4d7-ab3f86b531e3
 -- title:

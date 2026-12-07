@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_9e.hex_9d.Thm_NetServicePricing_lemma_1
 -- name    : NetServicePricing.lemma_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:39:34.416996+00:00
 -- url     : https://prove2.me/theorems/9e9d9aa0-8090-4021-8fdd-7dc4eb9a593c
 -- title:

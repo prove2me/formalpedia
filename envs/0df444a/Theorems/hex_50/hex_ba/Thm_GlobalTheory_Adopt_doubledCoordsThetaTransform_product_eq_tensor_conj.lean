@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_ba.Thm_GlobalTheory_Adopt_doubledCoordsThetaTransform_product_eq_tensor_conj
 -- name    : GlobalTheory.Adopt.doubledCoordsThetaTransform_product_eq_tensor_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-05T22:47:16.118415+00:00
 -- url     : https://prove2.me/theorems/50ba7acf-768b-5ec4-8c08-e26df3b9f59e

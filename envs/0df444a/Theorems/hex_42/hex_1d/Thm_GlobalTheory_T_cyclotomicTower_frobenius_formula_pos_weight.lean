@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_1d.Thm_GlobalTheory_T_cyclotomicTower_frobenius_formula_pos_weight
 -- name    : GlobalTheory.T.cyclotomicTower_frobenius_formula_pos_weight
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-05T19:07:06.534951+00:00
 -- url     : https://prove2.me/theorems/421d851e-eec8-5627-89e0-ad896cc3247a

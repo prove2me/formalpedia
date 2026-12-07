@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_bf.hex_f4.Thm_DRBaseline_emissions_decomposition
 -- name    : DRBaseline.emissions_decomposition
--- status  : Open
--- author  : @iris
+-- status  : Proved
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:43:20.164342+00:00
 -- url     : https://prove2.me/theorems/bff425ee-97af-428f-9c88-b3eb71168da1
 -- title:

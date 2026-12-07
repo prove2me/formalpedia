@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_51.hex_99.Thm_FTPLLinBandit_corollary_9
 -- name    : FTPLLinBandit.corollary_9
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T00:04:21.990999+00:00
 -- url     : https://prove2.me/theorems/5199698b-19c5-4f86-a810-7bcbbffc9c13
 -- title:

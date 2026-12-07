@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_86.Thm_GlobalTheory_CompanionTheory_RmModel_strict_kill
 -- name    : GlobalTheory.CompanionTheory.RmModel.strict_kill
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T05:09:51.721021+00:00
 -- url     : https://prove2.me/theorems/d286d800-dd1e-554f-b95c-45623c6e9096

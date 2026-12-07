@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_08.hex_20.Thm_TSDRiem_lemma_4_1
 -- name    : TSDRiem.lemma_4_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:30:19.704605+00:00
 -- url     : https://prove2.me/theorems/0820a5ed-0ad9-4a16-988f-b11aeb1c3d30
 -- title:

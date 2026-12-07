@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_8d.Thm_GlobalTheory_CompanionTheory_LocalSignInert_sign_complMap
 -- name    : GlobalTheory.CompanionTheory.LocalSignInert.sign_complMap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:24:01.185827+00:00
 -- url     : https://prove2.me/theorems/858dda76-08f6-5dbf-84c3-2465f9fc42cb

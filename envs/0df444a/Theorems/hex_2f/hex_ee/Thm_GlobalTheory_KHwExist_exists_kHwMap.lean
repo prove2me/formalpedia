@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_ee.Thm_GlobalTheory_KHwExist_exists_kHwMap
 -- name    : GlobalTheory.KHwExist.exists_kHwMap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:42:21.566213+00:00
 -- url     : https://prove2.me/theorems/2fee716c-13fd-58b2-8283-292797e58ac6

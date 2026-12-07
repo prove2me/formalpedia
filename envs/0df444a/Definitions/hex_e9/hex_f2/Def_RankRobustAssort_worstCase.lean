@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e9.hex_f2.Def_RankRobustAssort_worstCase
 -- name    : RankRobustAssort_worstCase
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:26:58.068471+00:00
 -- url     : https://prove2.me/theorems/e9f23f8f-1677-4a1f-bf23-417e482c6a26
 -- title:

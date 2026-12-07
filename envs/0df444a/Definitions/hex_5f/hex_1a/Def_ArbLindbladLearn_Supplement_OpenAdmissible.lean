@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5f.hex_1a.Def_ArbLindbladLearn_Supplement_OpenAdmissible
 -- name    : ArbLindbladLearn_Supplement_OpenAdmissible
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T03:19:57.681952+00:00
 -- url     : https://prove2.me/theorems/5f1a660e-c1e3-4198-96ab-ef8cb8c9ce84
 -- title:

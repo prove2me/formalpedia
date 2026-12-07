@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_47.Thm_GlobalTheory_T_integralUnipotent_eq_latticeUnipotent_coords
 -- name    : GlobalTheory.T.integralUnipotent_eq_latticeUnipotent_coords
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:08:17.100482+00:00
 -- url     : https://prove2.me/theorems/cb47fdc2-1571-5a97-8f71-8d6e574db75e

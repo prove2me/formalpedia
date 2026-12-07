@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_3d.Thm_GlobalTheory_NHwExist_pure_eigen
 -- name    : GlobalTheory.NHwExist.pure_eigen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:50:34.828279+00:00
 -- url     : https://prove2.me/theorems/cf3d4cb4-4148-5304-bf8f-9db7bc83d9fc

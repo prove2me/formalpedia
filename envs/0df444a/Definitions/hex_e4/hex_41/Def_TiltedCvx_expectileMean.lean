@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e4.hex_41.Def_TiltedCvx_expectileMean
 -- name    : TiltedCvx_expectileMean
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:39:16.671109+00:00
 -- url     : https://prove2.me/theorems/e441475a-9309-4c39-8ee8-abc134c3e24d
 -- title:

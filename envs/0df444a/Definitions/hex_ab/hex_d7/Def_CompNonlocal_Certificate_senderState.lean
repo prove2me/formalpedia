@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ab.hex_d7.Def_CompNonlocal_Certificate_senderState
 -- name    : CompNonlocal_Certificate_senderState
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:45:36.823813+00:00
 -- url     : https://prove2.me/theorems/abd733ad-2157-4d1c-9753-8d9441a43017
 -- title:

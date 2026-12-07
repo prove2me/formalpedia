@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_38.Thm_GlobalTheory_CompanionTheory_KapOrbAE_kapOrb_unit_zero
 -- name    : GlobalTheory.CompanionTheory.KapOrbAE.kapOrb_unit_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T07:22:58.962477+00:00
 -- url     : https://prove2.me/theorems/3738c0fa-5def-5ea8-93eb-99a360473573

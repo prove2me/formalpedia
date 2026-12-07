@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_fe.hex_c9.Def_RobustFracMP_fracCost
 -- name    : RobustFracMP_fracCost
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T17:57:45.382678+00:00
 -- url     : https://prove2.me/theorems/fec9d094-c2b8-4235-98d6-14d6a9f2196a
 -- title:

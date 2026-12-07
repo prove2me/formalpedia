@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_85.hex_8e.Thm_MultiStageAlloc_proposition_1
 -- name    : MultiStageAlloc.proposition_1
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T05:30:38.655481+00:00
 -- url     : https://prove2.me/theorems/858e4381-b4fd-41fe-9b7b-debaeea01146
 -- title:

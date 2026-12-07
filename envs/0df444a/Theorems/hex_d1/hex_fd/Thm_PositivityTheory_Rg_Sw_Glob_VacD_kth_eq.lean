@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_fd.Thm_PositivityTheory_Rg_Sw_Glob_VacD_kth_eq
 -- name    : PositivityTheory.Rg.Sw.Glob.VacD.kth_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:02:07.233179+00:00
 -- url     : https://prove2.me/theorems/d1fdceb5-aac8-5f95-be12-b5182b39f5a2

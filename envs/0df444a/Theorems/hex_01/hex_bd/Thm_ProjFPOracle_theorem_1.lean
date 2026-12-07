@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_01.hex_bd.Thm_ProjFPOracle_theorem_1
 -- name    : ProjFPOracle.theorem_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:34:14.507756+00:00
 -- url     : https://prove2.me/theorems/01bd30a0-56e0-47eb-b92a-6ca223b68e45
 -- title:

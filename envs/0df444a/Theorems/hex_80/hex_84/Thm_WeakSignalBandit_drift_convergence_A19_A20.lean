@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_80.hex_84.Thm_WeakSignalBandit_drift_convergence_A19_A20
 -- name    : WeakSignalBandit.drift_convergence_A19_A20
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:31:31.852295+00:00
 -- url     : https://prove2.me/theorems/8084ba81-1d71-4715-b86f-701b1e078288
 -- title:

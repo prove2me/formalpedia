@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_98.Thm_GlobalTheory_FlipMatch_SplitSymp_symp_at_split
 -- name    : GlobalTheory.FlipMatch.SplitSymp.symp_at_split
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T05:04:31.166327+00:00
 -- url     : https://prove2.me/theorems/fa98f9eb-f3aa-504d-b02f-1b7e9fc36abf

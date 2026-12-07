@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c7.hex_d9.Def_LearnManip_meanVar
 -- name    : LearnManip_meanVar
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T18:54:40.718186+00:00
 -- url     : https://prove2.me/theorems/c7d9a3bb-11b2-4c15-ab2a-f9d12f2681a5
 -- title:

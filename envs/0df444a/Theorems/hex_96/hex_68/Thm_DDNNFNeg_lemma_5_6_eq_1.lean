@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_96.hex_68.Thm_DDNNFNeg_lemma_5_6_eq_1
 -- name    : DDNNFNeg.lemma_5_6_eq_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T07:23:37.08753+00:00
 -- url     : https://prove2.me/theorems/9668011b-e86b-4c45-8d14-8190ff46be1a
 -- title:

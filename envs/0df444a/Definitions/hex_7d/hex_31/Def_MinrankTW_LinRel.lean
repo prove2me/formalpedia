@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7d.hex_31.Def_MinrankTW_LinRel
 -- name    : MinrankTW_LinRel
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:31:47.546381+00:00
 -- url     : https://prove2.me/theorems/7d313609-d440-4592-bc6c-01b06dcb73bb
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_28.hex_2c.Def_CoDecompFO_HTh
 -- name    : CoDecompFO_HTh
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T20:47:47.640933+00:00
 -- url     : https://prove2.me/theorems/282c58cc-2473-48d4-b8db-92bab72f3950
 -- title:

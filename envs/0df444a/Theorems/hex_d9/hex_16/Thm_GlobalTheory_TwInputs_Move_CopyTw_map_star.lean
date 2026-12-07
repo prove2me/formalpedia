@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_16.Thm_GlobalTheory_TwInputs_Move_CopyTw_map_star
 -- name    : GlobalTheory.TwInputs.Move.CopyTw.map_star
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:44:14.145545+00:00
 -- url     : https://prove2.me/theorems/d9162ee4-c3b6-5d01-ba83-e1011182d685

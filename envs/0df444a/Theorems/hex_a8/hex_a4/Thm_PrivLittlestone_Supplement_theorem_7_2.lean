@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_a8.hex_a4.Thm_PrivLittlestone_Supplement_theorem_7_2
 -- name    : PrivLittlestone.Supplement.theorem_7_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T05:59:55.129548+00:00
 -- url     : https://prove2.me/theorems/a8a44adc-2b1c-4b58-9087-ca878757d751
 -- title:

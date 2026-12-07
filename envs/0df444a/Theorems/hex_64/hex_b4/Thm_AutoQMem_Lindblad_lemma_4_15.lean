@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_64.hex_b4.Thm_AutoQMem_Lindblad_lemma_4_15
 -- name    : AutoQMem.Lindblad.lemma_4_15
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T21:01:50.611222+00:00
 -- url     : https://prove2.me/theorems/64b43133-558b-45ba-b475-5744e49c834f
 -- title:

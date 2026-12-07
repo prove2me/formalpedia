@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_91.hex_98.Def_PolySphereLP_IsHarmonicONB
 -- name    : PolySphereLP_IsHarmonicONB
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:57:22.371933+00:00
 -- url     : https://prove2.me/theorems/91984c74-e387-4589-baa6-a4fa8cb1ce9b
 -- title:

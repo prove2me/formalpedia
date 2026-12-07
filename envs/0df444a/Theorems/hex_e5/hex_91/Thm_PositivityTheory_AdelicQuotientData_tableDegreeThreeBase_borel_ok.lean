@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_91.Thm_PositivityTheory_AdelicQuotientData_tableDegreeThreeBase_borel_ok
 -- name    : PositivityTheory.AdelicQuotientData.tableDegreeThreeBase.borel_ok
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:41:14.671393+00:00
 -- url     : https://prove2.me/theorems/e591422b-3e10-5202-ab85-4197b907574e

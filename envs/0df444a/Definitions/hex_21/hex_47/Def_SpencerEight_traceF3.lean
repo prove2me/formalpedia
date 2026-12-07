@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_21.hex_47.Def_SpencerEight_traceF3
 -- name    : SpencerEight_traceF3
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T11:11:21.17197+00:00
 -- url     : https://prove2.me/theorems/21470c5e-27b0-4dd1-8c3e-a6a376df3cb2
 -- title:

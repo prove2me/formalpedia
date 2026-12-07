@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_85.hex_79.Thm_ScalableMARL_lemma_17_projected_bellman
 -- name    : ScalableMARL.lemma_17_projected_bellman
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:48:18.780129+00:00
 -- url     : https://prove2.me/theorems/8579ea0e-af6e-4ecc-bcf1-931e59861e9c
 -- title:

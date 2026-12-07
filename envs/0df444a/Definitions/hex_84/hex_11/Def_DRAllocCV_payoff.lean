@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_84.hex_11.Def_DRAllocCV_payoff
 -- name    : DRAllocCV_payoff
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:12:14.254983+00:00
 -- url     : https://prove2.me/theorems/841140e0-0347-4dc4-8495-2bf9bf79e30b
 -- title:

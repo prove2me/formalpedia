@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_90.hex_67.Def_RQCMoments_Supplement_outputEntropy
 -- name    : RQCMoments_Supplement_outputEntropy
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T07:48:26.697495+00:00
 -- url     : https://prove2.me/theorems/906740d9-4a1c-4f3c-aa6a-70ea6881ee72
 -- title:

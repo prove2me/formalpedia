@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_54.hex_ac.Def_AlickiFannes_eta
 -- name    : AlickiFannes_eta
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T15:21:01.616481+00:00
 -- url     : https://prove2.me/theorems/54ac1cae-ffd9-4e6b-a3cb-157ff2a92702
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f2.hex_4b.Def_LinSSWorst_Supplement_construction41
 -- name    : LinSSWorst_Supplement_construction41
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T12:46:31.960557+00:00
 -- url     : https://prove2.me/theorems/f24b1ce4-4b07-4947-b475-d4bf4b5b840d
 -- title:

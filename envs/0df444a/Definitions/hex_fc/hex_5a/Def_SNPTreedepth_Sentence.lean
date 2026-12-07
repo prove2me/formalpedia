@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_fc.hex_5a.Def_SNPTreedepth_Sentence
 -- name    : SNPTreedepth_Sentence
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:26:00.427283+00:00
 -- url     : https://prove2.me/theorems/fc5a3005-b10e-4bed-ba01-8f5e1e841993
 -- title:

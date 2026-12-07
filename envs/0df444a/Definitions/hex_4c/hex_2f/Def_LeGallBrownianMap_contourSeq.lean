@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4c.hex_2f.Def_LeGallBrownianMap_contourSeq
 -- name    : LeGallBrownianMap_contourSeq
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:38:11.99208+00:00
 -- url     : https://prove2.me/theorems/4c2f47f0-1d6e-496e-946d-202aa309ee69
 -- title:

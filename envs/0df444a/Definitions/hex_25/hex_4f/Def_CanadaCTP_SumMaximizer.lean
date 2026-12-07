@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_25.hex_4f.Def_CanadaCTP_SumMaximizer
 -- name    : CanadaCTP_SumMaximizer
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:20:45.247809+00:00
 -- url     : https://prove2.me/theorems/254f421d-10d5-47bf-af09-d53b22f47379
 -- title:

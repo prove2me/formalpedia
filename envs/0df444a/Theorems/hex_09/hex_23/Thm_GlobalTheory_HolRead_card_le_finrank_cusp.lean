@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_23.Thm_GlobalTheory_HolRead_card_le_finrank_cusp
 -- name    : GlobalTheory.HolRead.card_le_finrank_cusp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:42:24.496016+00:00
 -- url     : https://prove2.me/theorems/0923edf1-33f7-592b-b1cf-8b6ffe26acf5

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_15.hex_42.Def_CentralityGame_IsGraph
 -- name    : CentralityGame_IsGraph
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:11:42.342192+00:00
 -- url     : https://prove2.me/theorems/154204f8-b4dd-4103-b761-58ec2d3e5174
 -- title:

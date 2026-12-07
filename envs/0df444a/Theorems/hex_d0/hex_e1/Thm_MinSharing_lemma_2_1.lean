@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_d0.hex_e1.Thm_MinSharing_lemma_2_1
 -- name    : MinSharing.lemma_2_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T08:25:50.498804+00:00
 -- url     : https://prove2.me/theorems/d0e16adb-37de-43ad-b90e-bd3d0e45b16c
 -- title:

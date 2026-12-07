@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_6a.hex_db.Thm_StochDepartSec_theorem_1
 -- name    : StochDepartSec.theorem_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:00:48.475985+00:00
 -- url     : https://prove2.me/theorems/6adbc471-5111-480d-a8de-e01e99424a4c
 -- title:

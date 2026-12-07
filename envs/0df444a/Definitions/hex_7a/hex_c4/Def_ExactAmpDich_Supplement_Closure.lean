@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7a.hex_c4.Def_ExactAmpDich_Supplement_Closure
 -- name    : ExactAmpDich_Supplement_Closure
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T09:23:08.813035+00:00
 -- url     : https://prove2.me/theorems/7ac490b2-6c97-4587-abad-1daa0110386a
 -- title:

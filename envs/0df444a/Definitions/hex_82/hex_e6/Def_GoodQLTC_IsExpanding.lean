@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_82.hex_e6.Def_GoodQLTC_IsExpanding
 -- name    : GoodQLTC_IsExpanding
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T07:44:01.289256+00:00
 -- url     : https://prove2.me/theorems/82e65b4c-88b9-46db-bdf8-ec1666f3eeef
 -- title:

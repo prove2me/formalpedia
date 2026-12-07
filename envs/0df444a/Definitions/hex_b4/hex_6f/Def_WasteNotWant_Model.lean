@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b4.hex_6f.Def_WasteNotWant_Model
 -- name    : WasteNotWant_Model
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:43:00.294115+00:00
 -- url     : https://prove2.me/theorems/b46f7baf-a55f-46b7-a422-7f85322b4ca7
 -- title:

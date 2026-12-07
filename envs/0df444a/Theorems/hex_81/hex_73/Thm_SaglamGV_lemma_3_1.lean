@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_81.hex_73.Thm_SaglamGV_lemma_3_1
 -- name    : SaglamGV.lemma_3_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-12T06:50:51.19388+00:00
 -- url     : https://prove2.me/theorems/81733e07-cf68-4443-af21-c931d50ffadf
 -- title:

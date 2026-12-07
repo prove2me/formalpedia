@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_17.hex_a8.Def_OnlineReviewPricing_candidatePath
 -- name    : OnlineReviewPricing_candidatePath
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T04:26:43.733196+00:00
 -- url     : https://prove2.me/theorems/17a829b2-2534-4284-8b17-0dbf85cef95f
 -- title:

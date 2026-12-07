@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_fb.hex_9e.Def_BBPSSW_Distill_wernerYield
 -- name    : BBPSSW_Distill_wernerYield
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T03:14:54.143029+00:00
 -- url     : https://prove2.me/theorems/fb9e3528-ceeb-4de9-bff4-bd73b38592f9
 -- title:

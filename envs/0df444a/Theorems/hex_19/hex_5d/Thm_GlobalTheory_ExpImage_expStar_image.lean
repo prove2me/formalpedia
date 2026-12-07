@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_5d.Thm_GlobalTheory_ExpImage_expStar_image
 -- name    : GlobalTheory.ExpImage.expStar_image
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-05T20:05:57.174626+00:00
 -- url     : https://prove2.me/theorems/195dd46b-6512-5fec-a8ae-e469c6eda821

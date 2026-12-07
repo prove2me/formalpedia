@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ac.hex_e9.Def_WICanon_Compilations
 -- name    : WICanon_Compilations
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T11:06:49.464747+00:00
 -- url     : https://prove2.me/theorems/ace95333-ab3a-4ab2-97f5-4faf7b2661f3
 -- title:

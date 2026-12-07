@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_1f.hex_c8.Thm_ContractionLemma_Supplement_theorem_2_total_search
 -- name    : ContractionLemma.Supplement.theorem_2_total_search
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T04:21:43.001959+00:00
 -- url     : https://prove2.me/theorems/1fc8f3a1-71ee-40c6-a491-c9af19d57022
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_14.Thm_GlobalTheory_GaussDiv_exists_int_gauss
 -- name    : GlobalTheory.GaussDiv.exists_int_gauss
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:54:45.181181+00:00
 -- url     : https://prove2.me/theorems/a9140424-6690-44aa-802f-18e365bd857e

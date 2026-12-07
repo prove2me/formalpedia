@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b4.hex_35.Def_BewleyGE_IsSavingsPolicy
 -- name    : BewleyGE_IsSavingsPolicy
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:31:36.784988+00:00
 -- url     : https://prove2.me/theorems/b4356a48-5e32-4d7e-bae5-81d53f735658
 -- title:

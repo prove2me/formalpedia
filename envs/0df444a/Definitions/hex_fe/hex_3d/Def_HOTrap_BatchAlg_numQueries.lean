@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_fe.hex_3d.Def_HOTrap_BatchAlg_numQueries
 -- name    : HOTrap_BatchAlg_numQueries
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T00:46:50.659552+00:00
 -- url     : https://prove2.me/theorems/fe3d0107-f3db-479d-b223-f409690baa2a
 -- title:

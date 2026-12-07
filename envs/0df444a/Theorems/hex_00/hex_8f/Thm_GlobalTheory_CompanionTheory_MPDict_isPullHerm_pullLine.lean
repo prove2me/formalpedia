@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_8f.Thm_GlobalTheory_CompanionTheory_MPDict_isPullHerm_pullLine
 -- name    : GlobalTheory.CompanionTheory.MPDict.isPullHerm_pullLine
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:44:34.84845+00:00
 -- url     : https://prove2.me/theorems/008f9ea5-f6c8-5445-8175-5ec7b3e3da82

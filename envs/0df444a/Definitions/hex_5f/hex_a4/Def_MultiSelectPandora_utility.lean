@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5f.hex_a4.Def_MultiSelectPandora_utility
 -- name    : MultiSelectPandora_utility
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:05:30.600659+00:00
 -- url     : https://prove2.me/theorems/5fa46b51-7443-48ff-b4e7-99b7de652a89
 -- title:

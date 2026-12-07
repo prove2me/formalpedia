@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_8a.hex_d5.Def_KarpLiptonOM_Circuit
 -- name    : KarpLiptonOM_Circuit
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:39:12.440196+00:00
 -- url     : https://prove2.me/theorems/8ad58881-bc09-451f-bdf9-48f0598c0124
 -- title:

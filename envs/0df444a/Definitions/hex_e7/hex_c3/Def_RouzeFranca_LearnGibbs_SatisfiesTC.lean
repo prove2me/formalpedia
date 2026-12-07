@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e7.hex_c3.Def_RouzeFranca_LearnGibbs_SatisfiesTC
 -- name    : RouzeFranca_LearnGibbs_SatisfiesTC
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:48:01.228289+00:00
 -- url     : https://prove2.me/theorems/e7c3eb4e-217b-485d-8f2e-4664224ba878
 -- title:

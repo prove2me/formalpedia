@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_87.hex_ee.Def_ProdMixedTomo_Supplement_gHalf
 -- name    : ProdMixedTomo_Supplement_gHalf
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T22:30:24.96465+00:00
 -- url     : https://prove2.me/theorems/87eec5d9-96eb-4bf7-9941-1428a24cdd17
 -- title:

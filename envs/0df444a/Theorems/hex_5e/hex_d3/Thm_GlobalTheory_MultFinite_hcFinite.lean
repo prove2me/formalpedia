@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_d3.Thm_GlobalTheory_MultFinite_hcFinite
 -- name    : GlobalTheory.MultFinite.hcFinite
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T00:38:12.88548+00:00
 -- url     : https://prove2.me/theorems/5ed321c8-1327-5025-8922-a5960dc478c8

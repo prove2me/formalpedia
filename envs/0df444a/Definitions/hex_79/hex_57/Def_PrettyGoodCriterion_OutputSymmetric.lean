@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_79.hex_57.Def_PrettyGoodCriterion_OutputSymmetric
 -- name    : PrettyGoodCriterion_OutputSymmetric
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T08:29:11.756194+00:00
 -- url     : https://prove2.me/theorems/79573e05-b04d-4d16-acfb-aa77fb69e10a
 -- title:

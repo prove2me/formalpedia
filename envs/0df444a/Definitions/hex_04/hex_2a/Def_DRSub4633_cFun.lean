@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_04.hex_2a.Def_DRSub4633_cFun
 -- name    : DRSub4633_cFun
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T23:58:20.515139+00:00
 -- url     : https://prove2.me/theorems/042ae3e2-4fab-47a2-9758-c39841b64293
 -- title:

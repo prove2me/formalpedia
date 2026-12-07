@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_28.hex_28.Def_BayesClock_thresholds
 -- name    : BayesClock_thresholds
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:14:20.65766+00:00
 -- url     : https://prove2.me/theorems/2828375c-5a63-44e4-ae40-3afbfd84e8bb
 -- title:

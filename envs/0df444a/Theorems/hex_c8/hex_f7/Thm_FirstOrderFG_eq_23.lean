@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c8.hex_f7.Thm_FirstOrderFG_eq_23
 -- name    : FirstOrderFG.eq_23
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:48:52.605936+00:00
 -- url     : https://prove2.me/theorems/c8f713e2-ceac-402e-b6f3-3402dec6155c
 -- title:

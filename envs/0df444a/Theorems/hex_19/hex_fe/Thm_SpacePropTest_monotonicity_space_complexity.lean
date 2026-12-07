@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_19.hex_fe.Thm_SpacePropTest_monotonicity_space_complexity
 -- name    : SpacePropTest.monotonicity_space_complexity
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T09:57:32.908489+00:00
 -- url     : https://prove2.me/theorems/19feed62-d14d-4f3a-9c33-d20dd64c9073
 -- title:

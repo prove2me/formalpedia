@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d1.hex_ad.Def_SVFAppt_mu
 -- name    : SVFAppt_mu
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:21:04.038996+00:00
 -- url     : https://prove2.me/theorems/d1ad3f69-6029-418b-8130-9e52fccf9977
 -- title:

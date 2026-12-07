@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c1.hex_8d.Def_SDEConvexOpt_sigmaInf
 -- name    : SDEConvexOpt_sigmaInf
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:25:44.343214+00:00
 -- url     : https://prove2.me/theorems/c18dfb3c-6710-4054-b464-d6bd01735bb4
 -- title:

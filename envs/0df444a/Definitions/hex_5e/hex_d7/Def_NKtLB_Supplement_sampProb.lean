@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5e.hex_d7.Def_NKtLB_Supplement_sampProb
 -- name    : NKtLB_Supplement_sampProb
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T05:36:23.157482+00:00
 -- url     : https://prove2.me/theorems/5ed77e56-01d5-4b2d-997c-c019c880cf7c
 -- title:

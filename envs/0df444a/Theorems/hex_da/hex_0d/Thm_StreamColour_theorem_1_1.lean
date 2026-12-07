@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_da.hex_0d.Thm_StreamColour_theorem_1_1
 -- name    : StreamColour.theorem_1_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T07:53:58.342237+00:00
 -- url     : https://prove2.me/theorems/da0dd923-4d48-459b-87a2-d68b0e04365d
 -- title:

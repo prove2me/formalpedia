@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_6d.hex_61.Def_GradSuffice_Thm8Data
 -- name    : GradSuffice_Thm8Data
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:19:06.679526+00:00
 -- url     : https://prove2.me/theorems/6d6158cb-6eed-44ca-be72-5244ee90497b
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_bc.Thm_GlobalTheory_DblEval_BlockSwap_partR_eq_partL_swap
 -- name    : GlobalTheory.DblEval.BlockSwap.partR_eq_partL_swap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:28:00.646643+00:00
 -- url     : https://prove2.me/theorems/37bc76a1-6ab4-5e90-aa89-f927e7e48d12

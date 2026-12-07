@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3e.hex_ea.Def_MinSumClust_Alg3Step
 -- name    : MinSumClust_Alg3Step
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:49:49.831038+00:00
 -- url     : https://prove2.me/theorems/3eeae831-a203-49f0-88af-e3b9a3f89e05
 -- title:

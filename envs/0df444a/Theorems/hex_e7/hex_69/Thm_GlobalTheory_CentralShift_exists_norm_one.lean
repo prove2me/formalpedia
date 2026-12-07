@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_69.Thm_GlobalTheory_CentralShift_exists_norm_one
 -- name    : GlobalTheory.CentralShift.exists_norm_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-05T23:28:17.619969+00:00
 -- url     : https://prove2.me/theorems/e769eae2-6a4e-5fbe-bfa7-4b592c75ae5d

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9e.hex_f6.Def_DQILocal_Recon_LocalConditions
 -- name    : DQILocal_Recon_LocalConditions
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T04:04:59.32262+00:00
 -- url     : https://prove2.me/theorems/9ef66a23-d4e4-4fee-b18e-3230bb3abc33
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_91.hex_7e.Def_BaconThesis_Multilevel_PreservesSubspace
 -- name    : BaconThesis_Multilevel_PreservesSubspace
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T16:36:41.937693+00:00
 -- url     : https://prove2.me/theorems/917e0b9c-5821-4221-a152-48ff2694e3f4
 -- title:

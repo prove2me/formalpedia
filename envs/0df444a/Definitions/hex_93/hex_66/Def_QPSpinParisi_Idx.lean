@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_93.hex_66.Def_QPSpinParisi_Idx
 -- name    : QPSpinParisi_Idx
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:00:31.719491+00:00
 -- url     : https://prove2.me/theorems/936671fb-b522-472f-b40d-4f0a84e4a5f8
 -- title:

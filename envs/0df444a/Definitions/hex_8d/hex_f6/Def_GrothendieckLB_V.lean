@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_8d.hex_f6.Def_GrothendieckLB_V
 -- name    : GrothendieckLB_V
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:47:36.604175+00:00
 -- url     : https://prove2.me/theorems/8df60b3d-17e3-45cb-bab4-458485cecb0a
 -- title:

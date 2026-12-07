@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_b7.hex_fc.Thm_GreedNorm_Supplement_theorem_4_6
 -- name    : GreedNorm.Supplement.theorem_4_6
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T04:53:15.029472+00:00
 -- url     : https://prove2.me/theorems/b7fc151f-0150-4adb-b032-762041fc8bc3
 -- title:

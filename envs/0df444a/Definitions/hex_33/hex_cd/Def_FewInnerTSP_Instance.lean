@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_33.hex_cd.Def_FewInnerTSP_Instance
 -- name    : FewInnerTSP_Instance
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T03:23:35.564239+00:00
 -- url     : https://prove2.me/theorems/33cdbf90-d69b-40e6-b39f-436899361b71
 -- title:

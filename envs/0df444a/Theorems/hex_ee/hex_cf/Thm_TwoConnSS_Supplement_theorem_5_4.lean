@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ee.hex_cf.Thm_TwoConnSS_Supplement_theorem_5_4
 -- name    : TwoConnSS.Supplement.theorem_5_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T20:47:29.501643+00:00
 -- url     : https://prove2.me/theorems/eecfe897-e4dc-4220-9b2f-9fcd87d990ae
 -- title:

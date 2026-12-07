@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_f5.Thm_GlobalTheory_ThetaLevel_transport_denom
 -- name    : GlobalTheory.ThetaLevel.transport_denom
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T00:49:36.668191+00:00
 -- url     : https://prove2.me/theorems/c5f593f2-625e-538c-b48c-dcb277e756d6

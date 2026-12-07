@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9c.hex_32.Def_AnytimeAdaVR_smState__9c32e5
 -- name    : AnytimeAdaVR_smState
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:30:44.129671+00:00
 -- url     : https://prove2.me/theorems/9c32e5dd-01e2-4c10-b440-17665729b58c
 -- title:

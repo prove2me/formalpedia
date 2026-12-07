@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_29.hex_0b.Def_CombOpt_SpanningTree_Graph_SpanningTreeLPFeasible
 -- name    : CombOpt_SpanningTree_Graph_SpanningTreeLPFeasible
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:01:49.087979+00:00
 -- url     : https://prove2.me/theorems/290b9641-06eb-415f-9896-9ec5f1a9bdda
 -- title:

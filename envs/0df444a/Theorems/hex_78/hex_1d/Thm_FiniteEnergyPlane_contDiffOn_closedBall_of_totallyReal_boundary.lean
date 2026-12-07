@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_1d.Thm_FiniteEnergyPlane_contDiffOn_closedBall_of_totallyReal_boundary
 -- name    : FiniteEnergyPlane.contDiffOn_closedBall_of_totallyReal_boundary
--- status  : Open
+-- status  : Proved
 -- author  : @Mazecto
 -- created : 2026-12-05T23:35:54.74886+00:00
 -- url     : https://prove2.me/theorems/781deba5-26a9-5bc1-a702-15d1fcade2b7

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c9.hex_d8.Def_DRSub4633_Supplement_Strategy
 -- name    : DRSub4633_Supplement_Strategy
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T18:27:12.821111+00:00
 -- url     : https://prove2.me/theorems/c9d8bbda-eeb8-4b1f-80e1-a26cc747936c
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_94.Thm_GlobalTheory_WeilAdm_finiteAdelesVecPairAsAdeles_eq_idempotent_smul
 -- name    : GlobalTheory.WeilAdm.finiteAdelesVecPairAsAdeles_eq_idempotent_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:23:04.210487+00:00
 -- url     : https://prove2.me/theorems/f59497ed-1615-57d7-b58c-cddb35bba50a

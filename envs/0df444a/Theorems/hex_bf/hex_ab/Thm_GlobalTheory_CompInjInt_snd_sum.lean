@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_ab.Thm_GlobalTheory_CompInjInt_snd_sum
 -- name    : GlobalTheory.CompInjInt.snd_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:04:43.726076+00:00
 -- url     : https://prove2.me/theorems/bfab1ac4-ce3d-5139-82d6-9e90f312275d

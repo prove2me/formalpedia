@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_31.hex_f7.Def_TemporalAgg_Supplement_ataState
 -- name    : TemporalAgg_Supplement_ataState
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T06:16:54.460045+00:00
 -- url     : https://prove2.me/theorems/31f7a19e-56fe-4c05-9520-a2a8b8dbd417
 -- title:

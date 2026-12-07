@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_93.hex_35.Def_QLocalCert_DQMA1
 -- name    : QLocalCert_DQMA1
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:40:02.972932+00:00
 -- url     : https://prove2.me/theorems/93357948-72dc-4f05-ab53-2f4814cef742
 -- title:

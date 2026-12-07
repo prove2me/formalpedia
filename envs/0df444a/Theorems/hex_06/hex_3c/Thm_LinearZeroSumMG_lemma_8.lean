@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_06.hex_3c.Thm_LinearZeroSumMG_lemma_8
 -- name    : LinearZeroSumMG.lemma_8
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:54:03.210111+00:00
 -- url     : https://prove2.me/theorems/063c6d21-ec4a-4194-aa1b-703d880c7765
 -- title:

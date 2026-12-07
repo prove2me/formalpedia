@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_be.hex_26.Def_MissionAbort_signalLikelihood
 -- name    : MissionAbort_signalLikelihood
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:50:02.919987+00:00
 -- url     : https://prove2.me/theorems/be26201e-0b2b-4317-af27-4842da119a51
 -- title:

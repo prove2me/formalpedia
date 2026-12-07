@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_8e.hex_e1.Def_PerspEpi_scaleFn
 -- name    : PerspEpi_scaleFn
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:50:37.855998+00:00
 -- url     : https://prove2.me/theorems/8ee1954f-bb74-4902-b67b-f0aa548fa4cf
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_63.Thm_GlobalTheory_GoodSS_aeval_smul_comp
 -- name    : GlobalTheory.GoodSS.aeval_smul_comp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:42:00.760382+00:00
 -- url     : https://prove2.me/theorems/fa6391f1-7668-5a76-b0b8-9970d499f55f

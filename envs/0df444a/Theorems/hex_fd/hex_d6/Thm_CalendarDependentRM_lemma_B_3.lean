@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_fd.hex_d6.Thm_CalendarDependentRM_lemma_B_3
 -- name    : CalendarDependentRM.lemma_B_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T05:36:49.031625+00:00
 -- url     : https://prove2.me/theorems/fdd69baf-c298-4839-841c-1e5454062b16
 -- title:

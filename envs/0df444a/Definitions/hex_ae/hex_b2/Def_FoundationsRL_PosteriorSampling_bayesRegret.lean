@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ae.hex_b2.Def_FoundationsRL_PosteriorSampling_bayesRegret
 -- name    : FoundationsRL_PosteriorSampling_bayesRegret
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:20:14.506022+00:00
 -- url     : https://prove2.me/theorems/aeb24fc1-1c53-499b-9974-6d3d5be45c01
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_73.hex_d4.Thm_RecoveringBandits_claim_1
 -- name    : RecoveringBandits.claim_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T07:54:26.791063+00:00
 -- url     : https://prove2.me/theorems/73d4a59b-bbc6-4deb-bf2b-78a2fff406c4
 -- title:

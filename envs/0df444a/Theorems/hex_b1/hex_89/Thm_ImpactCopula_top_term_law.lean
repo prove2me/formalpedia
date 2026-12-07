@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_b1.hex_89.Thm_ImpactCopula_top_term_law
 -- name    : ImpactCopula.top_term_law
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:56:54.039678+00:00
 -- url     : https://prove2.me/theorems/b189b34b-3044-4883-a7e9-e62e06a83f63
 -- title:

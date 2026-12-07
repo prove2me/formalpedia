@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_52.hex_a0.Thm_WildeQIT_Schumacher_theorem_18_2_1_converse
 -- name    : WildeQIT.Schumacher.theorem_18_2_1_converse
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T18:38:51.167144+00:00
 -- url     : https://prove2.me/theorems/52a0884f-5d67-458e-98b7-ee8acc7e2d4a
 -- title:

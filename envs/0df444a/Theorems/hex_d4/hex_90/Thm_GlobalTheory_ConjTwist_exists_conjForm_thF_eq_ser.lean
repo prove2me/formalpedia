@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_90.Thm_GlobalTheory_ConjTwist_exists_conjForm_thF_eq_ser
 -- name    : GlobalTheory.ConjTwist.exists_conjForm_thF_eq_ser
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T06:15:34.549517+00:00
 -- url     : https://prove2.me/theorems/d490efee-87a0-5dbb-8489-385d6ed2b3af

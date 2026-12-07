@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_6e.Thm_GlobalTheory_TowU_IsOp_rho_eq
 -- name    : GlobalTheory.TowU.IsOp.rho_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:18:11.169491+00:00
 -- url     : https://prove2.me/theorems/b46e4939-3c56-5671-b684-5eb81bcacb2f

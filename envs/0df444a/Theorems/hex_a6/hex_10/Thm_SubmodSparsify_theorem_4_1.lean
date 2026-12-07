@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_a6.hex_10.Thm_SubmodSparsify_theorem_4_1
 -- name    : SubmodSparsify.theorem_4_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:24:21.24035+00:00
 -- url     : https://prove2.me/theorems/a610c56a-cb4e-465d-89d8-c8292d151b7f
 -- title:

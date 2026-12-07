@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ed.hex_76.Thm_BlockBochner_theorem_3
 -- name    : BlockBochner.theorem_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:41:13.351429+00:00
 -- url     : https://prove2.me/theorems/ed7612d8-d0ba-4134-99ee-d351f2c61563
 -- title:

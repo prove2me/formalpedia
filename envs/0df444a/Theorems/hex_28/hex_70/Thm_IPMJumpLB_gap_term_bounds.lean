@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_28.hex_70.Thm_IPMJumpLB_gap_term_bounds
 -- name    : IPMJumpLB.gap_term_bounds
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:33:05.506715+00:00
 -- url     : https://prove2.me/theorems/2870d481-4dcb-47db-a2e0-eb7b9726e2d9
 -- title:

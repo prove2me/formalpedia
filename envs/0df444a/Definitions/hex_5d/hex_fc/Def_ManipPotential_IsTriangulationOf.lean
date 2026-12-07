@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5d.hex_fc.Def_ManipPotential_IsTriangulationOf
 -- name    : ManipPotential_IsTriangulationOf
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T21:42:43.623623+00:00
 -- url     : https://prove2.me/theorems/5dfc7525-2fd6-4b8b-9b54-448a398c83a5
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_7d.hex_10.Thm_HoneycombCodes_theorem_3_1
 -- name    : HoneycombCodes.theorem_3_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T22:28:15.525255+00:00
 -- url     : https://prove2.me/theorems/7d103ca3-fa71-4d04-8efb-87c20a75f574
 -- title:

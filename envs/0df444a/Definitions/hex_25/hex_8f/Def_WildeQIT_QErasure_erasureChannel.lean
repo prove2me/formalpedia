@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_25.hex_8f.Def_WildeQIT_QErasure_erasureChannel
 -- name    : WildeQIT_QErasure_erasureChannel
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T18:37:20.782446+00:00
 -- url     : https://prove2.me/theorems/258f5a81-db97-4be1-a429-5f8e73a1c4a2
 -- title:

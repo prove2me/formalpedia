@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_dc.Thm_GlobalTheory_AdSpan_ConjHol_holUpTo_of_lowKilled
 -- name    : GlobalTheory.AdSpan.ConjHol.holUpTo_of_lowKilled
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-05T21:17:57.078478+00:00
 -- url     : https://prove2.me/theorems/c1dcca73-98f6-536c-af17-e554843c883d

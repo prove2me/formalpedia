@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_49.hex_74.Def_MissionAbort_IsMinimizer
 -- name    : MissionAbort_IsMinimizer
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:52:55.5859+00:00
 -- url     : https://prove2.me/theorems/49742ba9-1a93-4afe-ad92-ab3c4d1b8554
 -- title:

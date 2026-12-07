@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_89.hex_8a.Def_DirTeleMC_rho
 -- name    : DirTeleMC_rho
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T11:28:07.535723+00:00
 -- url     : https://prove2.me/theorems/898a3fee-26bf-4a26-b666-78e0c3e04203
 -- title:

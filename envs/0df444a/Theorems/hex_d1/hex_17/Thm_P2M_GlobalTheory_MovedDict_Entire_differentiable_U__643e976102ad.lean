@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_17.Thm_P2M_GlobalTheory_MovedDict_Entire_differentiable_U__643e976102ad
 -- name    : P2M_GlobalTheory_MovedDict_Entire_differentiable_U__643e976102ad
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:29:06.782213+00:00
 -- url     : https://prove2.me/theorems/d11770d2-d16f-5964-88e1-d1865e1b2260

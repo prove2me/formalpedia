@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9b.hex_8a.Def_MantriCVQ_Implements53
 -- name    : MantriCVQ_Implements53
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T11:10:42.287883+00:00
 -- url     : https://prove2.me/theorems/9b8a1e67-0968-48ab-8086-762e4ad34565
 -- title:

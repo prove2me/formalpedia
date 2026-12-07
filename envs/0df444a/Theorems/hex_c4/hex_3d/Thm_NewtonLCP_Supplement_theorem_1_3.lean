@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c4.hex_3d.Thm_NewtonLCP_Supplement_theorem_1_3
 -- name    : NewtonLCP.Supplement.theorem_1_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T12:17:07.028836+00:00
 -- url     : https://prove2.me/theorems/c43dc65b-ce41-404e-ae99-6f34a8dcb98b
 -- title:

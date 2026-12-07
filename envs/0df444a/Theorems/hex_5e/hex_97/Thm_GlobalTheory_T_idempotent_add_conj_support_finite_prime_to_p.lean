@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_97.Thm_GlobalTheory_T_idempotent_add_conj_support_finite_prime_to_p
 -- name    : GlobalTheory.T.idempotent_add_conj_support_finite_prime_to_p
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-05T20:09:02.5774+00:00
 -- url     : https://prove2.me/theorems/5e97b6c7-b402-5440-9899-81f2c047a02b

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_8e.hex_81.Def_SupplyRevenue_Revenue
 -- name    : SupplyRevenue_Revenue
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T05:46:30.966196+00:00
 -- url     : https://prove2.me/theorems/8e81cf56-b5d4-490b-9975-b0e536701c98
 -- title:

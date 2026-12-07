@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_4d.Thm_GlobalTheory_T_cover_haar_pushforward_signatureUnitaryGroup
 -- name    : GlobalTheory.T.cover_haar_pushforward_signatureUnitaryGroup
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:03:30.061491+00:00
 -- url     : https://prove2.me/theorems/934d5716-d422-5879-a4b2-cada49192bd7

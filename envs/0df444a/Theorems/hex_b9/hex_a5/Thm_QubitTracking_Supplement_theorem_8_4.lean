@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_b9.hex_a5.Thm_QubitTracking_Supplement_theorem_8_4
 -- name    : QubitTracking.Supplement.theorem_8_4
 -- status  : Disproved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T00:15:40.959271+00:00
 -- url     : https://prove2.me/theorems/b9a56292-6fca-4297-8322-8c8433f4a61e
 -- title:

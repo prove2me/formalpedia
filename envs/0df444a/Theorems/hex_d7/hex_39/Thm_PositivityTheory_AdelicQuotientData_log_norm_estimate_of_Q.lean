@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_39.Thm_PositivityTheory_AdelicQuotientData_log_norm_estimate_of_Q
 -- name    : PositivityTheory.AdelicQuotientData.log_norm_estimate_of_Q
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:32:02.482614+00:00
 -- url     : https://prove2.me/theorems/d73915f9-211b-5b68-a32c-9daec7fe0432

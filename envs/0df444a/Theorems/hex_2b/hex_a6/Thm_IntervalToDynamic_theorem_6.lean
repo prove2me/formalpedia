@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_2b.hex_a6.Thm_IntervalToDynamic_theorem_6
 -- name    : IntervalToDynamic.theorem_6
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:22:07.399114+00:00
 -- url     : https://prove2.me/theorems/2ba6f3d1-1f4d-434a-9e71-ea8d113f71dc
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4d.hex_14.Def_ARTreeCover_Supplement_HighwayDimLE
 -- name    : ARTreeCover_Supplement_HighwayDimLE
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T04:02:28.200945+00:00
 -- url     : https://prove2.me/theorems/4d14aaa3-d0ee-4306-92ba-1fc7e29f9167
 -- title:

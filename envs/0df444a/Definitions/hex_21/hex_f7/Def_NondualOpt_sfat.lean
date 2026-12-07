@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_21.hex_f7.Def_NondualOpt_sfat
 -- name    : NondualOpt_sfat
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T23:58:32.230207+00:00
 -- url     : https://prove2.me/theorems/21f75eb3-0583-4310-b81e-9e8682c9eeea
 -- title:

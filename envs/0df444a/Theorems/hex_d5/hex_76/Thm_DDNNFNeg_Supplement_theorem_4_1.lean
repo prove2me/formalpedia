@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_d5.hex_76.Thm_DDNNFNeg_Supplement_theorem_4_1
 -- name    : DDNNFNeg.Supplement.theorem_4_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T21:50:22.391612+00:00
 -- url     : https://prove2.me/theorems/d576cc5c-3e9c-4b16-8bc4-dbd271a04aa3
 -- title:

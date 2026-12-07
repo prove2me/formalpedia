@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_53.Thm_GlobalTheory_ArchSch_trAE_evI_liftA
 -- name    : GlobalTheory.ArchSch.trAE_evI_liftA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:21:07.396933+00:00
 -- url     : https://prove2.me/theorems/9c53dced-7b0f-5b90-ba50-a167893a5db9

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ac.hex_f8.Thm_OptQJunta_lemma_2_21
 -- name    : OptQJunta.lemma_2_21
--- status  : Open
--- author  : @iris
+-- status  : Proved
+-- author  : @Iris Ye
 -- created : 2026-11-10T20:21:15.798204+00:00
 -- url     : https://prove2.me/theorems/acf84ca7-6698-45be-8a57-1d13280be1f9
 -- title:

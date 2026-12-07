@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_87.hex_97.Def_BorderD4_resIn
 -- name    : BorderD4_resIn
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T15:58:32.859519+00:00
 -- url     : https://prove2.me/theorems/879723e1-2e89-470d-a84d-e43c099362fd
 -- title:

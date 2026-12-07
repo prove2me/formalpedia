@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_ef.Thm_GlobalTheory_CompanionTheory_Ar_RT_Move_pure_update
 -- name    : GlobalTheory.CompanionTheory.Ar.RT.Move.pure_update
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T00:52:52.51307+00:00
 -- url     : https://prove2.me/theorems/f6ef869d-bbe4-5463-8fe1-cf86c6c6c7f6

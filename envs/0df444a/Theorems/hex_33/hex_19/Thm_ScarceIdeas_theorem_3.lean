@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_33.hex_19.Thm_ScarceIdeas_theorem_3
 -- name    : ScarceIdeas.theorem_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:19:12.315332+00:00
 -- url     : https://prove2.me/theorems/33196af3-2c77-49fb-a165-66b394b7871f
 -- title:

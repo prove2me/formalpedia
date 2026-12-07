@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_79.Thm_GlobalTheory_CompanionTheory_TwCentNorm_mem_twCent_ratF_iff
 -- name    : GlobalTheory.CompanionTheory.TwCentNorm.mem_twCent_ratF_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:34:12.269395+00:00
 -- url     : https://prove2.me/theorems/2d79702c-9bec-5261-b4b4-ee51aa75ae09

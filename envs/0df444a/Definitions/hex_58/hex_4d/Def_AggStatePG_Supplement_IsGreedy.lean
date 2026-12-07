@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_58.hex_4d.Def_AggStatePG_Supplement_IsGreedy
 -- name    : AggStatePG_Supplement_IsGreedy
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-27T03:21:53.109493+00:00
 -- url     : https://prove2.me/theorems/584d6f75-e87c-4901-a574-dc2798f0e81d
 -- title:

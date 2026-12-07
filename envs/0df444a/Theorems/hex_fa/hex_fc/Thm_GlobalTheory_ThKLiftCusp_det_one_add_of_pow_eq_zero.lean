@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_fc.Thm_GlobalTheory_ThKLiftCusp_det_one_add_of_pow_eq_zero
 -- name    : GlobalTheory.ThKLiftCusp.det_one_add_of_pow_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:24:36.005897+00:00
 -- url     : https://prove2.me/theorems/fafca0ac-cba6-515d-822e-e337e6f7eaef

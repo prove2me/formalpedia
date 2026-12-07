@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4c.hex_d0.Def_LinearZeroSumMG_dualityGap
 -- name    : LinearZeroSumMG_dualityGap
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:53:43.073437+00:00
 -- url     : https://prove2.me/theorems/4cd06cdd-6c79-415e-9387-23ddd5039a62
 -- title:

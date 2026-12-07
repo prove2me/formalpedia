@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_69.Thm_GlobalTheory_ThetaQuasiRat_symp_eq_symplO
 -- name    : GlobalTheory.ThetaQuasiRat.symp_eq_symplO
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-05T23:09:17.195184+00:00
 -- url     : https://prove2.me/theorems/6369447a-88f7-5a05-bee3-a44c3d65c7f2

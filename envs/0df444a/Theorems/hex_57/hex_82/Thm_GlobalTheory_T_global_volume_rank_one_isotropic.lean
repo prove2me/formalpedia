@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_82.Thm_GlobalTheory_T_global_volume_rank_one_isotropic
 -- name    : GlobalTheory.T.global_volume_rank_one_isotropic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T05:23:01.36281+00:00
 -- url     : https://prove2.me/theorems/57824fef-9234-5a0c-ac55-2c3184a57711

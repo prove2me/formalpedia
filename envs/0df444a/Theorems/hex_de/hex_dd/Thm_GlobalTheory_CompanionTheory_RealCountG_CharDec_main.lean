@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_dd.Thm_GlobalTheory_CompanionTheory_RealCountG_CharDec_main
 -- name    : GlobalTheory.CompanionTheory.RealCountG.CharDec.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T05:28:22.339415+00:00
 -- url     : https://prove2.me/theorems/dedd2ad9-af2a-591a-a55c-c470fe423f8c

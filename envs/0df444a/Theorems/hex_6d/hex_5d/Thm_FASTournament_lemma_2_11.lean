@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_6d.hex_5d.Thm_FASTournament_lemma_2_11
 -- name    : FASTournament.lemma_2_11
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:32:54.821981+00:00
 -- url     : https://prove2.me/theorems/6d5de9b6-e3a7-4eed-9119-d9a5398080df
 -- title:

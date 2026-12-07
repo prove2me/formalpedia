@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_6b.hex_22.Def_MVBlossoms_IsAltPathFromBase
 -- name    : MVBlossoms_IsAltPathFromBase
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:37:16.151675+00:00
 -- url     : https://prove2.me/theorems/6b226416-21f9-42af-b5b1-be68af4c78fd
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9b.hex_4f.Def_TriFormQ_AdaptiveAlg_outProb
 -- name    : TriFormQ_AdaptiveAlg_outProb
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T21:45:41.821793+00:00
 -- url     : https://prove2.me/theorems/9b4fe7bf-cf4d-4c5d-8397-4fe98d7d963b
 -- title:

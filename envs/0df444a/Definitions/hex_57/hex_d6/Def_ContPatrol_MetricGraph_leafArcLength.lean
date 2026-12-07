@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_57.hex_d6.Def_ContPatrol_MetricGraph_leafArcLength
 -- name    : ContPatrol_MetricGraph_leafArcLength
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:11:48.876458+00:00
 -- url     : https://prove2.me/theorems/57d6acac-ba63-4774-a56e-070147342875
 -- title:

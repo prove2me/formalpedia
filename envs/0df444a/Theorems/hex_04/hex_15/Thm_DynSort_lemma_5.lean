@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_04.hex_15.Thm_DynSort_lemma_5
 -- name    : DynSort.lemma_5
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:33:48.594362+00:00
 -- url     : https://prove2.me/theorems/0415c4d1-f228-45e4-bc34-f0f78713a597
 -- title:

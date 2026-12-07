@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_e6.hex_e8.Thm_RiskAverseConsistency_theorem_23
 -- name    : RiskAverseConsistency.theorem_23
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:23:05.405658+00:00
 -- url     : https://prove2.me/theorems/e6e8e42b-26bc-4c80-baaa-eab77e16b213
 -- title:

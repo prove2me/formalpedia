@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_93.hex_01.Thm_OptHedgeGames_eq_43
 -- name    : OptHedgeGames.eq_43
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T05:42:32.315216+00:00
 -- url     : https://prove2.me/theorems/9301d716-14e0-4c2c-9662-30c0851ae9c3
 -- title:

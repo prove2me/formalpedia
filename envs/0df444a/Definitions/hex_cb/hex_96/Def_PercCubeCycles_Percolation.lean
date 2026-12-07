@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_cb.hex_96.Def_PercCubeCycles_Percolation
 -- name    : PercCubeCycles_Percolation
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T06:32:43.213708+00:00
 -- url     : https://prove2.me/theorems/cb96f0fa-c3fb-40af-a23d-1d5261860102
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_bd.Thm_GlobalTheory_T_voganNormSq_lt_of_remove_noncompactRoot
 -- name    : GlobalTheory.T.voganNormSq_lt_of_remove_noncompactRoot
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:23:29.428392+00:00
 -- url     : https://prove2.me/theorems/2dbddd57-384d-503b-b69e-2b1afd8212ec

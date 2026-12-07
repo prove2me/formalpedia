@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_14.hex_09.Def_CutRankSched_rowSpace
 -- name    : CutRankSched_rowSpace
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T13:34:06.853532+00:00
 -- url     : https://prove2.me/theorems/1409bbfd-1804-4696-bb53-d92e6288920b
 -- title:

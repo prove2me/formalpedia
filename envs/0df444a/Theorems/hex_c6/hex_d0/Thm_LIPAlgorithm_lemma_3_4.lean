@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c6.hex_d0.Thm_LIPAlgorithm_lemma_3_4
 -- name    : LIPAlgorithm.lemma_3_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T15:55:22.445929+00:00
 -- url     : https://prove2.me/theorems/c6d0c1da-2045-48a4-b337-47fc1afa7799
 -- title:

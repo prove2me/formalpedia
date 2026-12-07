@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_b6.Thm_GlobalTheory_TameResRead_res_zpow_eq_tameVal
 -- name    : GlobalTheory.TameResRead.res_zpow_eq_tameVal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T04:17:25.48835+00:00
 -- url     : https://prove2.me/theorems/fdb64cc2-ece2-55c5-abfb-0b22f09ec74f

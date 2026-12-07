@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_53.hex_d4.Def_TIESched_StarTemplate
 -- name    : TIESched_StarTemplate
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T00:45:49.848678+00:00
 -- url     : https://prove2.me/theorems/53d4402a-67d6-49b9-bdec-b5b14a607957
 -- title:

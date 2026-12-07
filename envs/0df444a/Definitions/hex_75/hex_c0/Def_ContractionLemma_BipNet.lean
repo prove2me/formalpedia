@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_75.hex_c0.Def_ContractionLemma_BipNet
 -- name    : ContractionLemma_BipNet
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T20:57:46.381376+00:00
 -- url     : https://prove2.me/theorems/75c0bb08-e043-41a3-b46e-821164015e8f
 -- title:

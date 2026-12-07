@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_6b.hex_0f.Def_FTPLLinBandit_quadForm
 -- name    : FTPLLinBandit_quadForm
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T00:00:10.361253+00:00
 -- url     : https://prove2.me/theorems/6b0f651e-bbf3-4a6e-bd5c-662379840891
 -- title:

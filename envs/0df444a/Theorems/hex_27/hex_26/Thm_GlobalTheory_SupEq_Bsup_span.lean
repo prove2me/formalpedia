@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_26.Thm_GlobalTheory_SupEq_Bsup_span
 -- name    : GlobalTheory.SupEq.Bsup_span
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:02:26.66994+00:00
 -- url     : https://prove2.me/theorems/2726a208-e85a-5562-a05f-302a3d81cca1

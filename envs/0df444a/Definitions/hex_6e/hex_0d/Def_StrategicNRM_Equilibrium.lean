@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_6e.hex_0d.Def_StrategicNRM_Equilibrium
 -- name    : StrategicNRM_Equilibrium
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T13:28:41.176274+00:00
 -- url     : https://prove2.me/theorems/6e0d2aa2-725c-429a-876a-17cfcacbf344
 -- title:

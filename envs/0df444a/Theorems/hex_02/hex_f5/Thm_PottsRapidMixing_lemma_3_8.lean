@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_02.hex_f5.Thm_PottsRapidMixing_lemma_3_8
 -- name    : PottsRapidMixing.lemma_3_8
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:56:08.025265+00:00
 -- url     : https://prove2.me/theorems/02f5c25f-a5e8-4245-b571-e9e51e8790f5
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0d.hex_bb.Def_RandOrderSort_Gj
 -- name    : RandOrderSort_Gj
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:06:25.814645+00:00
 -- url     : https://prove2.me/theorems/0dbb7bf5-be11-4bed-a95c-27d16ff54d00
 -- title:

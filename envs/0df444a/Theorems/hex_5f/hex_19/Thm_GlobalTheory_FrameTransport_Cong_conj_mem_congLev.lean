@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_19.Thm_GlobalTheory_FrameTransport_Cong_conj_mem_congLev
 -- name    : GlobalTheory.FrameTransport.Cong.conj_mem_congLev
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T04:04:43.133346+00:00
 -- url     : https://prove2.me/theorems/5f197d07-b308-5f40-8c2d-ed6b74234581

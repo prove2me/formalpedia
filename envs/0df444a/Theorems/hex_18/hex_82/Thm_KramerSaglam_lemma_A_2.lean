@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_18.hex_82.Thm_KramerSaglam_lemma_A_2
 -- name    : KramerSaglam.lemma_A_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:05:55.676205+00:00
 -- url     : https://prove2.me/theorems/18828123-d82a-4361-b295-c19636871cf6
 -- title:

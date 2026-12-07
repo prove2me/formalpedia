@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_26.hex_cc.Thm_CollectiveDFS_theorem_5
 -- name    : CollectiveDFS.theorem_5
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T16:06:47.956421+00:00
 -- url     : https://prove2.me/theorems/26cc7e90-c9a0-44ad-bb1d-59d8ad65543e
 -- title:

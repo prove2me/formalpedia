@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e9.hex_68.Def_UCalibDirichlet_Forecaster
 -- name    : UCalibDirichlet_Forecaster
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:24:11.73944+00:00
 -- url     : https://prove2.me/theorems/e9682075-33ae-4a83-9c51-eaf3f9b31de0
 -- title:

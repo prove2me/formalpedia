@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_21.hex_b2.Thm_MetricMatchingDistortion_Supplement_theorem_3
 -- name    : MetricMatchingDistortion.Supplement.theorem_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T02:06:35.707392+00:00
 -- url     : https://prove2.me/theorems/21b21563-ec00-43e1-af43-0602fd4be4f2
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_47.hex_eb.Def_PPSLattice_PPS_Correct
 -- name    : PPSLattice_PPS_Correct
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T22:33:23.385295+00:00
 -- url     : https://prove2.me/theorems/47eb2c46-f8e0-4467-b637-699176ac7f1b
 -- title:

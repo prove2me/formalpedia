@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_2e.hex_39.Def_AgnosticTNS_Supplement_tor
 -- name    : AgnosticTNS_Supplement_tor
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T01:37:27.56062+00:00
 -- url     : https://prove2.me/theorems/2e396f1c-53a2-48b0-b0dd-a5d2b5d53241
 -- title:

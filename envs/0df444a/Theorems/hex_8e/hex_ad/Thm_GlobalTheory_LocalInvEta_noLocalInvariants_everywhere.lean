@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_ad.Thm_GlobalTheory_LocalInvEta_noLocalInvariants_everywhere
 -- name    : GlobalTheory.LocalInvEta.noLocalInvariants_everywhere
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-05T20:46:18.281673+00:00
 -- url     : https://prove2.me/theorems/8ead272d-2ff9-58c4-87a2-227e14a47813

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_bb.hex_64.Def_PConeEB_IsPolyhedralSet
 -- name    : PConeEB_IsPolyhedralSet
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:31:13.14757+00:00
 -- url     : https://prove2.me/theorems/bb64af7c-776a-41cf-8611-f57b01fd18d1
 -- title:

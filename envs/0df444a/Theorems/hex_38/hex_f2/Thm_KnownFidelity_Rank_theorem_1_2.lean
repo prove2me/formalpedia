@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_38.hex_f2.Thm_KnownFidelity_Rank_theorem_1_2
 -- name    : KnownFidelity.Rank.theorem_1_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T21:50:51.899218+00:00
 -- url     : https://prove2.me/theorems/38f2db87-1c45-4784-a065-c71e8fcee59f
 -- title:

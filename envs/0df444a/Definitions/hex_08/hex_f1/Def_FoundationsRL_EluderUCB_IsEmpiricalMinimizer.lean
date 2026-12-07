@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_08.hex_f1.Def_FoundationsRL_EluderUCB_IsEmpiricalMinimizer
 -- name    : FoundationsRL_EluderUCB_IsEmpiricalMinimizer
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:19:41.715804+00:00
 -- url     : https://prove2.me/theorems/08f17671-ee36-48e7-bdfd-8c4247de6fd6
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a7.hex_d5.Def_GOLiQ_Primitives
 -- name    : GOLiQ_Primitives
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:50:20.368057+00:00
 -- url     : https://prove2.me/theorems/a7d51771-5833-4dce-957c-9776eabb695c
 -- title:

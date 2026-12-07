@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b1.hex_55.Def_StabTestMem_hsKraus
 -- name    : StabTestMem_hsKraus
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T09:11:07.420533+00:00
 -- url     : https://prove2.me/theorems/b155a969-5e7a-4427-8d61-bb408a4758d8
 -- title:

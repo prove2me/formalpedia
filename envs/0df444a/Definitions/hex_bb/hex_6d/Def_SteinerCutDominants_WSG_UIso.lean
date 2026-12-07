@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_bb.hex_6d.Def_SteinerCutDominants_WSG_UIso
 -- name    : SteinerCutDominants_WSG_UIso
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:15:16.333114+00:00
 -- url     : https://prove2.me/theorems/bb6d20ab-84c4-4cff-9282-1f08dc918464
 -- title:

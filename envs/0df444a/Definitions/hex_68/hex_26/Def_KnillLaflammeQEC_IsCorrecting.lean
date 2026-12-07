@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_68.hex_26.Def_KnillLaflammeQEC_IsCorrecting
 -- name    : KnillLaflammeQEC_IsCorrecting
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T15:21:52.63343+00:00
 -- url     : https://prove2.me/theorems/68268b13-4edd-40dc-8c0b-06edf05babb0
 -- title:

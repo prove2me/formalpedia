@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_bd.Thm_GlobalTheory_T_exists_latticeVacuum_finitePlaces_rationalDarboux
 -- name    : GlobalTheory.T.exists_latticeVacuum_finitePlaces_rationalDarboux
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T04:26:14.171652+00:00
 -- url     : https://prove2.me/theorems/edbdb38c-0421-5ecd-972b-d1d150d103b3

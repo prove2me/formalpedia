@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_18.hex_9e.Def_GeoQAC_QACCircuit_Is2D
 -- name    : GeoQAC_QACCircuit_Is2D
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T11:30:51.269425+00:00
 -- url     : https://prove2.me/theorems/189e1504-d2eb-495a-bb2c-3d4890e3ce25
 -- title:

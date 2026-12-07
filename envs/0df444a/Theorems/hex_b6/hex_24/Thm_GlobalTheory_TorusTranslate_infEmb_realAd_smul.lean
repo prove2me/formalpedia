@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_24.Thm_GlobalTheory_TorusTranslate_infEmb_realAd_smul
 -- name    : GlobalTheory.TorusTranslate.infEmb_realAd_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:18:12.871884+00:00
 -- url     : https://prove2.me/theorems/b6244bc9-61e3-5499-a8d1-2bbcc9e3166c

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0e.hex_2e.Def_GaussTesting_proj
 -- name    : GaussTesting_proj
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:58:14.337433+00:00
 -- url     : https://prove2.me/theorems/0e2e35f6-0ac9-49ce-a138-329a8e507065
 -- title:

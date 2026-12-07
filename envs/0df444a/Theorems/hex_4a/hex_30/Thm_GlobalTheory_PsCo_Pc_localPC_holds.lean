@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_30.Thm_GlobalTheory_PsCo_Pc_localPC_holds
 -- name    : GlobalTheory.PsCo.Pc.localPC_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:57:02.599537+00:00
 -- url     : https://prove2.me/theorems/4a30d413-8424-5ea9-ba7d-84ef63a107ab

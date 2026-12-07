@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_6d.hex_85.Thm_ProcessingNetworks_MArP_theorem_C_21
 -- name    : ProcessingNetworks.MArP.theorem_C_21
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T13:30:07.928927+00:00
 -- url     : https://prove2.me/theorems/6d858c88-9c7e-436c-9d65-c321ba3734f9
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_3a.Thm_PositivityTheory_PfEss_lSocleGL_of_orderFree
 -- name    : PositivityTheory.PfEss.lSocleGL_of_orderFree
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:32:32.595644+00:00
 -- url     : https://prove2.me/theorems/163a8d36-2139-50a8-8dbd-88aa7b5c1646

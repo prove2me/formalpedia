@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_46.hex_d2.Def_KallMayerSLP_SimpleRecourse_IsOptimal259
 -- name    : KallMayerSLP_SimpleRecourse_IsOptimal259
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:12:34.479398+00:00
 -- url     : https://prove2.me/theorems/46d2b8a1-2d5b-4b52-8622-707f4ad34ea6
 -- title:

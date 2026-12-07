@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_7b.hex_78.Thm_CondEntanglement_dualIncrement_nonneg
 -- name    : CondEntanglement.dualIncrement_nonneg
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T16:04:28.094046+00:00
 -- url     : https://prove2.me/theorems/7b786405-6601-4b65-a6ab-1c055f384b75
 -- title:

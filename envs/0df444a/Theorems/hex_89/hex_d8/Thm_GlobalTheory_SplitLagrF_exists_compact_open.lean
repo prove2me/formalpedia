@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_d8.Thm_GlobalTheory_SplitLagrF_exists_compact_open
 -- name    : GlobalTheory.SplitLagrF.exists_compact_open
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T07:46:58.468541+00:00
 -- url     : https://prove2.me/theorems/89d87b4a-bf5a-525f-b364-65f295d43bcf

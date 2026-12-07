@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c3.hex_f1.Def_FourierEntropyApprox_IsBoolean
 -- name    : FourierEntropyApprox_IsBoolean
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:44:26.591934+00:00
 -- url     : https://prove2.me/theorems/c3f10beb-8f2e-4837-ac68-32058d0747f4
 -- title:

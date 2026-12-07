@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_1d.Thm_GlobalTheory_InertUnitOrb_mem_mulLat_unit
 -- name    : GlobalTheory.InertUnitOrb.mem_mulLat_unit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:10:14.510118+00:00
 -- url     : https://prove2.me/theorems/461da01d-7cf1-5206-862a-612bc600cdd3

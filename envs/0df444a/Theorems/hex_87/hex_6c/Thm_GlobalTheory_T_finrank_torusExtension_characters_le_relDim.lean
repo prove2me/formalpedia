@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_6c.Thm_GlobalTheory_T_finrank_torusExtension_characters_le_relDim
 -- name    : GlobalTheory.T.finrank_torusExtension_characters_le_relDim
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-05T17:48:22.794551+00:00
 -- url     : https://prove2.me/theorems/876c9595-99f9-545e-b89d-3211fd36a81c

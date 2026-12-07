@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_f1.hex_15.Thm_PlantedSubgraphLD_Supplement_theorem_1_2
 -- name    : PlantedSubgraphLD.Supplement.theorem_1_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T02:59:21.296222+00:00
 -- url     : https://prove2.me/theorems/f115577e-8f9e-4162-a34f-3a0c8c102f87
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_33.hex_99.Thm_FTPLLinBandit_Supplement_theorem_16
 -- name    : FTPLLinBandit.Supplement.theorem_16
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-17T01:43:28.808218+00:00
 -- url     : https://prove2.me/theorems/3399bc8e-685a-492d-8c27-10ac26fdb02d
 -- title:

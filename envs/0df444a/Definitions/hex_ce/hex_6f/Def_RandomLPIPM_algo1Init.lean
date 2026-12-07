@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ce.hex_6f.Def_RandomLPIPM_algo1Init
 -- name    : RandomLPIPM_algo1Init
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T03:07:54.558901+00:00
 -- url     : https://prove2.me/theorems/ce6faef6-ff8f-422e-9851-660577549ebc
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_7d.Thm_GlobalTheory_ThK_UnipRat_vecMulVec_mulVec_rect
 -- name    : GlobalTheory.ThK.UnipRat.vecMulVec_mulVec_rect
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:12:24.095623+00:00
 -- url     : https://prove2.me/theorems/2e7d54ce-36f0-569e-9d74-8c851b76576f

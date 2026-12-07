@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7e.hex_41.Def_CopylessCRA_Supplement_UniformPumping
 -- name    : CopylessCRA_Supplement_UniformPumping
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-17T02:58:11.397304+00:00
 -- url     : https://prove2.me/theorems/7e417677-0f0f-4cdc-abb9-51e720cbcc8d
 -- title:

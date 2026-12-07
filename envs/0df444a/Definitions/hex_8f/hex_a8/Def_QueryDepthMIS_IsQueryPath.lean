@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_8f.hex_a8.Def_QueryDepthMIS_IsQueryPath
 -- name    : QueryDepthMIS_IsQueryPath
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T22:28:12.161886+00:00
 -- url     : https://prove2.me/theorems/8fa86fca-0505-41e7-b932-dd0c41f23736
 -- title:

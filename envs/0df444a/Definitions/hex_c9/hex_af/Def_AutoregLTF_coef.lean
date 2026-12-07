@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c9.hex_af.Def_AutoregLTF_coef
 -- name    : AutoregLTF_coef
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:54:17.63265+00:00
 -- url     : https://prove2.me/theorems/c9af6fdd-af1b-43e2-8ca5-3225732464e7
 -- title:

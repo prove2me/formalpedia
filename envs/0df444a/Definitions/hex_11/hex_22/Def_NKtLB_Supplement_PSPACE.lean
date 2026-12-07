@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_11.hex_22.Def_NKtLB_Supplement_PSPACE
 -- name    : NKtLB_Supplement_PSPACE
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T05:33:02.542369+00:00
 -- url     : https://prove2.me/theorems/11228d23-fba4-462b-af0d-2d656084bcc0
 -- title:

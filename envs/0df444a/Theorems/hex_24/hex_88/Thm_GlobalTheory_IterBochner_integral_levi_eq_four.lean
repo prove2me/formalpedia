@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_88.Thm_GlobalTheory_IterBochner_integral_levi_eq_four
 -- name    : GlobalTheory.IterBochner.integral_levi_eq_four
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:45:00.458894+00:00
 -- url     : https://prove2.me/theorems/24884653-3f3a-5e52-9e00-767f3be61b57

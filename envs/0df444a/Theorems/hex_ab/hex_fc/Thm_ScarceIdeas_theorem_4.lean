@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ab.hex_fc.Thm_ScarceIdeas_theorem_4
 -- name    : ScarceIdeas.theorem_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:18:21.549312+00:00
 -- url     : https://prove2.me/theorems/abfcda58-62ec-4acf-be7f-a828149b387e
 -- title:

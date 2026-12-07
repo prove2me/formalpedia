@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_fe.hex_25.Def_GeoSemialgCSP_jWeight
 -- name    : GeoSemialgCSP_jWeight
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:48:26.839472+00:00
 -- url     : https://prove2.me/theorems/fe2581b3-a9a1-4e16-88c6-8f88d15a50a3
 -- title:

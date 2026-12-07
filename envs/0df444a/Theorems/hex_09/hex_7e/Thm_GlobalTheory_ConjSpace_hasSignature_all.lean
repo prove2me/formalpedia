@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_7e.Thm_GlobalTheory_ConjSpace_hasSignature_all
 -- name    : GlobalTheory.ConjSpace.hasSignature_all
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T05:09:59.930899+00:00
 -- url     : https://prove2.me/theorems/097e4d33-4efd-56d2-a30a-8c3fa5dd770c

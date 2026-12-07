@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ef.hex_c1.Thm_StretchDepth_dagger
 -- name    : StretchDepth.dagger
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:06:43.447181+00:00
 -- url     : https://prove2.me/theorems/efc12a35-89f6-4526-b9c1-688639649a4d
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d0.hex_14.Def_QMAvsQCMAH_deltaSamp
 -- name    : QMAvsQCMAH_deltaSamp
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:18:28.079187+00:00
 -- url     : https://prove2.me/theorems/d014fa8c-5915-4e70-ace2-387b6ab25ab0
 -- title:

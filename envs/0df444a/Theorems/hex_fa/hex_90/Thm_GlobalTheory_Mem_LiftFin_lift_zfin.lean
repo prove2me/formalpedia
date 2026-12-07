@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_90.Thm_GlobalTheory_Mem_LiftFin_lift_zfin
 -- name    : GlobalTheory.Mem.LiftFin.lift_zfin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-05T22:53:26.350046+00:00
 -- url     : https://prove2.me/theorems/fa90646a-3360-5fd6-bf81-12019b9a2bbc

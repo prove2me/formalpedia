@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_41.hex_5f.Thm_CodeSW_theorem_16
 -- name    : CodeSW.theorem_16
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:29:23.500272+00:00
 -- url     : https://prove2.me/theorems/415ff102-067a-497d-bc8a-7f61167b6259
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_18.Thm_NuclearTensor_Membership_nuclear_ball_identity
 -- name    : NuclearTensor.Membership.nuclear_ball_identity
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-10T22:18:22.111619+00:00
 -- url     : https://prove2.me/theorems/f01832ef-7078-434b-a004-0864d4726b51

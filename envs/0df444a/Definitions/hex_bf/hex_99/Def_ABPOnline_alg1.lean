@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_bf.hex_99.Def_ABPOnline_alg1
 -- name    : ABPOnline_alg1
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:56:02.094754+00:00
 -- url     : https://prove2.me/theorems/bf990be6-96c3-4df3-9259-7969e8690ea2
 -- title:

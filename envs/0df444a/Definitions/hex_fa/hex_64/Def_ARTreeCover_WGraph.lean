@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_fa.hex_64.Def_ARTreeCover_WGraph
 -- name    : ARTreeCover_WGraph
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T20:51:53.924195+00:00
 -- url     : https://prove2.me/theorems/fa64db42-dbe1-4e92-9d05-a383ede235a8
 -- title:

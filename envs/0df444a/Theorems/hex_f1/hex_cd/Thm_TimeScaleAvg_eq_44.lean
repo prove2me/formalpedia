@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_f1.hex_cd.Thm_TimeScaleAvg_eq_44
 -- name    : TimeScaleAvg.eq_44
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:10:56.239627+00:00
 -- url     : https://prove2.me/theorems/f1cdb0ea-7075-4744-ab4d-1117af958a9c
 -- title:

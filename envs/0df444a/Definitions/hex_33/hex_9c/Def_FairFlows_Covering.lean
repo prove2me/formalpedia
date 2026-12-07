@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_33.hex_9c.Def_FairFlows_Covering
 -- name    : FairFlows_Covering
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:14:57.838695+00:00
 -- url     : https://prove2.me/theorems/339c53ce-603c-4c1a-b2be-e65e95780709
 -- title:

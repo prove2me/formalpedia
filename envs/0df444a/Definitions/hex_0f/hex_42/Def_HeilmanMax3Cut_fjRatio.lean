@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0f.hex_42.Def_HeilmanMax3Cut_fjRatio
 -- name    : HeilmanMax3Cut_fjRatio
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:26:56.687942+00:00
 -- url     : https://prove2.me/theorems/0f423829-499a-456a-9af5-84598f94d0cc
 -- title:

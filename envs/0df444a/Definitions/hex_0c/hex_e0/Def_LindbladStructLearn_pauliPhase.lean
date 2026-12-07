@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0c.hex_e0.Def_LindbladStructLearn_pauliPhase
 -- name    : LindbladStructLearn_pauliPhase
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T21:51:52.583909+00:00
 -- url     : https://prove2.me/theorems/0ce05e59-f508-4a51-bc93-5f3bae77e8d8
 -- title:

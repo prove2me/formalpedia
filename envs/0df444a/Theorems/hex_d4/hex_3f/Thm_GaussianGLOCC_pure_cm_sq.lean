@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_d4.hex_3f.Thm_GaussianGLOCC_pure_cm_sq
 -- name    : GaussianGLOCC.pure_cm_sq
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T15:24:50.243994+00:00
 -- url     : https://prove2.me/theorems/d43f4788-47b9-4574-a234-3aa9be98bdb2
 -- title:

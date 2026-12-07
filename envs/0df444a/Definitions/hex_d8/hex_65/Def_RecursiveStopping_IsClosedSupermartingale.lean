@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d8.hex_65.Def_RecursiveStopping_IsClosedSupermartingale
 -- name    : RecursiveStopping_IsClosedSupermartingale
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:41:20.614529+00:00
 -- url     : https://prove2.me/theorems/d865dffe-ebb1-4313-b4b3-94185b831591
 -- title:

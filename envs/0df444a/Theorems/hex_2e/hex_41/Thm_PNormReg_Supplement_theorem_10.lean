@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_2e.hex_41.Thm_PNormReg_Supplement_theorem_10
 -- name    : PNormReg.Supplement.theorem_10
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T17:57:39.003217+00:00
 -- url     : https://prove2.me/theorems/2e41ffda-f12f-46e5-8193-175eb4b13000
 -- title:

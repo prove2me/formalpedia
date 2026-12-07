@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_49.Thm_GlobalTheory_CompanionTheory_EGlue_red_of_leaves
 -- name    : GlobalTheory.CompanionTheory.EGlue.red_of_leaves
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:04:49.792033+00:00
 -- url     : https://prove2.me/theorems/c449cf56-2092-5db9-b4e5-a73c13163720

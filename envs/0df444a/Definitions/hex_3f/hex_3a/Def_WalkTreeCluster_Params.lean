@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3f.hex_3a.Def_WalkTreeCluster_Params
 -- name    : WalkTreeCluster_Params
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T07:39:20.8498+00:00
 -- url     : https://prove2.me/theorems/3f3a4239-f712-44bf-b23d-4142b31761ab
 -- title:

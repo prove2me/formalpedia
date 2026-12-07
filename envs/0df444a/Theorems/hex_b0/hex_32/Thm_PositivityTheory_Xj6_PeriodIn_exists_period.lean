@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_32.Thm_PositivityTheory_Xj6_PeriodIn_exists_period
 -- name    : PositivityTheory.Xj6.PeriodIn.exists_period
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:38:16.16699+00:00
 -- url     : https://prove2.me/theorems/b032003d-73c5-5eee-a373-1225ae3cb254

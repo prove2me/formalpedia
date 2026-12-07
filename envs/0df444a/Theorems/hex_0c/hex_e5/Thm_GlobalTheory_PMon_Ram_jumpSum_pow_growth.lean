@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_e5.Thm_GlobalTheory_PMon_Ram_jumpSum_pow_growth
 -- name    : GlobalTheory.PMon.Ram.jumpSum_pow_growth
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:58:43.59799+00:00
 -- url     : https://prove2.me/theorems/0ce5ed45-2126-5d80-b424-aa0b473dc20e

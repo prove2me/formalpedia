@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_f1.hex_2b.Thm_ApproxGKR_eq_C_16_soundness
 -- name    : ApproxGKR.eq_C_16_soundness
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T11:31:42.286842+00:00
 -- url     : https://prove2.me/theorems/f12b6591-d4e7-4ea8-8730-17d05ec83b0a
 -- title:

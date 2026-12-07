@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_e0.hex_03.Thm_HeisenbergRep_Knill_table1_clifford_generators
 -- name    : HeisenbergRep.Knill.table1_clifford_generators
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T15:59:38.83936+00:00
 -- url     : https://prove2.me/theorems/e0033a37-2106-497d-8a3e-c98b9096f742
 -- title:

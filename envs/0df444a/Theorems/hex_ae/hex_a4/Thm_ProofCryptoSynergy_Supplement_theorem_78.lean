@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ae.hex_a4.Thm_ProofCryptoSynergy_Supplement_theorem_78
 -- name    : ProofCryptoSynergy.Supplement.theorem_78
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T06:59:00.364507+00:00
 -- url     : https://prove2.me/theorems/aea4f985-329a-43df-a42e-751e19512970
 -- title:

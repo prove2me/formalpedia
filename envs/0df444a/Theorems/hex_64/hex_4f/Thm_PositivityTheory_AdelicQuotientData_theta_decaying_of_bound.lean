@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_4f.Thm_PositivityTheory_AdelicQuotientData_theta_decaying_of_bound
 -- name    : PositivityTheory.AdelicQuotientData.theta_decaying_of_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:30:27.818479+00:00
 -- url     : https://prove2.me/theorems/644faa51-33fb-50da-a4f2-0e347ae01917

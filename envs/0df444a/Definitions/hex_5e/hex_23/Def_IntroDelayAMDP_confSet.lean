@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5e.hex_23.Def_IntroDelayAMDP_confSet
 -- name    : IntroDelayAMDP_confSet
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T05:45:34.690516+00:00
 -- url     : https://prove2.me/theorems/5e230d2d-5b4f-42a6-8a1c-5c384a6460dc
 -- title:

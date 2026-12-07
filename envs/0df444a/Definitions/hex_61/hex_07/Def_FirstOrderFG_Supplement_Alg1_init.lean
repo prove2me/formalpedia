@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_61.hex_07.Def_FirstOrderFG_Supplement_Alg1_init
 -- name    : FirstOrderFG_Supplement_Alg1_init
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-17T03:38:24.267287+00:00
 -- url     : https://prove2.me/theorems/61076587-5fd3-45c0-8dc6-7429d809d61c
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_01.hex_d9.Thm_GaussianSweep_Supplement_theorem_9_2
 -- name    : GaussianSweep.Supplement.theorem_9_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T04:42:47.358527+00:00
 -- url     : https://prove2.me/theorems/01d9b4da-0af2-4006-811a-4de7b85df9ce
 -- title:

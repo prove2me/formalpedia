@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_b0.Thm_GlobalTheory_WeightNat_weight_nat
 -- name    : GlobalTheory.WeightNat.weight_nat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:23:30.155529+00:00
 -- url     : https://prove2.me/theorems/d5b0c7b7-e33a-575d-bc06-1135c80eecec

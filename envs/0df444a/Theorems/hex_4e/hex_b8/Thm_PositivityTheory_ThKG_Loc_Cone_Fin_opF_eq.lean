@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_b8.Thm_PositivityTheory_ThKG_Loc_Cone_Fin_opF_eq
 -- name    : PositivityTheory.ThKG.Loc.Cone.Fin.opF_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-05T23:13:01.013927+00:00
 -- url     : https://prove2.me/theorems/4eb819af-1f62-5d35-a576-ed9e25c41134

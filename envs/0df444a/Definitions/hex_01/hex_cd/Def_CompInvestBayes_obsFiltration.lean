@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_01.hex_cd.Def_CompInvestBayes_obsFiltration
 -- name    : CompInvestBayes_obsFiltration
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:04:23.710962+00:00
 -- url     : https://prove2.me/theorems/01cd6100-014b-4afa-8be5-9cba71daede3
 -- title:

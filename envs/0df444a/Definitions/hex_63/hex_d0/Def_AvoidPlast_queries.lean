@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_63.hex_d0.Def_AvoidPlast_queries
 -- name    : AvoidPlast_queries
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T06:45:29.899207+00:00
 -- url     : https://prove2.me/theorems/63d0b3df-e2e9-4d68-ac16-cd14631a2000
 -- title:

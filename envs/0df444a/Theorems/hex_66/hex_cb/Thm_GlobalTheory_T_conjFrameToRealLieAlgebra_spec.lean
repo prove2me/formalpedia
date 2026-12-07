@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_cb.Thm_GlobalTheory_T_conjFrameToRealLieAlgebra_spec
 -- name    : GlobalTheory.T.conjFrameToRealLieAlgebra_spec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:03:44.577699+00:00
 -- url     : https://prove2.me/theorems/66cb5fa6-274a-5880-9d90-f0a45c3f4c2f

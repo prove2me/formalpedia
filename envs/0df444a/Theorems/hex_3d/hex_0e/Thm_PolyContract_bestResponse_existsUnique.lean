@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_3d.hex_0e.Thm_PolyContract_bestResponse_existsUnique
 -- name    : PolyContract.bestResponse_existsUnique
--- status  : Open
--- author  : @iris
+-- status  : Proved
+-- author  : @Iris Ye
 -- created : 2026-11-08T07:48:38.770485+00:00
 -- url     : https://prove2.me/theorems/3d0efaca-3173-4342-bcf2-6a6e0fea4049
 -- title:

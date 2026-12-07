@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_75.hex_8f.Def_ChanTomoNB_isoDiscrimination
 -- name    : ChanTomoNB_isoDiscrimination
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T11:32:41.140309+00:00
 -- url     : https://prove2.me/theorems/758fa58e-4059-4ebb-ae53-f36f4c829b24
 -- title:

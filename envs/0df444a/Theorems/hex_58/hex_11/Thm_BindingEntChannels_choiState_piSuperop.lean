@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_58.hex_11.Thm_BindingEntChannels_choiState_piSuperop
 -- name    : BindingEntChannels.choiState_piSuperop
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:39:52.792481+00:00
 -- url     : https://prove2.me/theorems/58112986-230b-4ada-918e-bf0fd3a78244
 -- title:

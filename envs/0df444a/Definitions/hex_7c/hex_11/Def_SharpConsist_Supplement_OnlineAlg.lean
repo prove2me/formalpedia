@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7c.hex_11.Def_SharpConsist_Supplement_OnlineAlg
 -- name    : SharpConsist_Supplement_OnlineAlg
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T06:21:51.476937+00:00
 -- url     : https://prove2.me/theorems/7c118754-0080-4454-8efc-35bb3bdbceda
 -- title:

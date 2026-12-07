@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e5.hex_05.Def_DIObliviousTransfer_pGuess
 -- name    : DIObliviousTransfer_pGuess
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-11T09:02:27.586224+00:00
 -- url     : https://prove2.me/theorems/e505b969-130a-43b7-b996-7c577872ab18
 -- title:

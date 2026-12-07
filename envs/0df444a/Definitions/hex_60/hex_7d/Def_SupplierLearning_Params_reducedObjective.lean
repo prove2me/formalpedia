@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_60.hex_7d.Def_SupplierLearning_Params_reducedObjective
 -- name    : SupplierLearning_Params_reducedObjective
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:47:20.417132+00:00
 -- url     : https://prove2.me/theorems/607d37a3-7b68-4455-ba84-5e542e8cef1b
 -- title:

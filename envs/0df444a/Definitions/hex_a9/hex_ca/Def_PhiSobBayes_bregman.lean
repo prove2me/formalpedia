@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a9.hex_ca.Def_PhiSobBayes_bregman
 -- name    : PhiSobBayes_bregman
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T23:05:17.593123+00:00
 -- url     : https://prove2.me/theorems/a9ca5094-7419-4ad5-b6c6-d7710d4d9016
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f7.hex_17.Def_XOSMax_Supplement_orderClassCount
 -- name    : XOSMax_Supplement_orderClassCount
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-27T01:33:17.061849+00:00
 -- url     : https://prove2.me/theorems/f7179369-e06c-5723-86eb-5a05f01277d9
 -- title:

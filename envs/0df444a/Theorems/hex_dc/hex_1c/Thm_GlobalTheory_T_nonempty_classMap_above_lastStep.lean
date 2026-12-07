@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dc.hex_1c.Thm_GlobalTheory_T_nonempty_classMap_above_lastStep
 -- name    : GlobalTheory.T.nonempty_classMap_above_lastStep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:08:13.900482+00:00
 -- url     : https://prove2.me/theorems/dc1c128e-5e31-553a-b74a-f7cec837849c

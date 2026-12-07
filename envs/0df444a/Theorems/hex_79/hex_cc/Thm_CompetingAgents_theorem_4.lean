@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_79.hex_cc.Thm_CompetingAgents_theorem_4
 -- name    : CompetingAgents.theorem_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:27:29.475428+00:00
 -- url     : https://prove2.me/theorems/79cced2a-bc7a-4e48-b217-7cb73f630695
 -- title:

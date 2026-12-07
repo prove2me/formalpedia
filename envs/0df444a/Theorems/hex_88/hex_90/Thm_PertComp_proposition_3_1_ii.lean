@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_88.hex_90.Thm_PertComp_proposition_3_1_ii
 -- name    : PertComp.proposition_3_1_ii
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:14:55.518202+00:00
 -- url     : https://prove2.me/theorems/8890bd74-733f-4f1d-add3-04de1f66d41b
 -- title:

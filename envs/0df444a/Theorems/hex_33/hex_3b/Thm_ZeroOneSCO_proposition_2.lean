@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_33.hex_3b.Thm_ZeroOneSCO_proposition_2
 -- name    : ZeroOneSCO.proposition_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:52:11.308331+00:00
 -- url     : https://prove2.me/theorems/333b9016-0897-408e-a574-3c9617dd383c
 -- title:

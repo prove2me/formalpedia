@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_5d.hex_63.Thm_AvgValueAlloc_lemma_3_3
 -- name    : AvgValueAlloc.lemma_3_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T11:38:39.555208+00:00
 -- url     : https://prove2.me/theorems/5d631e8a-e21a-4553-88ee-ce07f18bce1c
 -- title:

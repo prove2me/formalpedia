@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_29.hex_8c.Def_SpatialSorting_Sorted
 -- name    : SpatialSorting_Sorted
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:44:00.268715+00:00
 -- url     : https://prove2.me/theorems/298c33c9-7d30-434f-8596-9596997320c4
 -- title:

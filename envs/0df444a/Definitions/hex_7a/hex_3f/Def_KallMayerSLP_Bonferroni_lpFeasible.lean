@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7a.hex_3f.Def_KallMayerSLP_Bonferroni_lpFeasible
 -- name    : KallMayerSLP_Bonferroni_lpFeasible
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:13:05.046384+00:00
 -- url     : https://prove2.me/theorems/7a3fe009-6dc3-4a62-a147-509bc88a33ee
 -- title:

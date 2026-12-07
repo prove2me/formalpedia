@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e0.hex_e2.Def_SpectralFeedback_hornSet
 -- name    : SpectralFeedback_hornSet
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T20:27:17.173263+00:00
 -- url     : https://prove2.me/theorems/e0e2c40b-8279-4f58-ba33-539aa1ccf4e2
 -- title:

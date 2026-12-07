@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_12.Thm_GlobalTheory_GLZetaBound_norm_eulerFac_sub_one_le
 -- name    : GlobalTheory.GLZetaBound.norm_eulerFac_sub_one_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:35:09.830936+00:00
 -- url     : https://prove2.me/theorems/a312d115-a2a9-5006-8eb3-80c006a77587

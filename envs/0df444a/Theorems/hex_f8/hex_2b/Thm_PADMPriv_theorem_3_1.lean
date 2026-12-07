@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_f8.hex_2b.Thm_PADMPriv_theorem_3_1
 -- name    : PADMPriv.theorem_3_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T03:08:52.543802+00:00
 -- url     : https://prove2.me/theorems/f82b94d2-9609-446e-8dfd-f2d1a52d6167
 -- title:

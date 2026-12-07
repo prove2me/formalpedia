@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_92.hex_c8.Def_CubeSampling_tauR
 -- name    : CubeSampling_tauR
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T12:14:30.739195+00:00
 -- url     : https://prove2.me/theorems/92c8c81d-260d-49fe-b982-229505b39efd
 -- title:

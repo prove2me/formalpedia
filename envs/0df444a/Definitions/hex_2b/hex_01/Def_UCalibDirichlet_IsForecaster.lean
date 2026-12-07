@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_2b.hex_01.Def_UCalibDirichlet_IsForecaster
 -- name    : UCalibDirichlet_IsForecaster
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:24:54.472627+00:00
 -- url     : https://prove2.me/theorems/2b01f487-daac-4577-9d70-aefbf7882fc7
 -- title:

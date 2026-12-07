@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_09.Thm_GlobalTheory_T_pairing_complexForms_const_on_row_classes
 -- name    : GlobalTheory.T.pairing_complexForms_const_on_row_classes
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:08:25.49623+00:00
 -- url     : https://prove2.me/theorems/3d09b9aa-fe93-57d4-8b42-227ae352f270

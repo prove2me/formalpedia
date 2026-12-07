@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_0e.hex_80.Thm_SteinerCutDominants_proposition_3
 -- name    : SteinerCutDominants.proposition_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:18:59.129463+00:00
 -- url     : https://prove2.me/theorems/0e8094dc-aee0-4e8f-82ba-42b432147736
 -- title:

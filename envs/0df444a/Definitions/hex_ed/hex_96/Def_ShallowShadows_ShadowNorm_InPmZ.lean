@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ed.hex_96.Def_ShallowShadows_ShadowNorm_InPmZ
 -- name    : ShallowShadows_ShadowNorm_InPmZ
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:31:54.898488+00:00
 -- url     : https://prove2.me/theorems/ed96ea03-67b2-43e1-8d05-ae358d735fe0
 -- title:

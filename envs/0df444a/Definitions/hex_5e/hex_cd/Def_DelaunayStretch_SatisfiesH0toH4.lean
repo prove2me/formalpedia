@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5e.hex_cd.Def_DelaunayStretch_SatisfiesH0toH4
 -- name    : DelaunayStretch_SatisfiesH0toH4
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T02:56:19.896034+00:00
 -- url     : https://prove2.me/theorems/5ecd3d95-44bb-4d37-a950-d84d36cb3448
 -- title:

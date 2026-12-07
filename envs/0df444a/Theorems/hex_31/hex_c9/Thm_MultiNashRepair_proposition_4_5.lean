@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_31.hex_c9.Thm_MultiNashRepair_proposition_4_5
 -- name    : MultiNashRepair.proposition_4_5
 -- status  : Disproved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T22:33:19.543871+00:00
 -- url     : https://prove2.me/theorems/31c9b42f-5eef-42d4-8376-379b23c025e7
 -- title:

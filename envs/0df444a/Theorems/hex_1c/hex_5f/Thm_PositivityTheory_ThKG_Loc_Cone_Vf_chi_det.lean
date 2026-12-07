@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_5f.Thm_PositivityTheory_ThKG_Loc_Cone_Vf_chi_det
 -- name    : PositivityTheory.ThKG.Loc.Cone.Vf.chi_det
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-05T20:55:46.907981+00:00
 -- url     : https://prove2.me/theorems/1c5f0ba4-4f48-5c43-938f-67612a690025

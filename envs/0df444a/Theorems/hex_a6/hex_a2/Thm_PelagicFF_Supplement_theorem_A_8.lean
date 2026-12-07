@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_a6.hex_a2.Thm_PelagicFF_Supplement_theorem_A_8
 -- name    : PelagicFF.Supplement.theorem_A_8
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T21:31:54.179628+00:00
 -- url     : https://prove2.me/theorems/a6a2e65c-c417-449e-a960-db68a300f868
 -- title:

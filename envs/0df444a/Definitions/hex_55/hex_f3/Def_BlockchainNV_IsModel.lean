@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_55.hex_f3.Def_BlockchainNV_IsModel
 -- name    : BlockchainNV_IsModel
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:41:17.004302+00:00
 -- url     : https://prove2.me/theorems/55f3e404-baec-40e4-a05e-7111da07ae81
 -- title:

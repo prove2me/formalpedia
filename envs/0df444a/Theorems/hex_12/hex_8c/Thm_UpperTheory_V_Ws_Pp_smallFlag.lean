@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_8c.Thm_UpperTheory_V_Ws_Pp_smallFlag
 -- name    : UpperTheory.V.Ws.Pp.smallFlag
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:38:09.239791+00:00
 -- url     : https://prove2.me/theorems/128cffc5-07f5-5af7-a294-236e0053999a

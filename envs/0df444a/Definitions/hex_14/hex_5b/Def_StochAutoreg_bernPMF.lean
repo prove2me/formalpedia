@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_14.hex_5b.Def_StochAutoreg_bernPMF
 -- name    : StochAutoreg_bernPMF
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:13:27.531068+00:00
 -- url     : https://prove2.me/theorems/145bf821-2a94-49d7-88be-d8dcfd75a80b
 -- title:

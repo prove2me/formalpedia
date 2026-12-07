@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_a8.hex_92.Thm_GaussToomCook_theorem_9_3
 -- name    : GaussToomCook.theorem_9_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:47:17.941438+00:00
 -- url     : https://prove2.me/theorems/a892e41e-9f78-4fa5-862f-bf48892f5291
 -- title:

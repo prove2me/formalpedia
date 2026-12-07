@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_bb.hex_6f.Thm_CondGeoVerif_Supplement_theorem_E_1
 -- name    : CondGeoVerif.Supplement.theorem_E_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T02:16:45.394342+00:00
 -- url     : https://prove2.me/theorems/bb6fe476-a78f-48ac-b87b-649a520eb01c
 -- title:

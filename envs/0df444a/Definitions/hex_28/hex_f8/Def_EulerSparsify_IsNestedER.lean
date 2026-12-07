@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_28.hex_f8.Def_EulerSparsify_IsNestedER
 -- name    : EulerSparsify_IsNestedER
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:37:19.469839+00:00
 -- url     : https://prove2.me/theorems/28f83bdb-a061-464a-892f-10c05d041f4e
 -- title:

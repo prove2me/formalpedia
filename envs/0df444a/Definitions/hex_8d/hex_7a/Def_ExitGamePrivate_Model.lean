@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_8d.hex_7a.Def_ExitGamePrivate_Model
 -- name    : ExitGamePrivate_Model
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:22:23.69559+00:00
 -- url     : https://prove2.me/theorems/8d7ab941-2bb0-4637-ada6-608528544e9d
 -- title:

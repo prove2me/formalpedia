@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_50.Thm_GlobalTheory_ArchSchB_lagSetB_coisotropic
 -- name    : GlobalTheory.ArchSchB.lagSetB_coisotropic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T04:59:13.918487+00:00
 -- url     : https://prove2.me/theorems/31506cff-619d-5a93-9994-db9e69b6d2b7

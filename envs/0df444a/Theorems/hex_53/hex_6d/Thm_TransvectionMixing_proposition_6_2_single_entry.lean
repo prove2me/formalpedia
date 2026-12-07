@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_53.hex_6d.Thm_TransvectionMixing_proposition_6_2_single_entry
 -- name    : TransvectionMixing.proposition_6_2_single_entry
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:21:43.062728+00:00
 -- url     : https://prove2.me/theorems/536dbc3d-c4d0-4f00-8b10-471ff2029720
 -- title:

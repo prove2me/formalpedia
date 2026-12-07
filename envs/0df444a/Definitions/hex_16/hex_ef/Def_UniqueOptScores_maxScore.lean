@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_16.hex_ef.Def_UniqueOptScores_maxScore
 -- name    : UniqueOptScores_maxScore
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T07:26:08.85717+00:00
 -- url     : https://prove2.me/theorems/16efb38e-c5a6-4544-a899-931437714dc6
 -- title:

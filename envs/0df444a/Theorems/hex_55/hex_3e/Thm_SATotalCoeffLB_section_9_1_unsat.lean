@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_55.hex_3e.Thm_SATotalCoeffLB_section_9_1_unsat
 -- name    : SATotalCoeffLB.section_9_1_unsat
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T17:21:11.013815+00:00
 -- url     : https://prove2.me/theorems/553e71c8-04e4-4abd-9ad0-ae8266ff2de3
 -- title:

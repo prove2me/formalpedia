@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_c3.Thm_RoughSurfaceScattering_ansatz_normal_limits_identify
 -- name    : RoughSurfaceScattering.ansatz_normal_limits_identify
--- status  : Open
+-- status  : Proved
 -- author  : @もち
 -- created : 2026-12-03T16:54:56.056743+00:00
 -- url     : https://prove2.me/theorems/0cc38e47-3f27-5842-bbf6-9a8e03db17fc

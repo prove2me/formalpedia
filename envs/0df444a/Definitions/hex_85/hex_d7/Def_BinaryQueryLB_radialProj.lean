@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_85.hex_d7.Def_BinaryQueryLB_radialProj
 -- name    : BinaryQueryLB_radialProj
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:44:20.444626+00:00
 -- url     : https://prove2.me/theorems/85d7f941-deca-4c6d-9702-7a5f9ffb949a
 -- title:

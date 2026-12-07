@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_e4.hex_15.Thm_CompInvestBayes_eq_EC_2_EC_4
 -- name    : CompInvestBayes.eq_EC_2_EC_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:08:44.852512+00:00
 -- url     : https://prove2.me/theorems/e415d8c3-e600-446b-b104-fceb50543a32
 -- title:

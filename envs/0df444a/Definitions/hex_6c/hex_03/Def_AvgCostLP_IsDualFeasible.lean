@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_6c.hex_03.Def_AvgCostLP_IsDualFeasible
 -- name    : AvgCostLP_IsDualFeasible
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:28:19.814703+00:00
 -- url     : https://prove2.me/theorems/6c031db4-c3a3-499a-9154-712be03a9e83
 -- title:

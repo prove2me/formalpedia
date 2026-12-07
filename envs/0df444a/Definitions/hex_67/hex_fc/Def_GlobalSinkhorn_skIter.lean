@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_67.hex_fc.Def_GlobalSinkhorn_skIter
 -- name    : GlobalSinkhorn_skIter
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T04:22:38.99995+00:00
 -- url     : https://prove2.me/theorems/67fc7493-faa4-46e3-9d8e-af0bc013e4b3
 -- title:

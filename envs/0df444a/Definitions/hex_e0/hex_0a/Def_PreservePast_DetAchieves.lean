@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e0.hex_0a.Def_PreservePast_DetAchieves
 -- name    : PreservePast_DetAchieves
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T10:41:30.365692+00:00
 -- url     : https://prove2.me/theorems/e00a6de3-c591-4277-a512-4c9e53e1e040
 -- title:

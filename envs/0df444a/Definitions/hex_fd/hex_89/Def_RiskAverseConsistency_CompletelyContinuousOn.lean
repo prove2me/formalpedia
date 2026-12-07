@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_fd.hex_89.Def_RiskAverseConsistency_CompletelyContinuousOn
 -- name    : RiskAverseConsistency_CompletelyContinuousOn
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:21:36.918809+00:00
 -- url     : https://prove2.me/theorems/fd89843a-dbec-48af-b26d-8b3b73f6d051
 -- title:

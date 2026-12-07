@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_08.hex_97.Def_BaconThesis_Multilevel_IsDFSubspace
 -- name    : BaconThesis_Multilevel_IsDFSubspace
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T16:37:38.458074+00:00
 -- url     : https://prove2.me/theorems/0897bc9d-0bd5-4c21-83c9-a0c8bc5a0e37
 -- title:

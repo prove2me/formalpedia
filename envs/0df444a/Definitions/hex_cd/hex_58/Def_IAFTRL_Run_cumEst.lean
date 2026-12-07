@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_cd.hex_58.Def_IAFTRL_Run_cumEst
 -- name    : IAFTRL_Run_cumEst
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:46:34.255131+00:00
 -- url     : https://prove2.me/theorems/cd5814d7-eb1c-420f-bb04-6bd440fc92cd
 -- title:

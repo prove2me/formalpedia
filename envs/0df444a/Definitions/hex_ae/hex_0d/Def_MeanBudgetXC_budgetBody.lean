@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ae.hex_0d.Def_MeanBudgetXC_budgetBody
 -- name    : MeanBudgetXC_budgetBody
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T05:41:14.601763+00:00
 -- url     : https://prove2.me/theorems/ae0df827-30ac-4eac-ad1b-b219f0fe213f
 -- title:

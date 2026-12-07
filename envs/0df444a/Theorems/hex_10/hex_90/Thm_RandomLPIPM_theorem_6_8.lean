@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_10.hex_90.Thm_RandomLPIPM_theorem_6_8
 -- name    : RandomLPIPM.theorem_6_8
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T03:11:50.946164+00:00
 -- url     : https://prove2.me/theorems/1090c2fc-8cea-4d59-a0d0-3bba7c268465
 -- title:

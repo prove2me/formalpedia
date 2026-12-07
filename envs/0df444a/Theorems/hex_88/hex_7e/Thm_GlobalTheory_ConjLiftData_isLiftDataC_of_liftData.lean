@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_7e.Thm_GlobalTheory_ConjLiftData_isLiftDataC_of_liftData
 -- name    : GlobalTheory.ConjLiftData.isLiftDataC_of_liftData
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:28:40.549651+00:00
 -- url     : https://prove2.me/theorems/887ed38a-b1b2-52b1-9837-36fccbd184f5

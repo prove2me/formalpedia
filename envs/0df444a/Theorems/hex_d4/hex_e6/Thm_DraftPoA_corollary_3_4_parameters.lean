@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_d4.hex_e6.Thm_DraftPoA_corollary_3_4_parameters
 -- name    : DraftPoA.corollary_3_4_parameters
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T11:37:16.049191+00:00
 -- url     : https://prove2.me/theorems/d4e6992c-a59a-4e54-be1f-015f2160b69e
 -- title:

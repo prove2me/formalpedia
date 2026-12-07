@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d5.hex_71.Def_HypRecov_inclusionMatrix
 -- name    : HypRecov_inclusionMatrix
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T16:35:56.15884+00:00
 -- url     : https://prove2.me/theorems/d57166f5-79da-4c21-b9ce-837da24b492e
 -- title:

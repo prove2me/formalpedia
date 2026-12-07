@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_41.hex_e4.Def_QThermalClassical_pauliOp
 -- name    : QThermalClassical_pauliOp
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T23:10:56.800757+00:00
 -- url     : https://prove2.me/theorems/41e441b4-2457-406f-b03c-a1fa776f7b0d
 -- title:

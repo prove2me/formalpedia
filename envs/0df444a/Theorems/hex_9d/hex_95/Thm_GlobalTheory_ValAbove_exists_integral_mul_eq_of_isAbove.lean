@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_95.Thm_GlobalTheory_ValAbove_exists_integral_mul_eq_of_isAbove
 -- name    : GlobalTheory.ValAbove.exists_integral_mul_eq_of_isAbove
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-05T19:12:37.939593+00:00
 -- url     : https://prove2.me/theorems/9d95ebfd-1819-563b-ad9e-ce2f13e82307

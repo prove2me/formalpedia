@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_5d.Thm_GlobalTheory_ThA_exists_isStdOf
 -- name    : GlobalTheory.ThA.exists_isStdOf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:16:51.450102+00:00
 -- url     : https://prove2.me/theorems/3a5d7fd3-1e7d-5bc1-82b3-ff1641e9d14e

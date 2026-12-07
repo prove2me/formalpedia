@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_80.hex_1d.Def_KAQROM_Supplement_Alternating
 -- name    : KAQROM_Supplement_Alternating
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T07:49:19.604224+00:00
 -- url     : https://prove2.me/theorems/801da5b9-30fe-4836-b588-90b1375b678e
 -- title:

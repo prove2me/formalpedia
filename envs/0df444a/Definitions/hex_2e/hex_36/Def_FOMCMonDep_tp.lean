@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_2e.hex_36.Def_FOMCMonDep_tp
 -- name    : FOMCMonDep_tp
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:23:20.403087+00:00
 -- url     : https://prove2.me/theorems/2e360099-2597-4363-9632-00ad749dc756
 -- title:

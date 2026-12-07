@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f0.hex_88.Def_GamblersFallacy_biasedEstimate
 -- name    : GamblersFallacy_biasedEstimate
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:25:15.191997+00:00
 -- url     : https://prove2.me/theorems/f08819e6-e36b-4431-9ece-10741388f212
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_35.hex_f1.Thm_OptHedgeGames_theorem_3_4
 -- name    : OptHedgeGames.theorem_3_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T05:41:57.003799+00:00
 -- url     : https://prove2.me/theorems/35f1df2f-25d1-4e22-8775-0a6c0d040250
 -- title:

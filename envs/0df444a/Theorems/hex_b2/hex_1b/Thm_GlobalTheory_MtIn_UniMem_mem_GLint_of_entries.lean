@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b2.hex_1b.Thm_GlobalTheory_MtIn_UniMem_mem_GLint_of_entries
 -- name    : GlobalTheory.MtIn.UniMem.mem_GLint_of_entries
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:48:58.083799+00:00
 -- url     : https://prove2.me/theorems/b21b791d-93ef-576b-b9d7-7977a190b155

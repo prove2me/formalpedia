@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_33.hex_5d.Def_MetricMinTest_Supplement_IsBallCover
 -- name    : MetricMinTest_Supplement_IsBallCover
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T02:29:39.47828+00:00
 -- url     : https://prove2.me/theorems/335d7cb1-bfa6-49e8-91fc-d0427584afa7
 -- title:

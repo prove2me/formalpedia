@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c8.hex_08.Def_DDNNFNeg_NNF
 -- name    : DDNNFNeg_NNF
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T07:18:51.948189+00:00
 -- url     : https://prove2.me/theorems/c808b459-d22e-4af6-ab98-81db164232fe
 -- title:

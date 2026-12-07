@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_04.Thm_ReciprocityTheory_DiscreteGroups_LocalClassField_normHom_kbarRep_nl
 -- name    : ReciprocityTheory.DiscreteGroups.LocalClassField.normHom_kbarRep_nl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:35:54.17061+00:00
 -- url     : https://prove2.me/theorems/3a046068-4aa7-57ff-baec-44312e4b1781

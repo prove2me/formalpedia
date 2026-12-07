@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_ad.Thm_GlobalTheory_Mem_R3_IsotMult_finrank_isotE_eq_isotL
 -- name    : GlobalTheory.Mem.R3.IsotMult.finrank_isotE_eq_isotL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T04:07:32.99681+00:00
 -- url     : https://prove2.me/theorems/ecad46e2-5d6a-5c3e-8db4-5c8f94ffde32

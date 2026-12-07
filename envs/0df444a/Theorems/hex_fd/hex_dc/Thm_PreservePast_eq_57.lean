@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_fd.hex_dc.Thm_PreservePast_eq_57
 -- name    : PreservePast.eq_57
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T10:40:32.403328+00:00
 -- url     : https://prove2.me/theorems/fddcea88-9c83-4f7b-a23a-6ab7c70da5ea
 -- title:

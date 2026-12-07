@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_76.Thm_GlobalTheory_DownLift_GenSplit_piece
 -- name    : GlobalTheory.DownLift.GenSplit.piece
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T04:23:20.688476+00:00
 -- url     : https://prove2.me/theorems/6376537b-79f0-52e0-af4b-6d3362113ab9

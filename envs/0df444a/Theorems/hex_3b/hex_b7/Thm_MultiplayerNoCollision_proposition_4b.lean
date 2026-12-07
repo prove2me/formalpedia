@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_3b.hex_b7.Thm_MultiplayerNoCollision_proposition_4b
 -- name    : MultiplayerNoCollision.proposition_4b
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:22:26.608003+00:00
 -- url     : https://prove2.me/theorems/3bb79f2f-9d68-44ca-917f-1dc45b11bc43
 -- title:

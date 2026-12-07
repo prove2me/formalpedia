@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_bf.hex_8f.Thm_CalibeatBandit_decomposition_C_2
 -- name    : CalibeatBandit.decomposition_C_2
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T05:41:00.350205+00:00
 -- url     : https://prove2.me/theorems/bf8f6311-e6f4-4bfb-abd2-386afb1ec088
 -- title:

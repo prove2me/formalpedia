@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_2b.hex_70.Def_CentralityGame_hittingTime
 -- name    : CentralityGame_hittingTime
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:13:32.453486+00:00
 -- url     : https://prove2.me/theorems/2b70dbc9-e182-42a6-a5e4-18bed56a113a
 -- title:

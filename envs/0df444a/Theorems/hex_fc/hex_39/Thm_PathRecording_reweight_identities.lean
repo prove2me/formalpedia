@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_fc.hex_39.Thm_PathRecording_reweight_identities
 -- name    : PathRecording.reweight_identities
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T08:07:18.852875+00:00
 -- url     : https://prove2.me/theorems/fc3927b9-a9a4-4d24-b357-807c06154f5f
 -- title:

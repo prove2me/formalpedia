@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_48.hex_b4.Thm_SeededShannon_theorem_3_14
 -- name    : SeededShannon.theorem_3_14
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T05:23:01.204654+00:00
 -- url     : https://prove2.me/theorems/48b4e7d0-9cf3-44a8-894d-e22d284295d6
 -- title:

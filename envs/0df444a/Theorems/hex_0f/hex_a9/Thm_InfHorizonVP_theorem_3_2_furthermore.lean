@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_0f.hex_a9.Thm_InfHorizonVP_theorem_3_2_furthermore
 -- name    : InfHorizonVP.theorem_3_2_furthermore
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:20:24.821099+00:00
 -- url     : https://prove2.me/theorems/0fa972a5-6bb6-4c46-b6d1-f0e89e9858b2
 -- title:

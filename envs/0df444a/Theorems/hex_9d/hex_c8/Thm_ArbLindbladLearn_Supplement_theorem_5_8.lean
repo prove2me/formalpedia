@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_9d.hex_c8.Thm_ArbLindbladLearn_Supplement_theorem_5_8
 -- name    : ArbLindbladLearn.Supplement.theorem_5_8
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T03:26:12.606388+00:00
 -- url     : https://prove2.me/theorems/9dc8c4bd-a24b-49a7-a2cb-3aee304743e2
 -- title:

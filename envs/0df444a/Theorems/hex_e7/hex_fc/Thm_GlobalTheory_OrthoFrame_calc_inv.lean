@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_fc.Thm_GlobalTheory_OrthoFrame_calc_inv
 -- name    : GlobalTheory.OrthoFrame.calc_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:53:17.451603+00:00
 -- url     : https://prove2.me/theorems/e7fca147-ba6b-5e6a-b904-41a848f1f970

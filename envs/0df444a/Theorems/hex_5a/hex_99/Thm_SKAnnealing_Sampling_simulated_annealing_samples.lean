@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_5a.hex_99.Thm_SKAnnealing_Sampling_simulated_annealing_samples
 -- name    : SKAnnealing.Sampling.simulated_annealing_samples
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:17:48.751815+00:00
 -- url     : https://prove2.me/theorems/5a9979f6-fb69-4d0e-af72-22865bc13c6e
 -- title:

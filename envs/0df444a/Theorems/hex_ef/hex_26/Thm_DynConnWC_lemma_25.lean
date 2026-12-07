@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ef.hex_26.Thm_DynConnWC_lemma_25
 -- name    : DynConnWC.lemma_25
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:41:43.217236+00:00
 -- url     : https://prove2.me/theorems/ef2628c5-ba29-485f-bde4-9aadc4558677
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_05.Thm_GlobalTheory_ArchIsom_isCompact_intPts
 -- name    : GlobalTheory.ArchIsom.isCompact_intPts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:47:44.53022+00:00
 -- url     : https://prove2.me/theorems/84051fd4-2b99-579c-87d1-215dc58b77e3

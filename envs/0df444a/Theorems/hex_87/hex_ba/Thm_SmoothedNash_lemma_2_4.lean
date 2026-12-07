@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_87.hex_ba.Thm_SmoothedNash_lemma_2_4
 -- name    : SmoothedNash.lemma_2_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:49:56.111007+00:00
 -- url     : https://prove2.me/theorems/87ba3c60-1591-4fd6-9d02-73cdd00c455a
 -- title:

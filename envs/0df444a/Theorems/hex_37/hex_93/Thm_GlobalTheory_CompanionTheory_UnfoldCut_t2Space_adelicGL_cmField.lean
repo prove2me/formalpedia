@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_93.Thm_GlobalTheory_CompanionTheory_UnfoldCut_t2Space_adelicGL_cmField
 -- name    : GlobalTheory.CompanionTheory.UnfoldCut.t2Space_adelicGL_cmField
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T03:35:59.913428+00:00
 -- url     : https://prove2.me/theorems/37938f84-e1db-5f54-a8a7-64f9911fad27

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_13.Thm_GlobalTheory_CompanionTheory_RealCountG_dualtr
 -- name    : GlobalTheory.CompanionTheory.RealCountG.dualtr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T05:31:44.60182+00:00
 -- url     : https://prove2.me/theorems/6c137f6c-014e-56a9-a159-185c4270cb7d

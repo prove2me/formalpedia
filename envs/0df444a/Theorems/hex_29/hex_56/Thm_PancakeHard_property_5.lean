@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_29.hex_56.Thm_PancakeHard_property_5
 -- name    : PancakeHard.property_5
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T07:02:04.27718+00:00
 -- url     : https://prove2.me/theorems/2956dde6-cb9a-4627-bfd0-048cc0c348e8
 -- title:

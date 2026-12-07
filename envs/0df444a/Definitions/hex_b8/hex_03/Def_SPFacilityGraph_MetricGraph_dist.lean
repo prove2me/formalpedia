@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b8.hex_03.Def_SPFacilityGraph_MetricGraph_dist
 -- name    : SPFacilityGraph_MetricGraph_dist
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T21:51:49.935204+00:00
 -- url     : https://prove2.me/theorems/b8035c5b-f735-4a97-a4e2-b28eecdd30e7
 -- title:

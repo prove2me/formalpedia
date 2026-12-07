@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_1b.hex_cd.Def_QMAPlusGap_IsSphereProb
 -- name    : QMAPlusGap_IsSphereProb
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T04:05:57.385879+00:00
 -- url     : https://prove2.me/theorems/1bcdf407-f4c0-4a16-8e29-4cf9bfb80d18
 -- title:

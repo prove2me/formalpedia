@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_40.hex_4d.Thm_HomotopyProxVM_prox_wellDefined
 -- name    : HomotopyProxVM.prox_wellDefined
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:36:46.209783+00:00
 -- url     : https://prove2.me/theorems/404ddd9f-2b39-436d-b7d9-9a8925d4608c
 -- title:

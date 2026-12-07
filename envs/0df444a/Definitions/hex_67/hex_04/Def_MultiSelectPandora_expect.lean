@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_67.hex_04.Def_MultiSelectPandora_expect
 -- name    : MultiSelectPandora_expect
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:07:38.378019+00:00
 -- url     : https://prove2.me/theorems/67049a4a-4ef7-40c9-944e-05f89062fd7d
 -- title:

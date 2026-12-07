@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_a3.hex_f8.Thm_TangleStructTree_theorem_4_8
 -- name    : TangleStructTree.theorem_4_8
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:56:05.990344+00:00
 -- url     : https://prove2.me/theorems/a3f8efc2-877b-41a8-90fd-f9b3f25bbbeb
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d6.hex_f2.Def_ScalarMultiRisk_Market
 -- name    : ScalarMultiRisk_Market
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:16:13.786713+00:00
 -- url     : https://prove2.me/theorems/d6f26911-1b32-4d79-831d-87de0530579f
 -- title:

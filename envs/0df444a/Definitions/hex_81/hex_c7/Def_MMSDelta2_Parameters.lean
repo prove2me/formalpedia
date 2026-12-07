@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_81.hex_c7.Def_MMSDelta2_Parameters
 -- name    : MMSDelta2_Parameters
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:59:42.494264+00:00
 -- url     : https://prove2.me/theorems/81c712d9-ca4e-466f-85d3-afb6b9a6693f
 -- title:

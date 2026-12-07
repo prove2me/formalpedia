@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ba.hex_1f.Thm_GoodQLTC_proposition_10_3
 -- name    : GoodQLTC.proposition_10_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T07:56:18.255997+00:00
 -- url     : https://prove2.me/theorems/ba1fb1c0-dd81-4a3b-af82-cbecdde922be
 -- title:

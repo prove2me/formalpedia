@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_2b.hex_b9.Def_KMeansTaper_lp2
 -- name    : KMeansTaper_lp2
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T17:05:18.482202+00:00
 -- url     : https://prove2.me/theorems/2bb9e8fe-2706-43c1-9ea4-0152e462be9c
 -- title:

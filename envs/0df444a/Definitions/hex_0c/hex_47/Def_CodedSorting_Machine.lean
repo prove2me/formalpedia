@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0c.hex_47.Def_CodedSorting_Machine
 -- name    : CodedSorting_Machine
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T23:04:48.315366+00:00
 -- url     : https://prove2.me/theorems/0c47750a-693c-4bb3-b0ad-85b29ca0b5bf
 -- title:

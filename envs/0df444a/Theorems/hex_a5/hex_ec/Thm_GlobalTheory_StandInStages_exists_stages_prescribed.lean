@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_ec.Thm_GlobalTheory_StandInStages_exists_stages_prescribed
 -- name    : GlobalTheory.StandInStages.exists_stages_prescribed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-05T19:04:22.15838+00:00
 -- url     : https://prove2.me/theorems/a5ec2e69-8c99-5470-b0ba-2fdadf1541e6

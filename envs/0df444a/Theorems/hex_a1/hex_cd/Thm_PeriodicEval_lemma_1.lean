@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_a1.hex_cd.Thm_PeriodicEval_lemma_1
 -- name    : PeriodicEval.lemma_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:06:55.454343+00:00
 -- url     : https://prove2.me/theorems/a1cd6492-9294-4067-902a-6f45b773b765
 -- title:

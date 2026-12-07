@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_86.hex_cb.Thm_SilverRateLB_lemma_B_2
 -- name    : SilverRateLB.lemma_B_2
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:21:29.367759+00:00
 -- url     : https://prove2.me/theorems/86cb6e6b-f1db-4365-9048-f9f443aa4161
 -- title:

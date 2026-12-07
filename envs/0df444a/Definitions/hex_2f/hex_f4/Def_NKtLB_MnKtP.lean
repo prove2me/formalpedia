@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_2f.hex_f4.Def_NKtLB_MnKtP
 -- name    : NKtLB_MnKtP
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T06:09:18.166448+00:00
 -- url     : https://prove2.me/theorems/2ff4f302-ef80-4c8f-a073-02773e5a32d9
 -- title:

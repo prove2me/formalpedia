@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_ad.Thm_GlobalTheory_T_intertwining_map_into_induced_right
 -- name    : GlobalTheory.T.intertwining_map_into_induced_right
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-05T21:15:05.264287+00:00
 -- url     : https://prove2.me/theorems/23ad088c-c50a-591f-a1bd-0266e5d54e0b

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_07.hex_3f.Def_AvgPHETH_transcript
 -- name    : AvgPHETH_transcript
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:29:44.296187+00:00
 -- url     : https://prove2.me/theorems/073f0f93-606b-46c7-b64d-e95550b94a6f
 -- title:

@@ -43693,26 +43693,26 @@
 {"parent": "DiaconisStroock_Poincare_Kappa", "child": "DiaconisStroock_Poincare_Paths", "via": ["statement"]}
 {"parent": "DiaconisStroock_Poincare_Paths", "child": "mm_lower", "via": ["statement"]}
 {"parent": "DiagLinesLDT.Supplement.theorem_10_1", "child": "DiagLinesLDT_Supplement_TotalDegreeStrategy", "via": ["statement"]}
-{"parent": "DiagLinesLDT.corollary_6_3", "child": "DiagLinesLDT_oddStrategy", "via": ["statement"]}
-{"parent": "DiagLinesLDT.corollary_6_3", "child": "DiagLinesLDT_reducedAcc", "via": ["statement"]}
-{"parent": "DiagLinesLDT.eq_7_2", "child": "DiagLinesLDT_labelMap", "via": ["statement"]}
-{"parent": "DiagLinesLDT.eq_7_3", "child": "DiagLinesLDT_labelMap", "via": ["statement"]}
-{"parent": "DiagLinesLDT.eq_7_4", "child": "DiagLinesLDT_labelMap", "via": ["statement"]}
+{"parent": "DiagLinesLDT.corollary_6_3", "child": "DiagLinesLDT_oddStrategy", "via": ["solution", "statement"]}
+{"parent": "DiagLinesLDT.corollary_6_3", "child": "DiagLinesLDT_reducedAcc", "via": ["solution", "statement"]}
+{"parent": "DiagLinesLDT.eq_7_2", "child": "DiagLinesLDT_labelMap", "via": ["solution", "statement"]}
+{"parent": "DiagLinesLDT.eq_7_3", "child": "DiagLinesLDT_labelMap", "via": ["solution", "statement"]}
+{"parent": "DiagLinesLDT.eq_7_4", "child": "DiagLinesLDT_labelMap", "via": ["solution", "statement"]}
 {"parent": "DiagLinesLDT.lemma_4_7", "child": "DiagLinesLDT_labelMap", "via": ["solution", "statement"]}
-{"parent": "DiagLinesLDT.lemma_4_8", "child": "DiagLinesLDT_labelMap", "via": ["statement"]}
+{"parent": "DiagLinesLDT.lemma_4_8", "child": "DiagLinesLDT_labelMap", "via": ["solution", "statement"]}
 {"parent": "DiagLinesLDT.lemma_5_1", "child": "DiagLinesLDT_Gamma", "via": ["solution", "statement"]}
-{"parent": "DiagLinesLDT.lemma_5_2", "child": "DiagLinesLDT_oddStrategy", "via": ["statement"]}
-{"parent": "DiagLinesLDT.proposition_4_10", "child": "DiagLinesLDT_oddStrategy", "via": ["statement"]}
-{"parent": "DiagLinesLDT.proposition_4_6", "child": "DiagLinesLDT_oddStrategy", "via": ["statement"]}
-{"parent": "DiagLinesLDT.proposition_7_1", "child": "DiagLinesLDT_oddStrategy", "via": ["statement"]}
-{"parent": "DiagLinesLDT.proposition_7_1", "child": "DiagLinesLDT_reducedAcc", "via": ["statement"]}
-{"parent": "DiagLinesLDT.proposition_7_2", "child": "DiagLinesLDT_charTwoStrategy", "via": ["statement"]}
-{"parent": "DiagLinesLDT.proposition_7_2", "child": "DiagLinesLDT_reducedAcc", "via": ["statement"]}
-{"parent": "DiagLinesLDT.section_7_2_representation", "child": "DiagLinesLDT_charTwoStrategy", "via": ["statement"]}
+{"parent": "DiagLinesLDT.lemma_5_2", "child": "DiagLinesLDT_oddStrategy", "via": ["solution", "statement"]}
+{"parent": "DiagLinesLDT.proposition_4_10", "child": "DiagLinesLDT_oddStrategy", "via": ["solution", "statement"]}
+{"parent": "DiagLinesLDT.proposition_4_6", "child": "DiagLinesLDT_oddStrategy", "via": ["solution", "statement"]}
+{"parent": "DiagLinesLDT.proposition_7_1", "child": "DiagLinesLDT_oddStrategy", "via": ["solution", "statement"]}
+{"parent": "DiagLinesLDT.proposition_7_1", "child": "DiagLinesLDT_reducedAcc", "via": ["solution", "statement"]}
+{"parent": "DiagLinesLDT.proposition_7_2", "child": "DiagLinesLDT_charTwoStrategy", "via": ["solution", "statement"]}
+{"parent": "DiagLinesLDT.proposition_7_2", "child": "DiagLinesLDT_reducedAcc", "via": ["solution", "statement"]}
+{"parent": "DiagLinesLDT.section_7_2_representation", "child": "DiagLinesLDT_charTwoStrategy", "via": ["solution", "statement"]}
 {"parent": "DiagLinesLDT.theorem_3_1", "child": "DiagLinesLDT_reducedAcc", "via": ["statement"]}
-{"parent": "DiagLinesLDT.theorem_6_2", "child": "DiagLinesLDT_oddStrategy", "via": ["statement"]}
-{"parent": "DiagLinesLDT.theorem_6_4", "child": "DiagLinesLDT_Gamma", "via": ["statement"]}
-{"parent": "DiagLinesLDT.theorem_6_4", "child": "DiagLinesLDT_reducedAcc", "via": ["statement"]}
+{"parent": "DiagLinesLDT.theorem_6_2", "child": "DiagLinesLDT_oddStrategy", "via": ["solution", "statement"]}
+{"parent": "DiagLinesLDT.theorem_6_4", "child": "DiagLinesLDT_Gamma", "via": ["solution", "statement"]}
+{"parent": "DiagLinesLDT.theorem_6_4", "child": "DiagLinesLDT_reducedAcc", "via": ["solution", "statement"]}
 {"parent": "DiagLinesLDT_Strategy", "child": "DiagLinesLDT_AxisLine", "via": ["statement"]}
 {"parent": "DiagLinesLDT_Strategy", "child": "MIPRE_Foundations_PVM", "via": ["statement"]}
 {"parent": "DiagLinesLDT_Supplement_TotalDegreeStrategy", "child": "DiagLinesLDT_reducedAcc", "via": ["statement"]}
@@ -48640,7 +48640,7 @@
 {"parent": "DiscountedDP.Stationary.theorem4d_generated_selection", "child": "DiscountedDP_Stationary_Operators", "via": ["solution", "statement"]}
 {"parent": "DiscountedDP.Stationary.theorem5_contraction", "child": "DiscountedDP_Stationary_Operators", "via": ["solution", "statement"]}
 {"parent": "DiscountedDP.Stationary.theorem6a_generated_optimal", "child": "DiscountedDP_Stationary_Operators", "via": ["solution", "statement"]}
-{"parent": "DiscountedDP.Stationary.theorem6b_p_optimal_stationary", "child": "DiscountedDP_Stationary_Operators", "via": ["statement"]}
+{"parent": "DiscountedDP.Stationary.theorem6b_p_optimal_stationary", "child": "DiscountedDP_Stationary_Operators", "via": ["solution", "statement"]}
 {"parent": "DiscountedDP.Stationary.theorem6d_upper_bound", "child": "DiscountedDP_Stationary_Operators", "via": ["solution", "statement"]}
 {"parent": "DiscountedDP.Stationary.theorem7a_essentially_countable", "child": "DiscountedDP_Stationary_Operators", "via": ["solution", "statement"]}
 {"parent": "DiscountedDP.Stationary.theorem7b_optimal_stationary", "child": "DiscountedDP_Stationary_Operators", "via": ["solution", "statement"]}
@@ -52350,7 +52350,7 @@
 {"parent": "DiscreteTiling.TileSetCard.coe_inf", "child": "AM_Mathlib_Combinatorics_Tiling_TileSetCard", "via": ["solution", "statement"]}
 {"parent": "DiscreteTiling.TileSetCard.coe_mk", "child": "AM_Mathlib_Combinatorics_Tiling_TileSet", "via": ["solution", "statement"]}
 {"parent": "DiscreteTiling.TileSetCard.coe_mk", "child": "AM_Mathlib_Combinatorics_Tiling_TileSetCard", "via": ["solution", "statement"]}
-{"parent": "DiscreteTiling.TileSetCard.coe_mk", "child": "DiscreteTiling.TileSet.coe_mk", "via": ["statement"]}
+{"parent": "DiscreteTiling.TileSetCard.coe_mk", "child": "DiscreteTiling.TileSet.coe_mk", "via": ["solution", "statement"]}
 {"parent": "DiscreteTiling.TileSetCard.coe_sup", "child": "AM_Mathlib_Combinatorics_Tiling_TileSet", "via": ["solution", "statement"]}
 {"parent": "DiscreteTiling.TileSetCard.coe_sup", "child": "AM_Mathlib_Combinatorics_Tiling_TileSetCard", "via": ["solution", "statement"]}
 {"parent": "DiscreteTiling.TileSetCard.le_def", "child": "AM_Mathlib_Combinatorics_Tiling_TileSet", "via": ["solution", "statement"]}
@@ -52374,7 +52374,7 @@
 {"parent": "DiscreteTiling.TileSetFunction.coe_mk", "child": "AM_Mathlib_Combinatorics_Tiling_TileSet", "via": ["solution", "statement"]}
 {"parent": "DiscreteTiling.TileSetFunction.coe_mk", "child": "DiscreteTiling.TileSet.coeSet_sigma", "via": ["solution", "statement"]}
 {"parent": "DiscreteTiling.TileSetFunction.coe_mk", "child": "DiscreteTiling.TileSet.coeSet_sum", "via": ["solution", "statement"]}
-{"parent": "DiscreteTiling.TileSetFunction.coe_mk", "child": "DiscreteTiling.TileSet.coe_mk", "via": ["statement"]}
+{"parent": "DiscreteTiling.TileSetFunction.coe_mk", "child": "DiscreteTiling.TileSet.coe_mk", "via": ["solution", "statement"]}
 {"parent": "DiscreteTiling.TileSetFunction.coe_mk", "child": "DiscreteTiling.TileSet.coe_sigma", "via": ["solution", "statement"]}
 {"parent": "DiscreteTiling.TileSetFunction.coe_mk", "child": "DiscreteTiling.TileSet.coe_sum", "via": ["solution", "statement"]}
 {"parent": "DiscreteTiling.TileSetFunction.coe_mk", "child": "DiscreteTiling.TileSet.mem_sum", "via": ["solution", "statement"]}
@@ -52495,7 +52495,7 @@
 {"parent": "DiscreteTiling.VarTileSetFunction.coe_mk", "child": "AM_Mathlib_Combinatorics_Tiling_TileSet", "via": ["solution", "statement"]}
 {"parent": "DiscreteTiling.VarTileSetFunction.coe_mk", "child": "DiscreteTiling.TileSet.coeSet_sigma", "via": ["solution", "statement"]}
 {"parent": "DiscreteTiling.VarTileSetFunction.coe_mk", "child": "DiscreteTiling.TileSet.coeSet_sum", "via": ["solution", "statement"]}
-{"parent": "DiscreteTiling.VarTileSetFunction.coe_mk", "child": "DiscreteTiling.TileSet.coe_mk", "via": ["statement"]}
+{"parent": "DiscreteTiling.VarTileSetFunction.coe_mk", "child": "DiscreteTiling.TileSet.coe_mk", "via": ["solution", "statement"]}
 {"parent": "DiscreteTiling.VarTileSetFunction.coe_mk", "child": "DiscreteTiling.TileSet.coe_sigma", "via": ["solution", "statement"]}
 {"parent": "DiscreteTiling.VarTileSetFunction.coe_mk", "child": "DiscreteTiling.TileSet.coe_sum", "via": ["solution", "statement"]}
 {"parent": "DiscreteTiling.VarTileSetFunction.coe_mk", "child": "DiscreteTiling.TileSet.mem_sum", "via": ["solution", "statement"]}
@@ -53603,34 +53603,34 @@
 {"parent": "DistancePreserver934_Exact_Supplement_Hitting", "child": "DistancePreserver934_Exact_Essential", "via": ["statement"]}
 {"parent": "DistancePreserver934_Exact_Supplement_Sourcewise", "child": "DistancePreserver934_Exact_Supplement_Spanners", "via": ["statement"]}
 {"parent": "DistancePreserver934_Exact_Supplement_Spanners", "child": "DistancePreserver934_Exact_Preservers", "via": ["statement"]}
-{"parent": "DistortedCondExp.condE_eq_condExpQ_of_eq_3_17", "child": "DistortedCondExp_Distortion", "via": ["statement"]}
-{"parent": "DistortedCondExp.condE_eq_condExpQ_of_eq_3_17", "child": "DistortedCondExp_Dynamic", "via": ["statement"]}
-{"parent": "DistortedCondExp.condE_eq_condExpQ_of_eq_3_17", "child": "DistortedCondExp_Tree", "via": ["statement"]}
-{"parent": "DistortedCondExp.eq_3_18", "child": "DistortedCondExp_Distortion", "via": ["statement"]}
-{"parent": "DistortedCondExp.eq_3_18", "child": "DistortedCondExp_Dynamic", "via": ["statement"]}
-{"parent": "DistortedCondExp.eq_3_18", "child": "DistortedCondExp_Tree", "via": ["statement"]}
-{"parent": "DistortedCondExp.exists_distortion_interp", "child": "DistortedCondExp_Distortion", "via": ["statement"]}
-{"parent": "DistortedCondExp.exists_distortion_interp", "child": "DistortedCondExp_Dynamic", "via": ["statement"]}
-{"parent": "DistortedCondExp.exists_distortion_interp", "child": "DistortedCondExp_Tree", "via": ["statement"]}
-{"parent": "DistortedCondExp.lemma_3_3", "child": "DistortedCondExp_Distortion", "via": ["statement"]}
-{"parent": "DistortedCondExp.lemma_3_3", "child": "DistortedCondExp_Dynamic", "via": ["statement"]}
-{"parent": "DistortedCondExp.lemma_3_3", "child": "DistortedCondExp_Tree", "via": ["statement"]}
-{"parent": "DistortedCondExp.proposition_2_5_i", "child": "DistortedCondExp_Distortion", "via": ["statement"]}
+{"parent": "DistortedCondExp.condE_eq_condExpQ_of_eq_3_17", "child": "DistortedCondExp_Distortion", "via": ["solution", "statement"]}
+{"parent": "DistortedCondExp.condE_eq_condExpQ_of_eq_3_17", "child": "DistortedCondExp_Dynamic", "via": ["solution", "statement"]}
+{"parent": "DistortedCondExp.condE_eq_condExpQ_of_eq_3_17", "child": "DistortedCondExp_Tree", "via": ["solution", "statement"]}
+{"parent": "DistortedCondExp.eq_3_18", "child": "DistortedCondExp_Distortion", "via": ["solution", "statement"]}
+{"parent": "DistortedCondExp.eq_3_18", "child": "DistortedCondExp_Dynamic", "via": ["solution", "statement"]}
+{"parent": "DistortedCondExp.eq_3_18", "child": "DistortedCondExp_Tree", "via": ["solution", "statement"]}
+{"parent": "DistortedCondExp.exists_distortion_interp", "child": "DistortedCondExp_Distortion", "via": ["solution", "statement"]}
+{"parent": "DistortedCondExp.exists_distortion_interp", "child": "DistortedCondExp_Dynamic", "via": ["solution", "statement"]}
+{"parent": "DistortedCondExp.exists_distortion_interp", "child": "DistortedCondExp_Tree", "via": ["solution", "statement"]}
+{"parent": "DistortedCondExp.lemma_3_3", "child": "DistortedCondExp_Distortion", "via": ["solution", "statement"]}
+{"parent": "DistortedCondExp.lemma_3_3", "child": "DistortedCondExp_Dynamic", "via": ["solution", "statement"]}
+{"parent": "DistortedCondExp.lemma_3_3", "child": "DistortedCondExp_Tree", "via": ["solution", "statement"]}
+{"parent": "DistortedCondExp.proposition_2_5_i", "child": "DistortedCondExp_Distortion", "via": ["solution", "statement"]}
 {"parent": "DistortedCondExp.q_mem_Ioo", "child": "DistortedCondExp_Distortion", "via": ["solution", "statement"]}
 {"parent": "DistortedCondExp.q_mem_Ioo", "child": "DistortedCondExp_Dynamic", "via": ["solution", "statement"]}
 {"parent": "DistortedCondExp.q_mem_Ioo", "child": "DistortedCondExp_Tree", "via": ["solution", "statement"]}
-{"parent": "DistortedCondExp.theorem_3_4", "child": "DistortedCondExp_Distortion", "via": ["statement"]}
-{"parent": "DistortedCondExp.theorem_3_4", "child": "DistortedCondExp_Dynamic", "via": ["statement"]}
-{"parent": "DistortedCondExp.theorem_3_4", "child": "DistortedCondExp_Tree", "via": ["statement"]}
-{"parent": "DistortedCondExp.tower_of_eq_3_12", "child": "DistortedCondExp_Distortion", "via": ["statement"]}
-{"parent": "DistortedCondExp.tower_of_eq_3_12", "child": "DistortedCondExp_Dynamic", "via": ["statement"]}
-{"parent": "DistortedCondExp.tower_of_eq_3_12", "child": "DistortedCondExp_Tree", "via": ["statement"]}
-{"parent": "DistortedCondExp.uniqueness_condE", "child": "DistortedCondExp_Distortion", "via": ["statement"]}
-{"parent": "DistortedCondExp.uniqueness_condE", "child": "DistortedCondExp_Dynamic", "via": ["statement"]}
-{"parent": "DistortedCondExp.uniqueness_condE", "child": "DistortedCondExp_Tree", "via": ["statement"]}
-{"parent": "DistortedCondExp.uniqueness_one_step", "child": "DistortedCondExp_Distortion", "via": ["statement"]}
-{"parent": "DistortedCondExp.uniqueness_one_step", "child": "DistortedCondExp_Dynamic", "via": ["statement"]}
-{"parent": "DistortedCondExp.uniqueness_one_step", "child": "DistortedCondExp_Tree", "via": ["statement"]}
+{"parent": "DistortedCondExp.theorem_3_4", "child": "DistortedCondExp_Distortion", "via": ["solution", "statement"]}
+{"parent": "DistortedCondExp.theorem_3_4", "child": "DistortedCondExp_Dynamic", "via": ["solution", "statement"]}
+{"parent": "DistortedCondExp.theorem_3_4", "child": "DistortedCondExp_Tree", "via": ["solution", "statement"]}
+{"parent": "DistortedCondExp.tower_of_eq_3_12", "child": "DistortedCondExp_Distortion", "via": ["solution", "statement"]}
+{"parent": "DistortedCondExp.tower_of_eq_3_12", "child": "DistortedCondExp_Dynamic", "via": ["solution", "statement"]}
+{"parent": "DistortedCondExp.tower_of_eq_3_12", "child": "DistortedCondExp_Tree", "via": ["solution", "statement"]}
+{"parent": "DistortedCondExp.uniqueness_condE", "child": "DistortedCondExp_Distortion", "via": ["solution", "statement"]}
+{"parent": "DistortedCondExp.uniqueness_condE", "child": "DistortedCondExp_Dynamic", "via": ["solution", "statement"]}
+{"parent": "DistortedCondExp.uniqueness_condE", "child": "DistortedCondExp_Tree", "via": ["solution", "statement"]}
+{"parent": "DistortedCondExp.uniqueness_one_step", "child": "DistortedCondExp_Distortion", "via": ["solution", "statement"]}
+{"parent": "DistortedCondExp.uniqueness_one_step", "child": "DistortedCondExp_Dynamic", "via": ["solution", "statement"]}
+{"parent": "DistortedCondExp.uniqueness_one_step", "child": "DistortedCondExp_Tree", "via": ["solution", "statement"]}
 {"parent": "DistortedCondExp_Dynamic", "child": "DistortedCondExp_Distortion", "via": ["statement"]}
 {"parent": "DistortedCondExp_Dynamic", "child": "DistortedCondExp_Tree", "via": ["statement"]}
 {"parent": "DistribRQ.UpperBound.app_A_10", "child": "DistribRQ_UpperBound_Model", "via": ["solution", "statement"]}
@@ -56301,16 +56301,16 @@
 {"parent": "DynBrooks_Auxiliary", "child": "DynBrooks_Sparsity", "via": ["statement"]}
 {"parent": "DynBrooks_ListColoring", "child": "DynBrooks_Protocol", "via": ["statement"]}
 {"parent": "DynBrooks_Protocol", "child": "DynBrooks_Machine", "via": ["statement"]}
-{"parent": "DynChoiceJEO.Supplement.theorem_2", "child": "DynChoiceJEO_epsBullet", "via": ["statement"]}
-{"parent": "DynChoiceJEO.Supplement.theorem_2", "child": "DynChoiceJEO_epsCirc", "via": ["statement"]}
-{"parent": "DynChoiceJEO.Supplement.theorem_3", "child": "DynChoiceJEO_Supplement_IsDirectionalGradientOn", "via": ["statement"]}
-{"parent": "DynChoiceJEO.Supplement.theorem_3", "child": "DynChoiceJEO_Supplement_weightedRegretAgainst", "via": ["statement"]}
-{"parent": "DynChoiceJEO.Supplement.theorem_3", "child": "ModernOnlineLearning_OMD_Defs", "via": ["statement"]}
-{"parent": "DynChoiceJEO.Supplement.theorem_4", "child": "DynChoiceJEO_Supplement_IsDirectionalGradientOn", "via": ["statement"]}
-{"parent": "DynChoiceJEO.Supplement.theorem_4", "child": "DynChoiceJEO_Supplement_weightedRegretAgainst", "via": ["statement"]}
-{"parent": "DynChoiceJEO.Supplement.theorem_4", "child": "ModernOnlineLearning_OMD_Defs", "via": ["statement"]}
-{"parent": "DynChoiceJEO.Supplement.theorem_5", "child": "DynChoiceJEO_Supplement_weightedRegretAgainst", "via": ["statement"]}
-{"parent": "DynChoiceJEO.Supplement.theorem_5", "child": "ModernOnlineLearning_OMD_Defs", "via": ["statement"]}
+{"parent": "DynChoiceJEO.Supplement.theorem_2", "child": "DynChoiceJEO_epsBullet", "via": ["solution", "statement"]}
+{"parent": "DynChoiceJEO.Supplement.theorem_2", "child": "DynChoiceJEO_epsCirc", "via": ["solution", "statement"]}
+{"parent": "DynChoiceJEO.Supplement.theorem_3", "child": "DynChoiceJEO_Supplement_IsDirectionalGradientOn", "via": ["solution", "statement"]}
+{"parent": "DynChoiceJEO.Supplement.theorem_3", "child": "DynChoiceJEO_Supplement_weightedRegretAgainst", "via": ["solution", "statement"]}
+{"parent": "DynChoiceJEO.Supplement.theorem_3", "child": "ModernOnlineLearning_OMD_Defs", "via": ["solution", "statement"]}
+{"parent": "DynChoiceJEO.Supplement.theorem_4", "child": "DynChoiceJEO_Supplement_IsDirectionalGradientOn", "via": ["solution", "statement"]}
+{"parent": "DynChoiceJEO.Supplement.theorem_4", "child": "DynChoiceJEO_Supplement_weightedRegretAgainst", "via": ["solution", "statement"]}
+{"parent": "DynChoiceJEO.Supplement.theorem_4", "child": "ModernOnlineLearning_OMD_Defs", "via": ["solution", "statement"]}
+{"parent": "DynChoiceJEO.Supplement.theorem_5", "child": "DynChoiceJEO_Supplement_weightedRegretAgainst", "via": ["solution", "statement"]}
+{"parent": "DynChoiceJEO.Supplement.theorem_5", "child": "ModernOnlineLearning_OMD_Defs", "via": ["solution", "statement"]}
 {"parent": "DynChoiceJEO.corollary_1", "child": "ConjugateConvex.Involution.support_at_intrinsicInterior", "via": ["solution"]}
 {"parent": "DynChoiceJEO.corollary_1", "child": "DynChoiceJEO.eq_12a", "via": ["solution"]}
 {"parent": "DynChoiceJEO.corollary_1", "child": "DynChoiceJEO.lemma_1", "via": ["solution"]}
@@ -56484,8 +56484,8 @@
 {"parent": "DynFairDiv.Uniform.theorem_4", "child": "DynFairDiv.Uniform.theorem_1", "via": ["solution"]}
 {"parent": "DynFairDiv.Uniform.theorem_4", "child": "DynFairDiv_Uniform_Model", "via": ["solution", "statement"]}
 {"parent": "DynHaussler.eq_107", "child": "DynHaussler_hypClass", "via": ["solution", "statement"]}
-{"parent": "DynHaussler.eq_112", "child": "DynHaussler_hypClass", "via": ["statement"]}
-{"parent": "DynHaussler.eq_112", "child": "DynHaussler_rho", "via": ["statement"]}
+{"parent": "DynHaussler.eq_112", "child": "DynHaussler_hypClass", "via": ["solution", "statement"]}
+{"parent": "DynHaussler.eq_112", "child": "DynHaussler_rho", "via": ["solution", "statement"]}
 {"parent": "DynHaussler.lemma_10", "child": "NondualOpt_sfat", "via": ["solution", "statement"]}
 {"parent": "DynHaussler.lemma_11", "child": "DynHaussler_rank", "via": ["statement"]}
 {"parent": "DynHaussler.lemma_12", "child": "DynHaussler_signUpdate", "via": ["statement"]}
@@ -56665,7 +56665,7 @@
 {"parent": "DynOracleConn.epoch_answer", "child": "DynOracleConn.claim_3_1", "via": ["solution"]}
 {"parent": "DynOracleConn.epoch_answer", "child": "DynOracleConn.gadget_isAcyclic", "via": ["solution"]}
 {"parent": "DynOracleConn.epoch_answer", "child": "DynOracleConn_Gadget", "via": ["solution", "statement"]}
-{"parent": "DynOracleConn.gadget_isAcyclic", "child": "DynOracleConn_Gadget", "via": ["statement"]}
+{"parent": "DynOracleConn.gadget_isAcyclic", "child": "DynOracleConn_Gadget", "via": ["solution", "statement"]}
 {"parent": "DynOracleConn.lemma_3_2", "child": "DynOracleConn_PPHP", "via": ["statement"]}
 {"parent": "DynOracleConn.lemma_3_4", "child": "DynOracleConn_Blocks", "via": ["statement"]}
 {"parent": "DynOracleConn.lemma_3_5", "child": "DynOracleConn_Blocks", "via": ["statement"]}
@@ -56707,7 +56707,7 @@
 {"parent": "DynPricingCov.eq_26", "child": "DynPricingCov_Model", "via": ["statement"]}
 {"parent": "DynPricingCov.eq_26", "child": "DynPricingCov_UCBPricing", "via": ["statement"]}
 {"parent": "DynPricingCov.lemma_3", "child": "DynPricingCov_Model", "via": ["solution", "statement"]}
-{"parent": "DynPricingCov.lemma_4", "child": "SelfNormalizedProcess", "via": ["statement"]}
+{"parent": "DynPricingCov.lemma_4", "child": "SelfNormalizedProcess", "via": ["solution", "statement"]}
 {"parent": "DynPricingCov.proposition_1", "child": "DynPricingCov_Model", "via": ["statement"]}
 {"parent": "DynPricingCov.proposition_1", "child": "DynPricingCov_UCBPricing", "via": ["statement"]}
 {"parent": "DynPricingCov.proposition_1", "child": "SelfNormalizedProcess", "via": ["statement"]}
@@ -69878,21 +69878,21 @@
 {"parent": "EdgeSublinearMWIS_Main_WeightedReduction", "child": "EdgeSublinearMWIS_Main_Graphs", "via": ["statement"]}
 {"parent": "EdgeTransBiCayley.BiAbelian.proposition_1_3", "child": "EdgeTransBiCayley_BiAbelian_Setting", "via": ["statement"]}
 {"parent": "EdgeTransBiCayley.BiAbelian.proposition_2_2", "child": "EdgeTransBiCayley_BiAbelian_Setting", "via": ["statement"]}
-{"parent": "EdgeTransBiCayley.BiAbelian.proposition_4_1_a", "child": "EdgeTransBiCayley_BiAbelian_Setting", "via": ["statement"]}
-{"parent": "EdgeTransBiCayley.BiAbelian.proposition_4_1_b", "child": "EdgeTransBiCayley_BiAbelian_Setting", "via": ["statement"]}
+{"parent": "EdgeTransBiCayley.BiAbelian.proposition_4_1_a", "child": "EdgeTransBiCayley_BiAbelian_Setting", "via": ["solution", "statement"]}
+{"parent": "EdgeTransBiCayley.BiAbelian.proposition_4_1_b", "child": "EdgeTransBiCayley_BiAbelian_Setting", "via": ["solution", "statement"]}
 {"parent": "EdgeTransBiCayley.BiAbelian.proposition_4_2", "child": "EdgeTransBiCayley_BiAbelian_Setting", "via": ["statement"]}
 {"parent": "EdgeTransBiCayley.BiAbelian.semisymmetric_R_L_empty", "child": "EdgeTransBiCayley_BiAbelian_Setting", "via": ["solution", "statement"]}
 {"parent": "EdgeTransBiCayley.BiDihedrant.example_6_2", "child": "EdgeTransBiCayley_BiDihedrant_Gamma", "via": ["statement"]}
-{"parent": "EdgeTransBiCayley.BiDihedrant.proposition_2_1_b", "child": "EdgeTransBiCayley_BiDihedrant_Setting", "via": ["statement"]}
-{"parent": "EdgeTransBiCayley.BiDihedrant.proposition_2_2", "child": "EdgeTransBiCayley_BiDihedrant_Setting", "via": ["statement"]}
+{"parent": "EdgeTransBiCayley.BiDihedrant.proposition_2_1_b", "child": "EdgeTransBiCayley_BiDihedrant_Setting", "via": ["solution", "statement"]}
+{"parent": "EdgeTransBiCayley.BiDihedrant.proposition_2_2", "child": "EdgeTransBiCayley_BiDihedrant_Setting", "via": ["solution", "statement"]}
 {"parent": "EdgeTransBiCayley.BiDihedrant.proposition_6_4", "child": "EdgeTransBiCayley_BiDihedrant_Gamma", "via": ["statement"]}
-{"parent": "EdgeTransBiCayley.BiDihedrant.semisymmetric_R_L_empty", "child": "EdgeTransBiCayley_BiDihedrant_Setting", "via": ["statement"]}
+{"parent": "EdgeTransBiCayley.BiDihedrant.semisymmetric_R_L_empty", "child": "EdgeTransBiCayley_BiDihedrant_Setting", "via": ["solution", "statement"]}
 {"parent": "EdgeTransBiCayley.BiDihedrant.theorem_1_5", "child": "EdgeTransBiCayley_BiDihedrant_Setting", "via": ["statement"]}
 {"parent": "EdgeTransBiCayley.BiDihedrant.theorem_6_1", "child": "EdgeTransBiCayley_BiDihedrant_Setting", "via": ["statement"]}
-{"parent": "EdgeTransBiCayley.TwoArc.lemma_3_2", "child": "EdgeTransBiCayley_TwoArc_Setting", "via": ["statement"]}
-{"parent": "EdgeTransBiCayley.TwoArc.proposition_2_2", "child": "EdgeTransBiCayley_TwoArc_Setting", "via": ["statement"]}
-{"parent": "EdgeTransBiCayley.TwoArc.proposition_2_2_a", "child": "EdgeTransBiCayley_TwoArc_Setting", "via": ["statement"]}
-{"parent": "EdgeTransBiCayley.TwoArc.proposition_3_3", "child": "EdgeTransBiCayley_TwoArc_Setting", "via": ["statement"]}
+{"parent": "EdgeTransBiCayley.TwoArc.lemma_3_2", "child": "EdgeTransBiCayley_TwoArc_Setting", "via": ["solution", "statement"]}
+{"parent": "EdgeTransBiCayley.TwoArc.proposition_2_2", "child": "EdgeTransBiCayley_TwoArc_Setting", "via": ["solution", "statement"]}
+{"parent": "EdgeTransBiCayley.TwoArc.proposition_2_2_a", "child": "EdgeTransBiCayley_TwoArc_Setting", "via": ["solution", "statement"]}
+{"parent": "EdgeTransBiCayley.TwoArc.proposition_3_3", "child": "EdgeTransBiCayley_TwoArc_Setting", "via": ["solution", "statement"]}
 {"parent": "EdgeTransBiCayley.TwoArc.theorem_1_1", "child": "EdgeTransBiCayley_TwoArc_Setting", "via": ["statement"]}
 {"parent": "EdgeTransBiCayley_BiDihedrant_Gamma", "child": "EdgeTransBiCayley_BiDihedrant_Setting", "via": ["statement"]}
 {"parent": "EdgeworthCore.lemma_2_1", "child": "EdgeworthCore_Model", "via": ["statement"]}
@@ -70509,8 +70509,8 @@
 {"parent": "EditMulticoloring_Code_Graph", "child": "EditMulticoloring_Code_Words", "via": ["statement"]}
 {"parent": "EditMulticoloring_Code_Machine", "child": "EditMulticoloring_Code_Words", "via": ["statement"]}
 {"parent": "EditMulticoloring_Code_Words", "child": "EditDistance", "via": ["statement"]}
-{"parent": "EditPRC.Boost.proposition_3_14", "child": "EditPRC_Boost_Machine", "via": ["statement"]}
-{"parent": "EditPRC.Boost.proposition_3_14", "child": "EditPRC_Boost_SelfMatching", "via": ["statement"]}
+{"parent": "EditPRC.Boost.proposition_3_14", "child": "EditPRC_Boost_Machine", "via": ["solution", "statement"]}
+{"parent": "EditPRC.Boost.proposition_3_14", "child": "EditPRC_Boost_SelfMatching", "via": ["solution", "statement"]}
 {"parent": "EditPRC.Boost.proposition_3_15", "child": "EditPRC_Boost_Machine", "via": ["statement"]}
 {"parent": "EditPRC.Boost.proposition_3_15", "child": "EditPRC_Boost_SelfMatching", "via": ["statement"]}
 {"parent": "EditPRC.Boost.theorem_2_27", "child": "EditPRC_Boost_PRC", "via": ["statement"]}
@@ -86453,8 +86453,8 @@
 {"parent": "EnvelopeMSLP.display_5", "child": "EnvelopeMSLP_detPoly", "via": ["statement"]}
 {"parent": "EnvelopeMSLP.display_5", "child": "EnvelopeMSLP_lpData", "via": ["statement"]}
 {"parent": "EnvelopeMSLP.display_5", "child": "EnvelopeMSLP_reducedPoly", "via": ["statement"]}
-{"parent": "EnvelopeMSLP.display_8", "child": "EnvelopeMSLP_MSLP_postValue", "via": ["statement"]}
-{"parent": "EnvelopeMSLP.display_8", "child": "EnvelopeMSLP_MSLP_value", "via": ["statement"]}
+{"parent": "EnvelopeMSLP.display_8", "child": "EnvelopeMSLP_MSLP_postValue", "via": ["solution", "statement"]}
+{"parent": "EnvelopeMSLP.display_8", "child": "EnvelopeMSLP_MSLP_value", "via": ["solution", "statement"]}
 {"parent": "EnvelopeMSLP.envelope_lp_ae", "child": "EnvelopeMSLP_FreeDualOptimal", "via": ["statement"]}
 {"parent": "EnvelopeMSLP.envelope_lp_ae", "child": "EnvelopeMSLP_FreeSolvable", "via": ["statement"]}
 {"parent": "EnvelopeMSLP.envelope_lp_ae", "child": "EnvelopeMSLP_IsTameData", "via": ["statement"]}
@@ -96187,14 +96187,14 @@
 {"parent": "EulerSparsify.fact_3_3", "child": "EulerSparsify_DiGraph_lap", "via": ["statement"]}
 {"parent": "EulerSparsify.fact_3_3", "child": "EulerSparsify_sqrtPinv", "via": ["statement"]}
 {"parent": "EulerSparsify.fact_3_3", "child": "LiqPremiaEq_opNorm", "via": ["statement"]}
-{"parent": "EulerSparsify.fact_3_4", "child": "EulerSparsify_DiGraph_dirLap", "via": ["statement"]}
-{"parent": "EulerSparsify.fact_3_4", "child": "EulerSparsify_sqrtPinv", "via": ["statement"]}
-{"parent": "EulerSparsify.fact_3_4", "child": "LiqPremiaEq_opNorm", "via": ["statement"]}
+{"parent": "EulerSparsify.fact_3_4", "child": "EulerSparsify_DiGraph_dirLap", "via": ["solution", "statement"]}
+{"parent": "EulerSparsify.fact_3_4", "child": "EulerSparsify_sqrtPinv", "via": ["solution", "statement"]}
+{"parent": "EulerSparsify.fact_3_4", "child": "LiqPremiaEq_opNorm", "via": ["solution", "statement"]}
 {"parent": "EulerSparsify.lemma_4_2", "child": "EulerSparsify_IsLevelPartition", "via": ["statement"]}
 {"parent": "EulerSparsify.lemma_4_2", "child": "EulerSparsify_RatGraphU", "via": ["statement"]}
 {"parent": "EulerSparsify.lemma_4_2", "child": "EulerSparsify_encLevelIn", "via": ["statement"]}
 {"parent": "EulerSparsify.lemma_4_2", "child": "EulerSparsify_encVertexLists", "via": ["statement"]}
-{"parent": "EulerSparsify.lemma_4_4", "child": "EulerSparsify_IsNestedER", "via": ["statement"]}
+{"parent": "EulerSparsify.lemma_4_4", "child": "EulerSparsify_IsNestedER", "via": ["solution", "statement"]}
 {"parent": "EulerSparsify.lemma_5_1", "child": "EulerSparsify_IsNestedER", "via": ["statement"]}
 {"parent": "EulerSparsify.lemma_5_1", "child": "EulerSparsify_Qmat", "via": ["statement"]}
 {"parent": "EulerSparsify.lemma_5_10", "child": "EulerSparsify_DiGraph_supp", "via": ["statement"]}
@@ -96504,7 +96504,7 @@
 {"parent": "EvenCycleTuran.EvenGirth.lemma_25", "child": "EvenCycleTuran_EvenGirth_Setting", "via": ["statement"]}
 {"parent": "EvenCycleTuran.EvenGirth.lemma_26", "child": "EvenCycleTuran_EvenGirth_Setting", "via": ["statement"]}
 {"parent": "EvenCycleTuran.EvenGirth.lemma_27", "child": "EvenCycleTuran_EvenGirth_Setting", "via": ["solution", "statement"]}
-{"parent": "EvenCycleTuran.EvenGirth.nonfat_le", "child": "EvenCycleTuran_EvenGirth_Setting", "via": ["statement"]}
+{"parent": "EvenCycleTuran.EvenGirth.nonfat_le", "child": "EvenCycleTuran_EvenGirth_Setting", "via": ["solution", "statement"]}
 {"parent": "EvenCycleTuran.EvenGirth.theorem_14", "child": "EvenCycleTuran_EvenGirth_Setting", "via": ["statement"]}
 {"parent": "EvenCycleTuran.EvenGirth.theta_lower_bound", "child": "EvenCycleTuran_EvenGirth_Setting", "via": ["statement"]}
 {"parent": "EvenCycleTuran.OddGirthEven.claim_18", "child": "EvenCycleTuran_OddGirthEven_Setting", "via": ["statement"]}
@@ -97138,7 +97138,7 @@
 {"parent": "ExactSDPDuality.ELSD.prop7_vi", "child": "ExactSDPDuality_ELSD_Model", "via": ["solution", "statement"]}
 {"parent": "ExactSDPDuality.ELSD.prop7_vii", "child": "ExactSDPDuality_ELSD_Model", "via": ["solution", "statement"]}
 {"parent": "ExactSDPDuality.ELSD.system14", "child": "ExactSDPDuality_ELSD_Model", "via": ["statement"]}
-{"parent": "ExactSDPDuality.ELSD.theorem12", "child": "ExactSDPDuality_ELSD_Model", "via": ["statement"]}
+{"parent": "ExactSDPDuality.ELSD.theorem12", "child": "ExactSDPDuality_ELSD_Model", "via": ["solution", "statement"]}
 {"parent": "ExactSDPDuality.ELSD.translation_invariance", "child": "ExactSDPDuality_ELSD_Model", "via": ["solution", "statement"]}
 {"parent": "ExactSDPDuality.ELSD.weak_duality", "child": "ExactSDPDuality_ELSD_Model", "via": ["solution", "statement"]}
 {"parent": "ExactVacuumAtlas.Controls.Cylinder.pdchr_1_3_2_3", "child": "Atlas_Controls_CylinderTables", "via": ["solution", "statement"]}

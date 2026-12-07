@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c8.hex_1b.Def_MemQueryFeas_InfoCond31
 -- name    : MemQueryFeas_InfoCond31
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:40:51.034707+00:00
 -- url     : https://prove2.me/theorems/c81b3b23-20f0-469d-aa42-e08090b2d210
 -- title:

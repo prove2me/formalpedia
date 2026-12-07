@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_cd.hex_d3.Def_GrothendieckLB_Supplement_cqCorr
 -- name    : GrothendieckLB_Supplement_cqCorr
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T14:40:00.609453+00:00
 -- url     : https://prove2.me/theorems/cdd33c03-4fcc-4fc0-9055-58c2df7df257
 -- title:

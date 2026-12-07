@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_fb.Thm_GlobalTheory_LeviDecomp_eq_of_mat_eq
 -- name    : GlobalTheory.LeviDecomp.eq_of_mat_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:11:31.039986+00:00
 -- url     : https://prove2.me/theorems/42fbb146-890e-5340-a75e-66dbab0608dd

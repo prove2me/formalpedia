@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_65.hex_35.Def_AccelSGDGrowth_scheduleW
 -- name    : AccelSGDGrowth_scheduleW
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:29:50.639981+00:00
 -- url     : https://prove2.me/theorems/6535199d-305c-4c5b-83a4-158fb568ec38
 -- title:

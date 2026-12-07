@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_4b.hex_0e.Thm_DiffCtrlRobust_remark_3_2
 -- name    : DiffCtrlRobust.remark_3_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:49:26.325103+00:00
 -- url     : https://prove2.me/theorems/4b0e670f-9268-4c35-b5d8-5c3ac400854f
 -- title:

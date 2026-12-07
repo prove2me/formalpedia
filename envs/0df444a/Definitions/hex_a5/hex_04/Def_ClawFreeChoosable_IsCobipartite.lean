@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a5.hex_04.Def_ClawFreeChoosable_IsCobipartite
 -- name    : ClawFreeChoosable_IsCobipartite
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:43:55.770268+00:00
 -- url     : https://prove2.me/theorems/a504ad2a-6b3b-4f09-b2bb-c8e534207a94
 -- title:

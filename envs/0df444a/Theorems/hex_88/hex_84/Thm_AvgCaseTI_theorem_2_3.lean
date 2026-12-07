@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_88.hex_84.Thm_AvgCaseTI_theorem_2_3
 -- name    : AvgCaseTI.theorem_2_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:44:11.681419+00:00
 -- url     : https://prove2.me/theorems/8884341f-4424-4ee2-bbc3-56eb0d29d10b
 -- title:

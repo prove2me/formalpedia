@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7d.hex_c9.Def_HousingRI_IsStrict
 -- name    : HousingRI_IsStrict
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:10:21.324934+00:00
 -- url     : https://prove2.me/theorems/7dc96cf8-b521-4f6e-85b4-6a83fde95edf
 -- title:

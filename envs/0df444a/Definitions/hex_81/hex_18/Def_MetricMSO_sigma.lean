@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_81.hex_18.Def_MetricMSO_sigma
 -- name    : MetricMSO_sigma
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:44:43.332213+00:00
 -- url     : https://prove2.me/theorems/8118ab60-6afe-4b90-9d34-ffc4a13d6592
 -- title:

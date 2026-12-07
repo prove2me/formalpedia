@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ab.hex_fb.Def_MultiSelectPandora_encRawSSDP
 -- name    : MultiSelectPandora_encRawSSDP
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:10:15.780009+00:00
 -- url     : https://prove2.me/theorems/abfb9900-2e6f-47f8-8ee3-3435caca5744
 -- title:

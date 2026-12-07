@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c2.hex_f0.Def_AuditAdapt_Supplement_banditRoundLaw
 -- name    : AuditAdapt_Supplement_banditRoundLaw
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T19:35:56.133199+00:00
 -- url     : https://prove2.me/theorems/c2f056b1-49c8-4d9b-bbb4-fa1b54ef8ebb
 -- title:

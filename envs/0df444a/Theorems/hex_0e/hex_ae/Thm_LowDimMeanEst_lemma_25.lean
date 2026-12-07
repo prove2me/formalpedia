@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_0e.hex_ae.Thm_LowDimMeanEst_lemma_25
 -- name    : LowDimMeanEst.lemma_25
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T04:56:12.867859+00:00
 -- url     : https://prove2.me/theorems/0eaec327-20d0-4a8d-b22d-55639a43a1f1
 -- title:

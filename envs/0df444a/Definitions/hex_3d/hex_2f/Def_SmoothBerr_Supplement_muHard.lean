@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3d.hex_2f.Def_SmoothBerr_Supplement_muHard
 -- name    : SmoothBerr_Supplement_muHard
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T03:55:58.276336+00:00
 -- url     : https://prove2.me/theorems/3d2f14fa-3a50-40f7-87d5-c354fefa892f
 -- title:

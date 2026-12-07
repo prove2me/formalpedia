@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_8d.hex_23.Thm_KhintchineTwoRegime_szarek_equality_case
 -- name    : KhintchineTwoRegime.szarek_equality_case
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T06:34:40.720001+00:00
 -- url     : https://prove2.me/theorems/8d23983a-c233-4432-a6eb-252a7d6532cf
 -- title:

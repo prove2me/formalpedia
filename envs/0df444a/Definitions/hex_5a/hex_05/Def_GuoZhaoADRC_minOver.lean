@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5a.hex_05.Def_GuoZhaoADRC_minOver
 -- name    : GuoZhaoADRC_minOver
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:36:43.508532+00:00
 -- url     : https://prove2.me/theorems/5a05c1c1-7ea9-4097-bedb-e880746eee1d
 -- title:

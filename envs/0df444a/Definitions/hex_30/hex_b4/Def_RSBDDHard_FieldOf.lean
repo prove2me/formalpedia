@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_30.hex_b4.Def_RSBDDHard_FieldOf
 -- name    : RSBDDHard_FieldOf
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:37:54.492108+00:00
 -- url     : https://prove2.me/theorems/30b45dcb-f163-4913-ac14-c2ae0b3311a2
 -- title:

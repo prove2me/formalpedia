@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_5a.hex_c6.Thm_AdvanceSellDistress_eq_137_high_price_optimum
 -- name    : AdvanceSellDistress.eq_137_high_price_optimum
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:25:22.802849+00:00
 -- url     : https://prove2.me/theorems/5ac6f102-f97c-40dd-8273-bda1d055bd0c
 -- title:

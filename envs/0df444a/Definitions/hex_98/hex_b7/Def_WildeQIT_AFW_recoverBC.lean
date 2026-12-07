@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_98.hex_b7.Def_WildeQIT_AFW_recoverBC
 -- name    : WildeQIT_AFW_recoverBC
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T18:35:58.238522+00:00
 -- url     : https://prove2.me/theorems/98b72eba-d2b1-4b4b-9c15-55a94cfbc6c8
 -- title:

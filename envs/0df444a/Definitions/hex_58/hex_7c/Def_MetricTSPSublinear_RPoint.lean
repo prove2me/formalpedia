@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_58.hex_7c.Def_MetricTSPSublinear_RPoint
 -- name    : MetricTSPSublinear_RPoint
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T22:23:46.907475+00:00
 -- url     : https://prove2.me/theorems/587cd773-ffc4-4c32-b37d-755696f5efe1
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d4.hex_61.Def_BlockchainTFM_Constants
 -- name    : BlockchainTFM_Constants
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T14:02:03.327126+00:00
 -- url     : https://prove2.me/theorems/d4619a50-899c-415c-b21c-415d2bd33622
 -- title:

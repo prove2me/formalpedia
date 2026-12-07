@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a6.hex_45.Def_MaxCompForest_spanSub
 -- name    : MaxCompForest_spanSub
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T06:33:25.573191+00:00
 -- url     : https://prove2.me/theorems/a645f38e-9716-4376-9a26-dc40ae691e36
 -- title:

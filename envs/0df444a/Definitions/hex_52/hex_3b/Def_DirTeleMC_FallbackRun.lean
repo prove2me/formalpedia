@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_52.hex_3b.Def_DirTeleMC_FallbackRun
 -- name    : DirTeleMC_FallbackRun
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T11:33:01.517638+00:00
 -- url     : https://prove2.me/theorems/523b0bf7-fab9-47e0-9b48-92dcdcd665dd
 -- title:

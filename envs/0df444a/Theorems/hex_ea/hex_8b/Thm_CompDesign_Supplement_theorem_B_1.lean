@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ea.hex_8b.Thm_CompDesign_Supplement_theorem_B_1
 -- name    : CompDesign.Supplement.theorem_B_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T21:02:17.181315+00:00
 -- url     : https://prove2.me/theorems/ea8b338e-323f-4e45-8af8-cd54634ac9ad
 -- title:

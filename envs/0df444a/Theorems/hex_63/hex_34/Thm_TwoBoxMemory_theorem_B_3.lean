@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_63.hex_34.Thm_TwoBoxMemory_theorem_B_3
 -- name    : TwoBoxMemory.theorem_B_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T11:35:51.156595+00:00
 -- url     : https://prove2.me/theorems/63349507-6d65-468c-a808-4f075b12a908
 -- title:

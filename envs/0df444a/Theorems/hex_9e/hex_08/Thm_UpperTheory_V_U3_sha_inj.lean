@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_08.Thm_UpperTheory_V_U3_sha_inj
 -- name    : UpperTheory.V.U3.sha_inj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:36:34.059035+00:00
 -- url     : https://prove2.me/theorems/9e08edd2-c0c0-5cb4-b7c6-aafcc450e06f

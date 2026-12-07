@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9a.hex_ac.Def_FWIterates_IsInterpolant
 -- name    : FWIterates_IsInterpolant
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:23:26.777113+00:00
 -- url     : https://prove2.me/theorems/9aace5d7-46f5-46af-92da-3382792fd289
 -- title:

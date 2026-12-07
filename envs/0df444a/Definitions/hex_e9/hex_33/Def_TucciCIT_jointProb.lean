@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e9.hex_33.Def_TucciCIT_jointProb
 -- name    : TucciCIT_jointProb
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T15:28:21.719925+00:00
 -- url     : https://prove2.me/theorems/e9337f33-93d7-4d90-8d60-ed28a99df1cf
 -- title:

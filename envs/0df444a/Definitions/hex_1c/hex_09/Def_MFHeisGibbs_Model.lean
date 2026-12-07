@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_1c.hex_09.Def_MFHeisGibbs_Model
 -- name    : MFHeisGibbs_Model
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:54:32.484603+00:00
 -- url     : https://prove2.me/theorems/1c093efc-0c61-4b5b-b289-ea7c109f44ea
 -- title:

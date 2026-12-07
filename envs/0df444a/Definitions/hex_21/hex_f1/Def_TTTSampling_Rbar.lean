@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_21.hex_f1.Def_TTTSampling_Rbar
 -- name    : TTTSampling_Rbar
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:36:17.526843+00:00
 -- url     : https://prove2.me/theorems/21f17255-9937-4808-bb1c-345fe038a64a
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_f9.hex_43.Thm_CorrelatedLocalSearch_cover_upper_bound
 -- name    : CorrelatedLocalSearch.cover_upper_bound
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T11:38:23.833689+00:00
 -- url     : https://prove2.me/theorems/f943a558-b6d1-47ab-a86b-599612d86dfb
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7e.hex_a5.Thm_GlobalTheory_LeviHC_der_comm_of_ne
 -- name    : GlobalTheory.LeviHC.der_comm_of_ne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T03:47:42.792944+00:00
 -- url     : https://prove2.me/theorems/7ea5ebbd-0687-5c22-950b-7d973ac62685

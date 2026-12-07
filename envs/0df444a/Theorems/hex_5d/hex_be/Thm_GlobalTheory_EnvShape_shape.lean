@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_be.Thm_GlobalTheory_EnvShape_shape
 -- name    : GlobalTheory.EnvShape.shape
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T06:23:30.539345+00:00
 -- url     : https://prove2.me/theorems/5dbe9bb0-05ae-5987-acd6-76f3efc9299b

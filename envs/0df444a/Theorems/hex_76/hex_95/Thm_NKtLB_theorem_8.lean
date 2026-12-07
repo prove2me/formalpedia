@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_76.hex_95.Thm_NKtLB_theorem_8
 -- name    : NKtLB.theorem_8
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T06:17:10.11913+00:00
 -- url     : https://prove2.me/theorems/76953026-70a9-4afc-a6f9-cc94576b7398
 -- title:

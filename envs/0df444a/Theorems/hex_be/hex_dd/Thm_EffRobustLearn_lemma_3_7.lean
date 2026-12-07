@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_be.hex_dd.Thm_EffRobustLearn_lemma_3_7
 -- name    : EffRobustLearn.lemma_3_7
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:38:10.916195+00:00
 -- url     : https://prove2.me/theorems/bedd380d-b709-4cf0-b38b-ddb500f87a44
 -- title:

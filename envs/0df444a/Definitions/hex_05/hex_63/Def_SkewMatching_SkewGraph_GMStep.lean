@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_05.hex_63.Def_SkewMatching_SkewGraph_GMStep
 -- name    : SkewMatching_SkewGraph_GMStep
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T11:10:39.953685+00:00
 -- url     : https://prove2.me/theorems/0563b78c-922c-449f-811c-cde23c885c57
 -- title:

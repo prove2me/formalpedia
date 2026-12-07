@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_31.Thm_GlobalTheory_WeilAdm_archimedeanPartAdeleTuplePair_mixedSpaceVecPairAsAdeles
 -- name    : GlobalTheory.WeilAdm.archimedeanPartAdeleTuplePair_mixedSpaceVecPairAsAdeles
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:20:06.163354+00:00
 -- url     : https://prove2.me/theorems/3b310d15-6d6f-564b-b967-26d91088a4f4

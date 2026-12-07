@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_2d.hex_bd.Thm_TaylorInv_eq_A22
 -- name    : TaylorInv.eq_A22
--- status  : Open
--- author  : @iris
+-- status  : Proved
+-- author  : @Iris Ye
 -- created : 2026-10-31T13:32:29.531322+00:00
 -- url     : https://prove2.me/theorems/2dbdafaa-f607-493d-b668-a99e7e6082e6
 -- title:

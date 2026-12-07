@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_47.hex_19.Def_NonstatNV_Model_IsPolicy
 -- name    : NonstatNV_Model_IsPolicy
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T14:02:39.762103+00:00
 -- url     : https://prove2.me/theorems/4719eb18-04d7-4d6d-b2f4-455c720ea75c
 -- title:

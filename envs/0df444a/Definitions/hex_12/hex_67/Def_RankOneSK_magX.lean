@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_12.hex_67.Def_RankOneSK_magX
 -- name    : RankOneSK_magX
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:30:23.221206+00:00
 -- url     : https://prove2.me/theorems/12675b86-4998-46c3-9ba7-a2becac8dcc3
 -- title:

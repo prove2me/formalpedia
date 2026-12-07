@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_64.hex_5c.Thm_HorodeckiBoundKey_Supplement_key_le_regularized_ree
 -- name    : HorodeckiBoundKey.Supplement.key_le_regularized_ree
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-27T02:18:59.153899+00:00
 -- url     : https://prove2.me/theorems/645cc57f-e8bb-589f-b762-1e4d753d1457
 -- title:

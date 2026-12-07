@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_89.hex_3c.Def_BlockBochner_lamMax
 -- name    : BlockBochner_lamMax
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:35:27.651709+00:00
 -- url     : https://prove2.me/theorems/893c6217-7931-42a1-b310-1dc3a74a7af8
 -- title:

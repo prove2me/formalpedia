@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_22.hex_8b.Def_GeomDRSub_alphaLow
 -- name    : GeomDRSub_alphaLow
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:11:06.161488+00:00
 -- url     : https://prove2.me/theorems/228b96f2-b2af-41a5-aa11-be4146bc44ae
 -- title:

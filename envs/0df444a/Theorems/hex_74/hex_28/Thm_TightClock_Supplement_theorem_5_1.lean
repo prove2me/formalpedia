@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_74.hex_28.Thm_TightClock_Supplement_theorem_5_1
 -- name    : TightClock.Supplement.theorem_5_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T18:25:26.059393+00:00
 -- url     : https://prove2.me/theorems/74281a7b-1cec-4c75-8ef0-cfa0f4fa9938
 -- title:

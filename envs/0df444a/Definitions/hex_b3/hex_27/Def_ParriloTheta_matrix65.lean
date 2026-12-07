@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b3.hex_27.Def_ParriloTheta_matrix65
 -- name    : ParriloTheta_matrix65
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:28:13.245876+00:00
 -- url     : https://prove2.me/theorems/b3270ebd-22f7-447a-8a3d-219fbe76806e
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_62.hex_5f.Thm_LosslessCond_lemma_5_3
 -- name    : LosslessCond.lemma_5_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T11:34:11.294504+00:00
 -- url     : https://prove2.me/theorems/625f3460-8927-4b10-8d7c-d7011169e19a
 -- title:

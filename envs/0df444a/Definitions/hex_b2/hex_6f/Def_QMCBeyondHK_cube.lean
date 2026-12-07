@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b2.hex_6f.Def_QMCBeyondHK_cube
 -- name    : QMCBeyondHK_cube
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:34:23.781974+00:00
 -- url     : https://prove2.me/theorems/b26f6402-a022-4182-aff6-3209125d7b56
 -- title:

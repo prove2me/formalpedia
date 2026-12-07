@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c5.hex_54.Thm_HolevoCQ_sqrt_gram_ineq
 -- name    : HolevoCQ.sqrt_gram_ineq
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T03:14:56.89191+00:00
 -- url     : https://prove2.me/theorems/c5542725-a98c-4bb0-b0be-6d78fb669afe
 -- title:

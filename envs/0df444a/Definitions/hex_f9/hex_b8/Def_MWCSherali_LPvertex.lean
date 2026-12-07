@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f9.hex_b8.Def_MWCSherali_LPvertex
 -- name    : MWCSherali_LPvertex
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T12:13:55.557285+00:00
 -- url     : https://prove2.me/theorems/f9b83623-2975-4c7c-90bb-7537c24eb5e9
 -- title:

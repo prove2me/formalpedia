@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_88.hex_31.Def_GenCountSampleLLL_insertionChain
 -- name    : GenCountSampleLLL_insertionChain
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T04:50:49.281816+00:00
 -- url     : https://prove2.me/theorems/8831b692-7dfe-41cf-abbe-e1194442a0ce
 -- title:

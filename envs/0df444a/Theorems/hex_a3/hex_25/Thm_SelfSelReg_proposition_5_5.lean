@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_a3.hex_25.Thm_SelfSelReg_proposition_5_5
 -- name    : SelfSelReg.proposition_5_5
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:47:29.971271+00:00
 -- url     : https://prove2.me/theorems/a3250933-1144-43b1-8389-be541a41ecfc
 -- title:

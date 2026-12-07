@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_22.Thm_GlobalTheory_CovDom_isDomN
 -- name    : GlobalTheory.CovDom.isDomN
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T03:25:39.959008+00:00
 -- url     : https://prove2.me/theorems/4c22c31b-4bef-5761-8248-795403f15581

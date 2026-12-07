@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_85.hex_26.Def_SpatialSorting_compLabel
 -- name    : SpatialSorting_compLabel
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:40:48.500559+00:00
 -- url     : https://prove2.me/theorems/8526ad8e-5067-463a-8dc6-6946ddde746e
 -- title:

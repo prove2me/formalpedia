@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d6.hex_d3.Def_AggStatePG_qDist
 -- name    : AggStatePG_qDist
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T12:42:57.968649+00:00
 -- url     : https://prove2.me/theorems/d6d3eb66-a208-4c99-9f02-49ee4b71d127
 -- title:

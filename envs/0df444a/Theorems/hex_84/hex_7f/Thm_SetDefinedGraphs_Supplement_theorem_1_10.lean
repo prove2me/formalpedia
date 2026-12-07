@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_84.hex_7f.Thm_SetDefinedGraphs_Supplement_theorem_1_10
 -- name    : SetDefinedGraphs.Supplement.theorem_1_10
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T17:46:26.798211+00:00
 -- url     : https://prove2.me/theorems/847ffee9-0e13-4493-9764-69de68bf431b
 -- title:

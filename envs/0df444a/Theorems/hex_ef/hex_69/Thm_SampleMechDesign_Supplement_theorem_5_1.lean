@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ef.hex_69.Thm_SampleMechDesign_Supplement_theorem_5_1
 -- name    : SampleMechDesign.Supplement.theorem_5_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-26T22:49:33.967689+00:00
 -- url     : https://prove2.me/theorems/ef69c6c2-2a69-5445-a812-0eca77427753
 -- title:

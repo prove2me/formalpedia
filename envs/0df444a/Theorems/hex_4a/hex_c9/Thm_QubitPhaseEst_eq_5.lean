@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_4a.hex_c9.Thm_QubitPhaseEst_eq_5
 -- name    : QubitPhaseEst.eq_5
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T17:19:42.730986+00:00
 -- url     : https://prove2.me/theorems/4ac9e41b-0ead-4f76-be31-9cf096e466a0
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_04.hex_4f.Def_WildeQIT_ZhangAudenaert_probNe
 -- name    : WildeQIT_ZhangAudenaert_probNe
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T17:56:05.76399+00:00
 -- url     : https://prove2.me/theorems/044f4224-3b1b-407d-a8d5-183beedf98a6
 -- title:

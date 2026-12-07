@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_72.hex_75.Def_QuantumHMMR_logSq
 -- name    : QuantumHMMR_logSq
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:34:28.40865+00:00
 -- url     : https://prove2.me/theorems/727590c6-6eb5-4b38-83fd-8a79bf3aa104
 -- title:

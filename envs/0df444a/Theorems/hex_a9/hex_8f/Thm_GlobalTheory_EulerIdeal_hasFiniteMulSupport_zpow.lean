@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_8f.Thm_GlobalTheory_EulerIdeal_hasFiniteMulSupport_zpow
 -- name    : GlobalTheory.EulerIdeal.hasFiniteMulSupport_zpow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:33:47.155856+00:00
 -- url     : https://prove2.me/theorems/a98fc3a1-ff3b-5a39-949e-68a7ca43354e

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_93.hex_b1.Def_GPHigherGauge_Flatness_fakeCurvature
 -- name    : GPHigherGauge_Flatness_fakeCurvature
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T17:57:27.084165+00:00
 -- url     : https://prove2.me/theorems/93b17a60-6d15-44d3-bace-b644bc5e7c27
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_15.Thm_P2M_GlobalTheory_RestAnyFactor_continuous_evalV__fb3ead37b7b3
 -- name    : P2M_GlobalTheory_RestAnyFactor_continuous_evalV__fb3ead37b7b3
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:33:18.402537+00:00
 -- url     : https://prove2.me/theorems/b7151282-5337-5fa4-9150-99c707ec241d

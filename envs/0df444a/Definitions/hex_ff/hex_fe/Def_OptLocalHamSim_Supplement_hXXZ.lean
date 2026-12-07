@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ff.hex_fe.Def_OptLocalHamSim_Supplement_hXXZ
 -- name    : OptLocalHamSim_Supplement_hXXZ
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T14:17:32.249115+00:00
 -- url     : https://prove2.me/theorems/fffe667f-37ab-4934-9d96-86abb7a5b540
 -- title:

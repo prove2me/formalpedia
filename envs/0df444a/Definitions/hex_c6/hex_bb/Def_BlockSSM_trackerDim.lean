@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c6.hex_bb.Def_BlockSSM_trackerDim
 -- name    : BlockSSM_trackerDim
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:23:39.067754+00:00
 -- url     : https://prove2.me/theorems/c6bbf680-4145-42b3-80ba-917619e3d256
 -- title:

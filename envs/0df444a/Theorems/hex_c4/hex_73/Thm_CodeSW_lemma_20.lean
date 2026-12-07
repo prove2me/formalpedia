@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c4.hex_73.Thm_CodeSW_lemma_20
 -- name    : CodeSW.lemma_20
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:27:50.349496+00:00
 -- url     : https://prove2.me/theorems/c4733ea1-dcb0-4256-acc8-f49744a32b09
 -- title:

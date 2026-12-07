@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a0.hex_08.Def_EThetaPoula_Risk_gibbsMeasure
 -- name    : EThetaPoula_Risk_gibbsMeasure
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:20:57.560513+00:00
 -- url     : https://prove2.me/theorems/a008fab0-5d71-4e19-b872-3dc7e2364774
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_79.hex_75.Def_EllipsoidFitting_primalIter
 -- name    : EllipsoidFitting_primalIter
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:43:15.000922+00:00
 -- url     : https://prove2.me/theorems/7975a842-ce37-40c3-9d95-81a69d4b9dae
 -- title:

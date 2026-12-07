@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_58.hex_65.Def_TractableComposite_radd
 -- name    : TractableComposite_radd
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:50:49.725286+00:00
 -- url     : https://prove2.me/theorems/586542ea-5536-4849-a736-ffc1b198a4ca
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_0f.Thm_GlobalTheory_Mem_Col2_StepZero_embF_injective
 -- name    : GlobalTheory.Mem.Col2.StepZero.embF_injective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:44:37.068261+00:00
 -- url     : https://prove2.me/theorems/670fb2e8-8d9a-5562-ae4f-673d9580fa9e

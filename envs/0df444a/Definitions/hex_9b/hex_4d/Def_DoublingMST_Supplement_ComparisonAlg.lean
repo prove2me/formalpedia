@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9b.hex_4d.Def_DoublingMST_Supplement_ComparisonAlg
 -- name    : DoublingMST_Supplement_ComparisonAlg
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T06:17:11.10517+00:00
 -- url     : https://prove2.me/theorems/9b4d7809-f339-42ba-941a-079bf7a6bc5b
 -- title:

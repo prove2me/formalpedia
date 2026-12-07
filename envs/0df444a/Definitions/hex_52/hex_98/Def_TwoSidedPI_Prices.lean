@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_52.hex_98.Def_TwoSidedPI_Prices
 -- name    : TwoSidedPI_Prices
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:12:27.613473+00:00
 -- url     : https://prove2.me/theorems/52980cac-34e4-487b-9780-cc28077a2c5c
 -- title:

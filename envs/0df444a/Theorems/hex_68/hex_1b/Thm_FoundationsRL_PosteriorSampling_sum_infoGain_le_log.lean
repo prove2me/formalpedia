@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_68.hex_1b.Thm_FoundationsRL_PosteriorSampling_sum_infoGain_le_log
 -- name    : FoundationsRL.PosteriorSampling.sum_infoGain_le_log
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:23:06.717659+00:00
 -- url     : https://prove2.me/theorems/681bdbb7-e749-479b-8b67-d1c3fa0d4edc
 -- title:

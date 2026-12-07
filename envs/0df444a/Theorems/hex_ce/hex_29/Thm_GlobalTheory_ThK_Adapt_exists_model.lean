@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_29.Thm_GlobalTheory_ThK_Adapt_exists_model
 -- name    : GlobalTheory.ThK.Adapt.exists_model
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:13:06.989331+00:00
 -- url     : https://prove2.me/theorems/ce290b6a-a2be-5f51-9680-2141df425dc5

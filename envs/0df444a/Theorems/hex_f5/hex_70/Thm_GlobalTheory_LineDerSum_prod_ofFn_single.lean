@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_70.Thm_GlobalTheory_LineDerSum_prod_ofFn_single
 -- name    : GlobalTheory.LineDerSum.prod_ofFn_single
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:44:16.019106+00:00
 -- url     : https://prove2.me/theorems/f5704702-c701-5ff7-ba2f-d768cbc7628b

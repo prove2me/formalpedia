@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_dc.hex_31.Thm_PertComp_proposition_3_1_i
 -- name    : PertComp.proposition_3_1_i
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:13:08.665545+00:00
 -- url     : https://prove2.me/theorems/dc3119cb-2dfd-4147-9ea0-40a6edecee08
 -- title:

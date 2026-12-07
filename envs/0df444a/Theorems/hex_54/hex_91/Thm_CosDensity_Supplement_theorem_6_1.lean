@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_54.hex_91.Thm_CosDensity_Supplement_theorem_6_1
 -- name    : CosDensity.Supplement.theorem_6_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-17T03:20:46.06952+00:00
 -- url     : https://prove2.me/theorems/5491406c-4c3b-4c21-8ad3-298c82af0035
 -- title:

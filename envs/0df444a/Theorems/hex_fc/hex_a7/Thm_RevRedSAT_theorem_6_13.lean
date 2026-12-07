@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_fc.hex_a7.Thm_RevRedSAT_theorem_6_13
 -- name    : RevRedSAT.theorem_6_13
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T04:48:33.354723+00:00
 -- url     : https://prove2.me/theorems/fca79f7f-b637-4561-a6c2-020f4e244970
 -- title:

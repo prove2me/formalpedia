@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a6.hex_d9.Thm_QAlgorithms_Papers_Independent_Intakenext100_P37_hadamard_bellFlag_preparation
 -- name    : QAlgorithms.Papers.Independent.Intakenext100.P37.hadamard_bellFlag_preparation
--- status  : Open
+-- status  : Proved
 -- author  : @Gohan
 -- created : 2026-10-31T05:23:08.391135+00:00
 -- url     : https://prove2.me/theorems/a6d94c73-3e54-433a-b8d6-b3b2c750f89d

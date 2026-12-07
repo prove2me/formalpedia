@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_3f.hex_cd.Thm_SKAnnealing_Sampling_theorem_1_2
 -- name    : SKAnnealing.Sampling.theorem_1_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:17:34.14446+00:00
 -- url     : https://prove2.me/theorems/3fcd6d2f-fa15-4a7b-93fb-188e60dbc333
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_fa.Thm_PositivityTheory_ThKG_Loc_Cone_Vf_smul_mem_Pres
 -- name    : PositivityTheory.ThKG.Loc.Cone.Vf.smul_mem_Pres
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-05T20:55:08.203884+00:00
 -- url     : https://prove2.me/theorems/5dfa9b55-fb78-5434-ac04-57e093960a3c

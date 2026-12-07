@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_65.hex_43.Def_DSICCompComp_optRevDSIC
 -- name    : DSICCompComp_optRevDSIC
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T13:30:00.953407+00:00
 -- url     : https://prove2.me/theorems/654394fb-7de6-4ef2-950f-da96a7130941
 -- title:

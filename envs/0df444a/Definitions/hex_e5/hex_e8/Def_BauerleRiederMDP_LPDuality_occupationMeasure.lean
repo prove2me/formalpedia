@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e5.hex_e8.Def_BauerleRiederMDP_LPDuality_occupationMeasure
 -- name    : BauerleRiederMDP_LPDuality_occupationMeasure
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:29:49.147205+00:00
 -- url     : https://prove2.me/theorems/e5e89acb-ad5b-40df-97f7-4e51f6f41fba
 -- title:

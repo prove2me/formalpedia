@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_92.Thm_GlobalTheory_MeetsUnit_lreg_apply
 -- name    : GlobalTheory.MeetsUnit.lreg_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:46:48.142985+00:00
 -- url     : https://prove2.me/theorems/559238a5-7867-5aa4-8928-244f59d63dbe

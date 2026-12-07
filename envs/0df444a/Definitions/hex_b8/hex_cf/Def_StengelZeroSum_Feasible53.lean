@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b8.hex_cf.Def_StengelZeroSum_Feasible53
 -- name    : StengelZeroSum_Feasible53
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:02:50.182011+00:00
 -- url     : https://prove2.me/theorems/b8cf3d9e-a29e-47ec-8cc7-34940dda9f8a
 -- title:

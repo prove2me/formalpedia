@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e8.hex_8b.Def_RiskBalancingMNL_Supplement_NLParams
 -- name    : RiskBalancingMNL_Supplement_NLParams
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-27T02:56:06.540161+00:00
 -- url     : https://prove2.me/theorems/e88b084d-33b4-5b63-9356-ada8dd24428a
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_8b.Thm_GlobalTheory_ThK_SkewChain_skew_chain
 -- name    : GlobalTheory.ThK.SkewChain.skew_chain
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T04:29:33.312859+00:00
 -- url     : https://prove2.me/theorems/718b7126-5251-55ad-b459-b9f43e9cc5bd

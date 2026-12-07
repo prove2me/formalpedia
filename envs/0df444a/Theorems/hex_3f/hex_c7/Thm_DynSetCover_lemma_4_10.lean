@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_3f.hex_c7.Thm_DynSetCover_lemma_4_10
 -- name    : DynSetCover.lemma_4_10
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:44:32.52816+00:00
 -- url     : https://prove2.me/theorems/3fc7885f-50ef-4864-a4a1-208a7693bff6
 -- title:

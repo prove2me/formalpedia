@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a3.hex_be.Def_ParetoDDO_ExpFamily
 -- name    : ParetoDDO_ExpFamily
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T13:34:15.24418+00:00
 -- url     : https://prove2.me/theorems/a3be01ba-99ce-46ee-b1e6-11e070a75176
 -- title:

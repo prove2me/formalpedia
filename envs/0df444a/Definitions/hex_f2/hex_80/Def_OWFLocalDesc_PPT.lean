@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f2.hex_80.Def_OWFLocalDesc_PPT
 -- name    : OWFLocalDesc_PPT
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:42:07.620471+00:00
 -- url     : https://prove2.me/theorems/f280a589-55e7-4f95-a77d-b7d2be337d35
 -- title:

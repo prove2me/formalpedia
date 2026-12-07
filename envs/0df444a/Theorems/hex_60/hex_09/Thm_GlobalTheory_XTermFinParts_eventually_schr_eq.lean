@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_09.Thm_GlobalTheory_XTermFinParts_eventually_schr_eq
 -- name    : GlobalTheory.XTermFinParts.eventually_schr_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:49:28.001492+00:00
 -- url     : https://prove2.me/theorems/6009e1d7-3a23-5ba3-8d19-fd5555c6bd9d

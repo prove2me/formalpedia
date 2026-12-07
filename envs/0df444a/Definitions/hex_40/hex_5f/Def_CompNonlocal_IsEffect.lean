@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_40.hex_5f.Def_CompNonlocal_IsEffect
 -- name    : CompNonlocal_IsEffect
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:38:45.411198+00:00
 -- url     : https://prove2.me/theorems/405f6d3c-1030-4019-9318-8d9f38a38c38
 -- title:

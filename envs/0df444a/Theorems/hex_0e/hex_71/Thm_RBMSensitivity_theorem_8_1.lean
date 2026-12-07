@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_0e.hex_71.Thm_RBMSensitivity_theorem_8_1
 -- name    : RBMSensitivity.theorem_8_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:31:20.019931+00:00
 -- url     : https://prove2.me/theorems/0e71efe2-f63b-4341-8e58-618e2c82a187
 -- title:

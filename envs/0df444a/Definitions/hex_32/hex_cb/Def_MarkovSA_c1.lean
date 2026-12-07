@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_32.hex_cb.Def_MarkovSA_c1
 -- name    : MarkovSA_c1
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:49:16.077493+00:00
 -- url     : https://prove2.me/theorems/32cb2ab2-4cb8-4602-a2e2-64b6a6d5e044
 -- title:

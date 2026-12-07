@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_1a.hex_35.Def_LindbladStructLearn_letterPhase
 -- name    : LindbladStructLearn_letterPhase
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T21:47:54.871144+00:00
 -- url     : https://prove2.me/theorems/1a357276-f055-49a7-bbe3-14a4719d3cea
 -- title:

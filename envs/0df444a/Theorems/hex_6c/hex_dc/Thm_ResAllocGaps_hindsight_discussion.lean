@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_6c.hex_dc.Thm_ResAllocGaps_hindsight_discussion
 -- name    : ResAllocGaps.hindsight_discussion
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T05:31:07.971205+00:00
 -- url     : https://prove2.me/theorems/6cdc38a5-778d-4b87-af56-cc5d3f3a8423
 -- title:

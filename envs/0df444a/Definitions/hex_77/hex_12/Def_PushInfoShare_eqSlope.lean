@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_77.hex_12.Def_PushInfoShare_eqSlope
 -- name    : PushInfoShare_eqSlope
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:46:33.888998+00:00
 -- url     : https://prove2.me/theorems/771249bc-deae-430d-a962-238948fa6f16
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_92.hex_ef.Thm_PhyloCSP_corollary_8_2
 -- name    : PhyloCSP.corollary_8_2
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T17:24:17.904184+00:00
 -- url     : https://prove2.me/theorems/92efd2e2-3fb5-4c53-ac82-448f197970c1
 -- title:

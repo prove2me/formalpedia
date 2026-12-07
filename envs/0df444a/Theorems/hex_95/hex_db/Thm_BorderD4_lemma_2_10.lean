@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_95.hex_db.Thm_BorderD4_lemma_2_10
 -- name    : BorderD4.lemma_2_10
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T15:59:07.943194+00:00
 -- url     : https://prove2.me/theorems/95db19df-8b1f-48a6-be8c-1686d10983b9
 -- title:

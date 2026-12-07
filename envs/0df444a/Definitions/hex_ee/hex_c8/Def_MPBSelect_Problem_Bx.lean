@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ee.hex_c8.Def_MPBSelect_Problem_Bx
 -- name    : MPBSelect_Problem_Bx
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:27:18.650973+00:00
 -- url     : https://prove2.me/theorems/eec802b8-4366-4b58-85ab-0845a56bfd20
 -- title:

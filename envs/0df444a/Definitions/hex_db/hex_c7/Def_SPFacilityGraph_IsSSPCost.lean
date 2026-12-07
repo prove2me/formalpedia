@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_db.hex_c7.Def_SPFacilityGraph_IsSSPCost
 -- name    : SPFacilityGraph_IsSSPCost
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T21:56:57.755391+00:00
 -- url     : https://prove2.me/theorems/dbc7afce-1823-492a-897a-29f893f91f0b
 -- title:

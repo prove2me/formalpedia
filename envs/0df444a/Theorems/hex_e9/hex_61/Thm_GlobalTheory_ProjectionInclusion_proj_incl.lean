@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_61.Thm_GlobalTheory_ProjectionInclusion_proj_incl
 -- name    : GlobalTheory.ProjectionInclusion.proj_incl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:51:13.382314+00:00
 -- url     : https://prove2.me/theorems/e961edc7-32fd-5c50-a967-343ac347b076

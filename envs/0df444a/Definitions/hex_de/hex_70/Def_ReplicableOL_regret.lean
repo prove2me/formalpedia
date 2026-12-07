@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_de.hex_70.Def_ReplicableOL_regret
 -- name    : ReplicableOL_regret
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T05:45:24.93749+00:00
 -- url     : https://prove2.me/theorems/de707891-6260-4757-849b-4ab5be9af1ec
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_2e.hex_bf.Def_MultiphaseDisj_Rectangle
 -- name    : MultiphaseDisj_Rectangle
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:28:23.009122+00:00
 -- url     : https://prove2.me/theorems/2ebf19e5-796f-41a5-a22c-515927866c9f
 -- title:

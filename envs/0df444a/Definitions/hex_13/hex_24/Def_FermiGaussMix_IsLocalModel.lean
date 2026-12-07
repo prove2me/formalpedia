@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_13.hex_24.Def_FermiGaussMix_IsLocalModel
 -- name    : FermiGaussMix_IsLocalModel
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T20:58:29.101518+00:00
 -- url     : https://prove2.me/theorems/13245682-3b41-4715-a83b-2732c1796a36
 -- title:

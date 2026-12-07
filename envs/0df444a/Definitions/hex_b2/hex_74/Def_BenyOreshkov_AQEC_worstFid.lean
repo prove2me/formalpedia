@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b2.hex_74.Def_BenyOreshkov_AQEC_worstFid
 -- name    : BenyOreshkov_AQEC_worstFid
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T15:22:21.101309+00:00
 -- url     : https://prove2.me/theorems/b274b2f3-e2ed-402a-9726-a1ad5161b498
 -- title:

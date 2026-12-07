@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0c.hex_9c.Def_PPSLattice_construction46
 -- name    : PPSLattice_construction46
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T22:37:37.59336+00:00
 -- url     : https://prove2.me/theorems/0c9c8e9c-a398-4458-ab95-b0699885e4cf
 -- title:

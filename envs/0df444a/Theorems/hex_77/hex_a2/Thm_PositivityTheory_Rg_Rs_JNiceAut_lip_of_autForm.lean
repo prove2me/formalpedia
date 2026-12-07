@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_a2.Thm_PositivityTheory_Rg_Rs_JNiceAut_lip_of_autForm
 -- name    : PositivityTheory.Rg.Rs.JNiceAut.lip_of_autForm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:33:34.884294+00:00
 -- url     : https://prove2.me/theorems/77a2fac7-852e-5f6f-b840-f4a33d6bd2e4

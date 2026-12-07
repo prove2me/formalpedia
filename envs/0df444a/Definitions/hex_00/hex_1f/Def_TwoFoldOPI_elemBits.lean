@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_00.hex_1f.Def_TwoFoldOPI_elemBits
 -- name    : TwoFoldOPI_elemBits
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:43:40.818235+00:00
 -- url     : https://prove2.me/theorems/001fbe43-f21e-4202-9292-8a1ad86e96a8
 -- title:

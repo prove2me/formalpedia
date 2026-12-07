@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0d.hex_bd.Def_FeedbackSwitching_Policy
 -- name    : FeedbackSwitching_Policy
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T00:39:04.344321+00:00
 -- url     : https://prove2.me/theorems/0dbd6d6c-1549-4e16-8b3a-c8f84120cff1
 -- title:

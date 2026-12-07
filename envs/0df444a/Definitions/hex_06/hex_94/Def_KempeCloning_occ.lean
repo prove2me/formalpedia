@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_06.hex_94.Def_KempeCloning_occ
 -- name    : KempeCloning_occ
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T15:22:34.257484+00:00
 -- url     : https://prove2.me/theorems/0694c372-f38c-448a-9d69-5e067bc31e54
 -- title:

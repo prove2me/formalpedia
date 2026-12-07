@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_de.hex_5c.Thm_RankRobustAssort_Supplement_proposition_EC_5
 -- name    : RankRobustAssort.Supplement.proposition_EC_5
--- status  : Open
--- author  : @iris
+-- status  : Proved
+-- author  : @Iris Ye
 -- created : 2026-11-27T03:40:08.359529+00:00
 -- url     : https://prove2.me/theorems/de5ce461-acc9-4360-bea4-6d4d2c7d7309
 -- title:

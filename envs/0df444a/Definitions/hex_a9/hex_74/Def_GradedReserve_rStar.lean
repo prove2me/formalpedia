@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a9.hex_74.Def_GradedReserve_rStar
 -- name    : GradedReserve_rStar
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:30:54.7902+00:00
 -- url     : https://prove2.me/theorems/a9741b1e-2a65-4a21-82be-b4ca22207d6a
 -- title:

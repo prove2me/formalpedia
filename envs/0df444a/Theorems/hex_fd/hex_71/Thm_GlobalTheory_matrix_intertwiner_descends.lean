@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_71.Thm_GlobalTheory_matrix_intertwiner_descends
 -- name    : GlobalTheory.matrix_intertwiner_descends
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:24:28.059716+00:00
 -- url     : https://prove2.me/theorems/fd7109d0-e99a-573f-b2a4-41b048cb62a4

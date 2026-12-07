@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4c.hex_45.Def_ReplicableOL_trajPrefix
 -- name    : ReplicableOL_trajPrefix
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T05:45:15.698357+00:00
 -- url     : https://prove2.me/theorems/4c45f37e-753d-44f2-addc-a79618bf61b1
 -- title:

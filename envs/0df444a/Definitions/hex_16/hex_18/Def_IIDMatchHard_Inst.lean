@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_16.hex_18.Def_IIDMatchHard_Inst
 -- name    : IIDMatchHard_Inst
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T08:05:13.929051+00:00
 -- url     : https://prove2.me/theorems/1618eb71-1ecc-4e88-89af-93e3ddcd8a30
 -- title:

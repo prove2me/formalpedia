@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4d.hex_bd.Def_PeriodicEval_Auxiliary
 -- name    : PeriodicEval_Auxiliary
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:07:07.446298+00:00
 -- url     : https://prove2.me/theorems/4dbdf54f-9943-4137-9e4e-ce4802728b1f
 -- title:

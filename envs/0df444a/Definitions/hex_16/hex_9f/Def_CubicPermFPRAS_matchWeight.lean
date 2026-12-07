@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_16.hex_9f.Def_CubicPermFPRAS_matchWeight
 -- name    : CubicPermFPRAS_matchWeight
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T09:56:11.970327+00:00
 -- url     : https://prove2.me/theorems/169fdee3-e452-4814-96d4-c50c7f625e03
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_1a.hex_a4.Def_MFHeisGibbs_Bohr
 -- name    : MFHeisGibbs_Bohr
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:55:34.760189+00:00
 -- url     : https://prove2.me/theorems/1aa4dc4d-5832-4d90-849c-c2f416ef4eb7
 -- title:

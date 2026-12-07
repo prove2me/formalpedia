@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ed.hex_96.Def_HolevoEntropyGain_tracePairing
 -- name    : HolevoEntropyGain_tracePairing
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:16:24.129352+00:00
 -- url     : https://prove2.me/theorems/ed96bb79-fcb0-4940-8cf1-28accce224c6
 -- title:

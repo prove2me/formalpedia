@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c6.hex_42.Def_ArcFlowBPP_ArcFlowFeasible
 -- name    : ArcFlowBPP_ArcFlowFeasible
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T18:06:58.192522+00:00
 -- url     : https://prove2.me/theorems/c64221fe-63df-495a-a2fc-4a7cb553ec73
 -- title:

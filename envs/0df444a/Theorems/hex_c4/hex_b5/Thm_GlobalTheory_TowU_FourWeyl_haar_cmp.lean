@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_b5.Thm_GlobalTheory_TowU_FourWeyl_haar_cmp
 -- name    : GlobalTheory.TowU.FourWeyl.haar_cmp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:21:40.103354+00:00
 -- url     : https://prove2.me/theorems/c4b5a4f1-a3d6-5a04-b182-29ce3dac7d75

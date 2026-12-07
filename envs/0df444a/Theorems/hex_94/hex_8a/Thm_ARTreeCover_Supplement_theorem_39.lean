@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_94.hex_8a.Thm_ARTreeCover_Supplement_theorem_39
 -- name    : ARTreeCover.Supplement.theorem_39
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T04:12:51.349869+00:00
 -- url     : https://prove2.me/theorems/948a4ea1-fcea-43d1-b265-14049643aa72
 -- title:

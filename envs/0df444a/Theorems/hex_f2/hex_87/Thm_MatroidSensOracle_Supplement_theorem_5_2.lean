@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_f2.hex_87.Thm_MatroidSensOracle_Supplement_theorem_5_2
 -- name    : MatroidSensOracle.Supplement.theorem_5_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T03:10:38.680654+00:00
 -- url     : https://prove2.me/theorems/f287fcb1-096a-445b-851e-e8dbe392d6a6
 -- title:

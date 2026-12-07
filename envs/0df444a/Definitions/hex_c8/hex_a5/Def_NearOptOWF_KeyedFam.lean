@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c8.hex_a5.Def_NearOptOWF_KeyedFam
 -- name    : NearOptOWF_KeyedFam
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T23:12:46.875214+00:00
 -- url     : https://prove2.me/theorems/c8a56ae5-ef8f-47f9-8e25-dea022cbaa71
 -- title:

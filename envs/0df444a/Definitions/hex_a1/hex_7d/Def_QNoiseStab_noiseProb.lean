@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a1.hex_7d.Def_QNoiseStab_noiseProb
 -- name    : QNoiseStab_noiseProb
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T20:22:45.011396+00:00
 -- url     : https://prove2.me/theorems/a17d116f-9626-4d5b-a00e-bede79b57632
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_bc.Thm_GlobalTheory_FlipRun_oneFlip
 -- name    : GlobalTheory.FlipRun.oneFlip
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T04:35:33.953135+00:00
 -- url     : https://prove2.me/theorems/1abce4a9-8ce1-59c6-8e52-a7b470e7d017

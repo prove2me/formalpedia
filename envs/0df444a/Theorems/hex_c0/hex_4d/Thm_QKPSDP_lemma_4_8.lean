@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c0.hex_4d.Thm_QKPSDP_lemma_4_8
 -- name    : QKPSDP.lemma_4_8
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:52:15.093978+00:00
 -- url     : https://prove2.me/theorems/c04debe3-259b-46e9-bf2d-8423992c85ae
 -- title:

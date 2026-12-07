@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d5.hex_30.Def_AdvMultiplayer_FreshRow
 -- name    : AdvMultiplayer_FreshRow
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T21:14:47.08183+00:00
 -- url     : https://prove2.me/theorems/d530423f-27a3-428e-b46a-ebe27d04aca3
 -- title:

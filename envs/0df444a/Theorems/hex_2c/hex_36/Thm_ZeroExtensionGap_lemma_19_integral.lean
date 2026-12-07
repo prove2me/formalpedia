@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_2c.hex_36.Thm_ZeroExtensionGap_lemma_19_integral
 -- name    : ZeroExtensionGap.lemma_19_integral
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T11:06:15.6592+00:00
 -- url     : https://prove2.me/theorems/2c366318-0727-4b1f-9980-bc37b78fd509
 -- title:

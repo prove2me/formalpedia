@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_a3.Thm_GlobalTheory_SpanW_iSup_wp3_eq_range_eH
 -- name    : GlobalTheory.SpanW.iSup_wp3_eq_range_eH
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T04:18:11.611016+00:00
 -- url     : https://prove2.me/theorems/dea3c2d5-7ac2-5832-960a-9a219124308e

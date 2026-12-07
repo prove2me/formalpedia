@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_2c.hex_22.Def_LiquidWelfareFPA_gamma0
 -- name    : LiquidWelfareFPA_gamma0
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T05:31:32.691006+00:00
 -- url     : https://prove2.me/theorems/2c22260c-905d-4de5-9886-845e0bfff662
 -- title:

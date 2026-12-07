@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_31.hex_ed.Thm_CircTrichotomy_Supplement_theorem_4_1
 -- name    : CircTrichotomy.Supplement.theorem_4_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T05:14:48.228107+00:00
 -- url     : https://prove2.me/theorems/31ed5bd8-3dfc-46c9-a710-a42cad5e3f14
 -- title:

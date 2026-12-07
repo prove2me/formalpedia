@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_d3.hex_a0.Thm_GaussMixHH_Supplement_theorem_2
 -- name    : GaussMixHH.Supplement.theorem_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T03:37:03.705178+00:00
 -- url     : https://prove2.me/theorems/d3a0cb75-64dd-4e80-a559-e27c7619ce6d
 -- title:

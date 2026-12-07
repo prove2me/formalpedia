@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_9c.Thm_GlobalTheory_PlaneLeviExt_levi_existsUnique
 -- name    : GlobalTheory.PlaneLeviExt.levi_existsUnique
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-05T22:47:17.285455+00:00
 -- url     : https://prove2.me/theorems/9b9ca8c5-3df1-545c-83b3-c08bf6688661

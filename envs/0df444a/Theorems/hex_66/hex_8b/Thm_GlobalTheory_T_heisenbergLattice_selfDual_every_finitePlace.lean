@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_8b.Thm_GlobalTheory_T_heisenbergLattice_selfDual_every_finitePlace
 -- name    : GlobalTheory.T.heisenbergLattice_selfDual_every_finitePlace
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-05T23:12:18.306544+00:00
 -- url     : https://prove2.me/theorems/668b2c43-b5ee-5152-98d4-53991bd23a99

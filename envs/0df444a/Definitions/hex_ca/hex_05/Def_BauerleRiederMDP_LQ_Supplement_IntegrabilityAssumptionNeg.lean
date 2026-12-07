@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ca.hex_05.Def_BauerleRiederMDP_LQ_Supplement_IntegrabilityAssumptionNeg
 -- name    : BauerleRiederMDP_LQ_Supplement_IntegrabilityAssumptionNeg
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-26T23:09:36.75444+00:00
 -- url     : https://prove2.me/theorems/ca05985c-15d5-5196-811e-3b24e0e1c4dc
 -- title:

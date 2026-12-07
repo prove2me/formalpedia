@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_98.hex_c7.Thm_PrivPCP_lemma_4_13
 -- name    : PrivPCP.lemma_4_13
 -- status  : Disproved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T21:42:35.025084+00:00
 -- url     : https://prove2.me/theorems/98c7810f-6662-44ed-9070-12989a299a88
 -- title:

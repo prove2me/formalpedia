@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_8d.hex_c0.Def_CutRankSched_Pauli
 -- name    : CutRankSched_Pauli
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T13:29:26.3348+00:00
 -- url     : https://prove2.me/theorems/8dc0f19e-3570-4fa9-9604-3d9d7d0a2ba8
 -- title:

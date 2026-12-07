@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7f.hex_1e.Def_AvoidPlast_Supplement_SolvesAvoidNDB
 -- name    : AvoidPlast_Supplement_SolvesAvoidNDB
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T08:57:57.251885+00:00
 -- url     : https://prove2.me/theorems/7f1e2a60-1f33-43ae-83cf-37a496c4631d
 -- title:

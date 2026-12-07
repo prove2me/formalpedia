@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_61.hex_bc.Def_DPVerify_RandAlg
 -- name    : DPVerify_RandAlg
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T07:52:25.943182+00:00
 -- url     : https://prove2.me/theorems/61bc6e93-761c-4fac-85a4-9214a598d5ca
 -- title:

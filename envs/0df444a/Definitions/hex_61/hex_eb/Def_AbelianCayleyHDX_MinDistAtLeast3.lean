@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_61.hex_eb.Def_AbelianCayleyHDX_MinDistAtLeast3
 -- name    : AbelianCayleyHDX_MinDistAtLeast3
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T22:29:54.990516+00:00
 -- url     : https://prove2.me/theorems/61eba606-9a01-4695-95cb-9e1ab418932a
 -- title:

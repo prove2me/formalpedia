@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_0b.hex_88.Thm_QPACLarge_lemma_3_4
 -- name    : QPACLarge.lemma_3_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:10:43.819868+00:00
 -- url     : https://prove2.me/theorems/0b8819ab-53c0-40f0-84bb-f673a1af3456
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e4.hex_08.Def_AutobidSPPE_potential
 -- name    : AutobidSPPE_potential
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T18:09:49.605834+00:00
 -- url     : https://prove2.me/theorems/e408b20e-9c38-4902-81a6-f7b84349a71f
 -- title:

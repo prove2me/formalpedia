@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_05.hex_06.Thm_SpatialSorting_sorting_low_temperature
 -- name    : SpatialSorting.sorting_low_temperature
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:47:28.02364+00:00
 -- url     : https://prove2.me/theorems/0506aa94-f51b-44f0-91a5-90bd0c4fbda6
 -- title:

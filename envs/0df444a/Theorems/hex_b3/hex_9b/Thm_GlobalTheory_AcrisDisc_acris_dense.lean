@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_9b.Thm_GlobalTheory_AcrisDisc_acris_dense
 -- name    : GlobalTheory.AcrisDisc.acris_dense
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:18:41.920355+00:00
 -- url     : https://prove2.me/theorems/b39ba772-43f9-5841-a93e-da5da5de2fbe

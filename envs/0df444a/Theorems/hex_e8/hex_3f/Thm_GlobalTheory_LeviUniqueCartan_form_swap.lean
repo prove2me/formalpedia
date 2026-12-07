@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_3f.Thm_GlobalTheory_LeviUniqueCartan_form_swap
 -- name    : GlobalTheory.LeviUniqueCartan.form_swap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:11:59.51442+00:00
 -- url     : https://prove2.me/theorems/e83f7c2e-ec8a-55e6-b7a6-e064ee2c2f39

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ab.hex_3c.Def_PCLAssort_ip2Value
 -- name    : PCLAssort_ip2Value
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:20:38.805844+00:00
 -- url     : https://prove2.me/theorems/ab3c8cea-9f08-4c8f-b9fd-d50a6235270e
 -- title:

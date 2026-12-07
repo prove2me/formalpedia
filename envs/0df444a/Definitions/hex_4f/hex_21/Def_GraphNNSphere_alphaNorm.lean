@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4f.hex_21.Def_GraphNNSphere_alphaNorm
 -- name    : GraphNNSphere_alphaNorm
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T06:37:24.80071+00:00
 -- url     : https://prove2.me/theorems/4f2159e6-211c-4aa2-a3a7-059aaced26fb
 -- title:

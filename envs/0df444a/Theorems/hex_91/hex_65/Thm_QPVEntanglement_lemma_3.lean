@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_91.hex_65.Thm_QPVEntanglement_lemma_3
 -- name    : QPVEntanglement.lemma_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-11T08:32:33.860749+00:00
 -- url     : https://prove2.me/theorems/916519a7-7a0c-4c7c-af9c-5ed0672ce93b
 -- title:

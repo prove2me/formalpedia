@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_1e.hex_d9.Def_AccessibleMaps_inject
 -- name    : AccessibleMaps_inject
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T15:58:56.870994+00:00
 -- url     : https://prove2.me/theorems/1ed99951-b050-444c-bd1c-dc06b2ba0278
 -- title:

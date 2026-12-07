@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c6.hex_ed.Thm_TreeCoverLB_lemma_4_8
 -- name    : TreeCoverLB.lemma_4_8
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:25:13.896925+00:00
 -- url     : https://prove2.me/theorems/c6ed1e75-c6e1-4c37-9643-c7fcd3b42581
 -- title:

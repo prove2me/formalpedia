@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_90.hex_b4.Thm_NoisyOWMPC_corollary_A_8
 -- name    : NoisyOWMPC.corollary_A_8
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T07:53:22.128246+00:00
 -- url     : https://prove2.me/theorems/90b44fe0-0b8f-485c-926e-8b56b2c60dd7
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_63.hex_cc.Def_GrothendieckLB_taylorCoeff
 -- name    : GrothendieckLB_taylorCoeff
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:46:36.592058+00:00
 -- url     : https://prove2.me/theorems/63cc32df-a5fb-485a-9c3d-38e56650f7e1
 -- title:

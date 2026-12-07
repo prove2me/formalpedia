@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_0a.Thm_GlobalTheory_T_separable_element_basis_integral
 -- name    : GlobalTheory.T.separable_element_basis_integral
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:09:45.182481+00:00
 -- url     : https://prove2.me/theorems/690a648a-cef7-5647-8fe7-27341923b75f

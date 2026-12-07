@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_92.Thm_GlobalTheory_T_polynomialFockSpace_stable_archimedeanMaximalCompact
 -- name    : GlobalTheory.T.polynomialFockSpace_stable_archimedeanMaximalCompact
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T04:16:05.18648+00:00
 -- url     : https://prove2.me/theorems/19921547-940d-54bb-81f2-b4cb9771416d

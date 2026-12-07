@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f9.hex_f2.Def_DoublingMST_IsMetric
 -- name    : DoublingMST_IsMetric
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:24:18.540194+00:00
 -- url     : https://prove2.me/theorems/f9f27479-bfcb-4ddf-98de-4481193d3646
 -- title:

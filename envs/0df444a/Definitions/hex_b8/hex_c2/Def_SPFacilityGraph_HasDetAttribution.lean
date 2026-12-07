@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b8.hex_c2.Def_SPFacilityGraph_HasDetAttribution
 -- name    : SPFacilityGraph_HasDetAttribution
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T22:02:22.637889+00:00
 -- url     : https://prove2.me/theorems/b8c2c4af-805b-4e25-bb48-705bf165152e
 -- title:

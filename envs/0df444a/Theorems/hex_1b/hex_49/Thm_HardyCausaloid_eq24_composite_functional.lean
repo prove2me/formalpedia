@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_1b.hex_49.Thm_HardyCausaloid_eq24_composite_functional
 -- name    : HardyCausaloid.eq24_composite_functional
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T17:18:42.31599+00:00
 -- url     : https://prove2.me/theorems/1b492524-a689-4a4e-9d0a-e84bbec33cc2
 -- title:

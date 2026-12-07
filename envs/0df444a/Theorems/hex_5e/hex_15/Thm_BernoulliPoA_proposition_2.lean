@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_5e.hex_15.Thm_BernoulliPoA_proposition_2
 -- name    : BernoulliPoA.proposition_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T12:46:29.235862+00:00
 -- url     : https://prove2.me/theorems/5e15753b-7638-46e3-9436-29513ffa17a8
 -- title:

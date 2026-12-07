@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4d.hex_0d.Def_RefWPHP_refCNF
 -- name    : RefWPHP_refCNF
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:01:53.541813+00:00
 -- url     : https://prove2.me/theorems/4d0d305d-225d-4de5-abf8-3dabe8507e6f
 -- title:

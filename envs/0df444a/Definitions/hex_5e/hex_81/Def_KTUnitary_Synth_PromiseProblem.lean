@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5e.hex_81.Def_KTUnitary_Synth_PromiseProblem
 -- name    : KTUnitary_Synth_PromiseProblem
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T03:24:11.827914+00:00
 -- url     : https://prove2.me/theorems/5e81a3d7-3801-41e4-b43e-959865ba81cc
 -- title:

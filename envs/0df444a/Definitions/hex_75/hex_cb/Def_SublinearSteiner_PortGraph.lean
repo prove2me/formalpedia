@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_75.hex_cb.Def_SublinearSteiner_PortGraph
 -- name    : SublinearSteiner_PortGraph
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:46:39.488629+00:00
 -- url     : https://prove2.me/theorems/75cb8be6-8efa-4880-8044-d7ac90c59cdf
 -- title:

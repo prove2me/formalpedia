@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_b0.hex_74.Thm_KelnerLinSolve_lemma_2_2
 -- name    : KelnerLinSolve.lemma_2_2
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T07:55:19.62166+00:00
 -- url     : https://prove2.me/theorems/b07418b4-01b1-4503-8c04-a4a6b6fcab5e
 -- title:

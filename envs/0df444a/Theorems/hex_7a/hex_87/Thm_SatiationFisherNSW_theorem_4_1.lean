@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_7a.hex_87.Thm_SatiationFisherNSW_theorem_4_1
 -- name    : SatiationFisherNSW.theorem_4_1
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:25:25.81722+00:00
 -- url     : https://prove2.me/theorems/7a8760cb-0740-43a6-b4cf-876c008af650
 -- title:

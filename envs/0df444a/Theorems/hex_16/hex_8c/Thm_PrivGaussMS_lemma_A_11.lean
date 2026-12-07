@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_16.hex_8c.Thm_PrivGaussMS_lemma_A_11
 -- name    : PrivGaussMS.lemma_A_11
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T04:11:15.881389+00:00
 -- url     : https://prove2.me/theorems/168c11ee-48e5-44e8-b5a7-50822ce999f7
 -- title:

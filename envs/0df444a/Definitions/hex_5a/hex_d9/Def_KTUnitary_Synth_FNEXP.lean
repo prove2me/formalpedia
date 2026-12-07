@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5a.hex_d9.Def_KTUnitary_Synth_FNEXP
 -- name    : KTUnitary_Synth_FNEXP
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T03:24:36.965569+00:00
 -- url     : https://prove2.me/theorems/5ad90440-6c1f-48a6-8075-8cf6cdcd1ae2
 -- title:

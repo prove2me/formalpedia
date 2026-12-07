@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b4.hex_9b.Def_SublinearSteiner_ReducedTree
 -- name    : SublinearSteiner_ReducedTree
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:43:07.01333+00:00
 -- url     : https://prove2.me/theorems/b49bf54e-5e89-4014-bf62-0ac8da9de0fa
 -- title:

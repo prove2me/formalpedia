@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_47.hex_2f.Thm_IntQuotHNP_lemma_2_6
 -- name    : IntQuotHNP.lemma_2_6
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:53:01.673226+00:00
 -- url     : https://prove2.me/theorems/472f1c8e-0457-4c11-a86f-e5674a843a87
 -- title:

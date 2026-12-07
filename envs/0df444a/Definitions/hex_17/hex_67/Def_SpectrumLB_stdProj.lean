@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_17.hex_67.Def_SpectrumLB_stdProj
 -- name    : SpectrumLB_stdProj
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:36:41.807645+00:00
 -- url     : https://prove2.me/theorems/17677c98-7de8-4fc2-a939-56289b94009a
 -- title:

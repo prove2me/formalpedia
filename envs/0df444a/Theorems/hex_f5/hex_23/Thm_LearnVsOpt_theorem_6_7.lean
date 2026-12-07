@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_f5.hex_23.Thm_LearnVsOpt_theorem_6_7
 -- name    : LearnVsOpt.theorem_6_7
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T11:07:48.032499+00:00
 -- url     : https://prove2.me/theorems/f5231101-b90d-4d76-9122-e8f4a8b9e46d
 -- title:

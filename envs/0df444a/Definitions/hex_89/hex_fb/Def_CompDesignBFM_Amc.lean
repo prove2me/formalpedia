@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_89.hex_fb.Def_CompDesignBFM_Amc
 -- name    : CompDesignBFM_Amc
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T06:33:20.35125+00:00
 -- url     : https://prove2.me/theorems/89fb65b7-4208-4625-8a6f-ab20afb3dee7
 -- title:

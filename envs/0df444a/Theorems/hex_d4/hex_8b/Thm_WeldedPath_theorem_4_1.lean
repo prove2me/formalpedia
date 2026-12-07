@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_d4.hex_8b.Thm_WeldedPath_theorem_4_1
 -- name    : WeldedPath.theorem_4_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T06:25:26.713675+00:00
 -- url     : https://prove2.me/theorems/d48be8d6-953d-4f57-a331-af86240bf352
 -- title:

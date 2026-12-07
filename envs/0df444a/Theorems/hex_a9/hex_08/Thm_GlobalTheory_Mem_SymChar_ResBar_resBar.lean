@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_08.Thm_GlobalTheory_Mem_SymChar_ResBar_resBar
 -- name    : GlobalTheory.Mem.SymChar.ResBar.resBar
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:47:15.357192+00:00
 -- url     : https://prove2.me/theorems/a908586e-6fdb-5cc8-8e9c-b780692ceb62

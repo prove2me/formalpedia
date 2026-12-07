@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_5c.hex_f2.Thm_PrivGaussMS_lemma_A_3
 -- name    : PrivGaussMS.lemma_A_3
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T04:08:37.591003+00:00
 -- url     : https://prove2.me/theorems/5cf28cae-b47c-4030-82f6-dbe776550674
 -- title:

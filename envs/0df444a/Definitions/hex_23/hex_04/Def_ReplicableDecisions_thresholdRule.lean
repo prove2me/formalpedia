@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_23.hex_04.Def_ReplicableDecisions_thresholdRule
 -- name    : ReplicableDecisions_thresholdRule
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:02:32.524893+00:00
 -- url     : https://prove2.me/theorems/2304930f-6c43-4a10-a706-c05e53a7214e
 -- title:

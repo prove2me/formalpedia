@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_29.hex_72.Def_QAdvFew_PoQOracle_npAccepts
 -- name    : QAdvFew_PoQOracle_npAccepts
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:51:31.284097+00:00
 -- url     : https://prove2.me/theorems/2972ba95-23e4-45e0-a3f1-7386cc947f3c
 -- title:

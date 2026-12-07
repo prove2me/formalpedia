@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3a.hex_b8.Def_MeanBudgetXC_abl
 -- name    : MeanBudgetXC_abl
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T05:38:40.678058+00:00
 -- url     : https://prove2.me/theorems/3ab84e9c-c155-40ae-b5b9-78ad80566112
 -- title:

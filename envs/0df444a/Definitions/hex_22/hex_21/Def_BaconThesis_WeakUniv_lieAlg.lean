@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_22.hex_21.Def_BaconThesis_WeakUniv_lieAlg
 -- name    : BaconThesis_WeakUniv_lieAlg
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T16:37:59.782304+00:00
 -- url     : https://prove2.me/theorems/2221fe9b-d35b-48fa-8b8a-7ea20db1641b
 -- title:

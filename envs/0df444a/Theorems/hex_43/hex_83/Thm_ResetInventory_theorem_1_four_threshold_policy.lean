@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_43.hex_83.Thm_ResetInventory_theorem_1_four_threshold_policy
 -- name    : ResetInventory.theorem_1_four_threshold_policy
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:22:54.507886+00:00
 -- url     : https://prove2.me/theorems/43833188-8fee-4a1e-884a-913f617fbe6f
 -- title:

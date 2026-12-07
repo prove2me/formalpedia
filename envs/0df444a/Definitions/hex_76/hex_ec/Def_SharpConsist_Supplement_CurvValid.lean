@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_76.hex_ec.Def_SharpConsist_Supplement_CurvValid
 -- name    : SharpConsist_Supplement_CurvValid
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T06:22:45.399399+00:00
 -- url     : https://prove2.me/theorems/76ec81ba-beae-42b8-b7aa-81fc0cffeec5
 -- title:

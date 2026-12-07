@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5c.hex_c3.Def_OracleStateHSP_fracU
 -- name    : OracleStateHSP_fracU
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T11:32:05.548457+00:00
 -- url     : https://prove2.me/theorems/5cc3c6fe-ec66-4851-b541-eb7443888843
 -- title:

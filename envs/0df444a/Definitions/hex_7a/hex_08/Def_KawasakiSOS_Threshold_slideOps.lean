@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7a.hex_08.Def_KawasakiSOS_Threshold_slideOps
 -- name    : KawasakiSOS_Threshold_slideOps
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T21:03:23.919962+00:00
 -- url     : https://prove2.me/theorems/7a084b1e-0096-416b-8614-62f85987e137
 -- title:

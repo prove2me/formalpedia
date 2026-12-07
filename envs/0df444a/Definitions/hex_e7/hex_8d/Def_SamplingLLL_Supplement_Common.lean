@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e7.hex_8d.Def_SamplingLLL_Supplement_Common
 -- name    : SamplingLLL_Supplement_Common
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-22T04:46:32.153873+00:00
 -- url     : https://prove2.me/theorems/e78daedf-3196-4afe-869a-be2d0c8f603e
 -- title:

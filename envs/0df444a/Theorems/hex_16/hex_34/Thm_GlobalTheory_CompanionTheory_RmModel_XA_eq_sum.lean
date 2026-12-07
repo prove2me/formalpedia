@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_34.Thm_GlobalTheory_CompanionTheory_RmModel_XA_eq_sum
 -- name    : GlobalTheory.CompanionTheory.RmModel.XA_eq_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T05:07:56.070008+00:00
 -- url     : https://prove2.me/theorems/1634b891-a207-58cb-94e7-5488558bd6a4

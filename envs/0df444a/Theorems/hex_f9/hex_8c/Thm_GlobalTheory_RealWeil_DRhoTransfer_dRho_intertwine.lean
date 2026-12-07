@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_8c.Thm_GlobalTheory_RealWeil_DRhoTransfer_dRho_intertwine
 -- name    : GlobalTheory.RealWeil.DRhoTransfer.dRho_intertwine
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-05T23:06:04.835494+00:00
 -- url     : https://prove2.me/theorems/f98c0e1d-cd8d-5e6c-b9f1-31d9b9501d0a

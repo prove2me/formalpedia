@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_73.Thm_GlobalTheory_IndLine_fixPart_kStabUp
 -- name    : GlobalTheory.IndLine.fixPart_kStabUp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T04:22:53.913942+00:00
 -- url     : https://prove2.me/theorems/ca739407-8ff1-5810-aaed-925b81bea0e7

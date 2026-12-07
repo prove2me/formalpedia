@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_f7.hex_18.Thm_SharpConsist_lemma_B_1_b
 -- name    : SharpConsist.lemma_B_1_b
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T12:12:48.19465+00:00
 -- url     : https://prove2.me/theorems/f718be17-c9c0-4da7-b937-2f9a84de4af5
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_18.hex_01.Thm_BilateralProfitMHR_claim_5_5
 -- name    : BilateralProfitMHR.claim_5_5
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-13T19:19:29.78477+00:00
 -- url     : https://prove2.me/theorems/1801a3f1-c691-41c1-9c55-4cd89919d7d2
 -- title:

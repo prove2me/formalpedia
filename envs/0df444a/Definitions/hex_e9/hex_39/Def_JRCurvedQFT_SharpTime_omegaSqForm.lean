@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e9.hex_39.Def_JRCurvedQFT_SharpTime_omegaSqForm
 -- name    : JRCurvedQFT_SharpTime_omegaSqForm
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T18:38:29.640794+00:00
 -- url     : https://prove2.me/theorems/e939b7cf-3445-4484-94bd-c3138a018f18
 -- title:

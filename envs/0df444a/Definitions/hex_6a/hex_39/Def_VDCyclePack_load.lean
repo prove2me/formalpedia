@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_6a.hex_39.Def_VDCyclePack_load
 -- name    : VDCyclePack_load
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T13:08:23.616094+00:00
 -- url     : https://prove2.me/theorems/6a39a3b0-f5cb-4aac-b528-c71592134bbd
 -- title:

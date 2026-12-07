@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_35.hex_14.Def_ExactPatternStream_Pad
 -- name    : ExactPatternStream_Pad
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T11:03:05.066992+00:00
 -- url     : https://prove2.me/theorems/35147765-1b5e-4937-a60d-222650ba0618
 -- title:

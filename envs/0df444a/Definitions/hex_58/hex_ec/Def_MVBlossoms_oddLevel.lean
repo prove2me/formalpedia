@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_58.hex_ec.Def_MVBlossoms_oddLevel
 -- name    : MVBlossoms_oddLevel
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:38:16.365691+00:00
 -- url     : https://prove2.me/theorems/58eccb4f-acc1-47b0-bd14-fdd698885492
 -- title:

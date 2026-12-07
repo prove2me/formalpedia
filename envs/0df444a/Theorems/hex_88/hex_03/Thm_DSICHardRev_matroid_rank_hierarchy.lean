@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_88.hex_03.Thm_DSICHardRev_matroid_rank_hierarchy
 -- name    : DSICHardRev.matroid_rank_hierarchy
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T11:34:44.15284+00:00
 -- url     : https://prove2.me/theorems/88038e16-edef-41a3-90d6-78b85a303b1a
 -- title:

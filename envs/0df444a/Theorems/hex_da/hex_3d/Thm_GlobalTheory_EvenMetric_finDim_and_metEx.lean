@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_3d.Thm_GlobalTheory_EvenMetric_finDim_and_metEx
 -- name    : GlobalTheory.EvenMetric.finDim_and_metEx
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T06:45:49.454226+00:00
 -- url     : https://prove2.me/theorems/da3df8ef-7ba3-58c1-bc50-1fdbf3504db1

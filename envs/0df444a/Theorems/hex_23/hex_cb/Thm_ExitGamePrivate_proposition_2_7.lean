@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_23.hex_cb.Thm_ExitGamePrivate_proposition_2_7
 -- name    : ExitGamePrivate.proposition_2_7
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:23:56.303242+00:00
 -- url     : https://prove2.me/theorems/23cb4b6f-31c4-41b4-b2b2-a81b75df5113
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_08.hex_ae.Def_UninformedMG_divRes
 -- name    : UninformedMG_divRes
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:40:21.893506+00:00
 -- url     : https://prove2.me/theorems/08aef012-7209-40bf-b3c5-c7f5b443a1ca
 -- title:

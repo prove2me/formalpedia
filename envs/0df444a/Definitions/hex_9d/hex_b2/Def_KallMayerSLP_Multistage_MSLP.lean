@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9d.hex_b2.Def_KallMayerSLP_Multistage_MSLP
 -- name    : KallMayerSLP_Multistage_MSLP
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:13:54.287712+00:00
 -- url     : https://prove2.me/theorems/9db236e4-69b0-4e12-8193-6b15bd1e35e9
 -- title:

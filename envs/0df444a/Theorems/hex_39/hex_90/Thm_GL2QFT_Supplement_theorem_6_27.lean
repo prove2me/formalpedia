@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_39.hex_90.Thm_GL2QFT_Supplement_theorem_6_27
 -- name    : GL2QFT.Supplement.theorem_6_27
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T01:44:15.627562+00:00
 -- url     : https://prove2.me/theorems/3990511f-52cf-412c-9b3d-dfdb7937bcd9
 -- title:

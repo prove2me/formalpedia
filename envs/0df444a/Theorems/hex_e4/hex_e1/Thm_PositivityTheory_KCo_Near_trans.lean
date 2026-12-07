@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_e1.Thm_PositivityTheory_KCo_Near_trans
 -- name    : PositivityTheory.KCo.Near.trans
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:27:40.326331+00:00
 -- url     : https://prove2.me/theorems/e4e1d986-feef-5667-b7d7-77f8efb19863

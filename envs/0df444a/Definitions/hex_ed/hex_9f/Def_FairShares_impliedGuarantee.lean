@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ed.hex_9f.Def_FairShares_impliedGuarantee
 -- name    : FairShares_impliedGuarantee
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:11:40.777508+00:00
 -- url     : https://prove2.me/theorems/ed9f58bb-e355-412d-b3a0-1d8395d72ea4
 -- title:

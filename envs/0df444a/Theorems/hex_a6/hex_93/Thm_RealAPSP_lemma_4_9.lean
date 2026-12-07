@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_a6.hex_93.Thm_RealAPSP_lemma_4_9
 -- name    : RealAPSP.lemma_4_9
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T20:58:57.984782+00:00
 -- url     : https://prove2.me/theorems/a69356c2-f6d1-4e04-bca5-a218a49828bc
 -- title:

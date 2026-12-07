@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_cc.hex_5e.Thm_SATotalCoeffLB_lemma_15
 -- name    : SATotalCoeffLB.lemma_15
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T17:16:08.599701+00:00
 -- url     : https://prove2.me/theorems/cc5ea8f2-e471-49e7-9ba7-8c24f7a6930f
 -- title:

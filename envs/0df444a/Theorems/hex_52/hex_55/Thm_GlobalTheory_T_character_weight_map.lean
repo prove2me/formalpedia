@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_55.Thm_GlobalTheory_T_character_weight_map
 -- name    : GlobalTheory.T.character_weight_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:04:31.652478+00:00
 -- url     : https://prove2.me/theorems/5255857c-ce43-5365-9036-d5029ad6f66b

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_16.hex_08.Thm_ChoresEFX_theorem_3_3
 -- name    : ChoresEFX.theorem_3_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:08:39.751692+00:00
 -- url     : https://prove2.me/theorems/1608e6b1-b115-473f-9084-b34f2c7a019e
 -- title:

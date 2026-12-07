@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_55.Thm_GlobalTheory_CompanionTheory_GunrInert_coord_unique
 -- name    : GlobalTheory.CompanionTheory.GunrInert.coord_unique
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:26:36.971577+00:00
 -- url     : https://prove2.me/theorems/6f557b38-aaf1-5e2a-8d16-e6a4575add88

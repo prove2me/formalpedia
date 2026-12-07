@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4b.hex_57.Def_ABPOnline_Supplement_I0
 -- name    : ABPOnline_Supplement_I0
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T07:35:25.940316+00:00
 -- url     : https://prove2.me/theorems/4b57f017-d9b9-4823-9e01-e9d3b82daacb
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_32.hex_3a.Thm_QRetrieval_Adaptive_eq_3_recurrence
 -- name    : QRetrieval.Adaptive.eq_3_recurrence
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T07:53:47.390697+00:00
 -- url     : https://prove2.me/theorems/323a5781-e327-4bf8-ab18-010303509953
 -- title:

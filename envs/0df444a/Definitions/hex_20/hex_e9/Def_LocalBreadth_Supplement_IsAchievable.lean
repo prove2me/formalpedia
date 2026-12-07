@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_20.hex_e9.Def_LocalBreadth_Supplement_IsAchievable
 -- name    : LocalBreadth_Supplement_IsAchievable
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T08:19:41.786885+00:00
 -- url     : https://prove2.me/theorems/20e9232b-1d28-4826-a566-f477f879895c
 -- title:

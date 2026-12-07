@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_95.hex_ff.Thm_CausalFailureRank_eq_23_overflow
 -- name    : CausalFailureRank.eq_23_overflow
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T11:15:46.413372+00:00
 -- url     : https://prove2.me/theorems/95ff87f2-0b73-495b-8d9f-ce7667a5a419
 -- title:

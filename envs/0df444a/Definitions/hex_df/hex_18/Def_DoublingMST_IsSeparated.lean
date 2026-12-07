@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_df.hex_18.Def_DoublingMST_IsSeparated
 -- name    : DoublingMST_IsSeparated
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:28:21.056938+00:00
 -- url     : https://prove2.me/theorems/df18d389-738b-44ee-9637-b577a5dddc35
 -- title:

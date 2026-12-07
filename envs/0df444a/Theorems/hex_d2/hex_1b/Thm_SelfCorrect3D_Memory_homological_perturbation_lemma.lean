@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_d2.hex_1b.Thm_SelfCorrect3D_Memory_homological_perturbation_lemma
 -- name    : SelfCorrect3D.Memory.homological_perturbation_lemma
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:31:56.98434+00:00
 -- url     : https://prove2.me/theorems/d21b3418-b0b0-4fa5-bd2a-814f1cd16f87
 -- title:

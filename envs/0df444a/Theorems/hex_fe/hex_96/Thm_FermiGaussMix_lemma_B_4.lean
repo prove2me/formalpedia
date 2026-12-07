@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_fe.hex_96.Thm_FermiGaussMix_lemma_B_4
 -- name    : FermiGaussMix.lemma_B_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:04:14.262926+00:00
 -- url     : https://prove2.me/theorems/fe961328-954b-4cdc-b891-85780d2015bb
 -- title:

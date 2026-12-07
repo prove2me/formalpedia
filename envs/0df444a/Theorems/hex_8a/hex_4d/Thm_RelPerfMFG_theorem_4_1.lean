@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_8a.hex_4d.Thm_RelPerfMFG_theorem_4_1
 -- name    : RelPerfMFG.theorem_4_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:29:25.335686+00:00
 -- url     : https://prove2.me/theorems/8a4d025c-8e29-4c95-ae29-cde8f5c09eb7
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_55.hex_3c.Thm_DynTargetMV_lemma_3
 -- name    : DynTargetMV.lemma_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:41:38.444997+00:00
 -- url     : https://prove2.me/theorems/553ca862-4994-4598-9ab6-eca3f915f1f2
 -- title:

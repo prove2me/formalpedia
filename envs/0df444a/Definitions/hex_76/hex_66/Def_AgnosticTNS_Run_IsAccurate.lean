@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_76.hex_66.Def_AgnosticTNS_Run_IsAccurate
 -- name    : AgnosticTNS_Run_IsAccurate
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T16:37:44.458229+00:00
 -- url     : https://prove2.me/theorems/7666bb7a-a61c-4af5-af50-2448b6f1776e
 -- title:

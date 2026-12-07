@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_75.hex_1d.Thm_BiasVarianceMinimax_theorem_1
 -- name    : BiasVarianceMinimax.theorem_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:31:44.52485+00:00
 -- url     : https://prove2.me/theorems/751df1ac-aa7f-4297-bc5e-c733c4423b2e
 -- title:

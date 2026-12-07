@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c7.hex_e3.Def_ResetInventory_PieceDerivBound
 -- name    : ResetInventory_PieceDerivBound
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:19:44.562627+00:00
 -- url     : https://prove2.me/theorems/c7e3c136-a2a7-438d-8e0f-110afa785c3c
 -- title:

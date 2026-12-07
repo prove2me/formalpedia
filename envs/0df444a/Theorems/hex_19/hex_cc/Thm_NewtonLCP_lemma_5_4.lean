@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_19.hex_cc.Thm_NewtonLCP_lemma_5_4
 -- name    : NewtonLCP.lemma_5_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:28:45.051607+00:00
 -- url     : https://prove2.me/theorems/19cc30ca-d4d6-4d13-8a7d-729210fb32d1
 -- title:

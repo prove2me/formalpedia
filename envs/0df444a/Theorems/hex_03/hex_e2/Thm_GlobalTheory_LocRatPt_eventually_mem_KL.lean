@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_e2.Thm_GlobalTheory_LocRatPt_eventually_mem_KL
 -- name    : GlobalTheory.LocRatPt.eventually_mem_KL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:44:25.83169+00:00
 -- url     : https://prove2.me/theorems/03e29090-1069-50b6-8372-9aa7ead7f869

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_05.hex_f3.Def_SingleInteraction_energy
 -- name    : SingleInteraction_energy
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T07:53:29.822882+00:00
 -- url     : https://prove2.me/theorems/05f3069d-e0bc-4e3a-b2c9-5ef62a2cc1df
 -- title:

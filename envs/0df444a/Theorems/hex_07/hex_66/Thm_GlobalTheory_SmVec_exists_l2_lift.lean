@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_66.Thm_GlobalTheory_SmVec_exists_l2_lift
 -- name    : GlobalTheory.SmVec.exists_l2_lift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:03:17.551478+00:00
 -- url     : https://prove2.me/theorems/0766cf2d-7790-5293-86c2-c011f48dac30

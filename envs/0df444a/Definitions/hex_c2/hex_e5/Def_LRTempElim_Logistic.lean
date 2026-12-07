@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c2.hex_e5.Def_LRTempElim_Logistic
 -- name    : LRTempElim_Logistic
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T03:26:29.198371+00:00
 -- url     : https://prove2.me/theorems/c2e5f204-93ab-45f8-856d-208858efe58f
 -- title:

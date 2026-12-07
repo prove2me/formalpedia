@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_45.hex_fb.Thm_QLocalCert_lemma_26
 -- name    : QLocalCert.lemma_26
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:41:58.069213+00:00
 -- url     : https://prove2.me/theorems/45fb8d9d-c8e1-4298-978d-a184186c5ef0
 -- title:

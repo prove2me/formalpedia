@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7c.hex_d0.Def_LocalPush_Machine
 -- name    : LocalPush_Machine
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T23:03:45.806259+00:00
 -- url     : https://prove2.me/theorems/7cd0eb3f-400f-4d90-a32e-dd7cbdc9b9e1
 -- title:

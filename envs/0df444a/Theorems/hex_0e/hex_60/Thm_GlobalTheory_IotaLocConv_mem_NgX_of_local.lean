@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_60.Thm_GlobalTheory_IotaLocConv_mem_NgX_of_local
 -- name    : GlobalTheory.IotaLocConv.mem_NgX_of_local
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T05:38:28.217799+00:00
 -- url     : https://prove2.me/theorems/0e605ba4-6168-56ed-a622-76b0eacbfd99

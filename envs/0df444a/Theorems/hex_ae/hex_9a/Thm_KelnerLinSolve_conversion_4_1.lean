@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ae.hex_9a.Thm_KelnerLinSolve_conversion_4_1
 -- name    : KelnerLinSolve.conversion_4_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T07:56:42.402904+00:00
 -- url     : https://prove2.me/theorems/ae9a802c-cc4e-4d8b-9a0d-32e320bd9a47
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ba.hex_f6.Thm_ImpactCopula_eq_A78
 -- name    : ImpactCopula.eq_A78
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:57:32.824818+00:00
 -- url     : https://prove2.me/theorems/baf69e10-8e2b-4224-85f5-e8e6566420ba
 -- title:

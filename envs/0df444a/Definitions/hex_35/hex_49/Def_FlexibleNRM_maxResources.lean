@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_35.hex_49.Def_FlexibleNRM_maxResources
 -- name    : FlexibleNRM_maxResources
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:24:33.510827+00:00
 -- url     : https://prove2.me/theorems/3549b75a-a25a-4d02-ba51-ceb23869b3ab
 -- title:

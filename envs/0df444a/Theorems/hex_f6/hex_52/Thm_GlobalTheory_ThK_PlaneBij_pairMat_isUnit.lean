@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_52.Thm_GlobalTheory_ThK_PlaneBij_pairMat_isUnit
 -- name    : GlobalTheory.ThK.PlaneBij.pairMat_isUnit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:15:09.218897+00:00
 -- url     : https://prove2.me/theorems/f652e94b-b333-573f-a47a-d51660b23dc0

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_05.hex_71.Thm_DynEdgeOrient_lemma_5_4
 -- name    : DynEdgeOrient.lemma_5_4
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:39:51.306113+00:00
 -- url     : https://prove2.me/theorems/0571e7d7-6f9d-41a5-880b-21ec9fb76134
 -- title:

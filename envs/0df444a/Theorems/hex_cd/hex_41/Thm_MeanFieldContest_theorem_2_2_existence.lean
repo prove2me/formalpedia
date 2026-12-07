@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_cd.hex_41.Thm_MeanFieldContest_theorem_2_2_existence
 -- name    : MeanFieldContest.theorem_2_2_existence
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T07:54:22.579549+00:00
 -- url     : https://prove2.me/theorems/cd41ae79-cfb0-4179-a7e3-492c2089695c
 -- title:

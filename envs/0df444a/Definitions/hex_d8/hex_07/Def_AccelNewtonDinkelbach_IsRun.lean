@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d8.hex_07.Def_AccelNewtonDinkelbach_IsRun
 -- name    : AccelNewtonDinkelbach_IsRun
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:15:42.541987+00:00
 -- url     : https://prove2.me/theorems/d8072e55-f815-4e97-ad13-8e686b634b49
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_16.hex_66.Def_SlottingFees_Game
 -- name    : SlottingFees_Game
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T18:51:44.302684+00:00
 -- url     : https://prove2.me/theorems/1666a88e-cb19-411c-850c-f55218c05c95
 -- title:

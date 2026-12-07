@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e8.hex_da.Def_LinSysAmp_MarkovNotions
 -- name    : LinSysAmp_MarkovNotions
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T15:57:08.893686+00:00
 -- url     : https://prove2.me/theorems/e8da6a89-f615-4425-a82c-d0ca28179424
 -- title:

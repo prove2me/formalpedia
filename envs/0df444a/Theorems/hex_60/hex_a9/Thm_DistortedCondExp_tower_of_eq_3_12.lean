@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_60.hex_a9.Thm_DistortedCondExp_tower_of_eq_3_12
 -- name    : DistortedCondExp.tower_of_eq_3_12
--- status  : Open
--- author  : @iris
+-- status  : Proved
+-- author  : @Iris Ye
 -- created : 2026-10-30T18:59:39.407427+00:00
 -- url     : https://prove2.me/theorems/60a99cd7-f17f-403b-8225-1f34b587ecc3
 -- title:

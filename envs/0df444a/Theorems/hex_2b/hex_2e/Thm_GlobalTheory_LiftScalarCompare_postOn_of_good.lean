@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2b.hex_2e.Thm_GlobalTheory_LiftScalarCompare_postOn_of_good
 -- name    : GlobalTheory.LiftScalarCompare.postOn_of_good
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:42:37.218314+00:00
 -- url     : https://prove2.me/theorems/2b2e3dba-f271-5e4f-bc8a-afb42a6be930

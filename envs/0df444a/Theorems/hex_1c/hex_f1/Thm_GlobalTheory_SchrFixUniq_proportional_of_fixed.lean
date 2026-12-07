@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_f1.Thm_GlobalTheory_SchrFixUniq_proportional_of_fixed
 -- name    : GlobalTheory.SchrFixUniq.proportional_of_fixed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-05T19:56:44.191094+00:00
 -- url     : https://prove2.me/theorems/1cf1e6f6-f92f-5303-8523-db59fd8682b0

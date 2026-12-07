@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_25.hex_de.Thm_JRCurvedQFT_Symmetries_domains_dense
 -- name    : JRCurvedQFT.Symmetries.domains_dense
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T07:07:12.0462+00:00
 -- url     : https://prove2.me/theorems/25de7a84-685e-4b29-a848-63bbaffc4279
 -- title:

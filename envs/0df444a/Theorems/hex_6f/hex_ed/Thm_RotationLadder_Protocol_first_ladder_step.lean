@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_6f.hex_ed.Thm_RotationLadder_Protocol_first_ladder_step
 -- name    : RotationLadder.Protocol.first_ladder_step
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:35:45.621707+00:00
 -- url     : https://prove2.me/theorems/6fed8d1a-48d4-4f48-821b-40a6ebb15ef3
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_d3.Thm_GlobalTheory_HalfSupport_adj_mul_conj
 -- name    : GlobalTheory.HalfSupport.adj_mul_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:35:19.932719+00:00
 -- url     : https://prove2.me/theorems/fad384a3-ac39-5180-ac81-7fb39ffcca29

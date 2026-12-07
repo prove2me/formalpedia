@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c3.hex_82.Def_GaussPart_Supplement_L1Degree
 -- name    : GaussPart_Supplement_L1Degree
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T05:05:50.667315+00:00
 -- url     : https://prove2.me/theorems/c3826beb-f310-4e9a-b33f-319fca393edb
 -- title:

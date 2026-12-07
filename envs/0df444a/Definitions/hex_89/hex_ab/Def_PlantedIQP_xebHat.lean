@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_89.hex_ab.Def_PlantedIQP_xebHat
 -- name    : PlantedIQP_xebHat
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T07:20:28.212456+00:00
 -- url     : https://prove2.me/theorems/89ab8a5b-1c96-447b-b78c-22e5f4cd9aed
 -- title:

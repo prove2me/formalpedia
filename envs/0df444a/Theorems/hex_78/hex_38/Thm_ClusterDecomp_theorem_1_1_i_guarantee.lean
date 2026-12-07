@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_78.hex_38.Thm_ClusterDecomp_theorem_1_1_i_guarantee
 -- name    : ClusterDecomp.theorem_1_1_i_guarantee
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:09:51.562018+00:00
 -- url     : https://prove2.me/theorems/7838ded6-09a0-4965-b922-6b9b0f84fe6e
 -- title:

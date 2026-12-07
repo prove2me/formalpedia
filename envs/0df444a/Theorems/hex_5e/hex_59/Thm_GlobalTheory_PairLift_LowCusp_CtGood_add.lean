@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_59.Thm_GlobalTheory_PairLift_LowCusp_CtGood_add
 -- name    : GlobalTheory.PairLift.LowCusp.CtGood.add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-05T20:54:37.790674+00:00
 -- url     : https://prove2.me/theorems/5e5903de-52ea-5707-9290-74cbbca686b6

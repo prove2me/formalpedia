@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c3.hex_d1.Def_MixedManna_LCPVar
 -- name    : MixedManna_LCPVar
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:13:32.449271+00:00
 -- url     : https://prove2.me/theorems/c3d1df5c-3025-434a-bfab-8a8aba3268af
 -- title:

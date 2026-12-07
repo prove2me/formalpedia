@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_d7.hex_9d.Thm_MatchVec3_degree_le_fiberMax
 -- name    : MatchVec3.degree_le_fiberMax
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:42:48.208039+00:00
 -- url     : https://prove2.me/theorems/d79d3c80-601f-4526-adda-20dc7bd8415a
 -- title:

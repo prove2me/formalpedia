@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_79.hex_d9.Thm_TucciCIT_eq_4_5
 -- name    : TucciCIT.eq_4_5
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T15:31:22.564201+00:00
 -- url     : https://prove2.me/theorems/79d95606-41da-4dc2-9e3f-fcb3656ec0dd
 -- title:

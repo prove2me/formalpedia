@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7f.hex_90.Def_MatrixLeeSidford_Supplement_cholFactor
 -- name    : MatrixLeeSidford_Supplement_cholFactor
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T15:11:07.865198+00:00
 -- url     : https://prove2.me/theorems/7f90a453-e85f-4fea-9556-b870bb442e6f
 -- title:

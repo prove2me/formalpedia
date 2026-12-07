@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_60.hex_41.Def_SingleInteraction_Supplement_Classes
 -- name    : SingleInteraction_Supplement_Classes
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T06:01:09.259274+00:00
 -- url     : https://prove2.me/theorems/604181c0-9a05-4daa-be51-fde3a51fb23d
 -- title:

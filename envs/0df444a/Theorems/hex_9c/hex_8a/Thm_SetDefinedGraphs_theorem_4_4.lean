@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_9c.hex_8a.Thm_SetDefinedGraphs_theorem_4_4
 -- name    : SetDefinedGraphs.theorem_4_4
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T22:27:29.889506+00:00
 -- url     : https://prove2.me/theorems/9c8a2410-f843-4ff8-9fba-ae7f2e7a56b4
 -- title:

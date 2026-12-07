@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_aa.hex_61.Def_CutRankSched_Supplement_rot
 -- name    : CutRankSched_Supplement_rot
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T09:38:01.057387+00:00
 -- url     : https://prove2.me/theorems/aa61ac2a-dcc3-4356-922d-44f5100678fa
 -- title:

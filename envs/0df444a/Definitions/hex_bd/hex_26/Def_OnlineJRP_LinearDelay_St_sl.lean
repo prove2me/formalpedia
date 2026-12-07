@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_bd.hex_26.Def_OnlineJRP_LinearDelay_St_sl
 -- name    : OnlineJRP_LinearDelay_St_sl
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T07:52:54.318943+00:00
 -- url     : https://prove2.me/theorems/bd26d501-3108-48cb-b066-7cf917bf0d07
 -- title:

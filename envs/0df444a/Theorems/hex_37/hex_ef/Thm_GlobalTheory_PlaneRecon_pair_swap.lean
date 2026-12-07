@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_ef.Thm_GlobalTheory_PlaneRecon_pair_swap
 -- name    : GlobalTheory.PlaneRecon.pair_swap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:51:23.130729+00:00
 -- url     : https://prove2.me/theorems/37ef1188-b496-53e8-ab04-38786b71a4cb

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_40.hex_0b.Def_BlockchainTFM_Mechanism3
 -- name    : BlockchainTFM_Mechanism3
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T14:02:43.302671+00:00
 -- url     : https://prove2.me/theorems/400b65b9-2795-41cf-9263-cd6c1ab5b0b6
 -- title:

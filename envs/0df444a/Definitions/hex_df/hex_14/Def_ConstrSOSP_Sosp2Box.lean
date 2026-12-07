@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_df.hex_14.Def_ConstrSOSP_Sosp2Box
 -- name    : ConstrSOSP_Sosp2Box
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T21:06:16.62931+00:00
 -- url     : https://prove2.me/theorems/df1450c8-9921-42d1-926c-f8b1357be55d
 -- title:

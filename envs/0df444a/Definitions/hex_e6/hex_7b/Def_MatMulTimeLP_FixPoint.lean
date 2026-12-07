@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e6.hex_7b.Def_MatMulTimeLP_FixPoint
 -- name    : MatMulTimeLP_FixPoint
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T05:48:43.920681+00:00
 -- url     : https://prove2.me/theorems/e67b172e-dfa8-4b62-ae3f-f4d9e4227536
 -- title:

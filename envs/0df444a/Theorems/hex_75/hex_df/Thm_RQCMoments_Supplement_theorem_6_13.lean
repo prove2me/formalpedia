@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_75.hex_df.Thm_RQCMoments_Supplement_theorem_6_13
 -- name    : RQCMoments.Supplement.theorem_6_13
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T07:54:02.992577+00:00
 -- url     : https://prove2.me/theorems/75df855e-a4e5-4e8d-a33f-092eb720c4bc
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c8.hex_4c.Def_BoolCSPDel_decode
 -- name    : BoolCSPDel_decode
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T15:53:33.320953+00:00
 -- url     : https://prove2.me/theorems/c84c48a5-21cf-4c66-81ad-370aa750eb59
 -- title:

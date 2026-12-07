@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d5.hex_06.Def_EffHorizonProphet_gambler
 -- name    : EffHorizonProphet_gambler
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T05:43:49.436597+00:00
 -- url     : https://prove2.me/theorems/d5068306-64d5-4728-9c50-a62114d934df
 -- title:

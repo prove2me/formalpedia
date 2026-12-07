@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b2.hex_df.Def_SupplyRevenue_Supplement_Classes
 -- name    : SupplyRevenue_Supplement_Classes
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T13:31:52.175441+00:00
 -- url     : https://prove2.me/theorems/b2df4dae-e2fa-4a37-901a-79c3aef5d87f
 -- title:

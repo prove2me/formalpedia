@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_7f.Thm_GlobalTheory_T_exists_uniformiser_norm_gap_padic_embedding
 -- name    : GlobalTheory.T.exists_uniformiser_norm_gap_padic_embedding
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:05:21.042167+00:00
 -- url     : https://prove2.me/theorems/907f203e-e198-5a3d-a87f-5c13e3200642

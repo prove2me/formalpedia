@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a6.hex_15.Def_NSWBetter_meanVal
 -- name    : NSWBetter_meanVal
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:53:48.258893+00:00
 -- url     : https://prove2.me/theorems/a61557b4-25fc-4348-a522-b847a0aa9a1c
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_fc.hex_ca.Def_PrefixVR_run
 -- name    : PrefixVR_run
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:36:38.579204+00:00
 -- url     : https://prove2.me/theorems/fcca0ba9-86a7-4aa1-9a5f-336464136237
 -- title:

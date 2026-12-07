@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_13.hex_5a.Thm_TargetedSamplers_proposition_4_24
 -- name    : TargetedSamplers.proposition_4_24
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T04:05:19.568048+00:00
 -- url     : https://prove2.me/theorems/135acf57-08cf-480a-bd5a-c32474793495
 -- title:

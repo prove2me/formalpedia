@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_3b.Thm_GlobalTheory_CompanionTheory_LocalUnif_isUnit_iff_valued_eq_one
 -- name    : GlobalTheory.CompanionTheory.LocalUnif.isUnit_iff_valued_eq_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:27:18.853952+00:00
 -- url     : https://prove2.me/theorems/7c3b15aa-343a-5bb5-9aad-aaebfc16644f

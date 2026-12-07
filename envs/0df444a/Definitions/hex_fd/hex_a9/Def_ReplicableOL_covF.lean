@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_fd.hex_a9.Def_ReplicableOL_covF
 -- name    : ReplicableOL_covF
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T05:48:44.000836+00:00
 -- url     : https://prove2.me/theorems/fda9793b-fce9-4a10-a7d3-30d42e33039f
 -- title:

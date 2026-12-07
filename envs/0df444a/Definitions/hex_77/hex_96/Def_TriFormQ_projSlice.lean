@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_77.hex_96.Def_TriFormQ_projSlice
 -- name    : TriFormQ_projSlice
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T21:47:15.793746+00:00
 -- url     : https://prove2.me/theorems/7796c72d-8109-4f39-88d9-12502788974a
 -- title:

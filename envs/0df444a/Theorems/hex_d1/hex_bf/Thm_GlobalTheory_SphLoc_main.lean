@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_bf.Thm_GlobalTheory_SphLoc_main
 -- name    : GlobalTheory.SphLoc.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-05T20:53:57.46104+00:00
 -- url     : https://prove2.me/theorems/d1bf7adc-59bf-51cf-838e-b34c3a86fe52

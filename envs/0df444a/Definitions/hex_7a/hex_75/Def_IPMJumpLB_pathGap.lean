@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7a.hex_75.Def_IPMJumpLB_pathGap
 -- name    : IPMJumpLB_pathGap
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:30:22.741018+00:00
 -- url     : https://prove2.me/theorems/7a75a793-8d83-44eb-80af-61f11aac3c5c
 -- title:

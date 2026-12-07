@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_fe.hex_42.Def_PrideGuilt_UN
 -- name    : PrideGuilt_UN
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T18:54:52.878293+00:00
 -- url     : https://prove2.me/theorems/fe42ab21-010e-44b5-afdc-8909b61e13a0
 -- title:

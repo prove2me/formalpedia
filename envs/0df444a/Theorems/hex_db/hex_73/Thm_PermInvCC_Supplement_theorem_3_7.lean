@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_db.hex_73.Thm_PermInvCC_Supplement_theorem_3_7
 -- name    : PermInvCC.Supplement.theorem_3_7
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T06:57:54.10395+00:00
 -- url     : https://prove2.me/theorems/db738b0a-575d-42e4-aed1-795720d42c43
 -- title:

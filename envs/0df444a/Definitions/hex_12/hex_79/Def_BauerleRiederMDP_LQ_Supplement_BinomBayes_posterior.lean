@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_12.hex_79.Def_BauerleRiederMDP_LQ_Supplement_BinomBayes_posterior
 -- name    : BauerleRiederMDP_LQ_Supplement_BinomBayes_posterior
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-26T23:03:24.926952+00:00
 -- url     : https://prove2.me/theorems/1279885a-3337-4915-b6bd-59e9fb64ea69
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_e3.hex_b0.Thm_GuardedSSSP_Supplement_theorem_E_3
 -- name    : GuardedSSSP.Supplement.theorem_E_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T01:23:06.953616+00:00
 -- url     : https://prove2.me/theorems/e3b0dc8a-dad2-470b-9eec-88efaec0934f
 -- title:

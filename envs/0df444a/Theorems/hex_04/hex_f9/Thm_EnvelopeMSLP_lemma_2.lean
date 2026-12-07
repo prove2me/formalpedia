@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_04.hex_f9.Thm_EnvelopeMSLP_lemma_2
 -- name    : EnvelopeMSLP.lemma_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:29:41.650981+00:00
 -- url     : https://prove2.me/theorems/04f9e328-fc20-4b66-931f-9193a8755511
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ac.hex_81.Def_BlockSSM_Supplement_tau
 -- name    : BlockSSM_Supplement_tau
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T05:02:49.235415+00:00
 -- url     : https://prove2.me/theorems/ac81a103-5777-4a50-b3d9-afaa10ef304b
 -- title:

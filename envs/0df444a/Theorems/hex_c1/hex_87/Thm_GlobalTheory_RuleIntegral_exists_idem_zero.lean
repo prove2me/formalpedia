@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_87.Thm_GlobalTheory_RuleIntegral_exists_idem_zero
 -- name    : GlobalTheory.RuleIntegral.exists_idem_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:56:38.916855+00:00
 -- url     : https://prove2.me/theorems/c187eb90-f703-53b0-b8d4-9a697388a9cb

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_98.Thm_GlobalTheory_UnitOverP_val_mul_sqrt_unit
 -- name    : GlobalTheory.UnitOverP.val_mul_sqrt_unit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-05T22:56:15.76246+00:00
 -- url     : https://prove2.me/theorems/7c981972-b7b7-530a-88d6-4d16505b767d

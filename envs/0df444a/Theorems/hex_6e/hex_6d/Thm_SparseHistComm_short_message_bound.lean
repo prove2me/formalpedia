@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_6e.hex_6d.Thm_SparseHistComm_short_message_bound
 -- name    : SparseHistComm.short_message_bound
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:42:32.783955+00:00
 -- url     : https://prove2.me/theorems/6e6d0a13-6eb0-49e7-b76b-e0588cac5aeb
 -- title:

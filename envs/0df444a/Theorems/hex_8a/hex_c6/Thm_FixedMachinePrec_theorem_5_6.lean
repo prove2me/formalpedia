@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_8a.hex_c6.Thm_FixedMachinePrec_theorem_5_6
 -- name    : FixedMachinePrec.theorem_5_6
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T03:06:59.854615+00:00
 -- url     : https://prove2.me/theorems/8ac6e818-940d-473d-98ab-e174a7560628
 -- title:

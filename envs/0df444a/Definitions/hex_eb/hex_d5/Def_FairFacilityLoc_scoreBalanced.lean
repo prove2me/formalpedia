@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_eb.hex_d5.Def_FairFacilityLoc_scoreBalanced
 -- name    : FairFacilityLoc_scoreBalanced
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T11:15:09.499459+00:00
 -- url     : https://prove2.me/theorems/ebd5ae31-870e-4fc9-80f8-4d585bc4166f
 -- title:

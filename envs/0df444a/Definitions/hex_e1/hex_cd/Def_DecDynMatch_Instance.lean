@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e1.hex_cd.Def_DecDynMatch_Instance
 -- name    : DecDynMatch_Instance
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T09:55:10.915555+00:00
 -- url     : https://prove2.me/theorems/e1cd3350-eb10-4d6c-924f-c97f5f18f708
 -- title:

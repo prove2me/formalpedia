@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_1c.Thm_GlobalTheory_CartierHomotopy_one_sub_pow_act
 -- name    : GlobalTheory.CartierHomotopy.one_sub_pow_act
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-05T23:27:29.769718+00:00
 -- url     : https://prove2.me/theorems/2f1cd70d-f4f8-5bdd-a64a-e30094a1a637

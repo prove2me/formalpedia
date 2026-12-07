@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_be.hex_89.Def_KallMayerSLP_SimpleRecourse_expectedSRT
 -- name    : KallMayerSLP_SimpleRecourse_expectedSRT
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:12:25.928276+00:00
 -- url     : https://prove2.me/theorems/be89aa6d-d049-40e0-8d6e-19de52a5dc07
 -- title:

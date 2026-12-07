@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_68.Thm_GlobalTheory_CompanionTheory_Ar_Conj_TopH2_isTanAtG_map
 -- name    : GlobalTheory.CompanionTheory.Ar.Conj.TopH2.isTanAtG_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-05T23:30:45.424958+00:00
 -- url     : https://prove2.me/theorems/8e68faec-3d02-59db-8393-2b5cc2f7c86d

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_61.hex_1e.Def_FixedMachinePrec_Hierarchy
 -- name    : FixedMachinePrec_Hierarchy
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T03:06:06.570097+00:00
 -- url     : https://prove2.me/theorems/611ece90-20f6-49e5-abbd-0d590a2942b0
 -- title:

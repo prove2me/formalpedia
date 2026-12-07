@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_cf.hex_0c.Thm_CosDensity_lemma_B_1
 -- name    : CosDensity.lemma_B_1
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T11:37:44.358509+00:00
 -- url     : https://prove2.me/theorems/cf0c3641-3467-4f56-855f-7c5454750e0e
 -- title:

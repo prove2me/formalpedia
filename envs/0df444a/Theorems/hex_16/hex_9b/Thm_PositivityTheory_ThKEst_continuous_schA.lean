@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_9b.Thm_PositivityTheory_ThKEst_continuous_schA
 -- name    : PositivityTheory.ThKEst.continuous_schA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:01:56.015109+00:00
 -- url     : https://prove2.me/theorems/169bd3e3-5353-5754-981d-e916901b982e

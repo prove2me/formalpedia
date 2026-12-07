@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_2c.hex_ea.Thm_ElimAgree_theorem_3_1
 -- name    : ElimAgree.theorem_3_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T07:27:51.168192+00:00
 -- url     : https://prove2.me/theorems/2ceaf503-8506-4e90-a6af-1447ed9df245
 -- title:

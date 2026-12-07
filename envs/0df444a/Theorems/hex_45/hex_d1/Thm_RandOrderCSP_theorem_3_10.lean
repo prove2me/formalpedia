@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_45.hex_d1.Thm_RandOrderCSP_theorem_3_10
 -- name    : RandOrderCSP.theorem_3_10
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:08:59.897632+00:00
 -- url     : https://prove2.me/theorems/45d16229-9939-4533-ba5d-f2dfea2d6e97
 -- title:

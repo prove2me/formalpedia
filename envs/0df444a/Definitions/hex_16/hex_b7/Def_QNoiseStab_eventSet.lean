@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_16.hex_b7.Def_QNoiseStab_eventSet
 -- name    : QNoiseStab_eventSet
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T20:20:45.554213+00:00
 -- url     : https://prove2.me/theorems/16b7bf16-3e0c-4001-a4af-96d97e66f39f
 -- title:

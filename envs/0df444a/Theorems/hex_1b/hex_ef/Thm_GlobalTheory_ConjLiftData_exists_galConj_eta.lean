@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_ef.Thm_GlobalTheory_ConjLiftData_exists_galConj_eta
 -- name    : GlobalTheory.ConjLiftData.exists_galConj_eta
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:29:55.30675+00:00
 -- url     : https://prove2.me/theorems/1bef896f-935a-5f89-a9eb-86d322c61223

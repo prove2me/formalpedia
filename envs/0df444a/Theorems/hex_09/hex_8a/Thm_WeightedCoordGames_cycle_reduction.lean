@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_09.hex_8a.Thm_WeightedCoordGames_cycle_reduction
 -- name    : WeightedCoordGames.cycle_reduction
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:26:45.799987+00:00
 -- url     : https://prove2.me/theorems/098a60df-e18a-4ac4-9b50-fea07bac9dd8
 -- title:

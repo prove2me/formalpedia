@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_83.Thm_UpperTheory_V_Hi_Up_Uc_le
 -- name    : UpperTheory.V.Hi.Up.Uc_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:34:46.163489+00:00
 -- url     : https://prove2.me/theorems/6383367d-af40-570d-a0bc-0d158e3e9281

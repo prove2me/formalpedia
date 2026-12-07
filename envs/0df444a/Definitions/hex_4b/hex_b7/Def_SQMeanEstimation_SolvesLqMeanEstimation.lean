@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4b.hex_b7.Def_SQMeanEstimation_SolvesLqMeanEstimation
 -- name    : SQMeanEstimation_SolvesLqMeanEstimation
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:17:39.976234+00:00
 -- url     : https://prove2.me/theorems/4bb7a139-b146-4d43-a909-bbbd4db6faab
 -- title:

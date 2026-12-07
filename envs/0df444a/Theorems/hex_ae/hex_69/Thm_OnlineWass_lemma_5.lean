@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ae.hex_69.Thm_OnlineWass_lemma_5
 -- name    : OnlineWass.lemma_5
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:17:49.514603+00:00
 -- url     : https://prove2.me/theorems/ae693e4f-dea1-4b41-9f48-da8ed2d7d004
 -- title:

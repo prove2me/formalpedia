@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d1.hex_c0.Def_RecoveringBandits_F
 -- name    : RecoveringBandits_F
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T07:54:26.066666+00:00
 -- url     : https://prove2.me/theorems/d1c08a21-4d72-4815-a958-6450c164af34
 -- title:

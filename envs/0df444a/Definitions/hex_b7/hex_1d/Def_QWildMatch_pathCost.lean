@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b7.hex_1d.Def_QWildMatch_pathCost
 -- name    : QWildMatch_pathCost
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T10:16:16.320257+00:00
 -- url     : https://prove2.me/theorems/b71dab46-6a32-42e1-a107-2657c52dd446
 -- title:

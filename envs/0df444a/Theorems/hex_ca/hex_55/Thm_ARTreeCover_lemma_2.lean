@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ca.hex_55.Thm_ARTreeCover_lemma_2
 -- name    : ARTreeCover.lemma_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T20:55:49.214943+00:00
 -- url     : https://prove2.me/theorems/ca55ba46-26db-4d41-864b-897cfbc59229
 -- title:

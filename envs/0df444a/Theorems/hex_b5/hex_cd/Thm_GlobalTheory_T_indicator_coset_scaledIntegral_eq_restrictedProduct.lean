@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_cd.Thm_GlobalTheory_T_indicator_coset_scaledIntegral_eq_restrictedProduct
 -- name    : GlobalTheory.T.indicator_coset_scaledIntegral_eq_restrictedProduct
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T07:14:39.173324+00:00
 -- url     : https://prove2.me/theorems/b5cd779d-1e4e-58a5-a9f5-acb84a9fcd77

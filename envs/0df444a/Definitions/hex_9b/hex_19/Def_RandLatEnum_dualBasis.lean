@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9b.hex_19.Def_RandLatEnum_dualBasis
 -- name    : RandLatEnum_dualBasis
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T23:13:22.08417+00:00
 -- url     : https://prove2.me/theorems/9b19fcfe-31c5-4961-aae5-26b5298939c6
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c7.hex_af.Thm_SampleMechDesign_Supplement_theorem_A_16
 -- name    : SampleMechDesign.Supplement.theorem_A_16
--- status  : Open
--- author  : @iris
+-- status  : Proved
+-- author  : @Iris Ye
 -- created : 2026-11-26T22:53:29.784139+00:00
 -- url     : https://prove2.me/theorems/c7af56db-2ab8-42c8-98b3-7d8b1f392ba5
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_9e.hex_ca.Thm_GaussPart_Supplement_theorem_5_13
 -- name    : GaussPart.Supplement.theorem_5_13
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T05:10:39.840432+00:00
 -- url     : https://prove2.me/theorems/9eca7929-ebd9-495f-943d-6e0e3487f075
 -- title:

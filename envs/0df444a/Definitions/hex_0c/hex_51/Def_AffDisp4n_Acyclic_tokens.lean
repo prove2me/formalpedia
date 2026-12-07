@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0c.hex_51.Def_AffDisp4n_Acyclic_tokens
 -- name    : AffDisp4n_Acyclic_tokens
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T07:57:23.166524+00:00
 -- url     : https://prove2.me/theorems/0c511d63-99fe-4da8-ae5e-b0345cf48ff4
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_6e.hex_98.Def_MaxWeightInstab_transMat
 -- name    : MaxWeightInstab_transMat
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:16:22.794014+00:00
 -- url     : https://prove2.me/theorems/6e9879a6-52f0-4294-bc7a-6bfd92faf26a
 -- title:

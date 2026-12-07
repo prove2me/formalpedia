@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_09.hex_ab.Def_MeanBudgetXC_Supplement_IsGridCap
 -- name    : MeanBudgetXC_Supplement_IsGridCap
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T02:08:16.501755+00:00
 -- url     : https://prove2.me/theorems/09ab47cc-7c6d-4389-a6cd-2f374385aa40
 -- title:

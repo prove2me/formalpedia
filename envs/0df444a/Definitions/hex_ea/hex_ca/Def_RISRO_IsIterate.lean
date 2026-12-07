@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ea.hex_ca.Def_RISRO_IsIterate
 -- name    : RISRO_IsIterate
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T10:32:00.916529+00:00
 -- url     : https://prove2.me/theorems/eaca2923-9533-4344-83d5-08b2302d0c2b
 -- title:

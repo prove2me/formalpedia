@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4a.hex_40.Def_GroupIsoPoly_Supplement_stdMat
 -- name    : GroupIsoPoly_Supplement_stdMat
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T13:26:37.195501+00:00
 -- url     : https://prove2.me/theorems/4a40ba53-2c64-41a0-8aac-e0926ff2d0d1
 -- title:

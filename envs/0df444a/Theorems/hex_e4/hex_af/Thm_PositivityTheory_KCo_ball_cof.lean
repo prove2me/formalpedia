@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_af.Thm_PositivityTheory_KCo_ball_cof
 -- name    : PositivityTheory.KCo.ball_cof
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:27:05.464503+00:00
 -- url     : https://prove2.me/theorems/e4afb271-611f-53ce-946f-f8601be3e437

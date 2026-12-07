@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_6e.hex_38.Thm_AuditAdapt_Supplement_theorem_5_5
 -- name    : AuditAdapt.Supplement.theorem_5_5
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T19:39:25.698808+00:00
 -- url     : https://prove2.me/theorems/6e380a73-a74a-4164-909f-18085cf448e1
 -- title:

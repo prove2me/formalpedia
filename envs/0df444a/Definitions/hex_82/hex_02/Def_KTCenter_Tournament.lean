@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_82.hex_02.Def_KTCenter_Tournament
 -- name    : KTCenter_Tournament
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T11:26:49.865329+00:00
 -- url     : https://prove2.me/theorems/82028b5e-f4ab-4377-a498-db3faa4f3209
 -- title:

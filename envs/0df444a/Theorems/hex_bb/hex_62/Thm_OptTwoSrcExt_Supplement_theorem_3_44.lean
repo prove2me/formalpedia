@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_bb.hex_62.Thm_OptTwoSrcExt_Supplement_theorem_3_44
 -- name    : OptTwoSrcExt.Supplement.theorem_3_44
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T08:39:36.754624+00:00
 -- url     : https://prove2.me/theorems/bb6206ba-6912-409d-afa1-e130408018c4
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f9.hex_6d.Def_AvoidPlast_InPrBPstarL
 -- name    : AvoidPlast_InPrBPstarL
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T06:47:39.451896+00:00
 -- url     : https://prove2.me/theorems/f96d5cb5-51af-4a5f-b45e-bf91e6264dd9
 -- title:

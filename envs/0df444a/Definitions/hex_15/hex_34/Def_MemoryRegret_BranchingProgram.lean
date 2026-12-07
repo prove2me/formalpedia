@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_15.hex_34.Def_MemoryRegret_BranchingProgram
 -- name    : MemoryRegret_BranchingProgram
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T05:39:13.747752+00:00
 -- url     : https://prove2.me/theorems/15346293-2dda-423e-a644-c9b0a896c5c7
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_2b.hex_24.Thm_DeReserve_lemma_2
 -- name    : DeReserve.lemma_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T20:23:31.268027+00:00
 -- url     : https://prove2.me/theorems/2b24da95-9ec2-4926-a7f1-e0e3b2913d5b
 -- title:

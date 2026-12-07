@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_2c.hex_5b.Def_AvgWorstGap_Supplement_MINpKT
 -- name    : AvgWorstGap_Supplement_MINpKT
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T05:06:15.394667+00:00
 -- url     : https://prove2.me/theorems/2c5b7f20-c0b0-43ad-b722-224e08da10be
 -- title:

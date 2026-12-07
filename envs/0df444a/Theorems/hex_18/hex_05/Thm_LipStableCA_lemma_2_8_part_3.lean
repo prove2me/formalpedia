@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_18.hex_05.Thm_LipStableCA_lemma_2_8_part_3
 -- name    : LipStableCA.lemma_2_8_part_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T20:49:57.1672+00:00
 -- url     : https://prove2.me/theorems/1805181e-039e-4db5-a123-a656b0cff4a6
 -- title:

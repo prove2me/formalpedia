@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b5.hex_35.Def_CoupledLearning_IsUHC
 -- name    : CoupledLearning_IsUHC
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:37:27.28088+00:00
 -- url     : https://prove2.me/theorems/b535364c-e5a4-4a99-83c9-6f15ee9e79bb
 -- title:

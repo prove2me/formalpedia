@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_b9.hex_a5.Thm_GraphTensorCP_corollary_3_5
 -- name    : GraphTensorCP.corollary_3_5
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T17:06:02.896826+00:00
 -- url     : https://prove2.me/theorems/b9a58232-a0d5-47fa-884e-34cabd242ed6
 -- title:

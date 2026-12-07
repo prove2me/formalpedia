@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_48.hex_1d.Def_QThermalClassical_Supplement_IsLowIntersectionPauli
 -- name    : QThermalClassical_Supplement_IsLowIntersectionPauli
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T03:33:53.922615+00:00
 -- url     : https://prove2.me/theorems/481d42d2-11d5-4b45-88f5-441aa8e84f00
 -- title:

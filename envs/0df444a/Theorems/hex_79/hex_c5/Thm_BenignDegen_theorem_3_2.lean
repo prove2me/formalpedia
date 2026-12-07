@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_79.hex_c5.Thm_BenignDegen_theorem_3_2
 -- name    : BenignDegen.theorem_3_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:57:13.550005+00:00
 -- url     : https://prove2.me/theorems/79c5b06b-a69b-4302-964d-adec87bbc1ec
 -- title:

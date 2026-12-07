@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_db.hex_e7.Thm_RandAssort_theorem_1
 -- name    : RandAssort.theorem_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T10:31:07.638005+00:00
 -- url     : https://prove2.me/theorems/dbe7c04d-167a-4cfe-9d77-b22959baf51b
 -- title:

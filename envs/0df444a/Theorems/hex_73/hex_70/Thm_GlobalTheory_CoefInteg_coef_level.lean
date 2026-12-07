@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_70.Thm_GlobalTheory_CoefInteg_coef_level
 -- name    : GlobalTheory.CoefInteg.coef_level
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T04:25:44.764599+00:00
 -- url     : https://prove2.me/theorems/7370a9f1-aa4f-5275-bb4a-6999140fb581

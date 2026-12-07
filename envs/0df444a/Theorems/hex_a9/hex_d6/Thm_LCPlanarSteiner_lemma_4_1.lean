@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_a9.hex_d6.Thm_LCPlanarSteiner_lemma_4_1
 -- name    : LCPlanarSteiner.lemma_4_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T17:06:30.850614+00:00
 -- url     : https://prove2.me/theorems/a9d63dcd-91b5-4954-b7be-f798bdbb7594
 -- title:

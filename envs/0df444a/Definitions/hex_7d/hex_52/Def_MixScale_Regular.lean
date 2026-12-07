@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7d.hex_52.Def_MixScale_Regular
 -- name    : MixScale_Regular
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:07:48.937259+00:00
 -- url     : https://prove2.me/theorems/7d52f047-2bb9-4ab8-b80f-75f4f52e6fdf
 -- title:

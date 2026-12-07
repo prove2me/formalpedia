@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_3c.Thm_GlobalTheory_CompanionTheory_UnfoldCut_unfold_of_absUnfold_mahler_kerFin
 -- name    : GlobalTheory.CompanionTheory.UnfoldCut.unfold_of_absUnfold_mahler_kerFin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T03:36:41.453816+00:00
 -- url     : https://prove2.me/theorems/483cb20c-2e14-5ef6-9658-c61cc6b9d08f

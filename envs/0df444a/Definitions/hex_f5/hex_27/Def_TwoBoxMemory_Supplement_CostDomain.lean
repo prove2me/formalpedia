@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f5.hex_27.Def_TwoBoxMemory_Supplement_CostDomain
 -- name    : TwoBoxMemory_Supplement_CostDomain
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T10:13:02.669324+00:00
 -- url     : https://prove2.me/theorems/f527652d-9be1-4f7e-a81d-df35897d2eea
 -- title:

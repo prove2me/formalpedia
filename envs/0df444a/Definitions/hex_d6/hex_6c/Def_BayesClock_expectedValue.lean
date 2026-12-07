@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d6.hex_6c.Def_BayesClock_expectedValue
 -- name    : BayesClock_expectedValue
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:12:25.079278+00:00
 -- url     : https://prove2.me/theorems/d66cc470-d776-4512-9055-feb6862095c1
 -- title:

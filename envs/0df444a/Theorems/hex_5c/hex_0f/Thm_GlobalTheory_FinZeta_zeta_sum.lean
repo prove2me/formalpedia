@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_0f.Thm_GlobalTheory_FinZeta_zeta_sum
 -- name    : GlobalTheory.FinZeta.zeta_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T06:35:46.644915+00:00
 -- url     : https://prove2.me/theorems/5c0f7817-a665-5ff3-a88e-8d7ab9f36a30

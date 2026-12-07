@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_12.hex_a2.Def_QLocalCert_Instance
 -- name    : QLocalCert_Instance
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:39:14.331753+00:00
 -- url     : https://prove2.me/theorems/12a27c8d-093a-48be-a570-a520589a2fb4
 -- title:

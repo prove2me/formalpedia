@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_77.hex_6f.Def_GenTuranHard_Zgraph
 -- name    : GenTuranHard_Zgraph
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:35:14.147006+00:00
 -- url     : https://prove2.me/theorems/776fc510-8646-4275-a28f-697ba2d73caa
 -- title:

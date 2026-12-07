@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b6.hex_18.Def_CEPolytopeHard_MLGame_encode
 -- name    : CEPolytopeHard_MLGame_encode
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T17:16:30.060654+00:00
 -- url     : https://prove2.me/theorems/b61815fa-c6dd-4744-b73b-a5f3566f1ad3
 -- title:

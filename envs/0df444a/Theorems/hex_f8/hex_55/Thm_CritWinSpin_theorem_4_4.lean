@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_f8.hex_55.Thm_CritWinSpin_theorem_4_4
 -- name    : CritWinSpin.theorem_4_4
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:40:08.052019+00:00
 -- url     : https://prove2.me/theorems/f855076c-57fc-43bf-b5eb-1bffe0df1cbe
 -- title:

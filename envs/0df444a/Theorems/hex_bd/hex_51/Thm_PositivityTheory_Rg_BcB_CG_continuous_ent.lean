@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_51.Thm_PositivityTheory_Rg_BcB_CG_continuous_ent
 -- name    : PositivityTheory.Rg.BcB.CG.continuous_ent
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T00:58:33.856728+00:00
 -- url     : https://prove2.me/theorems/bd5161a8-dae9-50a9-9472-2f708b91736a

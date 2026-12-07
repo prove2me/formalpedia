@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_7f.Thm_P2M_GlobalTheory_OrbitIsoBasis_form_mulVec__181905e6d0c3
 -- name    : P2M_GlobalTheory_OrbitIsoBasis_form_mulVec__181905e6d0c3
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:29:57.30931+00:00
 -- url     : https://prove2.me/theorems/1c7f6fd5-c8bb-5044-a8f3-849af3fc374a

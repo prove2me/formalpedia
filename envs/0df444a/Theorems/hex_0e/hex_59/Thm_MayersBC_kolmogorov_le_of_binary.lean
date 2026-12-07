@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_0e.hex_59.Thm_MayersBC_kolmogorov_le_of_binary
 -- name    : MayersBC.kolmogorov_le_of_binary
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T15:57:25.485798+00:00
 -- url     : https://prove2.me/theorems/0e59cba3-de0a-48b0-9056-169ad1331a22
 -- title:

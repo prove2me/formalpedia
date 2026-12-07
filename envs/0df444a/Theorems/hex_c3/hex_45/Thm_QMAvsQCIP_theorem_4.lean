@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c3.hex_45.Thm_QMAvsQCIP_theorem_4
 -- name    : QMAvsQCIP.theorem_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T02:49:24.816855+00:00
 -- url     : https://prove2.me/theorems/c345370e-911e-43da-972f-0d260412b370
 -- title:

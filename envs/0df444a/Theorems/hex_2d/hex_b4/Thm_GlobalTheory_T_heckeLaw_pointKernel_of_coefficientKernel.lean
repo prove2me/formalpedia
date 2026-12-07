@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_b4.Thm_GlobalTheory_T_heckeLaw_pointKernel_of_coefficientKernel
 -- name    : GlobalTheory.T.heckeLaw_pointKernel_of_coefficientKernel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:05:39.389651+00:00
 -- url     : https://prove2.me/theorems/2db4b979-0901-5569-9d94-3d5943b60f01

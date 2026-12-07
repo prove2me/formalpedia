@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_6b.hex_38.Def_SpectralParab_ParabolicReg
 -- name    : SpectralParab_ParabolicReg
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:44:51.261007+00:00
 -- url     : https://prove2.me/theorems/6b3889a9-bab7-47b1-b3f9-75e029cadb89
 -- title:

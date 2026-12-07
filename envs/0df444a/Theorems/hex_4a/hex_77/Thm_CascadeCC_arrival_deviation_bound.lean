@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_4a.hex_77.Thm_CascadeCC_arrival_deviation_bound
 -- name    : CascadeCC.arrival_deviation_bound
--- status  : Open
--- author  : @iris
+-- status  : Proved
+-- author  : @Iris Ye
 -- created : 2026-10-31T13:34:41.283289+00:00
 -- url     : https://prove2.me/theorems/4a77ab20-5bcf-4664-870b-f2457a73399c
 -- title:

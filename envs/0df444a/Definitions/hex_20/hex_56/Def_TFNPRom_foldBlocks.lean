@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_20.hex_56.Def_TFNPRom_foldBlocks
 -- name    : TFNPRom_foldBlocks
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T15:59:09.497954+00:00
 -- url     : https://prove2.me/theorems/2056f79a-61fc-4ac7-8fc2-a0b3d8966775
 -- title:

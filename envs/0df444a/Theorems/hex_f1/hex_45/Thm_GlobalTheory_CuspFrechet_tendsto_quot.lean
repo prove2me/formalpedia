@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_45.Thm_GlobalTheory_CuspFrechet_tendsto_quot
 -- name    : GlobalTheory.CuspFrechet.tendsto_quot
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T06:19:37.979834+00:00
 -- url     : https://prove2.me/theorems/f1455743-9b34-5f15-b9a9-7b33cef2a146

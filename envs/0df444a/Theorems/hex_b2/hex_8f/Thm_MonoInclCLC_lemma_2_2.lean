@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_b2.hex_8f.Thm_MonoInclCLC_lemma_2_2
 -- name    : MonoInclCLC.lemma_2_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:20:07.960014+00:00
 -- url     : https://prove2.me/theorems/b28f2376-b7ce-4f03-b6e6-cc2c071b5cc3
 -- title:

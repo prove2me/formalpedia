@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_73.hex_b1.Def_LowRankMEG_epsSchedule
 -- name    : LowRankMEG_epsSchedule
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:49:20.859857+00:00
 -- url     : https://prove2.me/theorems/73b12ae9-b419-46ca-8cac-613dafbb36c6
 -- title:

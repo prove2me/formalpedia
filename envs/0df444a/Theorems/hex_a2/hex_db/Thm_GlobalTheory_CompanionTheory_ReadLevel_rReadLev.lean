@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_db.Thm_GlobalTheory_CompanionTheory_ReadLevel_rReadLev
 -- name    : GlobalTheory.CompanionTheory.ReadLevel.rReadLev
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T07:28:59.991596+00:00
 -- url     : https://prove2.me/theorems/a2dbc798-45a8-5e31-b6fa-43c19fb7b9fe

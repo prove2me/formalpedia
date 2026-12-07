@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_73.Thm_ReciprocityTheory_DiscreteGroups_LocalClassField_IsRecip_unique
 -- name    : ReciprocityTheory.DiscreteGroups.LocalClassField.IsRecip.unique
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T00:36:44.383518+00:00
 -- url     : https://prove2.me/theorems/fc737c0c-ac75-5752-99cd-0e1fe6fdaa33

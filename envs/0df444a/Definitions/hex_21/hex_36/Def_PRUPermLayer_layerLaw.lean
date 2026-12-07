@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_21.hex_36.Def_PRUPermLayer_layerLaw
 -- name    : PRUPermLayer_layerLaw
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T07:28:20.788846+00:00
 -- url     : https://prove2.me/theorems/2136f4a9-ba7e-4c65-9581-8ada5088f7bc
 -- title:

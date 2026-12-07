@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_42.hex_8f.Def_GroupIsoPoly_encQFTI
 -- name    : GroupIsoPoly_encQFTI
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T02:55:12.845565+00:00
 -- url     : https://prove2.me/theorems/428feefb-50bc-4d07-a7b1-5d984507bef4
 -- title:

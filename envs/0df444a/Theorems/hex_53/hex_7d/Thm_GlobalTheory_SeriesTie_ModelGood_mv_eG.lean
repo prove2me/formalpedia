@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_7d.Thm_GlobalTheory_SeriesTie_ModelGood_mv_eG
 -- name    : GlobalTheory.SeriesTie.ModelGood.mv_eG
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:57:36.016812+00:00
 -- url     : https://prove2.me/theorems/537d0842-2d0f-58c9-8280-5ac5c6948449

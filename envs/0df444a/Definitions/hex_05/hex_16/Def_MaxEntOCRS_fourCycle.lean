@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_05.hex_16.Def_MaxEntOCRS_fourCycle
 -- name    : MaxEntOCRS_fourCycle
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:30:38.940047+00:00
 -- url     : https://prove2.me/theorems/05163fec-7cdf-40ad-bf86-5cfdcceafc38
 -- title:

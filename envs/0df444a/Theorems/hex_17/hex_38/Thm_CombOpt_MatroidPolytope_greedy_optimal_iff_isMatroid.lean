@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_17.hex_38.Thm_CombOpt_MatroidPolytope_greedy_optimal_iff_isMatroid
 -- name    : CombOpt.MatroidPolytope.greedy_optimal_iff_isMatroid
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:09:20.546164+00:00
 -- url     : https://prove2.me/theorems/1738de6d-35c4-49ef-898a-cbe510245a37
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f3.hex_53.Def_GyoriLovasz_Supplement_LocalCond
 -- name    : GyoriLovasz_Supplement_LocalCond
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T07:13:03.158639+00:00
 -- url     : https://prove2.me/theorems/f3533f60-05a4-4c39-846d-3b541453dbce
 -- title:

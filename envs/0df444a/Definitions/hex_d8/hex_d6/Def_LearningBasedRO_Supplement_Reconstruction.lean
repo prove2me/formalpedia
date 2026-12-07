@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d8.hex_d6.Def_LearningBasedRO_Supplement_Reconstruction
 -- name    : LearningBasedRO_Supplement_Reconstruction
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-27T02:15:27.821808+00:00
 -- url     : https://prove2.me/theorems/d8d640da-81a9-403e-9557-b973584eac67
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5f.hex_fe.Def_TractableComposite_stairVtx
 -- name    : TractableComposite_stairVtx
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:50:40.842048+00:00
 -- url     : https://prove2.me/theorems/5ffe2b9f-0412-4870-bdbf-164a8ddc4703
 -- title:

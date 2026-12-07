@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a1.hex_f9.Def_ApproxVI_Xl
 -- name    : ApproxVI_Xl
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:15:07.615302+00:00
 -- url     : https://prove2.me/theorems/a1f90eaa-a3d5-476a-a4e9-61155753efa5
 -- title:

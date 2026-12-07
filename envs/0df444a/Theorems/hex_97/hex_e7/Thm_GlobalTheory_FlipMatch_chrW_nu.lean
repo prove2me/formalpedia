@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_e7.Thm_GlobalTheory_FlipMatch_chrW_nu
 -- name    : GlobalTheory.FlipMatch.chrW_nu
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:37:16.084731+00:00
 -- url     : https://prove2.me/theorems/97e74cbb-6930-55ad-83f5-4f236d9d9e3b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_0e.Thm_GlobalTheory_LiftLowerLoc_form_eq_zero
 -- name    : GlobalTheory.LiftLowerLoc.form_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T04:12:49.12183+00:00
 -- url     : https://prove2.me/theorems/2a0e2e81-6f45-5cf3-b75f-e73fba2462aa

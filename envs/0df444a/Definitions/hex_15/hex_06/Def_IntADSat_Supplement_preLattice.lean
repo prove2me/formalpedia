@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_15.hex_06.Def_IntADSat_Supplement_preLattice
 -- name    : IntADSat_Supplement_preLattice
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T08:50:35.988866+00:00
 -- url     : https://prove2.me/theorems/150607d2-3c02-46fa-983b-7a3323f95c12
 -- title:

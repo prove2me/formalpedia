@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_d6.hex_d4.Thm_SharpConsist_eq_5_10_reference_valid
 -- name    : SharpConsist.eq_5_10_reference_valid
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T12:13:58.698431+00:00
 -- url     : https://prove2.me/theorems/d6d4139f-306f-4587-ad21-ac56cdb1a5e1
 -- title:

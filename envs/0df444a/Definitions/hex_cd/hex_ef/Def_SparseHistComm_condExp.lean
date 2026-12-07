@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_cd.hex_ef.Def_SparseHistComm_condExp
 -- name    : SparseHistComm_condExp
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:37:21.642037+00:00
 -- url     : https://prove2.me/theorems/cdef6202-ef1b-412b-b116-391dc1194fbd
 -- title:

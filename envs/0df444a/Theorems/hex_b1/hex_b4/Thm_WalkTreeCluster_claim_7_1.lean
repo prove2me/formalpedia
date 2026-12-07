@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_b1.hex_b4.Thm_WalkTreeCluster_claim_7_1
 -- name    : WalkTreeCluster.claim_7_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T07:54:26.872346+00:00
 -- url     : https://prove2.me/theorems/b1b41257-94e7-4dfd-9268-dd559dda4250
 -- title:

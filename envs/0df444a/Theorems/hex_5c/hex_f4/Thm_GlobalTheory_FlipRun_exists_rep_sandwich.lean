@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_f4.Thm_GlobalTheory_FlipRun_exists_rep_sandwich
 -- name    : GlobalTheory.FlipRun.exists_rep_sandwich
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T04:35:23.992732+00:00
 -- url     : https://prove2.me/theorems/5cf48e92-29df-50a5-b672-37e0e3d88ad3

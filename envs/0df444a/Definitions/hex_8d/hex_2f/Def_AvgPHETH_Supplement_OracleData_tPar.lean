@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_8d.hex_2f.Def_AvgPHETH_Supplement_OracleData_tPar
 -- name    : AvgPHETH_Supplement_OracleData_tPar
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-22T04:46:23.845783+00:00
 -- url     : https://prove2.me/theorems/8d2f77ca-2a40-4bf2-a882-a0fae471885a
 -- title:

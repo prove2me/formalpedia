@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b9.hex_cc.Def_BauerleRiederMDP_LQ_Supplement_CIRandom_wealth
 -- name    : BauerleRiederMDP_LQ_Supplement_CIRandom_wealth
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-26T23:04:09.592522+00:00
 -- url     : https://prove2.me/theorems/b9cc20ed-9ce8-5b90-9ec2-d66a951baa0a
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_f6.Thm_UpperTheory_V_Ws_H5_TwCh_one
 -- name    : UpperTheory.V.Ws.H5.TwCh.one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:39:52.567321+00:00
 -- url     : https://prove2.me/theorems/87f6e047-a49c-5c13-b6b2-765641d533db

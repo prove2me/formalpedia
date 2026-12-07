@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_43.Thm_PositivityTheory_AdelicQuotientData_TransformEmbeddingBlocks_mir_ratGL
 -- name    : PositivityTheory.AdelicQuotientData.TransformEmbeddingBlocks.mir_ratGL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:27:56.04408+00:00
 -- url     : https://prove2.me/theorems/c14333aa-e1ae-5a87-aaaa-cc935b290a45

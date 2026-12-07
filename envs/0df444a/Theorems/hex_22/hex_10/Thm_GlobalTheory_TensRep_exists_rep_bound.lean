@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_10.Thm_GlobalTheory_TensRep_exists_rep_bound
 -- name    : GlobalTheory.TensRep.exists_rep_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:12:01.949909+00:00
 -- url     : https://prove2.me/theorems/2210c320-7e35-5c7a-b885-e376f984e45c

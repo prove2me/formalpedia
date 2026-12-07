@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_78.hex_d5.Def_CubicProductLB_HasMultilinearDegLE
 -- name    : CubicProductLB_HasMultilinearDegLE
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:14:03.86226+00:00
 -- url     : https://prove2.me/theorems/78d53256-1b40-438b-a785-c231aebec4be
 -- title:

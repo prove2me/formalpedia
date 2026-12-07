@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_e5.hex_e1.Thm_RelDecoding_Supplement_theorem_6_3
 -- name    : RelDecoding.Supplement.theorem_6_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T14:16:50.791753+00:00
 -- url     : https://prove2.me/theorems/e5e18477-c57d-4864-935c-fe5d2e86b0f8
 -- title:

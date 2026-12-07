@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_6f.hex_85.Thm_PerfCorrMSQ_eq_6_25
 -- name    : PerfCorrMSQ.eq_6_25
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:41:39.945135+00:00
 -- url     : https://prove2.me/theorems/6f85e126-7915-4199-8a0b-ec2ccf4325ed
 -- title:

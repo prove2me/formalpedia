@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_5a.hex_67.Thm_TwoBoxMemory_eq_B16_auxiliary_saddle
 -- name    : TwoBoxMemory.eq_B16_auxiliary_saddle
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T11:36:44.685256+00:00
 -- url     : https://prove2.me/theorems/5a675a03-5ccb-4d2c-87c9-cc4b62b7ff27
 -- title:

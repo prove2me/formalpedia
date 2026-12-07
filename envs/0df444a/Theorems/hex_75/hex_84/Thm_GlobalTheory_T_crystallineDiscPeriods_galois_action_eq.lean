@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_84.Thm_GlobalTheory_T_crystallineDiscPeriods_galois_action_eq
 -- name    : GlobalTheory.T.crystallineDiscPeriods_galois_action_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T04:59:01.218812+00:00
 -- url     : https://prove2.me/theorems/758480d6-fa0c-569c-a72e-548f51a34100

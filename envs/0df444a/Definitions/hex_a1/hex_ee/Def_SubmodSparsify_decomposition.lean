@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a1.hex_ee.Def_SubmodSparsify_decomposition
 -- name    : SubmodSparsify_decomposition
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:22:18.799371+00:00
 -- url     : https://prove2.me/theorems/a1ee1d66-4fa1-4a9b-962b-642b22d4c1f8
 -- title:

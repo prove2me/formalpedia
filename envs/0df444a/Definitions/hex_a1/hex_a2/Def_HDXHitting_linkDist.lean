@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a1.hex_a2.Def_HDXHitting_linkDist
 -- name    : HDXHitting_linkDist
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T17:56:48.965937+00:00
 -- url     : https://prove2.me/theorems/a1a204db-2bbf-4716-a4f0-a114abe2bba7
 -- title:

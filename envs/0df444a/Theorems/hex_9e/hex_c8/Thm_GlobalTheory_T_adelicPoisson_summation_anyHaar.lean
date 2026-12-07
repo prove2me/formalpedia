@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_c8.Thm_GlobalTheory_T_adelicPoisson_summation_anyHaar
 -- name    : GlobalTheory.T.adelicPoisson_summation_anyHaar
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-05T19:05:53.799834+00:00
 -- url     : https://prove2.me/theorems/9ec8ffb0-dd0a-5734-a9e0-75e57e7a8bd6

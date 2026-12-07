@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_69.hex_b7.Thm_OptLocalHamSim_theorem_16
 -- name    : OptLocalHamSim.theorem_16
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:35:15.761197+00:00
 -- url     : https://prove2.me/theorems/69b72c3a-ba8d-454b-bc5b-46a21397cac3
 -- title:

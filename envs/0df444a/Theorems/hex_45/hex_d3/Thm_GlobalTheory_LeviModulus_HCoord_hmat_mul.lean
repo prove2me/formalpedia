@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_d3.Thm_GlobalTheory_LeviModulus_HCoord_hmat_mul
 -- name    : GlobalTheory.LeviModulus.HCoord.hmat_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T00:43:49.183314+00:00
 -- url     : https://prove2.me/theorems/45d32d6e-3d32-5d8b-9569-df064a9e689d

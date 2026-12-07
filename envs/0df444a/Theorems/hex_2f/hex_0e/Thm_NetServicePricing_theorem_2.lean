@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_2f.hex_0e.Thm_NetServicePricing_theorem_2
 -- name    : NetServicePricing.theorem_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:40:14.732988+00:00
 -- url     : https://prove2.me/theorems/2f0e5fee-f40f-4c7f-ba6e-20d1f78a0b83
 -- title:

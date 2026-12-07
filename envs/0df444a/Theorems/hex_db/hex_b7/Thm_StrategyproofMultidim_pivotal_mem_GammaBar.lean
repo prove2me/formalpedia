@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_db.hex_b7.Thm_StrategyproofMultidim_pivotal_mem_GammaBar
 -- name    : StrategyproofMultidim.pivotal_mem_GammaBar
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:14:32.008988+00:00
 -- url     : https://prove2.me/theorems/dbb71ac6-51d8-4a97-98e5-704b7bee45c5
 -- title:

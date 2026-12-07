@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0e.hex_f0.Def_LowDimMeanEst_Fact49
 -- name    : LowDimMeanEst_Fact49
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T04:44:27.663954+00:00
 -- url     : https://prove2.me/theorems/0ef0589e-1beb-45b1-a77d-0c0f1cd42792
 -- title:

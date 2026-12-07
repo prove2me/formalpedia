@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f9.hex_10.Def_PacingComplexity_encGame
 -- name    : PacingComplexity_encGame
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T13:27:15.693717+00:00
 -- url     : https://prove2.me/theorems/f9104921-1324-43ca-a832-53457145f0bd
 -- title:

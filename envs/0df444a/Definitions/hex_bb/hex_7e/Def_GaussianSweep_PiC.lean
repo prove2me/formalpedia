@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_bb.hex_7e.Def_GaussianSweep_PiC
 -- name    : GaussianSweep_PiC
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T07:53:07.756692+00:00
 -- url     : https://prove2.me/theorems/bb7e3227-a9ad-462a-9578-8c9d57f85c75
 -- title:

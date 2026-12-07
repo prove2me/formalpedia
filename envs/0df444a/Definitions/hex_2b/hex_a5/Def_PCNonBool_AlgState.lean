@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_2b.hex_a5.Def_PCNonBool_AlgState
 -- name    : PCNonBool_AlgState
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T11:29:02.14802+00:00
 -- url     : https://prove2.me/theorems/2ba5bf4a-d2b4-4797-83a3-591bc9678d02
 -- title:

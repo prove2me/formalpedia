@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_64.hex_db.Def_DepthOneQExp_blockElem
 -- name    : DepthOneQExp_blockElem
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T02:44:07.386059+00:00
 -- url     : https://prove2.me/theorems/64db740c-6044-4d94-b4c6-25827a80ca70
 -- title:

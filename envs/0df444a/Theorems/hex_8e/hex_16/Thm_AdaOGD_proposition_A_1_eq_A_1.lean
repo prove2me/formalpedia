@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_8e.hex_16.Thm_AdaOGD_proposition_A_1_eq_A_1
 -- name    : AdaOGD.proposition_A_1_eq_A_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:20:32.242982+00:00
 -- url     : https://prove2.me/theorems/8e16b4e6-5755-47dc-9555-b76302f270ec
 -- title:

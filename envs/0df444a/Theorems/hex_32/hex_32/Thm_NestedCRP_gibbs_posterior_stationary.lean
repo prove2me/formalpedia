@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_32.hex_32.Thm_NestedCRP_gibbs_posterior_stationary
 -- name    : NestedCRP.gibbs_posterior_stationary
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:31:07.589501+00:00
 -- url     : https://prove2.me/theorems/32321b3d-566c-4041-abfd-0549b5f537d5
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_53.Thm_GlobalTheory_T_projectiveLine_to_abelianVariety_const
 -- name    : GlobalTheory.T.projectiveLine_to_abelianVariety_const
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:08:16.341797+00:00
 -- url     : https://prove2.me/theorems/6053c7c0-9b80-54cd-b30e-4911c4b85f6f

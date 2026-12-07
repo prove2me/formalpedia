@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_9f.Thm_GlobalTheory_T_heisenberg_finite_adelic_irreducible
 -- name    : GlobalTheory.T.heisenberg_finite_adelic_irreducible
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:06:31.183025+00:00
 -- url     : https://prove2.me/theorems/399fe913-8a89-5d87-8767-5153ae7bca68

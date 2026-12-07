@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_83.hex_a5.Def_GenSort_distPred
 -- name    : GenSort_distPred
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T03:25:49.759594+00:00
 -- url     : https://prove2.me/theorems/83a5846f-8acc-4cf7-a80f-6df941d776dc
 -- title:

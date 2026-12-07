@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e9.hex_49.Def_ConstrSOSP_InColumns
 -- name    : ConstrSOSP_InColumns
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T21:02:01.586755+00:00
 -- url     : https://prove2.me/theorems/e94962f6-9099-46a6-ba72-2960564cc622
 -- title:

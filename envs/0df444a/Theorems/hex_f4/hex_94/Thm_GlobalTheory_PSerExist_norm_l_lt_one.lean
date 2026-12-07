@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_94.Thm_GlobalTheory_PSerExist_norm_l_lt_one
 -- name    : GlobalTheory.PSerExist.norm_l_lt_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:59:50.856526+00:00
 -- url     : https://prove2.me/theorems/f4942501-ba71-5084-88c8-0585e4db4deb

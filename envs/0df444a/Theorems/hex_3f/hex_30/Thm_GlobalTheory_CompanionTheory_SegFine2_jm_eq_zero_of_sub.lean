@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_30.Thm_GlobalTheory_CompanionTheory_SegFine2_jm_eq_zero_of_sub
 -- name    : GlobalTheory.CompanionTheory.SegFine2.jm_eq_zero_of_sub
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:25:49.910607+00:00
 -- url     : https://prove2.me/theorems/3f30b6a5-8cca-54b6-8ae5-815e6b4691e2

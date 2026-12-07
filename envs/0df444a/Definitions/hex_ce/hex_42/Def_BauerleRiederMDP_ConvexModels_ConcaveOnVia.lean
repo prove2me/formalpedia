@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ce.hex_42.Def_BauerleRiederMDP_ConvexModels_ConcaveOnVia
 -- name    : BauerleRiederMDP_ConvexModels_ConcaveOnVia
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:22:48.554906+00:00
 -- url     : https://prove2.me/theorems/ce424938-971c-4a5a-84b8-b15b401be940
 -- title:

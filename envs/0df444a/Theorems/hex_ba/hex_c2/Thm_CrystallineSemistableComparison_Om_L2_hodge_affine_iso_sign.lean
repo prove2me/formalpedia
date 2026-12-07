@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_c2.Thm_CrystallineSemistableComparison_Om_L2_hodge_affine_iso_sign
 -- name    : CrystallineSemistableComparison.Om.L2.hodge_affine_iso_sign
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T06:37:19.254754+00:00
 -- url     : https://prove2.me/theorems/bac280a5-fc39-5258-a763-0e87c8e8ebd5

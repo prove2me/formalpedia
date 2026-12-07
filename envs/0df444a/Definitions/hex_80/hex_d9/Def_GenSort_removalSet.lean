@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_80.hex_d9.Def_GenSort_removalSet
 -- name    : GenSort_removalSet
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T03:27:06.728687+00:00
 -- url     : https://prove2.me/theorems/80d9043f-22f4-4371-91f8-6db872e2f23d
 -- title:

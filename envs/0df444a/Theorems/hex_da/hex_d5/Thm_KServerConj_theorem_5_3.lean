@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_da.hex_d5.Thm_KServerConj_theorem_5_3
 -- name    : KServerConj.theorem_5_3
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:51:33.441902+00:00
 -- url     : https://prove2.me/theorems/dad5abde-f509-47e1-b74a-c46363d576a2
 -- title:

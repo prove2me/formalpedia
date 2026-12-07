@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b7.hex_92.Def_BorderDiffEq_ABP
 -- name    : BorderDiffEq_ABP
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T22:26:14.519195+00:00
 -- url     : https://prove2.me/theorems/b7923308-81a0-47ab-90b5-690320d5558b
 -- title:

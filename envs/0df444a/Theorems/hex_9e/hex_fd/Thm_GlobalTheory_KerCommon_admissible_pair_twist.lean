@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_fd.Thm_GlobalTheory_KerCommon_admissible_pair_twist
 -- name    : GlobalTheory.KerCommon.admissible_pair_twist
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:40:54.263481+00:00
 -- url     : https://prove2.me/theorems/9efd5972-ad84-5229-8a3c-1c9487233268

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_1c.hex_48.Def_MultitaskContracts_Instance_standAlone
 -- name    : MultitaskContracts_Instance_standAlone
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T22:32:32.256789+00:00
 -- url     : https://prove2.me/theorems/1c48cb8b-93c8-4f41-acb1-b857159c235b
 -- title:

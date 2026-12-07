@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f0.hex_b7.Def_TermCycDich_IsOrderedCrossing
 -- name    : TermCycDich_IsOrderedCrossing
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T21:42:44.446652+00:00
 -- url     : https://prove2.me/theorems/f0b7b6b5-c253-4caf-b81f-0c83887da394
 -- title:

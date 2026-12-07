@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_6f.Thm_GlobalTheory_CompanionTheory_LocalSignInert_restr_coe
 -- name    : GlobalTheory.CompanionTheory.LocalSignInert.restr_coe
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:05:49.322396+00:00
 -- url     : https://prove2.me/theorems/d36f8a34-30ad-516f-8f8f-53a86c9e0c84

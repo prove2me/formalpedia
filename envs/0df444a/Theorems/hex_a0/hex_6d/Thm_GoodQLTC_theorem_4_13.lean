@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_a0.hex_6d.Thm_GoodQLTC_theorem_4_13
 -- name    : GoodQLTC.theorem_4_13
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T07:58:42.945003+00:00
 -- url     : https://prove2.me/theorems/a06d61c4-f1a4-4a5c-b315-2643db71a540
 -- title:

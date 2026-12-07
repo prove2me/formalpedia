@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_ab.Thm_GlobalTheory_CompanionTheory_DiscriminantUnit_exists_of_conj_eq
 -- name    : GlobalTheory.CompanionTheory.DiscriminantUnit.exists_of_conj_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:25:24.831314+00:00
 -- url     : https://prove2.me/theorems/7babbcc5-f132-5b8a-b5df-f6f56e69d024

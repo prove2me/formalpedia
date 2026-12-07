@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_13.hex_8b.Def_LovaszECCKernel_IsClusterGraph
 -- name    : LovaszECCKernel_IsClusterGraph
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:54:46.450852+00:00
 -- url     : https://prove2.me/theorems/138bfa3e-bc94-419a-af4b-0d8777db97af
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_52.Thm_GlobalTheory_PlaneLevi_smul_vecMulVec_mulVec
 -- name    : GlobalTheory.PlaneLevi.smul_vecMulVec_mulVec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:50:20.200131+00:00
 -- url     : https://prove2.me/theorems/5d522d19-7208-517f-a412-892350fddf5b

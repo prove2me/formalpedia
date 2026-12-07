@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_60.Thm_GlobalTheory_TowU_isUSplitting_of_isOp
 -- name    : GlobalTheory.TowU.isUSplitting_of_isOp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T00:49:44.96902+00:00
 -- url     : https://prove2.me/theorems/d3600dd4-9d94-5e9f-bbdd-2240bc8dc1aa

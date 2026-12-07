@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_64.hex_ef.Thm_AC02Frege_proposition_4_17_approximation
 -- name    : AC02Frege.proposition_4_17_approximation
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:51:44.336432+00:00
 -- url     : https://prove2.me/theorems/64ef3971-19c1-4387-970d-168459e24b64
 -- title:

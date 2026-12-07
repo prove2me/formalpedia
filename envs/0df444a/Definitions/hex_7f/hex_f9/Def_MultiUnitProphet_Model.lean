@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7f.hex_f9.Def_MultiUnitProphet_Model
 -- name    : MultiUnitProphet_Model
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:12:20.860991+00:00
 -- url     : https://prove2.me/theorems/7ff908a4-52f1-4bd1-895d-ce6e34757b27
 -- title:

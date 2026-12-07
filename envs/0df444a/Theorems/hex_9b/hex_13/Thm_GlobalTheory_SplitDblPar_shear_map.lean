@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_13.Thm_GlobalTheory_SplitDblPar_shear_map
 -- name    : GlobalTheory.SplitDblPar.shear_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:04:43.522668+00:00
 -- url     : https://prove2.me/theorems/9b137ca2-8b4e-5718-a196-0146c24bdc11

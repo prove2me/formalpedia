@@ -67766,27 +67766,27 @@
 {"parent": "ObliviousRSP.eq_1", "child": "WildeQIT_IsDensityOperator", "via": ["solution", "statement"]}
 {"parent": "ObliviousRSP.eq_2", "child": "ObliviousRSP_IsPOVM", "via": ["solution", "statement"]}
 {"parent": "ObliviousRSP.eq_2", "child": "ObliviousRSP_bobState", "via": ["solution", "statement"]}
-{"parent": "ObliviousRSP.eq_3_randomizing", "child": "ObliviousRSP_IsGeneric", "via": ["statement"]}
-{"parent": "ObliviousRSP.eq_3_randomizing", "child": "ObliviousRSP_IsObliviousRSP", "via": ["statement"]}
-{"parent": "ObliviousRSP.eq_3_randomizing", "child": "ObliviousRSP_IsPOVM", "via": ["statement"]}
-{"parent": "ObliviousRSP.eq_3_randomizing", "child": "ObliviousRSP_bobState", "via": ["statement"]}
-{"parent": "ObliviousRSP.eq_3_randomizing", "child": "ObliviousRSP_pureState", "via": ["statement"]}
-{"parent": "ObliviousRSP.eq_3_randomizing", "child": "WildeQIT_IsDensityOperator", "via": ["statement"]}
-{"parent": "ObliviousRSP.eq_4_5_isPOVM", "child": "ObliviousRSP_IsGeneric", "via": ["statement"]}
-{"parent": "ObliviousRSP.eq_4_5_isPOVM", "child": "ObliviousRSP_IsObliviousRSP", "via": ["statement"]}
-{"parent": "ObliviousRSP.eq_4_5_isPOVM", "child": "ObliviousRSP_IsPOVM", "via": ["statement"]}
-{"parent": "ObliviousRSP.eq_4_5_isPOVM", "child": "ObliviousRSP_bobState", "via": ["statement"]}
-{"parent": "ObliviousRSP.eq_4_5_isPOVM", "child": "ObliviousRSP_povmElement", "via": ["statement"]}
-{"parent": "ObliviousRSP.eq_4_5_isPOVM", "child": "ObliviousRSP_pureState", "via": ["statement"]}
-{"parent": "ObliviousRSP.eq_4_5_isPOVM", "child": "WildeQIT_IsDensityOperator", "via": ["statement"]}
+{"parent": "ObliviousRSP.eq_3_randomizing", "child": "ObliviousRSP_IsGeneric", "via": ["solution", "statement"]}
+{"parent": "ObliviousRSP.eq_3_randomizing", "child": "ObliviousRSP_IsObliviousRSP", "via": ["solution", "statement"]}
+{"parent": "ObliviousRSP.eq_3_randomizing", "child": "ObliviousRSP_IsPOVM", "via": ["solution", "statement"]}
+{"parent": "ObliviousRSP.eq_3_randomizing", "child": "ObliviousRSP_bobState", "via": ["solution", "statement"]}
+{"parent": "ObliviousRSP.eq_3_randomizing", "child": "ObliviousRSP_pureState", "via": ["solution", "statement"]}
+{"parent": "ObliviousRSP.eq_3_randomizing", "child": "WildeQIT_IsDensityOperator", "via": ["solution", "statement"]}
+{"parent": "ObliviousRSP.eq_4_5_isPOVM", "child": "ObliviousRSP_IsGeneric", "via": ["solution", "statement"]}
+{"parent": "ObliviousRSP.eq_4_5_isPOVM", "child": "ObliviousRSP_IsObliviousRSP", "via": ["solution", "statement"]}
+{"parent": "ObliviousRSP.eq_4_5_isPOVM", "child": "ObliviousRSP_IsPOVM", "via": ["solution", "statement"]}
+{"parent": "ObliviousRSP.eq_4_5_isPOVM", "child": "ObliviousRSP_bobState", "via": ["solution", "statement"]}
+{"parent": "ObliviousRSP.eq_4_5_isPOVM", "child": "ObliviousRSP_povmElement", "via": ["solution", "statement"]}
+{"parent": "ObliviousRSP.eq_4_5_isPOVM", "child": "ObliviousRSP_pureState", "via": ["solution", "statement"]}
+{"parent": "ObliviousRSP.eq_4_5_isPOVM", "child": "WildeQIT_IsDensityOperator", "via": ["solution", "statement"]}
 {"parent": "ObliviousRSP.eq_6_8", "child": "ObliviousRSP_modifiedBobState", "via": ["solution", "statement"]}
-{"parent": "ObliviousRSP.eq_9_13", "child": "ObliviousRSP_IsObliviousRSP", "via": ["statement"]}
-{"parent": "ObliviousRSP.eq_9_13", "child": "ObliviousRSP_IsPOVM", "via": ["statement"]}
-{"parent": "ObliviousRSP.eq_9_13", "child": "ObliviousRSP_bobState", "via": ["statement"]}
-{"parent": "ObliviousRSP.eq_9_13", "child": "ObliviousRSP_modifiedBobState", "via": ["statement"]}
-{"parent": "ObliviousRSP.eq_9_13", "child": "ObliviousRSP_povmElement", "via": ["statement"]}
-{"parent": "ObliviousRSP.eq_9_13", "child": "ObliviousRSP_pureState", "via": ["statement"]}
-{"parent": "ObliviousRSP.eq_9_13", "child": "WildeQIT_IsDensityOperator", "via": ["statement"]}
+{"parent": "ObliviousRSP.eq_9_13", "child": "ObliviousRSP_IsObliviousRSP", "via": ["solution", "statement"]}
+{"parent": "ObliviousRSP.eq_9_13", "child": "ObliviousRSP_IsPOVM", "via": ["solution", "statement"]}
+{"parent": "ObliviousRSP.eq_9_13", "child": "ObliviousRSP_bobState", "via": ["solution", "statement"]}
+{"parent": "ObliviousRSP.eq_9_13", "child": "ObliviousRSP_modifiedBobState", "via": ["solution", "statement"]}
+{"parent": "ObliviousRSP.eq_9_13", "child": "ObliviousRSP_povmElement", "via": ["solution", "statement"]}
+{"parent": "ObliviousRSP.eq_9_13", "child": "ObliviousRSP_pureState", "via": ["solution", "statement"]}
+{"parent": "ObliviousRSP.eq_9_13", "child": "WildeQIT_IsDensityOperator", "via": ["solution", "statement"]}
 {"parent": "ObliviousRSP.main_result", "child": "ObliviousRSP_IsGeneric", "via": ["statement"]}
 {"parent": "ObliviousRSP.main_result", "child": "ObliviousRSP_IsObliviousRSP", "via": ["statement"]}
 {"parent": "ObliviousRSP.main_result", "child": "ObliviousRSP_IsPOVM", "via": ["statement"]}
@@ -75622,7 +75622,7 @@
 {"parent": "OncePaid.Sparse.eq_4_2", "child": "OncePaid_Sparse_ForcedRun", "via": ["statement"]}
 {"parent": "OncePaid.Sparse.eq_4_2", "child": "OncePaid_Sparse_LPS", "via": ["statement"]}
 {"parent": "OncePaid.Sparse.eq_4_2", "child": "OncePaid_Sparse_OncePaid", "via": ["statement"]}
-{"parent": "OncePaid.Sparse.eq_A_2", "child": "OncePaid_Sparse_BipHost", "via": ["statement"]}
+{"parent": "OncePaid.Sparse.eq_A_2", "child": "OncePaid_Sparse_BipHost", "via": ["solution", "statement"]}
 {"parent": "OncePaid.Sparse.eq_A_3", "child": "OncePaid_Sparse_BipHost", "via": ["statement"]}
 {"parent": "OncePaid.Sparse.lemma_3_1", "child": "OncePaid_Sparse_Circuit", "via": ["statement"]}
 {"parent": "OncePaid.Sparse.lemma_3_1", "child": "OncePaid_Sparse_Parse", "via": ["statement"]}
@@ -76065,7 +76065,7 @@
 {"parent": "OnlineBudgetAlloc.lemma_6", "child": "OnlineBudgetAlloc_inputD", "via": ["statement"]}
 {"parent": "OnlineBudgetAlloc.lemma_6", "child": "OnlineBudgetAlloc_revenue", "via": ["statement"]}
 {"parent": "OnlineBudgetAlloc.lemma_6", "child": "OnlineBudgetAlloc_vcap", "via": ["statement"]}
-{"parent": "OnlineBudgetAlloc.lemma_7", "child": "OnlineBudgetAlloc_Fpot", "via": ["statement"]}
+{"parent": "OnlineBudgetAlloc.lemma_7", "child": "OnlineBudgetAlloc_Fpot", "via": ["solution", "statement"]}
 {"parent": "OnlineBudgetAlloc.lemma_8", "child": "OnlineBudgetAlloc_DetAlg", "via": ["statement"]}
 {"parent": "OnlineBudgetAlloc.lemma_8", "child": "OnlineBudgetAlloc_Fpot", "via": ["statement"]}
 {"parent": "OnlineBudgetAlloc.lemma_8", "child": "OnlineBudgetAlloc_Hscale", "via": ["statement"]}
@@ -76749,22 +76749,22 @@
 {"parent": "OnlineLearningOCO.Winnow.theorem_3_10", "child": "OnlineLearningOCO.Winnow.eq_3_4", "via": ["solution"]}
 {"parent": "OnlineLearningOCO.Winnow.theorem_3_10", "child": "OnlineLearningOCO_Winnow_Winnow", "via": ["solution", "statement"]}
 {"parent": "OnlineLearningOCO_Agnostic_expertAlg", "child": "UnderstandingML_Online", "via": ["statement"]}
-{"parent": "OnlineMatchFrameworks.Supplement.theorem_10", "child": "OnlineMatchFrameworks_PatienceModels", "via": ["statement"]}
-{"parent": "OnlineMatchFrameworks.Supplement.theorem_10", "child": "OnlineMatchFrameworks_Supplement_ClairvoyantStar", "via": ["statement"]}
-{"parent": "OnlineMatchFrameworks.Supplement.theorem_2", "child": "OnlineMatchFrameworks_Supplement_Algorithm2", "via": ["statement"]}
-{"parent": "OnlineMatchFrameworks.Supplement.theorem_3", "child": "OnlineMatchFrameworks_Supplement_Algorithm3", "via": ["statement"]}
-{"parent": "OnlineMatchFrameworks.Supplement.theorem_4", "child": "OnlineMatchFrameworks_Supplement_Algorithm3", "via": ["statement"]}
-{"parent": "OnlineMatchFrameworks.Supplement.theorem_5", "child": "OnlineMatchFrameworks_PatienceModels", "via": ["statement"]}
-{"parent": "OnlineMatchFrameworks.Supplement.theorem_5", "child": "OnlineMatchFrameworks_StarPolicy", "via": ["statement"]}
-{"parent": "OnlineMatchFrameworks.Supplement.theorem_6", "child": "OnlineMatchFrameworks_PatienceModels", "via": ["statement"]}
-{"parent": "OnlineMatchFrameworks.Supplement.theorem_6", "child": "OnlineMatchFrameworks_Supplement_PatienceRounding", "via": ["statement"]}
-{"parent": "OnlineMatchFrameworks.Supplement.theorem_7", "child": "OnlineMatchFrameworks_Supplement_ItemArrivalAlgorithm", "via": ["statement"]}
-{"parent": "OnlineMatchFrameworks.Supplement.theorem_8", "child": "OnlineMatchFrameworks_Offline", "via": ["statement"]}
-{"parent": "OnlineMatchFrameworks.Supplement.theorem_8", "child": "OnlineMatchFrameworks_PatienceModels", "via": ["statement"]}
-{"parent": "OnlineMatchFrameworks.Supplement.theorem_8", "child": "OnlineMatchFrameworks_Supplement_StandardLP", "via": ["statement"]}
-{"parent": "OnlineMatchFrameworks.Supplement.theorem_9", "child": "OnlineMatchFrameworks_Offline", "via": ["statement"]}
-{"parent": "OnlineMatchFrameworks.Supplement.theorem_9", "child": "OnlineMatchFrameworks_PatienceModels", "via": ["statement"]}
-{"parent": "OnlineMatchFrameworks.Supplement.theorem_9", "child": "OnlineMatchFrameworks_Supplement_SimpleGreedy", "via": ["statement"]}
+{"parent": "OnlineMatchFrameworks.Supplement.theorem_10", "child": "OnlineMatchFrameworks_PatienceModels", "via": ["solution", "statement"]}
+{"parent": "OnlineMatchFrameworks.Supplement.theorem_10", "child": "OnlineMatchFrameworks_Supplement_ClairvoyantStar", "via": ["solution", "statement"]}
+{"parent": "OnlineMatchFrameworks.Supplement.theorem_2", "child": "OnlineMatchFrameworks_Supplement_Algorithm2", "via": ["solution", "statement"]}
+{"parent": "OnlineMatchFrameworks.Supplement.theorem_3", "child": "OnlineMatchFrameworks_Supplement_Algorithm3", "via": ["solution", "statement"]}
+{"parent": "OnlineMatchFrameworks.Supplement.theorem_4", "child": "OnlineMatchFrameworks_Supplement_Algorithm3", "via": ["solution", "statement"]}
+{"parent": "OnlineMatchFrameworks.Supplement.theorem_5", "child": "OnlineMatchFrameworks_PatienceModels", "via": ["solution", "statement"]}
+{"parent": "OnlineMatchFrameworks.Supplement.theorem_5", "child": "OnlineMatchFrameworks_StarPolicy", "via": ["solution", "statement"]}
+{"parent": "OnlineMatchFrameworks.Supplement.theorem_6", "child": "OnlineMatchFrameworks_PatienceModels", "via": ["solution", "statement"]}
+{"parent": "OnlineMatchFrameworks.Supplement.theorem_6", "child": "OnlineMatchFrameworks_Supplement_PatienceRounding", "via": ["solution", "statement"]}
+{"parent": "OnlineMatchFrameworks.Supplement.theorem_7", "child": "OnlineMatchFrameworks_Supplement_ItemArrivalAlgorithm", "via": ["solution", "statement"]}
+{"parent": "OnlineMatchFrameworks.Supplement.theorem_8", "child": "OnlineMatchFrameworks_Offline", "via": ["solution", "statement"]}
+{"parent": "OnlineMatchFrameworks.Supplement.theorem_8", "child": "OnlineMatchFrameworks_PatienceModels", "via": ["solution", "statement"]}
+{"parent": "OnlineMatchFrameworks.Supplement.theorem_8", "child": "OnlineMatchFrameworks_Supplement_StandardLP", "via": ["solution", "statement"]}
+{"parent": "OnlineMatchFrameworks.Supplement.theorem_9", "child": "OnlineMatchFrameworks_Offline", "via": ["solution", "statement"]}
+{"parent": "OnlineMatchFrameworks.Supplement.theorem_9", "child": "OnlineMatchFrameworks_PatienceModels", "via": ["solution", "statement"]}
+{"parent": "OnlineMatchFrameworks.Supplement.theorem_9", "child": "OnlineMatchFrameworks_Supplement_SimpleGreedy", "via": ["solution", "statement"]}
 {"parent": "OnlineMatchFrameworks.arrival_bound", "child": "OnlineMatchFrameworks_BlackBox", "via": ["statement"]}
 {"parent": "OnlineMatchFrameworks.charge_le_alg", "child": "OnlineMatchFrameworks_Charge", "via": ["statement"]}
 {"parent": "OnlineMatchFrameworks.half_kappa_objective_le_charge", "child": "OnlineMatchFrameworks_Charge", "via": ["statement"]}
@@ -77107,11 +77107,11 @@
 {"parent": "OnlineReviewPricing.critical_time_scales", "child": "OnlineReviewPricing_IsStaticOptimum", "via": ["statement"]}
 {"parent": "OnlineReviewPricing.critical_time_scales", "child": "OnlineReviewPricing_fixedValue", "via": ["statement"]}
 {"parent": "OnlineReviewPricing.critical_time_scales", "child": "OnlineReviewPricing_fluidValue", "via": ["statement"]}
-{"parent": "OnlineReviewPricing.demand_coordinates", "child": "OnlineReviewPricing_IsDemandPath", "via": ["statement"]}
-{"parent": "OnlineReviewPricing.demand_coordinates", "child": "OnlineReviewPricing_IsFluidPath", "via": ["statement"]}
-{"parent": "OnlineReviewPricing.demand_coordinates", "child": "OnlineReviewPricing_demand", "via": ["statement"]}
-{"parent": "OnlineReviewPricing.demand_coordinates", "child": "OnlineReviewPricing_fluidRevenue", "via": ["statement"]}
-{"parent": "OnlineReviewPricing.demand_coordinates", "child": "OnlineReviewPricing_priceOfDemand", "via": ["statement"]}
+{"parent": "OnlineReviewPricing.demand_coordinates", "child": "OnlineReviewPricing_IsDemandPath", "via": ["solution", "statement"]}
+{"parent": "OnlineReviewPricing.demand_coordinates", "child": "OnlineReviewPricing_IsFluidPath", "via": ["solution", "statement"]}
+{"parent": "OnlineReviewPricing.demand_coordinates", "child": "OnlineReviewPricing_demand", "via": ["solution", "statement"]}
+{"parent": "OnlineReviewPricing.demand_coordinates", "child": "OnlineReviewPricing_fluidRevenue", "via": ["solution", "statement"]}
+{"parent": "OnlineReviewPricing.demand_coordinates", "child": "OnlineReviewPricing_priceOfDemand", "via": ["solution", "statement"]}
 {"parent": "OnlineReviewPricing.fixed_price_gap", "child": "OnlineReviewPricing_fixedValue", "via": ["statement"]}
 {"parent": "OnlineReviewPricing.fixed_price_gap", "child": "OnlineReviewPricing_fluidValue", "via": ["statement"]}
 {"parent": "OnlineReviewPricing.fixed_price_sales", "child": "OnlineReviewPricing_IsFluidPath", "via": ["statement"]}
@@ -77130,8 +77130,8 @@
 {"parent": "OnlineReviewPricing.ratio_limit_slow", "child": "OnlineReviewPricing_IsStaticOptimum", "via": ["statement"]}
 {"parent": "OnlineReviewPricing.ratio_limit_slow", "child": "OnlineReviewPricing_fixedValue", "via": ["statement"]}
 {"parent": "OnlineReviewPricing.ratio_limit_slow", "child": "OnlineReviewPricing_fluidValue", "via": ["statement"]}
-{"parent": "OnlineReviewPricing.root_unique", "child": "OnlineReviewPricing_IsRootOf14", "via": ["statement"]}
-{"parent": "OnlineReviewPricing.root_unique", "child": "OnlineReviewPricing_rootFunction", "via": ["statement"]}
+{"parent": "OnlineReviewPricing.root_unique", "child": "OnlineReviewPricing_IsRootOf14", "via": ["solution", "statement"]}
+{"parent": "OnlineReviewPricing.root_unique", "child": "OnlineReviewPricing_rootFunction", "via": ["solution", "statement"]}
 {"parent": "OnlineReviewPricing.theorem_1", "child": "OnlineReviewPricing_IsOptimalPath", "via": ["statement"]}
 {"parent": "OnlineReviewPricing.theorem_1", "child": "OnlineReviewPricing_IsRootOf14", "via": ["statement"]}
 {"parent": "OnlineReviewPricing.theorem_1", "child": "OnlineReviewPricing_candidatePath", "via": ["statement"]}
@@ -77162,39 +77162,39 @@
 {"parent": "OnlineReviewPricing_fluidValue", "child": "OnlineReviewPricing_fluidRevenue", "via": ["statement"]}
 {"parent": "OnlineReviewPricing_priceOfDemand", "child": "OnlineReviewPricing_postMean", "via": ["statement"]}
 {"parent": "OnlineReviewPricing_rootFunction", "child": "OnlineReviewPricing_ell", "via": ["statement"]}
-{"parent": "OnlineSaddlePoint.Supplement.lemma_3", "child": "OnlineSaddlePoint_IsConvexConcaveOn", "via": ["statement"]}
-{"parent": "OnlineSaddlePoint.Supplement.lemma_3", "child": "OnlineSaddlePoint_IsLipschitzPayoff", "via": ["statement"]}
-{"parent": "OnlineSaddlePoint.Supplement.lemma_3", "child": "OnlineSaddlePoint_Supplement_regularizedPayoff", "via": ["statement"]}
-{"parent": "OnlineSaddlePoint.Supplement.lemma_3", "child": "OnlineSaddlePoint_cumPayoff", "via": ["statement"]}
-{"parent": "OnlineSaddlePoint.Supplement.lemma_3", "child": "OnlineSaddlePoint_minimaxValue", "via": ["statement"]}
-{"parent": "OnlineSaddlePoint.Supplement.lemma_4", "child": "OnlineSaddlePoint_Supplement_negEntropy", "via": ["statement"]}
-{"parent": "OnlineSaddlePoint.Supplement.lemma_4", "child": "OnlineSaddlePoint_Supplement_restrictedSimplex", "via": ["statement"]}
-{"parent": "OnlineSaddlePoint.Supplement.lemma_5", "child": "OnlineSaddlePoint_Supplement_restrictedSimplex", "via": ["statement"]}
-{"parent": "OnlineSaddlePoint.Supplement.lemma_6", "child": "OnlineSaddlePoint_IsConvexConcaveOn", "via": ["statement"]}
-{"parent": "OnlineSaddlePoint.Supplement.lemma_6", "child": "OnlineSaddlePoint_IsLipschitzPayoff", "via": ["statement"]}
-{"parent": "OnlineSaddlePoint.Supplement.lemma_6", "child": "OnlineSaddlePoint_Supplement_restrictedSimplex", "via": ["statement"]}
-{"parent": "OnlineSaddlePoint.Supplement.lemma_6", "child": "OnlineSaddlePoint_cumPayoff", "via": ["statement"]}
-{"parent": "OnlineSaddlePoint.Supplement.lemma_6", "child": "OnlineSaddlePoint_minimaxValue", "via": ["statement"]}
-{"parent": "OnlineSaddlePoint.Supplement.theorem_2", "child": "OnlineSaddlePoint_IsConvexConcaveOn", "via": ["statement"]}
-{"parent": "OnlineSaddlePoint.Supplement.theorem_2", "child": "OnlineSaddlePoint_IsLipschitzPayoff", "via": ["statement"]}
-{"parent": "OnlineSaddlePoint.Supplement.theorem_2", "child": "OnlineSaddlePoint_IsSPFTLRun", "via": ["statement"]}
-{"parent": "OnlineSaddlePoint.Supplement.theorem_2", "child": "OnlineSaddlePoint_Supplement_regularizedPayoff", "via": ["statement"]}
-{"parent": "OnlineSaddlePoint.Supplement.theorem_2", "child": "OnlineSaddlePoint_spRegret", "via": ["statement"]}
-{"parent": "OnlineSaddlePoint.Supplement.theorem_3", "child": "OnlineSaddlePoint_IsLipschitzPayoff", "via": ["statement"]}
-{"parent": "OnlineSaddlePoint.Supplement.theorem_3", "child": "OnlineSaddlePoint_IsSPFTLRun", "via": ["statement"]}
-{"parent": "OnlineSaddlePoint.Supplement.theorem_3", "child": "OnlineSaddlePoint_Supplement_bilinearPayoff", "via": ["statement"]}
-{"parent": "OnlineSaddlePoint.Supplement.theorem_3", "child": "OnlineSaddlePoint_Supplement_entropicRegularizer", "via": ["statement"]}
-{"parent": "OnlineSaddlePoint.Supplement.theorem_3", "child": "OnlineSaddlePoint_Supplement_regularizedPayoff", "via": ["statement"]}
-{"parent": "OnlineSaddlePoint.Supplement.theorem_3", "child": "OnlineSaddlePoint_Supplement_restrictedSimplex", "via": ["statement"]}
-{"parent": "OnlineSaddlePoint.Supplement.theorem_3", "child": "OnlineSaddlePoint_spRegret", "via": ["statement"]}
+{"parent": "OnlineSaddlePoint.Supplement.lemma_3", "child": "OnlineSaddlePoint_IsConvexConcaveOn", "via": ["solution", "statement"]}
+{"parent": "OnlineSaddlePoint.Supplement.lemma_3", "child": "OnlineSaddlePoint_IsLipschitzPayoff", "via": ["solution", "statement"]}
+{"parent": "OnlineSaddlePoint.Supplement.lemma_3", "child": "OnlineSaddlePoint_Supplement_regularizedPayoff", "via": ["solution", "statement"]}
+{"parent": "OnlineSaddlePoint.Supplement.lemma_3", "child": "OnlineSaddlePoint_cumPayoff", "via": ["solution", "statement"]}
+{"parent": "OnlineSaddlePoint.Supplement.lemma_3", "child": "OnlineSaddlePoint_minimaxValue", "via": ["solution", "statement"]}
+{"parent": "OnlineSaddlePoint.Supplement.lemma_4", "child": "OnlineSaddlePoint_Supplement_negEntropy", "via": ["solution", "statement"]}
+{"parent": "OnlineSaddlePoint.Supplement.lemma_4", "child": "OnlineSaddlePoint_Supplement_restrictedSimplex", "via": ["solution", "statement"]}
+{"parent": "OnlineSaddlePoint.Supplement.lemma_5", "child": "OnlineSaddlePoint_Supplement_restrictedSimplex", "via": ["solution", "statement"]}
+{"parent": "OnlineSaddlePoint.Supplement.lemma_6", "child": "OnlineSaddlePoint_IsConvexConcaveOn", "via": ["solution", "statement"]}
+{"parent": "OnlineSaddlePoint.Supplement.lemma_6", "child": "OnlineSaddlePoint_IsLipschitzPayoff", "via": ["solution", "statement"]}
+{"parent": "OnlineSaddlePoint.Supplement.lemma_6", "child": "OnlineSaddlePoint_Supplement_restrictedSimplex", "via": ["solution", "statement"]}
+{"parent": "OnlineSaddlePoint.Supplement.lemma_6", "child": "OnlineSaddlePoint_cumPayoff", "via": ["solution", "statement"]}
+{"parent": "OnlineSaddlePoint.Supplement.lemma_6", "child": "OnlineSaddlePoint_minimaxValue", "via": ["solution", "statement"]}
+{"parent": "OnlineSaddlePoint.Supplement.theorem_2", "child": "OnlineSaddlePoint_IsConvexConcaveOn", "via": ["solution", "statement"]}
+{"parent": "OnlineSaddlePoint.Supplement.theorem_2", "child": "OnlineSaddlePoint_IsLipschitzPayoff", "via": ["solution", "statement"]}
+{"parent": "OnlineSaddlePoint.Supplement.theorem_2", "child": "OnlineSaddlePoint_IsSPFTLRun", "via": ["solution", "statement"]}
+{"parent": "OnlineSaddlePoint.Supplement.theorem_2", "child": "OnlineSaddlePoint_Supplement_regularizedPayoff", "via": ["solution", "statement"]}
+{"parent": "OnlineSaddlePoint.Supplement.theorem_2", "child": "OnlineSaddlePoint_spRegret", "via": ["solution", "statement"]}
+{"parent": "OnlineSaddlePoint.Supplement.theorem_3", "child": "OnlineSaddlePoint_IsLipschitzPayoff", "via": ["solution", "statement"]}
+{"parent": "OnlineSaddlePoint.Supplement.theorem_3", "child": "OnlineSaddlePoint_IsSPFTLRun", "via": ["solution", "statement"]}
+{"parent": "OnlineSaddlePoint.Supplement.theorem_3", "child": "OnlineSaddlePoint_Supplement_bilinearPayoff", "via": ["solution", "statement"]}
+{"parent": "OnlineSaddlePoint.Supplement.theorem_3", "child": "OnlineSaddlePoint_Supplement_entropicRegularizer", "via": ["solution", "statement"]}
+{"parent": "OnlineSaddlePoint.Supplement.theorem_3", "child": "OnlineSaddlePoint_Supplement_regularizedPayoff", "via": ["solution", "statement"]}
+{"parent": "OnlineSaddlePoint.Supplement.theorem_3", "child": "OnlineSaddlePoint_Supplement_restrictedSimplex", "via": ["solution", "statement"]}
+{"parent": "OnlineSaddlePoint.Supplement.theorem_3", "child": "OnlineSaddlePoint_spRegret", "via": ["solution", "statement"]}
 {"parent": "OnlineSaddlePoint.Supplement.theorem_4", "child": "OnlineSaddlePoint_Supplement_onePointEstimate", "via": ["solution", "statement"]}
 {"parent": "OnlineSaddlePoint.Supplement.theorem_4", "child": "OnlineSaddlePoint_Supplement_restrictedSimplex", "via": ["solution", "statement"]}
-{"parent": "OnlineSaddlePoint.Supplement.theorem_6", "child": "OnlineSaddlePoint_Supplement_IsOnlineMatrixAlgorithm", "via": ["statement"]}
-{"parent": "OnlineSaddlePoint.Supplement.theorem_6", "child": "OnlineSaddlePoint_Supplement_bilinearPayoff", "via": ["statement"]}
-{"parent": "OnlineSaddlePoint.Supplement.theorem_6", "child": "OnlineSaddlePoint_Supplement_indRegretX", "via": ["statement"]}
-{"parent": "OnlineSaddlePoint.Supplement.theorem_6", "child": "OnlineSaddlePoint_Supplement_indRegretY", "via": ["statement"]}
-{"parent": "OnlineSaddlePoint.Supplement.theorem_6", "child": "OnlineSaddlePoint_Supplement_restrictedSimplex", "via": ["statement"]}
-{"parent": "OnlineSaddlePoint.Supplement.theorem_6", "child": "OnlineSaddlePoint_spRegret", "via": ["statement"]}
+{"parent": "OnlineSaddlePoint.Supplement.theorem_6", "child": "OnlineSaddlePoint_Supplement_IsOnlineMatrixAlgorithm", "via": ["solution", "statement"]}
+{"parent": "OnlineSaddlePoint.Supplement.theorem_6", "child": "OnlineSaddlePoint_Supplement_bilinearPayoff", "via": ["solution", "statement"]}
+{"parent": "OnlineSaddlePoint.Supplement.theorem_6", "child": "OnlineSaddlePoint_Supplement_indRegretX", "via": ["solution", "statement"]}
+{"parent": "OnlineSaddlePoint.Supplement.theorem_6", "child": "OnlineSaddlePoint_Supplement_indRegretY", "via": ["solution", "statement"]}
+{"parent": "OnlineSaddlePoint.Supplement.theorem_6", "child": "OnlineSaddlePoint_Supplement_restrictedSimplex", "via": ["solution", "statement"]}
+{"parent": "OnlineSaddlePoint.Supplement.theorem_6", "child": "OnlineSaddlePoint_spRegret", "via": ["solution", "statement"]}
 {"parent": "OnlineSaddlePoint.lemma_1", "child": "OnlineSaddlePoint_IsConvexConcaveOn", "via": ["statement"]}
 {"parent": "OnlineSaddlePoint.lemma_1", "child": "OnlineSaddlePoint_IsLipschitzPayoff", "via": ["statement"]}
 {"parent": "OnlineSaddlePoint.lemma_1", "child": "OnlineSaddlePoint_IsSPFTLRun", "via": ["statement"]}
@@ -77500,10 +77500,10 @@
 {"parent": "OnlineUBSR.Supplement.lemma_3", "child": "OnlineUBSR_Supplement_Model", "via": ["statement"]}
 {"parent": "OnlineUBSR.Supplement.lemma_4", "child": "OnlineUBSR_Supplement_Model", "via": ["statement"]}
 {"parent": "OnlineUBSR.Supplement.lemma_5", "child": "OnlineUBSR_Supplement_Model", "via": ["statement"]}
-{"parent": "OnlineUBSR.Supplement.theorem_2", "child": "OnlineUBSR_Supplement_Model", "via": ["statement"]}
+{"parent": "OnlineUBSR.Supplement.theorem_2", "child": "OnlineUBSR_Supplement_Model", "via": ["solution", "statement"]}
 {"parent": "OnlineUBSR.Supplement.theorem_3", "child": "OnlineUBSR_Supplement_Model", "via": ["statement"]}
 {"parent": "OnlineUBSR.Supplement.theorem_4", "child": "OnlineUBSR_Supplement_Model", "via": ["statement"]}
-{"parent": "OnlineUBSR.Supplement.theorem_5_counterexample", "child": "OnlineUBSR_Supplement_Model", "via": ["statement"]}
+{"parent": "OnlineUBSR.Supplement.theorem_5_counterexample", "child": "OnlineUBSR_Supplement_Model", "via": ["solution", "statement"]}
 {"parent": "OnlineUBSR.Supplement.theorem_6", "child": "OnlineUBSR_Supplement_Model", "via": ["statement"]}
 {"parent": "OnlineUBSR.eq_26", "child": "OnlineUBSR.sr_is_root", "via": ["solution"]}
 {"parent": "OnlineUBSR.eq_26", "child": "OnlineUBSR_acceptanceSet", "via": ["solution", "statement"]}
@@ -79271,18 +79271,18 @@
 {"parent": "OptQJunta.corollary_4_6", "child": "OptQJunta_infl", "via": ["statement"]}
 {"parent": "OptQJunta.corollary_4_6", "child": "QAlgorithms_Defs_Query", "via": ["statement"]}
 {"parent": "OptQJunta.fact_4_4", "child": "OptQJunta_infl", "via": ["solution", "statement"]}
-{"parent": "OptQJunta.lemma_2_21", "child": "OptQJunta_IsFar", "via": ["statement"]}
-{"parent": "OptQJunta.lemma_2_21", "child": "OptQJunta_infl", "via": ["statement"]}
+{"parent": "OptQJunta.lemma_2_21", "child": "OptQJunta_IsFar", "via": ["solution", "statement"]}
+{"parent": "OptQJunta.lemma_2_21", "child": "OptQJunta_infl", "via": ["solution", "statement"]}
 {"parent": "OptQJunta.lemma_2_31", "child": "OptQJunta_SamplerAlg", "via": ["statement"]}
 {"parent": "OptQJunta.lemma_2_31", "child": "QAlgorithms_Defs_Basic", "via": ["statement"]}
 {"parent": "OptQJunta.lemma_2_33", "child": "OptQJunta_SamplerAlg", "via": ["statement"]}
 {"parent": "OptQJunta.lemma_2_33", "child": "QAlgorithms_Defs_Basic", "via": ["statement"]}
-{"parent": "OptQJunta.lemma_2_34", "child": "OptQJunta_TestsJunta", "via": ["statement"]}
-{"parent": "OptQJunta.lemma_2_34", "child": "OptQJunta_infl", "via": ["statement"]}
-{"parent": "OptQJunta.lemma_2_34", "child": "QAlgorithms_Defs_Gates", "via": ["statement"]}
-{"parent": "OptQJunta.lemma_2_34", "child": "QAlgorithms_Defs_Query", "via": ["statement"]}
-{"parent": "OptQJunta.lemma_4_3", "child": "OptQJunta_infl", "via": ["statement"]}
-{"parent": "OptQJunta.lemma_4_3", "child": "OptQJunta_nuJ", "via": ["statement"]}
+{"parent": "OptQJunta.lemma_2_34", "child": "OptQJunta_TestsJunta", "via": ["solution", "statement"]}
+{"parent": "OptQJunta.lemma_2_34", "child": "OptQJunta_infl", "via": ["solution", "statement"]}
+{"parent": "OptQJunta.lemma_2_34", "child": "QAlgorithms_Defs_Gates", "via": ["solution", "statement"]}
+{"parent": "OptQJunta.lemma_2_34", "child": "QAlgorithms_Defs_Query", "via": ["solution", "statement"]}
+{"parent": "OptQJunta.lemma_4_3", "child": "OptQJunta_infl", "via": ["solution", "statement"]}
+{"parent": "OptQJunta.lemma_4_3", "child": "OptQJunta_nuJ", "via": ["solution", "statement"]}
 {"parent": "OptQJunta.lemma_4_5", "child": "OptQJunta_TestsJunta", "via": ["statement"]}
 {"parent": "OptQJunta.lemma_4_5", "child": "OptQJunta_infl", "via": ["statement"]}
 {"parent": "OptQJunta.lemma_4_5", "child": "OptQJunta_nuJ", "via": ["statement"]}
@@ -84868,18 +84868,18 @@
 {"parent": "OrderedExperts.lemma_4", "child": "OrderedExperts_gamma", "via": ["solution", "statement"]}
 {"parent": "OrderedExperts.lemma_4", "child": "OrderedExperts_massOC", "via": ["solution", "statement"]}
 {"parent": "OrderedExperts.lemma_4", "child": "OrderedExperts_phi", "via": ["solution", "statement"]}
-{"parent": "OrderedExperts.lemma_5", "child": "OrderedExperts_IsFloored", "via": ["statement"]}
-{"parent": "OrderedExperts.lemma_5", "child": "OrderedExperts_bigLambda", "via": ["statement"]}
-{"parent": "OrderedExperts.lemma_5", "child": "OrderedExperts_massCC", "via": ["statement"]}
-{"parent": "OrderedExperts.lemma_5", "child": "OrderedExperts_massOC", "via": ["statement"]}
+{"parent": "OrderedExperts.lemma_5", "child": "OrderedExperts_IsFloored", "via": ["solution", "statement"]}
+{"parent": "OrderedExperts.lemma_5", "child": "OrderedExperts_bigLambda", "via": ["solution", "statement"]}
+{"parent": "OrderedExperts.lemma_5", "child": "OrderedExperts_massCC", "via": ["solution", "statement"]}
+{"parent": "OrderedExperts.lemma_5", "child": "OrderedExperts_massOC", "via": ["solution", "statement"]}
 {"parent": "OrderedExperts.lemma_6", "child": "UnderstandingML_Online", "via": ["solution", "statement"]}
 {"parent": "OrderedExperts.lemma_7", "child": "OrderedExperts_massCC", "via": ["solution", "statement"]}
 {"parent": "OrderedExperts.lemma_7", "child": "OrderedExperts_pathFlow", "via": ["solution", "statement"]}
 {"parent": "OrderedExperts.lemma_9", "child": "OrderedExperts_IsFloored", "via": ["solution", "statement"]}
 {"parent": "OrderedExperts.lemma_9", "child": "OrderedExperts_est", "via": ["solution", "statement"]}
-{"parent": "OrderedExperts.theorem_1", "child": "OrderedExperts_IsFloored", "via": ["statement"]}
-{"parent": "OrderedExperts.theorem_1", "child": "OrderedExperts_est", "via": ["statement"]}
-{"parent": "OrderedExperts.theorem_1", "child": "OrderedExperts_kappa", "via": ["statement"]}
+{"parent": "OrderedExperts.theorem_1", "child": "OrderedExperts_IsFloored", "via": ["solution", "statement"]}
+{"parent": "OrderedExperts.theorem_1", "child": "OrderedExperts_est", "via": ["solution", "statement"]}
+{"parent": "OrderedExperts.theorem_1", "child": "OrderedExperts_kappa", "via": ["solution", "statement"]}
 {"parent": "OrderedExperts.theorem_2", "child": "OrderedExperts_IsSepMonoLoss", "via": ["statement"]}
 {"parent": "OrderedExperts.theorem_2", "child": "OrderedExperts_expPaid", "via": ["statement"]}
 {"parent": "OrderedExperts_Supplement_Algorithm3Run", "child": "OrderedExperts_Supplement_TwoPointPolicy", "via": ["statement"]}
@@ -85510,7 +85510,7 @@
 {"parent": "OverlapRouting.corollary_1", "child": "OverlapRouting_ZAO", "via": ["solution", "statement"]}
 {"parent": "OverlapRouting.corollary_1", "child": "OverlapRouting_costAO", "via": ["solution", "statement"]}
 {"parent": "OverlapRouting.corollary_1", "child": "OverlapRouting_vrpOpt", "via": ["solution", "statement"]}
-{"parent": "OverlapRouting.eq_3", "child": "OverlapRouting_costAO", "via": ["statement"]}
+{"parent": "OverlapRouting.eq_3", "child": "OverlapRouting_costAO", "via": ["solution", "statement"]}
 {"parent": "OverlapRouting.lemma_1", "child": "OverlapRouting_DemandLaw", "via": ["solution", "statement"]}
 {"parent": "OverlapRouting.lemma_1", "child": "OverlapRouting_ZAO", "via": ["solution", "statement"]}
 {"parent": "OverlapRouting.lemma_1", "child": "OverlapRouting_costAO", "via": ["solution", "statement"]}
@@ -85531,14 +85531,14 @@
 {"parent": "OverlapRouting.lemma_5", "child": "OverlapRouting_ZAO", "via": ["statement"]}
 {"parent": "OverlapRouting.lemma_5", "child": "OverlapRouting_costAO", "via": ["statement"]}
 {"parent": "OverlapRouting.lemma_5", "child": "OverlapRouting_vrpOpt", "via": ["statement"]}
-{"parent": "OverlapRouting.lemma_6", "child": "OverlapRouting_DemandLaw", "via": ["statement"]}
-{"parent": "OverlapRouting.lemma_6", "child": "OverlapRouting_ZAO", "via": ["statement"]}
-{"parent": "OverlapRouting.lemma_6", "child": "OverlapRouting_costAO", "via": ["statement"]}
-{"parent": "OverlapRouting.lemma_6", "child": "OverlapRouting_vrpOpt", "via": ["statement"]}
-{"parent": "OverlapRouting.lemma_7", "child": "OverlapRouting_DemandLaw", "via": ["statement"]}
-{"parent": "OverlapRouting.lemma_7", "child": "OverlapRouting_ZAO", "via": ["statement"]}
-{"parent": "OverlapRouting.lemma_7", "child": "OverlapRouting_costAO", "via": ["statement"]}
-{"parent": "OverlapRouting.lemma_7", "child": "OverlapRouting_tripMatrix", "via": ["statement"]}
+{"parent": "OverlapRouting.lemma_6", "child": "OverlapRouting_DemandLaw", "via": ["solution", "statement"]}
+{"parent": "OverlapRouting.lemma_6", "child": "OverlapRouting_ZAO", "via": ["solution", "statement"]}
+{"parent": "OverlapRouting.lemma_6", "child": "OverlapRouting_costAO", "via": ["solution", "statement"]}
+{"parent": "OverlapRouting.lemma_6", "child": "OverlapRouting_vrpOpt", "via": ["solution", "statement"]}
+{"parent": "OverlapRouting.lemma_7", "child": "OverlapRouting_DemandLaw", "via": ["solution", "statement"]}
+{"parent": "OverlapRouting.lemma_7", "child": "OverlapRouting_ZAO", "via": ["solution", "statement"]}
+{"parent": "OverlapRouting.lemma_7", "child": "OverlapRouting_costAO", "via": ["solution", "statement"]}
+{"parent": "OverlapRouting.lemma_7", "child": "OverlapRouting_tripMatrix", "via": ["solution", "statement"]}
 {"parent": "OverlapRouting.proposition_1", "child": "OverlapRouting_DemandLaw", "via": ["statement"]}
 {"parent": "OverlapRouting.proposition_1", "child": "OverlapRouting_ZAO", "via": ["statement"]}
 {"parent": "OverlapRouting.proposition_1", "child": "OverlapRouting_costAO", "via": ["statement"]}

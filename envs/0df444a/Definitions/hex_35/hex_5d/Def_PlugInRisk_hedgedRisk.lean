@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_35.hex_5d.Def_PlugInRisk_hedgedRisk
 -- name    : PlugInRisk_hedgedRisk
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:26:19.193012+00:00
 -- url     : https://prove2.me/theorems/355d96ee-ce71-4165-885e-8c2de41337d1
 -- title:

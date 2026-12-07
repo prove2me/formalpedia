@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_31.hex_6c.Thm_GeoSemialgCSP_lemma_4_5
 -- name    : GeoSemialgCSP.lemma_4_5
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:52:35.07279+00:00
 -- url     : https://prove2.me/theorems/316c299e-afb5-44dd-9d08-b1bd5c9610c5
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_65.hex_d0.Def_PADMPriv_Supplement_padmLawLap
 -- name    : PADMPriv_Supplement_padmLawLap
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T08:49:05.809648+00:00
 -- url     : https://prove2.me/theorems/65d004e7-9816-4eb4-8f81-8219e1d80eb9
 -- title:

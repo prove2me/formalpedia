@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_18.hex_62.Def_ThreshRankBIS_IsRegular
 -- name    : ThreshRankBIS_IsRegular
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T05:53:55.805229+00:00
 -- url     : https://prove2.me/theorems/1862bbcf-e5f7-4b3c-b66a-e2aac4302040
 -- title:

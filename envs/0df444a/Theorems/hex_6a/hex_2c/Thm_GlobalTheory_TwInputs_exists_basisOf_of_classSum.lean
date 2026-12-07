@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_2c.Thm_GlobalTheory_TwInputs_exists_basisOf_of_classSum
 -- name    : GlobalTheory.TwInputs.exists_basisOf_of_classSum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:24:25.458799+00:00
 -- url     : https://prove2.me/theorems/6a2c04e2-9d18-5f05-9f86-d27d289f83e3

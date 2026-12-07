@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_85.hex_ac.Def_KSPolySign_numF
 -- name    : KSPolySign_numF
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T22:33:19.770255+00:00
 -- url     : https://prove2.me/theorems/85ac459f-46c9-4338-aee8-5b68bd44dfa5
 -- title:

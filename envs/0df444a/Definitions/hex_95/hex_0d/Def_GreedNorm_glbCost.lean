@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_95.hex_0d.Def_GreedNorm_glbCost
 -- name    : GreedNorm_glbCost
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T21:45:50.740205+00:00
 -- url     : https://prove2.me/theorems/950dfde8-cb80-42b5-9142-26e811e6472c
 -- title:

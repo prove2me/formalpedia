@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_4b.hex_82.Thm_CollectiveDFS_casimir_eq_exchange
 -- name    : CollectiveDFS.casimir_eq_exchange
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T16:03:50.732287+00:00
 -- url     : https://prove2.me/theorems/4b82cf7a-9594-408f-bcc7-bbd3987f4fa4
 -- title:

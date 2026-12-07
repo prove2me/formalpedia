@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_de.hex_36.Thm_FiniteMemPOMDP_finite_memory_limit
 -- name    : FiniteMemPOMDP.finite_memory_limit
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:32:05.491159+00:00
 -- url     : https://prove2.me/theorems/de3697f0-c69b-494c-b550-6c2cfda86171
 -- title:

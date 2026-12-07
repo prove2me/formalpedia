@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_e7.hex_ff.Thm_RSBDDHard_identity_3
 -- name    : RSBDDHard.identity_3
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:38:42.92078+00:00
 -- url     : https://prove2.me/theorems/e7ffccf8-66b4-4973-af34-48b619c1341d
 -- title:

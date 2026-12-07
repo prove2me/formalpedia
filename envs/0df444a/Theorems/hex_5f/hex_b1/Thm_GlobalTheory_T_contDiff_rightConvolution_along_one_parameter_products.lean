@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_b1.Thm_GlobalTheory_T_contDiff_rightConvolution_along_one_parameter_products
 -- name    : GlobalTheory.T.contDiff_rightConvolution_along_one_parameter_products
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-05T19:07:50.176374+00:00
 -- url     : https://prove2.me/theorems/5fb1055b-8973-56f7-932f-ec345a6494bd

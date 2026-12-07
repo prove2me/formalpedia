@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_04.hex_5d.Def_ReservationPolicy_Params_rhoYStar
 -- name    : ReservationPolicy_Params_rhoYStar
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T20:21:53.292821+00:00
 -- url     : https://prove2.me/theorems/045dfb3f-eeb4-4366-b6a5-09029b4b6ec4
 -- title:

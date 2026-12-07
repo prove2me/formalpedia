@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_1d.hex_37.Thm_ZKSheafPCP_theorem_8_3
 -- name    : ZKSheafPCP.theorem_8_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:14:21.523309+00:00
 -- url     : https://prove2.me/theorems/1d370f23-261e-4b6a-a385-0fb20a63a948
 -- title:

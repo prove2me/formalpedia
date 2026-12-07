@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_6e.Thm_FiniteEnergyPlane_eventually_image_eq_of_holoDisk_family
 -- name    : FiniteEnergyPlane.eventually_image_eq_of_holoDisk_family
--- status  : Open
+-- status  : Proved
 -- author  : @Mazecto
 -- created : 2026-12-04T19:43:23.419703+00:00
 -- url     : https://prove2.me/theorems/576e107f-a6a1-5341-823e-e9f1440519bf

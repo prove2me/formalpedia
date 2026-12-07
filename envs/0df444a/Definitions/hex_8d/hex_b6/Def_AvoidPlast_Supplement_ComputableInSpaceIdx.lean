@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_8d.hex_b6.Def_AvoidPlast_Supplement_ComputableInSpaceIdx
 -- name    : AvoidPlast_Supplement_ComputableInSpaceIdx
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T09:09:17.607113+00:00
 -- url     : https://prove2.me/theorems/8db600ad-b649-41d1-9241-3f0016a29c74
 -- title:

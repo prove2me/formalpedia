@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_97.Thm_GlobalTheory_T_model_evaluation_bijective_schwartz
 -- name    : GlobalTheory.T.model_evaluation_bijective_schwartz
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T07:29:53.429189+00:00
 -- url     : https://prove2.me/theorems/fd974f51-6191-5462-b6fc-3c630f0d4abe

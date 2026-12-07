@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_46.hex_ba.Thm_BewleyGE_lemma_3
 -- name    : BewleyGE.lemma_3
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:28:20.437982+00:00
 -- url     : https://prove2.me/theorems/46ba3ec0-52ea-4c41-8bdc-ed09197f85d8
 -- title:

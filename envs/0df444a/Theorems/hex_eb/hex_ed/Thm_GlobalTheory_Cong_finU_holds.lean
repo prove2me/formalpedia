@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_ed.Thm_GlobalTheory_Cong_finU_holds
 -- name    : GlobalTheory.Cong.finU_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T07:12:05.891929+00:00
 -- url     : https://prove2.me/theorems/ebed3774-dc51-5a84-b0fd-43f3e83d6368

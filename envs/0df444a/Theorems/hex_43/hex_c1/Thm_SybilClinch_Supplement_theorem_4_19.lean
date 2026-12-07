@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_43.hex_c1.Thm_SybilClinch_Supplement_theorem_4_19
 -- name    : SybilClinch.Supplement.theorem_4_19
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-17T04:19:44.639592+00:00
 -- url     : https://prove2.me/theorems/43c1db0e-2049-4ed4-944c-0ffbd4637764
 -- title:

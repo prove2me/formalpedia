@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e1.hex_96.Def_RobustToDynamics_encListRat
 -- name    : RobustToDynamics_encListRat
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:37:24.565963+00:00
 -- url     : https://prove2.me/theorems/e196f69f-a68b-48a0-9fd2-da259086c1d3
 -- title:

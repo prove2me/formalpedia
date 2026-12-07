@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_8f.hex_96.Def_AvgPHETH_uniformDist
 -- name    : AvgPHETH_uniformDist
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:24:59.188716+00:00
 -- url     : https://prove2.me/theorems/8f96b7b2-a032-4d8f-a721-d9a565346ee2
 -- title:

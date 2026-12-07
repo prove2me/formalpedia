@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_90.hex_98.Thm_StaticProphetSec_lemma_13
 -- name    : StaticProphetSec.lemma_13
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:09:33.687976+00:00
 -- url     : https://prove2.me/theorems/9098c7fa-77a4-4ccc-8684-d6b4db58e600
 -- title:

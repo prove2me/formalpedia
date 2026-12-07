@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_ba.Thm_GlobalTheory_EllHermGlobal_eq_zero_of_isNilpotent
 -- name    : GlobalTheory.EllHermGlobal.eq_zero_of_isNilpotent
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:32:51.033486+00:00
 -- url     : https://prove2.me/theorems/f1ba1a25-9826-55a7-bd13-141fea550bf8

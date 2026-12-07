@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_4f.hex_bb.Thm_PreprocOWS_Supplement_theorem_10_4
 -- name    : PreprocOWS.Supplement.theorem_10_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T03:15:55.271064+00:00
 -- url     : https://prove2.me/theorems/4fbb8c19-2230-4085-a945-13b36fab12d6
 -- title:

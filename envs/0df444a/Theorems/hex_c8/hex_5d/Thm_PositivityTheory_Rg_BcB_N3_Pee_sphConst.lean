@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_5d.Thm_PositivityTheory_Rg_BcB_N3_Pee_sphConst
 -- name    : PositivityTheory.Rg.BcB.N3.Pee.sphConst
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:33:03.843753+00:00
 -- url     : https://prove2.me/theorems/c85d38de-1c26-5188-814f-6d4532b69df6

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_a5.hex_26.Thm_SuperPareto_step_b_product_bound
 -- name    : SuperPareto.step_b_product_bound
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:16:23.287178+00:00
 -- url     : https://prove2.me/theorems/a5264f5b-8950-40ac-8104-738079450957
 -- title:

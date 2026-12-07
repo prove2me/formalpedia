@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_b0.Thm_GlobalTheory_ArchSchB_mem_lagSetB_z
 -- name    : GlobalTheory.ArchSchB.mem_lagSetB_z
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:24:38.540257+00:00
 -- url     : https://prove2.me/theorems/05b0527f-4ce6-5a79-a23f-0198c8830b93

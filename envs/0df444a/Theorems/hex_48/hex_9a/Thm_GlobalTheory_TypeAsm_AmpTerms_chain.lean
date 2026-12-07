@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_9a.Thm_GlobalTheory_TypeAsm_AmpTerms_chain
 -- name    : GlobalTheory.TypeAsm.AmpTerms.chain
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:21:57.078958+00:00
 -- url     : https://prove2.me/theorems/489a202a-efed-5a52-84be-60603f3deaf7

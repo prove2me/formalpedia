@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_f4.hex_38.Thm_PNormReg_lemma_8_recovery
 -- name    : PNormReg.lemma_8_recovery
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T05:40:38.893209+00:00
 -- url     : https://prove2.me/theorems/f4386090-dec7-42a1-b4f9-e10ebb2751b6
 -- title:

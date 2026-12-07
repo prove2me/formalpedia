@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3d.hex_3f.Def_MFCLearn_Model
 -- name    : MFCLearn_Model
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:43:04.578041+00:00
 -- url     : https://prove2.me/theorems/3d3fdd39-b308-497a-ac60-ba41a6c21196
 -- title:

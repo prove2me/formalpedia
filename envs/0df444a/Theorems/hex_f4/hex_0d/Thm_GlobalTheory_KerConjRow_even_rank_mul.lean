@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_0d.Thm_GlobalTheory_KerConjRow_even_rank_mul
 -- name    : GlobalTheory.KerConjRow.even_rank_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:42:42.402414+00:00
 -- url     : https://prove2.me/theorems/f40d55c0-c139-53ba-b121-fafe65ac0800

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_8f.Thm_GlobalTheory_T_base_change_partitions_perm
 -- name    : GlobalTheory.T.base_change_partitions_perm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:03:03.919907+00:00
 -- url     : https://prove2.me/theorems/588fe765-a3cf-596d-918d-46ba4e64f562

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_99.hex_30.Def_LinSysAmp_additiveWalk
 -- name    : LinSysAmp_additiveWalk
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T15:57:06.764002+00:00
 -- url     : https://prove2.me/theorems/9930f13e-dfa0-453e-b469-751b1d43d5ff
 -- title:

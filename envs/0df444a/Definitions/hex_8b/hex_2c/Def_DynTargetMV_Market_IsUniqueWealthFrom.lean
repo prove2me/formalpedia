@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_8b.hex_2c.Def_DynTargetMV_Market_IsUniqueWealthFrom
 -- name    : DynTargetMV_Market_IsUniqueWealthFrom
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:40:44.590442+00:00
 -- url     : https://prove2.me/theorems/8b2c8ce9-a543-4bb7-9d6b-04a0fdc6e8f7
 -- title:

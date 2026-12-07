@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_48.hex_d6.Def_OnlineCAP_zvec
 -- name    : OnlineCAP_zvec
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T07:23:45.156566+00:00
 -- url     : https://prove2.me/theorems/48d667b8-3d3b-4266-b72b-2071eb9ae7a2
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_f8.hex_57.Thm_EuclidKSteiner_observation_5_1
 -- name    : EuclidKSteiner.observation_5_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:18:38.298201+00:00
 -- url     : https://prove2.me/theorems/f857485b-2667-46ac-9296-0790b5a77e92
 -- title:

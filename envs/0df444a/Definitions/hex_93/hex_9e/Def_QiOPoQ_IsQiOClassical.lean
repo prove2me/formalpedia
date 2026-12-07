@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_93.hex_9e.Def_QiOPoQ_IsQiOClassical
 -- name    : QiOPoQ_IsQiOClassical
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:05:14.227448+00:00
 -- url     : https://prove2.me/theorems/939ed270-092e-445a-b5f4-6a1c127a9d0a
 -- title:

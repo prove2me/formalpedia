@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_da.hex_36.Thm_SDEConvexOpt_limit_exists_all_minimizers
 -- name    : SDEConvexOpt.limit_exists_all_minimizers
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:27:39.178566+00:00
 -- url     : https://prove2.me/theorems/da36fe17-7cfa-49a4-8557-b5903c6e6fe0
 -- title:

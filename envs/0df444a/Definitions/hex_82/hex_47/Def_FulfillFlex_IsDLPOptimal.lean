@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_82.hex_47.Def_FulfillFlex_IsDLPOptimal
 -- name    : FulfillFlex_IsDLPOptimal
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T04:26:12.646033+00:00
 -- url     : https://prove2.me/theorems/8247c359-e403-46e4-b33c-68beffc63789
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_8e.hex_b7.Def_MSetBandit_Plam
 -- name    : MSetBandit_Plam
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T00:41:03.541361+00:00
 -- url     : https://prove2.me/theorems/8eb744c3-960e-48b4-8d1e-0182a81b9538
 -- title:

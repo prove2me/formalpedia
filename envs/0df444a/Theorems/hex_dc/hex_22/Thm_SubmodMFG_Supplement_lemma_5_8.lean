@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_dc.hex_22.Thm_SubmodMFG_Supplement_lemma_5_8
 -- name    : SubmodMFG.Supplement.lemma_5_8
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-27T01:25:42.019461+00:00
 -- url     : https://prove2.me/theorems/dc226e4a-dda7-4ada-ad8a-ee12048e5d51
 -- title:

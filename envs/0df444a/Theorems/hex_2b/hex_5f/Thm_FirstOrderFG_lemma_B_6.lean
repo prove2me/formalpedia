@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_2b.hex_5f.Thm_FirstOrderFG_lemma_B_6
 -- name    : FirstOrderFG.lemma_B_6
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:01:42.390124+00:00
 -- url     : https://prove2.me/theorems/2b5fe6cf-c206-4e18-8db7-76ad74484064
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f9.hex_1f.Def_QPSpinProfile_coverNum
 -- name    : QPSpinProfile_coverNum
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T03:26:48.519992+00:00
 -- url     : https://prove2.me/theorems/f91f7a91-22ad-4f69-a4a2-cb5892637e5d
 -- title:

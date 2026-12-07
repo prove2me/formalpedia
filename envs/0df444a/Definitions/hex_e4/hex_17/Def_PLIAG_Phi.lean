@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e4.hex_17.Def_PLIAG_Phi
 -- name    : PLIAG_Phi
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:26:30.931367+00:00
 -- url     : https://prove2.me/theorems/e417ee05-524f-499d-922a-3d68c4852cde
 -- title:

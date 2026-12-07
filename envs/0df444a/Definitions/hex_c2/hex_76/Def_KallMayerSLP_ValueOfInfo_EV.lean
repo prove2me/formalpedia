@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c2.hex_76.Def_KallMayerSLP_ValueOfInfo_EV
 -- name    : KallMayerSLP_ValueOfInfo_EV
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:14:00.375723+00:00
 -- url     : https://prove2.me/theorems/c276466c-dab7-44ff-b0ae-402b5c559c2a
 -- title:

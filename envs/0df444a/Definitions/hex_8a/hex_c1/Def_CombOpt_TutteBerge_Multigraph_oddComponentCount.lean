@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_8a.hex_c1.Def_CombOpt_TutteBerge_Multigraph_oddComponentCount
 -- name    : CombOpt_TutteBerge_Multigraph_oddComponentCount
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:05:27.529018+00:00
 -- url     : https://prove2.me/theorems/8ac16c86-2245-48ed-bb24-4858a52488a4
 -- title:

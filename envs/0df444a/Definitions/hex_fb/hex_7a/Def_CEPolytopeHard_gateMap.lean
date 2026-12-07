@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_fb.hex_7a.Def_CEPolytopeHard_gateMap
 -- name    : CEPolytopeHard_gateMap
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T17:16:44.37445+00:00
 -- url     : https://prove2.me/theorems/fb7a1752-2951-473f-b75d-1891bf94d447
 -- title:

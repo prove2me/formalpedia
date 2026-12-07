@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_67.hex_a5.Def_FoundationsRL_PosteriorSampling_infoGain
 -- name    : FoundationsRL_PosteriorSampling_infoGain
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:21:46.614636+00:00
 -- url     : https://prove2.me/theorems/67a5d03a-c4a6-4c18-a04e-f3fd23a08a89
 -- title:

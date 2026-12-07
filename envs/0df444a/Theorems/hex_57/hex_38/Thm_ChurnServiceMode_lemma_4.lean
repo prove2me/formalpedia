@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_57.hex_38.Thm_ChurnServiceMode_lemma_4
 -- name    : ChurnServiceMode.lemma_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:53:40.472604+00:00
 -- url     : https://prove2.me/theorems/5738dc85-2e82-49e0-886a-980b16963e7a
 -- title:

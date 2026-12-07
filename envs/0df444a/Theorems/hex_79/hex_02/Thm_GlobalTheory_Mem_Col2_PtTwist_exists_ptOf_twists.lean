@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_02.Thm_GlobalTheory_Mem_Col2_PtTwist_exists_ptOf_twists
 -- name    : GlobalTheory.Mem.Col2.PtTwist.exists_ptOf_twists
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T10:18:52.693086+00:00
 -- url     : https://prove2.me/theorems/79027570-c016-5121-aa8f-668465ac73c5

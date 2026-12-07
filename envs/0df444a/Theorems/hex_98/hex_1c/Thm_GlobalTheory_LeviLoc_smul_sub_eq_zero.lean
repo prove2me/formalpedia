@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_1c.Thm_GlobalTheory_LeviLoc_smul_sub_eq_zero
 -- name    : GlobalTheory.LeviLoc.smul_sub_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:11:27.82116+00:00
 -- url     : https://prove2.me/theorems/981cd451-0074-5ce8-95e7-6b26fd5d072a

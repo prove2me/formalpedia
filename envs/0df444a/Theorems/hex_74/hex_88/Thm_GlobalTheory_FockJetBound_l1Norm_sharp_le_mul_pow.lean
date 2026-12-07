@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_88.Thm_GlobalTheory_FockJetBound_l1Norm_sharp_le_mul_pow
 -- name    : GlobalTheory.FockJetBound.l1Norm_sharp_le_mul_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:34:38.016488+00:00
 -- url     : https://prove2.me/theorems/74881c3c-9317-5e26-b888-9999a004ec5b

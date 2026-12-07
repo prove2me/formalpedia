@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9f.hex_ab.Def_VertexSampleCSP_Supplement_SampleAlgorithm
 -- name    : VertexSampleCSP_Supplement_SampleAlgorithm
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T01:58:51.432122+00:00
 -- url     : https://prove2.me/theorems/9fab0fd0-0ded-43a6-9a3f-4a32b0bdeb57
 -- title:

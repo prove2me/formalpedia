@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_63.hex_36.Def_DirTeleMC_Supplement_LPFeasible
 -- name    : DirTeleMC_Supplement_LPFeasible
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T07:40:37.347721+00:00
 -- url     : https://prove2.me/theorems/633605dd-bcd3-4a8d-989f-b6d0bf0fd5fc
 -- title:

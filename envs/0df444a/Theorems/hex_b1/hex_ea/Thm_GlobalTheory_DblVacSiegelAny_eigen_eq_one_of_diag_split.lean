@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_ea.Thm_GlobalTheory_DblVacSiegelAny_eigen_eq_one_of_diag_split
 -- name    : GlobalTheory.DblVacSiegelAny.eigen_eq_one_of_diag_split
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T05:15:36.981642+00:00
 -- url     : https://prove2.me/theorems/b1eaf48b-9956-5a6b-a913-136e0bb1711c

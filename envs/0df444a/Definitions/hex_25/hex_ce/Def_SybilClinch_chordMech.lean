@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_25.hex_ce.Def_SybilClinch_chordMech
 -- name    : SybilClinch_chordMech
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:37:46.967693+00:00
 -- url     : https://prove2.me/theorems/25ce8922-0d55-4b4c-a348-982b3671473a
 -- title:

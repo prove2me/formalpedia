@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_a8.Thm_GlobalTheory_RatWeilUnip_psi_quad_rat
 -- name    : GlobalTheory.RatWeilUnip.psi_quad_rat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:56:42.087967+00:00
 -- url     : https://prove2.me/theorems/65a85a80-e515-5d18-af7d-20cce5ef9092

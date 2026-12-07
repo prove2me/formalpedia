@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_3e.hex_bb.Thm_MinimalAccess_caseT1_gamma_eq
 -- name    : MinimalAccess.caseT1_gamma_eq
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:44:08.880407+00:00
 -- url     : https://prove2.me/theorems/3ebbc7db-28ad-4149-b39a-713e69218bfb
 -- title:

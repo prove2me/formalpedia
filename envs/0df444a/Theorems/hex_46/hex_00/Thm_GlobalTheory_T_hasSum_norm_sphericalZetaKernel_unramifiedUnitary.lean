@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_00.Thm_GlobalTheory_T_hasSum_norm_sphericalZetaKernel_unramifiedUnitary
 -- name    : GlobalTheory.T.hasSum_norm_sphericalZetaKernel_unramifiedUnitary
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:06:18.55053+00:00
 -- url     : https://prove2.me/theorems/4600c0d1-3668-5ced-8ebd-e2f321d49d3e

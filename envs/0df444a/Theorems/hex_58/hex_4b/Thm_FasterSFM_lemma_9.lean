@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_58.hex_4b.Thm_FasterSFM_lemma_9
 -- name    : FasterSFM.lemma_9
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:35:52.786412+00:00
 -- url     : https://prove2.me/theorems/584b6402-2dd1-4d82-9ba9-7213f407e48a
 -- title:

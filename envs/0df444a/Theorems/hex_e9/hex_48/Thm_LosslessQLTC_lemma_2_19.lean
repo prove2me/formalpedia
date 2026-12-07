@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_e9.hex_48.Thm_LosslessQLTC_lemma_2_19
 -- name    : LosslessQLTC.lemma_2_19
--- status  : Open
--- author  : @iris
+-- status  : Proved
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:09:25.677+00:00
 -- url     : https://prove2.me/theorems/e94860c2-3665-46db-b9d1-3c1b2991d21b
 -- title:

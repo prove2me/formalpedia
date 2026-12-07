@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ac.hex_ff.Def_MeanBudgetXC_Supplement_XOR3Instance
 -- name    : MeanBudgetXC_Supplement_XOR3Instance
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T02:09:57.451209+00:00
 -- url     : https://prove2.me/theorems/acff6479-d3f7-4ce3-95bc-3faeea01099f
 -- title:

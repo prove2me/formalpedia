@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_94.hex_61.Thm_QVolKLS_theorem_3_3
 -- name    : QVolKLS.theorem_3_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:40:21.319447+00:00
 -- url     : https://prove2.me/theorems/94615b95-dcb2-4dc4-b308-847c0599ec59
 -- title:

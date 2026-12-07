@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_14.hex_1a.Thm_LowRankMEG_lemma_5
 -- name    : LowRankMEG.lemma_5
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:52:47.798249+00:00
 -- url     : https://prove2.me/theorems/141a06c9-023c-42fd-80ec-8d80bacdfcfe
 -- title:

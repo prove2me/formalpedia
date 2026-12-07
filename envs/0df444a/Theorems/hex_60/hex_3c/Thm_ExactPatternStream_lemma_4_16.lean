@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_60.hex_3c.Thm_ExactPatternStream_lemma_4_16
 -- name    : ExactPatternStream.lemma_4_16
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T11:05:48.395196+00:00
 -- url     : https://prove2.me/theorems/603c979d-6775-4e2b-84a5-bc23ad935b3f
 -- title:

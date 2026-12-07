@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_78.hex_6e.Thm_KallMayerSLP_CondExp_rho_sic_eq
 -- name    : KallMayerSLP.CondExp.rho_sic_eq
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:11:10.23169+00:00
 -- url     : https://prove2.me/theorems/786e7132-985a-4b4b-b316-7f5f30423b21
 -- title:

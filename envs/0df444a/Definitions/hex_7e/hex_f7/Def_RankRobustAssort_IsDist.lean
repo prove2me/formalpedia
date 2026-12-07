@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7e.hex_f7.Def_RankRobustAssort_IsDist
 -- name    : RankRobustAssort_IsDist
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:24:15.044357+00:00
 -- url     : https://prove2.me/theorems/7ef7f30a-1025-423e-86cb-6ae14274ab75
 -- title:

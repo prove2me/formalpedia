@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_24.hex_72.Thm_ElimAgree_Supplement_theorem_7_2
 -- name    : ElimAgree.Supplement.theorem_7_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T04:40:28.72486+00:00
 -- url     : https://prove2.me/theorems/2472cd25-9605-4b36-97e8-2d96d6b6f350
 -- title:

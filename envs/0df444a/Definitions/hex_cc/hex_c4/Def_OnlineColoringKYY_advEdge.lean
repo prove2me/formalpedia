@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_cc.hex_c4.Def_OnlineColoringKYY_advEdge
 -- name    : OnlineColoringKYY_advEdge
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:28:31.403372+00:00
 -- url     : https://prove2.me/theorems/ccc49bc9-3688-40bd-97bb-b34881695041
 -- title:

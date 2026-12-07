@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7b.hex_f3.Def_AdviceBonus_Model
 -- name    : AdviceBonus_Model
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:44:00.149007+00:00
 -- url     : https://prove2.me/theorems/7bf3cb17-d154-4140-b559-e22630aedca1
 -- title:

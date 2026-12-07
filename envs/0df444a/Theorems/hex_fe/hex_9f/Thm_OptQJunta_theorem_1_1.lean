@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_fe.hex_9f.Thm_OptQJunta_theorem_1_1
 -- name    : OptQJunta.theorem_1_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T20:22:28.419193+00:00
 -- url     : https://prove2.me/theorems/fe9ff797-e254-4d15-87b6-df28fc9fc8c3
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_87.hex_1e.Thm_IllCondRegMem_theorem_1
 -- name    : IllCondRegMem.theorem_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T09:58:48.121994+00:00
 -- url     : https://prove2.me/theorems/871edc19-202c-43cc-8728-0a8b5e860df8
 -- title:

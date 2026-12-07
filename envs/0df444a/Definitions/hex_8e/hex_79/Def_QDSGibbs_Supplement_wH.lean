@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_8e.hex_79.Def_QDSGibbs_Supplement_wH
 -- name    : QDSGibbs_Supplement_wH
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T14:25:37.470196+00:00
 -- url     : https://prove2.me/theorems/8e795a55-b449-40e1-a224-9d8bb28e0f4c
 -- title:

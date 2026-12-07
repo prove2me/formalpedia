@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_80.hex_4d.Thm_MulticastPoS_corollary_5_5
 -- name    : MulticastPoS.corollary_5_5
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:41:45.818767+00:00
 -- url     : https://prove2.me/theorems/804d2b39-b327-457b-91d7-86f9d8d1f6f5
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0c.hex_87.Def_DSICHardRev_Supplement_RandMechanism
 -- name    : DSICHardRev_Supplement_RandMechanism
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T13:10:04.38417+00:00
 -- url     : https://prove2.me/theorems/0c8757d4-ee1c-4344-8f8c-45dea9170c76
 -- title:

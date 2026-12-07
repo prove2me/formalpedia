@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_4a.Thm_GlobalTheory_CompanionTheory_LkShuffle2_unipRad_drop
 -- name    : GlobalTheory.CompanionTheory.LkShuffle2.unipRad_drop
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:25:34.037346+00:00
 -- url     : https://prove2.me/theorems/eb4a2812-7049-56c4-94b2-4499c6cf4ff6

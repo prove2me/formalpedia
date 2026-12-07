@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_91.hex_a4.Def_TSPSDPGap_Ymat
 -- name    : TSPSDPGap_Ymat
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:40:21.647537+00:00
 -- url     : https://prove2.me/theorems/91a4f4dc-7fcb-4981-80e4-2aac87825972
 -- title:

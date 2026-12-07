@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_d9.hex_cc.Thm_DynEdgeOrient_claim_4_12
 -- name    : DynEdgeOrient.claim_4_12
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:40:01.094497+00:00
 -- url     : https://prove2.me/theorems/d9cc7770-cab6-425b-bd2f-01ccf22217d4
 -- title:

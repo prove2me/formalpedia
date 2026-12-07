@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_36.Thm_GlobalTheory_IwEmb_unip_closedEmbedding
 -- name    : GlobalTheory.IwEmb.unip_closedEmbedding
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:43:25.148404+00:00
 -- url     : https://prove2.me/theorems/40360ca2-c15b-5afc-be01-658d5e00ff56

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_48.hex_db.Thm_HMBinPacking_lemma_4
 -- name    : HMBinPacking.lemma_4
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T00:00:27.291835+00:00
 -- url     : https://prove2.me/theorems/48dbf2ae-28ab-4716-abe6-d35de09b3647
 -- title:

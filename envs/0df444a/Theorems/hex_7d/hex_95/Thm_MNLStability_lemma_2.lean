@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_7d.hex_95.Thm_MNLStability_lemma_2
 -- name    : MNLStability.lemma_2
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T13:29:41.674887+00:00
 -- url     : https://prove2.me/theorems/7d9508cd-7997-49e4-b1ac-bcef38531d74
 -- title:

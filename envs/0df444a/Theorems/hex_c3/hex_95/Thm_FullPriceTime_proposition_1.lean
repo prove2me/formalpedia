@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c3.hex_95.Thm_FullPriceTime_proposition_1
 -- name    : FullPriceTime.proposition_1
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:49:58.277991+00:00
 -- url     : https://prove2.me/theorems/c395d8fa-5071-4316-98d4-df6352f80fc3
 -- title:

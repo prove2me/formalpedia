@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_68.Thm_GlobalTheory_PlaceSum_hD_finset_sum
 -- name    : GlobalTheory.PlaceSum.hD_finset_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:51:35.205498+00:00
 -- url     : https://prove2.me/theorems/be681f6b-acd7-54d9-83e8-7f4be9df139b

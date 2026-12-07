@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_db.hex_31.Thm_BauerleRiederMDP_Indifference_remark_4_9_3_minimal_entropy
 -- name    : BauerleRiederMDP.Indifference.remark_4_9_3_minimal_entropy
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:28:46.933693+00:00
 -- url     : https://prove2.me/theorems/db31d32c-cd80-4eaf-b5da-9ba7995ecf88
 -- title:

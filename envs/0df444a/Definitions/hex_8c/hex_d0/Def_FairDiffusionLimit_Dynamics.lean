@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_8c.hex_d0.Def_FairDiffusionLimit_Dynamics
 -- name    : FairDiffusionLimit_Dynamics
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:27:18.067793+00:00
 -- url     : https://prove2.me/theorems/8cd03f4c-8167-47cf-88ca-df9a3ac53760
 -- title:

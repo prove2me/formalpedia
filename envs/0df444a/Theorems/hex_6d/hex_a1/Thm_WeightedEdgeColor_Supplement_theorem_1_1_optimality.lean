@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_6d.hex_a1.Thm_WeightedEdgeColor_Supplement_theorem_1_1_optimality
 -- name    : WeightedEdgeColor.Supplement.theorem_1_1_optimality
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T04:38:15.714967+00:00
 -- url     : https://prove2.me/theorems/6da149d5-8251-432a-974a-9fb88a4c1cec
 -- title:

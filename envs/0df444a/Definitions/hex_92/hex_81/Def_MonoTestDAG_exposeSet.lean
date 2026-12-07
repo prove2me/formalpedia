@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_92.hex_81.Def_MonoTestDAG_exposeSet
 -- name    : MonoTestDAG_exposeSet
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:07:42.96727+00:00
 -- url     : https://prove2.me/theorems/9281c78d-b207-408f-b79d-3ee6b01a9251
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e0.hex_9f.Def_QuantumKtSoI_Supplement_GMachine_outputProb
 -- name    : QuantumKtSoI_Supplement_GMachine_outputProb
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-22T04:35:31.107606+00:00
 -- url     : https://prove2.me/theorems/e09f25ab-eecd-428b-8b1d-877cd0dce235
 -- title:

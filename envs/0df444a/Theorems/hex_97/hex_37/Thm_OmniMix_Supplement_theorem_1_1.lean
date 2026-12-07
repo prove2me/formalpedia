@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_97.hex_37.Thm_OmniMix_Supplement_theorem_1_1
 -- name    : OmniMix.Supplement.theorem_1_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T08:37:36.087835+00:00
 -- url     : https://prove2.me/theorems/9737738f-6a9e-4a46-83ee-5f5b69e22e1e
 -- title:

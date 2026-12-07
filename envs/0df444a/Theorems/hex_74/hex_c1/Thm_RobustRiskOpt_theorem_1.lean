@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_74.hex_c1.Thm_RobustRiskOpt_theorem_1
 -- name    : RobustRiskOpt.theorem_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:43:04.534273+00:00
 -- url     : https://prove2.me/theorems/74c16dd4-073a-4a7d-b35e-412db9ce54fa
 -- title:

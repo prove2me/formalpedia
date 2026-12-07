@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_bc.hex_a8.Def_SumReLU_cdrOutput
 -- name    : SumReLU_cdrOutput
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T08:25:32.143198+00:00
 -- url     : https://prove2.me/theorems/bca852b9-1a4b-43c0-860e-98ee45c10496
 -- title:

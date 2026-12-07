@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_bc.hex_16.Thm_FoundationsRL_StatLearning_proposition_1_improper
 -- name    : FoundationsRL.StatLearning.proposition_1_improper
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:19:14.09141+00:00
 -- url     : https://prove2.me/theorems/bc160e71-c2c9-4f3a-bdd9-ea6456f3ab6e
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_1d.hex_10.Thm_PopRAM_theorem_5
 -- name    : PopRAM.theorem_5
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T03:27:39.512956+00:00
 -- url     : https://prove2.me/theorems/1d10e36d-f04c-460d-aca9-05300107c570
 -- title:

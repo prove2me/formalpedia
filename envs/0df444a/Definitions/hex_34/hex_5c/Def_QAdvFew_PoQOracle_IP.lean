@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_34.hex_5c.Def_QAdvFew_PoQOracle_IP
 -- name    : QAdvFew_PoQOracle_IP
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:51:46.551422+00:00
 -- url     : https://prove2.me/theorems/345ca40a-dfaf-4e70-8f11-5fd2e47d28ac
 -- title:

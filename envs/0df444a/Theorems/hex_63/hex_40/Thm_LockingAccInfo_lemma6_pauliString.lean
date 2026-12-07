@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_63.hex_40.Thm_LockingAccInfo_lemma6_pauliString
 -- name    : LockingAccInfo.lemma6_pauliString
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:41:01.579451+00:00
 -- url     : https://prove2.me/theorems/6340fcea-e396-4ee2-bc7c-350c872a9608
 -- title:

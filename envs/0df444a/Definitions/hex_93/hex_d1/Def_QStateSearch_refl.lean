@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_93.hex_d1.Def_QStateSearch_refl
 -- name    : QStateSearch_refl
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T17:15:32.383743+00:00
 -- url     : https://prove2.me/theorems/93d1c666-2db3-458e-9f64-b09fbba0bbfb
 -- title:

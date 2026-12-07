@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_07.hex_35.Def_OptTwoSrcExt_Supplement_BinField
 -- name    : OptTwoSrcExt_Supplement_BinField
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T08:35:45.071762+00:00
 -- url     : https://prove2.me/theorems/0735d1ba-685c-4f21-a14e-8fc29141adc7
 -- title:

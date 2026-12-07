@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_33.hex_26.Def_TSDRiem_Lmax
 -- name    : TSDRiem_Lmax
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:25:43.833681+00:00
 -- url     : https://prove2.me/theorems/3326959d-d566-4d32-946d-851e78d33c0b
 -- title:

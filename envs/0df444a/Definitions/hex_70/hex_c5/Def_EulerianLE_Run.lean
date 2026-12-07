@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_70.hex_c5.Def_EulerianLE_Run
 -- name    : EulerianLE_Run
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:56:07.683555+00:00
 -- url     : https://prove2.me/theorems/70c5b96d-2cfe-4193-b5e1-667f343be951
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_36.hex_c2.Def_HMajConsensus_IsGood
 -- name    : HMajConsensus_IsGood
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:14:43.614939+00:00
 -- url     : https://prove2.me/theorems/36c29435-a3a7-4845-a977-fc26842d7e8d
 -- title:

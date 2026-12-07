@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_71.hex_38.Thm_QuantileMDP_eq_6
 -- name    : QuantileMDP.eq_6
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:43:14.810827+00:00
 -- url     : https://prove2.me/theorems/71382951-b8d8-484a-afe0-77af5d26b7ea
 -- title:

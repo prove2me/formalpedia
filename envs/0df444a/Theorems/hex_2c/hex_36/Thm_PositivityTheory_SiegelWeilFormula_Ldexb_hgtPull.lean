@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_36.Thm_PositivityTheory_SiegelWeilFormula_Ldexb_hgtPull
 -- name    : PositivityTheory.SiegelWeilFormula.Ldexb.hgtPull
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-05T20:02:56.292139+00:00
 -- url     : https://prove2.me/theorems/2c36fe87-0c2d-50d7-be36-92756eddfe1c

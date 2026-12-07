@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_bc.hex_7a.Def_BaconOQEC_repDecode
 -- name    : BaconOQEC_repDecode
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:22:53.7002+00:00
 -- url     : https://prove2.me/theorems/bc7a4631-121b-4feb-ab40-40debf1cec9e
 -- title:

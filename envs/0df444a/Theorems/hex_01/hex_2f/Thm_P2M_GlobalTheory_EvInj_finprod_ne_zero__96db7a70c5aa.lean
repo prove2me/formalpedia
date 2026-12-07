@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_2f.Thm_P2M_GlobalTheory_EvInj_finprod_ne_zero__96db7a70c5aa
 -- name    : P2M_GlobalTheory_EvInj_finprod_ne_zero__96db7a70c5aa
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:27:13.285524+00:00
 -- url     : https://prove2.me/theorems/012f2744-c153-5b0c-b370-1fd51b3374bb

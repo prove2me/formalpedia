@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_0c.Thm_PositivityTheory_Member_ZakTransform_Z_lv_isCompact
 -- name    : PositivityTheory.Member.ZakTransform.Z.lv_isCompact
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:31:45.4652+00:00
 -- url     : https://prove2.me/theorems/880cc7ee-10c6-5e18-86a9-def96e1ea84e

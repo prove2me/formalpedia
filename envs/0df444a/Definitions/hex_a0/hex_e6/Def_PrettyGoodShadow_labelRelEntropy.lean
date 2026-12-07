@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a0.hex_e6.Def_PrettyGoodShadow_labelRelEntropy
 -- name    : PrettyGoodShadow_labelRelEntropy
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:22:33.476342+00:00
 -- url     : https://prove2.me/theorems/a0e6d207-99cd-4145-84f4-dc558eb57c0c
 -- title:

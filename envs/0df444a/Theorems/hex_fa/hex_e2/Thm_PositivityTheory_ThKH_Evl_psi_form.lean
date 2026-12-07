@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_e2.Thm_PositivityTheory_ThKH_Evl_psi_form
 -- name    : PositivityTheory.ThKH.Evl.psi_form
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:44:45.107383+00:00
 -- url     : https://prove2.me/theorems/fae23073-ac56-534c-9b3d-1cc54d35710f

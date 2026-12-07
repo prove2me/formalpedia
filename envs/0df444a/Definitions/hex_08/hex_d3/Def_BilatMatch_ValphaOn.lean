@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_08.hex_d3.Def_BilatMatch_ValphaOn
 -- name    : BilatMatch_ValphaOn
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T04:08:44.749118+00:00
 -- url     : https://prove2.me/theorems/08d3aa75-3a9c-4e9f-801b-4a005eb614e5
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e2.hex_83.Def_SybilClinch_AdmissibleAMM_C
 -- name    : SybilClinch_AdmissibleAMM_C
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:38:44.180692+00:00
 -- url     : https://prove2.me/theorems/e28338e4-c2d9-4119-a3e1-5f8b76fe7936
 -- title:

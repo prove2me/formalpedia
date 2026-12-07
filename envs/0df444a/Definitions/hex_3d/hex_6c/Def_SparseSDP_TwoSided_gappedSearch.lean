@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3d.hex_6c.Def_SparseSDP_TwoSided_gappedSearch
 -- name    : SparseSDP_TwoSided_gappedSearch
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:54:21.469197+00:00
 -- url     : https://prove2.me/theorems/3d6c5c85-a15a-46cf-a457-28ea4b52aef9
 -- title:

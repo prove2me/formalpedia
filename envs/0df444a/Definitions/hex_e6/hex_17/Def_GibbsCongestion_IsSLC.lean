@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e6.hex_17.Def_GibbsCongestion_IsSLC
 -- name    : GibbsCongestion_IsSLC
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T12:01:21.164467+00:00
 -- url     : https://prove2.me/theorems/e6177a23-2b48-4c0f-b5ed-dad8282122ac
 -- title:

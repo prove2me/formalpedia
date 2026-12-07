@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_29.hex_6e.Def_ResultantVNP_ResultantSystem
 -- name    : ResultantVNP_ResultantSystem
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T22:33:45.381424+00:00
 -- url     : https://prove2.me/theorems/296e8f32-f272-48ac-8a0e-43d293ed1cd4
 -- title:

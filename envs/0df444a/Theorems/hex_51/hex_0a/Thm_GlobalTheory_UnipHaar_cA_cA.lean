@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_0a.Thm_GlobalTheory_UnipHaar_cA_cA
 -- name    : GlobalTheory.UnipHaar.cA_cA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:20:53.929474+00:00
 -- url     : https://prove2.me/theorems/510add3a-3af2-5bc0-ad1a-402e2baf9334

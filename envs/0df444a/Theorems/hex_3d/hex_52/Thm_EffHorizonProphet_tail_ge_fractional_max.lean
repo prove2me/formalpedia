@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_3d.hex_52.Thm_EffHorizonProphet_tail_ge_fractional_max
 -- name    : EffHorizonProphet.tail_ge_fractional_max
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T05:44:52.536195+00:00
 -- url     : https://prove2.me/theorems/3d52caa9-42fe-4e35-bf73-1d8c80fc8578
 -- title:

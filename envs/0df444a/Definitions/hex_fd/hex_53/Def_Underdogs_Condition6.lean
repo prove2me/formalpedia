@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_fd.hex_53.Def_Underdogs_Condition6
 -- name    : Underdogs_Condition6
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T18:49:58.510582+00:00
 -- url     : https://prove2.me/theorems/fd53ab43-65ff-4018-b735-b766908ccf9e
 -- title:

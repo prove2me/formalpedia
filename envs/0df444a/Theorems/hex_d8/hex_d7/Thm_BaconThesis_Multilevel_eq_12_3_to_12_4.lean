@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_d8.hex_d7.Thm_BaconThesis_Multilevel_eq_12_3_to_12_4
 -- name    : BaconThesis.Multilevel.eq_12_3_to_12_4
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T16:37:21.296047+00:00
 -- url     : https://prove2.me/theorems/d8d7eb2b-be77-402b-876f-154293617ec6
 -- title:

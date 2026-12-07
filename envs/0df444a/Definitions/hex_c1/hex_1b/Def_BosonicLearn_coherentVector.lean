@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c1.hex_1b.Def_BosonicLearn_coherentVector
 -- name    : BosonicLearn_coherentVector
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T07:15:12.972193+00:00
 -- url     : https://prove2.me/theorems/c11b555c-8972-40d4-86d7-94f401cc20c4
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_fb.Thm_GlobalTheory_SWQ_Model_locData_rat
 -- name    : GlobalTheory.SWQ.Model.locData_rat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:39:27.826042+00:00
 -- url     : https://prove2.me/theorems/adfb6f51-7367-50dc-93cc-7e8b948f3900

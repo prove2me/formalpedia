@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_87.hex_a5.Thm_BetheKS_lemma_D_4
 -- name    : BetheKS.lemma_D_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:36:15.854666+00:00
 -- url     : https://prove2.me/theorems/87a50166-e294-4a65-9f7b-b72e1521dcd9
 -- title:

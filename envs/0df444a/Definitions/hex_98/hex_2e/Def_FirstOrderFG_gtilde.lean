@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_98.hex_2e.Def_FirstOrderFG_gtilde
 -- name    : FirstOrderFG_gtilde
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:46:07.758866+00:00
 -- url     : https://prove2.me/theorems/982e7240-1344-4a88-9fac-b424832edb21
 -- title:

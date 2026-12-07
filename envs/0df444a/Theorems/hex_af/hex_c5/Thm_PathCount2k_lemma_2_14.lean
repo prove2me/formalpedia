@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_af.hex_c5.Thm_PathCount2k_lemma_2_14
 -- name    : PathCount2k.lemma_2_14
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:46:20.36433+00:00
 -- url     : https://prove2.me/theorems/afc5cb4f-311c-4a76-a31e-cb0d097f40fe
 -- title:

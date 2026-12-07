@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_61.Thm_GlobalTheory_BlockSum_mem_Dcris_iff
 -- name    : GlobalTheory.BlockSum.mem_Dcris_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:22:44.874563+00:00
 -- url     : https://prove2.me/theorems/bd61b908-495c-5584-b462-0010c3245299

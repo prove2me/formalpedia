@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_9b.hex_3a.Thm_CongestionApproxPNE_case_two
 -- name    : CongestionApproxPNE.case_two
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:16:48.428471+00:00
 -- url     : https://prove2.me/theorems/9b3af791-93ac-433c-898f-73761673002c
 -- title:

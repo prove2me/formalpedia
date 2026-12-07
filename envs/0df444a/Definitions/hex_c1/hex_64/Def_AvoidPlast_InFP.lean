@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c1.hex_64.Def_AvoidPlast_InFP
 -- name    : AvoidPlast_InFP
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T06:47:31.012232+00:00
 -- url     : https://prove2.me/theorems/c164bc0f-1334-429d-b971-c5fede8d11cf
 -- title:

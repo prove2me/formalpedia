@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_02.Thm_GlobalTheory_LevelPlacesChosen_levelPlaces_subset_chosenPlaces
 -- name    : GlobalTheory.LevelPlacesChosen.levelPlaces_subset_chosenPlaces
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:43:44.564682+00:00
 -- url     : https://prove2.me/theorems/9302155c-c397-5eac-b1fc-d15ebe6bfe5d

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f2.hex_b5.Def_DIObliviousTransfer_ZKSpec
 -- name    : DIObliviousTransfer_ZKSpec
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-11T09:08:18.576014+00:00
 -- url     : https://prove2.me/theorems/f2b51897-c761-44fc-ac71-789afa354d1d
 -- title:

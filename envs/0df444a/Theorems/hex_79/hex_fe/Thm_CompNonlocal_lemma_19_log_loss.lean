@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_79.hex_fe.Thm_CompNonlocal_lemma_19_log_loss
 -- name    : CompNonlocal.lemma_19_log_loss
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:46:06.16367+00:00
 -- url     : https://prove2.me/theorems/79fe882a-b836-4ae7-9e9b-8f83b1dccae7
 -- title:

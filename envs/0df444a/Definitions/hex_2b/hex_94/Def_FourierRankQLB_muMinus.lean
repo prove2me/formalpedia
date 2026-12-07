@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_2b.hex_94.Def_FourierRankQLB_muMinus
 -- name    : FourierRankQLB_muMinus
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T00:40:45.612407+00:00
 -- url     : https://prove2.me/theorems/2b94382e-d091-4a5e-bc15-9415b33aab81
 -- title:

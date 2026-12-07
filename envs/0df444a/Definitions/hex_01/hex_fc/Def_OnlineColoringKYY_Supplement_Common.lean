@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_01.hex_fc.Def_OnlineColoringKYY_Supplement_Common
 -- name    : OnlineColoringKYY_Supplement_Common
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T07:07:29.659702+00:00
 -- url     : https://prove2.me/theorems/01fcdd5a-5293-44d3-a016-7fb157a61397
 -- title:

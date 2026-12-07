@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_44.hex_bb.Thm_CSPIdealMem_claim_4_2
 -- name    : CSPIdealMem.claim_4_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T08:30:50.382982+00:00
 -- url     : https://prove2.me/theorems/44bb0031-8314-4771-a070-622e1afa3c9f
 -- title:

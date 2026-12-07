@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_30.hex_e1.Thm_PelagicFF_Supplement_theorem_5_2
 -- name    : PelagicFF.Supplement.theorem_5_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T21:29:24.589216+00:00
 -- url     : https://prove2.me/theorems/30e1d6f5-dff1-4d93-970c-d97a79fc3489
 -- title:

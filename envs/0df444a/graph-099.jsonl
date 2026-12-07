@@ -987,7 +987,7 @@
 {"parent": "GlobalTheory.LevelTheta.spMap_id", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_ExistsThetaLevelAbelianSchemePullback", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.LevelTheta.spMap_id", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_ExistsFiniteEtaleLevelCoverOfPowEqOne", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.LevelTheta.spMap_id", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ExtensionDescent_UnifUniqSt", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.LevelTheta.spMap_id", "child": "ReciprocityTheory.ChartRestriction.G.Chart.spMap_id", "via": ["statement"]}
+{"parent": "GlobalTheory.LevelTheta.spMap_id", "child": "ReciprocityTheory.ChartRestriction.G.Chart.spMap_id", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.LevelTheta.spMap_id", "child": "Development_AbelianVarietyTheory_Definitions_ModuliSpaces_FiniteHomogeneousInf", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.LevelTheta.spMap_id", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_ToroidalCompactification_BCTools", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.LevelTheta.spMap_id", "child": "GlobalTheory.IsGradedMap.id", "via": ["solution", "statement"]}
@@ -1574,15 +1574,15 @@
 {"parent": "GlobalTheory.LevelOneIdeal.exists_psi_val", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_DiscreteValuationRings_ValPowGen", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.LevelOneIdeal.exists_psi_val", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_DiscreteValuationRings_ProdExpPf", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp17_k0695", "child": "GoldbachSieve", "via": ["solution", "statement"]}
-{"parent": "Formalism.FourierDecayAlt.P.MAx1.ModelAlgebraRelations.kap_eq", "child": "Formalism.FourierDecayAlt.P.Mx6.kap_eq", "via": ["statement"]}
+{"parent": "Formalism.FourierDecayAlt.P.MAx1.ModelAlgebraRelations.kap_eq", "child": "Formalism.FourierDecayAlt.P.Mx6.kap_eq", "via": ["solution", "statement"]}
 {"parent": "Formalism.FourierDecayAlt.P.MAx1.ModelAlgebraRelations.kap_eq", "child": "Formalism_HermitianCurvature_StatementMA", "via": ["solution", "statement"]}
-{"parent": "Formalism.FourierDecayAlt.P.MAx1.ModelAlgebraRelations.kap_eq", "child": "Formalism.FourierDecayAlt.P.Mx7.kap_eq", "via": ["statement"]}
-{"parent": "Formalism.FourierDecayAlt.P.MAx1.ModelAlgebraRelations.kap_eq", "child": "Formalism.FourierDecayAlt.P.Mx5.kap_eq", "via": ["statement"]}
-{"parent": "Formalism.FourierDecayAlt.P.MAx1.ModelAlgebraRelations.kap_eq", "child": "Formalism.FourierDecayAlt.P.Wd10.kap_eq", "via": ["statement"]}
+{"parent": "Formalism.FourierDecayAlt.P.MAx1.ModelAlgebraRelations.kap_eq", "child": "Formalism.FourierDecayAlt.P.Mx7.kap_eq", "via": ["solution", "statement"]}
+{"parent": "Formalism.FourierDecayAlt.P.MAx1.ModelAlgebraRelations.kap_eq", "child": "Formalism.FourierDecayAlt.P.Mx5.kap_eq", "via": ["solution", "statement"]}
+{"parent": "Formalism.FourierDecayAlt.P.MAx1.ModelAlgebraRelations.kap_eq", "child": "Formalism.FourierDecayAlt.P.Wd10.kap_eq", "via": ["solution", "statement"]}
 {"parent": "Formalism.FourierDecayAlt.P.MAx1.ModelAlgebraRelations.kap_eq", "child": "Formalism_HermitianCurvature_HermitianCurvatureProofs_CoordinateCommuteRaisingConstant", "via": ["solution", "statement"]}
 {"parent": "Formalism.FourierDecayAlt.P.MAx1.ModelAlgebraRelations.kap_eq", "child": "Formalism_HermitianCurvature_HermitianCurvatureProofs_LowerLevelsSameScalar", "via": ["solution", "statement"]}
-{"parent": "Formalism.FourierDecayAlt.P.MAx1.ModelAlgebraRelations.kap_eq", "child": "Formalism.FourierDecayAlt.P.Mx4.kap_eq", "via": ["statement"]}
-{"parent": "Formalism.FourierDecayAlt.P.MAx1.ModelAlgebraRelations.kap_eq", "child": "Formalism.FourierDecayAlt.P.Mx8.kap_eq", "via": ["statement"]}
+{"parent": "Formalism.FourierDecayAlt.P.MAx1.ModelAlgebraRelations.kap_eq", "child": "Formalism.FourierDecayAlt.P.Mx4.kap_eq", "via": ["solution", "statement"]}
+{"parent": "Formalism.FourierDecayAlt.P.MAx1.ModelAlgebraRelations.kap_eq", "child": "Formalism.FourierDecayAlt.P.Mx8.kap_eq", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp07_k1714", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp07_k1581", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp17_k1729", "child": "GoldbachSieve", "via": ["solution", "statement"]}
@@ -3117,15 +3117,15 @@
 {"parent": "GlobalTheory.IdemSupport.ev_zero", "child": "Development_AbelianVarietyTheory_Proofs_SatakeParameters_SupportedSubgroupSplitCommutePrimeIdempotents", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.IdemSupport.ev_zero", "child": "Formalism_LocalToGlobal_IndefiniteReal_LocalNewformFunction", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp17_k0651", "child": "GoldbachSieve", "via": ["solution", "statement"]}
-{"parent": "Formalism.FourierDecayAlt.P.MAx1.D7.kap_eq", "child": "Formalism.FourierDecayAlt.P.Mx6.kap_eq", "via": ["statement"]}
+{"parent": "Formalism.FourierDecayAlt.P.MAx1.D7.kap_eq", "child": "Formalism.FourierDecayAlt.P.Mx6.kap_eq", "via": ["solution", "statement"]}
 {"parent": "Formalism.FourierDecayAlt.P.MAx1.D7.kap_eq", "child": "Formalism_HermitianCurvature_StatementMA", "via": ["solution", "statement"]}
-{"parent": "Formalism.FourierDecayAlt.P.MAx1.D7.kap_eq", "child": "Formalism.FourierDecayAlt.P.Mx7.kap_eq", "via": ["statement"]}
-{"parent": "Formalism.FourierDecayAlt.P.MAx1.D7.kap_eq", "child": "Formalism.FourierDecayAlt.P.Mx5.kap_eq", "via": ["statement"]}
-{"parent": "Formalism.FourierDecayAlt.P.MAx1.D7.kap_eq", "child": "Formalism.FourierDecayAlt.P.Wd10.kap_eq", "via": ["statement"]}
+{"parent": "Formalism.FourierDecayAlt.P.MAx1.D7.kap_eq", "child": "Formalism.FourierDecayAlt.P.Mx7.kap_eq", "via": ["solution", "statement"]}
+{"parent": "Formalism.FourierDecayAlt.P.MAx1.D7.kap_eq", "child": "Formalism.FourierDecayAlt.P.Mx5.kap_eq", "via": ["solution", "statement"]}
+{"parent": "Formalism.FourierDecayAlt.P.MAx1.D7.kap_eq", "child": "Formalism.FourierDecayAlt.P.Wd10.kap_eq", "via": ["solution", "statement"]}
 {"parent": "Formalism.FourierDecayAlt.P.MAx1.D7.kap_eq", "child": "Formalism_HermitianCurvature_HermitianCurvatureProofs_CoordinateCommuteRaisingConstant", "via": ["solution", "statement"]}
 {"parent": "Formalism.FourierDecayAlt.P.MAx1.D7.kap_eq", "child": "Formalism_HermitianCurvature_HermitianCurvatureProofs_LowerLevelsSameScalar", "via": ["solution", "statement"]}
-{"parent": "Formalism.FourierDecayAlt.P.MAx1.D7.kap_eq", "child": "Formalism.FourierDecayAlt.P.Mx4.kap_eq", "via": ["statement"]}
-{"parent": "Formalism.FourierDecayAlt.P.MAx1.D7.kap_eq", "child": "Formalism.FourierDecayAlt.P.Mx8.kap_eq", "via": ["statement"]}
+{"parent": "Formalism.FourierDecayAlt.P.MAx1.D7.kap_eq", "child": "Formalism.FourierDecayAlt.P.Mx4.kap_eq", "via": ["solution", "statement"]}
+{"parent": "Formalism.FourierDecayAlt.P.MAx1.D7.kap_eq", "child": "Formalism.FourierDecayAlt.P.Mx8.kap_eq", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.SG.Pf.x_mapFlag", "child": "Formalism_LocalToGlobal_SiegelLatticeTheory_HaarTransversals_UnitaryHaarProducts_ConcreteLevelAdelicSubset", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.SG.Pf.x_mapFlag", "child": "Formalism_LocalToGlobal_SiegelLatticeTheory_HaarTransversals_PoincareInHH", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.SG.Pf.x_mapFlag", "child": "Formalism_LocalToGlobal_SiegelLatticeTheory_FlagStabilizerTensors_PoincareConstantEq", "via": ["solution", "statement"]}
@@ -16192,7 +16192,7 @@
 {"parent": "GlobalTheory.Mem.exists_modulus_bb_disjoint", "child": "Formalism_LocalRingCardinality_SpanPowerMembership_Spaces", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.Mem.exists_modulus_bb_disjoint", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_ExistsModulusBbDisjoint", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp07_k2996", "child": "GoldbachSieve", "via": ["solution", "statement"]}
-{"parent": "Formalism.FourierDecayAlt.P.MAx1.ModelAlgebraRelations.half", "child": "Formalism.FourierDecayAlt.P.Mx6.half", "via": ["statement"]}
+{"parent": "Formalism.FourierDecayAlt.P.MAx1.ModelAlgebraRelations.half", "child": "Formalism.FourierDecayAlt.P.Mx6.half", "via": ["solution", "statement"]}
 {"parent": "Formalism.FourierDecayAlt.P.MAx1.ModelAlgebraRelations.half", "child": "Formalism_HermitianCurvature_HermitianCurvatureProofs_LowerLevelsSameScalar", "via": ["solution", "statement"]}
 {"parent": "Formalism.FourierDecayAlt.P.MAx1.ModelAlgebraRelations.half", "child": "Formalism_HermitianCurvature_StatementMA", "via": ["solution", "statement"]}
 {"parent": "Formalism.FourierDecayAlt.P.MAx1.ModelAlgebraRelations.half", "child": "Formalism_HermitianCurvature_HermitianCurvatureProofs_CoordinateCommuteRaisingConstant", "via": ["solution", "statement"]}
@@ -19797,15 +19797,15 @@
 {"parent": "GlobalTheory.Orb.starFn_mem_ccArch", "child": "Development_AbelianVarietyTheory_Definitions_Foundations_ExistsAuxiliaryPlaceNotMemFinset", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.Orb.starFn_mem_ccArch", "child": "GlobalTheory.AutomorphicL2Unitary.hasCompactSupport_starFn", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.Orb.starFn_mem_ccArch", "child": "Formalism.MainNotions.Lnk.Mod.hf", "via": ["solution", "statement"]}
-{"parent": "Formalism.FourierDecayAlt.P.MAx1.D5.kap_eq", "child": "Formalism.FourierDecayAlt.P.Mx6.kap_eq", "via": ["statement"]}
+{"parent": "Formalism.FourierDecayAlt.P.MAx1.D5.kap_eq", "child": "Formalism.FourierDecayAlt.P.Mx6.kap_eq", "via": ["solution", "statement"]}
 {"parent": "Formalism.FourierDecayAlt.P.MAx1.D5.kap_eq", "child": "Formalism_HermitianCurvature_StatementMA", "via": ["solution", "statement"]}
-{"parent": "Formalism.FourierDecayAlt.P.MAx1.D5.kap_eq", "child": "Formalism.FourierDecayAlt.P.Mx7.kap_eq", "via": ["statement"]}
-{"parent": "Formalism.FourierDecayAlt.P.MAx1.D5.kap_eq", "child": "Formalism.FourierDecayAlt.P.Mx5.kap_eq", "via": ["statement"]}
-{"parent": "Formalism.FourierDecayAlt.P.MAx1.D5.kap_eq", "child": "Formalism.FourierDecayAlt.P.Wd10.kap_eq", "via": ["statement"]}
+{"parent": "Formalism.FourierDecayAlt.P.MAx1.D5.kap_eq", "child": "Formalism.FourierDecayAlt.P.Mx7.kap_eq", "via": ["solution", "statement"]}
+{"parent": "Formalism.FourierDecayAlt.P.MAx1.D5.kap_eq", "child": "Formalism.FourierDecayAlt.P.Mx5.kap_eq", "via": ["solution", "statement"]}
+{"parent": "Formalism.FourierDecayAlt.P.MAx1.D5.kap_eq", "child": "Formalism.FourierDecayAlt.P.Wd10.kap_eq", "via": ["solution", "statement"]}
 {"parent": "Formalism.FourierDecayAlt.P.MAx1.D5.kap_eq", "child": "Formalism_HermitianCurvature_HermitianCurvatureProofs_CoordinateCommuteRaisingConstant", "via": ["solution", "statement"]}
 {"parent": "Formalism.FourierDecayAlt.P.MAx1.D5.kap_eq", "child": "Formalism_HermitianCurvature_HermitianCurvatureProofs_LowerLevelsSameScalar", "via": ["solution", "statement"]}
-{"parent": "Formalism.FourierDecayAlt.P.MAx1.D5.kap_eq", "child": "Formalism.FourierDecayAlt.P.Mx4.kap_eq", "via": ["statement"]}
-{"parent": "Formalism.FourierDecayAlt.P.MAx1.D5.kap_eq", "child": "Formalism.FourierDecayAlt.P.Mx8.kap_eq", "via": ["statement"]}
+{"parent": "Formalism.FourierDecayAlt.P.MAx1.D5.kap_eq", "child": "Formalism.FourierDecayAlt.P.Mx4.kap_eq", "via": ["solution", "statement"]}
+{"parent": "Formalism.FourierDecayAlt.P.MAx1.D5.kap_eq", "child": "Formalism.FourierDecayAlt.P.Mx8.kap_eq", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp07_k1054", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.SG.Pf.UnipB.JB_eq", "child": "Formalism_LocalToGlobal_SiegelLatticeTheory_HaarTransversals_UnitaryHaarProducts_SCompact", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.SG.Pf.UnipB.JB_eq", "child": "Formalism_LocalToGlobal_SiegelLatticeTheory_HaarTransversals_UnitaryHaarProducts_UnipTool", "via": ["solution", "statement"]}
@@ -24737,15 +24737,15 @@
 {"parent": "GlobalTheory.MemLoc.KerAll.cc_mu", "child": "Development_AbelianVarietyTheory_Definitions_AutomorphicMembership_IsCrisP", "via": ["solution", "statement"]}
 {"parent": "Formalism.FourierDecayAlt.P.MAx1.kap_eq", "child": "Formalism.FourierDecayAlt.P.Mx5.Lead.congr", "via": ["solution", "statement"]}
 {"parent": "Formalism.FourierDecayAlt.P.MAx1.kap_eq", "child": "Formalism_HermitianCurvature_HermitianCurvatureProofs_CoordinateCommuteRaisingConstant", "via": ["solution", "statement"]}
-{"parent": "Formalism.FourierDecayAlt.P.MAx1.kap_eq", "child": "Formalism.FourierDecayAlt.P.Mx6.kap_eq", "via": ["statement"]}
+{"parent": "Formalism.FourierDecayAlt.P.MAx1.kap_eq", "child": "Formalism.FourierDecayAlt.P.Mx6.kap_eq", "via": ["solution", "statement"]}
 {"parent": "Formalism.FourierDecayAlt.P.MAx1.kap_eq", "child": "Formalism_HermitianCurvature_StatementMA", "via": ["solution", "statement"]}
 {"parent": "Formalism.FourierDecayAlt.P.MAx1.kap_eq", "child": "Formalism.FourierDecayAlt.P.Mx7.IsPoly.congr", "via": ["solution", "statement"]}
-{"parent": "Formalism.FourierDecayAlt.P.MAx1.kap_eq", "child": "Formalism.FourierDecayAlt.P.Mx7.kap_eq", "via": ["statement"]}
-{"parent": "Formalism.FourierDecayAlt.P.MAx1.kap_eq", "child": "Formalism.FourierDecayAlt.P.Wd10.kap_eq", "via": ["statement"]}
-{"parent": "Formalism.FourierDecayAlt.P.MAx1.kap_eq", "child": "Formalism.FourierDecayAlt.P.Mx5.kap_eq", "via": ["statement"]}
+{"parent": "Formalism.FourierDecayAlt.P.MAx1.kap_eq", "child": "Formalism.FourierDecayAlt.P.Mx7.kap_eq", "via": ["solution", "statement"]}
+{"parent": "Formalism.FourierDecayAlt.P.MAx1.kap_eq", "child": "Formalism.FourierDecayAlt.P.Wd10.kap_eq", "via": ["solution", "statement"]}
+{"parent": "Formalism.FourierDecayAlt.P.MAx1.kap_eq", "child": "Formalism.FourierDecayAlt.P.Mx5.kap_eq", "via": ["solution", "statement"]}
 {"parent": "Formalism.FourierDecayAlt.P.MAx1.kap_eq", "child": "Formalism_HermitianCurvature_HermitianCurvatureProofs_LowerLevelsSameScalar", "via": ["solution", "statement"]}
-{"parent": "Formalism.FourierDecayAlt.P.MAx1.kap_eq", "child": "Formalism.FourierDecayAlt.P.Mx4.kap_eq", "via": ["statement"]}
-{"parent": "Formalism.FourierDecayAlt.P.MAx1.kap_eq", "child": "Formalism.FourierDecayAlt.P.Mx8.kap_eq", "via": ["statement"]}
+{"parent": "Formalism.FourierDecayAlt.P.MAx1.kap_eq", "child": "Formalism.FourierDecayAlt.P.Mx4.kap_eq", "via": ["solution", "statement"]}
+{"parent": "Formalism.FourierDecayAlt.P.MAx1.kap_eq", "child": "Formalism.FourierDecayAlt.P.Mx8.kap_eq", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.BetaAdd.exists_good_int", "child": "Formalism_LocalToGlobal_ProjectiveLattices_OneLtAbsNormReal", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.BetaAdd.exists_good_int", "child": "Development_AbelianVarietyTheory_Proofs_UnitaryExistence_BetaAtAddLeftAndDiagEqTwoOrder", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.BetaAdd.exists_good_int", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_DiscreteValuationRings_LBLocalC", "via": ["solution", "statement"]}
@@ -41160,7 +41160,7 @@
 {"parent": "Formalism_LocalToGlobal_Columns_UnipotentRightActionFunctionsW", "child": "Formalism.HC.Frame.iotaInv_iota", "via": ["statement"]}
 {"parent": "Formalism_LocalToGlobal_Columns_UnipotentRightActionFunctionsW", "child": "Formalism.HC.HostRaw.jOf_coe", "via": ["statement"]}
 {"parent": "Formalism.FourierDecayAlt.P.MAx1.D7.mA_eq", "child": "Formalism_HermitianCurvature_HermitianCurvatureProofs_LowerLevelsSameScalar", "via": ["solution", "statement"]}
-{"parent": "Formalism.FourierDecayAlt.P.MAx1.D7.mA_eq", "child": "Formalism.FourierDecayAlt.P.Mx7.mA_eq", "via": ["statement"]}
+{"parent": "Formalism.FourierDecayAlt.P.MAx1.D7.mA_eq", "child": "Formalism.FourierDecayAlt.P.Mx7.mA_eq", "via": ["solution", "statement"]}
 {"parent": "Formalism.FourierDecayAlt.P.MAx1.D7.mA_eq", "child": "Formalism_HermitianCurvature_StatementMA", "via": ["solution", "statement"]}
 {"parent": "Formalism.FourierDecayAlt.P.MAx1.D7.mA_eq", "child": "Formalism_HermitianCurvature_HermitianCurvatureProofs_CoordinateCommuteRaisingConstant", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp17_k1486", "child": "GoldbachSieve", "via": ["solution", "statement"]}
@@ -45021,7 +45021,7 @@
 {"parent": "GlobalTheory.SplitPlace.cA_incA", "child": "Formalism_LocalToGlobal_BesselHermitianTheta_LemmasWeil", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.SplitPlace.cA_incA", "child": "Development_AbelianVarietyTheory_Proofs_SatakeParameters_ExistsFinsetReps", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.SplitPlace.cA_incA", "child": "Development_AbelianVarietyTheory_Proofs_SatakeParameters_UnitarySupportedEquiv", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.SplitPlace.cA_incA", "child": "GlobalTheory.DualPairCheck.cA_incA", "via": ["statement"]}
+{"parent": "GlobalTheory.SplitPlace.cA_incA", "child": "GlobalTheory.DualPairCheck.cA_incA", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.FewZeros.dim_le", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_FirstCohomology_DimSplitPf", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.FewZeros.dim_le", "child": "Development_AbelianVarietyTheory_Proofs_DegenerationProofs_CardTorsionTranslateZerosLt", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.FewZeros.dim_le", "child": "Development_AbelianVarietyTheory_Definitions_ThetaMetrics_IsAmpleLBOfRelAmpleOfIsAffine", "via": ["solution", "statement"]}

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_84.Thm_GlobalTheory_LineDerWord_foldr_lineDer_eq_nd
 -- name    : GlobalTheory.LineDerWord.foldr_lineDer_eq_nd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:43:35.239698+00:00
 -- url     : https://prove2.me/theorems/6284401d-6071-5065-afbb-844859fdb7ec

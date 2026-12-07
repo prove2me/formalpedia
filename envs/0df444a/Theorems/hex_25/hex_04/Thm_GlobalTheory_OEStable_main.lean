@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_04.Thm_GlobalTheory_OEStable_main
 -- name    : GlobalTheory.OEStable.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T03:43:09.635683+00:00
 -- url     : https://prove2.me/theorems/25041c02-e2ab-538d-996b-38222ee8dcd5

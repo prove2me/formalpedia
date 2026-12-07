@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_06.hex_4d.Def_QiOPoQ_Supplement_Assumption63
 -- name    : QiOPoQ_Supplement_Assumption63
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T05:08:45.395058+00:00
 -- url     : https://prove2.me/theorems/064dcb8c-e189-4644-9a74-9ded79d13b4f
 -- title:

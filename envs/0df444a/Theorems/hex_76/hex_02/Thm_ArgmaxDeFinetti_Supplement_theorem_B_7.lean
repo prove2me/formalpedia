@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_76.hex_02.Thm_ArgmaxDeFinetti_Supplement_theorem_B_7
 -- name    : ArgmaxDeFinetti.Supplement.theorem_B_7
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T08:49:23.890386+00:00
 -- url     : https://prove2.me/theorems/76023ab4-6a99-4e04-aeba-04474d4634e7
 -- title:

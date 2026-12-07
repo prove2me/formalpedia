@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_69.hex_2e.Def_RLCDiscrepancy_smoothLambda
 -- name    : RLCDiscrepancy_smoothLambda
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:53:10.688203+00:00
 -- url     : https://prove2.me/theorems/692ee8a9-51fb-4d43-b3b2-750a83d56b81
 -- title:

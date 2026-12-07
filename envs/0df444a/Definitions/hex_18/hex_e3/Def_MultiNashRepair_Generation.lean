@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_18.hex_e3.Def_MultiNashRepair_Generation
 -- name    : MultiNashRepair_Generation
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T22:29:16.753021+00:00
 -- url     : https://prove2.me/theorems/18e3da3e-99a7-4581-a911-e6572533a42b
 -- title:

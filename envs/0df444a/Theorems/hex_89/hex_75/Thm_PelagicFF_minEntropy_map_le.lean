@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_89.hex_75.Thm_PelagicFF_minEntropy_map_le
 -- name    : PelagicFF.minEntropy_map_le
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T09:56:09.29319+00:00
 -- url     : https://prove2.me/theorems/89754fb5-7133-49df-80ad-d066913208c2
 -- title:

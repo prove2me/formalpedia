@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_85.hex_7a.Def_RecoveringBandits_gamma
 -- name    : RecoveringBandits_gamma
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T07:53:29.449677+00:00
 -- url     : https://prove2.me/theorems/857adeea-8ebf-4573-9438-b7154db3eb91
 -- title:

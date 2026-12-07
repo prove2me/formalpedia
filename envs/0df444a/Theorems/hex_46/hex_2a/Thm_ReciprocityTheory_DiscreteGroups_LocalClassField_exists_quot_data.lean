@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_2a.Thm_ReciprocityTheory_DiscreteGroups_LocalClassField_exists_quot_data
 -- name    : ReciprocityTheory.DiscreteGroups.LocalClassField.exists_quot_data
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:00:06.681475+00:00
 -- url     : https://prove2.me/theorems/462abfb9-8963-5fd0-be03-d833db6a3f47

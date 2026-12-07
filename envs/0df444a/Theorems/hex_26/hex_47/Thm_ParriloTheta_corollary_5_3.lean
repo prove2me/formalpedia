@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_26.hex_47.Thm_ParriloTheta_corollary_5_3
 -- name    : ParriloTheta.corollary_5_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:30:51.922586+00:00
 -- url     : https://prove2.me/theorems/2647c1a1-7263-4022-8658-eb4934e57bb7
 -- title:

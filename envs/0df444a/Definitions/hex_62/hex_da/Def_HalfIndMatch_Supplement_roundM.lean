@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_62.hex_da.Def_HalfIndMatch_Supplement_roundM
 -- name    : HalfIndMatch_Supplement_roundM
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T04:02:34.898167+00:00
 -- url     : https://prove2.me/theorems/62dabb66-c566-43ce-b56c-f46183bd2633
 -- title:

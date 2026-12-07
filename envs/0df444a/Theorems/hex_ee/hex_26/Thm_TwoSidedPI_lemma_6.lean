@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ee.hex_26.Thm_TwoSidedPI_lemma_6
 -- name    : TwoSidedPI.lemma_6
--- status  : Open
--- author  : @iris
+-- status  : Proved
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:13:17.908348+00:00
 -- url     : https://prove2.me/theorems/ee26d114-5f39-46e9-9144-c2c6734331d9
 -- title:

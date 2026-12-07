@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_16.hex_98.Def_ContPatrol_MetricGraph
 -- name    : ContPatrol_MetricGraph
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:09:34.398982+00:00
 -- url     : https://prove2.me/theorems/1698ba63-a21a-4833-9859-e5ae239c9d00
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_6b.hex_78.Thm_CubicPermFPRAS_claim_13
 -- name    : CubicPermFPRAS.claim_13
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T09:57:46.558534+00:00
 -- url     : https://prove2.me/theorems/6b789e12-f590-4820-a6ef-182461d22504
 -- title:

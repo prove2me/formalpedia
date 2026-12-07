@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_af.hex_53.Def_DRORSEquiv_Model
 -- name    : DRORSEquiv_Model
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T13:34:32.847387+00:00
 -- url     : https://prove2.me/theorems/af535263-ddea-4cdb-bd39-a77f07c3b5dc
 -- title:

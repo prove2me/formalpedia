@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_bc.hex_0c.Def_HardcoreSlices_downUp
 -- name    : HardcoreSlices_downUp
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T06:36:49.20851+00:00
 -- url     : https://prove2.me/theorems/bc0c98b8-f5d6-40b4-849e-4b51bdb742c1
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c3.hex_60.Thm_QuantumPRC_Supplement_theorem_4_7
 -- name    : QuantumPRC.Supplement.theorem_4_7
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T06:37:44.200211+00:00
 -- url     : https://prove2.me/theorems/c360e673-87b6-4767-a0a0-453896877799
 -- title:

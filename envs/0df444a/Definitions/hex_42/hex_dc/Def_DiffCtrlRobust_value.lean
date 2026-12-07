@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_42.hex_dc.Def_DiffCtrlRobust_value
 -- name    : DiffCtrlRobust_value
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:49:10.756239+00:00
 -- url     : https://prove2.me/theorems/42dc33eb-f604-4ec1-8ffc-3997623b4b1b
 -- title:

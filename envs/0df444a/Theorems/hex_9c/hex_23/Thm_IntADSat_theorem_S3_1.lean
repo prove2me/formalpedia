@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_9c.hex_23.Thm_IntADSat_theorem_S3_1
 -- name    : IntADSat.theorem_S3_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T12:52:14.119175+00:00
 -- url     : https://prove2.me/theorems/9c23f7d2-8d62-4234-bbc7-9ba8a47539ff
 -- title:

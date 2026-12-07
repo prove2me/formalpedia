@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_78.hex_9f.Def_KashUpgrade_firstOrderThreshold
 -- name    : KashUpgrade_firstOrderThreshold
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:22:12.629824+00:00
 -- url     : https://prove2.me/theorems/789fe238-1a0c-426e-9fc8-e3d4b35cf036
 -- title:

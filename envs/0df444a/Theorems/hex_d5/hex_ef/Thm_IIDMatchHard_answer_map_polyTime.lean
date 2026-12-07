@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_d5.hex_ef.Thm_IIDMatchHard_answer_map_polyTime
 -- name    : IIDMatchHard.answer_map_polyTime
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T08:08:09.470008+00:00
 -- url     : https://prove2.me/theorems/d5ef10e3-b4f8-40c4-bc7f-6b71ceeab3e0
 -- title:

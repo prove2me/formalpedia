@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ce.hex_d8.Def_MeanBudgetXC_edgeMass
 -- name    : MeanBudgetXC_edgeMass
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T05:39:25.546127+00:00
 -- url     : https://prove2.me/theorems/ced8e209-944c-4929-8eff-80891defe14e
 -- title:

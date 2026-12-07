@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_2f.hex_52.Thm_ContAssortLogit_lemma_4_fixed_point
 -- name    : ContAssortLogit.lemma_4_fixed_point
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:35:02.633514+00:00
 -- url     : https://prove2.me/theorems/2f5293f7-e09a-45c4-8945-00579abda602
 -- title:

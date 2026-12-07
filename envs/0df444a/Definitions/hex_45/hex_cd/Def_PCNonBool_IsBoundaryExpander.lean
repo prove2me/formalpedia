@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_45.hex_cd.Def_PCNonBool_IsBoundaryExpander
 -- name    : PCNonBool_IsBoundaryExpander
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T11:29:39.036215+00:00
 -- url     : https://prove2.me/theorems/45cde734-a565-4624-86e3-bcb96e7f952a
 -- title:

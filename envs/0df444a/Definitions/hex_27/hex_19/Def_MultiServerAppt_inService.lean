@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_27.hex_19.Def_MultiServerAppt_inService
 -- name    : MultiServerAppt_inService
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T18:59:11.327425+00:00
 -- url     : https://prove2.me/theorems/27191e8f-818b-4464-86ed-93bd3e45c33f
 -- title:

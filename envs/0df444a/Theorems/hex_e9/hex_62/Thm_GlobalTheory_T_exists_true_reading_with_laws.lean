@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_62.Thm_GlobalTheory_T_exists_true_reading_with_laws
 -- name    : GlobalTheory.T.exists_true_reading_with_laws
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-05T19:07:27.750423+00:00
 -- url     : https://prove2.me/theorems/e962ba8d-a400-57c0-a7f8-b34b5363975a

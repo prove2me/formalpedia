@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_cf.hex_97.Def_MultiServerAppt_dep
 -- name    : MultiServerAppt_dep
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T18:58:15.557079+00:00
 -- url     : https://prove2.me/theorems/cf97112d-8e7f-4df6-9d66-4b96e5b26ae8
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_52.hex_37.Thm_StatefulPricing_thm_3_6_proof_II
 -- name    : StatefulPricing.thm_3_6_proof_II
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T08:26:18.783825+00:00
 -- url     : https://prove2.me/theorems/5237ee14-4b77-44e3-ae1e-f5df7b60d5e9
 -- title:

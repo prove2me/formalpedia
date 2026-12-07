@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_1a.hex_85.Def_QaryCVP_alg3
 -- name    : QaryCVP_alg3
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T09:59:53.133654+00:00
 -- url     : https://prove2.me/theorems/1a853142-9331-4a63-9a12-36b0c1032339
 -- title:

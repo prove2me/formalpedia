@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_56.hex_1f.Def_NestedLogitFPTAS_SingleNest
 -- name    : NestedLogitFPTAS_SingleNest
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:26:53.287735+00:00
 -- url     : https://prove2.me/theorems/561f17e6-496a-48b4-a9ce-b8c569898945
 -- title:

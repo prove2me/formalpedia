@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_7b.Thm_GlobalTheory_ThK_LiftConst_ratU_countable
 -- name    : GlobalTheory.ThK.LiftConst.ratU_countable
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:14:00.980158+00:00
 -- url     : https://prove2.me/theorems/6f7b2795-797c-5848-9d3d-06e5d1c54ffc

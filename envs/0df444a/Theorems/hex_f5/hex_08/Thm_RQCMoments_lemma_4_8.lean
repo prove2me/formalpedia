@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_f5.hex_08.Thm_RQCMoments_lemma_4_8
 -- name    : RQCMoments.lemma_4_8
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-11T04:08:27.936958+00:00
 -- url     : https://prove2.me/theorems/f508ca6d-00bb-4ed9-ad92-bd777384c909
 -- title:

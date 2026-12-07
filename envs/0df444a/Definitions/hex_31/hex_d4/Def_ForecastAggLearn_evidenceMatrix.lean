@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_31.hex_d4.Def_ForecastAggLearn_evidenceMatrix
 -- name    : ForecastAggLearn_evidenceMatrix
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:25:14.458983+00:00
 -- url     : https://prove2.me/theorems/31d4fac3-6d6a-462e-9785-f6bde90e04c1
 -- title:

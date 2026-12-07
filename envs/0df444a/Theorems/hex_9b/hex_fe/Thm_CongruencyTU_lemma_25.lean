@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_9b.hex_fe.Thm_CongruencyTU_lemma_25
 -- name    : CongruencyTU.lemma_25
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:45:04.163003+00:00
 -- url     : https://prove2.me/theorems/9bfeb484-0081-4d68-96c6-c4bc51e840d5
 -- title:

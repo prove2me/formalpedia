@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_73.hex_c9.Def_DeltaSLearning_xi
 -- name    : DeltaSLearning_xi
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:08:22.079994+00:00
 -- url     : https://prove2.me/theorems/73c99c50-b8fa-4c95-ac46-739a09fefc74
 -- title:

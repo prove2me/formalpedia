@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_a3.hex_9d.Thm_PathORAMCap_proposition_5_3
 -- name    : PathORAMCap.proposition_5_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:51:44.8814+00:00
 -- url     : https://prove2.me/theorems/a39d47eb-111c-4626-80bc-1542561b59f7
 -- title:

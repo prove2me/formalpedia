@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_57.hex_72.Thm_WalkTreeCluster_corollary_7_8
 -- name    : WalkTreeCluster.corollary_7_8
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T07:53:25.490637+00:00
 -- url     : https://prove2.me/theorems/5772df43-c52a-4820-b29f-9475415bed82
 -- title:

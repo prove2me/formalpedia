@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_d2.Thm_GlobalTheory_DualFrobNil_isNil_dual_frobenius
 -- name    : GlobalTheory.DualFrobNil.isNil_dual_frobenius
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-05T18:54:25.753323+00:00
 -- url     : https://prove2.me/theorems/11d2feba-5505-5321-8f17-fda90e28b805

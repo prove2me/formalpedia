@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_96.hex_fb.Thm_SweepingDesing_proposition_20
 -- name    : SweepingDesing.proposition_20
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:16:34.568548+00:00
 -- url     : https://prove2.me/theorems/96fb03f6-ef2a-452c-a75f-fbbb84703d05
 -- title:

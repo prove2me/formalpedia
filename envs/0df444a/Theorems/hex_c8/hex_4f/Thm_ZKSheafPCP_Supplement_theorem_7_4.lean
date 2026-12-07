@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c8.hex_4f.Thm_ZKSheafPCP_Supplement_theorem_7_4
 -- name    : ZKSheafPCP.Supplement.theorem_7_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-18T07:25:12.350234+00:00
 -- url     : https://prove2.me/theorems/c84f93b9-6624-44d0-b047-11782f961018
 -- title:

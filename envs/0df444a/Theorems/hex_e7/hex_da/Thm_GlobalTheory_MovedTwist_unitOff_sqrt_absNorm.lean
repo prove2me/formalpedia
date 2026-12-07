@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_da.Thm_GlobalTheory_MovedTwist_unitOff_sqrt_absNorm
 -- name    : GlobalTheory.MovedTwist.unitOff_sqrt_absNorm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:51:59.133136+00:00
 -- url     : https://prove2.me/theorems/e7daebfa-28e0-510d-bd1b-4de5394a6b73

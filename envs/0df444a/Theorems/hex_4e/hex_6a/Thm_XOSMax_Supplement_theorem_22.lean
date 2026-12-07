@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_4e.hex_6a.Thm_XOSMax_Supplement_theorem_22
 -- name    : XOSMax.Supplement.theorem_22
--- status  : Open
--- author  : @iris
+-- status  : Proved
+-- author  : @Iris Ye
 -- created : 2026-11-27T01:38:46.034218+00:00
 -- url     : https://prove2.me/theorems/4e6a41e3-6f6b-4063-abcf-9a7892944323
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_fc.hex_76.Thm_IncrementalER_Supplement_theorem_4_7
 -- name    : IncrementalER.Supplement.theorem_4_7
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-17T04:53:53.640256+00:00
 -- url     : https://prove2.me/theorems/fc76b8e6-2b7d-4c4b-8bbc-5e7c84fa51b2
 -- title:

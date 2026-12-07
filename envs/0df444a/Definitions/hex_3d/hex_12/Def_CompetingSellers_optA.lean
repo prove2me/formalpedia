@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3d.hex_12.Def_CompetingSellers_optA
 -- name    : CompetingSellers_optA
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T03:09:44.801628+00:00
 -- url     : https://prove2.me/theorems/3d127455-0583-47d6-9de1-a227b6a7e863
 -- title:

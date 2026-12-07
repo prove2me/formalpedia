@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_67.hex_6b.Def_TorchFire_Model_traceDist
 -- name    : TorchFire_Model_traceDist
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-11T08:30:03.954905+00:00
 -- url     : https://prove2.me/theorems/676bfc29-9b6f-48c0-a9cb-009f827ced3b
 -- title:

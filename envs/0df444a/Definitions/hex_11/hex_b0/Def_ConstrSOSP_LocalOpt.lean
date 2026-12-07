@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_11.hex_b0.Def_ConstrSOSP_LocalOpt
 -- name    : ConstrSOSP_LocalOpt
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T21:01:55.999204+00:00
 -- url     : https://prove2.me/theorems/11b02be7-328e-421c-940e-851629317414
 -- title:

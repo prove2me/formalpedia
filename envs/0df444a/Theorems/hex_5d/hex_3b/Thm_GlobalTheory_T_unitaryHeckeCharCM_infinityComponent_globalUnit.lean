@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_3b.Thm_GlobalTheory_T_unitaryHeckeCharCM_infinityComponent_globalUnit
 -- name    : GlobalTheory.T.unitaryHeckeCharCM_infinityComponent_globalUnit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:10:39.836491+00:00
 -- url     : https://prove2.me/theorems/5d3b8e0f-cfab-533d-bea9-556f2107de1e

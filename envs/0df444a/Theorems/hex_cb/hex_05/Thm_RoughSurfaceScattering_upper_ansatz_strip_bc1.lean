@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_05.Thm_RoughSurfaceScattering_upper_ansatz_strip_bc1
 -- name    : RoughSurfaceScattering.upper_ansatz_strip_bc1
--- status  : Open
+-- status  : Proved
 -- author  : @もち
 -- created : 2026-12-03T16:35:14.607294+00:00
 -- url     : https://prove2.me/theorems/cb054244-dc47-5f01-9330-fc0f66d82245

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_d5.Thm_GlobalTheory_HalfAverage_charTwist_eq_one_at_split
 -- name    : GlobalTheory.HalfAverage.charTwist_eq_one_at_split
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T06:22:28.259539+00:00
 -- url     : https://prove2.me/theorems/74d59197-1427-5b3b-ac3e-42036751f9dd

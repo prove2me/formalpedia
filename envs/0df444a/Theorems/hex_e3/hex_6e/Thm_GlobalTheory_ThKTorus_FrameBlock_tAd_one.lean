@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_6e.Thm_GlobalTheory_ThKTorus_FrameBlock_tAd_one
 -- name    : GlobalTheory.ThKTorus.FrameBlock.tAd_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T06:12:37.020477+00:00
 -- url     : https://prove2.me/theorems/e36ec2f5-e147-4a64-bf55-a3f819e06fe9

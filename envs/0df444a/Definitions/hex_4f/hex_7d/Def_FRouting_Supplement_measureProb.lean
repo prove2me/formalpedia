@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4f.hex_7d.Def_FRouting_Supplement_measureProb
 -- name    : FRouting_Supplement_measureProb
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T14:21:28.619659+00:00
 -- url     : https://prove2.me/theorems/4f7d04ed-46c2-4734-816c-1dcf4afbfbc6
 -- title:

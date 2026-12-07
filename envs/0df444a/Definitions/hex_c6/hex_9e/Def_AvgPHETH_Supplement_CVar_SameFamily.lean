@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c6.hex_9e.Def_AvgPHETH_Supplement_CVar_SameFamily
 -- name    : AvgPHETH_Supplement_CVar_SameFamily
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-22T04:37:25.584641+00:00
 -- url     : https://prove2.me/theorems/c69ea868-9932-4fe3-a610-236b8d69c62c
 -- title:

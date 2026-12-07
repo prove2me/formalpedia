@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_aa.hex_de.Def_MultiphaseDisj_FiniteInfo
 -- name    : MultiphaseDisj_FiniteInfo
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:27:44.027306+00:00
 -- url     : https://prove2.me/theorems/aade5b89-fbfb-4829-9b5e-666679f76ea4
 -- title:

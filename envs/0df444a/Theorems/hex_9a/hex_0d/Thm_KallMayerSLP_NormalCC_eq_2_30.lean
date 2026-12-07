@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_9a.hex_0d.Thm_KallMayerSLP_NormalCC_eq_2_30
 -- name    : KallMayerSLP.NormalCC.eq_2_30
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:10:23.180624+00:00
 -- url     : https://prove2.me/theorems/9a0dacc9-7c3c-4ec4-b8e4-fc9f18452e5e
 -- title:

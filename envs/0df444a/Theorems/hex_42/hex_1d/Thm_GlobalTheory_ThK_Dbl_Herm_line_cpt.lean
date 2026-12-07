@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_1d.Thm_GlobalTheory_ThK_Dbl_Herm_line_cpt
 -- name    : GlobalTheory.ThK.Dbl.Herm.line_cpt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:19:38.474387+00:00
 -- url     : https://prove2.me/theorems/421dcbec-eacc-5e02-8018-fdaa6a508b3f

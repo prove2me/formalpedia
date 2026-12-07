@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_80.hex_e4.Def_LevyExtrema_SBA_runSup
 -- name    : LevyExtrema_SBA_runSup
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:38:50.696554+00:00
 -- url     : https://prove2.me/theorems/80e40c5e-19ed-4e61-90bd-1c2a49bba3a4
 -- title:

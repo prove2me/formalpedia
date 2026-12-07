@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_93.hex_e8.Def_ForkJoinDelay_coefC
 -- name    : ForkJoinDelay_coefC
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:29:54.618248+00:00
 -- url     : https://prove2.me/theorems/93e89e5b-bcd3-45b1-ab68-d1150cb65ce8
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_d3.hex_9c.Thm_MultiPurchaseMNL_claim_2
 -- name    : MultiPurchaseMNL.claim_2
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:13:43.57118+00:00
 -- url     : https://prove2.me/theorems/d39c6379-9a3a-457f-aa73-d9050b05ccd7
 -- title:

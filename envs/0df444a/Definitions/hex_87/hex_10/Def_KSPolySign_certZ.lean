@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_87.hex_10.Def_KSPolySign_certZ
 -- name    : KSPolySign_certZ
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T22:39:36.476203+00:00
 -- url     : https://prove2.me/theorems/8710b79b-7427-458e-a0ff-c33e773400a3
 -- title:

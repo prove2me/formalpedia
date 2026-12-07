@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_bf.hex_ab.Def_EllipsoidFitting_constraintMap
 -- name    : EllipsoidFitting_constraintMap
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:41:15.080219+00:00
 -- url     : https://prove2.me/theorems/bfabec66-b82f-4518-962e-9a9691740b0c
 -- title:

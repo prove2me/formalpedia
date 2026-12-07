@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ea.hex_68.Def_SteurerHDX_flagsComplex
 -- name    : SteurerHDX_flagsComplex
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T11:31:01.881934+00:00
 -- url     : https://prove2.me/theorems/ea68eded-163b-4a71-8caa-a6005541d04f
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_02.Thm_GlobalTheory_T_doubling_eigen_intertwiner_triple_compatible
 -- name    : GlobalTheory.T.doubling_eigen_intertwiner_triple_compatible
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T07:30:02.368381+00:00
 -- url     : https://prove2.me/theorems/6e027ff8-8586-556a-b164-7b6c27b394cf

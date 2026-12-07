@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_eb.hex_63.Thm_GraphTensorCP_lemma_4_8
 -- name    : GraphTensorCP.lemma_4_8
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T17:06:58.989444+00:00
 -- url     : https://prove2.me/theorems/eb6301a7-5836-4a97-be8a-d16146340b24
 -- title:

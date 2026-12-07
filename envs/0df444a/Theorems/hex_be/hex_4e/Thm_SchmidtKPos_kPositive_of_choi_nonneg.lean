@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_be.hex_4e.Thm_SchmidtKPos_kPositive_of_choi_nonneg
 -- name    : SchmidtKPos.kPositive_of_choi_nonneg
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:51:51.708968+00:00
 -- url     : https://prove2.me/theorems/be4e294e-d7ee-4e85-ba89-e33f7dd2ba0b
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_34.hex_58.Def_OptimalSpectrum_Entangled_SortedProbVec
 -- name    : OptimalSpectrum_Entangled_SortedProbVec
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T07:18:04.680253+00:00
 -- url     : https://prove2.me/theorems/34581f21-2957-416f-8f05-6090166e3261
 -- title:

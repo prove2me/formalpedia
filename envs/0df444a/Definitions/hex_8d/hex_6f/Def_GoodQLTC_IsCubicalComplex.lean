@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_8d.hex_6f.Def_GoodQLTC_IsCubicalComplex
 -- name    : GoodQLTC_IsCubicalComplex
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T07:44:36.156355+00:00
 -- url     : https://prove2.me/theorems/8d6f8e17-f48f-4f0d-aa0b-dbfee8f28941
 -- title:

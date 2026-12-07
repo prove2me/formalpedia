@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_45.hex_77.Thm_ModLatSVP_Supplement_theorem_3_1
 -- name    : ModLatSVP.Supplement.theorem_3_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T07:19:59.792195+00:00
 -- url     : https://prove2.me/theorems/45771359-4208-4918-81e1-cd30bf615c83
 -- title:

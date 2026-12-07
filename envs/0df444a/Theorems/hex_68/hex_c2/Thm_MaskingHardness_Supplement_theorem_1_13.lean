@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_68.hex_c2.Thm_MaskingHardness_Supplement_theorem_1_13
 -- name    : MaskingHardness.Supplement.theorem_1_13
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T05:34:35.720451+00:00
 -- url     : https://prove2.me/theorems/68c22826-f9f3-4f0a-8b63-506fe5fd7901
 -- title:

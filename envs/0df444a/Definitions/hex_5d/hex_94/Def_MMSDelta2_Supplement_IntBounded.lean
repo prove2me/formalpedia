@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5d.hex_94.Def_MMSDelta2_Supplement_IntBounded
 -- name    : MMSDelta2_Supplement_IntBounded
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T07:05:43.834218+00:00
 -- url     : https://prove2.me/theorems/5d94646b-1c1e-4c13-9e4b-8ca46d0ee1f1
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_d3.hex_a7.Thm_FermionModewise_fcm_real_antisymm
 -- name    : FermionModewise.fcm_real_antisymm
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:32:12.931218+00:00
 -- url     : https://prove2.me/theorems/d3a7381b-bd15-4750-bc00-2f632012df0d
 -- title:

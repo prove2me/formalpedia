@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b3.hex_c8.Def_CentralStrQ_Strings
 -- name    : CentralStrQ_Strings
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T17:20:51.014246+00:00
 -- url     : https://prove2.me/theorems/b3c86c2f-d148-4b31-826b-a0c5f4cd9300
 -- title:

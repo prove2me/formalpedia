@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_30.hex_fb.Def_RecruitSmaller_Supplement_IsDSIC
 -- name    : RecruitSmaller_Supplement_IsDSIC
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T00:54:19.42382+00:00
 -- url     : https://prove2.me/theorems/30fb20e6-7904-4444-845b-8fbb0434b119
 -- title:

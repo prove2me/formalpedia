@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9e.hex_64.Def_ReplicableOL_bernLoss
 -- name    : ReplicableOL_bernLoss
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T05:44:01.939981+00:00
 -- url     : https://prove2.me/theorems/9e64f6c2-f930-4491-b58c-c34ba8403923
 -- title:

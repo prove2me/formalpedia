@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_92.hex_9f.Def_DotySW_Deranged_ActsBy
 -- name    : DotySW_Deranged_ActsBy
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:36:57.539691+00:00
 -- url     : https://prove2.me/theorems/929fb4b1-a5fd-4a30-80bf-59e915e96f79
 -- title:

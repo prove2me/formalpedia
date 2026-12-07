@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_23.hex_27.Thm_CondGeoVerif_Supplement_theorem_C_3
 -- name    : CondGeoVerif.Supplement.theorem_C_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T02:13:26.071982+00:00
 -- url     : https://prove2.me/theorems/2327a1f2-b2c7-4c84-81c5-775942c35f0d
 -- title:

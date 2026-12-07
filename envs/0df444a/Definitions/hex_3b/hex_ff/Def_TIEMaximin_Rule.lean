@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3b.hex_ff.Def_TIEMaximin_Rule
 -- name    : TIEMaximin_Rule
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:38:25.719936+00:00
 -- url     : https://prove2.me/theorems/3bffbbb4-73ae-48b7-a659-eddfedb9a335
 -- title:

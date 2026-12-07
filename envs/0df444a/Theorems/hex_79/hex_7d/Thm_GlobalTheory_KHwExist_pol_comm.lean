@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_7d.Thm_GlobalTheory_KHwExist_pol_comm
 -- name    : GlobalTheory.KHwExist.pol_comm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:41:34.399905+00:00
 -- url     : https://prove2.me/theorems/797dbe10-39b2-57a7-9e42-091f0f27e9c7

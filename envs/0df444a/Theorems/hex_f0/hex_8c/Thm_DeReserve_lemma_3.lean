@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_f0.hex_8c.Thm_DeReserve_lemma_3
 -- name    : DeReserve.lemma_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T20:23:23.425247+00:00
 -- url     : https://prove2.me/theorems/f08c61d0-7f13-4eac-9a37-595e02c42627
 -- title:

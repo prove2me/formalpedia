@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_0d.hex_ec.Thm_PNormReg_lemma_9_form
 -- name    : PNormReg.lemma_9_form
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T05:40:30.978142+00:00
 -- url     : https://prove2.me/theorems/0dec6400-e0e0-4660-9ce9-ffb2aba26528
 -- title:

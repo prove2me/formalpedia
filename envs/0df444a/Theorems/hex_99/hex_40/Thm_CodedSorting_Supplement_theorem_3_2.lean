@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_99.hex_40.Thm_CodedSorting_Supplement_theorem_3_2
 -- name    : CodedSorting.Supplement.theorem_3_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T11:50:35.028205+00:00
 -- url     : https://prove2.me/theorems/9940704a-cb02-4a2b-87fe-74239c063b8a
 -- title:

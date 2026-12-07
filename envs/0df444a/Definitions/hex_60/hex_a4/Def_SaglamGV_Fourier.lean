@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_60.hex_a4.Def_SaglamGV_Fourier
 -- name    : SaglamGV_Fourier
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-12T06:48:56.652165+00:00
 -- url     : https://prove2.me/theorems/60a40745-59e1-4fd7-8c94-cc5d70b4e135
 -- title:

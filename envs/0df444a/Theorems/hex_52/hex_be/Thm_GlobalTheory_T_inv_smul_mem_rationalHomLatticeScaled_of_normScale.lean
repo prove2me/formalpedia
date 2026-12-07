@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_be.Thm_GlobalTheory_T_inv_smul_mem_rationalHomLatticeScaled_of_normScale
 -- name    : GlobalTheory.T.inv_smul_mem_rationalHomLatticeScaled_of_normScale
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T04:54:40.538437+00:00
 -- url     : https://prove2.me/theorems/52be7df7-ea25-5ea5-878d-aa070ba15354

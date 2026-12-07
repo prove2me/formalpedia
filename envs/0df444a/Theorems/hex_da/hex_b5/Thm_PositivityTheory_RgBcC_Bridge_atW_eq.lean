@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_b5.Thm_PositivityTheory_RgBcC_Bridge_atW_eq
 -- name    : PositivityTheory.RgBcC.Bridge.atW_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:39:28.554262+00:00
 -- url     : https://prove2.me/theorems/dab5457c-8ec3-5393-96b9-fc4d2bde9842

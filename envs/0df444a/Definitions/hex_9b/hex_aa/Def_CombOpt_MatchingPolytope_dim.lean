@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9b.hex_aa.Def_CombOpt_MatchingPolytope_dim
 -- name    : CombOpt_MatchingPolytope_dim
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:05:20.381009+00:00
 -- url     : https://prove2.me/theorems/9baaae5b-de9e-4f64-a782-89973aa92d08
 -- title:

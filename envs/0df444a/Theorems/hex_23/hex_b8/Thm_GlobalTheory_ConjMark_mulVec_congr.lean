@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_b8.Thm_GlobalTheory_ConjMark_mulVec_congr
 -- name    : GlobalTheory.ConjMark.mulVec_congr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:27:03.019022+00:00
 -- url     : https://prove2.me/theorems/23b8edca-8ca2-5cc0-bb95-3690300914c5

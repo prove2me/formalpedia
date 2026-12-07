@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_38.hex_b7.Thm_DiagLinesLDT_proposition_4_6
 -- name    : DiagLinesLDT.proposition_4_6
--- status  : Open
--- author  : @iris
+-- status  : Proved
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:56:06.801203+00:00
 -- url     : https://prove2.me/theorems/38b78c82-ad6a-43e3-a8c2-b7e7ed25fe82
 -- title:

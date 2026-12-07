@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_57.hex_a3.Thm_PottsCIZeroFree_Supplement_theorem_5_6
 -- name    : PottsCIZeroFree.Supplement.theorem_5_6
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T14:36:53.219632+00:00
 -- url     : https://prove2.me/theorems/57a330f7-61a5-4808-937c-def25a8bfc49
 -- title:

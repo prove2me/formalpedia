@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_df.hex_20.Thm_SysBathGibbs_proposition_6_5
 -- name    : SysBathGibbs.proposition_6_5
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:37:02.542299+00:00
 -- url     : https://prove2.me/theorems/df205164-ded8-449d-8683-c04a57bd1270
 -- title:

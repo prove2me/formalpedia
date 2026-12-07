@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d3.hex_8a.Def_HypRecov_encNat
 -- name    : HypRecov_encNat
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T16:35:59.184685+00:00
 -- url     : https://prove2.me/theorems/d38a4535-3209-406d-8179-b5e835cfde70
 -- title:

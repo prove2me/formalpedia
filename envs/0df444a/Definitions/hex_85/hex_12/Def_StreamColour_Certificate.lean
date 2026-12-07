@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_85.hex_12.Def_StreamColour_Certificate
 -- name    : StreamColour_Certificate
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T07:51:59.738649+00:00
 -- url     : https://prove2.me/theorems/8512fb45-59ba-4e89-a036-dde881c9738d
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ab.hex_95.Thm_ConstDepthUnitary_three_query_synthesis
 -- name    : ConstDepthUnitary.three_query_synthesis
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:48:45.43154+00:00
 -- url     : https://prove2.me/theorems/ab95231f-c56e-4274-95a9-272567fe87ab
 -- title:

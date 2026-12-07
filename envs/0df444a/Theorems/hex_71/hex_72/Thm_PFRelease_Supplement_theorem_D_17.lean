@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_71.hex_72.Thm_PFRelease_Supplement_theorem_D_17
 -- name    : PFRelease.Supplement.theorem_D_17
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T14:47:46.818385+00:00
 -- url     : https://prove2.me/theorems/717274ac-5dd5-40de-9b5e-6c20084e52cc
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_87.Thm_PositivityTheory_ThKF_A_phB_fin
 -- name    : PositivityTheory.ThKF.A.phB_fin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:21:35.486487+00:00
 -- url     : https://prove2.me/theorems/5887e21d-a033-58fe-8b47-e4bca805005f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_9d.Thm_GlobalTheory_T_finite_closed_ringStable_subgroup_abelian_no_torsion
 -- name    : GlobalTheory.T.finite_closed_ringStable_subgroup_abelian_no_torsion
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-05T19:09:05.746115+00:00
 -- url     : https://prove2.me/theorems/5b9d2adc-df27-5407-b4bf-45a2f8ec7d9e

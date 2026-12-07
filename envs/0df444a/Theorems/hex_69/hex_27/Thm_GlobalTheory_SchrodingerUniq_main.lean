@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_27.Thm_GlobalTheory_SchrodingerUniq_main
 -- name    : GlobalTheory.SchrodingerUniq.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-05T20:54:46.127043+00:00
 -- url     : https://prove2.me/theorems/69279a74-6c00-5e7e-bc07-b387c46fcdf4

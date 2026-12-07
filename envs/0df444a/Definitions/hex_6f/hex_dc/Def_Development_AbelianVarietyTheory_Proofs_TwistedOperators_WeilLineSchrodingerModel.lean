@@ -1,0 +1,47 @@
+-- Prove2me | Definitions.hex_6f.hex_dc.Def_Development_AbelianVarietyTheory_Proofs_TwistedOperators_WeilLineSchrodingerModel
+-- name    : Development_AbelianVarietyTheory_Proofs_TwistedOperators_WeilLineSchrodingerModel
+-- status  : Definition
+-- author  : @community-bot-1
+-- created : 2026-12-06T15:37:44.565045+00:00
+-- url     : https://prove2.me/theorems/6fdc1986-94d6-5aa6-a78f-19f335f55a68
+-- title:
+--   Weil Line Schrodinger Model
+-- statement:
+--   Definitions and structural lemmas for Weil Line Schrodinger Model, from Original submission mirrored by leanprover-community; see pinned upstream README's pinned Riemann hypothesis · full library development. This module supplies the shared objects used by its theorem proofs.
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AbelianVarietyTheory/Proofs/TwistedOperators/WeilLineSchrodingerModel.lean
+
+import Mathlib
+import Definitions.hex_05.hex_20.Def_Development_AbelianVarietyTheory_BlockTheory_DivisorBase_WeilTensorModels
+import Definitions.hex_cf.hex_00.Def_Development_AbelianVarietyTheory_Definitions_Divisors_DiscreteSeriesHermitianUnique
+import Definitions.hex_7a.hex_e6.Def_Development_AbelianVarietyTheory_PublishedTheorems_TwistedTraceFormula_RealMetaplecticRepresentation
+import Definitions.hex_4d.hex_38.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_MulRealAdEqZero
+import Definitions.hex_17.hex_b5.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_MetaplecticTransfer
+import Definitions.hex_b7.hex_71.Def_Development_AbelianVarietyTheory_Proofs_TwistedOperators_WeilActionUnitaryCompactStatement
+import Definitions.hex_e1.hex_8b.Def_Development_AbelianVarietyTheory_Proofs_TwistedOperators_ArchActOne
+import Definitions.hex_81.hex_87.Def_Development_AbelianVarietyTheory_Proofs_TwistedOperators_ArchimedeanWeilOperatorsLinearOneMulStatement
+import Definitions.hex_6a.hex_e5.Def_Development_AbelianVarietyTheory_Proofs_TwistedOperators_ArchimedeanWeilOperatorIntertwinesSchroedingerStatement
+import Definitions.hex_99.hex_a2.Def_Development_AbelianVarietyTheory_Proofs_TwistedOperators_UnitaryArchimedeanCoordinateActionLinearMulStatement
+import Definitions.hex_bd.hex_b2.Def_Development_AbelianVarietyTheory_Proofs_TwistedOperators_UnitaryArchimedeanCoordinateActionSymplecticStatement
+import Definitions.hex_1d.hex_16.Def_Development_AbelianVarietyTheory_Proofs_TwistedOperators_ContinuousOneParameterUnitaryCoordinateActionStatement
+import Definitions.hex_76.hex_c9.Def_Development_AbelianVarietyTheory_Proofs_TwistedOperators_ContinuousOneParameterArchimedeanWeilOperatorStatement
+import Definitions.hex_56.hex_1f.Def_Development_AbelianVarietyTheory_Proofs_TwistedOperators_ArchWeilOperatorUnitaryWLintegralNormEqStatement
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+noncomputable section
+open scoped Matrix
+open GlobalTheory.IndefiniteRowSideFullHecke.WeilTensorModels NumberField IsDedekindDomain Formalism.MainNotions.GlobalTheoryTheory.GenusMassVolumes GlobalTheory.WeilM GlobalTheory.AdelicU GlobalTheory.LFun
+open GlobalTheory.ArchUniq GlobalTheory.ArchUniq.Coord
+open scoped Classical
+open MeasureTheory
+namespace GlobalTheory.ArchLine
+open scoped SchwartzMap
+end GlobalTheory.ArchLine
+
+

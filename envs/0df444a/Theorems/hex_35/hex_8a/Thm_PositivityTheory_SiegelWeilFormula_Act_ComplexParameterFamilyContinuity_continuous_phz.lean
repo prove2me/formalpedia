@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_8a.Thm_PositivityTheory_SiegelWeilFormula_Act_ComplexParameterFamilyContinuity_continuous_phz
 -- name    : PositivityTheory.SiegelWeilFormula.Act.ComplexParameterFamilyContinuity.continuous_phz
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T05:41:18.375485+00:00
 -- url     : https://prove2.me/theorems/358a5100-9b76-59c5-b0eb-75d853f05de7

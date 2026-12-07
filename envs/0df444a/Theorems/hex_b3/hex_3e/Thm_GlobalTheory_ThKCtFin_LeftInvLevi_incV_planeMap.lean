@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_3e.Thm_GlobalTheory_ThKCtFin_LeftInvLevi_incV_planeMap
 -- name    : GlobalTheory.ThKCtFin.LeftInvLevi.incV_planeMap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:48:21.617088+00:00
 -- url     : https://prove2.me/theorems/b33eea57-8909-5996-9820-86e74bc012c4

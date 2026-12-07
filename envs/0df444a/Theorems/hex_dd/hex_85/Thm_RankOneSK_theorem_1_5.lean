@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_dd.hex_85.Thm_RankOneSK_theorem_1_5
 -- name    : RankOneSK.theorem_1_5
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:30:40.471198+00:00
 -- url     : https://prove2.me/theorems/dd85a0c2-640c-441b-931b-d99e09404d26
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_f8.hex_38.Thm_ResolvingPricing_Tsharp_isStoppingTime
 -- name    : ResolvingPricing.Tsharp_isStoppingTime
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:27:46.210163+00:00
 -- url     : https://prove2.me/theorems/f83889bd-fa91-4376-82dc-b1519342d6cf
 -- title:

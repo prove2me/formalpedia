@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_01.hex_0b.Thm_SpinGirth5_proposition_14_schur
 -- name    : SpinGirth5.proposition_14_schur
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:11:44.525916+00:00
 -- url     : https://prove2.me/theorems/010b81a4-ce60-4e04-b4c9-47517b3d49c9
 -- title:

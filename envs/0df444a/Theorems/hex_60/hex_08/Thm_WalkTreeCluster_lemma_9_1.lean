@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_60.hex_08.Thm_WalkTreeCluster_lemma_9_1
 -- name    : WalkTreeCluster.lemma_9_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T07:56:58.71644+00:00
 -- url     : https://prove2.me/theorems/6008add0-77ab-4811-b418-83fda7609fa8
 -- title:

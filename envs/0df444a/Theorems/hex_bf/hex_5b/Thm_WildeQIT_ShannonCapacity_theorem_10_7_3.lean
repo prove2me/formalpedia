@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_bf.hex_5b.Thm_WildeQIT_ShannonCapacity_theorem_10_7_3
 -- name    : WildeQIT.ShannonCapacity.theorem_10_7_3
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T18:36:23.886099+00:00
 -- url     : https://prove2.me/theorems/bf5bd8da-bde8-4db9-bbde-65480f8a6d8e
 -- title:

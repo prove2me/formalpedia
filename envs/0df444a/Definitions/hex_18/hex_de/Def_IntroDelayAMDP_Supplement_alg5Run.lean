@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_18.hex_de.Def_IntroDelayAMDP_Supplement_alg5Run
 -- name    : IntroDelayAMDP_Supplement_alg5Run
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T07:51:45.162858+00:00
 -- url     : https://prove2.me/theorems/18de1a8b-6d06-4acf-bb60-86c08c125e9a
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_56.hex_b0.Def_DynSort_jumpDown
 -- name    : DynSort_jumpDown
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:35:46.43041+00:00
 -- url     : https://prove2.me/theorems/56b09704-b256-4295-ad30-6f26e96e9880
 -- title:

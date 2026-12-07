@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_13.hex_c1.Thm_SparseHistComm_lemma_2_eq_18
 -- name    : SparseHistComm.lemma_2_eq_18
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:42:13.570334+00:00
 -- url     : https://prove2.me/theorems/13c18406-571a-4d9d-a6fb-4c0542c1b93f
 -- title:

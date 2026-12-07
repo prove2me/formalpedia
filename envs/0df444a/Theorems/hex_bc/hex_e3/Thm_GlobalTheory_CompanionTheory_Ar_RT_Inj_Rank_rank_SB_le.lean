@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_e3.Thm_GlobalTheory_CompanionTheory_Ar_RT_Inj_Rank_rank_SB_le
 -- name    : GlobalTheory.CompanionTheory.Ar.RT.Inj.Rank.rank_SB_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-05T23:29:45.073777+00:00
 -- url     : https://prove2.me/theorems/bce39b10-0c13-5b2f-8e70-1a7375d4aa2a

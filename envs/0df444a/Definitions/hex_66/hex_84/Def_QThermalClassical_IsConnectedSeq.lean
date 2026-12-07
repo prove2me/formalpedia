@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_66.hex_84.Def_QThermalClassical_IsConnectedSeq
 -- name    : QThermalClassical_IsConnectedSeq
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T23:11:41.226752+00:00
 -- url     : https://prove2.me/theorems/6684b078-bbcf-421a-9f92-b7ebab68bda6
 -- title:

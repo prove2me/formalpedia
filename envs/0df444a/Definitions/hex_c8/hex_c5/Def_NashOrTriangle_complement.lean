@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c8.hex_c5.Def_NashOrTriangle_complement
 -- name    : NashOrTriangle_complement
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T21:43:35.710006+00:00
 -- url     : https://prove2.me/theorems/c8c549a7-98fd-425f-b0b6-926303b1919c
 -- title:

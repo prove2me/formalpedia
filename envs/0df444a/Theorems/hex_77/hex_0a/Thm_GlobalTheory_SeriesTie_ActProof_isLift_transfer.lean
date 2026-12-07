@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_0a.Thm_GlobalTheory_SeriesTie_ActProof_isLift_transfer
 -- name    : GlobalTheory.SeriesTie.ActProof.isLift_transfer
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:57:26.104222+00:00
 -- url     : https://prove2.me/theorems/770aa61b-1b45-5805-a99b-311735efa890

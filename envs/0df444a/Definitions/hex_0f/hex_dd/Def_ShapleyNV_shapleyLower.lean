@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0f.hex_dd.Def_ShapleyNV_shapleyLower
 -- name    : ShapleyNV_shapleyLower
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:52:43.653557+00:00
 -- url     : https://prove2.me/theorems/0fdd5497-7d66-4965-898b-57f41a122eac
 -- title:

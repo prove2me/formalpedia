@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_8b.hex_2c.Thm_KnapsackFPRAS_corollary_2_3
 -- name    : KnapsackFPRAS.corollary_2_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T08:29:54.203235+00:00
 -- url     : https://prove2.me/theorems/8b2c2541-0e47-43e9-8d5f-dae91771c7fa
 -- title:

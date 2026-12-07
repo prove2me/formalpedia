@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_11.hex_04.Def_SmoothedMIS_gatherJ
 -- name    : SmoothedMIS_gatherJ
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:49:45.74226+00:00
 -- url     : https://prove2.me/theorems/1104cc7f-1913-4d0e-bd8a-cc62d13823fa
 -- title:

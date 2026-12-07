@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_91.hex_12.Thm_StochCompStatics_proof_theorem_3_value_increasing_differences
 -- name    : StochCompStatics.proof_theorem_3_value_increasing_differences
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:32:37.24848+00:00
 -- url     : https://prove2.me/theorems/9112218d-47a8-4492-bc65-03e7c992247d
 -- title:

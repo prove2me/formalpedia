@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_bf.hex_5e.Thm_QLocalCert_runLengths_bijOn
 -- name    : QLocalCert.runLengths_bijOn
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:40:34.020899+00:00
 -- url     : https://prove2.me/theorems/bf5edcc6-9e2f-4431-99dd-1c449b984776
 -- title:

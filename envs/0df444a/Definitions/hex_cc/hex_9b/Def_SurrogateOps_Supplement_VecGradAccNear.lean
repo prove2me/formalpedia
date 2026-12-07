@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_cc.hex_9b.Def_SurrogateOps_Supplement_VecGradAccNear
 -- name    : SurrogateOps_Supplement_VecGradAccNear
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-27T00:36:56.380663+00:00
 -- url     : https://prove2.me/theorems/cc9b84e4-42c4-444a-9b73-9c1ffca1b6c4
 -- title:

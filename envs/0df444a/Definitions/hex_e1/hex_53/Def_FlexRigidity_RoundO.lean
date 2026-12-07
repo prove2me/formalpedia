@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e1.hex_53.Def_FlexRigidity_RoundO
 -- name    : FlexRigidity_RoundO
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:18:55.397794+00:00
 -- url     : https://prove2.me/theorems/e1539133-4864-4544-b701-558b8df466df
 -- title:

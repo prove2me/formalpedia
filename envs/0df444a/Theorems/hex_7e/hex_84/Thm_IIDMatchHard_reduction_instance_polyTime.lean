@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_7e.hex_84.Thm_IIDMatchHard_reduction_instance_polyTime
 -- name    : IIDMatchHard.reduction_instance_polyTime
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T08:07:48.106418+00:00
 -- url     : https://prove2.me/theorems/7e8415bd-37b2-4b81-a1fc-895173de2ccd
 -- title:

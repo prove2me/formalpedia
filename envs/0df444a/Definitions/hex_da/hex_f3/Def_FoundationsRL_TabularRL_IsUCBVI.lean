@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_da.hex_f3.Def_FoundationsRL_TabularRL_IsUCBVI
 -- name    : FoundationsRL_TabularRL_IsUCBVI
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:21:18.515098+00:00
 -- url     : https://prove2.me/theorems/daf351fe-5e5b-4b3c-b318-21b82b266ce2
 -- title:

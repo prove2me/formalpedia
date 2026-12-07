@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_74.hex_18.Def_TwoConnSS_IsTwoECSS
 -- name    : TwoConnSS_IsTwoECSS
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T04:44:01.758568+00:00
 -- url     : https://prove2.me/theorems/741801e9-4e60-497d-9e78-dc0073aa302d
 -- title:

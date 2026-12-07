@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_d2.Thm_PositivityTheory_Rg_Rsw_L_LGenK_isM_of
 -- name    : PositivityTheory.Rg.Rsw.L.LGenK.isM_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:32:44.91248+00:00
 -- url     : https://prove2.me/theorems/89d22f4b-b17e-5c51-92ff-5b1c1cda40b9

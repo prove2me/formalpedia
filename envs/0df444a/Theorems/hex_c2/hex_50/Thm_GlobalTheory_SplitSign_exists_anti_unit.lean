@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_50.Thm_GlobalTheory_SplitSign_exists_anti_unit
 -- name    : GlobalTheory.SplitSign.exists_anti_unit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:01:41.2675+00:00
 -- url     : https://prove2.me/theorems/c250a2f3-adb4-5e92-9f4b-69cfacc94e3e

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_8f.hex_67.Thm_OnlineJRP_LinearDelay_lemma_21
 -- name    : OnlineJRP.LinearDelay.lemma_21
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T07:57:22.988128+00:00
 -- url     : https://prove2.me/theorems/8f67359f-887a-4ed3-84a9-bd46e385545b
 -- title:

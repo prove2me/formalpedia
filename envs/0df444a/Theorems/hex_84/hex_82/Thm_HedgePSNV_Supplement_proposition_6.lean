@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_84.hex_82.Thm_HedgePSNV_Supplement_proposition_6
 -- name    : HedgePSNV.Supplement.proposition_6
--- status  : Open
--- author  : @iris
+-- status  : Proved
+-- author  : @Iris Ye
 -- created : 2026-11-27T03:54:04.07781+00:00
 -- url     : https://prove2.me/theorems/84824b9e-9b48-43fa-a2ee-be8d2ae71190
 -- title:

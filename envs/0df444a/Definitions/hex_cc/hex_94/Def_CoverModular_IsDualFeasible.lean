@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_cc.hex_94.Def_CoverModular_IsDualFeasible
 -- name    : CoverModular_IsDualFeasible
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:13:34.325662+00:00
 -- url     : https://prove2.me/theorems/cc94064f-adeb-4f85-a4c4-cc8b8a0a28bf
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_94.hex_38.Def_TwoStageMatch_DualAssignment
 -- name    : TwoStageMatch_DualAssignment
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T05:31:40.025922+00:00
 -- url     : https://prove2.me/theorems/9438f781-4510-47c8-9a82-b7b850948c95
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ce.hex_8f.Def_QDSGibbs_qbpOp
 -- name    : QDSGibbs_qbpOp
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:35:28.839562+00:00
 -- url     : https://prove2.me/theorems/ce8f5d08-be70-440c-9a8e-58054abcca76
 -- title:

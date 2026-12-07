@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_76.hex_52.Thm_TetraOT_theorem_4_1
 -- name    : TetraOT.theorem_4_1
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T22:27:36.882032+00:00
 -- url     : https://prove2.me/theorems/765284ab-f84d-44bb-961c-73a3d047b9aa
 -- title:

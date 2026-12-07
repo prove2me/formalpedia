@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_71.hex_d8.Def_SymCircMM_WCircuit
 -- name    : SymCircMM_WCircuit
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T17:30:36.305626+00:00
 -- url     : https://prove2.me/theorems/71d8d3ec-2782-47fc-b4a2-280c2a0eed76
 -- title:

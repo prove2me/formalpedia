@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_6c.hex_1f.Thm_AutoQMem_Lindblad_Supplement_theorem_4
 -- name    : AutoQMem.Lindblad.Supplement.theorem_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T05:49:18.368196+00:00
 -- url     : https://prove2.me/theorems/6c1f546f-6036-41f6-bece-7e025d8e1fc6
 -- title:

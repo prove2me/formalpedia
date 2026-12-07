@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_87.hex_f5.Def_ReservationPolicy_Params_zPrime
 -- name    : ReservationPolicy_Params_zPrime
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T20:21:36.449665+00:00
 -- url     : https://prove2.me/theorems/87f54327-6b38-4a85-a241-5799047c620b
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d6.hex_53.Def_MarkovSA_T4
 -- name    : MarkovSA_T4
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:49:21.593503+00:00
 -- url     : https://prove2.me/theorems/d6532639-d7bd-4626-9858-7fc9e3d4bd1f
 -- title:

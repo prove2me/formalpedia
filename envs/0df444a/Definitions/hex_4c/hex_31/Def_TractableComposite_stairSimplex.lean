@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4c.hex_31.Def_TractableComposite_stairSimplex
 -- name    : TractableComposite_stairSimplex
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:51:49.75751+00:00
 -- url     : https://prove2.me/theorems/4c311bb8-b4d8-4df6-960b-62cc0640061b
 -- title:

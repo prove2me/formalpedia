@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_63.hex_26.Def_BenyOreshkov_AQEC_IsComplementaryPair
 -- name    : BenyOreshkov_AQEC_IsComplementaryPair
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T15:22:12.310116+00:00
 -- url     : https://prove2.me/theorems/63268fff-8618-468a-bf88-626f06374687
 -- title:

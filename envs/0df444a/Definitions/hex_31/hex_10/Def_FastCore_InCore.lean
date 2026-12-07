@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_31.hex_10.Def_FastCore_InCore
 -- name    : FastCore_InCore
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:29:54.593982+00:00
 -- url     : https://prove2.me/theorems/31102eda-1bbc-4338-9b5e-21fd03b96e54
 -- title:

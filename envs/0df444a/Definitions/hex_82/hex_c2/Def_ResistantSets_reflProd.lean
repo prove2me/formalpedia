@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_82.hex_c2.Def_ResistantSets_reflProd
 -- name    : ResistantSets_reflProd
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:25:40.52605+00:00
 -- url     : https://prove2.me/theorems/82c28aa7-ca8f-45d1-b32a-350d478a9c46
 -- title:

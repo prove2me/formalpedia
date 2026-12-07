@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_be.hex_34.Def_ArbLindbladLearn_decode
 -- name    : ArbLindbladLearn_decode
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:23:54.288074+00:00
 -- url     : https://prove2.me/theorems/be3461e4-8b29-41f7-a6e6-0815c8a436b6
 -- title:

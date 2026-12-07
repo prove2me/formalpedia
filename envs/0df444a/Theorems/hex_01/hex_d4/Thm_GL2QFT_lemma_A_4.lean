@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_01.hex_d4.Thm_GL2QFT_lemma_A_4
 -- name    : GL2QFT.lemma_A_4
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:16:34.235407+00:00
 -- url     : https://prove2.me/theorems/01d41e84-1d74-4c6c-9674-f8175021c33b
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7d.hex_00.Def_KawasakiSOS_Threshold_IsSlideChain
 -- name    : KawasakiSOS_Threshold_IsSlideChain
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T21:07:18.469584+00:00
 -- url     : https://prove2.me/theorems/7d000772-a9f9-4a9d-8b6f-769bf6c48cc5
 -- title:

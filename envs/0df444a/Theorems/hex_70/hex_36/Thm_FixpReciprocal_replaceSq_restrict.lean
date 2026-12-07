@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_70.hex_36.Thm_FixpReciprocal_replaceSq_restrict
 -- name    : FixpReciprocal.replaceSq_restrict
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:53:25.86049+00:00
 -- url     : https://prove2.me/theorems/70367de1-eca1-40c5-812c-5fb13df51c79
 -- title:

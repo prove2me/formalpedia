@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_e3.hex_72.Thm_MinrankTW_theorem_4
 -- name    : MinrankTW.theorem_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:33:06.551907+00:00
 -- url     : https://prove2.me/theorems/e372dc46-5ed6-4429-a56c-4fd6b8106b94
 -- title:

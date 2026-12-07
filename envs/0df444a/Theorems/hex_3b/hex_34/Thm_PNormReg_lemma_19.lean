@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_3b.hex_34.Thm_PNormReg_lemma_19
 -- name    : PNormReg.lemma_19
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T05:41:23.199757+00:00
 -- url     : https://prove2.me/theorems/3b34cef6-c9a5-40d7-95fa-d71d7c2fc1b7
 -- title:

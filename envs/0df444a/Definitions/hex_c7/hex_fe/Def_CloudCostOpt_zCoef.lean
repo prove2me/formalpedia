@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c7.hex_fe.Def_CloudCostOpt_zCoef
 -- name    : CloudCostOpt_zCoef
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T12:01:16.81718+00:00
 -- url     : https://prove2.me/theorems/c7fe7a27-5a15-4a23-98d6-9f2f409ecb26
 -- title:

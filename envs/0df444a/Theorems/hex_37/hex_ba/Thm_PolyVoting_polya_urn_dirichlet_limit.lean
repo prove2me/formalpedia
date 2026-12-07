@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_37.hex_ba.Thm_PolyVoting_polya_urn_dirichlet_limit
 -- name    : PolyVoting.polya_urn_dirichlet_limit
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:50:25.849504+00:00
 -- url     : https://prove2.me/theorems/37bacb5d-5eab-4750-bf1f-532e44287d15
 -- title:

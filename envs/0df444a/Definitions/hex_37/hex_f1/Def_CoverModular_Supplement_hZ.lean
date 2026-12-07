@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_37.hex_f1.Def_CoverModular_Supplement_hZ
 -- name    : CoverModular_Supplement_hZ
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-27T01:15:23.149325+00:00
 -- url     : https://prove2.me/theorems/37f1f965-101c-418b-b6b2-2ed9b5011c15
 -- title:

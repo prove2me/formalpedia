@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_04.Thm_GlobalTheory_T_lastVector_lift_pair_flagLevel_characters
 -- name    : GlobalTheory.T.lastVector_lift_pair_flagLevel_characters
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T00:44:10.065744+00:00
 -- url     : https://prove2.me/theorems/37049787-b917-5276-a303-d8b241126d2e

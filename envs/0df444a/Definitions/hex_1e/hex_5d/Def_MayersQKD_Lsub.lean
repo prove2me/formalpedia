@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_1e.hex_5d.Def_MayersQKD_Lsub
 -- name    : MayersQKD_Lsub
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:44:41.081086+00:00
 -- url     : https://prove2.me/theorems/1e5df4ac-c966-4074-a561-eb94c5f9e5fb
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ae.hex_81.Def_AlgoTransparency_massLO
 -- name    : AlgoTransparency_massLO
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:49:34.637843+00:00
 -- url     : https://prove2.me/theorems/ae815e64-b9f0-4f15-b57c-593409f80bf0
 -- title:

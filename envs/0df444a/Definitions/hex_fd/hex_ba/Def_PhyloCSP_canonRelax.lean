@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_fd.hex_ba.Def_PhyloCSP_canonRelax
 -- name    : PhyloCSP_canonRelax
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T17:25:00.198076+00:00
 -- url     : https://prove2.me/theorems/fdba6589-c2cd-4b86-847c-15d40c4cefc5
 -- title:

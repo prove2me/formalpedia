@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c6.hex_2d.Def_ARTreeCover_Supplement_IsAlmostRamseyTree
 -- name    : ARTreeCover_Supplement_IsAlmostRamseyTree
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T04:02:59.187497+00:00
 -- url     : https://prove2.me/theorems/c62d1906-42e0-4aaa-a528-5280b7b69314
 -- title:

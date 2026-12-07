@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_67.hex_9d.Def_QIndInf_Supplement_instrOf
 -- name    : QIndInf_Supplement_instrOf
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T06:21:28.816584+00:00
 -- url     : https://prove2.me/theorems/679dec31-5509-4d64-9a34-c2c3ef267b06
 -- title:

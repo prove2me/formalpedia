@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_95.hex_22.Def_MinrankTW_Supplement_SETH
 -- name    : MinrankTW_Supplement_SETH
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T13:04:54.918131+00:00
 -- url     : https://prove2.me/theorems/95221ab2-0467-4ecb-8df6-d2c307edc8f0
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_b7.Thm_GlobalTheory_Mem_Col2_TC_StepZero_dilA
 -- name    : GlobalTheory.Mem.Col2.TC.StepZero.dilA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:44:43.628878+00:00
 -- url     : https://prove2.me/theorems/eab72213-d659-5542-a4c0-aee8468bc942

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9f.hex_34.Def_BimatrixStableSet_StableSets
 -- name    : BimatrixStableSet_StableSets
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:18:26.30198+00:00
 -- url     : https://prove2.me/theorems/9f345f10-90bc-4f69-bfe4-cfdbeda56848
 -- title:

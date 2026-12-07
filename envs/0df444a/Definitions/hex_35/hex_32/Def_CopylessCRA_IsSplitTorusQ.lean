@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_35.hex_32.Def_CopylessCRA_IsSplitTorusQ
 -- name    : CopylessCRA_IsSplitTorusQ
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:46:20.879392+00:00
 -- url     : https://prove2.me/theorems/35323992-f149-4f7d-837b-663f3f95477f
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_01.hex_c3.Def_MomentSearch_approxFactor
 -- name    : MomentSearch_approxFactor
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T04:11:20.83107+00:00
 -- url     : https://prove2.me/theorems/01c387a1-1249-4384-a02b-c9ad80c31c8c
 -- title:

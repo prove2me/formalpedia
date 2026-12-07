@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_a0.hex_36.Thm_HZTractability_Supplement_theorem_1_2
 -- name    : HZTractability.Supplement.theorem_1_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T09:30:33.226467+00:00
 -- url     : https://prove2.me/theorems/a0363eff-ad0c-4fbc-8772-f973f9fa68e4
 -- title:

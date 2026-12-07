@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_bf.hex_24.Thm_RSSubspaceDesign_lemma_2_20_computation
 -- name    : RSSubspaceDesign.lemma_2_20_computation
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T22:29:27.140794+00:00
 -- url     : https://prove2.me/theorems/bf243298-f34f-45a0-94aa-0ea322b77075
 -- title:

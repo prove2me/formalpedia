@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ff.hex_54.Thm_WassChanceCvx_proposition_3
 -- name    : WassChanceCvx.proposition_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T08:26:22.865372+00:00
 -- url     : https://prove2.me/theorems/ff54716b-1254-4d09-aa2c-c6829338b79d
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a0.hex_90.Def_OnlineDiscUniv_IsAdmLimitLaw
 -- name    : OnlineDiscUniv_IsAdmLimitLaw
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T23:13:31.963982+00:00
 -- url     : https://prove2.me/theorems/a0901575-5933-4011-ae55-a1239dcd2b2d
 -- title:

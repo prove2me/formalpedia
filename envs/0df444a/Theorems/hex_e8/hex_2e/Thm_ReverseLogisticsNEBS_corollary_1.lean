@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_e8.hex_2e.Thm_ReverseLogisticsNEBS_corollary_1
 -- name    : ReverseLogisticsNEBS.corollary_1
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:51:57.768164+00:00
 -- url     : https://prove2.me/theorems/e82e6310-1523-4187-9da3-402032a9b810
 -- title:

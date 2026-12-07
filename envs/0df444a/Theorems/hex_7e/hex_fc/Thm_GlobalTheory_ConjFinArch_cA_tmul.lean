@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7e.hex_fc.Thm_GlobalTheory_ConjFinArch_cA_tmul
 -- name    : GlobalTheory.ConjFinArch.cA_tmul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:28:55.353806+00:00
 -- url     : https://prove2.me/theorems/7efc8e6c-20d9-5830-a797-e9e0f6b9e954

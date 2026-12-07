@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_52.hex_23.Def_MantriCVQ_Projection
 -- name    : MantriCVQ_Projection
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T11:08:18.316061+00:00
 -- url     : https://prove2.me/theorems/52238a7b-8667-4f5c-9e99-c13bb80d20aa
 -- title:

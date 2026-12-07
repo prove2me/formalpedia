@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_8b.hex_02.Def_SelfAdaptingFNR_DLP
 -- name    : SelfAdaptingFNR_DLP
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T05:37:43.117212+00:00
 -- url     : https://prove2.me/theorems/8b0211d8-15d2-4e32-88c7-10ace7f36e41
 -- title:

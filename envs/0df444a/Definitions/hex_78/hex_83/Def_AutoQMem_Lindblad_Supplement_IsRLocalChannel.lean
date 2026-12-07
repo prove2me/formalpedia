@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_78.hex_83.Def_AutoQMem_Lindblad_Supplement_IsRLocalChannel
 -- name    : AutoQMem_Lindblad_Supplement_IsRLocalChannel
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T05:41:28.813894+00:00
 -- url     : https://prove2.me/theorems/788318c8-b7f8-48f1-9602-94b0232bf0bb
 -- title:

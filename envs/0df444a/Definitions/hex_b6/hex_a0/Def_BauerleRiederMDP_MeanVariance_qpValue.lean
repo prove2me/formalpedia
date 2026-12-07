@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b6.hex_a0.Def_BauerleRiederMDP_MeanVariance_qpValue
 -- name    : BauerleRiederMDP_MeanVariance_qpValue
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:26:24.482068+00:00
 -- url     : https://prove2.me/theorems/b6a0575b-2c6a-4b08-bf2f-8e51d1d0115f
 -- title:

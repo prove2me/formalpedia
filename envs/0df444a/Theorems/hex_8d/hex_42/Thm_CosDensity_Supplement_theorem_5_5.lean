@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_8d.hex_42.Thm_CosDensity_Supplement_theorem_5_5
 -- name    : CosDensity.Supplement.theorem_5_5
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-17T03:20:09.680349+00:00
 -- url     : https://prove2.me/theorems/8d42f908-cb72-44e1-8197-3ba434a60cb0
 -- title:

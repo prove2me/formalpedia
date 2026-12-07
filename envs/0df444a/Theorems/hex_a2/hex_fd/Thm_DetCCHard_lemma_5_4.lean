@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_a2.hex_fd.Thm_DetCCHard_lemma_5_4
 -- name    : DetCCHard.lemma_5_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:37:55.682168+00:00
 -- url     : https://prove2.me/theorems/a2fde9e9-cb12-48ff-9156-acc53d48a8fc
 -- title:

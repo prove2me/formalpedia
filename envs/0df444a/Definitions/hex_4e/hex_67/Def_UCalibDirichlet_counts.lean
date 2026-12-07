@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4e.hex_67.Def_UCalibDirichlet_counts
 -- name    : UCalibDirichlet_counts
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:24:13.005389+00:00
 -- url     : https://prove2.me/theorems/4e679080-d562-4789-9aaf-f6ee4962a111
 -- title:

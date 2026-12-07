@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_02.hex_e7.Thm_TIEMaximin_corollary_5_2
 -- name    : TIEMaximin.corollary_5_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:48:21.474931+00:00
 -- url     : https://prove2.me/theorems/02e711b0-f112-422d-aa53-7f3b340a5b74
 -- title:

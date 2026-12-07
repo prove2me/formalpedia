@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_38.hex_3f.Def_RobustToDynamics_SqMatQ
 -- name    : RobustToDynamics_SqMatQ
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:36:38.960815+00:00
 -- url     : https://prove2.me/theorems/383fbfba-ec90-4f90-9b1f-74f9b6535329
 -- title:

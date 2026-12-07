@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_06.Thm_GlobalTheory_T_conj_eq_add_kummer_torusTorsionPoint
 -- name    : GlobalTheory.T.conj_eq_add_kummer_torusTorsionPoint
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T06:22:26.682085+00:00
 -- url     : https://prove2.me/theorems/4306baaf-8220-5c16-8f88-c530bb42baad

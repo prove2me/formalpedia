@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ed.hex_53.Thm_GL2QFT_lemma_6_8
 -- name    : GL2QFT.lemma_6_8
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:23:04.334823+00:00
 -- url     : https://prove2.me/theorems/ed536a20-34c8-4911-924c-eee58c167489
 -- title:

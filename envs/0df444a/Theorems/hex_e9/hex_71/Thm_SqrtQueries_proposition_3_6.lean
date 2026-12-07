@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_e9.hex_71.Thm_SqrtQueries_proposition_3_6
 -- name    : SqrtQueries.proposition_3_6
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T13:31:26.308207+00:00
 -- url     : https://prove2.me/theorems/e971c2f3-d4e6-407f-96d0-07e987572c76
 -- title:

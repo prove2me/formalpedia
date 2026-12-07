@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_2a.hex_43.Thm_BlockchainTFM_aux_payment_lower_bound
 -- name    : BlockchainTFM.aux_payment_lower_bound
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T14:03:35.811088+00:00
 -- url     : https://prove2.me/theorems/2a43b7e8-f0c0-4173-8844-45e221547b79
 -- title:

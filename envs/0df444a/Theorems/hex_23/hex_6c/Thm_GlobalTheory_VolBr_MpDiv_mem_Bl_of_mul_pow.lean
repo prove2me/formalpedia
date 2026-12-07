@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_6c.Thm_GlobalTheory_VolBr_MpDiv_mem_Bl_of_mul_pow
 -- name    : GlobalTheory.VolBr.MpDiv.mem_Bl_of_mul_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-05T19:12:51.818415+00:00
 -- url     : https://prove2.me/theorems/236c578b-85e1-5fac-bb9a-7f2fed2e7082

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_6f.hex_97.Def_CompNonlocal_ICirc_branchWires
 -- name    : CompNonlocal_ICirc_branchWires
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:40:41.192447+00:00
 -- url     : https://prove2.me/theorems/6f97e600-48b3-47e7-bc50-eba1522ce4ff
 -- title:

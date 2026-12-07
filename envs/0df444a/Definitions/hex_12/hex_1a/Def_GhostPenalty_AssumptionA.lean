@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_12.hex_1a.Def_GhostPenalty_AssumptionA
 -- name    : GhostPenalty_AssumptionA
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:34:53.147104+00:00
 -- url     : https://prove2.me/theorems/121abcc8-76a2-45a6-80e4-027138089e14
 -- title:

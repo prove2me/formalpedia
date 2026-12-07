@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_96.hex_3a.Def_NSWBetter_IsBucketMatching
 -- name    : NSWBetter_IsBucketMatching
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:51:30.3412+00:00
 -- url     : https://prove2.me/theorems/963ae9a5-b05b-42a1-92ed-bf3e4a35376c
 -- title:

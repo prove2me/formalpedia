@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_eb.hex_f0.Def_RiskAverseConsistency_empiricalRisk
 -- name    : RiskAverseConsistency_empiricalRisk
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:22:02.272204+00:00
 -- url     : https://prove2.me/theorems/ebf0c153-2f8f-4bef-8503-09206de53efc
 -- title:

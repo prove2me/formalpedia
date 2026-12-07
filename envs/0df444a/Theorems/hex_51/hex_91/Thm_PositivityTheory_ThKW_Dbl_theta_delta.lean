@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_91.Thm_PositivityTheory_ThKW_Dbl_theta_delta
 -- name    : PositivityTheory.ThKW.Dbl.theta_delta
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T03:07:14.31219+00:00
 -- url     : https://prove2.me/theorems/51916003-b1e7-533b-83d1-b95ee288f1d4

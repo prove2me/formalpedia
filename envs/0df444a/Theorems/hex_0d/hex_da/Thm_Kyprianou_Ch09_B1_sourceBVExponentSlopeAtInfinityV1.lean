@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_da.Thm_Kyprianou_Ch09_B1_sourceBVExponentSlopeAtInfinityV1
 -- name    : Kyprianou.Ch09.B1.sourceBVExponentSlopeAtInfinityV1
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-12-05T18:34:22.142948+00:00
 -- url     : https://prove2.me/theorems/0dda2aae-7c8f-5e3f-8d4c-c3b2949863c8

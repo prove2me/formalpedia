@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b2.hex_fa.Thm_GlobalTheory_CompanionTheory_LkSegFine2_smul_eq_of_isSubquotient
 -- name    : GlobalTheory.CompanionTheory.LkSegFine2.smul_eq_of_isSubquotient
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:27:02.701956+00:00
 -- url     : https://prove2.me/theorems/b2faaff6-2d12-5638-a66d-ff742349ad7a

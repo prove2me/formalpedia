@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_96.Thm_GlobalTheory_T_fourier_coeff_zero_of_vanishing
 -- name    : GlobalTheory.T.fourier_coeff_zero_of_vanishing
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:10:48.493182+00:00
 -- url     : https://prove2.me/theorems/40969930-9f89-5e2f-b3df-b374859c8898

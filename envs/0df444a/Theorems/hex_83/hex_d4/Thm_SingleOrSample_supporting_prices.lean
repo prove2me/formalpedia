@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_83.hex_d4.Thm_SingleOrSample_supporting_prices
 -- name    : SingleOrSample.supporting_prices
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T20:48:01.898204+00:00
 -- url     : https://prove2.me/theorems/83d4fc67-3228-4ccd-b6ac-8dbf9e1b63a9
 -- title:

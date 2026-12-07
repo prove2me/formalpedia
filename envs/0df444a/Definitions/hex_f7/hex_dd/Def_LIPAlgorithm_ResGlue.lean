@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f7.hex_dd.Def_LIPAlgorithm_ResGlue
 -- name    : LIPAlgorithm_ResGlue
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T15:54:26.507448+00:00
 -- url     : https://prove2.me/theorems/f7ddb25e-1de1-4fac-aaad-922bd7f9c979
 -- title:

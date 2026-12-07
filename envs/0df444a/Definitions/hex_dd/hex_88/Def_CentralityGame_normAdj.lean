@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_dd.hex_88.Def_CentralityGame_normAdj
 -- name    : CentralityGame_normAdj
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:11:43.994049+00:00
 -- url     : https://prove2.me/theorems/dd884414-e0fa-4b10-ac04-d030735e5054
 -- title:

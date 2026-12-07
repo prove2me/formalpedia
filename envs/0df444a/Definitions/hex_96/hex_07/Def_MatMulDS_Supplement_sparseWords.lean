@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_96.hex_07.Def_MatMulDS_Supplement_sparseWords
 -- name    : MatMulDS_Supplement_sparseWords
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T20:13:26.917203+00:00
 -- url     : https://prove2.me/theorems/9607326f-db6e-47b1-b01c-ea8cb37a04b6
 -- title:

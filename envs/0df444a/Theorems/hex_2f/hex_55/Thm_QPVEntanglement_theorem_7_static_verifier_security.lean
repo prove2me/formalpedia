@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_2f.hex_55.Thm_QPVEntanglement_theorem_7_static_verifier_security
 -- name    : QPVEntanglement.theorem_7_static_verifier_security
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-11T08:39:11.401351+00:00
 -- url     : https://prove2.me/theorems/2f55c851-92c1-4a08-9fb7-a0d60dd44d16
 -- title:

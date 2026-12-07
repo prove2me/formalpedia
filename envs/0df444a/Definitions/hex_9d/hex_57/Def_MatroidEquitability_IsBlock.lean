@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9d.hex_57.Def_MatroidEquitability_IsBlock
 -- name    : MatroidEquitability_IsBlock
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:30:47.238672+00:00
 -- url     : https://prove2.me/theorems/9d57a2bf-fb71-4142-aad0-419d49234a11
 -- title:

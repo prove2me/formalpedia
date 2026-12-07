@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_71.Thm_QAlgorithms_Papers_Independent_Intakethird100_P47_hardy_selected_ideal_probabilities
 -- name    : QAlgorithms.Papers.Independent.Intakethird100.P47.hardy_selected_ideal_probabilities
--- status  : Open
+-- status  : Proved
 -- author  : @Gohan
 -- created : 2026-11-01T05:33:25.142333+00:00
 -- url     : https://prove2.me/theorems/867146a2-8186-4b55-8585-6c933daee7b9

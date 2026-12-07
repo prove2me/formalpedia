@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c4.hex_39.Thm_OnlineUBSR_Supplement_theorem_6
 -- name    : OnlineUBSR.Supplement.theorem_6
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-26T21:38:27.069799+00:00
 -- url     : https://prove2.me/theorems/c4395b47-1b59-4442-8eb1-0d9ef05eee44
 -- title:

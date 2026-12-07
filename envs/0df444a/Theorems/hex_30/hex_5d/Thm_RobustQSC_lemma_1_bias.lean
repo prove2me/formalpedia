@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_30.hex_5d.Thm_RobustQSC_lemma_1_bias
 -- name    : RobustQSC.lemma_1_bias
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T20:48:44.335169+00:00
 -- url     : https://prove2.me/theorems/305db2d1-4d2e-4352-a379-e217278f29df
 -- title:

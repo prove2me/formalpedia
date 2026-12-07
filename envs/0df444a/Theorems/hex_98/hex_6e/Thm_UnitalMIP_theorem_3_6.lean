@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_98.hex_6e.Thm_UnitalMIP_theorem_3_6
 -- name    : UnitalMIP.theorem_3_6
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T10:41:06.388313+00:00
 -- url     : https://prove2.me/theorems/986e4e5c-6000-4e0b-8484-d0b39d8b8915
 -- title:

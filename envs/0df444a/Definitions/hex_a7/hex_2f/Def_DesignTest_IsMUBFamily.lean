@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a7.hex_2f.Def_DesignTest_IsMUBFamily
 -- name    : DesignTest_IsMUBFamily
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-11T04:10:06.570412+00:00
 -- url     : https://prove2.me/theorems/a72f40dd-2107-4453-abef-6dbdbcef6aa3
 -- title:

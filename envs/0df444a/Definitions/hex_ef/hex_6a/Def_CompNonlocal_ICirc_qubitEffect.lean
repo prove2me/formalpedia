@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ef.hex_6a.Def_CompNonlocal_ICirc_qubitEffect
 -- name    : CompNonlocal_ICirc_qubitEffect
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:42:42.787675+00:00
 -- url     : https://prove2.me/theorems/ef6a4bf6-0cfa-4a6e-bf53-afd967b9c1b0
 -- title:

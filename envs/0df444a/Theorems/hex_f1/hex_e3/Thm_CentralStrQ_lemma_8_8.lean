@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_f1.hex_e3.Thm_CentralStrQ_lemma_8_8
 -- name    : CentralStrQ.lemma_8_8
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T17:21:27.296322+00:00
 -- url     : https://prove2.me/theorems/f1e303dc-a3c6-4ed3-b491-9d2eb29d140a
 -- title:

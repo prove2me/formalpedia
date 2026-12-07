@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_ec.Thm_GlobalTheory_T_boundary_section_pullback_bound_two
 -- name    : GlobalTheory.T.boundary_section_pullback_bound_two
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:03:10.576968+00:00
 -- url     : https://prove2.me/theorems/bcec4b24-4b64-58e0-b835-25ac03676ad8

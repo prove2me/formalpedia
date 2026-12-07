@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_e4.hex_d5.Thm_RiskBalancingMNL_Supplement_theorem_4_not_contraction
 -- name    : RiskBalancingMNL.Supplement.theorem_4_not_contraction
--- status  : Open
--- author  : @iris
+-- status  : Proved
+-- author  : @Iris Ye
 -- created : 2026-11-27T02:59:30.175723+00:00
 -- url     : https://prove2.me/theorems/e4d52ded-d152-5538-b18f-20cb328b779b
 -- title:

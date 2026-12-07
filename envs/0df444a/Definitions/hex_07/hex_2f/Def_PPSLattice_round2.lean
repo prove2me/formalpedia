@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_07.hex_2f.Def_PPSLattice_round2
 -- name    : PPSLattice_round2
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T22:33:16.464554+00:00
 -- url     : https://prove2.me/theorems/072f94aa-9b1e-4590-af84-408b4b76f375
 -- title:

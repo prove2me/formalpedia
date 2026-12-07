@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dc.hex_bf.Thm_GlobalTheory_UnipCompact_incV_add
 -- name    : GlobalTheory.UnipCompact.incV_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:27:47.807082+00:00
 -- url     : https://prove2.me/theorems/dcbfb115-c428-51a3-87b0-812be7da1ddd

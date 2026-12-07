@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_ef.Thm_PositivityTheory_SiegelWeilFormula_AStep_cOneVal
 -- name    : PositivityTheory.SiegelWeilFormula.AStep.cOneVal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:34:46.642008+00:00
 -- url     : https://prove2.me/theorems/28efcdbc-7b64-5406-85a4-22e9ecf28eae

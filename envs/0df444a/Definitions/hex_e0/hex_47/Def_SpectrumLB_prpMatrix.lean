@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e0.hex_47.Def_SpectrumLB_prpMatrix
 -- name    : SpectrumLB_prpMatrix
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:38:29.990136+00:00
 -- url     : https://prove2.me/theorems/e0477470-b880-4835-926f-d010bfe98cfb
 -- title:

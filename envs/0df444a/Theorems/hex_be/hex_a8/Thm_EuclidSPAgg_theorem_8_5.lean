@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_be.hex_a8.Thm_EuclidSPAgg_theorem_8_5
 -- name    : EuclidSPAgg.theorem_8_5
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:45:17.883841+00:00
 -- url     : https://prove2.me/theorems/bea8e092-2fe1-4fbf-9207-ab36a59ed520
 -- title:

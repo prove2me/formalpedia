@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b8.hex_a5.Def_BipDijoin_CADStep
 -- name    : BipDijoin_CADStep
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T21:49:08.492167+00:00
 -- url     : https://prove2.me/theorems/b8a537d9-dd10-45e0-9911-8706fa7839e4
 -- title:

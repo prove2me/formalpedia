@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_bd.Thm_PositivityTheory_ThKCT_Ad_schr_comm
 -- name    : PositivityTheory.ThKCT.Ad.schr_comm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:33:26.933688+00:00
 -- url     : https://prove2.me/theorems/1ebd1776-ad0a-5cc3-be6f-13ab0a10ce68

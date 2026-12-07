@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_9e.Thm_PositivityTheory_Rg_BcB_G_Comp_congr
 -- name    : PositivityTheory.Rg.BcB.G.Comp.congr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:44:35.7485+00:00
 -- url     : https://prove2.me/theorems/e19e590e-04ac-5973-879f-bd28391ceae7

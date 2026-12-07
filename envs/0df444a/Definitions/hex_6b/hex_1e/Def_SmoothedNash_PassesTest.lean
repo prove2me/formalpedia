@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_6b.hex_1e.Def_SmoothedNash_PassesTest
 -- name    : SmoothedNash_PassesTest
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:48:46.507846+00:00
 -- url     : https://prove2.me/theorems/6b1e64c6-0ed3-4f0c-9984-cacb81171e0c
 -- title:

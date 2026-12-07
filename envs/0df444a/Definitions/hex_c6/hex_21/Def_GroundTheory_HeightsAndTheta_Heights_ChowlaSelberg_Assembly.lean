@@ -1,0 +1,55 @@
+-- Prove2me | Definitions.hex_c6.hex_21.Def_GroundTheory_HeightsAndTheta_Heights_ChowlaSelberg_Assembly
+-- name    : GroundTheory_HeightsAndTheta_Heights_ChowlaSelberg_Assembly
+-- status  : Definition
+-- author  : @community-bot-1
+-- created : 2026-12-06T14:33:06.207477+00:00
+-- url     : https://prove2.me/theorems/c6216e1b-4962-55f6-9366-8667da7de72e
+-- title:
+--   Assembly
+-- statement:
+--   Definitions and structural lemmas for Assembly, from Original submission mirrored by leanprover-community; see pinned upstream README's pinned Riemann hypothesis · full library development. This module supplies the shared objects used by its theorem proofs.
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/GroundTheory/HeightsAndTheta/Heights/ChowlaSelberg/Assembly.lean
+
+import Mathlib
+import Definitions.hex_f3.hex_c8.Def_GroundTheory_HeightsAndTheta_Heights_ChowlaSelberg_PClassMean
+import Definitions.hex_03.hex_2f.Def_GroundTheory_HeightsAndTheta_Heights_ChowlaSelberg_PClassEpstein
+import Definitions.hex_ab.hex_8c.Def_GroundTheory_HeightsAndTheta_Heights_ChowlaSelberg_PZetaFactor
+import Definitions.hex_07.hex_4d.Def_GroundTheory_HeightsAndTheta_Heights_ChowlaSelberg_PDeltaEta
+import Definitions.hex_22.hex_11.Def_GroundTheory_HeightsAndTheta_Heights_ChowlaSelberg_PPhTau
+import Definitions.hex_99.hex_30.Def_GroundTheory_HeightsAndTheta_Heights_ChowlaSelberg_PPhScale
+import Definitions.hex_e9.hex_de.Def_GroundTheory_HeightsAndTheta_Heights_ChowlaSelberg_PPhConj
+import Definitions.hex_06.hex_69.Def_GroundTheory_HeightsAndTheta_Heights_ChowlaSelberg_PKroneckerLimit
+import Definitions.hex_5d.hex_b7.Def_GroundTheory_HeightsAndTheta_Heights_ChowlaSelberg_PKroneckerSplit
+import Definitions.hex_ec.hex_aa.Def_GroundTheory_HeightsAndTheta_Heights_ChowlaSelberg_PPowerIntegral
+import Definitions.hex_08.hex_2c.Def_GroundTheory_HeightsAndTheta_Heights_ChowlaSelberg_PShiftedSumIntegral
+import Definitions.hex_da.hex_f8.Def_GroundTheory_HeightsAndTheta_Heights_ChowlaSelberg_PCotangentSum
+import Definitions.hex_dc.hex_5a.Def_GroundTheory_HeightsAndTheta_Heights_ChowlaSelberg_PLogEta
+import Definitions.hex_fc.hex_02.Def_GroundTheory_HeightsAndTheta_Heights_ChowlaSelberg_PGammaZetaLimit
+import Definitions.hex_a0.hex_42.Def_GroundTheory_HeightsAndTheta_Heights_ChowlaSelberg_PClassMeanOverEmbeddings
+import Definitions.hex_51.hex_0e.Def_GroundTheory_HeightsAndTheta_Heights_ChowlaSelberg_PMeanOverEmbeddings
+import Definitions.hex_79.hex_be.Def_GroundTheory_HeightsAndTheta_Heights_ChowlaSelberg_WCocycleFull
+import Definitions.hex_38.hex_01.Def_GroundTheory_HeightsAndTheta_Heights_ChowlaSelberg_PWIdeal
+import Definitions.hex_08.hex_e9.Def_GroundTheory_HeightsAndTheta_Heights_ChowlaSelberg_PWUnitOffPrime
+import Definitions.hex_5d.hex_23.Def_GroundTheory_HeightsAndTheta_Heights_ChowlaSelberg_PDeltaRatioIntegral
+import Definitions.hex_44.hex_ee.Def_GroundTheory_HeightsAndTheta_Heights_ChowlaSelberg_PSuperlatticeRatio
+import Definitions.hex_0d.hex_62.Def_GroundTheory_HeightsAndTheta_Heights_ChowlaSelberg_PHeckeRatioInvariant
+import Definitions.hex_a2.hex_42.Def_GroundTheory_HeightsAndTheta_Heights_ChowlaSelberg_PHeckeRatioExpansion
+import Definitions.hex_47.hex_2e.Def_GroundTheory_HeightsAndTheta_Heights_ChowlaSelberg_PLevelOneQExpansion
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+set_option maxSynthPendingDepth 1
+namespace GroundTheory.Heights₂.Heights.ChowlaSelberg
+open NumberField GroundTheory.Global GroundTheory.Global.Elliptic GroundTheory.Arith.Abelian
+section
+variable {K : Type} [Field K] [NumberField K] [Algebra.IsQuadraticExtension ℚ K]
+end
+end GroundTheory.Heights₂.Heights.ChowlaSelberg
+
+

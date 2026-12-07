@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_97.hex_64.Thm_PrefDeals_lemma_4
 -- name    : PrefDeals.lemma_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:22:17.46199+00:00
 -- url     : https://prove2.me/theorems/976467d6-991c-49fb-850f-c64ecc98211b
 -- title:

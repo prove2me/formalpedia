@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_8d.Thm_GlobalTheory_T_archimedeanSlab_open_unitCube_haar_pos_finite
 -- name    : GlobalTheory.T.archimedeanSlab_open_unitCube_haar_pos_finite
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T07:00:14.700478+00:00
 -- url     : https://prove2.me/theorems/918dd9f2-8fe2-53e6-bec0-1474ea55e81d

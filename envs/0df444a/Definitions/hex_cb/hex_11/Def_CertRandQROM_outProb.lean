@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_cb.hex_11.Def_CertRandQROM_outProb
 -- name    : CertRandQROM_outProb
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:31:55.904972+00:00
 -- url     : https://prove2.me/theorems/cb114276-f392-4be8-9698-2ab342457f6e
 -- title:

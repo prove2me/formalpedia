@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_7f.hex_c0.Thm_FermiHubbardMix_corollary_15_2_rescaling
 -- name    : FermiHubbardMix.corollary_15_2_rescaling
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:36:25.062256+00:00
 -- url     : https://prove2.me/theorems/7fc06871-48bc-434a-b38a-f39bc269cbf6
 -- title:

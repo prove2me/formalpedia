@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4f.hex_14.Def_SubspaceConv_Supplement_incidence
 -- name    : SubspaceConv_Supplement_incidence
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T13:45:20.150661+00:00
 -- url     : https://prove2.me/theorems/4f14718e-08ee-4c81-8144-ca2cba48d13d
 -- title:

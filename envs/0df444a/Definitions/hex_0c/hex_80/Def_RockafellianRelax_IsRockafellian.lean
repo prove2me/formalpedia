@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0c.hex_80.Def_RockafellianRelax_IsRockafellian
 -- name    : RockafellianRelax_IsRockafellian
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:35:08.854782+00:00
 -- url     : https://prove2.me/theorems/0c80a3a0-5441-4ffd-927b-af9e47a9c9d7
 -- title:

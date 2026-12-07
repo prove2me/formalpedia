@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c2.hex_e3.Def_ByzSigT_Valid
 -- name    : ByzSigT_Valid
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T20:54:16.363666+00:00
 -- url     : https://prove2.me/theorems/c2e374e5-ae1d-4a08-a0f6-50be0d6f039d
 -- title:

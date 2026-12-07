@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_76.hex_28.Def_PrideGuilt_pStar
 -- name    : PrideGuilt_pStar
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T18:55:42.858328+00:00
 -- url     : https://prove2.me/theorems/76283c3e-3522-4065-9f93-5ea5cc52463b
 -- title:

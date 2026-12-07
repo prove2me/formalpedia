@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_49.Thm_GlobalTheory_SourceLaw_sourceLevelLaw
 -- name    : GlobalTheory.SourceLaw.sourceLevelLaw
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T04:08:50.670902+00:00
 -- url     : https://prove2.me/theorems/5f492c3f-46f4-5484-a5de-5a25e5f4c57b

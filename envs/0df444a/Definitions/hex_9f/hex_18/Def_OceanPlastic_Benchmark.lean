@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9f.hex_18.Def_OceanPlastic_Benchmark
 -- name    : OceanPlastic_Benchmark
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:49:51.470484+00:00
 -- url     : https://prove2.me/theorems/9f180cd3-16f5-4fb2-97e4-9d9fb939efec
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_27.hex_e5.Thm_BauerleRiederMDP_Stopping_corollary_10_2_6
 -- name    : BauerleRiederMDP.Stopping.corollary_10_2_6
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:30:23.982008+00:00
 -- url     : https://prove2.me/theorems/27e573e5-6afa-4386-8192-c994d623c6dc
 -- title:

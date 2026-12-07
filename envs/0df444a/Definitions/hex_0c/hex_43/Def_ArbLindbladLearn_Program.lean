@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0c.hex_43.Def_ArbLindbladLearn_Program
 -- name    : ArbLindbladLearn_Program
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:22:20.798587+00:00
 -- url     : https://prove2.me/theorems/0c433cea-dd1d-4b23-b512-abc6371a5a7a
 -- title:

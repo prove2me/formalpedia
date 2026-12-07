@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_d7.hex_84.Thm_QStateSearch_hadamard_test
 -- name    : QStateSearch.hadamard_test
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T17:17:58.516254+00:00
 -- url     : https://prove2.me/theorems/d784b30d-e869-4043-983a-9b12e774c004
 -- title:

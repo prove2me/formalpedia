@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_71.hex_b2.Thm_LIPAlgorithm_lemma_2_9
 -- name    : LIPAlgorithm.lemma_2_9
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T15:54:56.332211+00:00
 -- url     : https://prove2.me/theorems/71b207ff-3439-4663-81fb-b9e9d199cffe
 -- title:

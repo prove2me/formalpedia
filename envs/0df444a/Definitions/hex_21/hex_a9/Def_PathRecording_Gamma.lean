@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_21.hex_a9.Def_PathRecording_Gamma
 -- name    : PathRecording_Gamma
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T08:06:56.65922+00:00
 -- url     : https://prove2.me/theorems/21a9f314-8e0e-444d-b72d-cc918609bc5c
 -- title:

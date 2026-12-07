@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_03.hex_3e.Def_TightQLearning_PiOp
 -- name    : TightQLearning_PiOp
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:30:40.225174+00:00
 -- url     : https://prove2.me/theorems/033ea010-206d-4845-a69f-862f15983af4
 -- title:

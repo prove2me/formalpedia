@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_62.hex_60.Thm_GaussPart_Supplement_theorem_E_2
 -- name    : GaussPart.Supplement.theorem_E_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T05:14:36.72017+00:00
 -- url     : https://prove2.me/theorems/6260f310-848e-4e42-912b-63e6f7ad4228
 -- title:

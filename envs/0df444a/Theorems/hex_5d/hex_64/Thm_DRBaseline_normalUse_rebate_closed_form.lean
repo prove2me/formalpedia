@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_5d.hex_64.Thm_DRBaseline_normalUse_rebate_closed_form
 -- name    : DRBaseline.normalUse_rebate_closed_form
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:43:24.401107+00:00
 -- url     : https://prove2.me/theorems/5d6468d6-cbeb-4f14-ab2e-87a5d79dab3c
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_8d.Thm_GlobalTheory_T_algebraicModularForms_irreducible_decomposition
 -- name    : GlobalTheory.T.algebraicModularForms_irreducible_decomposition
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-05T19:03:57.809703+00:00
 -- url     : https://prove2.me/theorems/dd8d00ce-0f3a-5da7-9090-5f4fa7003219

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_55.hex_be.Thm_AKNMixed_FQP_exists_lemma4Dilation
 -- name    : AKNMixed.FQP.exists_lemma4Dilation
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T03:18:29.285099+00:00
 -- url     : https://prove2.me/theorems/55be459a-bb38-4aa8-a597-2df0931867f3
 -- title:

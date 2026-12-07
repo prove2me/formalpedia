@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_a9.Thm_GlobalTheory_Core_Rk_IP_hgtL_eq_conj_of_selfDual
 -- name    : GlobalTheory.Core.Rk.IP.hgtL_eq_conj_of_selfDual
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:36:34.219186+00:00
 -- url     : https://prove2.me/theorems/75a9fdcc-3636-5706-811a-fef592f076c5

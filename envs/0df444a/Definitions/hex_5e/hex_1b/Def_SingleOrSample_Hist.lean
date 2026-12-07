@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5e.hex_1b.Def_SingleOrSample_Hist
 -- name    : SingleOrSample_Hist
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T20:46:38.048753+00:00
 -- url     : https://prove2.me/theorems/5e1bfebb-78a8-4fce-875a-a338009e0212
 -- title:

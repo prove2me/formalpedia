@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_22.hex_99.Def_WildeQIT_EntBreaking_qcChannel
 -- name    : WildeQIT_EntBreaking_qcChannel
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T04:26:13.861958+00:00
 -- url     : https://prove2.me/theorems/22997582-3d85-4d84-88de-52d715104fda
 -- title:

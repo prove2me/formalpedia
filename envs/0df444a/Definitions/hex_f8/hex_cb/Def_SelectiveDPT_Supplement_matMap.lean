@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f8.hex_cb.Def_SelectiveDPT_Supplement_matMap
 -- name    : SelectiveDPT_Supplement_matMap
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T00:28:36.261426+00:00
 -- url     : https://prove2.me/theorems/f8cb82f1-3b34-4591-85ff-53a3faecc6da
 -- title:

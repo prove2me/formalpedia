@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4f.hex_d7.Def_WiretapFeedback_FeedbackStrategy_obsLaw
 -- name    : WiretapFeedback_FeedbackStrategy_obsLaw
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T16:00:42.557664+00:00
 -- url     : https://prove2.me/theorems/4fd7e224-d0b2-495e-8761-75492f876dbf
 -- title:

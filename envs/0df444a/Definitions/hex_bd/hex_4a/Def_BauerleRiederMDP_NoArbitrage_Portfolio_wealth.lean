@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_bd.hex_4a.Def_BauerleRiederMDP_NoArbitrage_Portfolio_wealth
 -- name    : BauerleRiederMDP_NoArbitrage_Portfolio_wealth
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:24:17.907451+00:00
 -- url     : https://prove2.me/theorems/bd4a961c-9650-4d48-9eff-d362a4a150e8
 -- title:

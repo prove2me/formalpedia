@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_1b.hex_7c.Def_QSDMixing_GU_Supplement_FiniteProbability
 -- name    : QSDMixing_GU_Supplement_FiniteProbability
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-17T04:38:43.549615+00:00
 -- url     : https://prove2.me/theorems/1b7c8c49-11d1-4b6b-a090-8c99f0c166ea
 -- title:

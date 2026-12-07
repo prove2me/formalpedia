@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_f3.Thm_GlobalTheory_T_darbouxChange_realised_comp_and_reindex
 -- name    : GlobalTheory.T.darbouxChange_realised_comp_and_reindex
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T03:22:40.920721+00:00
 -- url     : https://prove2.me/theorems/65f36cd0-a6ee-5636-a415-778d6305dba9

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_73.hex_e6.Def_GaussDiffSVP_factMoment
 -- name    : GaussDiffSVP_factMoment
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:57:49.413136+00:00
 -- url     : https://prove2.me/theorems/73e632e1-b2b0-411a-b942-142225e4f34d
 -- title:

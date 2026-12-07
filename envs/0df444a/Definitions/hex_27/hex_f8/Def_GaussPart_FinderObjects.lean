@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_27.hex_f8.Def_GaussPart_FinderObjects
 -- name    : GaussPart_FinderObjects
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T11:28:17.346094+00:00
 -- url     : https://prove2.me/theorems/27f82315-be59-4d07-9ecb-bbf7039948e1
 -- title:

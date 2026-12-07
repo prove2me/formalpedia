@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d5.hex_b6.Def_SelfGuidedALP_felpObjective
 -- name    : SelfGuidedALP_felpObjective
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:25:48.116411+00:00
 -- url     : https://prove2.me/theorems/d5b68f87-4fea-41e3-ae75-3877f50062ed
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_69.hex_34.Thm_DecodablePOMDP_lemma_7
 -- name    : DecodablePOMDP.lemma_7
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:27:08.229821+00:00
 -- url     : https://prove2.me/theorems/6934dd82-96d7-44fc-9d62-f6faf0aff4c6
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0e.hex_18.Def_QuantumLTF_Membership_QueryTree
 -- name    : QuantumLTF_Membership_QueryTree
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:32:44.10046+00:00
 -- url     : https://prove2.me/theorems/0e18c418-3e96-4bc5-8137-6e2706ffdbe2
 -- title:

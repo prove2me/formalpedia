@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_98.hex_0b.Thm_OracleStateHSP_proposition_4_6
 -- name    : OracleStateHSP.proposition_4_6
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T11:32:57.486838+00:00
 -- url     : https://prove2.me/theorems/980b718f-7ffc-4250-8da8-04bef13e87c2
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f5.hex_2f.Def_QiOPoQ_samplerTV
 -- name    : QiOPoQ_samplerTV
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:02:16.177624+00:00
 -- url     : https://prove2.me/theorems/f52fac01-81b6-4bf7-880c-ad163da15041
 -- title:

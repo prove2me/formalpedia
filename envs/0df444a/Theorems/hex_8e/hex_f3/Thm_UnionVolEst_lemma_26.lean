@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_8e.hex_f3.Thm_UnionVolEst_lemma_26
 -- name    : UnionVolEst.lemma_26
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T08:03:45.978605+00:00
 -- url     : https://prove2.me/theorems/8ef31d0a-389f-445e-8e91-6ba74ee4b033
 -- title:

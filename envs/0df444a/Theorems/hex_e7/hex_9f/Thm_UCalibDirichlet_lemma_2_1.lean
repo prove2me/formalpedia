@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_e7.hex_9f.Thm_UCalibDirichlet_lemma_2_1
 -- name    : UCalibDirichlet.lemma_2_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:24:11.198338+00:00
 -- url     : https://prove2.me/theorems/e79f3943-5996-4584-9586-2e750f3f772a
 -- title:

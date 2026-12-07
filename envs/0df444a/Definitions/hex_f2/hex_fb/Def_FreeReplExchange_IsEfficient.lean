@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f2.hex_fb.Def_FreeReplExchange_IsEfficient
 -- name    : FreeReplExchange_IsEfficient
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T23:18:29.876993+00:00
 -- url     : https://prove2.me/theorems/f2fb0eb9-4011-4615-a35c-cdd815b3bcce
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a9.hex_16.Def_RelPerfMFG_HHypothesis
 -- name    : RelPerfMFG_HHypothesis
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:27:44.544544+00:00
 -- url     : https://prove2.me/theorems/a9169e20-533f-40e9-ab35-bd9ace8f1700
 -- title:

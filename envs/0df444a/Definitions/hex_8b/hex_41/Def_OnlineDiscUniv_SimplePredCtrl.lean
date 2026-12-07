@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_8b.hex_41.Def_OnlineDiscUniv_SimplePredCtrl
 -- name    : OnlineDiscUniv_SimplePredCtrl
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T23:12:07.132059+00:00
 -- url     : https://prove2.me/theorems/8b414c14-d61d-4180-b974-250dd3eebf4c
 -- title:

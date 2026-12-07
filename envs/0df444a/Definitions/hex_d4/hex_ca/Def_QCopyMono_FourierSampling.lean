@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d4.hex_ca.Def_QCopyMono_FourierSampling
 -- name    : QCopyMono_FourierSampling
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:42:59.075377+00:00
 -- url     : https://prove2.me/theorems/d4cafb84-7d78-430a-b4a7-06546f122f9b
 -- title:

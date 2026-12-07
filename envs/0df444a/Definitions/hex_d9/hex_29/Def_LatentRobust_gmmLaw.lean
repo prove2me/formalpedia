@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d9.hex_29.Def_LatentRobust_gmmLaw
 -- name    : LatentRobust_gmmLaw
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:19:29.361319+00:00
 -- url     : https://prove2.me/theorems/d9295d89-0462-4f04-923b-2118803c7af2
 -- title:

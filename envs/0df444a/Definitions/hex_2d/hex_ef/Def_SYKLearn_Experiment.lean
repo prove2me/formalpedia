@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_2d.hex_ef.Def_SYKLearn_Experiment
 -- name    : SYKLearn_Experiment
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:15:28.896185+00:00
 -- url     : https://prove2.me/theorems/2def8930-ecd9-406d-9872-1ed227d6d26d
 -- title:

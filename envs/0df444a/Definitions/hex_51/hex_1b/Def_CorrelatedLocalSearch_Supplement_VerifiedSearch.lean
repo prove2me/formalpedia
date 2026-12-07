@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_51.hex_1b.Def_CorrelatedLocalSearch_Supplement_VerifiedSearch
 -- name    : CorrelatedLocalSearch_Supplement_VerifiedSearch
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-17T02:02:19.843724+00:00
 -- url     : https://prove2.me/theorems/511b7b30-a7b1-41f3-8c73-c7ab386aedec
 -- title:

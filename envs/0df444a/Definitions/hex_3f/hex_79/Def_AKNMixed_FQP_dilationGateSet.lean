@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3f.hex_79.Def_AKNMixed_FQP_dilationGateSet
 -- name    : AKNMixed_FQP_dilationGateSet
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T03:19:02.950869+00:00
 -- url     : https://prove2.me/theorems/3f79e21c-792f-47a1-96f7-d83a56005dd3
 -- title:

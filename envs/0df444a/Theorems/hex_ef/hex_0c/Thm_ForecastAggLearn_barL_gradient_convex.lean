@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ef.hex_0c.Thm_ForecastAggLearn_barL_gradient_convex
 -- name    : ForecastAggLearn.barL_gradient_convex
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:27:13.86851+00:00
 -- url     : https://prove2.me/theorems/ef0c144d-436d-41b7-aca7-e04c304d216e
 -- title:

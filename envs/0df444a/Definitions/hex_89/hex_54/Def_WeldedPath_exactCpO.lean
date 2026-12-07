@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_89.hex_54.Def_WeldedPath_exactCpO
 -- name    : WeldedPath_exactCpO
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T06:07:13.969277+00:00
 -- url     : https://prove2.me/theorems/89543e99-c05c-4dbb-8b26-8f10f9741faf
 -- title:

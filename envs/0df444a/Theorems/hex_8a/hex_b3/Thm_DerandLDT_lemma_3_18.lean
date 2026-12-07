@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_8a.hex_b3.Thm_DerandLDT_lemma_3_18
 -- name    : DerandLDT.lemma_3_18
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T23:04:41.28652+00:00
 -- url     : https://prove2.me/theorems/8ab3f7a2-a989-4164-b92d-1b04be1de9dc
 -- title:

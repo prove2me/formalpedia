@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_58.hex_64.Def_ReplicableOL_Lam
 -- name    : ReplicableOL_Lam
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T05:49:24.004219+00:00
 -- url     : https://prove2.me/theorems/5864c843-d302-456d-99c0-2f2d891b4ca8
 -- title:

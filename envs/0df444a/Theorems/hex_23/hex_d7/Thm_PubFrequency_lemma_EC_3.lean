@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_23.hex_d7.Thm_PubFrequency_lemma_EC_3
 -- name    : PubFrequency.lemma_EC_3
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:30:54.79421+00:00
 -- url     : https://prove2.me/theorems/23d7093b-450a-43bf-bdf1-8366d44d2a54
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_10.hex_9e.Thm_TiltedCvx_Supplement_theorem_35
 -- name    : TiltedCvx.Supplement.theorem_35
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T13:37:07.745945+00:00
 -- url     : https://prove2.me/theorems/109ea1af-2233-468d-bac0-035f68111fc0
 -- title:

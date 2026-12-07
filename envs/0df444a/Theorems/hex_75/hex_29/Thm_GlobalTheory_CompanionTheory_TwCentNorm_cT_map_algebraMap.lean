@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_29.Thm_GlobalTheory_CompanionTheory_TwCentNorm_cT_map_algebraMap
 -- name    : GlobalTheory.CompanionTheory.TwCentNorm.cT_map_algebraMap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:31:46.571955+00:00
 -- url     : https://prove2.me/theorems/752923f2-9617-524d-a01f-c9b91733cb01

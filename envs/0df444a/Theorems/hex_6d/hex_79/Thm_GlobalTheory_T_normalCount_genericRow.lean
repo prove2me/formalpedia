@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_79.Thm_GlobalTheory_T_normalCount_genericRow
 -- name    : GlobalTheory.T.normalCount_genericRow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:11:10.123088+00:00
 -- url     : https://prove2.me/theorems/6d790cb8-fcbc-5c1f-b584-4023b37c7e2a

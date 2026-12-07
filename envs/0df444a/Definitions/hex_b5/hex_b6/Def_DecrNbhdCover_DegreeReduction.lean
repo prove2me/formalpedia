@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b5.hex_b6.Def_DecrNbhdCover_DegreeReduction
 -- name    : DecrNbhdCover_DegreeReduction
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T11:02:34.367954+00:00
 -- url     : https://prove2.me/theorems/b5b623fd-396f-4d46-87be-ff4ecf10dd71
 -- title:

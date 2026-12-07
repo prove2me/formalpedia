@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_06.hex_1f.Thm_FDivToolkit_display_11
 -- name    : FDivToolkit.display_11
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:22:11.367509+00:00
 -- url     : https://prove2.me/theorems/061f9c84-b221-46a6-95e7-f6a85162d1fe
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_2d.hex_6c.Def_QiOPoQ_Supplement_cvqcBlock
 -- name    : QiOPoQ_Supplement_cvqcBlock
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T04:51:56.160131+00:00
 -- url     : https://prove2.me/theorems/2d6ca233-ea6b-4cf2-aa04-77f4984c0bab
 -- title:

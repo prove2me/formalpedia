@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_b9.hex_11.Thm_CondGeoVerif_lemma_B_4
 -- name    : CondGeoVerif.lemma_B_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T07:38:50.386231+00:00
 -- url     : https://prove2.me/theorems/b91196e7-62bb-4551-8098-049ecaa58225
 -- title:

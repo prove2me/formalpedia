@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_fe.Thm_GlobalTheory_Mem_Th_exists_multTie
 -- name    : GlobalTheory.Mem.Th.exists_multTie
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:11:36.682947+00:00
 -- url     : https://prove2.me/theorems/5cfe65e8-a864-5f50-aac2-44441e5bf67b

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c0.hex_fb.Def_BlockSSM_Tracker_affineRank
 -- name    : BlockSSM_Tracker_affineRank
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:25:17.460669+00:00
 -- url     : https://prove2.me/theorems/c0fb7339-4050-4044-9c85-aada141714db
 -- title:

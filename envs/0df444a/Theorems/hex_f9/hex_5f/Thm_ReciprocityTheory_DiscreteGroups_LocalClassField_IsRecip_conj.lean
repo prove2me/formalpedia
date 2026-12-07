@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_5f.Thm_ReciprocityTheory_DiscreteGroups_LocalClassField_IsRecip_conj
 -- name    : ReciprocityTheory.DiscreteGroups.LocalClassField.IsRecip.conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:35:48.775305+00:00
 -- url     : https://prove2.me/theorems/f95f791c-1fdb-5d00-b673-f09eaf28000f

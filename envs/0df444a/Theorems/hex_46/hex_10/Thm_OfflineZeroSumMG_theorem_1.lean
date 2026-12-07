@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_46.hex_10.Thm_OfflineZeroSumMG_theorem_1
 -- name    : OfflineZeroSumMG.theorem_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:28:56.062438+00:00
 -- url     : https://prove2.me/theorems/4610c494-2ed2-4b12-a3ed-39d73083a15f
 -- title:

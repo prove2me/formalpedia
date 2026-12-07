@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_fa.hex_b2.Thm_DeReserve_theorem_3
 -- name    : DeReserve.theorem_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T20:22:54.529804+00:00
 -- url     : https://prove2.me/theorems/fab2fa28-9512-4eae-a3c7-95337c250c40
 -- title:

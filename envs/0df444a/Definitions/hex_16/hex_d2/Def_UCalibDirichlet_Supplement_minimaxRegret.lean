@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_16.hex_d2.Def_UCalibDirichlet_Supplement_minimaxRegret
 -- name    : UCalibDirichlet_Supplement_minimaxRegret
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T04:10:54.167839+00:00
 -- url     : https://prove2.me/theorems/16d23653-6fa1-482a-a295-afd6df09a9fc
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_d5.hex_6e.Thm_BauerleRiederMDP_Indifference_eq_4_39
 -- name    : BauerleRiederMDP.Indifference.eq_4_39
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:28:52.26766+00:00
 -- url     : https://prove2.me/theorems/d56e50a5-ebd5-45b7-88d2-c041be70360c
 -- title:

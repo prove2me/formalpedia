@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_25.hex_27.Thm_MinrankTW_join_step
 -- name    : MinrankTW.join_step
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:33:06.73633+00:00
 -- url     : https://prove2.me/theorems/25270678-aadf-4663-b288-c26b06bec0cc
 -- title:

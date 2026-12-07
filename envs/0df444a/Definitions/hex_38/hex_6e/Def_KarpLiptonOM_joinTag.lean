@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_38.hex_6e.Def_KarpLiptonOM_joinTag
 -- name    : KarpLiptonOM_joinTag
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:37:13.221201+00:00
 -- url     : https://prove2.me/theorems/386e96d2-9774-4cd6-994d-746e6c35c63f
 -- title:

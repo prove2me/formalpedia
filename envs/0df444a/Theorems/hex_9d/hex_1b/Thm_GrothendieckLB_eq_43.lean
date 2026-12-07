@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_9d.hex_1b.Thm_GrothendieckLB_eq_43
 -- name    : GrothendieckLB.eq_43
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:51:53.296897+00:00
 -- url     : https://prove2.me/theorems/9d1bb9af-b152-4b25-85bc-cae38d96feca
 -- title:

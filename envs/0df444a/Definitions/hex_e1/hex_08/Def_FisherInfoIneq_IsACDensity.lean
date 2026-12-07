@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e1.hex_08.Def_FisherInfoIneq_IsACDensity
 -- name    : FisherInfoIneq_IsACDensity
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T17:55:52.737252+00:00
 -- url     : https://prove2.me/theorems/e108389d-e98f-4ae4-8f5e-2a3eb1a93581
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ff.hex_77.Def_MaxCompForest_encOut
 -- name    : MaxCompForest_encOut
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T06:36:26.020535+00:00
 -- url     : https://prove2.me/theorems/ff77960f-7f4d-4ced-a11b-c12d3a09183d
 -- title:

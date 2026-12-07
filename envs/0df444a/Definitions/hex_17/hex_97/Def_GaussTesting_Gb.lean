@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_17.hex_97.Def_GaussTesting_Gb
 -- name    : GaussTesting_Gb
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:58:40.995197+00:00
 -- url     : https://prove2.me/theorems/179772ec-a04f-43b4-adfb-0ed59b3d822c
 -- title:

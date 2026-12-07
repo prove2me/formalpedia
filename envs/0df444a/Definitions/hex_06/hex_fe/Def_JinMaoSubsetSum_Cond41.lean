@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_06.hex_fe.Def_JinMaoSubsetSum_Cond41
 -- name    : JinMaoSubsetSum_Cond41
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T10:40:15.144823+00:00
 -- url     : https://prove2.me/theorems/06fe9b9e-5daa-4db8-8662-25cb5cf89aec
 -- title:

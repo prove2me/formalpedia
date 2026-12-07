@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_38.hex_c3.Def_SlottingFees_ClosedForms
 -- name    : SlottingFees_ClosedForms
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T18:50:35.957597+00:00
 -- url     : https://prove2.me/theorems/38c3ccbd-c78d-47fb-8ae7-d176c3b1bdf7
 -- title:

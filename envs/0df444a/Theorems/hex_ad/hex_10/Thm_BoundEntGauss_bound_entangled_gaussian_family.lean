@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ad.hex_10.Thm_BoundEntGauss_bound_entangled_gaussian_family
 -- name    : BoundEntGauss.bound_entangled_gaussian_family
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:49:58.758242+00:00
 -- url     : https://prove2.me/theorems/ad10e4f3-f346-436c-8766-0f978bce6533
 -- title:

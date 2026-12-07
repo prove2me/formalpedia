@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_27.Thm_GlobalTheory_SplitDblPar_diagonalFixingDoublingMatrix_eq_shear
 -- name    : GlobalTheory.SplitDblPar.diagonalFixingDoublingMatrix_eq_shear
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:01:14.144055+00:00
 -- url     : https://prove2.me/theorems/8a27a539-c7cd-5866-b14d-555dcb842386

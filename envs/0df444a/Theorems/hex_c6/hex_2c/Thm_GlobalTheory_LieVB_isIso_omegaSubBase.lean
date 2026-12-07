@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_2c.Thm_GlobalTheory_LieVB_isIso_omegaSubBase
 -- name    : GlobalTheory.LieVB.isIso_omegaSubBase
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:41:06.071339+00:00
 -- url     : https://prove2.me/theorems/c62c78dc-5e9d-5d8e-8cb3-0cabefcdf798

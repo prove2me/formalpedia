@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e4.hex_b9.Def_GapAgnosticGS_vgttStopProb
 -- name    : GapAgnosticGS_vgttStopProb
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:30:40.71277+00:00
 -- url     : https://prove2.me/theorems/e4b985bd-259d-45f3-b9a1-1dc1390e9ee2
 -- title:

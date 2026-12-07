@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_8a.hex_30.Def_MultiphaseDisj_Epochs
 -- name    : MultiphaseDisj_Epochs
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:30:28.538114+00:00
 -- url     : https://prove2.me/theorems/8a3087b0-8d91-4397-b014-04d690ac7a7b
 -- title:

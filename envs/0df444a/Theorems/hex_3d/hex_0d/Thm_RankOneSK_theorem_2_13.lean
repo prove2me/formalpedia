@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_3d.hex_0d.Thm_RankOneSK_theorem_2_13
 -- name    : RankOneSK.theorem_2_13
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:28:49.448672+00:00
 -- url     : https://prove2.me/theorems/3d0dcc03-f863-40f6-8a88-393dbc2ce18c
 -- title:

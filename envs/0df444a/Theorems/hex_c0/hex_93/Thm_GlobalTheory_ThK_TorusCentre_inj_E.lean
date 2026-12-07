@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_93.Thm_GlobalTheory_ThK_TorusCentre_inj_E
 -- name    : GlobalTheory.ThK.TorusCentre.inj_E
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:12:57.065424+00:00
 -- url     : https://prove2.me/theorems/c093a236-6db9-598a-a394-d26476c25684

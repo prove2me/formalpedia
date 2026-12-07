@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ae.hex_86.Def_IncentiveFinNet_Supplement_sharedSetting
 -- name    : IncentiveFinNet_Supplement_sharedSetting
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-27T02:31:28.157595+00:00
 -- url     : https://prove2.me/theorems/ae86a5f1-932c-5207-9fb8-9bebdb1776ff
 -- title:

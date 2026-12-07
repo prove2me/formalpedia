@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0a.hex_d9.Def_MatrixLeeSidford_barrierF
 -- name    : MatrixLeeSidford_barrierF
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:36:48.989576+00:00
 -- url     : https://prove2.me/theorems/0ad9c385-00e6-43b5-8b25-a750ac884cc7
 -- title:

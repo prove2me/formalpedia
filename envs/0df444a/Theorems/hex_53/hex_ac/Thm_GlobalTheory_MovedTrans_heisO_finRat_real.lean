@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_ac.Thm_GlobalTheory_MovedTrans_heisO_finRat_real
 -- name    : GlobalTheory.MovedTrans.heisO_finRat_real
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-05T21:10:16.956459+00:00
 -- url     : https://prove2.me/theorems/53ac807e-4f20-52fc-b70d-8c6f3a6568ce

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_5e.Thm_GlobalTheory_BackForm_exists_multMap
 -- name    : GlobalTheory.BackForm.exists_multMap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-05T21:18:22.168203+00:00
 -- url     : https://prove2.me/theorems/535e72bd-8b4f-5933-9a6a-1646235a62ac

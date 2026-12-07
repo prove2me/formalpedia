@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_ea.Thm_GlobalTheory_T_kernel_operators_eventually_generate
 -- name    : GlobalTheory.T.kernel_operators_eventually_generate
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-05T19:11:22.638089+00:00
 -- url     : https://prove2.me/theorems/bbea5bf1-9d3b-5569-bba8-fb2979015946

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ca.hex_7e.Def_DynBrooks_Sparsity
 -- name    : DynBrooks_Sparsity
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T04:05:03.815058+00:00
 -- url     : https://prove2.me/theorems/ca7e0f4f-fbcc-40bd-9414-84774017e528
 -- title:

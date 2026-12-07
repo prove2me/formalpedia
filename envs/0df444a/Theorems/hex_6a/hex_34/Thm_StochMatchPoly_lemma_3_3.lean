@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_6a.hex_34.Thm_StochMatchPoly_lemma_3_3
 -- name    : StochMatchPoly.lemma_3_3
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T07:30:43.712309+00:00
 -- url     : https://prove2.me/theorems/6a34fe1f-7fc5-432d-98c4-aef4fe867b01
 -- title:

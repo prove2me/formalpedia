@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3c.hex_98.Def_PPSLattice_Supplement_PSPRG
 -- name    : PPSLattice_Supplement_PSPRG
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-18T07:59:01.925128+00:00
 -- url     : https://prove2.me/theorems/3c9867f4-c635-452a-a7f8-776b04b204dc
 -- title:

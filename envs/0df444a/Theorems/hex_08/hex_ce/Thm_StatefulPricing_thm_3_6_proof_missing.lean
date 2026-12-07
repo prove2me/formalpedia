@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_08.hex_ce.Thm_StatefulPricing_thm_3_6_proof_missing
 -- name    : StatefulPricing.thm_3_6_proof_missing
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T08:26:02.228727+00:00
 -- url     : https://prove2.me/theorems/08cef834-adcd-4f56-9211-0b469950e347
 -- title:

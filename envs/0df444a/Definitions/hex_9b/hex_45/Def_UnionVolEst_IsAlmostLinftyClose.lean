@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9b.hex_45.Def_UnionVolEst_IsAlmostLinftyClose
 -- name    : UnionVolEst_IsAlmostLinftyClose
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T08:03:43.710047+00:00
 -- url     : https://prove2.me/theorems/9b45294f-f20b-44cc-9378-3ee95467dc7a
 -- title:

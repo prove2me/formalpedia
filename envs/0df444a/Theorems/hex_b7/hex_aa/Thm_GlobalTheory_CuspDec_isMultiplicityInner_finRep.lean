@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_aa.Thm_GlobalTheory_CuspDec_isMultiplicityInner_finRep
 -- name    : GlobalTheory.CuspDec.isMultiplicityInner_finRep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:26:37.389088+00:00
 -- url     : https://prove2.me/theorems/b7aad597-f89e-5648-a9dd-9b4ac11ac8c3

@@ -20745,7 +20745,7 @@
 {"parent": "GoodHypotheses.Proper.theorem_3_5", "child": "GoodHypotheses_Proper_MWU", "via": ["statement"]}
 {"parent": "GoodHypotheses_Proper_Machine", "child": "SmaleNinth_RealRAM", "via": ["statement"]}
 {"parent": "GoodHypotheses_Proper_Proxies", "child": "GoodHypotheses_Proper_Densities", "via": ["statement"]}
-{"parent": "GoodProphets.lemma_2_1", "child": "GoodProphets_seqProb", "via": ["statement"]}
+{"parent": "GoodProphets.lemma_2_1", "child": "GoodProphets_seqProb", "via": ["solution", "statement"]}
 {"parent": "GoodProphets.lemma_3_1", "child": "GoodProphets_lpObj", "via": ["solution", "statement"]}
 {"parent": "GoodProphets.lemma_3_2", "child": "GoodProphets_StabHyp", "via": ["statement"]}
 {"parent": "GoodProphets.lemma_3_2", "child": "GoodProphets_seqProb", "via": ["statement"]}
@@ -31344,10 +31344,10 @@
 {"parent": "GreedNorm.lemma_3_4_aggregation", "child": "SubmodOrder_Subadditive", "via": ["solution", "statement"]}
 {"parent": "GreedNorm.lemma_3_4_aggregation", "child": "SubsamplingSM_Offline_IsMonotoneSetFn", "via": ["solution", "statement"]}
 {"parent": "GreedNorm.lemma_3_4_aggregation", "child": "SymNormLoad_IsMonotoneSymmetricNorm", "via": ["solution", "statement"]}
-{"parent": "GreedNorm.proposition_3_9", "child": "GreedNorm_IsTBoundedConf", "via": ["statement"]}
-{"parent": "GreedNorm.proposition_3_9", "child": "GreedNorm_IsThreshold", "via": ["statement"]}
-{"parent": "GreedNorm.proposition_3_9", "child": "GreedNorm_IsValidConf", "via": ["statement"]}
-{"parent": "GreedNorm.proposition_3_9", "child": "GreedNorm_POS", "via": ["statement"]}
+{"parent": "GreedNorm.proposition_3_9", "child": "GreedNorm_IsTBoundedConf", "via": ["solution", "statement"]}
+{"parent": "GreedNorm.proposition_3_9", "child": "GreedNorm_IsThreshold", "via": ["solution", "statement"]}
+{"parent": "GreedNorm.proposition_3_9", "child": "GreedNorm_IsValidConf", "via": ["solution", "statement"]}
+{"parent": "GreedNorm.proposition_3_9", "child": "GreedNorm_POS", "via": ["solution", "statement"]}
 {"parent": "GreedNorm.prune_configuration_set", "child": "GreedNorm_IsTBoundedConf", "via": ["solution", "statement"]}
 {"parent": "GreedNorm.prune_configuration_set", "child": "GreedNorm_IsValidConf", "via": ["solution", "statement"]}
 {"parent": "GreedNorm.prune_configuration_set", "child": "GreedNorm_cov", "via": ["solution", "statement"]}
@@ -37759,7 +37759,7 @@
 {"parent": "GroundTheory.Automorphic.ArchWhittaker.zPos_mul_comm", "child": "P2M_GroundTheory_Automorphic_IsExpLieAlgebra_gkModule___apply_af7e43e2c7fe", "via": ["solution"]}
 {"parent": "GroundTheory.Automorphic.ArchWhittaker.zPos_mul_comm", "child": "P2M_GroundTheory_Automorphic_IsExpLieAlgebra_rightUAction___d9062316eb7b", "via": ["solution"]}
 {"parent": "GroundTheory.Automorphic.ArchWhittaker.zPos_mul_comm", "child": "P2M_GroundTheory_Automorphic_IsExpLieAlgebra_uAction___195cbae0e32a", "via": ["solution"]}
-{"parent": "GroundTheory.Automorphic.BanachRep.coe_apply", "child": "GroundTheory.Automorphic.UnitaryRep.coe_apply", "via": ["statement"]}
+{"parent": "GroundTheory.Automorphic.BanachRep.coe_apply", "child": "GroundTheory.Automorphic.UnitaryRep.coe_apply", "via": ["solution", "statement"]}
 {"parent": "GroundTheory.Automorphic.BanachRep.coe_apply", "child": "GroundTheory_AutomorphicForms_GKModules_LieAlgebra", "via": ["solution", "statement"]}
 {"parent": "GroundTheory.Automorphic.BanachRep.coe_apply", "child": "GroundTheory_AutomorphicForms_GKModules_SmoothVectors", "via": ["solution", "statement"]}
 {"parent": "GroundTheory.Automorphic.BanachRep.coe_apply", "child": "GroundTheory_AutomorphicForms_UnitaryRepresentations_IsInvariantIffCommuteStarProjection", "via": ["solution", "statement"]}
@@ -48666,7 +48666,7 @@
 {"parent": "GroundTheory.Automorphic.RestrictedAddHaar.measure_setOf_forall_mem_pos", "child": "GroundTheory.Automorphic.RestrictedHaar.mem_box", "via": ["solution"]}
 {"parent": "GroundTheory.Automorphic.RestrictedAddHaar.measure_setOf_forall_mem_pos", "child": "GroundTheory_AutomorphicForms_RestrictedAddHaarProduct", "via": ["solution", "statement"]}
 {"parent": "GroundTheory.Automorphic.RestrictedAddHaar.measure_setOf_forall_mem_pos", "child": "GroundTheory_AutomorphicForms_RestrictedHaarProduct", "via": ["solution", "statement"]}
-{"parent": "GroundTheory.Automorphic.RestrictedAddHaar.mem_box", "child": "GroundTheory.Automorphic.RestrictedHaar.mem_box", "via": ["statement"]}
+{"parent": "GroundTheory.Automorphic.RestrictedAddHaar.mem_box", "child": "GroundTheory.Automorphic.RestrictedHaar.mem_box", "via": ["solution", "statement"]}
 {"parent": "GroundTheory.Automorphic.RestrictedAddHaar.mem_box", "child": "GroundTheory_AutomorphicForms_RestrictedAddHaarProduct", "via": ["solution", "statement"]}
 {"parent": "GroundTheory.Automorphic.RestrictedAddHaar.mem_box", "child": "GroundTheory_AutomorphicForms_RestrictedHaarProduct", "via": ["solution", "statement"]}
 {"parent": "GroundTheory.Automorphic.RestrictedAddHaar.projMeasure_apply", "child": "GroundTheory.Automorphic.RestrictedAddHaar.continuous_proj", "via": ["solution"]}
@@ -48677,7 +48677,7 @@
 {"parent": "GroundTheory.Automorphic.RestrictedAddHaar.projMeasure_eq", "child": "GroundTheory.Automorphic.RestrictedHaar.projMeasure_eq", "via": ["statement"]}
 {"parent": "GroundTheory.Automorphic.RestrictedAddHaar.projMeasure_eq", "child": "GroundTheory_AutomorphicForms_RestrictedAddHaarProduct", "via": ["solution", "statement"]}
 {"parent": "GroundTheory.Automorphic.RestrictedAddHaar.projMeasure_eq", "child": "GroundTheory_AutomorphicForms_RestrictedHaarProduct", "via": ["solution", "statement"]}
-{"parent": "GroundTheory.Automorphic.RestrictedAddHaar.proj_apply", "child": "GroundTheory.Automorphic.RestrictedHaar.proj_apply", "via": ["statement"]}
+{"parent": "GroundTheory.Automorphic.RestrictedAddHaar.proj_apply", "child": "GroundTheory.Automorphic.RestrictedHaar.proj_apply", "via": ["solution", "statement"]}
 {"parent": "GroundTheory.Automorphic.RestrictedAddHaar.proj_apply", "child": "GroundTheory_AutomorphicForms_RestrictedAddHaarProduct", "via": ["solution", "statement"]}
 {"parent": "GroundTheory.Automorphic.RestrictedAddHaar.proj_apply", "child": "GroundTheory_AutomorphicForms_RestrictedHaarProduct", "via": ["solution", "statement"]}
 {"parent": "GroundTheory.Automorphic.RestrictedAddHaar.proj_sec", "child": "GroundTheory.Automorphic.RestrictedAddHaar.proj_apply", "via": ["solution"]}
@@ -48687,7 +48687,7 @@
 {"parent": "GroundTheory.Automorphic.RestrictedAddHaar.proj_sec", "child": "GroundTheory.Automorphic.RestrictedHaar.sec_apply", "via": ["solution"]}
 {"parent": "GroundTheory.Automorphic.RestrictedAddHaar.proj_sec", "child": "GroundTheory_AutomorphicForms_RestrictedAddHaarProduct", "via": ["solution", "statement"]}
 {"parent": "GroundTheory.Automorphic.RestrictedAddHaar.proj_sec", "child": "GroundTheory_AutomorphicForms_RestrictedHaarProduct", "via": ["solution", "statement"]}
-{"parent": "GroundTheory.Automorphic.RestrictedAddHaar.sec_apply", "child": "GroundTheory.Automorphic.RestrictedHaar.sec_apply", "via": ["statement"]}
+{"parent": "GroundTheory.Automorphic.RestrictedAddHaar.sec_apply", "child": "GroundTheory.Automorphic.RestrictedHaar.sec_apply", "via": ["solution", "statement"]}
 {"parent": "GroundTheory.Automorphic.RestrictedAddHaar.sec_apply", "child": "GroundTheory_AutomorphicForms_RestrictedAddHaarProduct", "via": ["solution", "statement"]}
 {"parent": "GroundTheory.Automorphic.RestrictedAddHaar.sec_apply", "child": "GroundTheory_AutomorphicForms_RestrictedHaarProduct", "via": ["solution", "statement"]}
 {"parent": "GroundTheory.Automorphic.RestrictedAddHaar.sec_mem_box", "child": "GroundTheory.Automorphic.RestrictedAddHaar.sec_apply", "via": ["solution"]}
@@ -56288,7 +56288,7 @@
 {"parent": "GroundTheory.Brauer.RightMul.val_add", "child": "GroundTheory_Brauer_Degree", "via": ["solution", "statement"]}
 {"parent": "GroundTheory.Brauer.RightMul.val_add", "child": "GroundTheory_Brauer_DoubleCentralizer", "via": ["solution", "statement"]}
 {"parent": "GroundTheory.Brauer.RightMul.val_add", "child": "GroundTheory_Brauer_Splitting", "via": ["solution", "statement"]}
-{"parent": "GroundTheory.Brauer.RightMul.val_smul", "child": "GroundTheory.Brauer.SkolemNoether.Twist.val_smul", "via": ["statement"]}
+{"parent": "GroundTheory.Brauer.RightMul.val_smul", "child": "GroundTheory.Brauer.SkolemNoether.Twist.val_smul", "via": ["solution", "statement"]}
 {"parent": "GroundTheory.Brauer.RightMul.val_smul", "child": "GroundTheory_Brauer_BaseChange", "via": ["solution", "statement"]}
 {"parent": "GroundTheory.Brauer.RightMul.val_smul", "child": "GroundTheory_Brauer_Degree", "via": ["solution", "statement"]}
 {"parent": "GroundTheory.Brauer.RightMul.val_smul", "child": "GroundTheory_Brauer_DoubleCentralizer", "via": ["solution", "statement"]}
@@ -73360,7 +73360,7 @@
 {"parent": "GroundTheory.PAdicHodge.ACris.gal_smul_algebraMap_zero", "child": "GroundTheory_PAdicHodge_ACrisGalois", "via": ["solution", "statement"]}
 {"parent": "GroundTheory.PAdicHodge.ACris.gal_smul_algebraMap_zero", "child": "GroundTheory_PAdicHodge_AInfGalois", "via": ["solution", "statement"]}
 {"parent": "GroundTheory.PAdicHodge.ACris.gal_smul_algebraMap_zero", "child": "GroundTheory_PAdicHodge_FactorizationFactorialLe", "via": ["solution", "statement"]}
-{"parent": "GroundTheory.PAdicHodge.ACris.gal_smul_def", "child": "GroundTheory.PAdicHodge.AInf.gal_smul_def", "via": ["statement"]}
+{"parent": "GroundTheory.PAdicHodge.ACris.gal_smul_def", "child": "GroundTheory.PAdicHodge.AInf.gal_smul_def", "via": ["solution", "statement"]}
 {"parent": "GroundTheory.PAdicHodge.ACris.gal_smul_def", "child": "GroundTheory_PAdicHodge_ACrisGalois", "via": ["solution", "statement"]}
 {"parent": "GroundTheory.PAdicHodge.ACris.gal_smul_def", "child": "GroundTheory_PAdicHodge_AInfGalois", "via": ["solution", "statement"]}
 {"parent": "GroundTheory.PAdicHodge.ACris.gal_smul_def", "child": "GroundTheory_PAdicHodge_FactorizationFactorialLe", "via": ["solution", "statement"]}
@@ -96883,7 +96883,7 @@
 {"parent": "Groundwork.DecodeK.decK_polyT", "child": "ToTuring_Poly_Decode", "via": ["solution", "statement"]}
 {"parent": "Groundwork.DecodeK.decK_polyT", "child": "WidthK_Decode", "via": ["solution", "statement"]}
 {"parent": "Groundwork.DecodeK.decK_polyT", "child": "WidthK_Poly_Decode", "via": ["solution", "statement"]}
-{"parent": "Groundwork.DecodeK.enc_eq", "child": "Groundwork.Decode.enc_eq", "via": ["statement"]}
+{"parent": "Groundwork.DecodeK.enc_eq", "child": "Groundwork.Decode.enc_eq", "via": ["solution", "statement"]}
 {"parent": "Groundwork.DecodeK.enc_eq", "child": "KSatStatement", "via": ["solution", "statement"]}
 {"parent": "Groundwork.DecodeK.enc_eq", "child": "StepMachines_Math_Formula", "via": ["solution", "statement"]}
 {"parent": "Groundwork.DecodeK.enc_eq", "child": "StepMachines_Prog_Decode", "via": ["solution", "statement"]}

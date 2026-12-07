@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_17.hex_d9.Def_RegimeDRCVaR_dualCone
 -- name    : RegimeDRCVaR_dualCone
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:22:43.364544+00:00
 -- url     : https://prove2.me/theorems/17d97308-dc02-4a25-9935-f6b75b7e230e
 -- title:

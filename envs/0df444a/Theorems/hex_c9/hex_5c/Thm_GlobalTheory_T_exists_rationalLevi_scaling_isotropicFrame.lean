@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_5c.Thm_GlobalTheory_T_exists_rationalLevi_scaling_isotropicFrame
 -- name    : GlobalTheory.T.exists_rationalLevi_scaling_isotropicFrame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:05:03.353734+00:00
 -- url     : https://prove2.me/theorems/c95cd53c-e69f-5898-9d6d-e05ab40fe301

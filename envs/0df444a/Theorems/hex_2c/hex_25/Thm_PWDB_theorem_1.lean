@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_2c.hex_25.Thm_PWDB_theorem_1
 -- name    : PWDB.theorem_1
--- status  : Open
--- author  : @iris
+-- status  : Proved
+-- author  : @Iris Ye
 -- created : 2026-10-31T13:38:40.781951+00:00
 -- url     : https://prove2.me/theorems/2c25d66d-f5ee-4e88-9b3a-c21e41ef6323
 -- title:

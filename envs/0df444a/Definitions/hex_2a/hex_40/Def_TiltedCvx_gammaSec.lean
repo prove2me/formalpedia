@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_2a.hex_40.Def_TiltedCvx_gammaSec
 -- name    : TiltedCvx_gammaSec
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:41:07.357288+00:00
 -- url     : https://prove2.me/theorems/2a403305-772d-487f-9073-0522cfc512bc
 -- title:

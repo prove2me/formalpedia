@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_fc.hex_5c.Thm_QDSGibbs_lemma_5_9
 -- name    : QDSGibbs.lemma_5_9
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:39:29.942039+00:00
 -- url     : https://prove2.me/theorems/fc5cc1ac-8113-4f68-8523-6d66ab6acd5e
 -- title:

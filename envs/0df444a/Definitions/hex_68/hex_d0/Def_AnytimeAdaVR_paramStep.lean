@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_68.hex_d0.Def_AnytimeAdaVR_paramStep
 -- name    : AnytimeAdaVR_paramStep
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:27:29.718795+00:00
 -- url     : https://prove2.me/theorems/68d014a7-0f43-47d4-9f68-c2352453dd42
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_a9.hex_1b.Thm_ProperHalfspace_lemma_19
 -- name    : ProperHalfspace.lemma_19
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T11:05:30.506762+00:00
 -- url     : https://prove2.me/theorems/a91b6d9a-5b75-4acc-b99e-75c560037195
 -- title:

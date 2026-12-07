@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_92.Thm_PositivityTheory_AdelicQuotientData_BaseRankDimension_dt_torus
 -- name    : PositivityTheory.AdelicQuotientData.BaseRankDimension.dt_torus
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:29:38.003814+00:00
 -- url     : https://prove2.me/theorems/14920f1e-db2a-592b-98b7-6badbd91da14

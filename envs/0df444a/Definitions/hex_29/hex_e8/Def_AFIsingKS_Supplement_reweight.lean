@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_29.hex_e8.Def_AFIsingKS_Supplement_reweight
 -- name    : AFIsingKS_Supplement_reweight
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T00:22:26.029501+00:00
 -- url     : https://prove2.me/theorems/29e81db8-8772-4dae-9aa2-60531549dd2e
 -- title:

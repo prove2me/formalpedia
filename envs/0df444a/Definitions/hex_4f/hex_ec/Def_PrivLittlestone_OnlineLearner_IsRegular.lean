@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4f.hex_ec.Def_PrivLittlestone_OnlineLearner_IsRegular
 -- name    : PrivLittlestone_OnlineLearner_IsRegular
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T03:24:44.302666+00:00
 -- url     : https://prove2.me/theorems/4fecf670-8c24-42ca-8935-fb88b9b3eaed
 -- title:

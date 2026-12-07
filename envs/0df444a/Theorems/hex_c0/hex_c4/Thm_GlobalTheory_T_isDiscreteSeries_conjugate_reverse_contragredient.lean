@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_c4.Thm_GlobalTheory_T_isDiscreteSeries_conjugate_reverse_contragredient
 -- name    : GlobalTheory.T.isDiscreteSeries_conjugate_reverse_contragredient
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:09:27.22807+00:00
 -- url     : https://prove2.me/theorems/c0c418d8-70d0-5e91-8773-6f9edfb46720

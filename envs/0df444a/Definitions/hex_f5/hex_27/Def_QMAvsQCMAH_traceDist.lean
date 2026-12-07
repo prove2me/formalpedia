@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f5.hex_27.Def_QMAvsQCMAH_traceDist
 -- name    : QMAvsQCMAH_traceDist
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:15:25.125488+00:00
 -- url     : https://prove2.me/theorems/f5270498-1c67-42ff-ae38-13d14a3e8403
 -- title:

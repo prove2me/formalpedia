@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_1c.hex_82.Thm_ModFormPIR_lemma_9_3
 -- name    : ModFormPIR.lemma_9_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:02:03.695182+00:00
 -- url     : https://prove2.me/theorems/1c826b69-f8b7-4d98-a162-43f8995b0ad0
 -- title:

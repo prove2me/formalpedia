@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_d6.Thm_PositivityTheory_LocInh_oD_coe
 -- name    : PositivityTheory.LocInh.oD_coe
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T03:58:01.277097+00:00
 -- url     : https://prove2.me/theorems/99d6c824-8c62-5922-bcdf-aa2d45dad753

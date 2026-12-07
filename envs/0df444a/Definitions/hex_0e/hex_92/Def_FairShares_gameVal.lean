@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0e.hex_92.Def_FairShares_gameVal
 -- name    : FairShares_gameVal
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:11:37.258388+00:00
 -- url     : https://prove2.me/theorems/0e92a845-6e59-4f98-9ec7-b2acb7c1644e
 -- title:

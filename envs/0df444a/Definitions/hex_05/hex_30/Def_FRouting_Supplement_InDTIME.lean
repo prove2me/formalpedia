@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_05.hex_30.Def_FRouting_Supplement_InDTIME
 -- name    : FRouting_Supplement_InDTIME
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T14:20:32.932079+00:00
 -- url     : https://prove2.me/theorems/05308fa5-5642-484b-bdb4-b99c99132238
 -- title:

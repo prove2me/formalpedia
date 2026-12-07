@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_bf.hex_47.Def_UniqueOptScores_Theta2
 -- name    : UniqueOptScores_Theta2
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T07:28:14.020444+00:00
 -- url     : https://prove2.me/theorems/bf476e2d-8646-4a8b-a8e7-bdb32c8247d3
 -- title:

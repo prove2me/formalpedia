@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_3c.hex_30.Thm_TIEMaximin_appendix_A_3
 -- name    : TIEMaximin.appendix_A_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:39:09.22308+00:00
 -- url     : https://prove2.me/theorems/3c300c1f-e9f9-4ada-8a95-cd419317c5f3
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c1.hex_e6.Thm_DoubleCorrRME_lemma_4_1
 -- name    : DoubleCorrRME.lemma_4_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T09:55:54.822262+00:00
 -- url     : https://prove2.me/theorems/c1e6da11-4b0b-4c5f-b8c6-046d50abe1c7
 -- title:

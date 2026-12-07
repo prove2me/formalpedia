@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_15.hex_cb.Def_TwoFoldOPI_Supplement_canonicalPartition
 -- name    : TwoFoldOPI_Supplement_canonicalPartition
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T13:52:11.066203+00:00
 -- url     : https://prove2.me/theorems/15cb7cf5-4351-449e-b67f-b42f0350aaf9
 -- title:

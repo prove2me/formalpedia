@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_8c.hex_9a.Def_AgnosticTNS_Supplement_extW
 -- name    : AgnosticTNS_Supplement_extW
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T01:33:39.907371+00:00
 -- url     : https://prove2.me/theorems/8c9ac32e-d5aa-4ffd-9411-78b43b42bbf4
 -- title:

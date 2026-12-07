@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_7e.Thm_UpperTheory_ConvolutionTheory_R2_datAlg
 -- name    : UpperTheory.ConvolutionTheory.R2.datAlg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:36:17.524342+00:00
 -- url     : https://prove2.me/theorems/3e7ea256-253d-556f-9553-7d5b11aee2fd

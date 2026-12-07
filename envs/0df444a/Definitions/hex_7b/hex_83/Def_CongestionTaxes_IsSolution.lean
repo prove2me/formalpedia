@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7b.hex_83.Def_CongestionTaxes_IsSolution
 -- name    : CongestionTaxes_IsSolution
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T13:33:35.591683+00:00
 -- url     : https://prove2.me/theorems/7b8349df-b3bf-4af6-9c56-3886d8f0c6be
 -- title:

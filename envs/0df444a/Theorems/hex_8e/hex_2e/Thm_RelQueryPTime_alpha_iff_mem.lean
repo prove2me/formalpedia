@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_8e.hex_2e.Thm_RelQueryPTime_alpha_iff_mem
 -- name    : RelQueryPTime.alpha_iff_mem
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:42:10.586104+00:00
 -- url     : https://prove2.me/theorems/8e2eda1b-e881-4643-b8ce-fd2856ebf5ee
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4b.hex_c4.Def_BayesBAI_candidates
 -- name    : BayesBAI_candidates
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T07:56:07.480559+00:00
 -- url     : https://prove2.me/theorems/4bc4041e-26df-45df-b071-3fad1a017323
 -- title:

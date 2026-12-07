@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_22.hex_d1.Def_IntADSat_deg
 -- name    : IntADSat_deg
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T12:50:14.312225+00:00
 -- url     : https://prove2.me/theorems/22d1bf26-c447-4969-8638-61f2211cc920
 -- title:

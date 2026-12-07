@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a2.hex_d7.Def_AvoidPlast_Supplement_Assumption11TSWith
 -- name    : AvoidPlast_Supplement_Assumption11TSWith
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T09:03:11.329197+00:00
 -- url     : https://prove2.me/theorems/a2d7c1c0-e896-4d0b-97f6-8f481b805cd5
 -- title:

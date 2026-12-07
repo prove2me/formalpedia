@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c7.hex_2f.Def_SigmoidWire_SignRepBy
 -- name    : SigmoidWire_SignRepBy
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:05:24.228702+00:00
 -- url     : https://prove2.me/theorems/c72f7af6-7fc5-4ffc-948a-3a50d78b1fde
 -- title:

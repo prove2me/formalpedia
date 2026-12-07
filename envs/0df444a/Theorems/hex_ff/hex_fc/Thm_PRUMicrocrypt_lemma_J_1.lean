@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ff.hex_fc.Thm_PRUMicrocrypt_lemma_J_1
 -- name    : PRUMicrocrypt.lemma_J_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T22:28:09.426196+00:00
 -- url     : https://prove2.me/theorems/fffcbbc8-13e4-4a5d-9597-5d257e965246
 -- title:

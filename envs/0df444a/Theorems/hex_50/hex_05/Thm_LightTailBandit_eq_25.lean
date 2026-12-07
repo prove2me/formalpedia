@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_50.hex_05.Thm_LightTailBandit_eq_25
 -- name    : LightTailBandit.eq_25
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:25:52.997177+00:00
 -- url     : https://prove2.me/theorems/500573bd-dd31-4757-a8cf-7eb0faa0cf74
 -- title:

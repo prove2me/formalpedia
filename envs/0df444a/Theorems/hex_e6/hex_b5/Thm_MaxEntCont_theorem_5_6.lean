@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_e6.hex_b5.Thm_MaxEntCont_theorem_5_6
 -- name    : MaxEntCont.theorem_5_6
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T17:18:49.849128+00:00
 -- url     : https://prove2.me/theorems/e6b5eea1-87ae-4f83-9eed-6b6a2ae88d33
 -- title:

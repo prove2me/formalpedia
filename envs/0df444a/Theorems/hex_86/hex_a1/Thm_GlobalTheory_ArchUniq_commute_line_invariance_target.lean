@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_a1.Thm_GlobalTheory_ArchUniq_commute_line_invariance_target
 -- name    : GlobalTheory.ArchUniq.commute_line_invariance_target
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:23:03.430548+00:00
 -- url     : https://prove2.me/theorems/86a177ec-1714-527f-8742-de858f386328

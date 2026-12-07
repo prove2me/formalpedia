@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_b6.Thm_RoughSurfaceScattering_vCorr_away_h1
 -- name    : RoughSurfaceScattering.vCorr_away_h1
--- status  : Open
+-- status  : Proved
 -- author  : @もち
 -- created : 2026-11-27T07:02:38.946648+00:00
 -- url     : https://prove2.me/theorems/3cb630a6-7861-426f-ad9b-89e24152ca91

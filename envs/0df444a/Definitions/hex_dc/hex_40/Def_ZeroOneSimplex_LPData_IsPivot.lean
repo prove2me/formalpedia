@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_dc.hex_40.Def_ZeroOneSimplex_LPData_IsPivot
 -- name    : ZeroOneSimplex_LPData_IsPivot
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:50:42.810002+00:00
 -- url     : https://prove2.me/theorems/dc403285-d9c4-4b85-82ea-1157f9527094
 -- title:

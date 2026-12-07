@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_24.Thm_UpperTheory_V_W_phiAll
 -- name    : UpperTheory.V.W.phiAll
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:40:20.116811+00:00
 -- url     : https://prove2.me/theorems/c4245d34-c642-5aed-8594-2522feb0fc58

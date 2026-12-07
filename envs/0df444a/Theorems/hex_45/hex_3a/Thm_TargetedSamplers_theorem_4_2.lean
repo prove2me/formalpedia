@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_45.hex_3a.Thm_TargetedSamplers_theorem_4_2
 -- name    : TargetedSamplers.theorem_4_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T04:09:23.820827+00:00
 -- url     : https://prove2.me/theorems/453a9a22-46be-467a-8bdd-f7bc0fb25fbd
 -- title:

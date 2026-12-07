@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_d4.Thm_GlobalTheory_FockCompactX_pol_stable_compact_left
 -- name    : GlobalTheory.FockCompactX.pol_stable_compact_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T04:01:19.413568+00:00
 -- url     : https://prove2.me/theorems/84d4ce4a-ec34-5bfd-9384-d53bee153746

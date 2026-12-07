@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_1d.Thm_GlobalTheory_ThetaLinePure_evI_algebraMap
 -- name    : GlobalTheory.ThetaLinePure.evI_algebraMap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:18:59.509319+00:00
 -- url     : https://prove2.me/theorems/011d9857-b9e3-536c-9fe4-bee90ebdfd57

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_80.Thm_GlobalTheory_HodgeOfTrue_exists_char
 -- name    : GlobalTheory.HodgeOfTrue.exists_char
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:40:53.808544+00:00
 -- url     : https://prove2.me/theorems/1580368b-1bc6-54fc-8bb0-6e6b83ce490a

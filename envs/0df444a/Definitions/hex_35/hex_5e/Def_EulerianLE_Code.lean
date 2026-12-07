@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_35.hex_5e.Def_EulerianLE_Code
 -- name    : EulerianLE_Code
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:56:36.113659+00:00
 -- url     : https://prove2.me/theorems/355e5f8f-f80c-4e5f-8af2-3f9e0225e7e7
 -- title:

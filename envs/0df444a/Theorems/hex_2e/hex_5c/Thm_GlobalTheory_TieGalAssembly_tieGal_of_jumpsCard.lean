@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_5c.Thm_GlobalTheory_TieGalAssembly_tieGal_of_jumpsCard
 -- name    : GlobalTheory.TieGalAssembly.tieGal_of_jumpsCard
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-05T19:13:26.166268+00:00
 -- url     : https://prove2.me/theorems/2e5c64c1-d085-5521-b2c6-ac0830ccc042

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_fd.hex_d1.Def_OnlineJRP_LinearDelay_OnlineAlg
 -- name    : OnlineJRP_LinearDelay_OnlineAlg
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T07:52:20.60368+00:00
 -- url     : https://prove2.me/theorems/fdd1371c-7486-418c-a186-859002987739
 -- title:

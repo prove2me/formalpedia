@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_14.hex_df.Def_VDCyclePack_Represents
 -- name    : VDCyclePack_Represents
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T13:09:22.847043+00:00
 -- url     : https://prove2.me/theorems/14df26f2-44e2-4b3c-b961-d7a5d7a16e99
 -- title:

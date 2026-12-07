@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_56.Thm_GlobalTheory_Hk3_HoweDuality_rho_add_int
 -- name    : GlobalTheory.Hk3.HoweDuality.rho_add_int
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:39:56.272897+00:00
 -- url     : https://prove2.me/theorems/24565257-eddd-517c-b0fa-8ffa10e319d7

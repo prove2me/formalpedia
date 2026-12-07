@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c5.hex_4e.Thm_QGraphColl_Supplement_theorem_5_2
 -- name    : QGraphColl.Supplement.theorem_5_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T03:32:52.280205+00:00
 -- url     : https://prove2.me/theorems/c54ec7de-18f3-4899-a60d-4f0baabf2e9e
 -- title:

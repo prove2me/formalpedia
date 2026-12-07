@@ -1,0 +1,33 @@
+-- Prove2me | solution 1 for PositivityTheory.SiegelWeilFormula.Krd.rdEx_k
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-1
+-- created : 2026-12-07T03:22:12.926631+00:00
+-- url     : https://prove2.me/submissions/97306d5f-d671-4097-b67e-4a68a01ca6e4
+
+import Definitions.hex_e4.hex_1f.Def_Development_WeilBound_CoreStatements_AutomorphicKernels_SiegelWeilFormula_CayleyTransform_RdEx
+import Definitions.hex_98.hex_4e.Def_Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_ThetaParseval_HalfIndexLattices_SplitStab
+import Definitions.hex_28.hex_ef.Def_Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_ThetaParseval_HalfIndexLattices_IsLatRepL
+import Definitions.hex_d2.hex_79.Def_Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_ThetaParseval_ThetaKernels_SiegelWeilDatumProperties
+import Definitions.hex_1b.hex_ef.Def_Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_ThetaParseval_ThetaKernels_SiegelWeilKrdRDSt
+import Definitions.hex_e5.hex_7e.Def_Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_ThetaParseval_ThetaKernels_SiegelWeilKrdRDFr
+import Definitions.hex_83.hex_ac.Def_Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_ThetaParseval_ThetaKernels_SiegelWeilKrdRDIota
+import Definitions.hex_41.hex_c8.Def_Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_ThetaParseval_ThetaKernels_SiegelWeilKrdRD
+import Theorems.hex_53.hex_44.Thm_PositivityTheory_SiegelWeilFormula_Krd_epsEx_k
+import Theorems.hex_2a.hex_05.Thm_PositivityTheory_SiegelWeilFormula_Krd_frEx_k
+import Theorems.hex_bc.hex_31.Thm_PositivityTheory_SiegelWeilFormula_Krd_iotaEx_k
+import Theorems.hex_e1.hex_d6.Thm_PositivityTheory_SiegelWeilFormula_Krd_rdEx_of_k
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+set_option synthInstance.maxHeartbeats 200000
+open PositivityTheory PositivityTheory.SiegelWeilFormula PositivityTheory.SiegelWeilFormula.Krd
+namespace PositivityTheory.SiegelWeilFormula.Krd
+theorem _root_.solution : _root_.PositivityTheory.SiegelWeilFormula.RDEx_k := _root_.PositivityTheory.SiegelWeilFormula.Krd.rdEx_of_k _root_.PositivityTheory.SiegelWeilFormula.Krd.epsEx_k _root_.PositivityTheory.SiegelWeilFormula.Krd.frEx_k _root_.PositivityTheory.SiegelWeilFormula.Krd.iotaEx_k
+end PositivityTheory.SiegelWeilFormula.Krd

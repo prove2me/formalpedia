@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_d4.hex_da.Thm_SelfGuidedALP_theorem_2
 -- name    : SelfGuidedALP.theorem_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:30:07.481578+00:00
 -- url     : https://prove2.me/theorems/d4da6d0f-9df3-4cce-b38c-e4229d8110ca
 -- title:

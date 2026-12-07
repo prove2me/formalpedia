@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_9a.hex_8f.Thm_MultiStageAlloc_Supplement_lemma_2
 -- name    : MultiStageAlloc.Supplement.lemma_2
--- status  : Open
--- author  : @iris
+-- status  : Proved
+-- author  : @Iris Ye
 -- created : 2026-11-26T22:19:47.360224+00:00
 -- url     : https://prove2.me/theorems/9a8fb631-51d2-5d53-a466-5b912b857828
 -- title:

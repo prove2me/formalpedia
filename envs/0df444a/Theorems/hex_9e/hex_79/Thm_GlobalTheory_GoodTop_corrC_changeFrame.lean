@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_79.Thm_GlobalTheory_GoodTop_corrC_changeFrame
 -- name    : GlobalTheory.GoodTop.corrC_changeFrame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:37:53.808329+00:00
 -- url     : https://prove2.me/theorems/9e79f87b-fde9-569b-b871-d404122be220

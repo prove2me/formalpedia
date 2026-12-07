@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_c3.Thm_GlobalTheory_ArchTraceNondeg_at_vecMul
 -- name    : GlobalTheory.ArchTraceNondeg.at_vecMul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:45:13.216994+00:00
 -- url     : https://prove2.me/theorems/47c30184-5d1a-5ec8-b212-7a47c87b24a2

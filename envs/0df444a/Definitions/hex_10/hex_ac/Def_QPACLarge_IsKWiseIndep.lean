@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_10.hex_ac.Def_QPACLarge_IsKWiseIndep
 -- name    : QPACLarge_IsKWiseIndep
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:05:12.585205+00:00
 -- url     : https://prove2.me/theorems/10ac2eea-bfa4-4a6a-9d53-3eb17ce89824
 -- title:

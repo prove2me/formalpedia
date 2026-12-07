@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3f.hex_05.Def_SpatialSorting_bridgeColumns
 -- name    : SpatialSorting_bridgeColumns
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:50:27.783171+00:00
 -- url     : https://prove2.me/theorems/3f0528da-e128-45f3-8a16-7a7be4e7915f
 -- title:

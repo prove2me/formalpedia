@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_fd.hex_fa.Def_DraftPoA_Activation
 -- name    : DraftPoA_Activation
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T11:38:20.170199+00:00
 -- url     : https://prove2.me/theorems/fdfa9e2a-158e-4cca-a9c7-f7cde96003a2
 -- title:

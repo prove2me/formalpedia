@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_b7.hex_68.Thm_SupermodDRO_finite_on_boxes
 -- name    : SupermodDRO.finite_on_boxes
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T13:35:57.28126+00:00
 -- url     : https://prove2.me/theorems/b768b7aa-74f9-43f0-a47c-3f5cbdd347e8
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_70.Thm_GlobalTheory_VacRead_smul_mem_homL
 -- name    : GlobalTheory.VacRead.smul_mem_homL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T04:49:08.280692+00:00
 -- url     : https://prove2.me/theorems/e0702718-b3e4-55cb-83ab-7506ddda9fba

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_72.hex_c3.Thm_SingleInteraction_theorem_60
 -- name    : SingleInteraction.theorem_60
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T07:58:35.724396+00:00
 -- url     : https://prove2.me/theorems/72c3f65e-b9c9-4998-b805-0c4965080396
 -- title:

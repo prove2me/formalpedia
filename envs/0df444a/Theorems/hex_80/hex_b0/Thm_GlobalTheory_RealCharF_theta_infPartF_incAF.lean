@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_b0.Thm_GlobalTheory_RealCharF_theta_infPartF_incAF
 -- name    : GlobalTheory.RealCharF.theta_infPartF_incAF
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:16:05.354642+00:00
 -- url     : https://prove2.me/theorems/80b039ca-8f3a-5ee4-a167-00a567c64e60

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_59.Thm_GlobalTheory_GalRef_mem_of_val
 -- name    : GlobalTheory.GalRef.mem_of_val
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T05:59:11.037551+00:00
 -- url     : https://prove2.me/theorems/ec59c313-45dc-59e4-b97c-a33cb6dd9d7f

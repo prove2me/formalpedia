@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_8a.hex_51.Def_RockafellianRelax_Supplement_normPenalty
 -- name    : RockafellianRelax_Supplement_normPenalty
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-27T03:15:05.371507+00:00
 -- url     : https://prove2.me/theorems/8a516dc3-d44c-415a-b101-91ce48650485
 -- title:

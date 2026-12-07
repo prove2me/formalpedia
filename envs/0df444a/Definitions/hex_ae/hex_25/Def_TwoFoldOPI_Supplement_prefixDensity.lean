@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ae.hex_25.Def_TwoFoldOPI_Supplement_prefixDensity
 -- name    : TwoFoldOPI_Supplement_prefixDensity
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T14:03:29.639097+00:00
 -- url     : https://prove2.me/theorems/ae258c5e-15cd-4c10-9e33-0c8d093ce044
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4f.hex_0a.Def_BilateralOptRegret_Program
 -- name    : BilateralOptRegret_Program
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T05:39:30.559532+00:00
 -- url     : https://prove2.me/theorems/4f0a9208-43c6-4ded-a854-92380c172691
 -- title:

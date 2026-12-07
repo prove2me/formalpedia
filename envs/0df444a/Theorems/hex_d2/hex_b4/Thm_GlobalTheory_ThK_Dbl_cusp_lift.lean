@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_b4.Thm_GlobalTheory_ThK_Dbl_cusp_lift
 -- name    : GlobalTheory.ThK.Dbl.cusp_lift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:19:08.240657+00:00
 -- url     : https://prove2.me/theorems/d2b491f6-621f-5394-8db6-0a9d96c55e33

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_a9.hex_a4.Thm_ForecastAggLearn_eq_1_2_formula
 -- name    : ForecastAggLearn.eq_1_2_formula
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:26:08.755826+00:00
 -- url     : https://prove2.me/theorems/a9a4d622-670b-4a14-957c-96a119eded7b
 -- title:

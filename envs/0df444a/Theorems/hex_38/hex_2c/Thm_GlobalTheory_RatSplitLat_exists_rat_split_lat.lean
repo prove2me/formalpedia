@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_2c.Thm_GlobalTheory_RatSplitLat_exists_rat_split_lat
 -- name    : GlobalTheory.RatSplitLat.exists_rat_split_lat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T00:56:23.564753+00:00
 -- url     : https://prove2.me/theorems/382c200f-fa2a-538a-b357-6d5b3c51c018

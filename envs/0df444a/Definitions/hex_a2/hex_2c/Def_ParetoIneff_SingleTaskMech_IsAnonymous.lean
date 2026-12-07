@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a2.hex_2c.Def_ParetoIneff_SingleTaskMech_IsAnonymous
 -- name    : ParetoIneff_SingleTaskMech_IsAnonymous
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:26:27.507952+00:00
 -- url     : https://prove2.me/theorems/a22cf09a-4d70-483d-aafd-46acf51af263
 -- title:

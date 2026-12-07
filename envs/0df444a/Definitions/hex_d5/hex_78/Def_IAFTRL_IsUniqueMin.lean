@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d5.hex_78.Def_IAFTRL_IsUniqueMin
 -- name    : IAFTRL_IsUniqueMin
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:44:40.91042+00:00
 -- url     : https://prove2.me/theorems/d578c945-8ab5-46f8-8482-ec3b696c98c9
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_fd.hex_76.Thm_RobersonCx_lemma_19
 -- name    : RobersonCx.lemma_19
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T23:14:24.633444+00:00
 -- url     : https://prove2.me/theorems/fd7660a1-3663-454a-b9da-d9f468e51b4d
 -- title:

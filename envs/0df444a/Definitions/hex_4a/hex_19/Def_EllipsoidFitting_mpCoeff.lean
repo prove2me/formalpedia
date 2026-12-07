@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4a.hex_19.Def_EllipsoidFitting_mpCoeff
 -- name    : EllipsoidFitting_mpCoeff
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:42:09.634189+00:00
 -- url     : https://prove2.me/theorems/4a19a9de-53b6-4820-b2eb-05f05966e5ba
 -- title:

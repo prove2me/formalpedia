@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_4d.hex_cc.Thm_IncrementalER_Supplement_theorem_4_1
 -- name    : IncrementalER.Supplement.theorem_4_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-17T04:52:12.498925+00:00
 -- url     : https://prove2.me/theorems/4dccffd9-b9a4-4947-8cdb-cdae197a742b
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_d6.hex_de.Thm_MSetBandit_proposition_1
 -- name    : MSetBandit.proposition_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T00:45:48.976686+00:00
 -- url     : https://prove2.me/theorems/d6de6c14-478e-47c7-8980-f075816abb42
 -- title:

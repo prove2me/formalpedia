@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_2f.hex_26.Thm_LEDPCount_lemma_3_2_gH_bound
 -- name    : LEDPCount.lemma_3_2_gH_bound
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T04:06:18.415851+00:00
 -- url     : https://prove2.me/theorems/2f26eba1-8727-40c3-9b80-a664164520c9
 -- title:

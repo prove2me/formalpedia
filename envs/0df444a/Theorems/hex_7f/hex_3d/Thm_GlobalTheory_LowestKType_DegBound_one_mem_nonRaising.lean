@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_3d.Thm_GlobalTheory_LowestKType_DegBound_one_mem_nonRaising
 -- name    : GlobalTheory.LowestKType.DegBound.one_mem_nonRaising
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:46:53.332569+00:00
 -- url     : https://prove2.me/theorems/7f3ddacf-f251-5987-b3cb-59f65c694b00

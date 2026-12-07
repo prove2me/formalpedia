@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_71.Thm_GlobalTheory_GoodMetric_PureVirt_virt_proj
 -- name    : GlobalTheory.GoodMetric.PureVirt.virt_proj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:35:01.13683+00:00
 -- url     : https://prove2.me/theorems/c671367b-b422-5da0-8421-411c5f255a9b

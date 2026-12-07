@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_b1.hex_e8.Thm_BoundEntPPT_localOutput_ppt
 -- name    : BoundEntPPT.localOutput_ppt
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T16:00:48.034246+00:00
 -- url     : https://prove2.me/theorems/b1e86c49-4c84-44e2-b591-729ca194be3b
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4d.hex_9f.Def_BoundEntGauss_IsPPTState
 -- name    : BoundEntGauss_IsPPTState
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:48:36.420729+00:00
 -- url     : https://prove2.me/theorems/4d9f1e73-f27f-410b-9e7f-8908d5d8eb53
 -- title:

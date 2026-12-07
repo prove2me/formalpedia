@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_b7.hex_a7.Thm_ComplementarySourcing_profit_closed_forms
 -- name    : ComplementarySourcing.profit_closed_forms
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:08:56.713007+00:00
 -- url     : https://prove2.me/theorems/b7a732ce-5371-43df-820b-41ad5f5805c3
 -- title:

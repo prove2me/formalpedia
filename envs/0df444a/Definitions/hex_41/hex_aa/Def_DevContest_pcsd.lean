@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_41.hex_aa.Def_DevContest_pcsd
 -- name    : DevContest_pcsd
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:51:04.97099+00:00
 -- url     : https://prove2.me/theorems/41aab91b-c5a4-4232-8e74-b6b006c75818
 -- title:

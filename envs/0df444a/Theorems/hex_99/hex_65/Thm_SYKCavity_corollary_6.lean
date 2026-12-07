@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_99.hex_65.Thm_SYKCavity_corollary_6
 -- name    : SYKCavity.corollary_6
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:35:37.806899+00:00
 -- url     : https://prove2.me/theorems/99650ecb-90e3-436a-8ec6-00a1ffb164a3
 -- title:

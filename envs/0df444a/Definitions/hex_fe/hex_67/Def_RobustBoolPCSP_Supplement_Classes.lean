@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_fe.hex_67.Def_RobustBoolPCSP_Supplement_Classes
 -- name    : RobustBoolPCSP_Supplement_Classes
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T01:20:52.017064+00:00
 -- url     : https://prove2.me/theorems/fe672596-5541-416d-86ad-9654a99ad50c
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_50.hex_12.Def_HypRecov_SpaceWithin
 -- name    : HypRecov_SpaceWithin
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T16:35:49.867603+00:00
 -- url     : https://prove2.me/theorems/50125173-65a6-46ff-8a59-71696d5197dd
 -- title:

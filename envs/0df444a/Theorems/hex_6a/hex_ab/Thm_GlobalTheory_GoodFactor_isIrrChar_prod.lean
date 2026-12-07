@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_ab.Thm_GlobalTheory_GoodFactor_isIrrChar_prod
 -- name    : GlobalTheory.GoodFactor.isIrrChar_prod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:38:08.722106+00:00
 -- url     : https://prove2.me/theorems/6aab6785-bae8-532c-b94f-d3350be9233f

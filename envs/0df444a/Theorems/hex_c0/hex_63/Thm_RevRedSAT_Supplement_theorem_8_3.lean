@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c0.hex_63.Thm_RevRedSAT_Supplement_theorem_8_3
 -- name    : RevRedSAT.Supplement.theorem_8_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T11:03:14.773343+00:00
 -- url     : https://prove2.me/theorems/c06301ad-969b-4394-9b59-633af312e0bf
 -- title:

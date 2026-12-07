@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9c.hex_e2.Def_GeomDRSub_Supplement_OCall
 -- name    : GeomDRSub_Supplement_OCall
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T18:37:20.022086+00:00
 -- url     : https://prove2.me/theorems/9ce212b6-89ec-4951-9807-cf2ab74ccc89
 -- title:

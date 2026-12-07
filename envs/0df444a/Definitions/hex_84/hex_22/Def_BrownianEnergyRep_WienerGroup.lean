@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_84.hex_22.Def_BrownianEnergyRep_WienerGroup
 -- name    : BrownianEnergyRep_WienerGroup
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T07:01:32.728911+00:00
 -- url     : https://prove2.me/theorems/84221fc2-8def-4f33-a0ff-dbde42f49b0c
 -- title:

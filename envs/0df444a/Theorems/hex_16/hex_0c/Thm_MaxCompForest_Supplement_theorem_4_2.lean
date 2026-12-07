@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_16.hex_0c.Thm_MaxCompForest_Supplement_theorem_4_2
 -- name    : MaxCompForest.Supplement.theorem_4_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T02:24:30.454096+00:00
 -- url     : https://prove2.me/theorems/160cadfe-0e8f-4150-9d0c-a327686c9823
 -- title:

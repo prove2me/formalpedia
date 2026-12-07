@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_74.hex_77.Def_JencovaRenyi_IsCompatibleGauge
 -- name    : JencovaRenyi_IsCompatibleGauge
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:39:27.035419+00:00
 -- url     : https://prove2.me/theorems/747762c8-31d4-4111-95e1-ae38c81b897b
 -- title:

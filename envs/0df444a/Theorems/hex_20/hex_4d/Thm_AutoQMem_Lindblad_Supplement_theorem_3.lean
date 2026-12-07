@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_20.hex_4d.Thm_AutoQMem_Lindblad_Supplement_theorem_3
 -- name    : AutoQMem.Lindblad.Supplement.theorem_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T05:48:15.022527+00:00
 -- url     : https://prove2.me/theorems/204deb12-25bc-4012-a140-764790f3c3c7
 -- title:

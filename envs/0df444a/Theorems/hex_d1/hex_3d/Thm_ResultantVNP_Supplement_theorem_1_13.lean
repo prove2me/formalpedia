@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_d1.hex_3d.Thm_ResultantVNP_Supplement_theorem_1_13
 -- name    : ResultantVNP.Supplement.theorem_1_13
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T06:59:41.124965+00:00
 -- url     : https://prove2.me/theorems/d13d79f7-9f17-4a24-bbbd-71032b757f35
 -- title:

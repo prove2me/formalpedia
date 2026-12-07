@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5d.hex_fd.Def_FOMCMonDep_gaifman
 -- name    : FOMCMonDep_gaifman
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:23:12.459368+00:00
 -- url     : https://prove2.me/theorems/5dfda230-968b-4155-bb2b-e2ee0651532f
 -- title:

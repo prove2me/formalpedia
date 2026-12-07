@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_6f.hex_1f.Def_ReplicableOL_epochPrior
 -- name    : ReplicableOL_epochPrior
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T05:44:50.55124+00:00
 -- url     : https://prove2.me/theorems/6f1fef74-7f2a-4224-a898-fc97eb85849e
 -- title:

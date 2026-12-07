@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_6c.hex_35.Def_PelagicFF_Supplement_DDP
 -- name    : PelagicFF_Supplement_DDP
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T21:27:05.074418+00:00
 -- url     : https://prove2.me/theorems/6c3570bd-dfa1-4345-9066-773323bc01c6
 -- title:

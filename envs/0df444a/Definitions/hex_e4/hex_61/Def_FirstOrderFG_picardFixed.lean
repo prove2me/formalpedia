@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e4.hex_61.Def_FirstOrderFG_picardFixed
 -- name    : FirstOrderFG_picardFixed
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:49:15.034204+00:00
 -- url     : https://prove2.me/theorems/e4614ba2-bd7f-41b2-9104-096b33885e18
 -- title:

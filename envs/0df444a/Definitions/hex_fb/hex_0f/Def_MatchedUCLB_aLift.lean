@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_fb.hex_0f.Def_MatchedUCLB_aLift
 -- name    : MatchedUCLB_aLift
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:29:23.55521+00:00
 -- url     : https://prove2.me/theorems/fb0f0e00-94b2-419c-a2d4-58bf3c892ef2
 -- title:

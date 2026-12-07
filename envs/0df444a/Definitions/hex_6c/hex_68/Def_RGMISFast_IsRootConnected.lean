@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_6c.hex_68.Def_RGMISFast_IsRootConnected
 -- name    : RGMISFast_IsRootConnected
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T11:27:02.020228+00:00
 -- url     : https://prove2.me/theorems/6c688960-2c18-4907-b2f7-d2fd9c9b3495
 -- title:

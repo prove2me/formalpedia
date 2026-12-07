@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_5d.Thm_GlobalTheory_NormEq_normU_surj
 -- name    : GlobalTheory.NormEq.normU_surj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:11:46.522158+00:00
 -- url     : https://prove2.me/theorems/4a5d4fd9-e86f-5c62-8997-a502dd8faa28

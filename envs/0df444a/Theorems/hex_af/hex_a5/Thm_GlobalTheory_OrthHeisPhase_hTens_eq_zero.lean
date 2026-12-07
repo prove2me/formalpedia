@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_a5.Thm_GlobalTheory_OrthHeisPhase_hTens_eq_zero
 -- name    : GlobalTheory.OrthHeisPhase.hTens_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:53:40.940486+00:00
 -- url     : https://prove2.me/theorems/afa5e8fa-3318-5c2c-83d1-085e65cc4893

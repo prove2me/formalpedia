@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_2f.Thm_GlobalTheory_T_line_stabilizer_orthogonal_unique
 -- name    : GlobalTheory.T.line_stabilizer_orthogonal_unique
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T07:01:36.316081+00:00
 -- url     : https://prove2.me/theorems/7d2f2b3d-2541-5306-b218-93965a9806dc

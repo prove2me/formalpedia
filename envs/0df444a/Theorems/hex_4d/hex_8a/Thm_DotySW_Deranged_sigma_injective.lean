@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_4d.hex_8a.Thm_DotySW_Deranged_sigma_injective
 -- name    : DotySW.Deranged.sigma_injective
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:36:41.763906+00:00
 -- url     : https://prove2.me/theorems/4d8afaa6-391a-4df9-a124-bdc9f14bf2a9
 -- title:

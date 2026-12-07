@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_39.Thm_GlobalTheory_T_eq_zero_of_mem_twistedJacquetKernel_upperUnitriangular
 -- name    : GlobalTheory.T.eq_zero_of_mem_twistedJacquetKernel_upperUnitriangular
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:05:16.787799+00:00
 -- url     : https://prove2.me/theorems/c1391be5-63ae-5e43-a322-049645b6ccdf

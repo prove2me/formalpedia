@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9c.hex_70.Def_DoublyEffIP_Supplement_ppBatch
 -- name    : DoublyEffIP_Supplement_ppBatch
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T01:42:48.536141+00:00
 -- url     : https://prove2.me/theorems/9c701a04-545b-4ce2-957a-cd000fca283a
 -- title:

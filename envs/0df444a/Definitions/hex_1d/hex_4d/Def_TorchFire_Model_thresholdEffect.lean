@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_1d.hex_4d.Def_TorchFire_Model_thresholdEffect
 -- name    : TorchFire_Model_thresholdEffect
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-11T08:33:45.931193+00:00
 -- url     : https://prove2.me/theorems/1d4d266c-5bce-45fd-b5ea-a92b4fccfa34
 -- title:

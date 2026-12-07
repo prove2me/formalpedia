@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0a.hex_88.Def_RobersonCx_QuotIsoTo
 -- name    : RobersonCx_QuotIsoTo
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T23:12:37.034244+00:00
 -- url     : https://prove2.me/theorems/0a88ed4a-dbb6-4195-b6d2-c46b391b96c5
 -- title:

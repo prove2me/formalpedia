@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_97.hex_7e.Def_CloudCostOpt_piStar
 -- name    : CloudCostOpt_piStar
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T12:09:57.379988+00:00
 -- url     : https://prove2.me/theorems/977ec794-045f-4b77-8082-919e8b0ff90a
 -- title:

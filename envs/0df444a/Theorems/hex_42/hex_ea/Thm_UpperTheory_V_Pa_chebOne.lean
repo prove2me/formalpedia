@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_ea.Thm_UpperTheory_V_Pa_chebOne
 -- name    : UpperTheory.V.Pa.chebOne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:34:24.505236+00:00
 -- url     : https://prove2.me/theorems/42eaaf18-6655-5774-adca-8427a8fa8ce7

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_46.Thm_GlobalTheory_BotMatch_complTup_bijective
 -- name    : GlobalTheory.BotMatch.complTup_bijective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-05T20:59:20.916201+00:00
 -- url     : https://prove2.me/theorems/4e462a5b-a746-5b14-9a5e-106f3638901b

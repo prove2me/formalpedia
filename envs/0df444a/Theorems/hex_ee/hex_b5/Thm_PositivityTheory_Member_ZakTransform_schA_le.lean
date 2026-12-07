@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_b5.Thm_PositivityTheory_Member_ZakTransform_schA_le
 -- name    : PositivityTheory.Member.ZakTransform.schA_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T00:48:58.08592+00:00
 -- url     : https://prove2.me/theorems/eeb580e6-a8db-5e34-8cb0-8211b755ddac

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3f.hex_42.Def_TimeVaryingGames_StageGames
 -- name    : TimeVaryingGames_StageGames
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T13:30:16.154182+00:00
 -- url     : https://prove2.me/theorems/3f42d584-9b00-4c29-a0de-d58f15d059d0
 -- title:

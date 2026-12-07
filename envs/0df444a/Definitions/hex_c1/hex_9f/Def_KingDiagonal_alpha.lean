@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c1.hex_9f.Def_KingDiagonal_alpha
 -- name    : KingDiagonal_alpha
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T03:14:16.278047+00:00
 -- url     : https://prove2.me/theorems/c19fedbb-5cee-41c9-91b0-e7ce140ccf9f
 -- title:

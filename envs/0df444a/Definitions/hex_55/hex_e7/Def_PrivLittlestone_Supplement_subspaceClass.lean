@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_55.hex_e7.Def_PrivLittlestone_Supplement_subspaceClass
 -- name    : PrivLittlestone_Supplement_subspaceClass
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T05:58:10.423386+00:00
 -- url     : https://prove2.me/theorems/55e702a9-9cee-43d8-8ebb-962331a06bb5
 -- title:

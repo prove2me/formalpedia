@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c1.hex_eb.Def_PerspEpi_ind
 -- name    : PerspEpi_ind
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:49:30.480602+00:00
 -- url     : https://prove2.me/theorems/c1eb36c4-f26b-4d75-8f17-b285e5915f13
 -- title:

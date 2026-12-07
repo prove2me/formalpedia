@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7f.hex_9a.Def_AutobidSPPE_W
 -- name    : AutobidSPPE_W
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T18:02:47.96189+00:00
 -- url     : https://prove2.me/theorems/7f9af78b-0674-4c80-b233-d79a66e03fc9
 -- title:

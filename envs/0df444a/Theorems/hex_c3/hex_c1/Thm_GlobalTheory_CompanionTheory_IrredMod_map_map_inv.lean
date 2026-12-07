@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_c1.Thm_GlobalTheory_CompanionTheory_IrredMod_map_map_inv
 -- name    : GlobalTheory.CompanionTheory.IrredMod.map_map_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:06:55.417909+00:00
 -- url     : https://prove2.me/theorems/c3c19e79-5315-5f96-8a36-0824f162e3da

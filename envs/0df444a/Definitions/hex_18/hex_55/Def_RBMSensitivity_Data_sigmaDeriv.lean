@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_18.hex_55.Def_RBMSensitivity_Data_sigmaDeriv
 -- name    : RBMSensitivity_Data_sigmaDeriv
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:31:59.76998+00:00
 -- url     : https://prove2.me/theorems/185541fe-1860-4537-a32e-1f2e52c42acb
 -- title:

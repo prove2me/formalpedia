@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_77.hex_74.Def_CompNonlocal_Certificate_senderMoment
 -- name    : CompNonlocal_Certificate_senderMoment
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:47:23.451096+00:00
 -- url     : https://prove2.me/theorems/77742d38-7359-4df5-88ca-37b145ded267
 -- title:

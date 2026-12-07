@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_2d.hex_5d.Def_BilatMatch_sellerCost
 -- name    : BilatMatch_sellerCost
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T04:09:58.027453+00:00
 -- url     : https://prove2.me/theorems/2d5d2be9-2524-45ea-8311-2168a1ddcbda
 -- title:

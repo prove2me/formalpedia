@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_52.hex_88.Def_MWCSherali_muZ
 -- name    : MWCSherali_muZ
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T12:11:16.328612+00:00
 -- url     : https://prove2.me/theorems/5288426c-546d-42d3-9293-7d9fbc7a43d8
 -- title:

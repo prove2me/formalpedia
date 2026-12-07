@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e7.hex_2a.Def_NoPerfectRandComp_PtrCell
 -- name    : NoPerfectRandComp_PtrCell
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:42:22.483372+00:00
 -- url     : https://prove2.me/theorems/e72a04d8-17df-4bbd-9072-bea388353cb7
 -- title:

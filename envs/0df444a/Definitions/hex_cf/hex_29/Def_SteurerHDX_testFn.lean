@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_cf.hex_29.Def_SteurerHDX_testFn
 -- name    : SteurerHDX_testFn
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T11:32:10.559272+00:00
 -- url     : https://prove2.me/theorems/cf29bbf7-c520-447e-a3f8-2dda9dff5f93
 -- title:

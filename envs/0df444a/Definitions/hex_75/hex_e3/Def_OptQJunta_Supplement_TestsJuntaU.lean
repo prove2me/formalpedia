@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_75.hex_e3.Def_OptQJunta_Supplement_TestsJuntaU
 -- name    : OptQJunta_Supplement_TestsJuntaU
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T00:12:41.171178+00:00
 -- url     : https://prove2.me/theorems/75e30d44-a9cb-4652-99e3-c0879add4036
 -- title:

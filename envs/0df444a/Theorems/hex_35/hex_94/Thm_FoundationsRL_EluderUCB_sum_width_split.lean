@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_35.hex_94.Thm_FoundationsRL_EluderUCB_sum_width_split
 -- name    : FoundationsRL.EluderUCB.sum_width_split
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:20:33.609244+00:00
 -- url     : https://prove2.me/theorems/3594b3cf-cbdd-43da-aaea-0ee3a2e1faad
 -- title:

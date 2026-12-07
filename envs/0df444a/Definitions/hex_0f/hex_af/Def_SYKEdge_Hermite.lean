@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0f.hex_af.Def_SYKEdge_Hermite
 -- name    : SYKEdge_Hermite
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T13:06:56.757476+00:00
 -- url     : https://prove2.me/theorems/0faf7208-f997-4b46-86f9-6bebd76a27d4
 -- title:

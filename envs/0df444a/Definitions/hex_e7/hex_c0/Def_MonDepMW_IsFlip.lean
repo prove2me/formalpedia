@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e7.hex_c0.Def_MonDepMW_IsFlip
 -- name    : MonDepMW_IsFlip
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:48:36.237401+00:00
 -- url     : https://prove2.me/theorems/e7c0d4a5-4fd0-4d34-90fc-cc26889c9a53
 -- title:

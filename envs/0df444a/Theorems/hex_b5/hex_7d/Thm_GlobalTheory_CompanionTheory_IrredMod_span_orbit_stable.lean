@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_7d.Thm_GlobalTheory_CompanionTheory_IrredMod_span_orbit_stable
 -- name    : GlobalTheory.CompanionTheory.IrredMod.span_orbit_stable
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:07:06.302682+00:00
 -- url     : https://prove2.me/theorems/b57d370d-06bc-50b0-a5fc-a79d316a93b7

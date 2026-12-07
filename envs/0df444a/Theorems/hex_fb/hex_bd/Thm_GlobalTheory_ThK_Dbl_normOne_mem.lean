@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_bd.Thm_GlobalTheory_ThK_Dbl_normOne_mem
 -- name    : GlobalTheory.ThK.Dbl.normOne_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T21:29:18.545318+00:00
 -- url     : https://prove2.me/theorems/fbbdd0c9-186f-5656-a141-18fed487ed76

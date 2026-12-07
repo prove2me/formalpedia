@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_bb.Thm_GlobalTheory_TorusPart_ofTorus_bijective_of_gtCoord
 -- name    : GlobalTheory.TorusPart.ofTorus_bijective_of_gtCoord
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:44:32.408322+00:00
 -- url     : https://prove2.me/theorems/90bbfe62-f6e9-5838-9955-a75046d06b34

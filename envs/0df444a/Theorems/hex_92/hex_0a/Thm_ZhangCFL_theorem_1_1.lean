@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_92.hex_0a.Thm_ZhangCFL_theorem_1_1
 -- name    : ZhangCFL.theorem_1_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:50:56.097933+00:00
 -- url     : https://prove2.me/theorems/920a99ed-4f23-4670-8deb-8f0b419e534c
 -- title:

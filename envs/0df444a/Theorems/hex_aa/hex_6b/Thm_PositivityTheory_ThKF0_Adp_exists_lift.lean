@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_6b.Thm_PositivityTheory_ThKF0_Adp_exists_lift
 -- name    : PositivityTheory.ThKF0.Adp.exists_lift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T03:14:51.262958+00:00
 -- url     : https://prove2.me/theorems/aa6bc3cf-cf74-523a-a969-c4221350bb36

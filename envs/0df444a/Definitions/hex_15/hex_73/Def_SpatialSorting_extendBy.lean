@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_15.hex_73.Def_SpatialSorting_extendBy
 -- name    : SpatialSorting_extendBy
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:39:36.823301+00:00
 -- url     : https://prove2.me/theorems/1573a17a-04a1-4ebb-a009-e74977bba787
 -- title:

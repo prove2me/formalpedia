@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_85.hex_6e.Thm_ManIAL_proposition_2_5
 -- name    : ManIAL.proposition_2_5
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:12:23.069053+00:00
 -- url     : https://prove2.me/theorems/856ec80f-8f1e-4544-81d3-c55dda8c4c70
 -- title:

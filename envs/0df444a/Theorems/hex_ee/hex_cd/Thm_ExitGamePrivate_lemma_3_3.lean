@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ee.hex_cd.Thm_ExitGamePrivate_lemma_3_3
 -- name    : ExitGamePrivate.lemma_3_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:23:05.72522+00:00
 -- url     : https://prove2.me/theorems/eecdeab2-c8d0-4ade-963e-0991e429b2a0
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ed.hex_c4.Thm_MatroidOptGame_Supplement_theorem_11
 -- name    : MatroidOptGame.Supplement.theorem_11
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T06:55:53.948143+00:00
 -- url     : https://prove2.me/theorems/edc42156-4837-4dc8-a175-3412ff632c9d
 -- title:

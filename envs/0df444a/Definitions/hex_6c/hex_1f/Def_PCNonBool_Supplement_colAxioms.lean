@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_6c.hex_1f.Def_PCNonBool_Supplement_colAxioms
 -- name    : PCNonBool_Supplement_colAxioms
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T02:25:03.375399+00:00
 -- url     : https://prove2.me/theorems/6c1fa17c-17f2-4bb7-8154-f3949bdb7211
 -- title:

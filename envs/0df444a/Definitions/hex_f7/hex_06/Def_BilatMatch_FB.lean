@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f7.hex_06.Def_BilatMatch_FB
 -- name    : BilatMatch_FB
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T04:08:03.471634+00:00
 -- url     : https://prove2.me/theorems/f706fd8b-170d-471c-92d8-52068f89d767
 -- title:

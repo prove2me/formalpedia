@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d6.hex_21.Def_TwoBoxMemory_Supplement_Cover
 -- name    : TwoBoxMemory_Supplement_Cover
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T10:13:42.733125+00:00
 -- url     : https://prove2.me/theorems/d621066c-e137-46a5-b03c-ac4b558ac6e9
 -- title:

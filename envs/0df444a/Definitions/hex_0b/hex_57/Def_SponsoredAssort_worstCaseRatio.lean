@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0b.hex_57.Def_SponsoredAssort_worstCaseRatio
 -- name    : SponsoredAssort_worstCaseRatio
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:53:46.362875+00:00
 -- url     : https://prove2.me/theorems/0b57c645-8256-482e-978f-1a7833056217
 -- title:

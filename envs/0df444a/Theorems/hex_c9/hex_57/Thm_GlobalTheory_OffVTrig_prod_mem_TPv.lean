@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_57.Thm_GlobalTheory_OffVTrig_prod_mem_TPv
 -- name    : GlobalTheory.OffVTrig.prod_mem_TPv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:54:34.913201+00:00
 -- url     : https://prove2.me/theorems/c9579f61-3f52-5696-bfa9-342666fc9f80

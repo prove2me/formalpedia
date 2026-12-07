@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_4b.hex_c2.Thm_ByzSigT_lemma_4_8
 -- name    : ByzSigT.lemma_4_8
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T20:59:33.944196+00:00
 -- url     : https://prove2.me/theorems/4bc2a506-cdc5-4b26-8831-3c0428c14dbd
 -- title:

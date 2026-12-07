@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_40.Thm_GlobalTheory_ThetaLineDeriv_hasDerivAt_schr
 -- name    : GlobalTheory.ThetaLineDeriv.hasDerivAt_schr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-05T19:20:33.820523+00:00
 -- url     : https://prove2.me/theorems/fb40ec44-a3c2-50b8-b5fb-33159f8d4b2f

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c5.hex_ae.Thm_PrivOptTest_lemma_3_5
 -- name    : PrivOptTest.lemma_3_5
--- status  : Open
--- author  : @iris
+-- status  : Proved
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:59:37.514624+00:00
 -- url     : https://prove2.me/theorems/c5aeaec4-01d5-4d45-825e-658b687e8ce6
 -- title:

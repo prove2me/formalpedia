@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d1.hex_66.Def_StochHiddenConvex_Model_G
 -- name    : StochHiddenConvex_Model_G
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:51:08.379078+00:00
 -- url     : https://prove2.me/theorems/d166d139-846f-454d-9c8a-b3af7cdf5790
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_38.hex_61.Def_ReplParity_encOut
 -- name    : ReplParity_encOut
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T11:37:24.934244+00:00
 -- url     : https://prove2.me/theorems/38610002-1b99-4fec-bef8-26e13a69f9c6
 -- title:

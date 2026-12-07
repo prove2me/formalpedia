@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_52.hex_56.Def_ErrAmpOV_Supplement_SORT
 -- name    : ErrAmpOV_Supplement_SORT
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T09:15:44.929439+00:00
 -- url     : https://prove2.me/theorems/52567cde-3914-486e-b11b-54eeb2b68bd4
 -- title:

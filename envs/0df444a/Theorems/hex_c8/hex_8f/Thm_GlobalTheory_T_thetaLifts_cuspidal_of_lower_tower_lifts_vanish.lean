@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_8f.Thm_GlobalTheory_T_thetaLifts_cuspidal_of_lower_tower_lifts_vanish
 -- name    : GlobalTheory.T.thetaLifts_cuspidal_of_lower_tower_lifts_vanish
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-05T22:48:48.992537+00:00
 -- url     : https://prove2.me/theorems/c88ff1c2-3a8e-5e3b-9b63-9d36ded522f1

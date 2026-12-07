@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_8d.hex_92.Def_InvMarketMaking_LOB_Supplement_IsNonanticipating
 -- name    : InvMarketMaking_LOB_Supplement_IsNonanticipating
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T12:31:35.924211+00:00
 -- url     : https://prove2.me/theorems/8d92d638-313b-43f6-b04f-e5effbc86ae6
 -- title:

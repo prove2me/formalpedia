@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_df.Thm_GlobalTheory_SeriesTie_exists_mem_thPsi_of_mem_span
 -- name    : GlobalTheory.SeriesTie.exists_mem_thPsi_of_mem_span
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:58:19.278585+00:00
 -- url     : https://prove2.me/theorems/53df6547-3760-5887-b0a1-bbb588a83a10

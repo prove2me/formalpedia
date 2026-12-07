@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_34.hex_02.Def_WiretapFeedback_IsWiretapCode
 -- name    : WiretapFeedback_IsWiretapCode
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T16:01:15.196324+00:00
 -- url     : https://prove2.me/theorems/3402c0d1-7f69-4cfe-8fe4-497cbfefe2a0
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_f1.Thm_DiscreteGroups_sglob_DzType_artEx_of
 -- name    : DiscreteGroups.sglob.DzType.artEx_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:24:53.142409+00:00
 -- url     : https://prove2.me/theorems/e3f17f9a-e04c-5958-84b6-28a214b1496e

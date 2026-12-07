@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_49.hex_fa.Def_FreeOrderEPTAS_OPT
 -- name    : FreeOrderEPTAS_OPT
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:25:24.121564+00:00
 -- url     : https://prove2.me/theorems/49fab13b-ae5a-43c6-94d5-b8e7b05d4167
 -- title:

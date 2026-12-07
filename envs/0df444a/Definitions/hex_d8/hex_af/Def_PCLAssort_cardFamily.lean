@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d8.hex_af.Def_PCLAssort_cardFamily
 -- name    : PCLAssort_cardFamily
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:17:39.672989+00:00
 -- url     : https://prove2.me/theorems/d8af1b4e-8c5d-4b14-ba26-cbd3844e777a
 -- title:

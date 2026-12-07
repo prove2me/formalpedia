@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b7.hex_4a.Def_LiqPremiaEq_HasItoDynamics
 -- name    : LiqPremiaEq_HasItoDynamics
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:01:13.973212+00:00
 -- url     : https://prove2.me/theorems/b74a44a2-0c13-4f10-923a-0852e3afb012
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f3.hex_73.Def_CongestionTaxes_IsApproxSolution
 -- name    : CongestionTaxes_IsApproxSolution
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T13:33:43.114489+00:00
 -- url     : https://prove2.me/theorems/f3738ec8-33e1-48b0-9951-cdb0db8f3d4a
 -- title:

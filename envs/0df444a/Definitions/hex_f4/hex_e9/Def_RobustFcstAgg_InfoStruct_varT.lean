@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f4.hex_e9.Def_RobustFcstAgg_InfoStruct_varT
 -- name    : RobustFcstAgg_InfoStruct_varT
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:44:29.548808+00:00
 -- url     : https://prove2.me/theorems/f4e986ae-a069-4f08-9a6f-3324d0c17173
 -- title:

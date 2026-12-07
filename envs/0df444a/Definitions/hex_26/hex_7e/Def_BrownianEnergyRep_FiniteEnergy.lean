@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_26.hex_7e.Def_BrownianEnergyRep_FiniteEnergy
 -- name    : BrownianEnergyRep_FiniteEnergy
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T07:02:48.979924+00:00
 -- url     : https://prove2.me/theorems/267e2160-d256-44e2-9c3e-dcf51e4e87f6
 -- title:

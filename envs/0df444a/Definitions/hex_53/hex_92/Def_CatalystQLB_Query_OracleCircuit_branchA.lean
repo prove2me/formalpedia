@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_53.hex_92.Def_CatalystQLB_Query_OracleCircuit_branchA
 -- name    : CatalystQLB_Query_OracleCircuit_branchA
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T20:23:00.917592+00:00
 -- url     : https://prove2.me/theorems/539268cb-c86c-4644-8273-0d76a583fc65
 -- title:

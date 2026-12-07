@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_37.hex_aa.Thm_ForgetAlt_Supplement_theorem_1_3
 -- name    : ForgetAlt.Supplement.theorem_1_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T07:18:33.488629+00:00
 -- url     : https://prove2.me/theorems/37aad30c-6bc8-457a-8510-293e68c0c51b
 -- title:

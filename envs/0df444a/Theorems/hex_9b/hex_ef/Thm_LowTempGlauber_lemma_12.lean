@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_9b.hex_ef.Thm_LowTempGlauber_lemma_12
 -- name    : LowTempGlauber.lemma_12
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:27:19.283321+00:00
 -- url     : https://prove2.me/theorems/9bef9453-73cd-4053-8f0c-87879dd66c6e
 -- title:

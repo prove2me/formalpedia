@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_f1.hex_22.Thm_SubmodPerfect_theorem_5_4_line_wheel
 -- name    : SubmodPerfect.theorem_5_4_line_wheel
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T07:50:45.352979+00:00
 -- url     : https://prove2.me/theorems/f122bdcf-f5fa-4a55-99d0-b4bcfd1cec2c
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_81.Thm_GlobalTheory_T_subbundle_frame_membership
 -- name    : GlobalTheory.T.subbundle_frame_membership
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:09:42.876451+00:00
 -- url     : https://prove2.me/theorems/ae816f9d-82c3-563f-bbb7-a8f8c46a99ee

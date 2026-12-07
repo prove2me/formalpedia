@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_04.hex_a0.Def_GraphNNSphere_greedyRun
 -- name    : GraphNNSphere_greedyRun
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T06:42:02.621216+00:00
 -- url     : https://prove2.me/theorems/04a074a7-d16f-401b-8d47-57084e546f7c
 -- title:

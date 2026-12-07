@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c7.hex_4e.Thm_SecondBestBT_proposition_3_1
 -- name    : SecondBestBT.proposition_3_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:49:00.487706+00:00
 -- url     : https://prove2.me/theorems/c74e78e9-6df9-4abd-97e7-4acc12b2f74f
 -- title:

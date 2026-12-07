@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ca.hex_fd.Def_ThreshRankBIS_unionTrial
 -- name    : ThreshRankBIS_unionTrial
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T05:53:46.402616+00:00
 -- url     : https://prove2.me/theorems/cafd33d2-5c83-4b0b-b406-f97e23edac94
 -- title:

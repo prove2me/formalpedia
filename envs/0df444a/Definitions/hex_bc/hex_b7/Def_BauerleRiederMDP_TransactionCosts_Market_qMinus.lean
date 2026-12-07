@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_bc.hex_b7.Def_BauerleRiederMDP_TransactionCosts_Market_qMinus
 -- name    : BauerleRiederMDP_TransactionCosts_Market_qMinus
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:28:54.674363+00:00
 -- url     : https://prove2.me/theorems/bcb75f3d-cf6b-4f5c-98f6-32b86217e4ae
 -- title:

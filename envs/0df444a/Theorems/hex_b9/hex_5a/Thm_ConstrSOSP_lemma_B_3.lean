@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_b9.hex_5a.Thm_ConstrSOSP_lemma_B_3
 -- name    : ConstrSOSP.lemma_B_3
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T21:01:41.663405+00:00
 -- url     : https://prove2.me/theorems/b95aa8e9-f36b-41a1-882b-aee4f8bb0fa8
 -- title:

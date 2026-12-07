@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_4e.hex_ed.Thm_PCNonBool_proposition_5_6
 -- name    : PCNonBool.proposition_5_6
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T11:32:32.959321+00:00
 -- url     : https://prove2.me/theorems/4eed29cc-943e-44e5-a485-76394ff74f9a
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_47.hex_63.Def_MethodFulfillment_pa
 -- name    : MethodFulfillment_pa
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:10:51.348196+00:00
 -- url     : https://prove2.me/theorems/47631e3a-af5c-48ed-9271-01c55f5d0bdd
 -- title:

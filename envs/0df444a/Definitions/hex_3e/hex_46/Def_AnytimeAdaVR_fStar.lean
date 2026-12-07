@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3e.hex_46.Def_AnytimeAdaVR_fStar
 -- name    : AnytimeAdaVR_fStar
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:26:41.891197+00:00
 -- url     : https://prove2.me/theorems/3e46d137-fc53-4dba-8f8d-abd7ddd620e1
 -- title:

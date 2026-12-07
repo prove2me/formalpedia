@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_b9.hex_d4.Thm_MonoidProdQ_Supplement_theorem_51
 -- name    : MonoidProdQ.Supplement.theorem_51
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T11:23:26.870981+00:00
 -- url     : https://prove2.me/theorems/b9d4111f-645d-434e-9c1f-d131d0166b5a
 -- title:

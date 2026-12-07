@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_48.hex_1c.Def_GenCountSampleLLL_csOracle
 -- name    : GenCountSampleLLL_csOracle
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T04:49:36.068093+00:00
 -- url     : https://prove2.me/theorems/481cedf8-0b8c-46d9-acb6-98c5b5d2b5a2
 -- title:

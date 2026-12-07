@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_3a.hex_72.Thm_OnlineReviewPricing_closed_form_value
 -- name    : OnlineReviewPricing.closed_form_value
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T04:29:46.687554+00:00
 -- url     : https://prove2.me/theorems/3a728f7f-b5a6-48c1-b827-6379b99b2c41
 -- title:

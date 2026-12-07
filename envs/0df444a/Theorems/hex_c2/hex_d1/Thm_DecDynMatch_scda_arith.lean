@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c2.hex_d1.Thm_DecDynMatch_scda_arith
 -- name    : DecDynMatch.scda_arith
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T09:57:21.285206+00:00
 -- url     : https://prove2.me/theorems/c2d19454-1957-4535-ad97-b0a3cf2a437e
 -- title:

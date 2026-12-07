@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_78.hex_f8.Thm_FasterSFM_lemma_6
 -- name    : FasterSFM.lemma_6
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:34:33.528281+00:00
 -- url     : https://prove2.me/theorems/78f89d80-5725-4936-8658-d2647721d245
 -- title:

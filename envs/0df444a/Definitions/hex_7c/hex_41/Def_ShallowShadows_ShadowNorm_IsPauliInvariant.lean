@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7c.hex_41.Def_ShallowShadows_ShadowNorm_IsPauliInvariant
 -- name    : ShallowShadows_ShadowNorm_IsPauliInvariant
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:31:56.472036+00:00
 -- url     : https://prove2.me/theorems/7c419338-5771-4303-b830-c89f85f94112
 -- title:

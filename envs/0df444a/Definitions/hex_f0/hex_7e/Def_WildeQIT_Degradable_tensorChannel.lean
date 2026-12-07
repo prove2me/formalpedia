@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f0.hex_7e.Def_WildeQIT_Degradable_tensorChannel
 -- name    : WildeQIT_Degradable_tensorChannel
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T17:56:26.963321+00:00
 -- url     : https://prove2.me/theorems/f07ead6c-c352-4c4a-a0c3-b6c245ae2b67
 -- title:

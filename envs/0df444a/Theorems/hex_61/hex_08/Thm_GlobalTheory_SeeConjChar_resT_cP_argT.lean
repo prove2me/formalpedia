@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_08.Thm_GlobalTheory_SeeConjChar_resT_cP_argT
 -- name    : GlobalTheory.SeeConjChar.resT_cP_argT
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T06:28:13.115066+00:00
 -- url     : https://prove2.me/theorems/6108db7d-9243-5cd4-9bb2-2c83884b2a2a

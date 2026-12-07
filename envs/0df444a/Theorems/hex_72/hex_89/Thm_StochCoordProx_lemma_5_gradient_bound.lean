@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_72.hex_89.Thm_StochCoordProx_lemma_5_gradient_bound
 -- name    : StochCoordProx.lemma_5_gradient_bound
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:34:10.33154+00:00
 -- url     : https://prove2.me/theorems/7289bb60-bfbf-4e5b-8fa7-27d64086dc61
 -- title:

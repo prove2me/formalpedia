@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_77.Thm_PositivityTheory_AdelicQuotientData_TransformEmbeddingBlocks_mem_eqv
 -- name    : PositivityTheory.AdelicQuotientData.TransformEmbeddingBlocks.mem_eqv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:27:48.555481+00:00
 -- url     : https://prove2.me/theorems/b777ae14-1b99-5d52-891b-a34f4b1997e3

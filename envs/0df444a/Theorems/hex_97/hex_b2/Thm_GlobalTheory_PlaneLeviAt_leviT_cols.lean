@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_b2.Thm_GlobalTheory_PlaneLeviAt_leviT_cols
 -- name    : GlobalTheory.PlaneLeviAt.leviT_cols
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:13:59.35665+00:00
 -- url     : https://prove2.me/theorems/97b2eb60-736e-50d2-92c4-45a7dc8745b2

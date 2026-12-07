@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e6.hex_73.Def_ParallelLotteries_Model
 -- name    : ParallelLotteries_Model
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:36:07.458233+00:00
 -- url     : https://prove2.me/theorems/e6734747-da03-478b-af4a-95f61fd90da9
 -- title:

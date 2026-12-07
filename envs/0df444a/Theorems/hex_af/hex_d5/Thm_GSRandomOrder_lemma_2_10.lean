@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_af.hex_d5.Thm_GSRandomOrder_lemma_2_10
 -- name    : GSRandomOrder.lemma_2_10
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T17:00:58.653466+00:00
 -- url     : https://prove2.me/theorems/afd5bc52-d81e-4dcc-a99a-1572b77b45fb
 -- title:

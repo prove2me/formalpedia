@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7f.hex_09.Def_OppenheimRelay_MergeSource
 -- name    : OppenheimRelay_MergeSource
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T15:26:29.901991+00:00
 -- url     : https://prove2.me/theorems/7f09fced-290c-4fda-8612-6dd941e72fba
 -- title:

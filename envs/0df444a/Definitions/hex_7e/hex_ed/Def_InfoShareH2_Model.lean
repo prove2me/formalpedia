@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7e.hex_ed.Def_InfoShareH2_Model
 -- name    : InfoShareH2_Model
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:28:06.839031+00:00
 -- url     : https://prove2.me/theorems/7eed85d8-8068-4df5-a6e3-b389a38df0ae
 -- title:

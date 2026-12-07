@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b0.hex_13.Def_RobustCtxPricing_Evidence
 -- name    : RobustCtxPricing_Evidence
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T23:57:29.976379+00:00
 -- url     : https://prove2.me/theorems/b0134129-9d47-4747-909b-224da61c508e
 -- title:

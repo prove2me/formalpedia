@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_55.hex_b2.Thm_RandomOrderCRS_minimum_after_7
 -- name    : RandomOrderCRS.minimum_after_7
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:21:15.515207+00:00
 -- url     : https://prove2.me/theorems/55b24d44-f5a6-4b2d-bddc-8a48e648437f
 -- title:

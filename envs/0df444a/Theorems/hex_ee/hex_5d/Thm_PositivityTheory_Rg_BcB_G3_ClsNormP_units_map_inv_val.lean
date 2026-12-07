@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_5d.Thm_PositivityTheory_Rg_BcB_G3_ClsNormP_units_map_inv_val
 -- name    : PositivityTheory.Rg.BcB.G3.ClsNormP.units_map_inv_val
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:31:52.218848+00:00
 -- url     : https://prove2.me/theorems/ee5ded52-f40f-52ad-8629-c6ca75a4e7df

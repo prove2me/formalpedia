@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_f2.Thm_GlobalTheory_UnipCompact_E1_mulVec
 -- name    : GlobalTheory.UnipCompact.E1_mulVec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:25:09.195619+00:00
 -- url     : https://prove2.me/theorems/e9f2e1a5-aa95-5b2b-8df4-c92c93b44813

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_45.hex_88.Def_IterRoundDet_Supplement_BasisPoly
 -- name    : IterRoundDet_Supplement_BasisPoly
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T00:04:52.513458+00:00
 -- url     : https://prove2.me/theorems/45880b7e-b146-4054-84ba-7c61f5e9894c
 -- title:

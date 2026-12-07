@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_54.hex_ad.Thm_DesignTest_Supplement_theorem_4_4
 -- name    : DesignTest.Supplement.theorem_4_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T09:09:22.794569+00:00
 -- url     : https://prove2.me/theorems/54ad7944-b34b-43c3-a73e-be1ee3b0edeb
 -- title:

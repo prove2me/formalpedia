@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_d4.hex_ce.Thm_RankOneSK_lemma_2_9
 -- name    : RankOneSK.lemma_2_9
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:28:45.323546+00:00
 -- url     : https://prove2.me/theorems/d4ce1d19-c1bb-4219-a339-edb05c6c0bc0
 -- title:

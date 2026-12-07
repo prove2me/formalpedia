@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_cc.hex_39.Thm_QPSpinProfile_lemma_2_5
 -- name    : QPSpinProfile.lemma_2_5
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T03:27:44.263521+00:00
 -- url     : https://prove2.me/theorems/cc39ef76-6db4-4206-9d86-41c88cf6b2ed
 -- title:

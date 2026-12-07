@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_58.hex_ac.Def_GaussPart_IsSmooth
 -- name    : GaussPart_IsSmooth
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T11:27:17.517337+00:00
 -- url     : https://prove2.me/theorems/58ac6d40-e60e-4b7b-a901-bdabe7fd0336
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5f.hex_1a.Def_MixedManna_Instance
 -- name    : MixedManna_Instance
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:12:02.178874+00:00
 -- url     : https://prove2.me/theorems/5f1a5466-c414-41da-a896-53c50892b6c0
 -- title:

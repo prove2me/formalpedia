@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_89.Thm_GlobalTheory_RhoLowProof_vw_pow
 -- name    : GlobalTheory.RhoLowProof.vw_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:56:42.703611+00:00
 -- url     : https://prove2.me/theorems/2489b760-bf1b-573a-8545-05fab5d990cf

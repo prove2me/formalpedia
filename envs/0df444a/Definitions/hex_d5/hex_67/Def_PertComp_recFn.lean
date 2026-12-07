@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d5.hex_67.Def_PertComp_recFn
 -- name    : PertComp_recFn
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:12:18.880907+00:00
 -- url     : https://prove2.me/theorems/d5673464-12be-404c-94e1-71fcdff7a202
 -- title:

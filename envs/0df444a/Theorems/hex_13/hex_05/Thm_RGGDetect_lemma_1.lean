@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_13.hex_05.Thm_RGGDetect_lemma_1
 -- name    : RGGDetect.lemma_1
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:35:57.845204+00:00
 -- url     : https://prove2.me/theorems/13058d59-dded-4315-8309-89647656ec4c
 -- title:

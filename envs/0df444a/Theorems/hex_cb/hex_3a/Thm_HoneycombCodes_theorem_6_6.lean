@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_cb.hex_3a.Thm_HoneycombCodes_theorem_6_6
 -- name    : HoneycombCodes.theorem_6_6
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T22:30:55.535446+00:00
 -- url     : https://prove2.me/theorems/cb3a09ba-1589-4e3d-9b8b-d271f8c403fe
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ac.hex_9d.Def_AccelSGDGrowth_ClassFInf
 -- name    : AccelSGDGrowth_ClassFInf
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:29:27.370254+00:00
 -- url     : https://prove2.me/theorems/ac9d75d7-d64c-4ff6-9952-ce62037ac559
 -- title:

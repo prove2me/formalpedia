@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_18.hex_14.Def_UncrowdedColoring_listChromaticNumber
 -- name    : UncrowdedColoring_listChromaticNumber
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:10:18.6152+00:00
 -- url     : https://prove2.me/theorems/1814bc2c-0bad-446c-becc-1252a1226594
 -- title:

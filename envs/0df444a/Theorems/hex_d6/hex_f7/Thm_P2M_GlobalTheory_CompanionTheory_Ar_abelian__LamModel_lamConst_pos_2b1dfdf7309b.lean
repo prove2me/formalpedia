@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d6.hex_f7.Thm_P2M_GlobalTheory_CompanionTheory_Ar_abelian__LamModel_lamConst_pos_2b1dfdf7309b
 -- name    : P2M_GlobalTheory_CompanionTheory_Ar_abelian__LamModel_lamConst_pos_2b1dfdf7309b
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:39:48.849045+00:00
 -- url     : https://prove2.me/theorems/d6f70879-759e-57e8-ac53-13d5314db7c0

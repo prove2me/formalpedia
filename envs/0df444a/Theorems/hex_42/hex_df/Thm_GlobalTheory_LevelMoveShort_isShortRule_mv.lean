@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_df.Thm_GlobalTheory_LevelMoveShort_isShortRule_mv
 -- name    : GlobalTheory.LevelMoveShort.isShortRule_mv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-05T19:03:32.659381+00:00
 -- url     : https://prove2.me/theorems/42df3e23-307b-531f-81e8-ba4a69adc563

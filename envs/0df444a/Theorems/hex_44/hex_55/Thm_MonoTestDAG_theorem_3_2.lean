@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_44.hex_55.Thm_MonoTestDAG_theorem_3_2
 -- name    : MonoTestDAG.theorem_3_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:10:43.40042+00:00
 -- url     : https://prove2.me/theorems/4455e382-986d-4a72-bb0d-73973ae37a3e
 -- title:

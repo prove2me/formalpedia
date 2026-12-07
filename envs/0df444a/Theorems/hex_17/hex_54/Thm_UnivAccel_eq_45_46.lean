@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_17.hex_54.Thm_UnivAccel_eq_45_46
 -- name    : UnivAccel.eq_45_46
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:20:01.695205+00:00
 -- url     : https://prove2.me/theorems/1754ddea-e5c1-402e-9c29-36590c9c0ffd
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d1.hex_d1.Def_ImpatientMatching_Supplement_PatientModel
 -- name    : ImpatientMatching_Supplement_PatientModel
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-17T02:30:28.412911+00:00
 -- url     : https://prove2.me/theorems/d1d1d9a7-b6da-49b2-92a6-5f7fc46709ab
 -- title:

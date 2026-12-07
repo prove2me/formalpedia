@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_18.hex_34.Thm_NoisyOWMPC_theorem_3_4
 -- name    : NoisyOWMPC.theorem_3_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T08:00:06.0504+00:00
 -- url     : https://prove2.me/theorems/18346d1c-2aac-4a14-bcbe-ca4a6a469232
 -- title:

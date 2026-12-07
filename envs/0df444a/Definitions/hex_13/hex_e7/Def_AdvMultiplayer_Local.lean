@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_13.hex_e7.Def_AdvMultiplayer_Local
 -- name    : AdvMultiplayer_Local
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:54:57.711394+00:00
 -- url     : https://prove2.me/theorems/13e73cd6-90b4-48f3-9a85-490afa142894
 -- title:

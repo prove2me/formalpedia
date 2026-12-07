@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_31.hex_40.Thm_HardyFLocal_clump_labels_fiducial_interior
 -- name    : HardyFLocal.clump_labels_fiducial_interior
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:41:08.379408+00:00
 -- url     : https://prove2.me/theorems/3140ff5c-7275-4393-9aae-a9cd5d750ed8
 -- title:

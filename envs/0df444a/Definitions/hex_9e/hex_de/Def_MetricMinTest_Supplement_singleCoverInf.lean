@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9e.hex_de.Def_MetricMinTest_Supplement_singleCoverInf
 -- name    : MetricMinTest_Supplement_singleCoverInf
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T02:33:14.681216+00:00
 -- url     : https://prove2.me/theorems/9edecc8e-b627-4e7b-80d3-857fa3dac06a
 -- title:

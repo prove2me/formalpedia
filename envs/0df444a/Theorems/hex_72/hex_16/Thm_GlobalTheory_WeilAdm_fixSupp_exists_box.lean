@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_16.Thm_GlobalTheory_WeilAdm_fixSupp_exists_box
 -- name    : GlobalTheory.WeilAdm.fixSupp_exists_box
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:21:56.524142+00:00
 -- url     : https://prove2.me/theorems/72166298-4fe7-5993-8344-928c00600607

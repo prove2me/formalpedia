@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_9a.Thm_GlobalTheory_HalfCosetCount_halfCoset_reps_card
 -- name    : GlobalTheory.HalfCosetCount.halfCoset_reps_card
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:37:38.293766+00:00
 -- url     : https://prove2.me/theorems/af9a8bb1-68d0-509d-b5ef-9f00b77685ae

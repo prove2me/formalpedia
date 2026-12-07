@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_03.hex_8e.Def_SmoothedNash_devPayoff
 -- name    : SmoothedNash_devPayoff
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:47:25.520393+00:00
 -- url     : https://prove2.me/theorems/038efcf6-9a18-40ae-a9c9-7b5961dcc634
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e9.hex_f1.Def_L22EigEst_colNorm12
 -- name    : L22EigEst_colNorm12
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T06:15:22.484395+00:00
 -- url     : https://prove2.me/theorems/e9f19bb9-c7fe-4bff-9375-50e64db48fc9
 -- title:

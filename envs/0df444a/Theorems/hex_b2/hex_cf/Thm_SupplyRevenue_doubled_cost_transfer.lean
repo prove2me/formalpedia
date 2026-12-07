@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_b2.hex_cf.Thm_SupplyRevenue_doubled_cost_transfer
 -- name    : SupplyRevenue.doubled_cost_transfer
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T05:48:11.262541+00:00
 -- url     : https://prove2.me/theorems/b2cfcc24-cfb6-463f-97e5-a8b3000a92ce
 -- title:

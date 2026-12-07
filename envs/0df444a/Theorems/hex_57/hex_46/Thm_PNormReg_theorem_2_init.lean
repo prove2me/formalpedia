@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_57.hex_46.Thm_PNormReg_theorem_2_init
 -- name    : PNormReg.theorem_2_init
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T05:38:55.346206+00:00
 -- url     : https://prove2.me/theorems/57464cc8-c903-42c7-a53b-6775d8c6a732
 -- title:

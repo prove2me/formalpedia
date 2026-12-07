@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_dd.Thm_GlobalTheory_SplitConjPar_mult_neg
 -- name    : GlobalTheory.SplitConjPar.mult_neg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:00:48.756962+00:00
 -- url     : https://prove2.me/theorems/f7dd93fd-67b0-5abb-8031-fce3e4e4a85a

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a6.hex_a5.Def_MWCSherali_FlowFeasible
 -- name    : MWCSherali_FlowFeasible
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T12:11:18.566876+00:00
 -- url     : https://prove2.me/theorems/a6a511c6-6068-4d4c-ba8b-b91623648b0c
 -- title:

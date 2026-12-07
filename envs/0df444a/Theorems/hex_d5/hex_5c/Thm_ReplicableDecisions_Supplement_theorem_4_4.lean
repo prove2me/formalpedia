@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_d5.hex_5c.Thm_ReplicableDecisions_Supplement_theorem_4_4
 -- name    : ReplicableDecisions.Supplement.theorem_4_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T02:06:00.701838+00:00
 -- url     : https://prove2.me/theorems/d55c94bb-9476-4be0-803d-8a6db1a50ad4
 -- title:

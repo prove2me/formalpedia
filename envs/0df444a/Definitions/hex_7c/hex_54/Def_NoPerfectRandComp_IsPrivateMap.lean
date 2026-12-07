@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7c.hex_54.Def_NoPerfectRandComp_IsPrivateMap
 -- name    : NoPerfectRandComp_IsPrivateMap
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:42:21.441936+00:00
 -- url     : https://prove2.me/theorems/7c543e71-3951-4748-b5d8-eb2bd318701d
 -- title:

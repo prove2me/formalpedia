@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_99.Thm_GlobalTheory_T_lagrangians_transverse_eq_graphs_rational_unitary
 -- name    : GlobalTheory.T.lagrangians_transverse_eq_graphs_rational_unitary
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:06:19.202746+00:00
 -- url     : https://prove2.me/theorems/16993bf9-e4af-56d8-a00f-1c66eb648f7c

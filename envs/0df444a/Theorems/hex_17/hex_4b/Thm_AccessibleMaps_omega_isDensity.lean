@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_17.hex_4b.Thm_AccessibleMaps_omega_isDensity
 -- name    : AccessibleMaps.omega_isDensity
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T16:01:39.446332+00:00
 -- url     : https://prove2.me/theorems/174b43d0-bdf8-42a7-bec4-6fb0e1691e62
 -- title:

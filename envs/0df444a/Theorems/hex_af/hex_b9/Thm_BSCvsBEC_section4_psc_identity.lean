@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_af.hex_b9.Thm_BSCvsBEC_section4_psc_identity
 -- name    : BSCvsBEC.section4_psc_identity
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T08:35:07.194044+00:00
 -- url     : https://prove2.me/theorems/afb92bbf-f2fd-44fb-8c33-df3569f36eb8
 -- title:

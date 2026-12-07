@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_03.hex_5f.Def_NonstatNV_IsTailSubGaussian
 -- name    : NonstatNV_IsTailSubGaussian
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T14:01:54.275023+00:00
 -- url     : https://prove2.me/theorems/035f03b0-5e76-41ec-abca-bc8dd6588efc
 -- title:

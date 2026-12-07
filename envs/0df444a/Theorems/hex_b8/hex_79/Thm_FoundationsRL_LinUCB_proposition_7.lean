@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_b8.hex_79.Thm_FoundationsRL_LinUCB_proposition_7
 -- name    : FoundationsRL.LinUCB.proposition_7
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:23:12.941316+00:00
 -- url     : https://prove2.me/theorems/b8795b27-bc99-4017-b1f8-a9181866e164
 -- title:

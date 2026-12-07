@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_19.hex_89.Def_OverlapRouting_tripMatrix
 -- name    : OverlapRouting_tripMatrix
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T05:35:06.578509+00:00
 -- url     : https://prove2.me/theorems/1989faaa-99a9-46be-bbe8-20aa053353db
 -- title:

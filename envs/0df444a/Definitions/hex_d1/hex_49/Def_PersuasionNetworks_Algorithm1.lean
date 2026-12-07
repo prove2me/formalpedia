@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d1.hex_49.Def_PersuasionNetworks_Algorithm1
 -- name    : PersuasionNetworks_Algorithm1
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:29:36.492459+00:00
 -- url     : https://prove2.me/theorems/d149c32f-27d8-43d4-86b8-77b3654c2937
 -- title:

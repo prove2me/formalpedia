@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0f.hex_6d.Def_ProcessingNetworks_CTMCFoster_IsStationaryChain
 -- name    : ProcessingNetworks_CTMCFoster_IsStationaryChain
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T13:26:59.865623+00:00
 -- url     : https://prove2.me/theorems/0f6ded1a-75fa-496d-8b47-914984aa8ff2
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_02.hex_6c.Def_FoundationsRL_E2DStructured_decObjective
 -- name    : FoundationsRL_E2DStructured_decObjective
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:22:20.298599+00:00
 -- url     : https://prove2.me/theorems/026cd398-6923-49df-b065-ffc4aa61b704
 -- title:

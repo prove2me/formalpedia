@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_bf.hex_c1.Thm_MSetBandit_Supplement_theorem_2
 -- name    : MSetBandit.Supplement.theorem_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T23:49:55.871032+00:00
 -- url     : https://prove2.me/theorems/bfc1f170-ecbc-4264-99e4-b9562b8c889d
 -- title:

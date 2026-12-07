@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_da.hex_e5.Def_RotationLadder_Protocol_offlineCost
 -- name    : RotationLadder_Protocol_offlineCost
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:38:41.532784+00:00
 -- url     : https://prove2.me/theorems/dae56fa2-2c59-415d-96aa-38c68e71d650
 -- title:

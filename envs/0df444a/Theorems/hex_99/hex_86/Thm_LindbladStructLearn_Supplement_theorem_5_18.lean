@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_99.hex_86.Thm_LindbladStructLearn_Supplement_theorem_5_18
 -- name    : LindbladStructLearn.Supplement.theorem_5_18
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T08:47:05.928407+00:00
 -- url     : https://prove2.me/theorems/9986e520-4996-40f7-94c1-d2e2f5d45392
 -- title:

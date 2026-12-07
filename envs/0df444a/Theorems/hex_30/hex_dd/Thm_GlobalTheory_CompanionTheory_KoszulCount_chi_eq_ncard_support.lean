@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_dd.Thm_GlobalTheory_CompanionTheory_KoszulCount_chi_eq_ncard_support
 -- name    : GlobalTheory.CompanionTheory.KoszulCount.chi_eq_ncard_support
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-05T20:14:12.289963+00:00
 -- url     : https://prove2.me/theorems/30dd9992-c2f8-5370-ac91-3cda80210e49

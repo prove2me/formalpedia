@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b7.hex_e6.Def_QIndInf_Learner
 -- name    : QIndInf_Learner
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T08:26:58.970632+00:00
 -- url     : https://prove2.me/theorems/b7e62f93-8670-4cfd-b5b2-b45e07bf967c
 -- title:

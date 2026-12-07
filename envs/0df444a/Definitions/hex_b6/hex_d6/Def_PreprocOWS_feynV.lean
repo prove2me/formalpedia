@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b6.hex_d6.Def_PreprocOWS_feynV
 -- name    : PreprocOWS_feynV
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T07:22:41.211192+00:00
 -- url     : https://prove2.me/theorems/b6d65b90-6987-466a-8702-0790afd3bb99
 -- title:

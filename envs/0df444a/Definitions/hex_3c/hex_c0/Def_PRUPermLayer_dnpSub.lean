@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3c.hex_c0.Def_PRUPermLayer_dnpSub
 -- name    : PRUPermLayer_dnpSub
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T07:28:09.014516+00:00
 -- url     : https://prove2.me/theorems/3cc04a6e-7a48-4d2a-bea9-3414a1318365
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ad.hex_7a.Thm_FowlerLSQC_Canonical_O2_special_orthogonal
 -- name    : FowlerLSQC.Canonical.O2_special_orthogonal
--- status  : Open
--- author  : @iris
+-- status  : Proved
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:35:34.218375+00:00
 -- url     : https://prove2.me/theorems/ad7af9d3-2441-4e52-918f-627d0828c7a4
 -- title:

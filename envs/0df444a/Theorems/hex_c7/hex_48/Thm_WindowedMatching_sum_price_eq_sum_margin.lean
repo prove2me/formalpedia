@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c7.hex_48.Thm_WindowedMatching_sum_price_eq_sum_margin
 -- name    : WindowedMatching.sum_price_eq_sum_margin
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:26:37.993013+00:00
 -- url     : https://prove2.me/theorems/c748398a-d67a-4cd6-a21c-b6d124989990
 -- title:

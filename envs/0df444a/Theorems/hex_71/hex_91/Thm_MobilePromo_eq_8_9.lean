@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_71.hex_91.Thm_MobilePromo_eq_8_9
 -- name    : MobilePromo.eq_8_9
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:21:09.965292+00:00
 -- url     : https://prove2.me/theorems/71916342-db4d-4994-b646-a9f347f7a0e1
 -- title:

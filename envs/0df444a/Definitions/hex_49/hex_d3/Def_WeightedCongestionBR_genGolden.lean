@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_49.hex_d3.Def_WeightedCongestionBR_genGolden
 -- name    : WeightedCongestionBR_genGolden
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:15:36.250851+00:00
 -- url     : https://prove2.me/theorems/49d39357-a257-4c95-9647-80f3057f7002
 -- title:

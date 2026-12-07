@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_a6.hex_6c.Thm_ChurnServiceMode_lemma_5_props_1_5
 -- name    : ChurnServiceMode.lemma_5_props_1_5
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:52:56.966276+00:00
 -- url     : https://prove2.me/theorems/a66c0862-6677-47c8-847c-99cd33de3d71
 -- title:

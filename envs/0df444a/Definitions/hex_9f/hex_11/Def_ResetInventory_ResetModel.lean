@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9f.hex_11.Def_ResetInventory_ResetModel
 -- name    : ResetInventory_ResetModel
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:19:40.195888+00:00
 -- url     : https://prove2.me/theorems/9f11952f-0c2a-45d7-a82c-7bcad9978676
 -- title:

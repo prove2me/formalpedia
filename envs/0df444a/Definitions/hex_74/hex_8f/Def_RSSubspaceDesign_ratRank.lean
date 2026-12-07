@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_74.hex_8f.Def_RSSubspaceDesign_ratRank
 -- name    : RSSubspaceDesign_ratRank
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T22:25:35.140416+00:00
 -- url     : https://prove2.me/theorems/748f9bf6-d5e4-400f-b26f-88d4e1ee6f14
 -- title:

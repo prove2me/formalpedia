@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_9c.hex_cd.Thm_QThermalClassical_Supplement_theorem_1_c
 -- name    : QThermalClassical.Supplement.theorem_1_c
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T03:40:28.186602+00:00
 -- url     : https://prove2.me/theorems/9ccd84a3-be70-43f2-8363-ef5aae4e7760
 -- title:

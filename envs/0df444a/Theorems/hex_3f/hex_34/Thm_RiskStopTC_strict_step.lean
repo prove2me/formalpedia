@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_3f.hex_34.Thm_RiskStopTC_strict_step
 -- name    : RiskStopTC.strict_step
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:36:08.294311+00:00
 -- url     : https://prove2.me/theorems/3f344090-20c6-42eb-97a4-f1c344a78a65
 -- title:

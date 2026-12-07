@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ef.hex_bb.Def_SybilClinch_Supplement_fixedMech
 -- name    : SybilClinch_Supplement_fixedMech
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-17T04:15:16.362198+00:00
 -- url     : https://prove2.me/theorems/efbb4d15-81a4-44b3-a2b4-cf808bc414b2
 -- title:

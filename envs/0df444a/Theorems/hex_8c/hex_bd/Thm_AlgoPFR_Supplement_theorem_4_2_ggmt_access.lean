@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_8c.hex_bd.Thm_AlgoPFR_Supplement_theorem_4_2_ggmt_access
 -- name    : AlgoPFR.Supplement.theorem_4_2_ggmt_access
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T22:36:25.873409+00:00
 -- url     : https://prove2.me/theorems/8cbdc8be-550c-444b-a74e-9f5968acadf7
 -- title:

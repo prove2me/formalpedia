@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_f5.hex_d9.Thm_InvMarketMaking_LOB_proposition_6_11
 -- name    : InvMarketMaking.LOB.proposition_6_11
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:21:18.682089+00:00
 -- url     : https://prove2.me/theorems/f5d9b0d1-a291-4cae-bc51-8ac6789d9e51
 -- title:

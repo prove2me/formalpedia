@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_1f.hex_30.Def_MaskingHardness_Supplement_lossWeak
 -- name    : MaskingHardness_Supplement_lossWeak
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T05:27:48.737505+00:00
 -- url     : https://prove2.me/theorems/1f3043c1-7db9-4573-aeb6-d826934a1152
 -- title:

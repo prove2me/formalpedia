@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_a6.hex_31.Thm_PetzMix_theorem_5_7
 -- name    : PetzMix.theorem_5_7
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-11T04:16:56.804732+00:00
 -- url     : https://prove2.me/theorems/a6310c64-6f72-4822-9a5e-ebf54a56d251
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_50.hex_ba.Def_MeanBudgetXC_heavyCount
 -- name    : MeanBudgetXC_heavyCount
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T05:38:38.97049+00:00
 -- url     : https://prove2.me/theorems/50bae2b9-69d9-438e-baf8-976eb3d435a6
 -- title:

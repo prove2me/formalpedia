@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_11.Thm_Formalism_FourierDecayAlt_P_CutSE_actual_compact_theorem
 -- name    : Formalism.FourierDecayAlt.P.CutSE.actual_compact_theorem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-05T22:37:12.099253+00:00
 -- url     : https://prove2.me/theorems/d8114ef8-042d-5e54-b37f-5e61633e54f1

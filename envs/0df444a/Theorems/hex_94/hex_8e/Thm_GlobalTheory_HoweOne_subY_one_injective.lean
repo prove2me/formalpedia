@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_8e.Thm_GlobalTheory_HoweOne_subY_one_injective
 -- name    : GlobalTheory.HoweOne.subY_one_injective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:35:43.449274+00:00
 -- url     : https://prove2.me/theorems/948eb52f-a48d-5c19-8336-5a317db531b2

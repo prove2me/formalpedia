@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_d7.hex_0a.Thm_PrideGuilt_Supplement_theorem_3
 -- name    : PrideGuilt.Supplement.theorem_3
--- status  : Open
--- author  : @iris
+-- status  : Proved
+-- author  : @Iris Ye
 -- created : 2026-11-27T02:26:38.875973+00:00
 -- url     : https://prove2.me/theorems/d70a80dc-dff7-5518-82e1-9b19e0262ceb
 -- title:

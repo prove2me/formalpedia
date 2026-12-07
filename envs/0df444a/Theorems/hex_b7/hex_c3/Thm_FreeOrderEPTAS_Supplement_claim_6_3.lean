@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_b7.hex_c3.Thm_FreeOrderEPTAS_Supplement_claim_6_3
 -- name    : FreeOrderEPTAS.Supplement.claim_6_3
--- status  : Open
--- author  : @iris
+-- status  : Proved
+-- author  : @Iris Ye
 -- created : 2026-11-26T22:41:33.89355+00:00
 -- url     : https://prove2.me/theorems/b7c3d2a3-c115-4307-9b0a-f327a445fa53
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_12.hex_62.Thm_SetMultCost_lemma_5_3
 -- name    : SetMultCost.lemma_5_3
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T15:54:05.299663+00:00
 -- url     : https://prove2.me/theorems/12624196-5b92-44cb-9b00-b53a8e9f617f
 -- title:

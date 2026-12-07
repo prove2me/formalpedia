@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9c.hex_eb.Def_SybilClinch_eligY
 -- name    : SybilClinch_eligY
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:40:26.655201+00:00
 -- url     : https://prove2.me/theorems/9ceb31d5-6be4-4a27-ad42-011e40461df8
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_aa.hex_9b.Def_OracleStateHSP_IsSimonFn
 -- name    : OracleStateHSP_IsSimonFn
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T11:29:36.884051+00:00
 -- url     : https://prove2.me/theorems/aa9b4a08-9106-4cb1-8f28-19140ac22e68
 -- title:

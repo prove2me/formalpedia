@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_71.Thm_GlobalTheory_SeeConjRead_exists_frame_redIs
 -- name    : GlobalTheory.SeeConjRead.exists_frame_redIs
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:57:51.346362+00:00
 -- url     : https://prove2.me/theorems/5b71c243-bbc6-599d-b8bd-b63a5dd88733

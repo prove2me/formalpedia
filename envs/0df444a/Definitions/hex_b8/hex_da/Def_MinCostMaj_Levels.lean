@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b8.hex_da.Def_MinCostMaj_Levels
 -- name    : MinCostMaj_Levels
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T06:05:02.509452+00:00
 -- url     : https://prove2.me/theorems/b8da614d-94ac-4662-9484-938dc9c0b857
 -- title:

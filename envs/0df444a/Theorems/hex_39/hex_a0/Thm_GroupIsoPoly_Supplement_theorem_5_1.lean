@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_39.hex_a0.Thm_GroupIsoPoly_Supplement_theorem_5_1
 -- name    : GroupIsoPoly.Supplement.theorem_5_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T13:29:21.40204+00:00
 -- url     : https://prove2.me/theorems/39a0dd9e-05a9-48b1-b85b-d07847e09554
 -- title:

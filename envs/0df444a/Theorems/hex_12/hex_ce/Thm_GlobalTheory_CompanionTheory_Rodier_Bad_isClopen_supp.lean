@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_ce.Thm_GlobalTheory_CompanionTheory_Rodier_Bad_isClopen_supp
 -- name    : GlobalTheory.CompanionTheory.Rodier.Bad.isClopen_supp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:05:43.968483+00:00
 -- url     : https://prove2.me/theorems/12ce292a-b9cc-50c5-8e9a-e576fde026e9

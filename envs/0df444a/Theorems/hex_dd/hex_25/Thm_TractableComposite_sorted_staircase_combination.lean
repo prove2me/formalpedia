@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_dd.hex_25.Thm_TractableComposite_sorted_staircase_combination
 -- name    : TractableComposite.sorted_staircase_combination
--- status  : Open
--- author  : @iris
+-- status  : Proved
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:52:39.839314+00:00
 -- url     : https://prove2.me/theorems/dd25841a-de89-4afd-bcd7-65de4fc133f6
 -- title:

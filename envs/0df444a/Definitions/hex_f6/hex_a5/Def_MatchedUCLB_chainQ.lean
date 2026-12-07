@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f6.hex_a5.Def_MatchedUCLB_chainQ
 -- name    : MatchedUCLB_chainQ
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:28:36.400162+00:00
 -- url     : https://prove2.me/theorems/f6a573cf-b444-4b59-846e-39e00f2e9165
 -- title:

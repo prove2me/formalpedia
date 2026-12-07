@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_92.hex_74.Def_AvgWorstGap_Program
 -- name    : AvgWorstGap_Program
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T04:46:49.694411+00:00
 -- url     : https://prove2.me/theorems/92744e4a-daa6-4463-9866-3faf5ec3cb15
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c3.hex_b8.Def_MayersBC_bb84Amp
 -- name    : MayersBC_bb84Amp
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T15:55:43.653846+00:00
 -- url     : https://prove2.me/theorems/c3b8e43c-7c9f-462e-9f9d-e1c795578405
 -- title:

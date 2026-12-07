@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_91.hex_fc.Thm_CubeSampling_lemma_5_1
 -- name    : CubeSampling.lemma_5_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T12:18:21.933475+00:00
 -- url     : https://prove2.me/theorems/91fc8083-67bc-4d37-b939-bf6a3660993e
 -- title:

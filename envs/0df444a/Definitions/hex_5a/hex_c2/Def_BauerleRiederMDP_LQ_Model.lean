@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5a.hex_c2.Def_BauerleRiederMDP_LQ_Model
 -- name    : BauerleRiederMDP_LQ_Model
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:23:29.676456+00:00
 -- url     : https://prove2.me/theorems/5ac26088-71c3-4bab-8947-c38fd80c5938
 -- title:

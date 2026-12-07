@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_11.hex_d7.Thm_QCSepTotal_theorem_4_1_error_reduction
 -- name    : QCSepTotal.theorem_4_1_error_reduction
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T08:38:21.460903+00:00
 -- url     : https://prove2.me/theorems/11d7b6f7-d2c5-4996-b4eb-bf2087b38dfb
 -- title:

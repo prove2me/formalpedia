@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_35.hex_c6.Def_LowErrExt_iterDiff
 -- name    : LowErrExt_iterDiff
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:53:18.194688+00:00
 -- url     : https://prove2.me/theorems/35c62030-0d31-44b3-86ea-675a76629d8b
 -- title:

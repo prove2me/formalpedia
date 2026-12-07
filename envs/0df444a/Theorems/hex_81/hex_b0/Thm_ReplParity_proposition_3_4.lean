@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_81.hex_b0.Thm_ReplParity_proposition_3_4
 -- name    : ReplParity.proposition_3_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T11:44:18.898601+00:00
 -- url     : https://prove2.me/theorems/81b058be-beb3-470d-87ca-18253ba95674
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_50.hex_7f.Thm_JencovaRenyi_normingDual_existsUnique
 -- name    : JencovaRenyi.normingDual_existsUnique
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:46:17.538815+00:00
 -- url     : https://prove2.me/theorems/507f8a51-31fc-47bb-8135-4fe87accd1e5
 -- title:

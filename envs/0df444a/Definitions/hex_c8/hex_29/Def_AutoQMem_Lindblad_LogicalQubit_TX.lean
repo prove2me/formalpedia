@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c8.hex_29.Def_AutoQMem_Lindblad_LogicalQubit_TX
 -- name    : AutoQMem_Lindblad_LogicalQubit_TX
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:58:08.130532+00:00
 -- url     : https://prove2.me/theorems/c8299b37-b2c3-4b03-82b7-ce180adf9782
 -- title:

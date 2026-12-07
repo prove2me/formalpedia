@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_69.hex_7e.Thm_OptQJunta_fact_4_4
 -- name    : OptQJunta.fact_4_4
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T20:21:32.849557+00:00
 -- url     : https://prove2.me/theorems/697e42bd-7b40-4c07-9be2-a4e0b38a13d9
 -- title:

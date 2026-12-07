@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_19.hex_c1.Def_BinaryQueryLB_IsAdvStep
 -- name    : BinaryQueryLB_IsAdvStep
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:46:34.292997+00:00
 -- url     : https://prove2.me/theorems/19c1d37d-9fa1-4c67-a4ab-9431258c4ab3
 -- title:

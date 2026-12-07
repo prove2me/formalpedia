@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_26.hex_17.Def_SpencerEight_absM
 -- name    : SpencerEight_absM
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T11:09:35.617546+00:00
 -- url     : https://prove2.me/theorems/2617ec2f-9540-4176-95b5-cf08d3adc85e
 -- title:

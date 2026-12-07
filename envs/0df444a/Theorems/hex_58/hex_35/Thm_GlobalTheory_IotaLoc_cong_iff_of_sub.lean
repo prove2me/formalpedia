@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_35.Thm_GlobalTheory_IotaLoc_cong_iff_of_sub
 -- name    : GlobalTheory.IotaLoc.cong_iff_of_sub
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T06:41:57.748477+00:00
 -- url     : https://prove2.me/theorems/58351dc3-8bc2-5709-b91d-ce596ad706a2

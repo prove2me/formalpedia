@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_42.Thm_GlobalTheory_KerMove_smul_root
 -- name    : GlobalTheory.KerMove.smul_root
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:23:45.914615+00:00
 -- url     : https://prove2.me/theorems/b8422ed6-5ed0-5170-8d32-3bf1e7dff70b

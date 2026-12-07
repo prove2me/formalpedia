@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_7c.hex_73.Thm_FeedbackSwitching_corollary_2
 -- name    : FeedbackSwitching.corollary_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T00:41:59.621354+00:00
 -- url     : https://prove2.me/theorems/7c73ef06-ca0f-45b4-8abf-5f4e91f30834
 -- title:

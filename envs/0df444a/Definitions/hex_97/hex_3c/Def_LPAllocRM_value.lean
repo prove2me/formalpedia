@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_97.hex_3c.Def_LPAllocRM_value
 -- name    : LPAllocRM_value
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T18:08:30.349156+00:00
 -- url     : https://prove2.me/theorems/973c9a89-8cc3-46e4-a4e0-59a0aa9f94d0
 -- title:

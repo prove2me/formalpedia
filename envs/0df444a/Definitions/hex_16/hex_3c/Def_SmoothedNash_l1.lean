@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_16.hex_3c.Def_SmoothedNash_l1
 -- name    : SmoothedNash_l1
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:46:42.188269+00:00
 -- url     : https://prove2.me/theorems/163cc6cc-b056-453c-a029-8b0cecdbcdd7
 -- title:

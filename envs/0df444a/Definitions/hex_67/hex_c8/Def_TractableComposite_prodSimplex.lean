@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_67.hex_c8.Def_TractableComposite_prodSimplex
 -- name    : TractableComposite_prodSimplex
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:49:45.492051+00:00
 -- url     : https://prove2.me/theorems/67c8b885-6806-4b7a-bdc7-49f46786adb2
 -- title:

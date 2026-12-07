@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_3b.hex_4c.Thm_StaticProphetSec_lemma_10
 -- name    : StaticProphetSec.lemma_10
--- status  : Open
--- author  : @iris
+-- status  : Proved
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:10:13.862463+00:00
 -- url     : https://prove2.me/theorems/3b4c1da2-f325-4b03-9d12-8b8f4c75cfd2
 -- title:

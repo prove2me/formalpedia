@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_4f.hex_73.Thm_KAQROM_eq_4
 -- name    : KAQROM.eq_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:35:08.693527+00:00
 -- url     : https://prove2.me/theorems/4f731bfe-db6b-476c-8336-1d6a714e37df
 -- title:

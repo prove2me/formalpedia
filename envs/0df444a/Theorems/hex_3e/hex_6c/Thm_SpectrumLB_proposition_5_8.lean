@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_3e.hex_6c.Thm_SpectrumLB_proposition_5_8
 -- name    : SpectrumLB.proposition_5_8
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:40:53.229288+00:00
 -- url     : https://prove2.me/theorems/3e6ce0de-5a26-4cf7-ae7d-4ce1a46b3a5a
 -- title:

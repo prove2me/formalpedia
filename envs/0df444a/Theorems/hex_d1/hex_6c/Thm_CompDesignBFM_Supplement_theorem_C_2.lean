@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_d1.hex_6c.Thm_CompDesignBFM_Supplement_theorem_C_2
 -- name    : CompDesignBFM.Supplement.theorem_C_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T21:08:40.086824+00:00
 -- url     : https://prove2.me/theorems/d16cd45b-d6eb-4cad-8d04-fe59b0a2a5b0
 -- title:

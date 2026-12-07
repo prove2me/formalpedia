@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_cd.hex_39.Def_ParetoNCSched_mrcCost
 -- name    : ParetoNCSched_mrcCost
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T03:21:01.991013+00:00
 -- url     : https://prove2.me/theorems/cd391360-3381-484a-80de-ce1d429a8d37
 -- title:

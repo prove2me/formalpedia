@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c7.hex_c4.Def_PunctSketch_puncturedBoundary
 -- name    : PunctSketch_puncturedBoundary
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:42:48.652856+00:00
 -- url     : https://prove2.me/theorems/c7c4a33f-7a24-4bbb-a0a7-f3b258b81499
 -- title:

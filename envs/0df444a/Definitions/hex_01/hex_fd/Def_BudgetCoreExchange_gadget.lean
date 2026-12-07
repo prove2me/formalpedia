@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_01.hex_fd.Def_BudgetCoreExchange_gadget
 -- name    : BudgetCoreExchange_gadget
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:25:29.410389+00:00
 -- url     : https://prove2.me/theorems/01fd7370-9878-42ce-96ef-13493570c027
 -- title:

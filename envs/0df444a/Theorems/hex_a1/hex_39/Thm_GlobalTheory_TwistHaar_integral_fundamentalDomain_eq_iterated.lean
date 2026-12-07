@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_39.Thm_GlobalTheory_TwistHaar_integral_fundamentalDomain_eq_iterated
 -- name    : GlobalTheory.TwistHaar.integral_fundamentalDomain_eq_iterated
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-05T21:15:13.024436+00:00
 -- url     : https://prove2.me/theorems/a139add8-30a7-5f22-b951-5b87c3964c32

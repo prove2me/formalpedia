@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0b.hex_50.Def_TimeSpaceMA_ArthurAccepts
 -- name    : TimeSpaceMA_ArthurAccepts
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:56:59.443702+00:00
 -- url     : https://prove2.me/theorems/0b5063fb-3c45-46d7-b91a-ffadb98de3e3
 -- title:

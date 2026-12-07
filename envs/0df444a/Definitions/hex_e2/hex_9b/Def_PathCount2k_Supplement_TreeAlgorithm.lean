@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e2.hex_9b.Def_PathCount2k_Supplement_TreeAlgorithm
 -- name    : PathCount2k_Supplement_TreeAlgorithm
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T13:20:46.394814+00:00
 -- url     : https://prove2.me/theorems/e29b8eb8-eff7-4eb1-9a23-df74abc6fef3
 -- title:

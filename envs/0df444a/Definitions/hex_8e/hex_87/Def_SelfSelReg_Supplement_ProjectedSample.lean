@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_8e.hex_87.Def_SelfSelReg_Supplement_ProjectedSample
 -- name    : SelfSelReg_Supplement_ProjectedSample
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-22T05:15:20.548356+00:00
 -- url     : https://prove2.me/theorems/8e8703e3-3cdf-42c4-bb88-bf85cd6a8fb8
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_37.hex_a2.Def_EuclidSPAgg_Q
 -- name    : EuclidSPAgg_Q
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:40:38.091526+00:00
 -- url     : https://prove2.me/theorems/37a2f404-4288-471a-9007-71a6b5085760
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_09.hex_ba.Def_OWFLocalDesc_imageEntropy
 -- name    : OWFLocalDesc_imageEntropy
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:43:52.383023+00:00
 -- url     : https://prove2.me/theorems/09ba0848-c12e-48d7-b760-63744c056464
 -- title:

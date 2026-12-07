@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_b7.Thm_GlobalTheory_Core_ColZero_formMapR_bijective
 -- name    : GlobalTheory.Core.ColZero.formMapR_bijective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:28:52.095634+00:00
 -- url     : https://prove2.me/theorems/d0b7fbed-b06c-548a-bccd-31e3874add56

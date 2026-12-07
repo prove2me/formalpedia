@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_96.Thm_GlobalTheory_TrClassTerm_continuous_tensor
 -- name    : GlobalTheory.TrClassTerm.continuous_tensor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:16:59.769203+00:00
 -- url     : https://prove2.me/theorems/1c96685b-799b-5a6a-b9a2-aacfdd01229f

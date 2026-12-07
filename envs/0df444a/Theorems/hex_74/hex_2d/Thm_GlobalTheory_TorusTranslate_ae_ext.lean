@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_2d.Thm_GlobalTheory_TorusTranslate_ae_ext
 -- name    : GlobalTheory.TorusTranslate.ae_ext
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:18:09.233795+00:00
 -- url     : https://prove2.me/theorems/742d126b-3ff7-5c05-aa62-beaf2860339f

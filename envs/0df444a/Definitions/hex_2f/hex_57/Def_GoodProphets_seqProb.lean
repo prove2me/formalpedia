@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_2f.hex_57.Def_GoodProphets_seqProb
 -- name    : GoodProphets_seqProb
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:22:48.460624+00:00
 -- url     : https://prove2.me/theorems/2f5798a7-bc20-4c99-b840-6333ea0a66e8
 -- title:

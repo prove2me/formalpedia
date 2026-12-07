@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_30.hex_a1.Def_QuantumLTF_Membership_Supplement_IsPOVM
 -- name    : QuantumLTF_Membership_Supplement_IsPOVM
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T10:34:32.246221+00:00
 -- url     : https://prove2.me/theorems/30a19853-79b7-439e-a27c-42e976ab7256
 -- title:

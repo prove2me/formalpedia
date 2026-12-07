@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f2.hex_95.Def_EffRobustLearn_IsERMOracle
 -- name    : EffRobustLearn_IsERMOracle
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:32:52.210072+00:00
 -- url     : https://prove2.me/theorems/f29504e9-4539-4a0e-bd8d-4259721adfbe
 -- title:

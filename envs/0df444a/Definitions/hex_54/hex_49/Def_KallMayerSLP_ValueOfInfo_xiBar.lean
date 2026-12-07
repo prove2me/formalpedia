@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_54.hex_49.Def_KallMayerSLP_ValueOfInfo_xiBar
 -- name    : KallMayerSLP_ValueOfInfo_xiBar
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:12:36.973984+00:00
 -- url     : https://prove2.me/theorems/5449ff58-e7f1-4e3c-b51a-9c0b130ec014
 -- title:

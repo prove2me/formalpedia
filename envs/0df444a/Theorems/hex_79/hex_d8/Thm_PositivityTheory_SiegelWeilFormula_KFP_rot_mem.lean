@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_d8.Thm_PositivityTheory_SiegelWeilFormula_KFP_rot_mem
 -- name    : PositivityTheory.SiegelWeilFormula.KFP.rot_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:48:05.958803+00:00
 -- url     : https://prove2.me/theorems/79d8694b-928f-54b9-b39d-333a90206d76

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_29.Thm_GlobalTheory_HatIdealCarry_transport
 -- name    : GlobalTheory.HatIdealCarry.transport
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:38:11.09052+00:00
 -- url     : https://prove2.me/theorems/c729bd84-c820-5d23-9a58-127dc77a2716

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_34.Thm_GlobalTheory_ThK_AnConv_conv
 -- name    : GlobalTheory.ThK.AnConv.conv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:42:53.812329+00:00
 -- url     : https://prove2.me/theorems/25341e4a-5ba1-5a97-bd4c-d63e447a5ae4

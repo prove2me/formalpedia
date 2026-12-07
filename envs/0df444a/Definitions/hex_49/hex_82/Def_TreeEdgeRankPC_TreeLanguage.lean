@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_49.hex_82.Def_TreeEdgeRankPC_TreeLanguage
 -- name    : TreeEdgeRankPC_TreeLanguage
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T06:34:09.135753+00:00
 -- url     : https://prove2.me/theorems/4982c078-db43-4ada-b0ed-88331e18761a
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_bd.hex_b0.Def_InfHorizonVP_IsOptimal
 -- name    : InfHorizonVP_IsOptimal
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:19:15.574028+00:00
 -- url     : https://prove2.me/theorems/bdb0de3d-efe9-4b59-b9af-11892f42c7d6
 -- title:

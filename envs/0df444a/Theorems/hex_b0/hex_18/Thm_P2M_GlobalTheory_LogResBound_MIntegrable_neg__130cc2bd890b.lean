@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_18.Thm_P2M_GlobalTheory_LogResBound_MIntegrable_neg__130cc2bd890b
 -- name    : P2M_GlobalTheory_LogResBound_MIntegrable_neg__130cc2bd890b
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:28:45.300045+00:00
 -- url     : https://prove2.me/theorems/b0183245-4d99-5a61-84b3-901bc733ec76

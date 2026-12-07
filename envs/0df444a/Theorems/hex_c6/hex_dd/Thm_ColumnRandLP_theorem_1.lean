@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c6.hex_dd.Thm_ColumnRandLP_theorem_1
 -- name    : ColumnRandLP.theorem_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:24:54.845494+00:00
 -- url     : https://prove2.me/theorems/c6ddfdda-86d3-41f3-8c9b-ada9dfa592f6
 -- title:

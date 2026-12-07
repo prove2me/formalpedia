@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c0.hex_ce.Def_AffDisp4n_State_eval
 -- name    : AffDisp4n_State_eval
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T08:00:15.941905+00:00
 -- url     : https://prove2.me/theorems/c0ce7e74-e13c-40ed-9af3-a2ccb3c0351e
 -- title:

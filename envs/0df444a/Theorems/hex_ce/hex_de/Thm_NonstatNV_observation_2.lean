@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ce.hex_de.Thm_NonstatNV_observation_2
 -- name    : NonstatNV.observation_2
--- status  : Open
--- author  : @iris
+-- status  : Proved
+-- author  : @Iris Ye
 -- created : 2026-10-31T14:05:11.990015+00:00
 -- url     : https://prove2.me/theorems/cede6a47-8e4a-42e7-9814-3655f5933e85
 -- title:

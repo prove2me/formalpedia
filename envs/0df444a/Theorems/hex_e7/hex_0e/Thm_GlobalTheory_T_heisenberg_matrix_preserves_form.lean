@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_0e.Thm_GlobalTheory_T_heisenberg_matrix_preserves_form
 -- name    : GlobalTheory.T.heisenberg_matrix_preserves_form
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T03:28:10.886945+00:00
 -- url     : https://prove2.me/theorems/e70e93db-585f-537d-9834-2efa0eeba391

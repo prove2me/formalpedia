@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_56.hex_7b.Def_CombOpt_MatroidIntersectionPolytope_IsWeightOptimal
 -- name    : CombOpt_MatroidIntersectionPolytope_IsWeightOptimal
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:40:37.504394+00:00
 -- url     : https://prove2.me/theorems/567b32a0-a8c3-4b0b-a123-9339b91c747d
 -- title:

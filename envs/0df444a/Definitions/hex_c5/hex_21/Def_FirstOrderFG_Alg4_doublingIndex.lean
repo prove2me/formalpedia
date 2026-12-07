@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c5.hex_21.Def_FirstOrderFG_Alg4_doublingIndex
 -- name    : FirstOrderFG_Alg4_doublingIndex
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:51:38.892426+00:00
 -- url     : https://prove2.me/theorems/c521cc1b-88f3-459a-b467-f81e00c3f02a
 -- title:

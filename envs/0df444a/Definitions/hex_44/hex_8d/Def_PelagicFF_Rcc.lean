@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_44.hex_8d.Def_PelagicFF_Rcc
 -- name    : PelagicFF_Rcc
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T09:55:30.186312+00:00
 -- url     : https://prove2.me/theorems/448dcdf3-46d4-4a7c-90a4-406ba516bde3
 -- title:

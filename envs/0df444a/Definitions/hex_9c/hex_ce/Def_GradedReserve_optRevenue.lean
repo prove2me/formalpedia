@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9c.hex_ce.Def_GradedReserve_optRevenue
 -- name    : GradedReserve_optRevenue
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:32:32.611282+00:00
 -- url     : https://prove2.me/theorems/9cce74a1-643d-40aa-b909-044b288fe8ea
 -- title:

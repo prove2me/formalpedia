@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ea.hex_95.Def_SubspaceConv_Mq
 -- name    : SubspaceConv_Mq
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T23:16:08.540727+00:00
 -- url     : https://prove2.me/theorems/ea953f3b-e2ee-45eb-87c9-a23cff83afa0
 -- title:

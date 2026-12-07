@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c7.hex_0c.Def_SeededShannon_Supplement_OAdv
 -- name    : SeededShannon_Supplement_OAdv
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T03:40:57.544205+00:00
 -- url     : https://prove2.me/theorems/c70c562e-44d0-4f93-b1cf-423d74880aaf
 -- title:

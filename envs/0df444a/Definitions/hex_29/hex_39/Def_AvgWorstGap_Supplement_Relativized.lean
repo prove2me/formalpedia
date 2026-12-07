@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_29.hex_39.Def_AvgWorstGap_Supplement_Relativized
 -- name    : AvgWorstGap_Supplement_Relativized
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T05:07:49.543856+00:00
 -- url     : https://prove2.me/theorems/2939f934-c3cf-4112-96e4-2f2fac78e96e
 -- title:

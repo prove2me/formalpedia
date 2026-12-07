@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0e.hex_e5.Def_ShortBroadcastDom_Supplement_tauRel
 -- name    : ShortBroadcastDom_Supplement_tauRel
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T23:38:01.958176+00:00
 -- url     : https://prove2.me/theorems/0ee5039b-3156-4e4f-be93-d90f5a738432
 -- title:

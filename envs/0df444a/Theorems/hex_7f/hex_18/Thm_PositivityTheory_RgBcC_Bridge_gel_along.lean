@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_18.Thm_PositivityTheory_RgBcC_Bridge_gel_along
 -- name    : PositivityTheory.RgBcC.Bridge.gel_along
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:19:20.096602+00:00
 -- url     : https://prove2.me/theorems/7f184d9c-8185-50fa-89c5-8ca5ff5e31ee

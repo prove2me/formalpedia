@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_48.hex_6b.Def_EnvelopeMSLP_MSLP_IsNonanticipative
 -- name    : EnvelopeMSLP_MSLP_IsNonanticipative
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:27:18.122225+00:00
 -- url     : https://prove2.me/theorems/486bf4bf-7b36-49fb-bbe6-c6dc00dd5877
 -- title:

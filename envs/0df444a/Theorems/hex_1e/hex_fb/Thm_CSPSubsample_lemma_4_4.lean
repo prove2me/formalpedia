@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_1e.hex_fb.Thm_CSPSubsample_lemma_4_4
 -- name    : CSPSubsample.lemma_4_4
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T07:23:34.657293+00:00
 -- url     : https://prove2.me/theorems/1efb0b4c-dbff-41a8-979f-691f1d69b536
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_51.hex_a5.Def_KnownFidelity_Rank_powerSum
 -- name    : KnownFidelity_Rank_powerSum
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T21:45:50.22278+00:00
 -- url     : https://prove2.me/theorems/51a58535-64ad-4459-97b0-fa43a7cef44c
 -- title:

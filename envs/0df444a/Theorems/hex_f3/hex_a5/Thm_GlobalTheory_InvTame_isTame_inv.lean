@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_a5.Thm_GlobalTheory_InvTame_isTame_inv
 -- name    : GlobalTheory.InvTame.isTame_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T04:19:40.309094+00:00
 -- url     : https://prove2.me/theorems/f3a54c85-ce60-5f3c-b316-dd9bccda6d22

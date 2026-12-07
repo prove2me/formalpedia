@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_c5.Thm_GlobalTheory_ThKLineCusp_cA_inclR
 -- name    : GlobalTheory.ThKLineCusp.cA_inclR
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:16:39.146461+00:00
 -- url     : https://prove2.me/theorems/d8c587b7-e5c4-5725-9797-b4d77bbc8b40

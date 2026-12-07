@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_74.hex_da.Thm_RankOneSK_theorem_2_11
 -- name    : RankOneSK.theorem_2_11
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:28:30.124762+00:00
 -- url     : https://prove2.me/theorems/74da2e0f-65c2-4a15-8580-033af225f629
 -- title:

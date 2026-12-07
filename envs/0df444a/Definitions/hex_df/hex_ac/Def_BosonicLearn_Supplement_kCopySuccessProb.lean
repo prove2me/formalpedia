@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_df.hex_ac.Def_BosonicLearn_Supplement_kCopySuccessProb
 -- name    : BosonicLearn_Supplement_kCopySuccessProb
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T03:01:05.614848+00:00
 -- url     : https://prove2.me/theorems/dfac2ae3-6a22-4a41-b32c-a475ce0c8ca8
 -- title:

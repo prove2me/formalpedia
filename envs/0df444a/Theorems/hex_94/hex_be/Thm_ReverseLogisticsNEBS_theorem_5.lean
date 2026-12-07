@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_94.hex_be.Thm_ReverseLogisticsNEBS_theorem_5
 -- name    : ReverseLogisticsNEBS.theorem_5
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:51:45.330489+00:00
 -- url     : https://prove2.me/theorems/94bedc81-9c4b-45b7-8470-6f04fdf02fcd
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_d7.hex_27.Thm_RiskAverseConsistency_corollary_6
 -- name    : RiskAverseConsistency.corollary_6
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:23:21.365668+00:00
 -- url     : https://prove2.me/theorems/d727cde6-5191-4265-a8fb-62ba439a8820
 -- title:

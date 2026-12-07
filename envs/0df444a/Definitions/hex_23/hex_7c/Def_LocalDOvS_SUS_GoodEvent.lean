@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_23.hex_7c.Def_LocalDOvS_SUS_GoodEvent
 -- name    : LocalDOvS_SUS_GoodEvent
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:27:16.939334+00:00
 -- url     : https://prove2.me/theorems/237ce1fc-d224-4e0c-b07e-1202e4db4b53
 -- title:

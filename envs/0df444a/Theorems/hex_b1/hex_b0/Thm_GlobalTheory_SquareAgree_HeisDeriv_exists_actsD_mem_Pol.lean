@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_b0.Thm_GlobalTheory_SquareAgree_HeisDeriv_exists_actsD_mem_Pol
 -- name    : GlobalTheory.SquareAgree.HeisDeriv.exists_actsD_mem_Pol
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:05:25.87476+00:00
 -- url     : https://prove2.me/theorems/b1b03ff5-48e0-590b-8a17-439b8077587a

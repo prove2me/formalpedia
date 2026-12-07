@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b4.hex_40.Def_AubinLipschitz_PseudoLipschitzAround
 -- name    : AubinLipschitz_PseudoLipschitzAround
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T18:50:19.933573+00:00
 -- url     : https://prove2.me/theorems/b440bee5-6f31-4273-a0eb-fce3f22e62e0
 -- title:

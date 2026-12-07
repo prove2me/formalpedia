@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_73.hex_e5.Def_TimeSpaceMA_Supplement_InMATIME
 -- name    : TimeSpaceMA_Supplement_InMATIME
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-17T01:44:54.913334+00:00
 -- url     : https://prove2.me/theorems/73e58d21-1828-46f6-975a-5515de53750c
 -- title:

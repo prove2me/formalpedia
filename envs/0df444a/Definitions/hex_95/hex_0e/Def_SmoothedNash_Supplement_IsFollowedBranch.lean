@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_95.hex_0e.Def_SmoothedNash_Supplement_IsFollowedBranch
 -- name    : SmoothedNash_Supplement_IsFollowedBranch
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T23:03:30.695447+00:00
 -- url     : https://prove2.me/theorems/950eb49d-f663-40c0-b8f3-78c532f35c85
 -- title:

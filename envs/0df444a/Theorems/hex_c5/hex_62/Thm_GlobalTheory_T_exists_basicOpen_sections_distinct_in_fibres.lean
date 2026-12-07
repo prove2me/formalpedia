@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_62.Thm_GlobalTheory_T_exists_basicOpen_sections_distinct_in_fibres
 -- name    : GlobalTheory.T.exists_basicOpen_sections_distinct_in_fibres
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:04:03.757538+00:00
 -- url     : https://prove2.me/theorems/c5623d23-0334-56b9-a679-3196c0e1c0ea

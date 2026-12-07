@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_d1.Thm_GlobalTheory_FlipMatch_SplitSymp_pairM_chart
 -- name    : GlobalTheory.FlipMatch.SplitSymp.pairM_chart
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T05:04:39.513818+00:00
 -- url     : https://prove2.me/theorems/1bd159a0-dd25-55a6-a37a-a442188deeb3

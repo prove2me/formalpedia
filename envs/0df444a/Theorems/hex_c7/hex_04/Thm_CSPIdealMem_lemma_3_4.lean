@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c7.hex_04.Thm_CSPIdealMem_lemma_3_4
 -- name    : CSPIdealMem.lemma_3_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T08:29:55.768409+00:00
 -- url     : https://prove2.me/theorems/c704b4bf-2128-464a-81a7-1869055b4d79
 -- title:

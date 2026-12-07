@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ae.hex_ef.Def_WildeQIT_QMemory_idTensorChannel
 -- name    : WildeQIT_QMemory_idTensorChannel
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T17:56:31.934979+00:00
 -- url     : https://prove2.me/theorems/aeef1fae-5fe0-4336-a9a0-fdcfacc6ba0e
 -- title:

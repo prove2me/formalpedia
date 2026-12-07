@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_18.hex_d3.Def_GoldProxGap_Supplement_treeM
 -- name    : GoldProxGap_Supplement_treeM
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T03:45:42.266232+00:00
 -- url     : https://prove2.me/theorems/18d32796-f666-4813-a196-736afd0eb48b
 -- title:

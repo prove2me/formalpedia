@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_9d.Thm_GlobalTheory_T_fullFlagBundle_point_at_genericLift_image
 -- name    : GlobalTheory.T.fullFlagBundle_point_at_genericLift_image
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:04:20.464221+00:00
 -- url     : https://prove2.me/theorems/e59d4412-5d39-5392-9bc3-5ef1f1803329

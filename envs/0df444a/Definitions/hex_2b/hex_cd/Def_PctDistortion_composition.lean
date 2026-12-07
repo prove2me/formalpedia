@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_2b.hex_cd.Def_PctDistortion_composition
 -- name    : PctDistortion_composition
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:40:16.309022+00:00
 -- url     : https://prove2.me/theorems/2bcd707b-1e2e-42b9-9605-4062780f0202
 -- title:

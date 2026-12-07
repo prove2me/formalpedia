@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_14.Thm_GlobalTheory_WittIso_det_ne_zero_of_hasSig
 -- name    : GlobalTheory.WittIso.det_ne_zero_of_hasSig
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:22:02.824629+00:00
 -- url     : https://prove2.me/theorems/cd141dd2-e962-513a-8d7f-7714e9769f27

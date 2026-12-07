@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_aa.hex_16.Def_GaussToomCook_IsSmithNF
 -- name    : GaussToomCook_IsSmithNF
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:45:16.481676+00:00
 -- url     : https://prove2.me/theorems/aa16f8f8-3677-432d-b83c-6c136446b4c8
 -- title:

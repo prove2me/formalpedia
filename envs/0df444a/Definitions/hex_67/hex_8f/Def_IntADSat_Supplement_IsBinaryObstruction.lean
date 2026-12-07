@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_67.hex_8f.Def_IntADSat_Supplement_IsBinaryObstruction
 -- name    : IntADSat_Supplement_IsBinaryObstruction
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T08:45:30.213677+00:00
 -- url     : https://prove2.me/theorems/678f7878-fa8f-46fa-bff7-d55c91e157cd
 -- title:

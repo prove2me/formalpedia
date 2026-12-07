@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4a.hex_72.Def_SparseDisc_IsWheel
 -- name    : SparseDisc_IsWheel
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:51:36.577032+00:00
 -- url     : https://prove2.me/theorems/4a720c6c-b33e-46b8-b223-082f508dc344
 -- title:

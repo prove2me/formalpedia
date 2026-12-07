@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_06.hex_62.Def_Underdogs_Params_mass
 -- name    : Underdogs_Params_mass
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T18:50:46.713336+00:00
 -- url     : https://prove2.me/theorems/0662eaba-68d0-4540-82ca-d0c67fcd11f6
 -- title:

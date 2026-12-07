@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a2.hex_1e.Def_ResistantSets_D3
 -- name    : ResistantSets_D3
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:25:39.588573+00:00
 -- url     : https://prove2.me/theorems/a21e0291-bec8-4cdf-8ec9-eed3629273c9
 -- title:

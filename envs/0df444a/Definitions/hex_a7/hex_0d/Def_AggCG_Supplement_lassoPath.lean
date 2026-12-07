@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a7.hex_0d.Def_AggCG_Supplement_lassoPath
 -- name    : AggCG_Supplement_lassoPath
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T23:21:10.533755+00:00
 -- url     : https://prove2.me/theorems/a70d389a-5582-4d4b-a2ee-6a86d47ee55b
 -- title:

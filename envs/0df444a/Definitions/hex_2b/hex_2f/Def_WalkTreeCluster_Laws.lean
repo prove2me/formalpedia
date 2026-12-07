@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_2b.hex_2f.Def_WalkTreeCluster_Laws
 -- name    : WalkTreeCluster_Laws
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T07:44:52.713962+00:00
 -- url     : https://prove2.me/theorems/2b2f7ea0-80da-41d3-8dba-8cda0c08a755
 -- title:

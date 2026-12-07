@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_1d.hex_0e.Def_TiltedCvx_effDom
 -- name    : TiltedCvx_effDom
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:39:08.741817+00:00
 -- url     : https://prove2.me/theorems/1d0ecd2e-aba6-4f8e-84af-849169d54222
 -- title:

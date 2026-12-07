@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_73.hex_ab.Def_MultiNashRepair_IDRH
 -- name    : MultiNashRepair_IDRH
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T22:33:10.134666+00:00
 -- url     : https://prove2.me/theorems/73ab78bc-96e4-4c6e-a1c1-9995a31788a2
 -- title:

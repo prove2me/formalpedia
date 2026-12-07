@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_51.hex_0f.Def_TemporalVoter_temporalConductance
 -- name    : TemporalVoter_temporalConductance
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:11:04.570378+00:00
 -- url     : https://prove2.me/theorems/510f1601-f69a-4914-9fc2-889fd5cd26f7
 -- title:

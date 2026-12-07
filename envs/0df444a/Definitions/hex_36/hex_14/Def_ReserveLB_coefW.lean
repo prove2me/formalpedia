@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_36.hex_14.Def_ReserveLB_coefW
 -- name    : ReserveLB_coefW
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:32:55.967206+00:00
 -- url     : https://prove2.me/theorems/36148e97-74f4-4e17-92a2-ca86f937617b
 -- title:

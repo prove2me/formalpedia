@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_35.hex_49.Def_LatentRobust_pinv
 -- name    : LatentRobust_pinv
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:18:35.775158+00:00
 -- url     : https://prove2.me/theorems/3549ec55-bc6a-400b-8ce0-a0722bf906a1
 -- title:

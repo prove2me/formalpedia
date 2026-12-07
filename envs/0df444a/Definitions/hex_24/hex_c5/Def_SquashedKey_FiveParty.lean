@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_24.hex_c5.Def_SquashedKey_FiveParty
 -- name    : SquashedKey_FiveParty
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T15:29:52.15518+00:00
 -- url     : https://prove2.me/theorems/24c56acc-915b-402a-878c-26423f81dda5
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3a.hex_22.Def_SecondBestBT_uB
 -- name    : SecondBestBT_uB
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:43:44.116511+00:00
 -- url     : https://prove2.me/theorems/3a22828f-713a-410f-b91f-68b3e5a13c88
 -- title:

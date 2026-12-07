@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_a9.hex_4f.Thm_KMSHolder_holder_inequality
 -- name    : KMSHolder.holder_inequality
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:40:57.871624+00:00
 -- url     : https://prove2.me/theorems/a94f782b-5c03-4eaa-9987-264f1abc695e
 -- title:

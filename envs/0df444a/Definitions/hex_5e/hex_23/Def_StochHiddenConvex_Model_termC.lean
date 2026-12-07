@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5e.hex_23.Def_StochHiddenConvex_Model_termC
 -- name    : StochHiddenConvex_Model_termC
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:54:15.836854+00:00
 -- url     : https://prove2.me/theorems/5e237975-f5b7-40d0-bd30-694e7c24ce9b
 -- title:

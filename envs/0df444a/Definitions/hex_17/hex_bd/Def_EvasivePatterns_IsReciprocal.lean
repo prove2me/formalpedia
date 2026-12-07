@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_17.hex_bd.Def_EvasivePatterns_IsReciprocal
 -- name    : EvasivePatterns_IsReciprocal
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T22:26:13.504465+00:00
 -- url     : https://prove2.me/theorems/17bd6704-cfb8-4356-82d6-cac684fda991
 -- title:

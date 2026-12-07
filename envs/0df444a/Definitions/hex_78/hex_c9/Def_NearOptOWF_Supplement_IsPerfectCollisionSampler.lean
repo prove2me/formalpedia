@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_78.hex_c9.Def_NearOptOWF_Supplement_IsPerfectCollisionSampler
 -- name    : NearOptOWF_Supplement_IsPerfectCollisionSampler
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T07:08:13.422195+00:00
 -- url     : https://prove2.me/theorems/78c92e6d-5619-40c6-9c13-995421cd96d2
 -- title:

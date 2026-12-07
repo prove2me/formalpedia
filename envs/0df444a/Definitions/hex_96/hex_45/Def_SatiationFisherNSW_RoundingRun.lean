@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_96.hex_45.Def_SatiationFisherNSW_RoundingRun
 -- name    : SatiationFisherNSW_RoundingRun
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:24:44.542632+00:00
 -- url     : https://prove2.me/theorems/96456d06-eb5b-44f4-843a-22a4b18a2c28
 -- title:

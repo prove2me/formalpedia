@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_37.Thm_GlobalTheory_T_cuspidal_multiplicity_carriers
 -- name    : GlobalTheory.T.cuspidal_multiplicity_carriers
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T04:21:55.495439+00:00
 -- url     : https://prove2.me/theorems/cb378bcb-fa63-57e3-8507-94c1109447d0

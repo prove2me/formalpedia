@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_4b.Thm_GlobalTheory_GoodTop_integrableOn_poinVol
 -- name    : GlobalTheory.GoodTop.integrableOn_poinVol
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:33:37.511635+00:00
 -- url     : https://prove2.me/theorems/804bd0e8-d29a-5eeb-96fe-0428fd1b7f5d

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_a7.hex_8d.Thm_SpectralParab_proposition_4_8
 -- name    : SpectralParab.proposition_4_8
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:47:15.20669+00:00
 -- url     : https://prove2.me/theorems/a78d8d0a-1af0-4439-ac7a-a363778ca26b
 -- title:

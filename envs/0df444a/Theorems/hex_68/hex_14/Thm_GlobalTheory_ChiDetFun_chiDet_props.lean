@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_14.Thm_GlobalTheory_ChiDetFun_chiDet_props
 -- name    : GlobalTheory.ChiDetFun.chiDet_props
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:28:37.860641+00:00
 -- url     : https://prove2.me/theorems/6814ed32-49b3-5a84-ac8c-e9b8b4d00fa2

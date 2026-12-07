@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7c.hex_14.Def_StructBandit_IsDUSol
 -- name    : StructBandit_IsDUSol
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T13:34:09.277978+00:00
 -- url     : https://prove2.me/theorems/7c147f13-14d9-4e89-9bb7-0060a80618b7
 -- title:

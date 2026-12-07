@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ff.hex_66.Def_SparseSDP_TwoSided_Trajectory
 -- name    : SparseSDP_TwoSided_Trajectory
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:57:48.965241+00:00
 -- url     : https://prove2.me/theorems/ff6663b9-d4a6-4567-98d3-bfade5923847
 -- title:

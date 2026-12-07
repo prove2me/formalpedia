@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_92.hex_f8.Thm_SponsoredAssort_g3_singleton
 -- name    : SponsoredAssort.g3_singleton
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:52:46.888809+00:00
 -- url     : https://prove2.me/theorems/92f8f19d-4e00-4aa3-9aff-15d390cce832
 -- title:

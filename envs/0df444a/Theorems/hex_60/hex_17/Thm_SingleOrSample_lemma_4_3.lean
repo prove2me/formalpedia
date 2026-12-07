@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_60.hex_17.Thm_SingleOrSample_lemma_4_3
 -- name    : SingleOrSample.lemma_4_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T20:49:36.412987+00:00
 -- url     : https://prove2.me/theorems/6017541b-5706-4972-8985-2f35fe5f129a
 -- title:

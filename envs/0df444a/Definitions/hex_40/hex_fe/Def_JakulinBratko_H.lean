@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_40.hex_fe.Def_JakulinBratko_H
 -- name    : JakulinBratko_H
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T16:01:36.530847+00:00
 -- url     : https://prove2.me/theorems/40fee6fb-1e02-40ae-baa9-6b6d8642b406
 -- title:

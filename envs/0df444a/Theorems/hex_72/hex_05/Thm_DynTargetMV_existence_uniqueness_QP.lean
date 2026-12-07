@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_72.hex_05.Thm_DynTargetMV_existence_uniqueness_QP
 -- name    : DynTargetMV.existence_uniqueness_QP
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:40:56.863727+00:00
 -- url     : https://prove2.me/theorems/72059d0f-0913-4deb-b6ce-5db945d08ff5
 -- title:

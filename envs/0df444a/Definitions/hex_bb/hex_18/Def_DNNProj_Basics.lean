@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_bb.hex_18.Def_DNNProj_Basics
 -- name    : DNNProj_Basics
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:14:45.068888+00:00
 -- url     : https://prove2.me/theorems/bb18ab67-fc10-4dcb-a243-451e734866aa
 -- title:

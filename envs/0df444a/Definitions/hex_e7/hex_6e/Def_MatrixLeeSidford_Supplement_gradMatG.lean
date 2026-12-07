@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e7.hex_6e.Def_MatrixLeeSidford_Supplement_gradMatG
 -- name    : MatrixLeeSidford_Supplement_gradMatG
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T15:13:12.153205+00:00
 -- url     : https://prove2.me/theorems/e76e5dfe-7724-4360-9d51-a3b0cc5a6b1c
 -- title:

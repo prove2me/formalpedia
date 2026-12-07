@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7c.hex_af.Def_SecondBestMatch_IsFiniteSupportLaw
 -- name    : SecondBestMatch_IsFiniteSupportLaw
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T17:15:44.791181+00:00
 -- url     : https://prove2.me/theorems/7caf21ed-4850-48db-a1c8-51c35c4c298f
 -- title:

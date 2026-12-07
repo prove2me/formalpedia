@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_e4.hex_f5.Thm_IntADSat_lemma_B_6
 -- name    : IntADSat.lemma_B_6
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T12:54:00.339082+00:00
 -- url     : https://prove2.me/theorems/e4f5f427-b63c-4fc3-867c-695fb2540a46
 -- title:

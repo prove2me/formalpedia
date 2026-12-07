@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_bc.hex_fc.Thm_HWMaskLeak_eq_40
 -- name    : HWMaskLeak.eq_40
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:32:32.705666+00:00
 -- url     : https://prove2.me/theorems/bcfc9026-e8de-4eb3-8b7e-e4400bd088fa
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_09.Thm_GlobalTheory_LevScalar_scalar_eq_one_of_conj
 -- name    : GlobalTheory.LevScalar.scalar_eq_one_of_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:44:27.601439+00:00
 -- url     : https://prove2.me/theorems/9109f87f-1043-530a-a0b2-9af08ad3b1b0

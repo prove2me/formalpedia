@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_f4.Thm_GlobalTheory_CompanionTheory_LocPhiUnit_aeval_mul_of_intertwine
 -- name    : GlobalTheory.CompanionTheory.LocPhiUnit.aeval_mul_of_intertwine
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:26:21.735994+00:00
 -- url     : https://prove2.me/theorems/60f455fc-5bc3-532e-b8f8-eb1ca04cde09

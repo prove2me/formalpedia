@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7e.hex_0a.Thm_PositivityTheory_ThKG_Loc_Cone_Fin_Sp_exists_invariant
 -- name    : PositivityTheory.ThKG.Loc.Cone.Fin.Sp.exists_invariant
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:44:09.440045+00:00
 -- url     : https://prove2.me/theorems/7e0a5645-d16e-5f35-a647-86856a9524b5

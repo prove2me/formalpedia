@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_11.hex_0d.Def_GapAgnosticGS_Supplement_LH
 -- name    : GapAgnosticGS_Supplement_LH
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T07:29:42.594248+00:00
 -- url     : https://prove2.me/theorems/110da3ad-92cc-43d3-b127-7394f913c5bb
 -- title:

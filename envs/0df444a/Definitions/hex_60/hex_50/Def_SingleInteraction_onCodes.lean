@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_60.hex_50.Def_SingleInteraction_onCodes
 -- name    : SingleInteraction_onCodes
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T07:53:44.398315+00:00
 -- url     : https://prove2.me/theorems/6050a7ba-7a3b-45f6-86c4-6c0bf1a550ea
 -- title:

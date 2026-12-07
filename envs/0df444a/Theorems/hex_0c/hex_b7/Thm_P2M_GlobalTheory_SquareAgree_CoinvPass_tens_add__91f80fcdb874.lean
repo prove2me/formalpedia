@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_b7.Thm_P2M_GlobalTheory_SquareAgree_CoinvPass_tens_add__91f80fcdb874
 -- name    : P2M_GlobalTheory_SquareAgree_CoinvPass_tens_add__91f80fcdb874
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:26:59.357743+00:00
 -- url     : https://prove2.me/theorems/0cb7b43d-6ddc-53f6-87ce-617e34467091

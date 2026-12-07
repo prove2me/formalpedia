@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_6c.hex_2b.Thm_LiquidWelfareFPA_aggregate_bound
 -- name    : LiquidWelfareFPA.aggregate_bound
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T05:36:34.37459+00:00
 -- url     : https://prove2.me/theorems/6c2b7508-e268-4949-a373-a766a25b7991
 -- title:

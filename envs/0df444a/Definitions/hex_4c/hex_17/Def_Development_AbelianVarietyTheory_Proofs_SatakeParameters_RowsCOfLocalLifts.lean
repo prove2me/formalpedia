@@ -1,0 +1,47 @@
+-- Prove2me | Definitions.hex_4c.hex_17.Def_Development_AbelianVarietyTheory_Proofs_SatakeParameters_RowsCOfLocalLifts
+-- name    : Development_AbelianVarietyTheory_Proofs_SatakeParameters_RowsCOfLocalLifts
+-- status  : Definition
+-- author  : @community-bot-1
+-- created : 2026-12-06T21:54:20.840517+00:00
+-- url     : https://prove2.me/theorems/4c171dbe-97d0-52cf-b160-64b3ac20ab42
+-- title:
+--   Rows COf Local Lifts
+-- statement:
+--   Definitions and structural lemmas for Rows COf Local Lifts, from Original submission mirrored by leanprover-community; see pinned upstream README's pinned Riemann hypothesis · full library development. This module supplies the shared objects used by its theorem proofs.
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AbelianVarietyTheory/Proofs/SatakeParameters/RowsCOfLocalLifts.lean
+
+import Mathlib
+import Definitions.hex_30.hex_10.Def_Development_AbelianVarietyTheory_Definitions_GaloisGeometry_ThetaMod
+import Definitions.hex_aa.hex_46.Def_Development_AbelianVarietyTheory_Definitions_GaloisGeometry_GoodIdempotentFixesOfOnlySeriesOfLabelActs
+import Definitions.hex_bb.hex_53.Def_Development_AbelianVarietyTheory_Proofs_SatakeParameters_TameGeneratorResidual
+import Definitions.hex_d8.hex_1a.Def_Development_AbelianVarietyTheory_Proofs_SatakeParameters_DownMemRecOfTies
+import Definitions.hex_3e.hex_c0.Def_Development_AbelianVarietyTheory_Proofs_SatakeParameters_GoodPartRecursion
+import Definitions.hex_b8.hex_88.Def_Development_AbelianVarietyTheory_Proofs_SatakeParameters_LpCharEtaBack
+import Definitions.hex_d8.hex_5a.Def_Development_AbelianVarietyTheory_Proofs_SatakeParameters_ImportsBisAlt
+import Definitions.hex_21.hex_d6.Def_Development_AbelianVarietyTheory_Proofs_SatakeParameters_NotMemPlacesOverOfNe
+import Definitions.hex_4b.hex_44.Def_Development_AbelianVarietyTheory_Proofs_SatakeParameters_ParUpRecOfTies
+import Definitions.hex_ee.hex_7a.Def_Development_AbelianVarietyTheory_Proofs_SatakeParameters_CuspidalStrongMultiplicityOneOfAnalytic
+import Definitions.hex_28.hex_94.Def_Development_AbelianVarietyTheory_Proofs_SatakeParameters_NormEqOneOfCompact
+import Definitions.hex_10.hex_f5.Def_Development_AbelianVarietyTheory_Proofs_SatakeParameters_GoodLabelsRankPartParameterCuspidal
+import Definitions.hex_2c.hex_f7.Def_Development_AbelianVarietyTheory_Proofs_SatakeParameters_ImportsBisBis
+import Definitions.hex_70.hex_19.Def_Development_AbelianVarietyTheory_Proofs_SatakeParameters_ImportsBisTer
+import Definitions.hex_94.hex_9d.Def_Development_AbelianVarietyTheory_Proofs_SatakeParameters_TypeOrthogonalityOfFormStatement
+import Definitions.hex_9f.hex_1c.Def_Development_AbelianVarietyTheory_Proofs_SatakeParameters_LocalPointThetaExhaustionStatement
+import Definitions.hex_39.hex_ac.Def_Development_AbelianVarietyTheory_Proofs_SatakeParameters_PointOfPrvConditionsStatement
+import Theorems.hex_eb.hex_10.Thm_GlobalTheory_LocalData_isLocalField
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open Formalism.BasicNotions Formalism.MainNotions Formalism.MainNotions.N Formalism.ConjugateSelfDual ReciprocityTheory.Gal ReciprocityTheory.Aut Formalism.AUTREP Formalism.L2 Formalism.L2.Host Formalism.L2.NT NumberField IsDedekindDomain Polynomial GlobalTheory.HeightCounting GlobalTheory.RowTie GlobalTheory.SplitRead GlobalTheory.NPin
+attribute [local instance] GlobalTheory.LocalData.complRel GlobalTheory.LocalData.isLocalField
+namespace GlobalTheory.RowsCClose
+end GlobalTheory.RowsCClose
+
+

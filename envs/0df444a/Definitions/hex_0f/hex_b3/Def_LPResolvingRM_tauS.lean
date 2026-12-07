@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0f.hex_b3.Def_LPResolvingRM_tauS
 -- name    : LPResolvingRM_tauS
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T14:42:10.860984+00:00
 -- url     : https://prove2.me/theorems/0fb3cc4b-54c4-49d8-ac88-b07c6ae8a4ca
 -- title:

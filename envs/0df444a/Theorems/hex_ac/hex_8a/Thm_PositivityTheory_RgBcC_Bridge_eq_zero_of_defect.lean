@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_8a.Thm_PositivityTheory_RgBcC_Bridge_eq_zero_of_defect
 -- name    : PositivityTheory.RgBcC.Bridge.eq_zero_of_defect
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:40:07.786379+00:00
 -- url     : https://prove2.me/theorems/ac8a3bbf-1cf1-5fb4-935f-b5d46c0c7c23

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_bd.hex_75.Thm_StochAutoreg_lemma_7_2
 -- name    : StochAutoreg.lemma_7_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:28:09.031138+00:00
 -- url     : https://prove2.me/theorems/bd753e8e-a3c5-4c0c-a076-e27dcfe5503d
 -- title:

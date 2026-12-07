@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_43.hex_52.Def_QKPSDP_IsSOSP
 -- name    : QKPSDP_IsSOSP
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:51:24.147913+00:00
 -- url     : https://prove2.me/theorems/4352d26b-e512-49c8-b638-72dbe02e4512
 -- title:

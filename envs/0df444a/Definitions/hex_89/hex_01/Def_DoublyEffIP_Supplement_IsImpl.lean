@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_89.hex_01.Def_DoublyEffIP_Supplement_IsImpl
 -- name    : DoublyEffIP_Supplement_IsImpl
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T01:29:16.351203+00:00
 -- url     : https://prove2.me/theorems/8901822f-52b9-4233-a8f0-c8f728a8845c
 -- title:

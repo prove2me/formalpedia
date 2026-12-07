@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_03.hex_ae.Def_OracleStateHSP_FlagQ
 -- name    : OracleStateHSP_FlagQ
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T11:29:36.19924+00:00
 -- url     : https://prove2.me/theorems/03ae1594-2bc4-42da-b5cd-0339bafa1227
 -- title:

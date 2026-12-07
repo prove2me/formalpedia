@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_17.hex_88.Def_ReusableMatching_g
 -- name    : ReusableMatching_g
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T05:29:47.664135+00:00
 -- url     : https://prove2.me/theorems/1788b88f-d2ba-4172-b2aa-ace2278a081a
 -- title:

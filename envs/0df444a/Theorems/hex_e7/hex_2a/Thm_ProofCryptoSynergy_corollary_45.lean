@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_e7.hex_2a.Thm_ProofCryptoSynergy_corollary_45
 -- name    : ProofCryptoSynergy.corollary_45
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T11:07:44.752129+00:00
 -- url     : https://prove2.me/theorems/e72a7345-5b6d-42d0-86d7-10573b74c384
 -- title:

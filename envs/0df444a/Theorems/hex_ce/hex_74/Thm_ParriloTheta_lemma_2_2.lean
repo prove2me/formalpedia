@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ce.hex_74.Thm_ParriloTheta_lemma_2_2
 -- name    : ParriloTheta.lemma_2_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:29:01.145962+00:00
 -- url     : https://prove2.me/theorems/ce74eb39-57ae-49b6-898f-a97ecec11c4b
 -- title:

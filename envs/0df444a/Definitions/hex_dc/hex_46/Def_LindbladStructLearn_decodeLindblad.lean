@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_dc.hex_46.Def_LindbladStructLearn_decodeLindblad
 -- name    : LindbladStructLearn_decodeLindblad
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T21:57:30.837776+00:00
 -- url     : https://prove2.me/theorems/dc461789-9082-427a-ab7d-3953c545e1ea
 -- title:

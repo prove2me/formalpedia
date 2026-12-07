@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ca.hex_9d.Def_BewleyGE_priceSimplex
 -- name    : BewleyGE_priceSimplex
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:27:32.695668+00:00
 -- url     : https://prove2.me/theorems/ca9de2d9-a0eb-44ca-87c2-0c8e0bdfd603
 -- title:

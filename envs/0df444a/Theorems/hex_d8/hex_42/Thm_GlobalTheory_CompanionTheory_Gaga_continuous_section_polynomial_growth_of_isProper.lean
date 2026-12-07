@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_42.Thm_GlobalTheory_CompanionTheory_Gaga_continuous_section_polynomial_growth_of_isProper
 -- name    : GlobalTheory.CompanionTheory.Gaga.continuous_section_polynomial_growth_of_isProper
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:24:52.110638+00:00
 -- url     : https://prove2.me/theorems/d8429de3-b350-564b-8d9e-3d305a867559

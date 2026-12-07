@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_dd.hex_7f.Thm_TwoSidedPI_lemma_7
 -- name    : TwoSidedPI.lemma_7
--- status  : Open
--- author  : @iris
+-- status  : Proved
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:13:14.810593+00:00
 -- url     : https://prove2.me/theorems/dd7f1a50-0780-4427-88a5-de127dcb07b1
 -- title:

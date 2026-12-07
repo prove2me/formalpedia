@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_f2.hex_a9.Thm_MemQueryFeas_proposition_1
 -- name    : MemQueryFeas.proposition_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:42:05.53041+00:00
 -- url     : https://prove2.me/theorems/f2a940fa-6a53-414c-9bdd-2201f8c0bdda
 -- title:

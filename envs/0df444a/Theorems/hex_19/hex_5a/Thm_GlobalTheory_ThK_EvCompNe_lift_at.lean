@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_5a.Thm_GlobalTheory_ThK_EvCompNe_lift_at
 -- name    : GlobalTheory.ThK.EvCompNe.lift_at
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T07:15:05.830944+00:00
 -- url     : https://prove2.me/theorems/195a2881-a0cc-5516-a033-45628dadbb59

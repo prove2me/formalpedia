@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_d2.Thm_GlobalTheory_UpInj_LocalSum_dc_eq_of_mem
 -- name    : GlobalTheory.UpInj.LocalSum.dc_eq_of_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:25:51.986517+00:00
 -- url     : https://prove2.me/theorems/05d27062-1b43-5d05-9cba-acaabe010d78

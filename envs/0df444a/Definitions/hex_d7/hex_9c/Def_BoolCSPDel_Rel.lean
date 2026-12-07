@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d7.hex_9c.Def_BoolCSPDel_Rel
 -- name    : BoolCSPDel_Rel
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T15:52:50.471205+00:00
 -- url     : https://prove2.me/theorems/d79c5b41-a788-4a8b-82c8-7803e0dd6395
 -- title:

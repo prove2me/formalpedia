@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a3.hex_d7.Def_AvgPHETH_Supplement_PiPO
 -- name    : AvgPHETH_Supplement_PiPO
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-22T04:25:23.024867+00:00
 -- url     : https://prove2.me/theorems/a3d70f6a-df53-4286-9fd6-88d3cd2a2de6
 -- title:

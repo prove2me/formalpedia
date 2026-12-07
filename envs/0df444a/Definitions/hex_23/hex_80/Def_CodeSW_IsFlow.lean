@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_23.hex_80.Def_CodeSW_IsFlow
 -- name    : CodeSW_IsFlow
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:23:33.711212+00:00
 -- url     : https://prove2.me/theorems/2380c4c1-b8c5-4387-8010-bd33d51d85be
 -- title:

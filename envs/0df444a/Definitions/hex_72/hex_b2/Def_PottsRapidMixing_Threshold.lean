@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_72.hex_b2.Def_PottsRapidMixing_Threshold
 -- name    : PottsRapidMixing_Threshold
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:52:25.3844+00:00
 -- url     : https://prove2.me/theorems/72b2ec34-23d5-44d8-bd29-7c8b91d189b9
 -- title:

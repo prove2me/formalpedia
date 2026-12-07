@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_43.hex_fd.Def_MultiSelectPandora_topLevel
 -- name    : MultiSelectPandora_topLevel
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:18:34.163003+00:00
 -- url     : https://prove2.me/theorems/43fdef11-22cd-4388-996b-41f823aea937
 -- title:

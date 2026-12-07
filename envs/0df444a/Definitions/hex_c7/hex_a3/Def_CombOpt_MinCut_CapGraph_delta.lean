@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c7.hex_a3.Def_CombOpt_MinCut_CapGraph_delta
 -- name    : CombOpt_MinCut_CapGraph_delta
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:01:04.246641+00:00
 -- url     : https://prove2.me/theorems/c7a33b52-c371-4acc-b45a-107059c45cde
 -- title:

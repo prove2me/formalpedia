@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4a.hex_09.Def_TwoFoldOPI_Supplement_pmfVar
 -- name    : TwoFoldOPI_Supplement_pmfVar
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T13:54:05.50386+00:00
 -- url     : https://prove2.me/theorems/4a099cf8-fa33-4850-9469-503633ac268d
 -- title:

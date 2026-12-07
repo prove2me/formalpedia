@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_06.Thm_GlobalTheory_PerQ_ptT_forms_built
 -- name    : GlobalTheory.PerQ.ptT_forms_built
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:54:41.601013+00:00
 -- url     : https://prove2.me/theorems/4e0618eb-34d9-51ae-974c-eebfd7be85e0

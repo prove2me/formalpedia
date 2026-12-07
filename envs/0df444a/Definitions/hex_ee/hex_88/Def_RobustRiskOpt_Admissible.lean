@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ee.hex_88.Def_RobustRiskOpt_Admissible
 -- name    : RobustRiskOpt_Admissible
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:41:08.738124+00:00
 -- url     : https://prove2.me/theorems/ee8855c3-0a32-4304-8564-54f7536fb8e2
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ed.hex_e6.Def_CombOpt_ChvatalRank_IsRationalPolytope
 -- name    : CombOpt_ChvatalRank_IsRationalPolytope
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:07:34.571451+00:00
 -- url     : https://prove2.me/theorems/ede61ab2-7bfa-4885-affa-7ecc3650a1fb
 -- title:

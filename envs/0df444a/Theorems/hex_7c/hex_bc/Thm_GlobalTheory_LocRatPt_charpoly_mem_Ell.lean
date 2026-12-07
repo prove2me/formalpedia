@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_bc.Thm_GlobalTheory_LocRatPt_charpoly_mem_Ell
 -- name    : GlobalTheory.LocRatPt.charpoly_mem_Ell
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:44:26.304621+00:00
 -- url     : https://prove2.me/theorems/7cbc2bdc-fd27-5893-8d68-a095d0d29316

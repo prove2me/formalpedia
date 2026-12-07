@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_6b.hex_8d.Def_SmoothedNash_Supplement_alg3Candidates
 -- name    : SmoothedNash_Supplement_alg3Candidates
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T22:59:33.982109+00:00
 -- url     : https://prove2.me/theorems/6b8d1627-5d17-4a2f-87b0-36dc7218ff8a
 -- title:

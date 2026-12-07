@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3f.hex_58.Def_MosonyiPetz_IsMinimalProjection
 -- name    : MosonyiPetz_IsMinimalProjection
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:42:19.997207+00:00
 -- url     : https://prove2.me/theorems/3f5818cd-bb77-4969-8617-3d7b3379f2a8
 -- title:

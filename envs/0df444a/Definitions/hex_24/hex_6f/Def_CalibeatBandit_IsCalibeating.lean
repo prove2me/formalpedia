@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_24.hex_6f.Def_CalibeatBandit_IsCalibeating
 -- name    : CalibeatBandit_IsCalibeating
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T05:40:34.430798+00:00
 -- url     : https://prove2.me/theorems/246f20cd-c387-40d2-a4ec-d90545a58c54
 -- title:

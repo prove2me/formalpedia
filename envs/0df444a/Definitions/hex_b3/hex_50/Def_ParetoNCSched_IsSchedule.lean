@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b3.hex_50.Def_ParetoNCSched_IsSchedule
 -- name    : ParetoNCSched_IsSchedule
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T03:04:24.557116+00:00
 -- url     : https://prove2.me/theorems/b3502c3a-8768-4224-b048-c811b212a479
 -- title:

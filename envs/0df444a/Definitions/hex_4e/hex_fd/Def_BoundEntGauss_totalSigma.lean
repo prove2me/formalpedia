@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4e.hex_fd.Def_BoundEntGauss_totalSigma
 -- name    : BoundEntGauss_totalSigma
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:48:36.257217+00:00
 -- url     : https://prove2.me/theorems/4efd44c0-413c-48c9-94df-8f2d510057f0
 -- title:

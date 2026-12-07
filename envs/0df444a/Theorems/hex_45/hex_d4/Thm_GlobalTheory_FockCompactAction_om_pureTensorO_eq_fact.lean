@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_d4.Thm_GlobalTheory_FockCompactAction_om_pureTensorO_eq_fact
 -- name    : GlobalTheory.FockCompactAction.om_pureTensorO_eq_fact
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:32:25.231496+00:00
 -- url     : https://prove2.me/theorems/45d4ed5a-930d-5d86-9a94-1963df171567

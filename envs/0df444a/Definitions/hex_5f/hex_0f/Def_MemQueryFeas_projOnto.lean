@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5f.hex_0f.Def_MemQueryFeas_projOnto
 -- name    : MemQueryFeas_projOnto
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:34:22.497417+00:00
 -- url     : https://prove2.me/theorems/5f0f966b-c566-4fa1-820b-b835feef8b4f
 -- title:

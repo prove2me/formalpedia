@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_94.Thm_GlobalTheory_WeilAdm_fixSupp_finE_zero
 -- name    : GlobalTheory.WeilAdm.fixSupp_finE_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:20:39.223723+00:00
 -- url     : https://prove2.me/theorems/0d942ee0-9791-563b-9ae1-930416d6bd38

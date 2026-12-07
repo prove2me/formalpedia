@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b3.hex_d2.Def_Underdogs_Params_posteriorHigh
 -- name    : Underdogs_Params_posteriorHigh
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T18:52:20.836426+00:00
 -- url     : https://prove2.me/theorems/b3d28603-729a-4d39-bc1b-d6a1e6550a1b
 -- title:

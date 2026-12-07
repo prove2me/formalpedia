@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_2c.Thm_GlobalTheory_ArchSchB_CoisoS_nondeg
 -- name    : GlobalTheory.ArchSchB.CoisoS.nondeg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T04:59:25.911735+00:00
 -- url     : https://prove2.me/theorems/5f2cf0b3-a25e-51d1-a859-2df7264fa147

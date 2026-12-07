@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_dc.hex_b0.Thm_PathORAMCap_theorem_1_3
 -- name    : PathORAMCap.theorem_1_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:50:09.87335+00:00
 -- url     : https://prove2.me/theorems/dcb0d927-089c-4614-8e7a-d7c50bcfd28e
 -- title:

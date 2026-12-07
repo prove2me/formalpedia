@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_1b.hex_7a.Def_MPBSelect_Supplement_Favorable
 -- name    : MPBSelect_Supplement_Favorable
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-27T02:45:35.721048+00:00
 -- url     : https://prove2.me/theorems/1b7a2c21-aada-4328-80a0-f9a5ae132b01
 -- title:

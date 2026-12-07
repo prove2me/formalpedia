@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e6.hex_09.Def_BaconThesis_Supercoherence_X1bar
 -- name    : BaconThesis_Supercoherence_X1bar
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T17:16:59.381742+00:00
 -- url     : https://prove2.me/theorems/e6099793-fbd0-4648-a9d0-ed56369da477
 -- title:

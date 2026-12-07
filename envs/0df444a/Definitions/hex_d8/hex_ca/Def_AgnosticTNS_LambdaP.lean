@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d8.hex_ca.Def_AgnosticTNS_LambdaP
 -- name    : AgnosticTNS_LambdaP
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T16:35:22.202861+00:00
 -- url     : https://prove2.me/theorems/d8ca1e4c-1aae-4f2f-a620-49c61838a9ea
 -- title:

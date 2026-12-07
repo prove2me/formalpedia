@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4e.hex_6f.Def_TractableComposite_liftS
 -- name    : TractableComposite_liftS
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:50:11.962147+00:00
 -- url     : https://prove2.me/theorems/4e6ffee3-2c79-482d-a7a1-aacf9c49261e
 -- title:

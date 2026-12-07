@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_67.hex_fa.Thm_HorodeckiBoundKey_corner_norm_near_half
 -- name    : HorodeckiBoundKey.corner_norm_near_half
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T03:15:31.936699+00:00
 -- url     : https://prove2.me/theorems/67fa1d3b-f8a7-4f80-8f78-8c4017f970e5
 -- title:

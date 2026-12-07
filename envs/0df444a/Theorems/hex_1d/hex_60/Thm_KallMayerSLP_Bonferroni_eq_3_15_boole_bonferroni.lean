@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_1d.hex_60.Thm_KallMayerSLP_Bonferroni_eq_3_15_boole_bonferroni
 -- name    : KallMayerSLP.Bonferroni.eq_3_15_boole_bonferroni
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:16:22.233812+00:00
 -- url     : https://prove2.me/theorems/1d60459e-8f81-4b17-ba1a-e8efcc728aeb
 -- title:

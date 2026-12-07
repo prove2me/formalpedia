@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7e.hex_f5.Def_MatchedUCLB_a1
 -- name    : MatchedUCLB_a1
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:28:30.738923+00:00
 -- url     : https://prove2.me/theorems/7ef5b33d-d1e1-4c58-ad9c-91baad2c7957
 -- title:

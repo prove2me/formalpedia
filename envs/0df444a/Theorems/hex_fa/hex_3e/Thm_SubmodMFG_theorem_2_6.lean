@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_fa.hex_3e.Thm_SubmodMFG_theorem_2_6
 -- name    : SubmodMFG.theorem_2_6
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:17:55.175618+00:00
 -- url     : https://prove2.me/theorems/fa3ed4a8-e5d8-42b4-86c4-9448e7000089
 -- title:

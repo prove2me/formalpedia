@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_42.hex_6b.Def_BauerleRiederMDP_TransactionCosts_Market_transition
 -- name    : BauerleRiederMDP_TransactionCosts_Market_transition
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:25:14.920197+00:00
 -- url     : https://prove2.me/theorems/426b2a8b-d423-433b-9ebb-0ebbc5a10979
 -- title:

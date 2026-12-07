@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_91.Thm_UpperTheory_V_Ws_Bl_flagVec
 -- name    : UpperTheory.V.Ws.Bl.flagVec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:35:56.157016+00:00
 -- url     : https://prove2.me/theorems/4591ca72-1bc0-5358-969f-7fe4ddf558d5

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_27.hex_9b.Def_SparseDisc_IsOrientation
 -- name    : SparseDisc_IsOrientation
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:51:36.888339+00:00
 -- url     : https://prove2.me/theorems/279b49b9-8f09-4268-8363-e041bac7e5d0
 -- title:

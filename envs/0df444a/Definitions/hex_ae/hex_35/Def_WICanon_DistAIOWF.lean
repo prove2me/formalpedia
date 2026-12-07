@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ae.hex_35.Def_WICanon_DistAIOWF
 -- name    : WICanon_DistAIOWF
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T11:01:23.87477+00:00
 -- url     : https://prove2.me/theorems/ae354da1-a65e-4008-9673-617065a0f5b0
 -- title:

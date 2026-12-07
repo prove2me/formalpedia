@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ff.hex_80.Def_BauerleRiederMDP_TransactionCosts_ratio
 -- name    : BauerleRiederMDP_TransactionCosts_ratio
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:24:19.376019+00:00
 -- url     : https://prove2.me/theorems/ff80fdff-7461-4e0f-a13c-3ea675336733
 -- title:

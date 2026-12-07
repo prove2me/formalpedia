@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d1.hex_86.Def_BrownianEnergyRep_generatedVonNeumann
 -- name    : BrownianEnergyRep_generatedVonNeumann
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T07:04:01.620894+00:00
 -- url     : https://prove2.me/theorems/d18663d9-a964-4973-b274-60d0e8d831ff
 -- title:

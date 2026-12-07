@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_53.hex_fd.Def_MaskingHardness_Supplement_IsHighestFidelityResponse
 -- name    : MaskingHardness_Supplement_IsHighestFidelityResponse
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T05:30:55.052049+00:00
 -- url     : https://prove2.me/theorems/53fda5b5-0782-4ff0-9b51-0b21b98c47bb
 -- title:

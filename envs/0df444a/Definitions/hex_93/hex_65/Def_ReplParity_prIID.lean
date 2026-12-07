@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_93.hex_65.Def_ReplParity_prIID
 -- name    : ReplParity_prIID
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T11:36:48.859198+00:00
 -- url     : https://prove2.me/theorems/936515d1-1578-4ccf-aad7-e56b39e0ed7f
 -- title:

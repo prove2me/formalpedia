@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_89.hex_df.Def_IIDMatchHard_Supplement_RandPolicyGuarantee
 -- name    : IIDMatchHard_Supplement_RandPolicyGuarantee
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-17T00:19:44.233208+00:00
 -- url     : https://prove2.me/theorems/89df8d91-60ca-48a3-8f62-d8aca05fefc9
 -- title:

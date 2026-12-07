@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_53.hex_5f.Thm_SublinearSteiner_kruskal_integral
 -- name    : SublinearSteiner.kruskal_integral
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:43:04.634274+00:00
 -- url     : https://prove2.me/theorems/535f7c80-4ae1-4708-8616-e287a7972eef
 -- title:

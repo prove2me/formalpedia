@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_14.Thm_UpperTheory_V_Lit_Bor_xiSchur
 -- name    : UpperTheory.V.Lit.Bor.xiSchur
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:22:28.173477+00:00
 -- url     : https://prove2.me/theorems/c0149e3e-0da8-5998-a8c2-0144a1db9968

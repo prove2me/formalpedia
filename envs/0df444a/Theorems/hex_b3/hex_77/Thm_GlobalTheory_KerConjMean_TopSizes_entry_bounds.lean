@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_77.Thm_GlobalTheory_KerConjMean_TopSizes_entry_bounds
 -- name    : GlobalTheory.KerConjMean.TopSizes.entry_bounds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:43:20.750408+00:00
 -- url     : https://prove2.me/theorems/b3772c1a-98ae-54c9-b00f-49d42ddbdad2

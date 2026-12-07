@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_25.Thm_P2M_GlobalTheory_Mem_Col2_TC_StepZero_dnPt_deco__bce88be69305
 -- name    : P2M_GlobalTheory_Mem_Col2_TC_StepZero_dnPt_deco__bce88be69305
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:27:45.128095+00:00
 -- url     : https://prove2.me/theorems/9f256f82-ef70-5041-b719-404634720346

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_88.Thm_UpperTheory_GalS_noLgc
 -- name    : UpperTheory.GalS.noLgc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:44:50.221533+00:00
 -- url     : https://prove2.me/theorems/81880fa1-971b-5c2c-ad5c-4b8a214e8cb1

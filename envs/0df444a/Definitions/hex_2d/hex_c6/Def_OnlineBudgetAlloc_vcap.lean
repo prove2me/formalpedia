@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_2d.hex_c6.Def_OnlineBudgetAlloc_vcap
 -- name    : OnlineBudgetAlloc_vcap
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:29:41.273006+00:00
 -- url     : https://prove2.me/theorems/2dc68be4-a54c-419b-93d8-79d23cb4fbaa
 -- title:

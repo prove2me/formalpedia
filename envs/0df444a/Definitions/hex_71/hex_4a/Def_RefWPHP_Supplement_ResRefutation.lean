@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_71.hex_4a.Def_RefWPHP_Supplement_ResRefutation
 -- name    : RefWPHP_Supplement_ResRefutation
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T22:20:49.494866+00:00
 -- url     : https://prove2.me/theorems/714a45c2-fcb2-44e9-923b-a92380c290b2
 -- title:

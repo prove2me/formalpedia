@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_2f.hex_08.Def_BernoulliPoA_PsiF
 -- name    : BernoulliPoA_PsiF
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T12:43:50.809027+00:00
 -- url     : https://prove2.me/theorems/2f08f770-4e88-48ee-8fe7-ae3ad68ce994
 -- title:

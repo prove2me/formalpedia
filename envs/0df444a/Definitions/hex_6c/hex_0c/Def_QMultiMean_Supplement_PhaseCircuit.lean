@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_6c.hex_0c.Def_QMultiMean_Supplement_PhaseCircuit
 -- name    : QMultiMean_Supplement_PhaseCircuit
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T04:13:55.053567+00:00
 -- url     : https://prove2.me/theorems/6c0c4143-abb5-4da5-b92f-cac0e5ecdbd7
 -- title:

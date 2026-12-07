@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_38.hex_fe.Def_CentralityGame_pageRank
 -- name    : CentralityGame_pageRank
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:12:30.845109+00:00
 -- url     : https://prove2.me/theorems/38fe4146-b7b8-45cf-8082-f1f0ac2fb612
 -- title:

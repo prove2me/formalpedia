@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ee.hex_6d.Def_BrownianEnergyRep_IsRightBrownianRep
 -- name    : BrownianEnergyRep_IsRightBrownianRep
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T07:03:41.629206+00:00
 -- url     : https://prove2.me/theorems/ee6dd731-c143-4269-b229-0156d5e9b48d
 -- title:

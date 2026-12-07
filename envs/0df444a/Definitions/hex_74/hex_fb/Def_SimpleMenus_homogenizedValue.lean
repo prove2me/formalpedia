@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_74.hex_fb.Def_SimpleMenus_homogenizedValue
 -- name    : SimpleMenus_homogenizedValue
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T13:36:58.255402+00:00
 -- url     : https://prove2.me/theorems/74fbc427-d058-4fd4-8855-f40bf28aa5ba
 -- title:

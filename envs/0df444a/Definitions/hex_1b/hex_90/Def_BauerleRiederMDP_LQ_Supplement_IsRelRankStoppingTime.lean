@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_1b.hex_90.Def_BauerleRiederMDP_LQ_Supplement_IsRelRankStoppingTime
 -- name    : BauerleRiederMDP_LQ_Supplement_IsRelRankStoppingTime
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-26T23:09:50.1265+00:00
 -- url     : https://prove2.me/theorems/1b90c7eb-70b0-4352-8f30-8a63e249e9bf
 -- title:

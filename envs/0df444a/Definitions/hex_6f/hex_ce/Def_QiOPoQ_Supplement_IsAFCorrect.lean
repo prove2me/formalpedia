@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_6f.hex_ce.Def_QiOPoQ_Supplement_IsAFCorrect
 -- name    : QiOPoQ_Supplement_IsAFCorrect
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T05:07:02.716386+00:00
 -- url     : https://prove2.me/theorems/6fce03d4-b7aa-4bcf-95c7-14aac8aad857
 -- title:

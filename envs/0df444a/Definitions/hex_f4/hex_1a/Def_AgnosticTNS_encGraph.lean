@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f4.hex_1a.Def_AgnosticTNS_encGraph
 -- name    : AgnosticTNS_encGraph
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T16:34:06.86018+00:00
 -- url     : https://prove2.me/theorems/f41ab7c6-8e8d-43d5-9be5-cd6db60f6356
 -- title:

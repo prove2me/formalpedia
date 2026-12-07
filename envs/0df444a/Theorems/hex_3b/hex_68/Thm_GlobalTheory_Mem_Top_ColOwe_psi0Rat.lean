@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_68.Thm_GlobalTheory_Mem_Top_ColOwe_psi0Rat
 -- name    : GlobalTheory.Mem.Top.ColOwe.psi0Rat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:49:32.125926+00:00
 -- url     : https://prove2.me/theorems/3b68ea32-108b-573f-884e-175f76e2ccfc

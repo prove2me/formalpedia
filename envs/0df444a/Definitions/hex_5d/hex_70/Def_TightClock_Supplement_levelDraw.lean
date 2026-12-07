@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5d.hex_70.Def_TightClock_Supplement_levelDraw
 -- name    : TightClock_Supplement_levelDraw
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T18:09:34.520209+00:00
 -- url     : https://prove2.me/theorems/5d7034cf-dfa7-49aa-9b49-aea00ccc127d
 -- title:

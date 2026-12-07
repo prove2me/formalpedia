@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_7c.hex_59.Thm_QuantumKtSoI_lemma_5_4
 -- name    : QuantumKtSoI.lemma_5_4
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-11T08:41:10.577407+00:00
 -- url     : https://prove2.me/theorems/7c59b733-c35c-4d47-ae56-e63bed4b9f4c
 -- title:

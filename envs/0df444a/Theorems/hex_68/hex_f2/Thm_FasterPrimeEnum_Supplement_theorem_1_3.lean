@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_68.hex_f2.Thm_FasterPrimeEnum_Supplement_theorem_1_3
 -- name    : FasterPrimeEnum.Supplement.theorem_1_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T05:49:55.909061+00:00
 -- url     : https://prove2.me/theorems/68f2b574-4f68-4477-97af-b935ff180f99
 -- title:

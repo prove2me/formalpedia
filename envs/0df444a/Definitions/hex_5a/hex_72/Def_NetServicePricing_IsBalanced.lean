@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5a.hex_72.Def_NetServicePricing_IsBalanced
 -- name    : NetServicePricing_IsBalanced
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:37:59.546798+00:00
 -- url     : https://prove2.me/theorems/5a72ed49-7a4d-4ea3-98b2-90f8ec426606
 -- title:

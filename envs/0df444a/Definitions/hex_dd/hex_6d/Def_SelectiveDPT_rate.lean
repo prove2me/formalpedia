@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_dd.hex_6d.Def_SelectiveDPT_rate
 -- name    : SelectiveDPT_rate
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T12:50:43.253537+00:00
 -- url     : https://prove2.me/theorems/dd6de1d2-36ac-4bfe-9e86-84d09080fb28
 -- title:

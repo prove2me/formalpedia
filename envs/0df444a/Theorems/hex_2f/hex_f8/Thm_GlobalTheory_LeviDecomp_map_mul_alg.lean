@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_f8.Thm_GlobalTheory_LeviDecomp_map_mul_alg
 -- name    : GlobalTheory.LeviDecomp.map_mul_alg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:10:02.232228+00:00
 -- url     : https://prove2.me/theorems/2ff8c0a2-dde5-5985-8235-f88dd5a2e346

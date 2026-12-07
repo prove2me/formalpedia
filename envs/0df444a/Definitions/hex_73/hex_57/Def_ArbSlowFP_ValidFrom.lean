@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_73.hex_57.Def_ArbSlowFP_ValidFrom
 -- name    : ArbSlowFP_ValidFrom
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T20:45:53.195028+00:00
 -- url     : https://prove2.me/theorems/7357b90a-4f31-4444-bb65-0e12e57ceb50
 -- title:

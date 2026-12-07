@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_e1.hex_46.Thm_PoSUndirected_lemma_A_5_incumbent_payments
 -- name    : PoSUndirected.lemma_A_5_incumbent_payments
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T08:00:43.480105+00:00
 -- url     : https://prove2.me/theorems/e1461f43-afe2-43ca-88dc-e1e62d624d46
 -- title:

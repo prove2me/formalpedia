@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_fb.hex_1d.Def_QiOPoQ_GateSet
 -- name    : QiOPoQ_GateSet
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T15:59:35.700496+00:00
 -- url     : https://prove2.me/theorems/fb1d5429-cc36-4b73-8502-fc45eaf04227
 -- title:

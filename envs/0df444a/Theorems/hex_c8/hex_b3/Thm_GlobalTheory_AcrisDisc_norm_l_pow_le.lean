@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_b3.Thm_GlobalTheory_AcrisDisc_norm_l_pow_le
 -- name    : GlobalTheory.AcrisDisc.norm_l_pow_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:17:23.800561+00:00
 -- url     : https://prove2.me/theorems/c8b3d20d-c18e-5dc1-b15b-5fdd81ce3101

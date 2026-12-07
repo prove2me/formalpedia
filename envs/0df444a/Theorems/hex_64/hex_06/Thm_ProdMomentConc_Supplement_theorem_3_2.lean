@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_64.hex_06.Thm_ProdMomentConc_Supplement_theorem_3_2
 -- name    : ProdMomentConc.Supplement.theorem_3_2
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T14:33:49.679487+00:00
 -- url     : https://prove2.me/theorems/64064d29-599f-4bd2-8131-2852fedee6ad
 -- title:

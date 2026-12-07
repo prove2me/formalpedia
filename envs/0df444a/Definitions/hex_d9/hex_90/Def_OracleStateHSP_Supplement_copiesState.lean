@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d9.hex_90.Def_OracleStateHSP_Supplement_copiesState
 -- name    : OracleStateHSP_Supplement_copiesState
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T09:11:57.111894+00:00
 -- url     : https://prove2.me/theorems/d990a972-1f5c-42a7-841b-bed29a7ebb65
 -- title:

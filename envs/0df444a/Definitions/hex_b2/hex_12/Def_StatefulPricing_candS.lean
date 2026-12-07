@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b2.hex_12.Def_StatefulPricing_candS
 -- name    : StatefulPricing_candS
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T08:26:08.002431+00:00
 -- url     : https://prove2.me/theorems/b21247c6-7f65-45e4-8ae1-a06774bc4358
 -- title:

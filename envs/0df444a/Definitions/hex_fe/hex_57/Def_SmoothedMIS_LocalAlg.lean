@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_fe.hex_57.Def_SmoothedMIS_LocalAlg
 -- name    : SmoothedMIS_LocalAlg
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:46:46.859768+00:00
 -- url     : https://prove2.me/theorems/fe57bda9-d42d-402b-81ff-36feb517f71c
 -- title:

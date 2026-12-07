@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_23.hex_23.Def_DetANN_BalancedBlocks
 -- name    : DetANN_BalancedBlocks
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:25:42.463776+00:00
 -- url     : https://prove2.me/theorems/2323a896-355e-4b4a-8c46-03d84cac8dca
 -- title:

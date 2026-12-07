@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_10.hex_94.Def_GradedReserve_avgH
 -- name    : GradedReserve_avgH
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:32:01.28057+00:00
 -- url     : https://prove2.me/theorems/10941553-9f25-45b1-ae05-e48a3d9fc04b
 -- title:

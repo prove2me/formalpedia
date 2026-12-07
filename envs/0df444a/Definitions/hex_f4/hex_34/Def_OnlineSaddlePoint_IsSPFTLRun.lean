@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f4.hex_34.Def_OnlineSaddlePoint_IsSPFTLRun
 -- name    : OnlineSaddlePoint_IsSPFTLRun
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:13:00.246102+00:00
 -- url     : https://prove2.me/theorems/f434af2e-f59e-46c8-9d9e-4c93937ce422
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_aa.hex_e5.Def_LocalDOvS_SUS_IsPGS
 -- name    : LocalDOvS_SUS_IsPGS
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:28:58.935031+00:00
 -- url     : https://prove2.me/theorems/aae56839-9b5a-42f6-abaa-bb346c87cfc0
 -- title:

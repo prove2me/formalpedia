@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9f.hex_fa.Def_MinBisectFPT_expN
 -- name    : MinBisectFPT_expN
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T15:52:40.874233+00:00
 -- url     : https://prove2.me/theorems/9ffa4b7a-e8d2-4c7d-a69f-8d57966ec4f4
 -- title:

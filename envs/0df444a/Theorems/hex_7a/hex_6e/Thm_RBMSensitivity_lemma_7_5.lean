@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_7a.hex_6e.Thm_RBMSensitivity_lemma_7_5
 -- name    : RBMSensitivity.lemma_7_5
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:37:40.975715+00:00
 -- url     : https://prove2.me/theorems/7a6e36ab-796e-43d2-b88b-fd12f71d752f
 -- title:

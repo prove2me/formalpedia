@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_2d.hex_e9.Def_LearnManip_hatG
 -- name    : LearnManip_hatG
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T18:58:49.254951+00:00
 -- url     : https://prove2.me/theorems/2de9612b-dbd2-41b9-be14-546cca4389cc
 -- title:

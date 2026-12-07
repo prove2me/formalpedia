@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_17.hex_f1.Def_LindbladStructLearn_ntr
 -- name    : LindbladStructLearn_ntr
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T21:46:29.410475+00:00
 -- url     : https://prove2.me/theorems/17f1ea18-244d-45a9-bd83-c17ba983e59e
 -- title:

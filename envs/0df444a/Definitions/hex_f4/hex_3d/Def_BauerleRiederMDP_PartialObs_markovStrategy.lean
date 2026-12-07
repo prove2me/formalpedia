@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f4.hex_3d.Def_BauerleRiederMDP_PartialObs_markovStrategy
 -- name    : BauerleRiederMDP_PartialObs_markovStrategy
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T07:04:09.45421+00:00
 -- url     : https://prove2.me/theorems/f43d75bc-d51e-40a7-88b6-00faff3c020e
 -- title:

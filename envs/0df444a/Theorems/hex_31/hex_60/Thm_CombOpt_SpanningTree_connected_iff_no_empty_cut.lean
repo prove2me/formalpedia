@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_31.hex_60.Thm_CombOpt_SpanningTree_connected_iff_no_empty_cut
 -- name    : CombOpt.SpanningTree.connected_iff_no_empty_cut
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:03:45.059575+00:00
 -- url     : https://prove2.me/theorems/31608c9a-7c6b-4f12-8d8a-c87dca8b2470
 -- title:

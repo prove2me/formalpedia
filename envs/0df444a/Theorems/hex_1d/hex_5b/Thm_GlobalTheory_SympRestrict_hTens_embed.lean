@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_5b.Thm_GlobalTheory_SympRestrict_hTens_embed
 -- name    : GlobalTheory.SympRestrict.hTens_embed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:14:21.773514+00:00
 -- url     : https://prove2.me/theorems/1d5b38e3-35ef-5b24-8bd0-93821e7b98cf

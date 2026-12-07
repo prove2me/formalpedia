@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_9f.hex_11.Thm_DecQueueLearning_lemma_3_8
 -- name    : DecQueueLearning.lemma_3_8
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T14:41:35.16285+00:00
 -- url     : https://prove2.me/theorems/9f11b323-934d-43a0-9a6a-eaaf5376dc07
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_a2.Thm_PositivityTheory_Rg_BcB_F_Eig_absEig
 -- name    : PositivityTheory.Rg.BcB.F.Eig.absEig
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:32:35.868534+00:00
 -- url     : https://prove2.me/theorems/2aa28996-203f-5aa9-a307-ecab4d812cc5

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_62.hex_7b.Def_SimpleMenus_value3
 -- name    : SimpleMenus_value3
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T13:36:53.928264+00:00
 -- url     : https://prove2.me/theorems/627b10cf-3ae3-4773-91b9-28a4ffc3ebf5
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9a.hex_57.Def_AlmostMMS_mmsProfileIn
 -- name    : AlmostMMS_mmsProfileIn
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:48:25.852866+00:00
 -- url     : https://prove2.me/theorems/9a573d55-1683-4e9d-b203-fbc93925e0dc
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_e2.hex_29.Thm_EntanglementParadigm_eq_4_splitting
 -- name    : EntanglementParadigm.eq_4_splitting
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T15:29:37.313064+00:00
 -- url     : https://prove2.me/theorems/e229a832-d05c-443b-8c5e-3e00e98b910e
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_75.hex_cd.Def_SampleRemoval_Supplement_crossScatter
 -- name    : SampleRemoval_Supplement_crossScatter
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-17T02:18:29.086755+00:00
 -- url     : https://prove2.me/theorems/75cdf9db-1097-411e-b8a9-78ca910b503d
 -- title:

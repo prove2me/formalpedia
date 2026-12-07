@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7a.hex_5f.Def_PolyContract_IsRankFunction
 -- name    : PolyContract_IsRankFunction
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T07:40:40.190205+00:00
 -- url     : https://prove2.me/theorems/7a5f866b-c456-4d69-9f52-f36c14a68cea
 -- title:

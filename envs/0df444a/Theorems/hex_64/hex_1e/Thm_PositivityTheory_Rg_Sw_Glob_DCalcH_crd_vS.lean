@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_1e.Thm_PositivityTheory_Rg_Sw_Glob_DCalcH_crd_vS
 -- name    : PositivityTheory.Rg.Sw.Glob.DCalcH.crd_vS
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:32:48.911485+00:00
 -- url     : https://prove2.me/theorems/641e6dee-d453-5031-86dd-000616d773e0

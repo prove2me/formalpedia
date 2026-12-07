@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_a8.Thm_GlobalTheory_T_siegelWeilSum_doubleIntegral_exchange_cuspForms
 -- name    : GlobalTheory.T.siegelWeilSum_doubleIntegral_exchange_cuspForms
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:11:09.242675+00:00
 -- url     : https://prove2.me/theorems/99a8454d-642d-54b6-9738-e0a498784094

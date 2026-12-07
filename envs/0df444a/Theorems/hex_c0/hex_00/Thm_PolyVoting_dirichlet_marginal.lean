@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c0.hex_00.Thm_PolyVoting_dirichlet_marginal
 -- name    : PolyVoting.dirichlet_marginal
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:50:22.367245+00:00
 -- url     : https://prove2.me/theorems/c0009bec-0f61-463d-aa1a-7437ced2e59e
 -- title:

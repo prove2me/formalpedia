@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_4d.hex_d4.Thm_RobustQSC_Supplement_theorem_7
 -- name    : RobustQSC.Supplement.theorem_7
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T04:12:35.131186+00:00
 -- url     : https://prove2.me/theorems/4dd416f2-5eec-4cc1-8a69-da51f4f30d15
 -- title:

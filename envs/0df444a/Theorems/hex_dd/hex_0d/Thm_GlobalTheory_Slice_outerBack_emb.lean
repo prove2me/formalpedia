@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_0d.Thm_GlobalTheory_Slice_outerBack_emb
 -- name    : GlobalTheory.Slice.outerBack_emb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:59:07.428954+00:00
 -- url     : https://prove2.me/theorems/dd0dbef0-0fb6-5384-b0f9-0433c0ce8563

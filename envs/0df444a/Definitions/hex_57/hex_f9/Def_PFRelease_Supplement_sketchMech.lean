@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_57.hex_f9.Def_PFRelease_Supplement_sketchMech
 -- name    : PFRelease_Supplement_sketchMech
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T14:43:25.628244+00:00
 -- url     : https://prove2.me/theorems/57f9f191-19e3-4e93-961f-6803ca40df46
 -- title:

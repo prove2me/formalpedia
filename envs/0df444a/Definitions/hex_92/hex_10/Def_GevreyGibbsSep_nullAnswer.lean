@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_92.hex_10.Def_GevreyGibbsSep_nullAnswer
 -- name    : GevreyGibbsSep_nullAnswer
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T16:38:42.914377+00:00
 -- url     : https://prove2.me/theorems/9210dce6-72c9-403b-a10a-8ed11ee33ba3
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_bb.hex_a4.Thm_BalancedKneser_proposition_C_8
 -- name    : BalancedKneser.proposition_C_8
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:47:12.525824+00:00
 -- url     : https://prove2.me/theorems/bba46208-9644-484c-96f6-39b737ba61f2
 -- title:

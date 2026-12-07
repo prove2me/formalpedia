@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_24.hex_73.Thm_RandOrderCSP_proposition_5_2
 -- name    : RandOrderCSP.proposition_5_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:08:16.134038+00:00
 -- url     : https://prove2.me/theorems/2473611d-6743-4546-bf56-b41abf204624
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_fd.Thm_GlobalTheory_LoopVol_act_zhatOM_map
 -- name    : GlobalTheory.LoopVol.act_zhatOM_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:47:10.247752+00:00
 -- url     : https://prove2.me/theorems/59fdb542-960d-5b24-aadd-3ebfa35d0c36

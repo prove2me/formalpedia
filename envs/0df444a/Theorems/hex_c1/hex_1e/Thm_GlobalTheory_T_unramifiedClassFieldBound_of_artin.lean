@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_1e.Thm_GlobalTheory_T_unramifiedClassFieldBound_of_artin
 -- name    : GlobalTheory.T.unramifiedClassFieldBound_of_artin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T00:58:51.975988+00:00
 -- url     : https://prove2.me/theorems/c11e5615-d4d6-5586-975f-713154812f18

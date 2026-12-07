@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_a7.Thm_GlobalTheory_InertUnitOrb_cptPart_iff_intUnits
 -- name    : GlobalTheory.InertUnitOrb.cptPart_iff_intUnits
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:42:35.943426+00:00
 -- url     : https://prove2.me/theorems/a1a730be-cc0e-53e3-9496-90c80b3106c6

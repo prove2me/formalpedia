@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_64.hex_6b.Thm_ShorEBAdditivity_eq_24
 -- name    : ShorEBAdditivity.eq_24
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T03:19:23.455038+00:00
 -- url     : https://prove2.me/theorems/646b9c2d-37f4-4648-9cd9-06e0477d959a
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_95.hex_d0.Def_PctDistortion_mcMatrix
 -- name    : PctDistortion_mcMatrix
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:40:57.898998+00:00
 -- url     : https://prove2.me/theorems/95d01707-a899-41ed-8e5c-925797678643
 -- title:

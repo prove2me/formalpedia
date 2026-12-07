@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_cc.hex_3c.Def_AffDisp4n_State_q
 -- name    : AffDisp4n_State_q
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T07:58:32.841629+00:00
 -- url     : https://prove2.me/theorems/cc3ce081-e3ad-4613-8471-d1d827755bf7
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_ac.Thm_PositivityTheory_AdelicQuotientData_HeightDropSingle_euclid_drop
 -- name    : PositivityTheory.AdelicQuotientData.HeightDropSingle.euclid_drop
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:26:49.939652+00:00
 -- url     : https://prove2.me/theorems/afac5948-ae62-5c9e-b31c-ef773b9ee906

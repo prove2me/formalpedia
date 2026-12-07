@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c3.hex_da.Def_KarpLiptonOM_OracleTM_step
 -- name    : KarpLiptonOM_OracleTM_step
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:41:58.288202+00:00
 -- url     : https://prove2.me/theorems/c3da1368-d683-4157-8cbb-08990c244d8f
 -- title:

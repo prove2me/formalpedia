@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_44.hex_5d.Thm_DebtDoubleMarg_lender_immediate_coupon
 -- name    : DebtDoubleMarg.lender_immediate_coupon
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:40:48.618378+00:00
 -- url     : https://prove2.me/theorems/445d8cd8-2e9e-4a14-8ea0-a70bddde4aaa
 -- title:

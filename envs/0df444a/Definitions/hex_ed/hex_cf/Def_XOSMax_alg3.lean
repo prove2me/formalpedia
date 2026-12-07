@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ed.hex_cf.Def_XOSMax_alg3
 -- name    : XOSMax_alg3
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:25:35.704108+00:00
 -- url     : https://prove2.me/theorems/edcf349c-a023-43a3-908d-ef41c4ce8622
 -- title:

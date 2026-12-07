@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_b9.hex_53.Thm_HWMaskLeak_eq_5
 -- name    : HWMaskLeak.eq_5
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:32:38.933786+00:00
 -- url     : https://prove2.me/theorems/b9533482-5b55-4e2e-858f-7d7d2092eaa3
 -- title:

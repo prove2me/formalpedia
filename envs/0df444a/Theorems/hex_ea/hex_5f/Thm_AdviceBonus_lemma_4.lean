@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ea.hex_5f.Thm_AdviceBonus_lemma_4
 -- name    : AdviceBonus.lemma_4
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:46:13.765163+00:00
 -- url     : https://prove2.me/theorems/ea5fe77e-d26d-4029-9468-fe49bef9003c
 -- title:

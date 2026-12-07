@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_e2.hex_12.Thm_PreservePast_theorem_9
 -- name    : PreservePast.theorem_9
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T10:42:21.423204+00:00
 -- url     : https://prove2.me/theorems/e212694d-4766-478a-a9ba-0bf279560a6f
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_10.hex_87.Def_LearnManip_hatObjective
 -- name    : LearnManip_hatObjective
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T18:57:34.695861+00:00
 -- url     : https://prove2.me/theorems/1087c7bd-b477-4395-adb7-aca17433f0dc
 -- title:

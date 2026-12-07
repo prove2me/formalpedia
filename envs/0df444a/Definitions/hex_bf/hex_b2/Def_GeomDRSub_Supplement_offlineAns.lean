@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_bf.hex_b2.Def_GeomDRSub_Supplement_offlineAns
 -- name    : GeomDRSub_Supplement_offlineAns
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T18:41:33.19034+00:00
 -- url     : https://prove2.me/theorems/bfb285b0-2078-4731-8384-4bfd49b1c7eb
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_a6.hex_b5.Thm_PPSLattice_corollary_4_30
 -- name    : PPSLattice.corollary_4_30
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T22:40:04.658536+00:00
 -- url     : https://prove2.me/theorems/a6b597fd-8426-4ea8-b0c3-eee5820f829b
 -- title:

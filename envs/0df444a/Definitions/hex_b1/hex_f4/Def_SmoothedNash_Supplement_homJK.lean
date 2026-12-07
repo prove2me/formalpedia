@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b1.hex_f4.Def_SmoothedNash_Supplement_homJK
 -- name    : SmoothedNash_Supplement_homJK
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T23:02:25.623424+00:00
 -- url     : https://prove2.me/theorems/b1f4f30a-a2e1-44bd-82e2-c8f91d785297
 -- title:

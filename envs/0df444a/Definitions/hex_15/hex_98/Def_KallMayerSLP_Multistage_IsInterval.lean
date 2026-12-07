@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_15.hex_98.Def_KallMayerSLP_Multistage_IsInterval
 -- name    : KallMayerSLP_Multistage_IsInterval
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:12:59.193988+00:00
 -- url     : https://prove2.me/theorems/15982845-5098-4419-9281-f29e416cfbca
 -- title:

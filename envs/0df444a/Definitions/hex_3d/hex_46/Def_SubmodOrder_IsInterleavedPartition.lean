@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3d.hex_46.Def_SubmodOrder_IsInterleavedPartition
 -- name    : SubmodOrder_IsInterleavedPartition
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:35:56.987221+00:00
 -- url     : https://prove2.me/theorems/3d46cc5c-7865-4e99-92b0-9b4bf434d255
 -- title:

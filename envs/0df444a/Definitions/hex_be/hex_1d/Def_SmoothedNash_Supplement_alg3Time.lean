@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_be.hex_1d.Def_SmoothedNash_Supplement_alg3Time
 -- name    : SmoothedNash_Supplement_alg3Time
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T23:01:55.972029+00:00
 -- url     : https://prove2.me/theorems/be1d0761-c65d-4de3-9703-fcac0b5e415f
 -- title:

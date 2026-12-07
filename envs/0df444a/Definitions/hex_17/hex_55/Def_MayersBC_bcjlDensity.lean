@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_17.hex_55.Def_MayersBC_bcjlDensity
 -- name    : MayersBC_bcjlDensity
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T15:57:55.132813+00:00
 -- url     : https://prove2.me/theorems/17559af8-bfec-4ace-ac0e-a634ecbdf8e0
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e6.hex_93.Def_MatroidSensOracle_WordRAM
 -- name    : MatroidSensOracle_WordRAM
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:47:31.698195+00:00
 -- url     : https://prove2.me/theorems/e69355b5-0f8a-4082-85c6-0e9d60b950b0
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_47.hex_27.Def_ArbLindbladLearn_Gate
 -- name    : ArbLindbladLearn_Gate
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:21:55.198046+00:00
 -- url     : https://prove2.me/theorems/4727a012-4480-4737-b1c9-a6e3f7a67d1d
 -- title:

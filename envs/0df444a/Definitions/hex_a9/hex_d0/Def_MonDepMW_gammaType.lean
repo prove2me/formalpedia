@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a9.hex_d0.Def_MonDepMW_gammaType
 -- name    : MonDepMW_gammaType
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:47:52.890944+00:00
 -- url     : https://prove2.me/theorems/a9d034e5-9361-4db1-a36a-56b6bed32388
 -- title:

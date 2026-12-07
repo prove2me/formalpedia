@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c9.hex_17.Def_DelaunayStretch_IsNextDisk
 -- name    : DelaunayStretch_IsNextDisk
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T02:51:45.720289+00:00
 -- url     : https://prove2.me/theorems/c9170349-f263-4edb-86f8-6abca16d7f69
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_5f.Thm_Cmp6_compat_native
 -- name    : Cmp6.compat_native
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T04:41:36.132109+00:00
 -- url     : https://prove2.me/theorems/c05fe96a-b9b4-584b-9b06-fd7f8763afdf

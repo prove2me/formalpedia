@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5d.hex_b8.Def_HOTrap_seedLaw
 -- name    : HOTrap_seedLaw
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T00:46:02.279326+00:00
 -- url     : https://prove2.me/theorems/5db8974e-5306-4246-876a-4a9d4bcfb2d5
 -- title:

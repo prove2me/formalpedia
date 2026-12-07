@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_dc.Thm_PositivityTheory_Rg_BcB_CG_mult_hasCompactSupport
 -- name    : PositivityTheory.Rg.BcB.CG.mult_hasCompactSupport
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T00:42:22.089159+00:00
 -- url     : https://prove2.me/theorems/2cdca042-2462-5af9-b263-2e0ec3fb982d

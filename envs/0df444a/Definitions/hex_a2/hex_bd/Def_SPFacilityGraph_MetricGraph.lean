@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a2.hex_bd.Def_SPFacilityGraph_MetricGraph
 -- name    : SPFacilityGraph_MetricGraph
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T21:46:46.569006+00:00
 -- url     : https://prove2.me/theorems/a2bd899e-1883-4cca-a403-056137aac512
 -- title:

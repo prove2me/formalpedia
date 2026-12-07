@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c0.hex_a2.Thm_ShortBroadcastDom_lemma_7_3_first_selection
 -- name    : ShortBroadcastDom.lemma_7_3_first_selection
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T07:28:37.756913+00:00
 -- url     : https://prove2.me/theorems/c0a223c0-dfd5-4793-a8e4-d716a77d6132
 -- title:

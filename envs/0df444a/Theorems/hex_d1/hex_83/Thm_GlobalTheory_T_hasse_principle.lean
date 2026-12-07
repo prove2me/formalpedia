@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_83.Thm_GlobalTheory_T_hasse_principle
 -- name    : GlobalTheory.T.hasse_principle
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:07:59.60794+00:00
 -- url     : https://prove2.me/theorems/d1834108-e119-5b04-98c4-939ac1ae9486

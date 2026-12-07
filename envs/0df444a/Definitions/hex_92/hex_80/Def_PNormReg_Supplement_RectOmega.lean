@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_92.hex_80.Def_PNormReg_Supplement_RectOmega
 -- name    : PNormReg_Supplement_RectOmega
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T17:51:23.370469+00:00
 -- url     : https://prove2.me/theorems/9280e7c8-7ceb-42ea-82a8-4c59b57b1aae
 -- title:

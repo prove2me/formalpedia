@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b2.hex_93.Def_GaussPart_Supplement_Learner
 -- name    : GaussPart_Supplement_Learner
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T05:03:26.91312+00:00
 -- url     : https://prove2.me/theorems/b293bcbc-0cf8-4b07-b0cc-5c025fbc2952
 -- title:

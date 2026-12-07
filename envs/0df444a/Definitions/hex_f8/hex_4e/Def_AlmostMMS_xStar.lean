@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f8.hex_4e.Def_AlmostMMS_xStar
 -- name    : AlmostMMS_xStar
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:49:14.403199+00:00
 -- url     : https://prove2.me/theorems/f84e532d-f2e1-40c4-8d12-3d626058f770
 -- title:

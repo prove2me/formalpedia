@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_a8.Thm_GlobalTheory_UnramifiedHomBound_unramified_homs_bounded_by_class_number_of_artin
 -- name    : GlobalTheory.UnramifiedHomBound.unramified_homs_bounded_by_class_number_of_artin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:29:13.543631+00:00
 -- url     : https://prove2.me/theorems/cda8288f-5041-5368-9c86-45e5fe4675c0

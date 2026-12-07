@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ae.hex_70.Def_CritContracts_Supplement_IsCritical
 -- name    : CritContracts_Supplement_IsCritical
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T05:54:41.917992+00:00
 -- url     : https://prove2.me/theorems/ae7056c9-4b1b-4f23-9b65-82d894678056
 -- title:

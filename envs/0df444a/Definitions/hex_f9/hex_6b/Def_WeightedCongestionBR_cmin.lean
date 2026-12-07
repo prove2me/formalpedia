@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f9.hex_6b.Def_WeightedCongestionBR_cmin
 -- name    : WeightedCongestionBR_cmin
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:16:14.584203+00:00
 -- url     : https://prove2.me/theorems/f96b98d0-60ab-4538-bb56-6089f2da78ed
 -- title:

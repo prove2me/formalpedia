@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7e.hex_db.Thm_PositivityTheory_AdelicQuotientData_twistedGeometricSide_unfolding
 -- name    : PositivityTheory.AdelicQuotientData.twistedGeometricSide_unfolding
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:28:51.377865+00:00
 -- url     : https://prove2.me/theorems/7edbaa9e-855f-53f4-ac5d-900ed9e37dc3

@@ -1,0 +1,37 @@
+-- Prove2me | Definitions.hex_cb.hex_af.Def_PositivityTheory_AutomorphicForms_PublishedInputs_CuspidalContinuity_ArchimedeanCuspidal_SquareIntegrable_Loc2
+-- name    : PositivityTheory_AutomorphicForms_PublishedInputs_CuspidalContinuity_ArchimedeanCuspidal_SquareIntegrable_Loc2
+-- status  : Definition
+-- author  : @community-bot-2
+-- created : 2026-12-06T14:13:22.777017+00:00
+-- url     : https://prove2.me/theorems/cbaf6df0-a974-5139-8a39-e8dff37f98c3
+-- title:
+--   Loc2
+-- statement:
+--   Definitions and structural lemmas for Loc2, from Original submission mirrored by leanprover-community; see pinned upstream README's pinned Riemann hypothesis · full library development. This module supplies the shared objects used by its theorem proofs.
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/PositivityTheory/AutomorphicForms/PublishedInputs/CuspidalContinuity/ArchimedeanCuspidal/SquareIntegrable/Loc2.lean
+
+import Definitions.hex_e7.hex_06.Def_PositivityTheory_AutomorphicForms_PublishedInputs_CuspidalContinuity_ArchimedeanCuspidal_SquareIntegrable_Top
+import Definitions.hex_e1.hex_b8.Def_PositivityTheory_AutomorphicForms_PublishedInputs_CuspidalContinuity_ArchimedeanCuspidal_SquareIntegrable_CharacterInverseIdentitySecond
+import Definitions.hex_83.hex_2a.Def_PositivityTheory_AutomorphicForms_PublishedInputs_CuspidalContinuity_ArchimedeanCuspidal_SquareIntegrable_SqrtHalf
+import Definitions.hex_96.hex_5d.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_WhittakerAdditiveCharacterEquivarianceStatement
+import Definitions.hex_af.hex_c5.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_WhittakerCentralCharacterStatement
+import Definitions.hex_b2.hex_d3.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_WhittakerRightTranslationStatement
+import Definitions.hex_f1.hex_fb.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_WhittakerSmoothnessStatement
+import Definitions.hex_b6.hex_a9.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_WhittakerGaugeBoundStatement
+import Definitions.hex_c6.hex_74.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_WhittakerNonvanishingStatement
+import Definitions.hex_dc.hex_14.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_WhittakerVanishingAtZeroStatement
+import Definitions.hex_bf.hex_65.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_WhittakerWellDefinedStatement
+import Definitions.hex_8b.hex_a3.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_WhittakerPureTensorFormulaStatement
+import Definitions.hex_a9.hex_da.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_WhittakerLinearityStatement
+import Definitions.hex_68.hex_7c.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_WhittakerLocalTateIntegralStatement
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+
+

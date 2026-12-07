@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_e4.Thm_GlobalTheory_MtChr_blkOf_eq_one_iff
 -- name    : GlobalTheory.MtChr.blkOf_eq_one_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:50:18.602402+00:00
 -- url     : https://prove2.me/theorems/f0e4c89e-9258-592e-a9d3-c17608375a99

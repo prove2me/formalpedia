@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_15.hex_6c.Def_CNFLearnMQ_cores
 -- name    : CNFLearnMQ_cores
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T23:11:21.670668+00:00
 -- url     : https://prove2.me/theorems/156cb271-5b49-4d2c-b638-5c8d83e05b54
 -- title:

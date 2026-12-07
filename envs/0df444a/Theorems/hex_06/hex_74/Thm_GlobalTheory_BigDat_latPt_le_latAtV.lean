@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_74.Thm_GlobalTheory_BigDat_latPt_le_latAtV
 -- name    : GlobalTheory.BigDat.latPt_le_latAtV
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-05T19:57:04.298858+00:00
 -- url     : https://prove2.me/theorems/0674ca22-5af9-5030-875b-27ac55ce27f2

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_80.hex_6f.Thm_SimpleMechMRF_lemma_9_cdw
 -- name    : SimpleMechMRF.lemma_9_cdw
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:14:58.650265+00:00
 -- url     : https://prove2.me/theorems/806f091a-5764-4832-b702-712fe71eaa8d
 -- title:

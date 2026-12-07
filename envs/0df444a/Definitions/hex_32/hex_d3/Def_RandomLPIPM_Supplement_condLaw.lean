@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_32.hex_d3.Def_RandomLPIPM_Supplement_condLaw
 -- name    : RandomLPIPM_Supplement_condLaw
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T08:51:41.601233+00:00
 -- url     : https://prove2.me/theorems/32d3d887-4067-4c6b-afc4-d6ab813c3143
 -- title:

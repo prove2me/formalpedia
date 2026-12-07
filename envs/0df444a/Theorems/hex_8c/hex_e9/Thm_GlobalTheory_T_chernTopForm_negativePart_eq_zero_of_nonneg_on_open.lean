@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_e9.Thm_GlobalTheory_T_chernTopForm_negativePart_eq_zero_of_nonneg_on_open
 -- name    : GlobalTheory.T.chernTopForm_negativePart_eq_zero_of_nonneg_on_open
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:03:27.216416+00:00
 -- url     : https://prove2.me/theorems/8ce91bf3-7cfa-5c65-8325-bb4508beec07

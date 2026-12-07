@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e7.hex_ff.Def_FasterPrimeEnum_Supplement_Conjecture71
 -- name    : FasterPrimeEnum_Supplement_Conjecture71
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T05:49:29.124294+00:00
 -- url     : https://prove2.me/theorems/e7ff061c-955d-440c-8191-5d5f9c327533
 -- title:

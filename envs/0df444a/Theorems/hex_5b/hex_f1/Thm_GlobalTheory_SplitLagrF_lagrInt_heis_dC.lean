@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_f1.Thm_GlobalTheory_SplitLagrF_lagrInt_heis_dC
 -- name    : GlobalTheory.SplitLagrF.lagrInt_heis_dC
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T07:45:12.95989+00:00
 -- url     : https://prove2.me/theorems/5bf1ddaf-965d-5b01-b17d-cd4303f7d335

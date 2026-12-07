@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_73.Thm_GlobalTheory_RangeOfPowerFixed_mem_range_of_pow_eq_self
 -- name    : GlobalTheory.RangeOfPowerFixed.mem_range_of_pow_eq_self
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:00:48.61588+00:00
 -- url     : https://prove2.me/theorems/aa73045a-007a-5329-9e78-a44492c92b18

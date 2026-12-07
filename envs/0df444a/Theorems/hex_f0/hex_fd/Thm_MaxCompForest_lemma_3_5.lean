@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_f0.hex_fd.Thm_MaxCompForest_lemma_3_5
 -- name    : MaxCompForest.lemma_3_5
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T06:41:11.008738+00:00
 -- url     : https://prove2.me/theorems/f0fdba42-a7f2-4314-91b4-cce3877281fb
 -- title:

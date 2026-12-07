@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_b8.hex_38.Thm_MissionAbort_costContinue_tendsto
 -- name    : MissionAbort.costContinue_tendsto
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:53:58.137969+00:00
 -- url     : https://prove2.me/theorems/b838bd34-bec3-420d-b4e1-8aba03f15557
 -- title:

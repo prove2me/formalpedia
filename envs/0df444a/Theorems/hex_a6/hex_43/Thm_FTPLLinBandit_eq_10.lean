@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_a6.hex_43.Thm_FTPLLinBandit_eq_10
 -- name    : FTPLLinBandit.eq_10
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T00:10:40.57411+00:00
 -- url     : https://prove2.me/theorems/a643faf1-8a57-49d5-9e33-f8dd1d387f72
 -- title:

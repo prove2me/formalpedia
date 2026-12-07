@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_48.hex_7a.Thm_BosonicLearn_lemma_12
 -- name    : BosonicLearn.lemma_12
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T07:40:21.727367+00:00
 -- url     : https://prove2.me/theorems/487aeb04-f768-45ca-8696-f7cb670b3058
 -- title:

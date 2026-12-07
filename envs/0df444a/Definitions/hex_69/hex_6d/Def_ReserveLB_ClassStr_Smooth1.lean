@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_69.hex_6d.Def_ReserveLB_ClassStr_Smooth1
 -- name    : ReserveLB_ClassStr_Smooth1
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:32:10.888124+00:00
 -- url     : https://prove2.me/theorems/696dbdb0-a7c4-4e38-b411-19d38c3b48ab
 -- title:

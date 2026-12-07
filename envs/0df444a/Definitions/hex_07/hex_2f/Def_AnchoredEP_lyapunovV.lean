@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_07.hex_2f.Def_AnchoredEP_lyapunovV
 -- name    : AnchoredEP_lyapunovV
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:35:03.987816+00:00
 -- url     : https://prove2.me/theorems/072ff50e-a28b-49d7-aab8-380a00864889
 -- title:

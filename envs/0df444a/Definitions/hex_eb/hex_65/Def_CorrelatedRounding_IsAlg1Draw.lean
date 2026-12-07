@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_eb.hex_65.Def_CorrelatedRounding_IsAlg1Draw
 -- name    : CorrelatedRounding_IsAlg1Draw
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T05:35:18.361689+00:00
 -- url     : https://prove2.me/theorems/eb656032-019e-479c-82bd-6469c62a6767
 -- title:

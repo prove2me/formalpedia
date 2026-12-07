@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_a9.Thm_GlobalTheory_MixedPlane_rankMat_unitary
 -- name    : GlobalTheory.MixedPlane.rankMat_unitary
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:54:11.986212+00:00
 -- url     : https://prove2.me/theorems/f5a927b0-ffbd-5b92-bd8a-6f4eeabcc54d

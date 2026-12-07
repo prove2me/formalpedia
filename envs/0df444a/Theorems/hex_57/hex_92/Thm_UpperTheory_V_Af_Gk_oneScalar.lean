@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_92.Thm_UpperTheory_V_Af_Gk_oneScalar
 -- name    : UpperTheory.V.Af.Gk.oneScalar
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:35:34.037854+00:00
 -- url     : https://prove2.me/theorems/57920fb8-cc77-5ceb-843a-96503c0ba791

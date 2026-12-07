@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c4.hex_bd.Thm_SpikyCVP_lemma_2_2
 -- name    : SpikyCVP.lemma_2_2
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T04:43:44.089975+00:00
 -- url     : https://prove2.me/theorems/c4bd4bc0-e6c8-423c-86bb-18066d652be3
 -- title:

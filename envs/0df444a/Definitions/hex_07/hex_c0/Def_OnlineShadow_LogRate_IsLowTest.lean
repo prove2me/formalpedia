@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_07.hex_c0.Def_OnlineShadow_LogRate_IsLowTest
 -- name    : OnlineShadow_LogRate_IsLowTest
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T04:03:50.99848+00:00
 -- url     : https://prove2.me/theorems/07c0ae7e-3932-4173-add7-a5a41578737f
 -- title:

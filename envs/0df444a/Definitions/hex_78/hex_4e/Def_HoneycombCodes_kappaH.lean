@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_78.hex_4e.Def_HoneycombCodes_kappaH
 -- name    : HoneycombCodes_kappaH
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T22:27:27.607763+00:00
 -- url     : https://prove2.me/theorems/784e39e7-6871-44a7-b00f-20e042c0e458
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_80.Thm_GlobalTheory_CtLeviCont_continuous_cA
 -- name    : GlobalTheory.CtLeviCont.continuous_cA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:46:12.018603+00:00
 -- url     : https://prove2.me/theorems/a0800b09-ee3a-560b-b59c-e2ef82add4ae

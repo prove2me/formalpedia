@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_df.hex_a3.Def_HiddenConvexSO_imageLoop
 -- name    : HiddenConvexSO_imageLoop
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:29:31.38619+00:00
 -- url     : https://prove2.me/theorems/dfa380fa-1935-4638-8d53-30d98c30fdb4
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_01.hex_05.Thm_NCPComm_razborov_unique_disjointness
 -- name    : NCPComm.razborov_unique_disjointness
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:02:36.625189+00:00
 -- url     : https://prove2.me/theorems/010555f6-1580-48c5-8a71-695206ae110c
 -- title:

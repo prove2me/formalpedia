@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d7.hex_52.Def_OnlineWass_IsFluidPlan
 -- name    : OnlineWass_IsFluidPlan
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:16:49.774992+00:00
 -- url     : https://prove2.me/theorems/d7520891-44db-4e17-aec6-93fe3a75e868
 -- title:

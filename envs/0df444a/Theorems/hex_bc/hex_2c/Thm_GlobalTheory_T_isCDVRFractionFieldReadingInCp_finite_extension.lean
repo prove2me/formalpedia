@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_2c.Thm_GlobalTheory_T_isCDVRFractionFieldReadingInCp_finite_extension
 -- name    : GlobalTheory.T.isCDVRFractionFieldReadingInCp_finite_extension
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-05T19:11:34.945521+00:00
 -- url     : https://prove2.me/theorems/bc2c4054-1410-5fe6-baa3-a56dba259185

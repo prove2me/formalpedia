@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_b8.hex_cb.Thm_HardyCausaloid_eq27_causaloid_product
 -- name    : HardyCausaloid.eq27_causaloid_product
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T17:19:40.703721+00:00
 -- url     : https://prove2.me/theorems/b8cb66cf-4732-4496-bac1-8968ec3444b0
 -- title:

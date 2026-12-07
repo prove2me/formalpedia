@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_cd.hex_ce.Thm_SingleInteraction_Supplement_theorem_74
 -- name    : SingleInteraction.Supplement.theorem_74
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T06:13:37.2622+00:00
 -- url     : https://prove2.me/theorems/cdce84d8-45bf-43f1-8e91-81442a31a397
 -- title:

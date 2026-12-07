@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_22.hex_7a.Def_AgnosticTNS_leafBranching
 -- name    : AgnosticTNS_leafBranching
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T16:33:21.875234+00:00
 -- url     : https://prove2.me/theorems/227af83a-e125-4b76-9b05-359f059b3c71
 -- title:

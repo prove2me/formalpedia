@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_8c.Thm_GlobalTheory_QuantumMinorCharts_qminor_adj
 -- name    : GlobalTheory.QuantumMinorCharts.qminor_adj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-05T20:46:11.669885+00:00
 -- url     : https://prove2.me/theorems/be8c39e5-3d4a-5bbe-9c4c-d401d1fa6590

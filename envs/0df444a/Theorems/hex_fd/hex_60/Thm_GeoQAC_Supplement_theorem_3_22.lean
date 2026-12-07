@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_fd.hex_60.Thm_GeoQAC_Supplement_theorem_3_22
 -- name    : GeoQAC.Supplement.theorem_3_22
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T05:25:21.697211+00:00
 -- url     : https://prove2.me/theorems/fd6022e3-e905-4c37-8e73-c258b0b02369
 -- title:

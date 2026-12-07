@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_7d.Thm_GlobalTheory_SobClass_evI_zero
 -- name    : GlobalTheory.SobClass.evI_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:13:50.845533+00:00
 -- url     : https://prove2.me/theorems/617d5655-3037-5ebb-934c-59146d424c6b

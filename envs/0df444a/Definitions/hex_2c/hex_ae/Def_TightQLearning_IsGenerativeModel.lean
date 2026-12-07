@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_2c.hex_ae.Def_TightQLearning_IsGenerativeModel
 -- name    : TightQLearning_IsGenerativeModel
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:30:45.932988+00:00
 -- url     : https://prove2.me/theorems/2cae2671-8d58-4d4b-87da-16a68146befd
 -- title:

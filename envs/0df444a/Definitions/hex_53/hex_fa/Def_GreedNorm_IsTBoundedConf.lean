@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_53.hex_fa.Def_GreedNorm_IsTBoundedConf
 -- name    : GreedNorm_IsTBoundedConf
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T21:44:34.976314+00:00
 -- url     : https://prove2.me/theorems/53fa66a3-dee5-4aaf-a6a8-102139580b78
 -- title:

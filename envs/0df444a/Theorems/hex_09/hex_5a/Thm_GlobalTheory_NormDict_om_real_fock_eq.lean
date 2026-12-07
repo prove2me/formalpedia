@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_5a.Thm_GlobalTheory_NormDict_om_real_fock_eq
 -- name    : GlobalTheory.NormDict.om_real_fock_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:51:02.770559+00:00
 -- url     : https://prove2.me/theorems/095a422b-810b-5e64-8d4b-eefa8884b117

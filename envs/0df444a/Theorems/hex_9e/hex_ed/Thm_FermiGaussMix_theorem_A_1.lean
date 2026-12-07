@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_9e.hex_ed.Thm_FermiGaussMix_theorem_A_1
 -- name    : FermiGaussMix.theorem_A_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:02:00.430866+00:00
 -- url     : https://prove2.me/theorems/9eedd1c4-cd94-4537-9d12-6bdd3e64093b
 -- title:

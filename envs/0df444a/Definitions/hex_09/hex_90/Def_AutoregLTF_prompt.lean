@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_09.hex_90.Def_AutoregLTF_prompt
 -- name    : AutoregLTF_prompt
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:54:19.073206+00:00
 -- url     : https://prove2.me/theorems/09907333-9648-4b05-839d-692bdaee2cad
 -- title:

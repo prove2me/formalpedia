@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ae.hex_62.Thm_StreamColour_lemma_5_4
 -- name    : StreamColour.lemma_5_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T07:53:49.990093+00:00
 -- url     : https://prove2.me/theorems/ae624097-2153-4d38-abb7-e3ec28445c9a
 -- title:

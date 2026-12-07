@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_b5.hex_7c.Thm_ErasureQTanner_local_codes_exist
 -- name    : ErasureQTanner.local_codes_exist
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:08:01.393588+00:00
 -- url     : https://prove2.me/theorems/b57c26dd-4df2-4627-805b-b5420826add5
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_b3.hex_d7.Thm_ByzSigT_claim_4_25
 -- name    : ByzSigT.claim_4_25
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:01:39.517263+00:00
 -- url     : https://prove2.me/theorems/b3d73540-2e14-401f-b44a-dce89a228cc7
 -- title:

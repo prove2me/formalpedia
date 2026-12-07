@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_f8.hex_b3.Thm_SchmidtKPos_schmidtClass_convex_compact
 -- name    : SchmidtKPos.schmidtClass_convex_compact
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:50:20.164915+00:00
 -- url     : https://prove2.me/theorems/f8b3eaa3-86da-482b-b4d0-a3d3be98e4fa
 -- title:

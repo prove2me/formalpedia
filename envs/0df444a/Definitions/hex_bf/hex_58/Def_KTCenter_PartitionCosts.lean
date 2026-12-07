@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_bf.hex_58.Def_KTCenter_PartitionCosts
 -- name    : KTCenter_PartitionCosts
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T11:29:18.982248+00:00
 -- url     : https://prove2.me/theorems/bf5800f9-31fa-45d2-804c-016d32fde28c
 -- title:

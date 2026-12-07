@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_6e.Thm_PositivityTheory_ThKCT_Ad_slice_core
 -- name    : PositivityTheory.ThKCT.Ad.slice_core
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T04:36:36.29548+00:00
 -- url     : https://prove2.me/theorems/ba6e7d7e-3d3c-5d91-a651-f6e3d64a1ba1

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_1c.hex_01.Def_RvsCert_Race
 -- name    : RvsCert_Race
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-12T06:38:19.449822+00:00
 -- url     : https://prove2.me/theorems/1c016c0b-769e-4476-92a2-2228ec073921
 -- title:

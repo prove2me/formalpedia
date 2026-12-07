@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ab.hex_fe.Def_AndOrSched_LP5Optimal
 -- name    : AndOrSched_LP5Optimal
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:31:47.10442+00:00
 -- url     : https://prove2.me/theorems/abfe82c5-ade5-43fd-9726-1ba38268c9bd
 -- title:

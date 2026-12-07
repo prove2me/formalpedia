@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_6a.hex_f7.Def_GeomDRSub_queryPt
 -- name    : GeomDRSub_queryPt
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:14:25.68886+00:00
 -- url     : https://prove2.me/theorems/6af7f88d-09cf-4484-a252-578d25a8c1a3
 -- title:

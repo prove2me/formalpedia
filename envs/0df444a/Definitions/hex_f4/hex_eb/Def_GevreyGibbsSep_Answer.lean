@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f4.hex_eb.Def_GevreyGibbsSep_Answer
 -- name    : GevreyGibbsSep_Answer
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T16:34:48.848317+00:00
 -- url     : https://prove2.me/theorems/f4ebfaa8-e829-4530-9157-0dcfd5c6c077
 -- title:

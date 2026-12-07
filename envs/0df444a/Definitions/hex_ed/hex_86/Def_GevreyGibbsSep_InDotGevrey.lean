@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ed.hex_86.Def_GevreyGibbsSep_InDotGevrey
 -- name    : GevreyGibbsSep_InDotGevrey
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T16:37:19.338607+00:00
 -- url     : https://prove2.me/theorems/ed86c7f2-141f-4642-a590-ffe07ab824d4
 -- title:

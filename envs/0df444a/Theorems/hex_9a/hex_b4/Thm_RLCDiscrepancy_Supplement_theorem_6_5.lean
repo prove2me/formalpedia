@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_9a.hex_b4.Thm_RLCDiscrepancy_Supplement_theorem_6_5
 -- name    : RLCDiscrepancy.Supplement.theorem_6_5
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T03:54:10.033371+00:00
 -- url     : https://prove2.me/theorems/9ab480c6-42b8-41fa-9718-6c3440d878d6
 -- title:

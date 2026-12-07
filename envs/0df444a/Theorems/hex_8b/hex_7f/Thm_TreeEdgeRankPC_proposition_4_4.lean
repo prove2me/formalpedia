@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_8b.hex_7f.Thm_TreeEdgeRankPC_proposition_4_4
 -- name    : TreeEdgeRankPC.proposition_4_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T06:35:38.261756+00:00
 -- url     : https://prove2.me/theorems/8b7fcd39-f40a-41a9-aa9d-58de3e019b71
 -- title:

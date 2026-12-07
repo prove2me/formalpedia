@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_15.Thm_UpperTheory_V_Lit_JL_dsAll
 -- name    : UpperTheory.V.Lit.JL.dsAll
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:43:07.01688+00:00
 -- url     : https://prove2.me/theorems/59157f29-f991-5a6a-8caa-1a375d29ee3b

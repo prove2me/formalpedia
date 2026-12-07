@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9d.hex_9a.Def_ModFormPIR_Supplement_Track1Exponent
 -- name    : ModFormPIR_Supplement_Track1Exponent
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T06:46:50.658203+00:00
 -- url     : https://prove2.me/theorems/9d9ad139-d11c-4333-9046-8e7de39c7401
 -- title:

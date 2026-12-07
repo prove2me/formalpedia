@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_51.hex_9f.Thm_MWMSLagrange_expected_excess_bound
 -- name    : MWMSLagrange.expected_excess_bound
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:03:58.231193+00:00
 -- url     : https://prove2.me/theorems/519fec0a-909a-4c13-8485-513da052cbcf
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_50.hex_ac.Def_ProxGapTight_relDist
 -- name    : ProxGapTight_relDist
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T07:47:37.548629+00:00
 -- url     : https://prove2.me/theorems/50ac4b8a-b49f-4b59-a9b9-342c1618cffa
 -- title:

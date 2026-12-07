@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_d4.hex_9a.Thm_OptTwoSrcExt_Supplement_theorem_3_22
 -- name    : OptTwoSrcExt.Supplement.theorem_3_22
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T08:38:53.243648+00:00
 -- url     : https://prove2.me/theorems/d49a9a87-ef35-44e8-b7c0-e5f7dc4486af
 -- title:

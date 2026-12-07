@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_f8.Thm_GroundTheory_Automorphic_GJStandardL_exists_sphericalIntegrable
 -- name    : GroundTheory.Automorphic.GJStandardL.exists_sphericalIntegrable
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-05T19:11:27.822197+00:00
 -- url     : https://prove2.me/theorems/97f8464f-4038-571c-b732-4b6f2e170ae9

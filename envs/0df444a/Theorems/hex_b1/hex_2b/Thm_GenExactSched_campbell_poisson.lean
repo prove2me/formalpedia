@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_b1.hex_2b.Thm_GenExactSched_campbell_poisson
 -- name    : GenExactSched.campbell_poisson
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:44:54.684+00:00
 -- url     : https://prove2.me/theorems/b12b8a59-2c33-4759-bfef-10f49a5d6948
 -- title:

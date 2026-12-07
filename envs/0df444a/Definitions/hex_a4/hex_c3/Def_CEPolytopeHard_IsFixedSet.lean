@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a4.hex_c3.Def_CEPolytopeHard_IsFixedSet
 -- name    : CEPolytopeHard_IsFixedSet
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T17:16:39.589554+00:00
 -- url     : https://prove2.me/theorems/a4c3d3cb-04d6-4124-bb87-5d4a043df54e
 -- title:

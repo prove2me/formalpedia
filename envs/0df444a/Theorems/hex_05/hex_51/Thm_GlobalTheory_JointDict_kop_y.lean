@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_51.Thm_GlobalTheory_JointDict_kop_y
 -- name    : GlobalTheory.JointDict.kop_y
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:43:55.628213+00:00
 -- url     : https://prove2.me/theorems/0551f0d3-1b35-5f90-9360-006d07370e9e

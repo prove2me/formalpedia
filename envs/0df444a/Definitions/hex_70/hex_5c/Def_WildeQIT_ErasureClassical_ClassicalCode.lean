@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_70.hex_5c.Def_WildeQIT_ErasureClassical_ClassicalCode
 -- name    : WildeQIT_ErasureClassical_ClassicalCode
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T18:35:57.544241+00:00
 -- url     : https://prove2.me/theorems/705c41bf-7a6f-4d01-b155-5a44829c8192
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_44.Thm_GlobalTheory_CompanionTheory_LkShuffle2_sum_castLE_eq
 -- name    : GlobalTheory.CompanionTheory.LkShuffle2.sum_castLE_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:27:03.913917+00:00
 -- url     : https://prove2.me/theorems/9044abe0-8ea6-5a38-aa49-f908a3076b98

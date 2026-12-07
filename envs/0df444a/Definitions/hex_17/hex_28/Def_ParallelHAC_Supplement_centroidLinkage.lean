@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_17.hex_28.Def_ParallelHAC_Supplement_centroidLinkage
 -- name    : ParallelHAC_Supplement_centroidLinkage
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T00:30:29.680098+00:00
 -- url     : https://prove2.me/theorems/17280e74-1d7d-4ddf-9633-c6513ebb4050
 -- title:

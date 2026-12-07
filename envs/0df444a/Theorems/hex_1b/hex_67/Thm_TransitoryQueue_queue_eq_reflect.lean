@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_1b.hex_67.Thm_TransitoryQueue_queue_eq_reflect
 -- name    : TransitoryQueue.queue_eq_reflect
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:04:32.179635+00:00
 -- url     : https://prove2.me/theorems/1b67d6e0-6eb9-4e47-96cc-38d2f853618f
 -- title:

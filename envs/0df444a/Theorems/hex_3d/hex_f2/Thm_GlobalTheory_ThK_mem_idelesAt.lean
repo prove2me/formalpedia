@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_f2.Thm_GlobalTheory_ThK_mem_idelesAt
 -- name    : GlobalTheory.ThK.mem_idelesAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:25:31.205534+00:00
 -- url     : https://prove2.me/theorems/3df271c6-b4e0-57fa-b54d-ce36696fd55e

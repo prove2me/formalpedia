@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b5.hex_71.Def_CombOpt_TutteBerge_Multigraph_IsMaximumMatching
 -- name    : CombOpt_TutteBerge_Multigraph_IsMaximumMatching
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:05:05.807982+00:00
 -- url     : https://prove2.me/theorems/b57177cb-95b6-424e-9aa1-5d72c4e95a65
 -- title:

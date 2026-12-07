@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_de.hex_e0.Thm_WindowedMatching_theorem_3_3
 -- name    : WindowedMatching.theorem_3_3
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:27:43.842009+00:00
 -- url     : https://prove2.me/theorems/dee01d38-b7f5-4ec2-aa2a-d9f78fc79a84
 -- title:

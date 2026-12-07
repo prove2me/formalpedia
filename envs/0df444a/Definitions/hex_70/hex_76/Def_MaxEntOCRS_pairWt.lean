@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_70.hex_76.Def_MaxEntOCRS_pairWt
 -- name    : MaxEntOCRS_pairWt
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:30:24.072874+00:00
 -- url     : https://prove2.me/theorems/70760d33-05b7-4799-b149-709acb208f7e
 -- title:

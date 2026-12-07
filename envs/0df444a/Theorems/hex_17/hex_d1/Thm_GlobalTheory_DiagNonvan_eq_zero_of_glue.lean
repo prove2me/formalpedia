@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_d1.Thm_GlobalTheory_DiagNonvan_eq_zero_of_glue
 -- name    : GlobalTheory.DiagNonvan.eq_zero_of_glue
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:32:18.333222+00:00
 -- url     : https://prove2.me/theorems/17d14fb0-8f12-5ad1-92d7-48623377918c

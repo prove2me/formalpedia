@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c4.hex_31.Def_SmoothedNash_IsSupportOrder
 -- name    : SmoothedNash_IsSupportOrder
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:47:44.892421+00:00
 -- url     : https://prove2.me/theorems/c4310184-e4f6-408c-b3ef-b845fabaf794
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_1f.Thm_GlobalTheory_T_orbital_sign_almost_everywhere
 -- name    : GlobalTheory.T.orbital_sign_almost_everywhere
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T07:27:30.627058+00:00
 -- url     : https://prove2.me/theorems/9d1f394b-f88e-57e0-aafe-36c58e4cda1f

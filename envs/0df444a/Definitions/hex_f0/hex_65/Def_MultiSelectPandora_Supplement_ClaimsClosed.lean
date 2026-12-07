@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f0.hex_65.Def_MultiSelectPandora_Supplement_ClaimsClosed
 -- name    : MultiSelectPandora_Supplement_ClaimsClosed
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T00:32:12.161905+00:00
 -- url     : https://prove2.me/theorems/f065f9f6-fc64-4686-82b0-60baa275346a
 -- title:

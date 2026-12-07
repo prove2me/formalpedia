@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_40.Thm_GlobalTheory_SplitDblGen_inlD_mem_closure_split
 -- name    : GlobalTheory.SplitDblGen.inlD_mem_closure_split
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T06:39:26.090892+00:00
 -- url     : https://prove2.me/theorems/5e404dda-567f-5594-a401-204a868b7365

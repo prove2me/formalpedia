@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_22.hex_39.Def_AKNMixed_FQP_unitaryGate
 -- name    : AKNMixed_FQP_unitaryGate
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T03:16:50.514706+00:00
 -- url     : https://prove2.me/theorems/2239963e-f3ef-4dac-a247-7a4923bdc032
 -- title:

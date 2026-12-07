@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d5.hex_76.Def_TimeSpaceMA_lambdaForm
 -- name    : TimeSpaceMA_lambdaForm
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:56:08.23429+00:00
 -- url     : https://prove2.me/theorems/d5764d4c-7c21-4db2-a896-d034a48252c2
 -- title:

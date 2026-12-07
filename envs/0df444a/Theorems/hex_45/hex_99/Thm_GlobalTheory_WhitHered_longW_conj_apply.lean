@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_99.Thm_GlobalTheory_WhitHered_longW_conj_apply
 -- name    : GlobalTheory.WhitHered.longW_conj_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:23:30.193331+00:00
 -- url     : https://prove2.me/theorems/4599c6bd-0a09-5b8e-a07d-fdfe96ca4c28

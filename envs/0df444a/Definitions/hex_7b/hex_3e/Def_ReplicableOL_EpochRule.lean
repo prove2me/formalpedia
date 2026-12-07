@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7b.hex_3e.Def_ReplicableOL_EpochRule
 -- name    : ReplicableOL_EpochRule
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T05:45:19.6826+00:00
 -- url     : https://prove2.me/theorems/7b3eaa3c-f0a8-48ac-9e26-64402c0d64b7
 -- title:

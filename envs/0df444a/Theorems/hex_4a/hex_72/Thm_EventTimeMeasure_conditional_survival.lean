@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_4a.hex_72.Thm_EventTimeMeasure_conditional_survival
 -- name    : EventTimeMeasure.conditional_survival
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T20:25:16.711982+00:00
 -- url     : https://prove2.me/theorems/4a720f95-2590-4081-a80d-552a5a6295e4
 -- title:

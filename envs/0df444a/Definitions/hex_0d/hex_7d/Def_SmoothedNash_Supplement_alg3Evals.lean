@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0d.hex_7d.Def_SmoothedNash_Supplement_alg3Evals
 -- name    : SmoothedNash_Supplement_alg3Evals
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T23:01:03.558545+00:00
 -- url     : https://prove2.me/theorems/0d7d37c1-40fe-4a1e-99d2-6e9c0d405d18
 -- title:

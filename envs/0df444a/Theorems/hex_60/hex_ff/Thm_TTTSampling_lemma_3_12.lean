@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_60.hex_ff.Thm_TTTSampling_lemma_3_12
 -- name    : TTTSampling.lemma_3_12
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:42:37.136634+00:00
 -- url     : https://prove2.me/theorems/60ffeaf8-d01b-43a9-ae15-44dd429f9647
 -- title:

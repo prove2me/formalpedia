@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c6.hex_f9.Thm_OnlineGND_ineq_16
 -- name    : OnlineGND.ineq_16
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:21:01.336247+00:00
 -- url     : https://prove2.me/theorems/c6f9a6a2-cf1c-4e47-801a-3480a6172181
 -- title:

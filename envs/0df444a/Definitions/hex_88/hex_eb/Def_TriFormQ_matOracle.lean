@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_88.hex_eb.Def_TriFormQ_matOracle
 -- name    : TriFormQ_matOracle
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T21:45:37.508437+00:00
 -- url     : https://prove2.me/theorems/88eb2829-65e9-4cd2-91db-7d05970d3b29
 -- title:

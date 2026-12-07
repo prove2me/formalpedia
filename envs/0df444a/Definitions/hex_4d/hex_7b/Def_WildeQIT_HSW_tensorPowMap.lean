@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4d.hex_7b.Def_WildeQIT_HSW_tensorPowMap
 -- name    : WildeQIT_HSW_tensorPowMap
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T19:12:02.729763+00:00
 -- url     : https://prove2.me/theorems/4d7b17ee-2dc7-4c16-a99b-38bfa4567de3
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_e7.hex_94.Thm_KawasakiSOS_Threshold_sharp_threshold_at_five
 -- name    : KawasakiSOS.Threshold.sharp_threshold_at_five
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T21:06:55.7051+00:00
 -- url     : https://prove2.me/theorems/e7946823-6924-4b25-a437-b4d3a9ea1468
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9d.hex_2b.Def_VAS5Reach_supNorm
 -- name    : VAS5Reach_supNorm
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T22:25:38.678559+00:00
 -- url     : https://prove2.me/theorems/9d2b8f50-6c7a-4829-af28-e0c576a5f4b4
 -- title:

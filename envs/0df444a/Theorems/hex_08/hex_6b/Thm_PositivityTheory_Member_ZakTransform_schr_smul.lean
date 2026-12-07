@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_6b.Thm_PositivityTheory_Member_ZakTransform_schr_smul
 -- name    : PositivityTheory.Member.ZakTransform.schr_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:40:07.106329+00:00
 -- url     : https://prove2.me/theorems/086ba77a-38f8-5e14-ad4d-b940f9046653

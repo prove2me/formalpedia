@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_2d.hex_99.Def_GradedReserve_Supplement_payoffAgainst
 -- name    : GradedReserve_Supplement_payoffAgainst
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T03:34:56.994365+00:00
 -- url     : https://prove2.me/theorems/2d99dbbf-539f-46bb-a3c6-37b6a599f987
 -- title:

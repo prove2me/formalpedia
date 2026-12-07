@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_fb.Thm_P2M_PositivityTheory_AdelicQuotientData_TransformEmbeddingBlocks_pT_succ__32c515c74d6a
 -- name    : P2M_PositivityTheory_AdelicQuotientData_TransformEmbeddingBlocks_pT_succ__32c515c74d6a
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:25:33.867794+00:00
 -- url     : https://prove2.me/theorems/47fbf5be-5faa-54ac-8325-28733c1e5118

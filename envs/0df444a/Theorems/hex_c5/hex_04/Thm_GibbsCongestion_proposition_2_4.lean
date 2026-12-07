@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c5.hex_04.Thm_GibbsCongestion_proposition_2_4
 -- name    : GibbsCongestion.proposition_2_4
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T12:02:14.376575+00:00
 -- url     : https://prove2.me/theorems/c50489fc-34f3-4680-8548-5c864b8ecc4e
 -- title:

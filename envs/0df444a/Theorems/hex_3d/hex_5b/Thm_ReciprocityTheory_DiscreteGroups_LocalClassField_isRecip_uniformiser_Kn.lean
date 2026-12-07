@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_5b.Thm_ReciprocityTheory_DiscreteGroups_LocalClassField_isRecip_uniformiser_Kn
 -- name    : ReciprocityTheory.DiscreteGroups.LocalClassField.isRecip_uniformiser_Kn
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:36:22.010423+00:00
 -- url     : https://prove2.me/theorems/3d5b231c-869e-51de-8ac9-a8618b29adf4

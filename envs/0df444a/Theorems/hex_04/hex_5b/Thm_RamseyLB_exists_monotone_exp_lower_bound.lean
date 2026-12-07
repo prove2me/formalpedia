@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_5b.Thm_RamseyLB_exists_monotone_exp_lower_bound
 -- name    : RamseyLB.exists_monotone_exp_lower_bound
--- status  : Open
+-- status  : Proved
 -- author  : @LG
 -- created : 2026-12-04T22:47:59.915735+00:00
 -- url     : https://prove2.me/theorems/045bf712-12c0-59ca-93a8-ef2e040736a4

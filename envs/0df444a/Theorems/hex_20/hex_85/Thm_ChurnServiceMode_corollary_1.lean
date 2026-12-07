@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_20.hex_85.Thm_ChurnServiceMode_corollary_1
 -- name    : ChurnServiceMode.corollary_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:53:54.067564+00:00
 -- url     : https://prove2.me/theorems/208514fd-8d1b-4612-b07c-9c4e07c88e8a
 -- title:

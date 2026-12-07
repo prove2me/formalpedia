@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_61.hex_0b.Def_AgnosticTNS_opNorm
 -- name    : AgnosticTNS_opNorm
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T16:33:12.509605+00:00
 -- url     : https://prove2.me/theorems/610b43cb-586c-4b63-83e0-5d38a22a0ebe
 -- title:

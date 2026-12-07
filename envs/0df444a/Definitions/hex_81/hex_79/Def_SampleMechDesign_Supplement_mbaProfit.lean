@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_81.hex_79.Def_SampleMechDesign_Supplement_mbaProfit
 -- name    : SampleMechDesign_Supplement_mbaProfit
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-26T22:46:34.504559+00:00
 -- url     : https://prove2.me/theorems/817919fa-8dcd-50ee-a585-be9273c31b88
 -- title:

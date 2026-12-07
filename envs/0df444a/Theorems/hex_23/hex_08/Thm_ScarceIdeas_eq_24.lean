@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_23.hex_08.Thm_ScarceIdeas_eq_24
 -- name    : ScarceIdeas.eq_24
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:17:52.676+00:00
 -- url     : https://prove2.me/theorems/2308ffd3-7bea-458d-b4b8-a9b09ec88dcc
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_26.hex_bb.Def_MatchVec3_minEntropy
 -- name    : MatchVec3_minEntropy
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:40:52.940213+00:00
 -- url     : https://prove2.me/theorems/26bb7009-a31d-479d-8581-57976185b4c5
 -- title:

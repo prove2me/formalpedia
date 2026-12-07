@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_51.hex_1a.Def_ROGCones_IsExtremeRay
 -- name    : ROGCones_IsExtremeRay
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T20:20:10.234638+00:00
 -- url     : https://prove2.me/theorems/511a4244-f54d-41b6-a1a4-613ba62b421c
 -- title:

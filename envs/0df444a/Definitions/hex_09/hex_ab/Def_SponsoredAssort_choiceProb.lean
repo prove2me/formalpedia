@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_09.hex_ab.Def_SponsoredAssort_choiceProb
 -- name    : SponsoredAssort_choiceProb
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:50:00.656592+00:00
 -- url     : https://prove2.me/theorems/09ab2def-cf61-4dbf-b932-fd335d54de7e
 -- title:

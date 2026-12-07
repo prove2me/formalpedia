@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7d.hex_3f.Def_ReplicableOL_betaL
 -- name    : ReplicableOL_betaL
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T05:44:33.078731+00:00
 -- url     : https://prove2.me/theorems/7d3f6c53-be8f-434e-ad99-1317ea2b6802
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_8b.hex_e6.Def_QCSepTotal_PartialFn
 -- name    : QCSepTotal_PartialFn
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T08:29:28.983196+00:00
 -- url     : https://prove2.me/theorems/8be6ec50-2168-4c68-95a6-52198db463a7
 -- title:

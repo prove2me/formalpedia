@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c1.hex_dc.Def_QMAPlusGap_symProj
 -- name    : QMAPlusGap_symProj
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T04:05:56.620851+00:00
 -- url     : https://prove2.me/theorems/c1dc4534-87d6-44fc-a349-b700220042a0
 -- title:

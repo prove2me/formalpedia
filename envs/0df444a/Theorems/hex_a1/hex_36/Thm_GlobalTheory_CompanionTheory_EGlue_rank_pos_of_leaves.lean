@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_36.Thm_GlobalTheory_CompanionTheory_EGlue_rank_pos_of_leaves
 -- name    : GlobalTheory.CompanionTheory.EGlue.rank_pos_of_leaves
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:27:11.755616+00:00
 -- url     : https://prove2.me/theorems/a136e089-905d-5e2a-b366-eaacfc6d3936

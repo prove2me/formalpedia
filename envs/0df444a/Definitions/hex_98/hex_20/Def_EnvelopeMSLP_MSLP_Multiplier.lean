@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_98.hex_20.Def_EnvelopeMSLP_MSLP_Multiplier
 -- name    : EnvelopeMSLP_MSLP_Multiplier
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:26:27.477408+00:00
 -- url     : https://prove2.me/theorems/9820f667-91b1-4679-a260-fac26b729107
 -- title:

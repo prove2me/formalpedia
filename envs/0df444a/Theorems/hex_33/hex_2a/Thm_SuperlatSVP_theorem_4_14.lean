@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_33.hex_2a.Thm_SuperlatSVP_theorem_4_14
 -- name    : SuperlatSVP.theorem_4_14
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T21:45:22.026046+00:00
 -- url     : https://prove2.me/theorems/332a10bf-3a30-48d1-bcc8-443407c326e3
 -- title:

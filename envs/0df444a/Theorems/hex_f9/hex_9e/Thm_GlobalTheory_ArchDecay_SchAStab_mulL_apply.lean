@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_9e.Thm_GlobalTheory_ArchDecay_SchAStab_mulL_apply
 -- name    : GlobalTheory.ArchDecay.SchAStab.mulL_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:19:55.961414+00:00
 -- url     : https://prove2.me/theorems/f99eb442-909a-584a-8c7c-aac963281a66

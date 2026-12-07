@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_29.hex_63.Def_PersuadeFly_iidEventProb
 -- name    : PersuadeFly_iidEventProb
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:28:13.826116+00:00
 -- url     : https://prove2.me/theorems/2963d0b8-95c2-4ba8-87cc-42b1185806d1
 -- title:

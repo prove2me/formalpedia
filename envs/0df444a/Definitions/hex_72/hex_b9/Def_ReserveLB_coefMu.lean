@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_72.hex_b9.Def_ReserveLB_coefMu
 -- name    : ReserveLB_coefMu
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:30:55.953047+00:00
 -- url     : https://prove2.me/theorems/72b9267a-f0ca-46fe-a3d4-a07b63516a28
 -- title:

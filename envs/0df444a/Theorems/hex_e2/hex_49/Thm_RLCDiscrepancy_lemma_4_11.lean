@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_e2.hex_49.Thm_RLCDiscrepancy_lemma_4_11
 -- name    : RLCDiscrepancy.lemma_4_11
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:53:24.494272+00:00
 -- url     : https://prove2.me/theorems/e2497713-9a74-4c07-9c90-6c0c7ecab347
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_32.hex_52.Def_RandPurIso_Completion_Supplement_hiddenDilation
 -- name    : RandPurIso_Completion_Supplement_hiddenDilation
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T05:50:36.191525+00:00
 -- url     : https://prove2.me/theorems/3252ff6a-5d7b-40e3-b3aa-c55b8b1f8bc7
 -- title:

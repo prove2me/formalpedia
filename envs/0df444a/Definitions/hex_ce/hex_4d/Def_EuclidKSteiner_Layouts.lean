@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ce.hex_4d.Def_EuclidKSteiner_Layouts
 -- name    : EuclidKSteiner_Layouts
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:18:37.448718+00:00
 -- url     : https://prove2.me/theorems/ce4d8cfe-5c15-4585-90ae-9bca89c57a4f
 -- title:

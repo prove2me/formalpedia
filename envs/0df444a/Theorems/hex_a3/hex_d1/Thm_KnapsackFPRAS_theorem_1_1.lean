@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_a3.hex_d1.Thm_KnapsackFPRAS_theorem_1_1
 -- name    : KnapsackFPRAS.theorem_1_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T08:39:53.262262+00:00
 -- url     : https://prove2.me/theorems/a3d10592-8285-4f12-a716-2fc938da85f6
 -- title:

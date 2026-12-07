@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_81.Thm_GlobalTheory_ThK_partInf_of_at
 -- name    : GlobalTheory.ThK.partInf_of_at
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:24:14.564008+00:00
 -- url     : https://prove2.me/theorems/ef819d3b-15f8-5792-a85b-9a2d096debd4

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_89.Thm_GlobalTheory_ThK_UnipDom_PlaneMat_eq_zero_of_cartan
 -- name    : GlobalTheory.ThK.UnipDom.PlaneMat.eq_zero_of_cartan
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:13:29.061603+00:00
 -- url     : https://prove2.me/theorems/3589fbf6-717f-50c9-b7ac-851fb2e9c465

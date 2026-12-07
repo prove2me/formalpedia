@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d5.hex_40.Def_PolySphereLP_tensorAct
 -- name    : PolySphereLP_tensorAct
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:57:24.11504+00:00
 -- url     : https://prove2.me/theorems/d540b8ca-6f8f-4885-a649-ad91fcd383a8
 -- title:

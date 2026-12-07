@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_e4.hex_9a.Thm_PersuadeFly_lemma_2
 -- name    : PersuadeFly.lemma_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:32:39.721885+00:00
 -- url     : https://prove2.me/theorems/e49afc46-343b-41bd-ad95-5005e6fc147f
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_54.hex_4c.Thm_InfoShareH2_theorem_1
 -- name    : InfoShareH2.theorem_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:28:52.377806+00:00
 -- url     : https://prove2.me/theorems/544c97ae-ca74-410e-9db4-a4c2d10dcc56
 -- title:

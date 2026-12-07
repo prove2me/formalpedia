@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_68.hex_63.Thm_ShallowSym_moduli_choice
 -- name    : ShallowSym.moduli_choice
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:59:16.806501+00:00
 -- url     : https://prove2.me/theorems/6863a971-9745-488d-9059-87c49bd4e211
 -- title:

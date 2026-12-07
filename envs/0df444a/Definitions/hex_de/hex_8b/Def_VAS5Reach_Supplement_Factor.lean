@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_de.hex_8b.Def_VAS5Reach_Supplement_Factor
 -- name    : VAS5Reach_Supplement_Factor
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T02:49:16.413608+00:00
 -- url     : https://prove2.me/theorems/de8b87ca-6e14-48bf-b255-09beac9a56b7
 -- title:

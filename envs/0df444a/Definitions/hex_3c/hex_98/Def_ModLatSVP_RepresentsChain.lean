@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3c.hex_98.Def_ModLatSVP_RepresentsChain
 -- name    : ModLatSVP_RepresentsChain
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T12:12:32.467309+00:00
 -- url     : https://prove2.me/theorems/3c9860a8-f3e9-4ef9-a61c-1951542f94e4
 -- title:

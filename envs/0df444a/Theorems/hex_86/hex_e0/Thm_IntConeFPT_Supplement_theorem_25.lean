@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_86.hex_e0.Thm_IntConeFPT_Supplement_theorem_25
 -- name    : IntConeFPT.Supplement.theorem_25
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T07:26:13.121981+00:00
 -- url     : https://prove2.me/theorems/86e01f57-c8f0-4f7a-8650-2a266b93091d
 -- title:

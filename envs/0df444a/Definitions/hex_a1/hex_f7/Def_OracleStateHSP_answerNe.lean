@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a1.hex_f7.Def_OracleStateHSP_answerNe
 -- name    : OracleStateHSP_answerNe
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T11:28:17.414234+00:00
 -- url     : https://prove2.me/theorems/a1f79fd0-78e2-40b2-b3c5-a7ca4d617ea9
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_39.hex_c7.Def_MultiIssueMediation_UnanimousStep
 -- name    : MultiIssueMediation_UnanimousStep
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:19:11.509205+00:00
 -- url     : https://prove2.me/theorems/39c7c2bf-ed87-4e90-9f6a-647f2acbfe31
 -- title:

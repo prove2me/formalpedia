@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d0.hex_48.Def_KawasakiSOS_Threshold_wVec
 -- name    : KawasakiSOS_Threshold_wVec
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T21:03:10.228201+00:00
 -- url     : https://prove2.me/theorems/d048c56e-5cac-4ab0-9f86-2f0a5a81b8f9
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_3e.hex_62.Thm_NKtLB_Supplement_theorem_5
 -- name    : NKtLB.Supplement.theorem_5
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T05:38:01.611086+00:00
 -- url     : https://prove2.me/theorems/3e62811d-1a37-427a-b088-c31326153edd
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_43.hex_f8.Def_PLIAG_AssumptionB4
 -- name    : PLIAG_AssumptionB4
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:27:24.341226+00:00
 -- url     : https://prove2.me/theorems/43f8f348-4d85-48bf-b4fa-12b5f40bd8bd
 -- title:

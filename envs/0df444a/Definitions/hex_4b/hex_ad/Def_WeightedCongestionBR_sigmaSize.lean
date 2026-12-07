@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4b.hex_ad.Def_WeightedCongestionBR_sigmaSize
 -- name    : WeightedCongestionBR_sigmaSize
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:17:20.657842+00:00
 -- url     : https://prove2.me/theorems/4bad12da-9e83-4ac3-b5bc-cbde977cad87
 -- title:

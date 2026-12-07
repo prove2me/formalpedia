@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_d9.hex_68.Thm_HomotopyProxVM_lemma_15
 -- name    : HomotopyProxVM.lemma_15
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:36:09.812352+00:00
 -- url     : https://prove2.me/theorems/d9685be2-fc9e-4321-a92f-b066599e74c3
 -- title:

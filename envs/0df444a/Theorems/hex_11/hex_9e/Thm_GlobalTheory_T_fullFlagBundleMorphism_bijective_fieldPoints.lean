@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_9e.Thm_GlobalTheory_T_fullFlagBundleMorphism_bijective_fieldPoints
 -- name    : GlobalTheory.T.fullFlagBundleMorphism_bijective_fieldPoints
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:04:52.938951+00:00
 -- url     : https://prove2.me/theorems/119efbbd-9e1f-5aae-b84a-34ad9218847f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_12.Thm_GlobalTheory_T_every_heckeRow_good_at_goodPointLocalisation
 -- name    : GlobalTheory.T.every_heckeRow_good_at_goodPointLocalisation
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-05T19:10:03.376479+00:00
 -- url     : https://prove2.me/theorems/06125a73-d321-5e93-b57d-ae224dc0a086

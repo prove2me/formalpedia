@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_03.hex_81.Def_MultiSelectPandora_encHist
 -- name    : MultiSelectPandora_encHist
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:03:48.942618+00:00
 -- url     : https://prove2.me/theorems/0381b229-2ef7-4939-9800-2f641e73d449
 -- title:

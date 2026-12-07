@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ed.hex_5a.Def_GuhaBroadcast_bobOutput
 -- name    : GuhaBroadcast_bobOutput
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T15:23:28.590448+00:00
 -- url     : https://prove2.me/theorems/ed5a3e22-b6a2-4358-9705-990aebcb91f8
 -- title:

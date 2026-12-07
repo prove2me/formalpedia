@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_34.hex_b6.Def_SpencerEight_PrefixRun
 -- name    : SpencerEight_PrefixRun
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T11:12:11.495276+00:00
 -- url     : https://prove2.me/theorems/34b65bd8-07ef-4076-b152-7b2156af3da6
 -- title:

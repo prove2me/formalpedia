@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_48.hex_9e.Def_GradedReserve_Supplement_IsRevPreserving
 -- name    : GradedReserve_Supplement_IsRevPreserving
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T03:46:51.283709+00:00
 -- url     : https://prove2.me/theorems/489e1fca-a295-4c9a-ac5b-6937a7755f3a
 -- title:

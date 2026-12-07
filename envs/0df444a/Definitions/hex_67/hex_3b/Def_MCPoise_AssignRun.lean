@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_67.hex_3b.Def_MCPoise_AssignRun
 -- name    : MCPoise_AssignRun
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:32:19.189932+00:00
 -- url     : https://prove2.me/theorems/673bbd9a-d8e0-4e70-a9cc-a2a8f361696f
 -- title:

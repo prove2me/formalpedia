@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_03.Thm_GlobalTheory_T_linearly_independent_frames_open
 -- name    : GlobalTheory.T.linearly_independent_frames_open
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T00:34:38.184298+00:00
 -- url     : https://prove2.me/theorems/aa03333e-7ce6-5872-958a-4afa63684d8f

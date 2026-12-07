@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_8a.Thm_GlobalTheory_CompanionTheory_GunrInert_delta_props
 -- name    : GlobalTheory.CompanionTheory.GunrInert.delta_props
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:25:12.978483+00:00
 -- url     : https://prove2.me/theorems/a88ab543-1947-5c8e-b1df-14fa67348886

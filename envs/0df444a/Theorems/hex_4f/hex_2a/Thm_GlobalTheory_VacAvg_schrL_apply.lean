@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_2a.Thm_GlobalTheory_VacAvg_schrL_apply
 -- name    : GlobalTheory.VacAvg.schrL_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:29:56.18985+00:00
 -- url     : https://prove2.me/theorems/4f2acc8a-718a-5daf-ad77-22ca3d31effa

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_65.hex_80.Thm_MVBlossoms_corollary_4
 -- name    : MVBlossoms.corollary_4
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:45:36.989757+00:00
 -- url     : https://prove2.me/theorems/6580d31f-2e54-4a6e-9563-667fb12f16a0
 -- title:

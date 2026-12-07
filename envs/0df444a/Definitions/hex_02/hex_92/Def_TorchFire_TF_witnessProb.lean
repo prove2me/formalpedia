@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_02.hex_92.Def_TorchFire_TF_witnessProb
 -- name    : TorchFire_TF_witnessProb
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-11T08:47:54.57632+00:00
 -- url     : https://prove2.me/theorems/029245ca-fb61-4673-a1d2-e0d777c85e22
 -- title:

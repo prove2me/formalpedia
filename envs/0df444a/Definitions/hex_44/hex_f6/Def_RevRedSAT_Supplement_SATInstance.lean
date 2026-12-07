@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_44.hex_f6.Def_RevRedSAT_Supplement_SATInstance
 -- name    : RevRedSAT_Supplement_SATInstance
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T10:58:08.908843+00:00
 -- url     : https://prove2.me/theorems/44f66f6c-85dc-408e-9476-482e19bfad9f
 -- title:

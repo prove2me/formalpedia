@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_91.hex_e8.Def_PConeEB_IsUniformHolderianEB
 -- name    : PConeEB_IsUniformHolderianEB
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:31:14.099453+00:00
 -- url     : https://prove2.me/theorems/91e8075c-e44c-4b45-b7b7-7800c2055985
 -- title:

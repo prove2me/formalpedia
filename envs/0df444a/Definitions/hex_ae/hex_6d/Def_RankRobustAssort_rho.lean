@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ae.hex_6d.Def_RankRobustAssort_rho
 -- name    : RankRobustAssort_rho
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:26:19.98423+00:00
 -- url     : https://prove2.me/theorems/ae6d738c-45d8-47fb-937a-6cbe4c0afd19
 -- title:

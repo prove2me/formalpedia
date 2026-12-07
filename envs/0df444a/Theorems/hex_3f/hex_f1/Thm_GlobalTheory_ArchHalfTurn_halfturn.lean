@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_f1.Thm_GlobalTheory_ArchHalfTurn_halfturn
 -- name    : GlobalTheory.ArchHalfTurn.halfturn
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-05T21:07:14.169943+00:00
 -- url     : https://prove2.me/theorems/3ff12484-4973-54ce-9a57-b8f089c0c2e3

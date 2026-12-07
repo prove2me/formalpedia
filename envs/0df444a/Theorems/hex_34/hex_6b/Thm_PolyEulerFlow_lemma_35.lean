@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_34.hex_6b.Thm_PolyEulerFlow_lemma_35
 -- name    : PolyEulerFlow.lemma_35
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T07:22:37.549424+00:00
 -- url     : https://prove2.me/theorems/346b6bf0-6db8-49ff-b184-aa83af2f2bad
 -- title:

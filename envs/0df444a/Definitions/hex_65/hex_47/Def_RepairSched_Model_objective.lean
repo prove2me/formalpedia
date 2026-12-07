@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_65.hex_47.Def_RepairSched_Model_objective
 -- name    : RepairSched_Model_objective
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:48:43.308828+00:00
 -- url     : https://prove2.me/theorems/6547c436-e1a3-4e34-b595-0dc0cebb4731
 -- title:

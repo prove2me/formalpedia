@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_c7.Thm_GlobalTheory_HaarSB_exists_invariant_form
 -- name    : GlobalTheory.HaarSB.exists_invariant_form
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:35:32.943473+00:00
 -- url     : https://prove2.me/theorems/e0c7e2fa-41e1-54d5-b99f-02d7743bc031

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_53.hex_53.Thm_LearnCollude_eq_90
 -- name    : LearnCollude.eq_90
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T14:05:03.034109+00:00
 -- url     : https://prove2.me/theorems/53538793-095d-4689-9279-dfc5ed87aa76
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c3.hex_e4.Def_PrideGuilt_fStar
 -- name    : PrideGuilt_fStar
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T18:55:53.185291+00:00
 -- url     : https://prove2.me/theorems/c3e4b4a6-99de-4dc5-a066-3b470e9981b6
 -- title:

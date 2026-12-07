@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_dc.hex_8d.Def_ConstrSOSP_Gate
 -- name    : ConstrSOSP_Gate
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:57:08.844722+00:00
 -- url     : https://prove2.me/theorems/dc8db569-4f46-45c8-b287-fc221c3314db
 -- title:

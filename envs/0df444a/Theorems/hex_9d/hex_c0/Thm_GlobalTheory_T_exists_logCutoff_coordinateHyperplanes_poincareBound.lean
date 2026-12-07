@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_c0.Thm_GlobalTheory_T_exists_logCutoff_coordinateHyperplanes_poincareBound
 -- name    : GlobalTheory.T.exists_logCutoff_coordinateHyperplanes_poincareBound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:04:46.59625+00:00
 -- url     : https://prove2.me/theorems/9dc00082-4de9-596d-b50b-59365e97db1e

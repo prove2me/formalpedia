@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_37.Thm_PositivityTheory_ThKOwn_KPol_snd_eq_zero
 -- name    : PositivityTheory.ThKOwn.KPol.snd_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:40:30.333974+00:00
 -- url     : https://prove2.me/theorems/c43762ce-0aa2-510e-ac9c-cc5748d0805f

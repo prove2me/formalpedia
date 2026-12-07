@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_8b.hex_40.Def_MayersBC_cheatAccept
 -- name    : MayersBC_cheatAccept
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T15:56:14.538751+00:00
 -- url     : https://prove2.me/theorems/8b40b9f2-329c-483e-b46b-5838c7c95f28
 -- title:

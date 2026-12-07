@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_0f.Thm_GlobalTheory_TanVec_exists_coords_derivs
 -- name    : GlobalTheory.TanVec.exists_coords_derivs
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:12:31.697901+00:00
 -- url     : https://prove2.me/theorems/f60f3c4a-fd62-5194-bf23-2ff2f6ea93b4

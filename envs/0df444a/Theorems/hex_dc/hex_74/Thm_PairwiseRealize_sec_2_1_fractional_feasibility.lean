@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_dc.hex_74.Thm_PairwiseRealize_sec_2_1_fractional_feasibility
 -- name    : PairwiseRealize.sec_2_1_fractional_feasibility
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:55:54.967179+00:00
 -- url     : https://prove2.me/theorems/dc746a8b-d760-49e8-9921-13877d5a0d5a
 -- title:

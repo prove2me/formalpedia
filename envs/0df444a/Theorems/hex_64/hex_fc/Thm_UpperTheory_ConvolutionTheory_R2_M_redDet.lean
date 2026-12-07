@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_fc.Thm_UpperTheory_ConvolutionTheory_R2_M_redDet
 -- name    : UpperTheory.ConvolutionTheory.R2.M.redDet
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:35:19.823516+00:00
 -- url     : https://prove2.me/theorems/64fcb149-5f21-5ab9-9552-3b4902250964

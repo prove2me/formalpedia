@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a0.hex_a8.Def_FTPLLinBandit_radialFn
 -- name    : FTPLLinBandit_radialFn
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T00:01:21.081669+00:00
 -- url     : https://prove2.me/theorems/a0a83274-597a-4828-bfff-af2437ecc5c2
 -- title:

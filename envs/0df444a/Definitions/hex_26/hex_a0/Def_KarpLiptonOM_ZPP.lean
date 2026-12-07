@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_26.hex_a0.Def_KarpLiptonOM_ZPP
 -- name    : KarpLiptonOM_ZPP
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:47:02.486934+00:00
 -- url     : https://prove2.me/theorems/26a0ec5e-aa9d-461f-bcd6-a273d4c79c57
 -- title:

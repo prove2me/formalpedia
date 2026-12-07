@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d1.hex_d4.Def_BlockBochner_diagAvg
 -- name    : BlockBochner_diagAvg
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:37:26.100861+00:00
 -- url     : https://prove2.me/theorems/d1d4cd99-d3ec-4acf-bebf-5f35f732582d
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_64.hex_07.Def_DynTargetMV_Market_IsQPSol
 -- name    : DynTargetMV_Market_IsQPSol
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:40:03.292425+00:00
 -- url     : https://prove2.me/theorems/64072bc9-31f8-48a4-b867-c467b6bed789
 -- title:

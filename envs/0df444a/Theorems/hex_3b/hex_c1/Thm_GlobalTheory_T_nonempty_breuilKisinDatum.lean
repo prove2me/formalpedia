@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_c1.Thm_GlobalTheory_T_nonempty_breuilKisinDatum
 -- name    : GlobalTheory.T.nonempty_breuilKisinDatum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T04:34:18.075377+00:00
 -- url     : https://prove2.me/theorems/3bc18460-cc02-51ad-9652-da301f23fa59

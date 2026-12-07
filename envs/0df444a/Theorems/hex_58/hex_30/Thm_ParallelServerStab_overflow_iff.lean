@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_58.hex_30.Thm_ParallelServerStab_overflow_iff
 -- name    : ParallelServerStab.overflow_iff
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:25:14.852212+00:00
 -- url     : https://prove2.me/theorems/5830ce28-5b8a-4c93-81c3-c7eb87cb0662
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b0.hex_ee.Def_CalibeatBandit_pseudoSwapRegret
 -- name    : CalibeatBandit_pseudoSwapRegret
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T05:39:28.216953+00:00
 -- url     : https://prove2.me/theorems/b0ee4591-d922-4a68-9815-1c06003d5803
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_8e.Thm_GlobalTheory_InertFrameLoc_secW_piW
 -- name    : GlobalTheory.InertFrameLoc.secW_piW
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:47:46.430566+00:00
 -- url     : https://prove2.me/theorems/688e35ea-bd00-5161-b5b1-98d8377fc488

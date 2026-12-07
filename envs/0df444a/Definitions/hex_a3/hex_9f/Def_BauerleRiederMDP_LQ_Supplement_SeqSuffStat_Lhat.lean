@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a3.hex_9f.Def_BauerleRiederMDP_LQ_Supplement_SeqSuffStat_Lhat
 -- name    : BauerleRiederMDP_LQ_Supplement_SeqSuffStat_Lhat
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-26T23:25:48.362209+00:00
 -- url     : https://prove2.me/theorems/a39f992f-aad2-4a82-869f-6e9cf6fee6a9
 -- title:

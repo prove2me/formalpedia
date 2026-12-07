@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_8c.hex_04.Def_OnlineSaddlePoint_Supplement_entropicRegularizer
 -- name    : OnlineSaddlePoint_Supplement_entropicRegularizer
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-26T21:51:16.44321+00:00
 -- url     : https://prove2.me/theorems/8c0447bf-6b53-5bdb-a279-486d3b5a021e
 -- title:

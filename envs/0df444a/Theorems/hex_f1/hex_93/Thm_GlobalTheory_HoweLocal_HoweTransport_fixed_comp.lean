@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_93.Thm_GlobalTheory_HoweLocal_HoweTransport_fixed_comp
 -- name    : GlobalTheory.HoweLocal.HoweTransport.fixed_comp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:39:46.400926+00:00
 -- url     : https://prove2.me/theorems/f193c5ab-a08a-533c-8056-dd498e6f85d2

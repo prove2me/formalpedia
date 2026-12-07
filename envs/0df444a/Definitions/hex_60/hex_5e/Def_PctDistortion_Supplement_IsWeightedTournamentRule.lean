@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_60.hex_5e.Def_PctDistortion_Supplement_IsWeightedTournamentRule
 -- name    : PctDistortion_Supplement_IsWeightedTournamentRule
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T07:28:17.410344+00:00
 -- url     : https://prove2.me/theorems/605e9ab5-f8f8-4cf3-9ad0-25cb66f46872
 -- title:

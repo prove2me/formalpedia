@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_fd.Thm_GlobalTheory_T_exists_canonical_inert_tensor_completion_equiv
 -- name    : GlobalTheory.T.exists_canonical_inert_tensor_completion_equiv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:03:50.745673+00:00
 -- url     : https://prove2.me/theorems/0cfd1c2c-65c5-5bc5-a152-e019648f738a

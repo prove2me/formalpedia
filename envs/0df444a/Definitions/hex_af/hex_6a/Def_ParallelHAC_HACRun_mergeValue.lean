@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_af.hex_6a.Def_ParallelHAC_HACRun_mergeValue
 -- name    : ParallelHAC_HACRun_mergeValue
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T11:27:15.681201+00:00
 -- url     : https://prove2.me/theorems/af6a4a66-1d5c-41a6-9783-0873471502ac
 -- title:

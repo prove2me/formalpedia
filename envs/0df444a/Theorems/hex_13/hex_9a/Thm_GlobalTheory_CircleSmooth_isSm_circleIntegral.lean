@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_9a.Thm_GlobalTheory_CircleSmooth_isSm_circleIntegral
 -- name    : GlobalTheory.CircleSmooth.isSm_circleIntegral
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T03:49:58.283563+00:00
 -- url     : https://prove2.me/theorems/139a21ca-0f8e-5fab-a757-2cdfe58594bc

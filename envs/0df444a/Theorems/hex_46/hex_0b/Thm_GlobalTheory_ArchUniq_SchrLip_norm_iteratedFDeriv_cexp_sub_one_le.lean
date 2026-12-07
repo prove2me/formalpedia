@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_0b.Thm_GlobalTheory_ArchUniq_SchrLip_norm_iteratedFDeriv_cexp_sub_one_le
 -- name    : GlobalTheory.ArchUniq.SchrLip.norm_iteratedFDeriv_cexp_sub_one_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:22:49.592011+00:00
 -- url     : https://prove2.me/theorems/460b5493-29fe-5d0d-af64-f71baa0536d0

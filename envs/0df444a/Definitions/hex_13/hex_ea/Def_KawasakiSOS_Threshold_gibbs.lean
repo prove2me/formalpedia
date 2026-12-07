@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_13.hex_ea.Def_KawasakiSOS_Threshold_gibbs
 -- name    : KawasakiSOS_Threshold_gibbs
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T21:01:19.933037+00:00
 -- url     : https://prove2.me/theorems/13ea6a7d-f6c4-414d-9f2e-30184480402d
 -- title:

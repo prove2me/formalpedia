@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_48.hex_18.Def_SmoothBerr_Supplement_IsGeneralInverseProblem
 -- name    : SmoothBerr_Supplement_IsGeneralInverseProblem
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T03:54:27.023694+00:00
 -- url     : https://prove2.me/theorems/4818c51e-cd2e-43d9-8072-8175b13b5bf6
 -- title:

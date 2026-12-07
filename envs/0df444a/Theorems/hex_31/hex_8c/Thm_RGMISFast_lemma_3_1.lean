@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_31.hex_8c.Thm_RGMISFast_lemma_3_1
 -- name    : RGMISFast.lemma_3_1
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T11:31:40.438209+00:00
 -- url     : https://prove2.me/theorems/318cf82a-d15d-47a5-8bb7-d2a83a1d2cc3
 -- title:

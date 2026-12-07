@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_d0.Thm_GlobalTheory_SchrIrred_seminorm_mul_comp_sub_le
 -- name    : GlobalTheory.SchrIrred.seminorm_mul_comp_sub_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:57:39.784485+00:00
 -- url     : https://prove2.me/theorems/42d0f918-fb40-5148-9272-74728ad053fc

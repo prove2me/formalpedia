@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_df.hex_51.Def_SetMultCost_IsTauSProduct
 -- name    : SetMultCost_IsTauSProduct
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T15:52:58.790823+00:00
 -- url     : https://prove2.me/theorems/df51be0a-2b9d-43f5-b710-43e9ab96774c
 -- title:

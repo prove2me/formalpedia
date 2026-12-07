@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_2a.Thm_PositivityTheory_AdelicQuotientData_WeightInverseContinuity_form_bd
 -- name    : PositivityTheory.AdelicQuotientData.WeightInverseContinuity.form_bd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:29:35.66185+00:00
 -- url     : https://prove2.me/theorems/bd2a2cd6-989f-5652-991f-441e12d2f386

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_16.hex_c3.Def_DIObliviousTransfer_Realizes
 -- name    : DIObliviousTransfer_Realizes
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-11T09:05:46.851312+00:00
 -- url     : https://prove2.me/theorems/16c33051-1541-4064-820b-903c53343bb2
 -- title:

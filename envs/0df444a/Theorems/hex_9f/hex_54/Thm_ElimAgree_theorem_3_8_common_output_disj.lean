@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_9f.hex_54.Thm_ElimAgree_theorem_3_8_common_output_disj
 -- name    : ElimAgree.theorem_3_8_common_output_disj
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T07:36:34.677197+00:00
 -- url     : https://prove2.me/theorems/9f542275-1e47-4826-a39b-e1315605bab7
 -- title:

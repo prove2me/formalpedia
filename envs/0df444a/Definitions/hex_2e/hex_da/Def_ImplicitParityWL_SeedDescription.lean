@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_2e.hex_da.Def_ImplicitParityWL_SeedDescription
 -- name    : ImplicitParityWL_SeedDescription
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:18:59.687891+00:00
 -- url     : https://prove2.me/theorems/2edae72c-0cfa-4127-b959-ad36d8d20ca3
 -- title:

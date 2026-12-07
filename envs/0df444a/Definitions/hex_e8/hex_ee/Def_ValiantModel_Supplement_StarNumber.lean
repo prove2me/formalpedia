@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e8.hex_ee.Def_ValiantModel_Supplement_StarNumber
 -- name    : ValiantModel_Supplement_StarNumber
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T06:21:35.239377+00:00
 -- url     : https://prove2.me/theorems/e8ee7777-cf37-4bbf-99dd-0b372815a58f
 -- title:

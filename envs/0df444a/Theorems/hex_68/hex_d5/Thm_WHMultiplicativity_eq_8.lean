@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_68.hex_d5.Thm_WHMultiplicativity_eq_8
 -- name    : WHMultiplicativity.eq_8
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T15:23:12.633808+00:00
 -- url     : https://prove2.me/theorems/68d5f669-3086-468d-b29d-95b18d57c056
 -- title:

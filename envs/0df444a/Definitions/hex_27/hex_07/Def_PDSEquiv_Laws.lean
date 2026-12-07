@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_27.hex_07.Def_PDSEquiv_Laws
 -- name    : PDSEquiv_Laws
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:00:50.661691+00:00
 -- url     : https://prove2.me/theorems/270716f1-7a5e-4f4c-8ba7-2b2861b6d649
 -- title:

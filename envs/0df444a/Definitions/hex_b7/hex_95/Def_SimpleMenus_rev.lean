@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b7.hex_95.Def_SimpleMenus_rev
 -- name    : SimpleMenus_rev
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T13:36:47.182205+00:00
 -- url     : https://prove2.me/theorems/b7952e60-7ffd-4e66-b0f6-c8a470e2abd1
 -- title:

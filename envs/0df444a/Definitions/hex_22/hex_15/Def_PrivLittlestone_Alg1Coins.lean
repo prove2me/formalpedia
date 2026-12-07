@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_22.hex_15.Def_PrivLittlestone_Alg1Coins
 -- name    : PrivLittlestone_Alg1Coins
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T03:29:44.03505+00:00
 -- url     : https://prove2.me/theorems/2215e9a1-d284-4fc7-8a43-4afc26bdefee
 -- title:

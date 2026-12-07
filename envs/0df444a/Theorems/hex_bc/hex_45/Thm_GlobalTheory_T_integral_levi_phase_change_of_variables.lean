@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_45.Thm_GlobalTheory_T_integral_levi_phase_change_of_variables
 -- name    : GlobalTheory.T.integral_levi_phase_change_of_variables
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:06:52.690366+00:00
 -- url     : https://prove2.me/theorems/bc4549d6-84d1-55a3-8ddf-e68d1d434b2f

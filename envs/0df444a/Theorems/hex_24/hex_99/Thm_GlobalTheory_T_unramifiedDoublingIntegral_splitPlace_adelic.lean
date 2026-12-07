@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_99.Thm_GlobalTheory_T_unramifiedDoublingIntegral_splitPlace_adelic
 -- name    : GlobalTheory.T.unramifiedDoublingIntegral_splitPlace_adelic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T05:32:15.431023+00:00
 -- url     : https://prove2.me/theorems/2499b570-418f-50d3-9989-e708d61be427

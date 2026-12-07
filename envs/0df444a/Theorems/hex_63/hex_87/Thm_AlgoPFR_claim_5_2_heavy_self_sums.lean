@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_63.hex_87.Thm_AlgoPFR_claim_5_2_heavy_self_sums
 -- name    : AlgoPFR.claim_5_2_heavy_self_sums
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:41:55.984313+00:00
 -- url     : https://prove2.me/theorems/63878faa-3ea0-4f4a-b37c-6fe83e2a0b85
 -- title:

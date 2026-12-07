@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_a8.hex_be.Thm_QiOPoQ_lemma_4_5
 -- name    : QiOPoQ.lemma_4_5
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:08:07.228144+00:00
 -- url     : https://prove2.me/theorems/a8be1f66-8ae7-4f71-ac22-01ba8eb0b099
 -- title:

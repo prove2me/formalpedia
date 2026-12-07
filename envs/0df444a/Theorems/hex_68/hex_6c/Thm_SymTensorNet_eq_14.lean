@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_68.hex_6c.Thm_SymTensorNet_eq_14
 -- name    : SymTensorNet.eq_14
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T17:20:12.294592+00:00
 -- url     : https://prove2.me/theorems/686c1e62-b93f-463a-89ba-041078c10390
 -- title:

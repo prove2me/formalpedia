@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ed.hex_41.Thm_MarkovSA_corollary_A_2
 -- name    : MarkovSA.corollary_A_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:52:13.481978+00:00
 -- url     : https://prove2.me/theorems/ed41ec40-9104-4858-8cdd-d522871e60af
 -- title:

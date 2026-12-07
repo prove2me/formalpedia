@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c6.hex_0f.Def_CompNonlocal_Supplement_RestrictedUCN
 -- name    : CompNonlocal_Supplement_RestrictedUCN
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T06:10:57.900348+00:00
 -- url     : https://prove2.me/theorems/c60ff485-603d-40eb-925f-e69c45b3a93f
 -- title:

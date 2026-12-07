@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a0.hex_df.Def_AffDisp4n_State_Case1Applicable
 -- name    : AffDisp4n_State_Case1Applicable
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T08:00:15.457714+00:00
 -- url     : https://prove2.me/theorems/a0df258d-012f-4772-bcf1-6f6980d8d5fd
 -- title:

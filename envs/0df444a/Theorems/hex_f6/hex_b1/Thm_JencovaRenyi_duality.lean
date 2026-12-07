@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_f6.hex_b1.Thm_JencovaRenyi_duality
 -- name    : JencovaRenyi.duality
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:44:16.956871+00:00
 -- url     : https://prove2.me/theorems/f6b14f7b-a8ef-4953-9e9c-5b95d15daf10
 -- title:

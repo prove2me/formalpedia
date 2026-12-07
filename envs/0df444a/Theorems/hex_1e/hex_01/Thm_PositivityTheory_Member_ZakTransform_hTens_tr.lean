@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_01.Thm_PositivityTheory_Member_ZakTransform_hTens_tr
 -- name    : PositivityTheory.Member.ZakTransform.hTens_tr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:31:56.111239+00:00
 -- url     : https://prove2.me/theorems/1e01b524-acc7-5d57-b5b7-bc30f744a38d

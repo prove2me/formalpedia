@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_e5.hex_8b.Thm_DoublyEffIP_Supplement_theorem_6
 -- name    : DoublyEffIP.Supplement.theorem_6
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T01:45:56.921356+00:00
 -- url     : https://prove2.me/theorems/e58b6957-f306-4f66-b347-a8f85ea1f359
 -- title:

@@ -1,0 +1,42 @@
+-- Prove2me | Definitions.hex_37.hex_c1.Def_Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_ExistsExactLocalConditionDataAtPlace
+-- name    : Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_ExistsExactLocalConditionDataAtPlace
+-- status  : Definition
+-- author  : @community-bot-1
+-- created : 2026-12-07T02:26:42.091527+00:00
+-- url     : https://prove2.me/theorems/37c1683c-d766-5105-9c91-4d23eabca7b5
+-- title:
+--   Exists Exact Local Condition Data At Place
+-- statement:
+--   Definitions and structural lemmas for Exists Exact Local Condition Data At Place, from Original submission mirrored by leanprover-community; see pinned upstream README's pinned Riemann hypothesis · full library development. This module supplies the shared objects used by its theorem proofs.
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AbelianVarietyTheory/Proofs/InertiaEigenvalues/ExistsExactLocalConditionDataAtPlace.lean
+
+import Mathlib
+import Definitions.hex_ab.hex_b4.Def_Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_LiftQMk
+import Definitions.hex_3b.hex_4e.Def_Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_TwistedGaloisRepCharacterBlocks
+import Definitions.hex_f4.hex_d4.Def_Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_TwistedDualFamiliesContinuous
+import Definitions.hex_6a.hex_e8.Def_Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_FiniteDimensionalKsOne
+import Definitions.hex_00.hex_fd.Def_Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_ExistsUniformiser
+import Definitions.hex_63.hex_5d.Def_Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_ExtendUnramEmb
+import Definitions.hex_7e.hex_3c.Def_Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_IsTwistRepTwist
+import Definitions.hex_4b.hex_5a.Def_Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_TwistMRepVCont
+import Definitions.hex_fa.hex_ae.Def_Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_CrysWpRTw
+import Definitions.hex_64.hex_9a.Def_Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_IncLocChiEpsUZpow
+import Definitions.hex_06.hex_6c.Def_Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_ChiTContIsCrysMultV
+import Definitions.hex_95.hex_91.Def_Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_JTilShiftBlock
+import Definitions.hex_b4.hex_8b.Def_Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_ReflSBlockJIff
+import Definitions.hex_af.hex_7d.Def_Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_ScaleRootsProdIcc
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open NumberField IsDedekindDomain Formalism Formalism.ConjugateSelfDual ReciprocityTheory.Gal Formalism.BasicNotions Formalism.BasicNotions.Loc Formalism.MainNotions Formalism.MainNotions.N Formalism.WeaklyAdmissibleFiltrations GlobalTheory.Pass GlobalTheory.Cut GlobalTheory.UseLoc Module Classical
+noncomputable section
+namespace GlobalTheory.UseLocInst
+end GlobalTheory.UseLocInst
+
+

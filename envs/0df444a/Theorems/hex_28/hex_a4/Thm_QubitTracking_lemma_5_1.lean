@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_28.hex_a4.Thm_QubitTracking_lemma_5_1
 -- name    : QubitTracking.lemma_5_1
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-11T08:32:50.323302+00:00
 -- url     : https://prove2.me/theorems/28a46eb2-03c5-4fd0-9dac-41a04a2e4eef
 -- title:

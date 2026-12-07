@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ab.hex_8d.Def_LinearZeroSumMG_QClass
 -- name    : LinearZeroSumMG_QClass
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:51:13.750996+00:00
 -- url     : https://prove2.me/theorems/ab8da460-6534-4aea-8c99-72a5d03a3237
 -- title:

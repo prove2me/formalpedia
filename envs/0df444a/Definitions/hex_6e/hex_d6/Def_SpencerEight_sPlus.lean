@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_6e.hex_d6.Def_SpencerEight_sPlus
 -- name    : SpencerEight_sPlus
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T11:09:51.871198+00:00
 -- url     : https://prove2.me/theorems/6ed678dc-54b5-47ac-b14b-2736302f59b4
 -- title:

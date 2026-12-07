@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_3c.hex_c7.Thm_TemporalAgg_lemma_3_3_log_bound
 -- name    : TemporalAgg.lemma_3_3_log_bound
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:37:21.133025+00:00
 -- url     : https://prove2.me/theorems/3cc70093-2857-4100-99cc-18b36eca58ef
 -- title:

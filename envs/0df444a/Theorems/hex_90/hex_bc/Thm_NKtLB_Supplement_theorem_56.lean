@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_90.hex_bc.Thm_NKtLB_Supplement_theorem_56
 -- name    : NKtLB.Supplement.theorem_56
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T05:41:05.41742+00:00
 -- url     : https://prove2.me/theorems/90bc5e8d-9a50-4090-97f4-5a5e74ef1ea1
 -- title:

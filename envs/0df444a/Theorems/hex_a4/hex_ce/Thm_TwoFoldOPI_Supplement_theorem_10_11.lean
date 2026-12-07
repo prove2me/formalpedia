@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_a4.hex_ce.Thm_TwoFoldOPI_Supplement_theorem_10_11
 -- name    : TwoFoldOPI.Supplement.theorem_10_11
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T14:10:48.599197+00:00
 -- url     : https://prove2.me/theorems/a4ceddfc-219c-4be7-940b-b50bcc8764ee
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_83.Thm_PositivityTheory_SiegelWeilFormula_Act_C1_phz_leftInv
 -- name    : PositivityTheory.SiegelWeilFormula.Act.C1.phz_leftInv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:19:20.59879+00:00
 -- url     : https://prove2.me/theorems/fc831db7-8ee2-5a4e-9cd7-14257cf53d3f

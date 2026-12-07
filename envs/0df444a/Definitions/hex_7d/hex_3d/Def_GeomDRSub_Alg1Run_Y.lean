@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7d.hex_3d.Def_GeomDRSub_Alg1Run_Y
 -- name    : GeomDRSub_Alg1Run_Y
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:15:56.710215+00:00
 -- url     : https://prove2.me/theorems/7d3de175-746e-4290-b568-1ad6b884accc
 -- title:

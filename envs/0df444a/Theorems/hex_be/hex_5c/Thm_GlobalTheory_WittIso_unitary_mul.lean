@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_5c.Thm_GlobalTheory_WittIso_unitary_mul
 -- name    : GlobalTheory.WittIso.unitary_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:22:42.648296+00:00
 -- url     : https://prove2.me/theorems/be5ca118-2723-5ead-b038-7ef8a7e8a0b9

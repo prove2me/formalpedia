@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_96.hex_34.Thm_HighConfRobust_Supplement_theorem_6_5
 -- name    : HighConfRobust.Supplement.theorem_6_5
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T10:44:12.790205+00:00
 -- url     : https://prove2.me/theorems/96343286-4bcd-49a8-9aab-c60415bcc6cb
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_f6.Thm_GlobalTheory_BSP_eq_of_forall_dvd_root_sub
 -- name    : GlobalTheory.BSP.eq_of_forall_dvd_root_sub
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:20:57.441202+00:00
 -- url     : https://prove2.me/theorems/44f6622b-8709-5746-9880-49b76e503d2c

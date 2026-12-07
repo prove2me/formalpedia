@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_5c.Thm_P2M_GlobalTheory_WeilTwistExists_isHeckeChar_mul__e975c5f034b9
 -- name    : P2M_GlobalTheory_WeilTwistExists_isHeckeChar_mul__e975c5f034b9
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:27:58.331286+00:00
 -- url     : https://prove2.me/theorems/fe5cfaa0-2ffd-5a86-8639-e4a91bc48084

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_56.hex_7e.Thm_BundleGerbeStable_exp_boundary_equiv
 -- name    : BundleGerbeStable.exp_boundary_equiv
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:49:22.090284+00:00
 -- url     : https://prove2.me/theorems/567efe39-5b35-4ed4-bf43-11747fc79a59
 -- title:

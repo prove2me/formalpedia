@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b4.hex_13.Def_ConstDepthUnitary_CleanlyImplements
 -- name    : ConstDepthUnitary_CleanlyImplements
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:46:20.100273+00:00
 -- url     : https://prove2.me/theorems/b4130e2a-26d7-4dfb-9bcc-c1c6a5564e55
 -- title:

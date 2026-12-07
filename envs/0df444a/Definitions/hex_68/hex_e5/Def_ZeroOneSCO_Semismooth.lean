@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_68.hex_e5.Def_ZeroOneSCO_Semismooth
 -- name    : ZeroOneSCO_Semismooth
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:51:34.650998+00:00
 -- url     : https://prove2.me/theorems/68e5ab5f-fc85-4691-8e60-4fc6038350db
 -- title:

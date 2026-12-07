@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_dc.Thm_PositivityTheory_ThKG_Loc_det_skew
 -- name    : PositivityTheory.ThKG.Loc.det_skew
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:43:53.441625+00:00
 -- url     : https://prove2.me/theorems/93dcd419-f54e-5f86-a4e8-f329449f8261

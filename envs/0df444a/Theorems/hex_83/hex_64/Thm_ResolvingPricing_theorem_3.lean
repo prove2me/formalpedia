@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_83.hex_64.Thm_ResolvingPricing_theorem_3
 -- name    : ResolvingPricing.theorem_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:26:33.188186+00:00
 -- url     : https://prove2.me/theorems/8364a24b-9f20-4929-94f7-405cf0d032aa
 -- title:

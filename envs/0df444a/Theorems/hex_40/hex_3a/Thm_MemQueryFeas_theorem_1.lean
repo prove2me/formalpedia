@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_40.hex_3a.Thm_MemQueryFeas_theorem_1
 -- name    : MemQueryFeas.theorem_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:36:53.099977+00:00
 -- url     : https://prove2.me/theorems/403ac49e-3072-436d-969c-7771f459f397
 -- title:

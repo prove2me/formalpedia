@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_37.hex_35.Thm_ZeroOneIALM_pStationaryTriplet_finite
 -- name    : ZeroOneIALM.pStationaryTriplet_finite
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:30:49.756478+00:00
 -- url     : https://prove2.me/theorems/3735ab2d-c34f-494d-b46d-1a492a675f99
 -- title:

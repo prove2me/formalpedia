@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_bc.hex_a7.Def_StaticCalendar_binomMinExp
 -- name    : StaticCalendar_binomMinExp
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T04:25:12.369759+00:00
 -- url     : https://prove2.me/theorems/bca75da2-5fdb-45b0-b2f3-d82f756edaff
 -- title:

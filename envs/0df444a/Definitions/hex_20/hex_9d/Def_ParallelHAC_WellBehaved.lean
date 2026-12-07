@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_20.hex_9d.Def_ParallelHAC_WellBehaved
 -- name    : ParallelHAC_WellBehaved
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T11:26:33.327197+00:00
 -- url     : https://prove2.me/theorems/209da341-4acd-4840-8307-958f2db3bb1b
 -- title:

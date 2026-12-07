@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_de.Thm_PositivityTheory_SiegelWeilFormula_KFP_fin_eq_zero_iff
 -- name    : PositivityTheory.SiegelWeilFormula.KFP.fin_eq_zero_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:47:30.538595+00:00
 -- url     : https://prove2.me/theorems/c0dea1e2-1ed5-530c-ad34-a3e75b78b44c

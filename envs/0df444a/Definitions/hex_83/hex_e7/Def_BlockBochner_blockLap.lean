@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_83.hex_e7.Def_BlockBochner_blockLap
 -- name    : BlockBochner_blockLap
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:37:59.258213+00:00
 -- url     : https://prove2.me/theorems/83e79b3a-fc82-40ac-81a9-ed15251f2c6c
 -- title:

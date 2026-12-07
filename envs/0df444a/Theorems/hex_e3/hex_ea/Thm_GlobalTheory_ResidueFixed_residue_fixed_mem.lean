@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_ea.Thm_GlobalTheory_ResidueFixed_residue_fixed_mem
 -- name    : GlobalTheory.ResidueFixed.residue_fixed_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:54:33.398494+00:00
 -- url     : https://prove2.me/theorems/e3eaff89-bfd4-5dde-8e1c-803bdfc9fe2f

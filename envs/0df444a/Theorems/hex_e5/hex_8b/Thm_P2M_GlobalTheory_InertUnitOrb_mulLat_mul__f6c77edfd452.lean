@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_8b.Thm_P2M_GlobalTheory_InertUnitOrb_mulLat_mul__f6c77edfd452
 -- name    : P2M_GlobalTheory_InertUnitOrb_mulLat_mul__f6c77edfd452
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:29:47.744364+00:00
 -- url     : https://prove2.me/theorems/e58bbafe-21c0-59fe-8bd3-92c953280e7a

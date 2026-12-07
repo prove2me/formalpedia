@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_15.Thm_GlobalTheory_T_chainSteps_levelCharacter_conditions_hold
 -- name    : GlobalTheory.T.chainSteps_levelCharacter_conditions_hold
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T03:49:05.338647+00:00
 -- url     : https://prove2.me/theorems/2115aa23-067e-5764-b04a-4f0c197d9cac

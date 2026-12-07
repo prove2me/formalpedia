@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ef.hex_67.Def_WinterExtrinsic_cmError
 -- name    : WinterExtrinsic_cmError
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T03:19:16.881583+00:00
 -- url     : https://prove2.me/theorems/ef67e468-ec6f-46f7-97fb-3afb0e3a00ca
 -- title:

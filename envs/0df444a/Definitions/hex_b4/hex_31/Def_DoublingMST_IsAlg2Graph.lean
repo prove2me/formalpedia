@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b4.hex_31.Def_DoublingMST_IsAlg2Graph
 -- name    : DoublingMST_IsAlg2Graph
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:40:21.200597+00:00
 -- url     : https://prove2.me/theorems/b4311c75-0b46-4354-9879-1f6ec5531085
 -- title:

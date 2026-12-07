@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ce.hex_e9.Def_TrDegJac_adjoinFamily
 -- name    : TrDegJac_adjoinFamily
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:36:16.659337+00:00
 -- url     : https://prove2.me/theorems/cee94ec7-f504-4faf-9522-658f3525a9e3
 -- title:

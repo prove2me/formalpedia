@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_6b.Thm_PositivityTheory_ThKG_Loc_Bump_schr_acts
 -- name    : PositivityTheory.ThKG.Loc.Bump.schr_acts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-05T23:13:13.614577+00:00
 -- url     : https://prove2.me/theorems/146b16d3-abf3-59df-b43a-c267edb49b67

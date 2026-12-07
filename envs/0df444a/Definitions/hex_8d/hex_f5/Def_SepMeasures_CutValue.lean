@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_8d.hex_f5.Def_SepMeasures_CutValue
 -- name    : SepMeasures_CutValue
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T09:10:29.846229+00:00
 -- url     : https://prove2.me/theorems/8df5f3a9-3267-4622-9fce-4ec509317c4e
 -- title:

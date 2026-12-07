@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_2e.Thm_GlobalTheory_DownLift_GenSplit_opP_theta
 -- name    : GlobalTheory.DownLift.GenSplit.opP_theta
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:31:33.339258+00:00
 -- url     : https://prove2.me/theorems/022ee43b-1d64-5c28-95f6-53cac331a226

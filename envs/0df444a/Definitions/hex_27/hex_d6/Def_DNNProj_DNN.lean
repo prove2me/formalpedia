@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_27.hex_d6.Def_DNNProj_DNN
 -- name    : DNNProj_DNN
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:15:32.636641+00:00
 -- url     : https://prove2.me/theorems/27d6f0c8-ccd3-4076-ab30-dd42066c61c0
 -- title:

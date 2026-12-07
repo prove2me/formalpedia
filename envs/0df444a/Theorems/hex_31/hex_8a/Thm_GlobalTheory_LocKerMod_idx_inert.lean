@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_8a.Thm_GlobalTheory_LocKerMod_idx_inert
 -- name    : GlobalTheory.LocKerMod.idx_inert
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T05:08:19.230587+00:00
 -- url     : https://prove2.me/theorems/318a16fd-ca20-5e9c-8cbc-53b016d26ab1

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_6e.hex_b5.Def_NoSignalPA_eveMarg
 -- name    : NoSignalPA_eveMarg
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T16:03:31.012819+00:00
 -- url     : https://prove2.me/theorems/6eb5856e-c2f1-4bff-bbbe-0e78b9d1f7c8
 -- title:

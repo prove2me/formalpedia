@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_7f.Thm_UpperTheory_V_W_muL
 -- name    : UpperTheory.V.W.muL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:37:32.505477+00:00
 -- url     : https://prove2.me/theorems/167fa205-df8e-59b7-9b52-fdd8ce878ff4

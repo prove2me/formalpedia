@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_35.hex_3d.Thm_KMSHolder_lemma_4_1_eq18
 -- name    : KMSHolder.lemma_4_1_eq18
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:42:55.658671+00:00
 -- url     : https://prove2.me/theorems/353d8b77-2a41-4a8f-b8be-40e0e2ccbc83
 -- title:

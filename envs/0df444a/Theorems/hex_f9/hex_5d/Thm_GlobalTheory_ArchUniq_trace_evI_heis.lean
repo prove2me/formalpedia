@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_5d.Thm_GlobalTheory_ArchUniq_trace_evI_heis
 -- name    : GlobalTheory.ArchUniq.trace_evI_heis
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:03:10.018816+00:00
 -- url     : https://prove2.me/theorems/f95d3085-6db3-5943-8d85-2258f51c7baa

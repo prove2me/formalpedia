@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ef.hex_04.Def_BauerleRiederMDP_FiniteHorizon_TChain
 -- name    : BauerleRiederMDP_FiniteHorizon_TChain
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:23:27.022357+00:00
 -- url     : https://prove2.me/theorems/ef040040-3672-46ca-8f80-5dd389fb0345
 -- title:

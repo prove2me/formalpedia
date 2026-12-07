@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_8b.Thm_GlobalTheory_T_saturated_cokernel_vector_bundle
 -- name    : GlobalTheory.T.saturated_cokernel_vector_bundle
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T05:10:46.090606+00:00
 -- url     : https://prove2.me/theorems/bf8bf833-263a-5295-821c-03ad42b0fa16

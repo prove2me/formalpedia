@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_52.hex_45.Def_EngageInfo_Params
 -- name    : EngageInfo_Params
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:16:51.492998+00:00
 -- url     : https://prove2.me/theorems/52451416-44df-4988-b55f-d04f2bb644f0
 -- title:

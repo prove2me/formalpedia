@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_47.Thm_PositivityTheory_ThKF_A_finE_dot
 -- name    : PositivityTheory.ThKF.A.finE_dot
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:35:42.425472+00:00
 -- url     : https://prove2.me/theorems/7a4704ce-71ad-5bfa-afca-7c538154ba81

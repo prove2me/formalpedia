@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_f5.hex_a5.Thm_BauerleRiederMDP_AmericanPut_example_11_1_5
 -- name    : BauerleRiederMDP.AmericanPut.example_11_1_5
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:35:38.695939+00:00
 -- url     : https://prove2.me/theorems/f5a53fcc-4469-4c9f-81ca-6266ee6915b5
 -- title:

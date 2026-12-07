@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_cc.hex_91.Thm_FanInSemigroup_ppow_stabilizes
 -- name    : FanInSemigroup.ppow_stabilizes
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:32:15.452841+00:00
 -- url     : https://prove2.me/theorems/cc91a0c0-fc5a-4c05-94ce-016291705104
 -- title:

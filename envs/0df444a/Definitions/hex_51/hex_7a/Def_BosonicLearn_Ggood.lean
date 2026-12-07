@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_51.hex_7a.Def_BosonicLearn_Ggood
 -- name    : BosonicLearn_Ggood
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T07:19:38.854085+00:00
 -- url     : https://prove2.me/theorems/517a950a-f9ea-4298-aae8-8bee3bab70ab
 -- title:

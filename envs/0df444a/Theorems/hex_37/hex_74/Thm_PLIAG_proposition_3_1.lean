@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_37.hex_74.Thm_PLIAG_proposition_3_1
 -- name    : PLIAG.proposition_3_1
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:29:39.527332+00:00
 -- url     : https://prove2.me/theorems/3774bb53-f5cd-4d8a-adf6-daa35881a3ee
 -- title:

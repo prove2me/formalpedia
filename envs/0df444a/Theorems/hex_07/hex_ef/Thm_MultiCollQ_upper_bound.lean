@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_07.hex_ef.Thm_MultiCollQ_upper_bound
 -- name    : MultiCollQ.upper_bound
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T23:15:45.483272+00:00
 -- url     : https://prove2.me/theorems/07efbb7d-512c-489c-ab97-d608545e4e58
 -- title:

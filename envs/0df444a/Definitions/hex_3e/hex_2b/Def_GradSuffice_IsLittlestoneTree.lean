@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3e.hex_2b.Def_GradSuffice_IsLittlestoneTree
 -- name    : GradSuffice_IsLittlestoneTree
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:18:38.238395+00:00
 -- url     : https://prove2.me/theorems/3e2b22a6-f0cd-4923-8b61-4eec2a7b38ae
 -- title:

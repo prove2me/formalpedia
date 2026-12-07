@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c6.hex_cb.Thm_SkewMatching_observation_6
 -- name    : SkewMatching.observation_6
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T11:09:42.302263+00:00
 -- url     : https://prove2.me/theorems/c6cb13e0-2e88-4ccf-bcc1-fe9c427d2e75
 -- title:

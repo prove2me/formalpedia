@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_09.hex_d3.Def_FastMinority_lowerRegion
 -- name    : FastMinority_lowerRegion
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T03:05:26.282007+00:00
 -- url     : https://prove2.me/theorems/09d35206-aeb3-49df-a095-d9946f66271f
 -- title:

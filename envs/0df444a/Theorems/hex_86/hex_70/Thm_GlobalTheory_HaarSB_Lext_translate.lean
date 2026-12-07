@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_70.Thm_GlobalTheory_HaarSB_Lext_translate
 -- name    : GlobalTheory.HaarSB.Lext_translate
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:09:38.024662+00:00
 -- url     : https://prove2.me/theorems/8670428a-7e65-5976-9da6-2816c925ff76

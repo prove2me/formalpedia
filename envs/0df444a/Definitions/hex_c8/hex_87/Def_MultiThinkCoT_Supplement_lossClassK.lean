@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c8.hex_87.Def_MultiThinkCoT_Supplement_lossClassK
 -- name    : MultiThinkCoT_Supplement_lossClassK
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T08:56:05.651409+00:00
 -- url     : https://prove2.me/theorems/c887d301-5254-4fdf-895e-217c74b1eb01
 -- title:

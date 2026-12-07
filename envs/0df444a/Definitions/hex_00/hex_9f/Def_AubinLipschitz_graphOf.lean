@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_00.hex_9f.Def_AubinLipschitz_graphOf
 -- name    : AubinLipschitz_graphOf
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T18:50:02.361816+00:00
 -- url     : https://prove2.me/theorems/009fa527-c801-4412-ace4-71460e04888e
 -- title:

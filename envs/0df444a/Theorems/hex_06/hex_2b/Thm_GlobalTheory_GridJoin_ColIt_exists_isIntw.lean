@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_2b.Thm_GlobalTheory_GridJoin_ColIt_exists_isIntw
 -- name    : GlobalTheory.GridJoin.ColIt.exists_isIntw
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:39:37.154482+00:00
 -- url     : https://prove2.me/theorems/062bd364-d9c2-58a5-b83c-374d812185c3

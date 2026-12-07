@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_b6.hex_e0.Thm_GreedyReusableNet_eq_12_part_2
 -- name    : GreedyReusableNet.eq_12_part_2
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T13:38:13.960922+00:00
 -- url     : https://prove2.me/theorems/b6e0fd5f-7d27-428e-9f92-2faa86aabe6e
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_e5.hex_4a.Thm_GeoRobustLearn_proposition_5_5
 -- name    : GeoRobustLearn.proposition_5_5
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T04:08:36.532942+00:00
 -- url     : https://prove2.me/theorems/e54a00ba-9baf-49bb-a26b-1d98796a8616
 -- title:

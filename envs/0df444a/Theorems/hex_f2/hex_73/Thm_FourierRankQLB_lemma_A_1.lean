@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_f2.hex_73.Thm_FourierRankQLB_lemma_A_1
 -- name    : FourierRankQLB.lemma_A_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T00:43:53.723321+00:00
 -- url     : https://prove2.me/theorems/f2736311-cd42-4444-8ca5-230930d4e59d
 -- title:

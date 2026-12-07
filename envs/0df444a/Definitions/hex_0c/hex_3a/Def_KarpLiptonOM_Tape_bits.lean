@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0c.hex_3a.Def_KarpLiptonOM_Tape_bits
 -- name    : KarpLiptonOM_Tape_bits
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:38:27.053296+00:00
 -- url     : https://prove2.me/theorems/0c3a0fed-63d2-4814-a67c-4831edf50d7c
 -- title:

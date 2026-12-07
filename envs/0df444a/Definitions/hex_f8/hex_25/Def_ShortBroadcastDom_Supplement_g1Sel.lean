@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f8.hex_25.Def_ShortBroadcastDom_Supplement_g1Sel
 -- name    : ShortBroadcastDom_Supplement_g1Sel
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T23:40:18.678819+00:00
 -- url     : https://prove2.me/theorems/f82523d2-030b-4897-aa11-2ad9e2fdc1e4
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_91.hex_a7.Thm_GeoQAC_proposition_2_7
 -- name    : GeoQAC.proposition_2_7
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T11:32:34.654465+00:00
 -- url     : https://prove2.me/theorems/91a7a673-3cd0-45a4-b7f2-f59600fcc917
 -- title:

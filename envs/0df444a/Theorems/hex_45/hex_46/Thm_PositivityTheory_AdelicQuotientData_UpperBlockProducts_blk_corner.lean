@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_46.Thm_PositivityTheory_AdelicQuotientData_UpperBlockProducts_blk_corner
 -- name    : PositivityTheory.AdelicQuotientData.UpperBlockProducts.blk_corner
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:27:49.911477+00:00
 -- url     : https://prove2.me/theorems/45469482-a2dd-5118-b694-81a64c02670b

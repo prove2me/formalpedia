@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9f.hex_92.Def_CtxSearchTSR_Algorithm2
 -- name    : CtxSearchTSR_Algorithm2
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:34:23.732345+00:00
 -- url     : https://prove2.me/theorems/9f92318f-770d-4cd4-9ab7-5769d9c7f98d
 -- title:

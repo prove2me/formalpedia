@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c8.hex_3e.Thm_GaussMixHH_thm20_correctness
 -- name    : GaussMixHH.thm20_correctness
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:34:24.946141+00:00
 -- url     : https://prove2.me/theorems/c83e80fe-03a7-450f-a4dd-c1cef5954491
 -- title:

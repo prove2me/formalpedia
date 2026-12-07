@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_1d.hex_cc.Def_SteinerCutDominants_IsRootOf
 -- name    : SteinerCutDominants_IsRootOf
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:16:00.041984+00:00
 -- url     : https://prove2.me/theorems/1dcc0c33-9bb3-49cc-a129-f37bffdb1357
 -- title:

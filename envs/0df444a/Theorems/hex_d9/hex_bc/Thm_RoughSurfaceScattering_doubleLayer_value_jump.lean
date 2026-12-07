@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_bc.Thm_RoughSurfaceScattering_doubleLayer_value_jump
 -- name    : RoughSurfaceScattering.doubleLayer_value_jump
--- status  : Open
+-- status  : Proved
 -- author  : @もち
 -- created : 2026-12-04T01:10:56.242534+00:00
 -- url     : https://prove2.me/theorems/d9bc282f-0b1f-55ac-b1cf-b96813ec4b7b

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e4.hex_8b.Def_ConvexRMDP_Supplement_robustOp
 -- name    : ConvexRMDP_Supplement_robustOp
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-27T01:50:15.190922+00:00
 -- url     : https://prove2.me/theorems/e48b62a9-7c95-4ea0-b49b-40b89cb963e4
 -- title:

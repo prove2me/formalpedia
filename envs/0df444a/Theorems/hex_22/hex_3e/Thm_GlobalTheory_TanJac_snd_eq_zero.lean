@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_3e.Thm_GlobalTheory_TanJac_snd_eq_zero
 -- name    : GlobalTheory.TanJac.snd_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:12:00.963484+00:00
 -- url     : https://prove2.me/theorems/223e4a2e-3910-5e3c-b5b1-f3726a960170

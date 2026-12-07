@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_9e.Thm_GlobalTheory_T_lattice_unitary_normal_form
 -- name    : GlobalTheory.T.lattice_unitary_normal_form
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T03:32:17.851126+00:00
 -- url     : https://prove2.me/theorems/e09ecec3-de50-54fe-82b1-dcb738e0c883

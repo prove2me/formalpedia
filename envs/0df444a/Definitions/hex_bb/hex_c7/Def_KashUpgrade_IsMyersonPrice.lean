@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_bb.hex_c7.Def_KashUpgrade_IsMyersonPrice
 -- name    : KashUpgrade_IsMyersonPrice
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:20:00.951978+00:00
 -- url     : https://prove2.me/theorems/bbc7aeb7-122b-4da7-93b2-e2662d9de4e6
 -- title:

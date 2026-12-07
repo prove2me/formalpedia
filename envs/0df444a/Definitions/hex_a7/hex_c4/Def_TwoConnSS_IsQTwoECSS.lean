@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a7.hex_c4.Def_TwoConnSS_IsQTwoECSS
 -- name    : TwoConnSS_IsQTwoECSS
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T04:44:50.472997+00:00
 -- url     : https://prove2.me/theorems/a7c4d4c9-3623-4952-b984-58df6cd003e0
 -- title:

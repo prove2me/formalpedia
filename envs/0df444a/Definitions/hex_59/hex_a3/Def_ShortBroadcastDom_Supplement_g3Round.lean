@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_59.hex_a3.Def_ShortBroadcastDom_Supplement_g3Round
 -- name    : ShortBroadcastDom_Supplement_g3Round
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T23:42:11.421198+00:00
 -- url     : https://prove2.me/theorems/59a35406-f21c-4979-b627-e701ae8836b1
 -- title:

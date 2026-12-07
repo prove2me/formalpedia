@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_91.hex_c6.Thm_LearnCollude_theorem_2
 -- name    : LearnCollude.theorem_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T14:05:08.538463+00:00
 -- url     : https://prove2.me/theorems/91c693f2-6cc4-41b7-b494-222da0152210
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_07.hex_26.Def_TreeCoverLB_scaledCone
 -- name    : TreeCoverLB_scaledCone
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:22:44.624764+00:00
 -- url     : https://prove2.me/theorems/072699a1-d15d-4a4d-ab0b-ed2c705d0c16
 -- title:

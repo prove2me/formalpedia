@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_22.hex_fe.Def_DynOracleConn_Oracles
 -- name    : DynOracleConn_Oracles
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T20:45:54.423791+00:00
 -- url     : https://prove2.me/theorems/22fe8e66-c762-411b-ae3d-1f3631778997
 -- title:

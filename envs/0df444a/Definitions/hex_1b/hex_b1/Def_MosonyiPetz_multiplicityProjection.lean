@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_1b.hex_b1.Def_MosonyiPetz_multiplicityProjection
 -- name    : MosonyiPetz_multiplicityProjection
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:44:08.521237+00:00
 -- url     : https://prove2.me/theorems/1bb1a768-bf3f-4661-a90f-276a87bd2ce9
 -- title:

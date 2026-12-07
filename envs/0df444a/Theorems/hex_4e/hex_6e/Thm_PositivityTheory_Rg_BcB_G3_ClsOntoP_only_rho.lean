@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_6e.Thm_PositivityTheory_Rg_BcB_G3_ClsOntoP_only_rho
 -- name    : PositivityTheory.Rg.BcB.G3.ClsOntoP.only_rho
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:31:55.027731+00:00
 -- url     : https://prove2.me/theorems/4e6e9e02-8340-50f3-b0e7-d36cb1f3ed6f

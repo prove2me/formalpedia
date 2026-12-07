@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_90.hex_24.Def_CombOpt_TutteBerge_Multigraph_Path_IsSimple
 -- name    : CombOpt_TutteBerge_Multigraph_Path_IsSimple
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:05:50.217065+00:00
 -- url     : https://prove2.me/theorems/902446c8-4864-46d6-b6dd-4d8fd9175c54
 -- title:

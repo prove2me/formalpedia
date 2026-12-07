@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_fa.hex_d6.Def_MISInducedMinor_edgeList
 -- name    : MISInducedMinor_edgeList
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T07:18:24.018598+00:00
 -- url     : https://prove2.me/theorems/fad6c6ee-8081-475c-8c35-3df4b5bdc582
 -- title:

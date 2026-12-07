@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a7.hex_9b.Def_IIDMatchHard_Model
 -- name    : IIDMatchHard_Model
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T08:04:17.025059+00:00
 -- url     : https://prove2.me/theorems/a79b4541-3d7b-49e9-bef5-952eb28bb423
 -- title:

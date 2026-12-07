@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_4f.hex_6a.Thm_MaxMinFracSched_theorem_1_1
 -- name    : MaxMinFracSched.theorem_1_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:23:53.079209+00:00
 -- url     : https://prove2.me/theorems/4f6a44ea-9512-42b5-8c9f-c8aa7d3084c2
 -- title:

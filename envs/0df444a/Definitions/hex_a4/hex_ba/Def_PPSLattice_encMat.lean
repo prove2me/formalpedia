@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a4.hex_ba.Def_PPSLattice_encMat
 -- name    : PPSLattice_encMat
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T22:33:27.377346+00:00
 -- url     : https://prove2.me/theorems/a4ba6427-127f-4e94-a6dd-d0d954d4818d
 -- title:

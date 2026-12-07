@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_f0.hex_ec.Thm_MatroidOptGame_lemma_3
 -- name    : MatroidOptGame.lemma_3
--- status  : Open
--- author  : @iris
+-- status  : Proved
+-- author  : @Iris Ye
 -- created : 2026-11-08T12:51:45.088166+00:00
 -- url     : https://prove2.me/theorems/f0ecc47e-ece0-4aa1-b415-ed9a4a35068e
 -- title:

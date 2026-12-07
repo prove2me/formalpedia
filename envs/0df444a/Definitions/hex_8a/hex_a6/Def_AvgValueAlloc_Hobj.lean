@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_8a.hex_a6.Def_AvgValueAlloc_Hobj
 -- name    : AvgValueAlloc_Hobj
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T11:38:25.478417+00:00
 -- url     : https://prove2.me/theorems/8aa686cb-4711-4837-aff7-317047368e2a
 -- title:

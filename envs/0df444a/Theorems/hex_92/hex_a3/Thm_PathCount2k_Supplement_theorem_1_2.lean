@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_92.hex_a3.Thm_PathCount2k_Supplement_theorem_1_2
 -- name    : PathCount2k.Supplement.theorem_1_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T13:22:14.736352+00:00
 -- url     : https://prove2.me/theorems/92a3b875-44d8-4ba1-bc16-3aafa5df64e7
 -- title:

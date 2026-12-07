@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f6.hex_8f.Def_CombOpt_MatroidIntersection_IsChordless
 -- name    : CombOpt_MatroidIntersection_IsChordless
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:06:58.838758+00:00
 -- url     : https://prove2.me/theorems/f68f7608-6493-4ac1-b523-724626aca253
 -- title:

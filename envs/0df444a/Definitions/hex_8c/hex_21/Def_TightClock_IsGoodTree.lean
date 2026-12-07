@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_8c.hex_21.Def_TightClock_IsGoodTree
 -- name    : TightClock_IsGoodTree
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T05:25:00.424284+00:00
 -- url     : https://prove2.me/theorems/8c21f704-ad76-47a9-af38-a4c5c7e43a68
 -- title:

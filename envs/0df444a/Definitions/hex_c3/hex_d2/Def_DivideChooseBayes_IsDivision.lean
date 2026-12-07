@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c3.hex_d2.Def_DivideChooseBayes_IsDivision
 -- name    : DivideChooseBayes_IsDivision
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:26:17.105679+00:00
 -- url     : https://prove2.me/theorems/c3d21e19-1e0c-43cc-849e-ba74b786a473
 -- title:

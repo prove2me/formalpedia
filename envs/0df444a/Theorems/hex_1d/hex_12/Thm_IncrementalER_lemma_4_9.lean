@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_1d.hex_12.Thm_IncrementalER_lemma_4_9
 -- name    : IncrementalER.lemma_4_9
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T17:07:46.035302+00:00
 -- url     : https://prove2.me/theorems/1d12a5a1-512c-42a6-bdee-cacac27e6149
 -- title:

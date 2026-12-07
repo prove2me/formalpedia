@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_b3.Thm_GlobalTheory_UnipSpNorm_conj_gen
 -- name    : GlobalTheory.UnipSpNorm.conj_gen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:20:18.535545+00:00
 -- url     : https://prove2.me/theorems/7cb3670e-758b-5e45-a734-b9a39c172fae

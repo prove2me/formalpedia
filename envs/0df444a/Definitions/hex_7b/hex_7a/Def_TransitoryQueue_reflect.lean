@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7b.hex_7a.Def_TransitoryQueue_reflect
 -- name    : TransitoryQueue_reflect
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:00:23.742176+00:00
 -- url     : https://prove2.me/theorems/7b7a1322-b79b-4242-80e1-ac3a424cc5b1
 -- title:

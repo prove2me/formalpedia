@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9a.hex_40.Def_PrefDeals_aagDeal
 -- name    : PrefDeals_aagDeal
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:21:15.999963+00:00
 -- url     : https://prove2.me/theorems/9a402c53-2416-4668-9e99-21c2d3ef58b5
 -- title:

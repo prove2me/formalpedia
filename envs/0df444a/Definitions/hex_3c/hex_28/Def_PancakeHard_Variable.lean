@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3c.hex_28.Def_PancakeHard_Variable
 -- name    : PancakeHard_Variable
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T07:02:46.539025+00:00
 -- url     : https://prove2.me/theorems/3c289e1f-a2b4-455f-8c54-b6deb1eae90b
 -- title:

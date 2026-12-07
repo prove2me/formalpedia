@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_b4.Thm_GlobalTheory_T_frame_torus_lattice_action
 -- name    : GlobalTheory.T.frame_torus_lattice_action
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T05:56:59.704094+00:00
 -- url     : https://prove2.me/theorems/84b47627-1399-5331-b66d-4d68293bf465

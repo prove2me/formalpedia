@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_4b.hex_b6.Thm_PreservePast_eq_40
 -- name    : PreservePast.eq_40
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T10:40:36.59409+00:00
 -- url     : https://prove2.me/theorems/4bb6e70c-4d05-4fa6-9eef-f6dfc324874f
 -- title:

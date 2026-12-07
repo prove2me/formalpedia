@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_98.hex_04.Def_GaussianSweep_Supplement_cutwidth
 -- name    : GaussianSweep_Supplement_cutwidth
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T04:33:31.469627+00:00
 -- url     : https://prove2.me/theorems/98048176-1047-4e39-81de-712c3449839c
 -- title:

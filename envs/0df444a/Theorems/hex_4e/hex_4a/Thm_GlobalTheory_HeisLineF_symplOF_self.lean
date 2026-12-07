@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_4a.Thm_GlobalTheory_HeisLineF_symplOF_self
 -- name    : GlobalTheory.HeisLineF.symplOF_self
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-05T22:38:25.751831+00:00
 -- url     : https://prove2.me/theorems/4e4af0fe-19cc-5f31-a6a4-0a5a510d46dd

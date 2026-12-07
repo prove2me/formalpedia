@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_9e.Thm_GlobalTheory_FinLatHeis_symplOHF_real_fin
 -- name    : GlobalTheory.FinLatHeis.symplOHF_real_fin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T03:26:10.685427+00:00
 -- url     : https://prove2.me/theorems/aa9edb2c-83c5-5ebb-a338-ab907565c1ec

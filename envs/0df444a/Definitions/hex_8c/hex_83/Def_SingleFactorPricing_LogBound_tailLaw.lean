@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_8c.hex_83.Def_SingleFactorPricing_LogBound_tailLaw
 -- name    : SingleFactorPricing_LogBound_tailLaw
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:14:57.988039+00:00
 -- url     : https://prove2.me/theorems/8c836b97-3ed8-4460-9e44-8413dc98082b
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b3.hex_4a.Def_SupermodDRO_Data
 -- name    : SupermodDRO_Data
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T13:31:45.271382+00:00
 -- url     : https://prove2.me/theorems/b34a7ba2-b2f4-4e1e-a2c0-3773086d6d1e
 -- title:

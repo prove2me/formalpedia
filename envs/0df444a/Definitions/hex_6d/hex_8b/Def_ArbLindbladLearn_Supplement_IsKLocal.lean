@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_6d.hex_8b.Def_ArbLindbladLearn_Supplement_IsKLocal
 -- name    : ArbLindbladLearn_Supplement_IsKLocal
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T03:15:34.104193+00:00
 -- url     : https://prove2.me/theorems/6d8bfb7d-f1c9-4226-ab06-7b0f516a1e8c
 -- title:

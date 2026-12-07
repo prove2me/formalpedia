@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ef.hex_f8.Thm_MFCLiquidation_remark_3_2
 -- name    : MFCLiquidation.remark_3_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:25:26.933669+00:00
 -- url     : https://prove2.me/theorems/eff898ab-c053-40ca-839d-308f32431aa3
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f0.hex_12.Def_FermionModewise_IsCanonicalFamily
 -- name    : FermionModewise_IsCanonicalFamily
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:32:08.357953+00:00
 -- url     : https://prove2.me/theorems/f012eb2c-e567-412c-a1a7-4ec214e96795
 -- title:

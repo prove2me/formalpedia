@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_15.Thm_PositivityTheory_Rg_Sw_Glob_DBoundH_gramB_cont
 -- name    : PositivityTheory.Rg.Sw.Glob.DBoundH.gramB_cont
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:31:02.09866+00:00
 -- url     : https://prove2.me/theorems/6b154e62-4bfb-5347-800d-de677201475d

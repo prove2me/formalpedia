@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a1.hex_23.Def_ParriloTheta_graphMatrix
 -- name    : ParriloTheta_graphMatrix
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:27:19.176962+00:00
 -- url     : https://prove2.me/theorems/a123a01e-2cf8-454c-9b9c-db31be3f2d0c
 -- title:

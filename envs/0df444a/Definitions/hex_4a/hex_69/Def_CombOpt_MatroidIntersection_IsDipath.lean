@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4a.hex_69.Def_CombOpt_MatroidIntersection_IsDipath
 -- name    : CombOpt_MatroidIntersection_IsDipath
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:06:34.965285+00:00
 -- url     : https://prove2.me/theorems/4a69193c-bc17-4fdb-9fe4-056dc809226a
 -- title:

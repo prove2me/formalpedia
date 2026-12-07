@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_42.hex_b9.Def_AltRegret_effCumLoss
 -- name    : AltRegret_effCumLoss
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T00:00:46.531197+00:00
 -- url     : https://prove2.me/theorems/42b9ea45-1cf3-4186-b9e4-a5a8961dc54a
 -- title:

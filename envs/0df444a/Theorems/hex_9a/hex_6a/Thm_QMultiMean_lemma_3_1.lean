@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_9a.hex_6a.Thm_QMultiMean_lemma_3_1
 -- name    : QMultiMean.lemma_3_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-11T04:10:11.816222+00:00
 -- url     : https://prove2.me/theorems/9a6aeadc-c87e-4598-a88c-36688e6a4b65
 -- title:

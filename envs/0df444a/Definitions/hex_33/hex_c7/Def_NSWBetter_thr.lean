@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_33.hex_c7.Def_NSWBetter_thr
 -- name    : NSWBetter_thr
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:53:22.999676+00:00
 -- url     : https://prove2.me/theorems/33c75d4f-3935-43fa-a659-5ecd7e8e6fed
 -- title:

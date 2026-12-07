@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_45.hex_c3.Thm_TolProdTest_fact_3_1
 -- name    : TolProdTest.fact_3_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T03:27:23.614871+00:00
 -- url     : https://prove2.me/theorems/45c3779f-8a9c-40a9-8669-91c5320a5f59
 -- title:

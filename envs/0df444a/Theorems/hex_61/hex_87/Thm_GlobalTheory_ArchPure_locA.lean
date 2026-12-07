@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_87.Thm_GlobalTheory_ArchPure_locA
 -- name    : GlobalTheory.ArchPure.locA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:24:59.803575+00:00
 -- url     : https://prove2.me/theorems/6187d0c3-ba43-57d6-a552-f9c29b8030dd

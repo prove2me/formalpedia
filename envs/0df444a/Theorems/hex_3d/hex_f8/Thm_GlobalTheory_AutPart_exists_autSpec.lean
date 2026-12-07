@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_f8.Thm_GlobalTheory_AutPart_exists_autSpec
 -- name    : GlobalTheory.AutPart.exists_autSpec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-05T20:14:36.278143+00:00
 -- url     : https://prove2.me/theorems/3df8335c-73dc-5cf2-8b83-55a1b5fe8103

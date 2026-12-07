@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_09.hex_21.Def_BrownianEnergyRep_IsHeatKernel
 -- name    : BrownianEnergyRep_IsHeatKernel
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T07:02:27.772974+00:00
 -- url     : https://prove2.me/theorems/0921e791-c9f2-4bf8-b79c-6a28cd21017b
 -- title:

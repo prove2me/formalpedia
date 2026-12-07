@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_e7.Thm_GlobalTheory_CtTypGlob_exists_log_norm
 -- name    : GlobalTheory.CtTypGlob.exists_log_norm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T05:41:22.010925+00:00
 -- url     : https://prove2.me/theorems/e3e7147b-0a47-58e9-bc7f-9c1036dd5baf

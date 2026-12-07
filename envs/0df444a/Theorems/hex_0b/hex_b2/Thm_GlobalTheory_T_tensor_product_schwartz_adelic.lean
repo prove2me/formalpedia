@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_b2.Thm_GlobalTheory_T_tensor_product_schwartz_adelic
 -- name    : GlobalTheory.T.tensor_product_schwartz_adelic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:10:41.058872+00:00
 -- url     : https://prove2.me/theorems/0bb2db59-0d7b-54f7-a471-908bf6cef4a2

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_20.hex_d7.Def_RiskBargaining_Instance_Commensurable
 -- name    : RiskBargaining_Instance_Commensurable
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T20:27:08.773996+00:00
 -- url     : https://prove2.me/theorems/20d7dad5-0768-4ad4-b1fa-26ed4aa7286a
 -- title:

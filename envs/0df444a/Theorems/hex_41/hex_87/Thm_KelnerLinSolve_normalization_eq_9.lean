@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_41.hex_87.Thm_KelnerLinSolve_normalization_eq_9
 -- name    : KelnerLinSolve.normalization_eq_9
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T07:57:00.007617+00:00
 -- url     : https://prove2.me/theorems/4187adbe-d618-45ba-8d13-83ddd8535b50
 -- title:

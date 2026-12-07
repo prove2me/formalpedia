@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_b1.Thm_GlobalTheory_T_quadratic_trace_form_coordinates
 -- name    : GlobalTheory.T.quadratic_trace_form_coordinates
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T03:32:16.055127+00:00
 -- url     : https://prove2.me/theorems/0db1b169-1071-56da-98e5-2616a709b9ed

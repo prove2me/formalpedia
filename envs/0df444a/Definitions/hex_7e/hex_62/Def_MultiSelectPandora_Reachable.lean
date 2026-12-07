@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7e.hex_62.Def_MultiSelectPandora_Reachable
 -- name    : MultiSelectPandora_Reachable
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:04:43.660208+00:00
 -- url     : https://prove2.me/theorems/7e624a9d-6697-405b-9e1e-16d0b5dd0f3f
 -- title:

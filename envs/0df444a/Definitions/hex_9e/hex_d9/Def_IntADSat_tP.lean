@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9e.hex_d9.Def_IntADSat_tP
 -- name    : IntADSat_tP
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T12:50:32.545552+00:00
 -- url     : https://prove2.me/theorems/9ed9f83e-c617-4058-93da-bdf20ed55943
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_a7.hex_9d.Thm_HypercliqueFalse_weighted_geometric_mean
 -- name    : HypercliqueFalse.weighted_geometric_mean
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T17:29:59.845096+00:00
 -- url     : https://prove2.me/theorems/a79da1d2-bb74-47c5-8baa-0af146841526
 -- title:

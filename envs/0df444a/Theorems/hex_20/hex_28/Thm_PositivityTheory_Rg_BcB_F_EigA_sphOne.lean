@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_28.Thm_PositivityTheory_Rg_BcB_F_EigA_sphOne
 -- name    : PositivityTheory.Rg.BcB.F.EigA.sphOne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:43:34.761016+00:00
 -- url     : https://prove2.me/theorems/20280680-af02-50a2-985d-8e94fea56205

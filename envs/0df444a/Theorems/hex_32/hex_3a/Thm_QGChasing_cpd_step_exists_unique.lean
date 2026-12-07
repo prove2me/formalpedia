@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_32.hex_3a.Thm_QGChasing_cpd_step_exists_unique
 -- name    : QGChasing.cpd_step_exists_unique
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:30:31.636179+00:00
 -- url     : https://prove2.me/theorems/323ac79a-ef86-4041-95d7-159cf84d4830
 -- title:

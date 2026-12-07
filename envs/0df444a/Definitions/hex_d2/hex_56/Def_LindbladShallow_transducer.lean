@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d2.hex_56.Def_LindbladShallow_transducer
 -- name    : LindbladShallow_transducer
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-11T04:10:22.666283+00:00
 -- url     : https://prove2.me/theorems/d256f7c3-716b-49b0-bc3c-08f19225dafb
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5a.hex_e2.Def_AndOrSched_reduceOr
 -- name    : AndOrSched_reduceOr
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:28:50.311799+00:00
 -- url     : https://prove2.me/theorems/5ae288ea-877f-4aa2-9c36-8c502568ec81
 -- title:

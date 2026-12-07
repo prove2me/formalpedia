@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b7.hex_e3.Def_GeoQAC_IsProductState
 -- name    : GeoQAC_IsProductState
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T11:28:58.51612+00:00
 -- url     : https://prove2.me/theorems/b7e328d1-a01c-4933-a84b-598c62506222
 -- title:

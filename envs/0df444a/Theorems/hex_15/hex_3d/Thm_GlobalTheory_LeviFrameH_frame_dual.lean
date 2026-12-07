@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_3d.Thm_GlobalTheory_LeviFrameH_frame_dual
 -- name    : GlobalTheory.LeviFrameH.frame_dual
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:12:29.74139+00:00
 -- url     : https://prove2.me/theorems/153d1945-e51a-5825-a3ac-ca1de9d869e9

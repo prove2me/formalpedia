@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b2.hex_8a.Thm_GlobalTheory_VacBridge_piInf_algebraMap
 -- name    : GlobalTheory.VacBridge.piInf_algebraMap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:17:27.109632+00:00
 -- url     : https://prove2.me/theorems/b28a53b4-a116-546a-8fb6-f6fb2510e247

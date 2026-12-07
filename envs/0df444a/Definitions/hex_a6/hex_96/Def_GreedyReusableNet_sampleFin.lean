@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a6.hex_96.Def_GreedyReusableNet_sampleFin
 -- name    : GreedyReusableNet_sampleFin
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T13:33:03.659232+00:00
 -- url     : https://prove2.me/theorems/a6966061-809e-4956-88e3-d081a10cf732
 -- title:

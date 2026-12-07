@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_98.Thm_GlobalTheory_PrIsoScale_pSum_of_iso
 -- name    : GlobalTheory.PrIsoScale.pSum_of_iso
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-05T20:47:19.31141+00:00
 -- url     : https://prove2.me/theorems/05986ccc-093a-5e62-80bd-b08e58a7553e

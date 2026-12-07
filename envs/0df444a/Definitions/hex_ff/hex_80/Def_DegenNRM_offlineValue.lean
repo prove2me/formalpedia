@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ff.hex_80.Def_DegenNRM_offlineValue
 -- name    : DegenNRM_offlineValue
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T05:34:41.315567+00:00
 -- url     : https://prove2.me/theorems/ff80e1b1-7d3a-4422-88fe-ebbb910fdb5e
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_48.hex_59.Def_TentNoise_Msup
 -- name    : TentNoise_Msup
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-12T06:41:39.017138+00:00
 -- url     : https://prove2.me/theorems/48595515-8080-492c-8d5d-7698d38cd0c4
 -- title:

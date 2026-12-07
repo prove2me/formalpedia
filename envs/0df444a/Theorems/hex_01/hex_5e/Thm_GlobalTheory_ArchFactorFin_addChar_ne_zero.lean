@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_5e.Thm_GlobalTheory_ArchFactorFin_addChar_ne_zero
 -- name    : GlobalTheory.ArchFactorFin.addChar_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:05:00.544275+00:00
 -- url     : https://prove2.me/theorems/015e28dc-a509-5bf9-a34e-87a960354706

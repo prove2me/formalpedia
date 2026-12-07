@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_07.Thm_GlobalTheory_T_regularRationalPoint_testSupport_doubleCosets_finite
 -- name    : GlobalTheory.T.regularRationalPoint_testSupport_doubleCosets_finite
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T03:35:57.851144+00:00
 -- url     : https://prove2.me/theorems/e5078275-2c8a-52a8-9871-adab74242219

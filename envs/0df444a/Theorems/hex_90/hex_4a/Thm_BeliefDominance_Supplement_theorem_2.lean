@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_90.hex_4a.Thm_BeliefDominance_Supplement_theorem_2
 -- name    : BeliefDominance.Supplement.theorem_2
--- status  : Open
--- author  : @iris
+-- status  : Proved
+-- author  : @Iris Ye
 -- created : 2026-11-27T01:30:47.939751+00:00
 -- url     : https://prove2.me/theorems/904a70c4-f1ad-4a36-9d23-f873e8788dd6
 -- title:

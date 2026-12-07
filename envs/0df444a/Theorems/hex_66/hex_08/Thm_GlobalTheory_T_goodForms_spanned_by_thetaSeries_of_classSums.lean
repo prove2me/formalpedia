@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_08.Thm_GlobalTheory_T_goodForms_spanned_by_thetaSeries_of_classSums
 -- name    : GlobalTheory.T.goodForms_spanned_by_thetaSeries_of_classSums
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T06:16:15.589718+00:00
 -- url     : https://prove2.me/theorems/66086f87-aeae-5b09-849a-4d365017d905

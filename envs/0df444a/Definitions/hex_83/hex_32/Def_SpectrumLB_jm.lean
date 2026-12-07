@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_83.hex_32.Def_SpectrumLB_jm
 -- name    : SpectrumLB_jm
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:36:23.383186+00:00
 -- url     : https://prove2.me/theorems/83327c10-c3de-41ca-9111-04c4d4ef98cf
 -- title:

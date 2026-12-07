@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_77.hex_c6.Def_MaxEntOCRS_Covers
 -- name    : MaxEntOCRS_Covers
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:30:14.796875+00:00
 -- url     : https://prove2.me/theorems/77c6a0fd-c7ba-4962-8ce2-d3ad8cd4c250
 -- title:

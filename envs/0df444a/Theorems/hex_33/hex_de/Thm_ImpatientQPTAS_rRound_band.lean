@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_33.hex_de.Thm_ImpatientQPTAS_rRound_band
 -- name    : ImpatientQPTAS.rRound_band
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T21:01:43.66383+00:00
 -- url     : https://prove2.me/theorems/33de1739-c37b-4864-8ccc-91aa27439543
 -- title:

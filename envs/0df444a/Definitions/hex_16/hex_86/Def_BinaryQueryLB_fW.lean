@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_16.hex_86.Def_BinaryQueryLB_fW
 -- name    : BinaryQueryLB_fW
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:44:44.856855+00:00
 -- url     : https://prove2.me/theorems/168631a5-da21-4b9f-a197-94f6270b7451
 -- title:

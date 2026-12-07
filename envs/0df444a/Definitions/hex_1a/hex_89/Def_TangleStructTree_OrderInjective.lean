@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_1a.hex_89.Def_TangleStructTree_OrderInjective
 -- name    : TangleStructTree_OrderInjective
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:52:05.573194+00:00
 -- url     : https://prove2.me/theorems/1a8943d8-c546-48ae-b890-d19e0873de0c
 -- title:

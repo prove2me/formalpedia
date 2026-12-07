@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_44.hex_bc.Def_RobustKellyTV_oracleE
 -- name    : RobustKellyTV_oracleE
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:33:17.189282+00:00
 -- url     : https://prove2.me/theorems/44bc9402-1455-4db1-a49c-17e379d20667
 -- title:

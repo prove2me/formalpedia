@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f3.hex_53.Def_FourierRankQLB_QueryAlg_outcomeProb
 -- name    : FourierRankQLB_QueryAlg_outcomeProb
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T00:42:12.641959+00:00
 -- url     : https://prove2.me/theorems/f353f06b-7c96-41b6-9bde-7f32549f958e
 -- title:

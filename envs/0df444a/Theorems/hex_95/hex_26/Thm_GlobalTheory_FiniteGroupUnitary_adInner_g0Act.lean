@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_26.Thm_GlobalTheory_FiniteGroupUnitary_adInner_g0Act
 -- name    : GlobalTheory.FiniteGroupUnitary.adInner_g0Act
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:38:36.371425+00:00
 -- url     : https://prove2.me/theorems/952646e1-b78c-5a5d-acc8-c9f0ef15647d

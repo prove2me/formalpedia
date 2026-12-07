@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_44.hex_27.Thm_TrDegJac_theorem_4_12
 -- name    : TrDegJac.theorem_4_12
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:37:25.224722+00:00
 -- url     : https://prove2.me/theorems/4427e9f2-6508-4942-a048-3eff3c6a33b0
 -- title:

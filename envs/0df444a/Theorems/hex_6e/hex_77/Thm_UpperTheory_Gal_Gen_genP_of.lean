@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_77.Thm_UpperTheory_Gal_Gen_genP_of
 -- name    : UpperTheory.Gal.Gen.genP_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T03:47:14.314242+00:00
 -- url     : https://prove2.me/theorems/6e77f03e-aa09-5cc0-9714-d197325ba581

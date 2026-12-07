@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_95.Thm_P2M_GlobalTheory_TopLevelInv_unrOff_inv__33096f54a693
 -- name    : P2M_GlobalTheory_TopLevelInv_unrOff_inv__33096f54a693
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:31:43.279675+00:00
 -- url     : https://prove2.me/theorems/03951841-9826-5850-827d-d9ab033032e7

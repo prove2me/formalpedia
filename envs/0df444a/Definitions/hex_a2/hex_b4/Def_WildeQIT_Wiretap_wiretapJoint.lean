@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a2.hex_b4.Def_WildeQIT_Wiretap_wiretapJoint
 -- name    : WildeQIT_Wiretap_wiretapJoint
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T04:27:35.539268+00:00
 -- url     : https://prove2.me/theorems/a2b4514b-f2a6-4292-a42b-9088f674bf40
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_8c.hex_3e.Def_MaxMinFracSched_maxDl
 -- name    : MaxMinFracSched_maxDl
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:18:51.281335+00:00
 -- url     : https://prove2.me/theorems/8c3e4ad1-57f0-42e3-abec-3eccc53e07b3
 -- title:

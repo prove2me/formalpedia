@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_72.hex_d1.Thm_LowRankIndicator_feas7_isBounded
 -- name    : LowRankIndicator.feas7_isBounded
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:18:44.457012+00:00
 -- url     : https://prove2.me/theorems/72d1540c-35bc-4fc7-a53a-1d6bfbf66f00
 -- title:

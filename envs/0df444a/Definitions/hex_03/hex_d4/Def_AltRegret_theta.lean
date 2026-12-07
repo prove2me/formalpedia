@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_03.hex_d4.Def_AltRegret_theta
 -- name    : AltRegret_theta
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T00:02:31.156195+00:00
 -- url     : https://prove2.me/theorems/03d4df9e-a30b-43d5-85ba-23b87f1bb42c
 -- title:

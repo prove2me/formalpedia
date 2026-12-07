@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0f.hex_0d.Def_SATotalCoeffLB_parityCheckH
 -- name    : SATotalCoeffLB_parityCheckH
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T17:19:30.994788+00:00
 -- url     : https://prove2.me/theorems/0f0df82a-9ac6-48a0-9540-9a4cdfdf968f
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_38.hex_8c.Def_QMAPlusGap_CoherentSymMeas
 -- name    : QMAPlusGap_CoherentSymMeas
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T04:07:23.230067+00:00
 -- url     : https://prove2.me/theorems/388c4f62-ef0b-457d-93d0-54e38d2ee789
 -- title:

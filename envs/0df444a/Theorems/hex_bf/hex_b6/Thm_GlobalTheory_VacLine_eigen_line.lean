@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_b6.Thm_GlobalTheory_VacLine_eigen_line
 -- name    : GlobalTheory.VacLine.eigen_line
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T03:08:56.058943+00:00
 -- url     : https://prove2.me/theorems/bfb65e2e-11b4-504c-bac0-1273fc4c33db

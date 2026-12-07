@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_89.hex_3c.Def_ProdMixedTomo_Supplement_NonAdaptiveAlg
 -- name    : ProdMixedTomo_Supplement_NonAdaptiveAlg
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T22:31:53.135198+00:00
 -- url     : https://prove2.me/theorems/893ca8cb-b7a7-401d-9093-ba39aeacd745
 -- title:

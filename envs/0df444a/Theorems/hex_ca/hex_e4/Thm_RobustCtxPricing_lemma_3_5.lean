@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ca.hex_e4.Thm_RobustCtxPricing_lemma_3_5
 -- name    : RobustCtxPricing.lemma_3_5
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T23:59:29.077313+00:00
 -- url     : https://prove2.me/theorems/cae47cc5-840b-427a-b0fd-a8d8eb2fe87e
 -- title:

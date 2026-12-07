@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_88.Thm_GlobalTheory_T_derived_action_intertwines_of_group
 -- name    : GlobalTheory.T.derived_action_intertwines_of_group
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T00:56:57.725589+00:00
 -- url     : https://prove2.me/theorems/7688645d-5f23-5ba4-b535-1bf75d4fb616

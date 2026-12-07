@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_39.hex_35.Thm_SigRoute_Supplement_theorem_10
 -- name    : SigRoute.Supplement.theorem_10
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T03:59:24.538575+00:00
 -- url     : https://prove2.me/theorems/39357edd-d2e3-4e8a-9428-dc1c5e856767
 -- title:

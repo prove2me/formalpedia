@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9d.hex_6d.Def_L22EigEst_BoundedRowNorm
 -- name    : L22EigEst_BoundedRowNorm
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T06:15:22.4172+00:00
 -- url     : https://prove2.me/theorems/9d6d3992-3be8-4709-ad12-b3496e9d52ac
 -- title:

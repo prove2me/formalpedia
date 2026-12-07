@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0b.hex_7e.Def_CollectiveDFS_dfs
 -- name    : CollectiveDFS_dfs
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T16:05:53.049831+00:00
 -- url     : https://prove2.me/theorems/0b7e17ed-31e0-451d-9ba4-7d318c5144af
 -- title:

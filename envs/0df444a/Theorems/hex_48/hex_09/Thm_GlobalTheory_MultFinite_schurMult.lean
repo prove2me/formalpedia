@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_09.Thm_GlobalTheory_MultFinite_schurMult
 -- name    : GlobalTheory.MultFinite.schurMult
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T00:33:56.697112+00:00
 -- url     : https://prove2.me/theorems/48096dfb-513f-5bff-8ae7-1a1636625681

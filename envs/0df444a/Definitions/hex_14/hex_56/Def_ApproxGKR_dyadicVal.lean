@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_14.hex_56.Def_ApproxGKR_dyadicVal
 -- name    : ApproxGKR_dyadicVal
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T11:27:02.222566+00:00
 -- url     : https://prove2.me/theorems/145688bb-af80-46ae-bf3a-c22bd7f0e8fb
 -- title:

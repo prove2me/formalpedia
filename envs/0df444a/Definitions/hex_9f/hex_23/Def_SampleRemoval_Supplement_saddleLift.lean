@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9f.hex_23.Def_SampleRemoval_Supplement_saddleLift
 -- name    : SampleRemoval_Supplement_saddleLift
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-17T02:18:43.629837+00:00
 -- url     : https://prove2.me/theorems/9f239b05-c1b8-4dcf-822a-14f23a721aa1
 -- title:

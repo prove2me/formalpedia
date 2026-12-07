@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d1.hex_7e.Def_OracleStateHSP_QueryKind
 -- name    : OracleStateHSP_QueryKind
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T11:28:19.928676+00:00
 -- url     : https://prove2.me/theorems/d17e9659-a8a7-4d20-ba7c-4c66f2a16ac1
 -- title:

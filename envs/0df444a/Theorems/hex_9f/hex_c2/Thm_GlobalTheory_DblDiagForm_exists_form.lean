@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_c2.Thm_GlobalTheory_DblDiagForm_exists_form
 -- name    : GlobalTheory.DblDiagForm.exists_form
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T07:11:58.466922+00:00
 -- url     : https://prove2.me/theorems/9fc26980-07a6-5f34-8ef2-6ea0619951a2

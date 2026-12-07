@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_22.hex_3f.Def_BayesBAI_gap
 -- name    : BayesBAI_gap
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T07:53:39.511103+00:00
 -- url     : https://prove2.me/theorems/223febc3-37aa-4f3c-bf22-e3a634e82295
 -- title:

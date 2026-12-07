@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_7c.hex_33.Thm_SparseBatchBandit_noise_bound
 -- name    : SparseBatchBandit.noise_bound
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:35:18.253536+00:00
 -- url     : https://prove2.me/theorems/7c3358f3-6b4b-49a2-a392-81fba7de6d76
 -- title:

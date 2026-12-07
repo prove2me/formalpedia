@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_04.hex_58.Thm_PrivGaussMS_theorem_B_1
 -- name    : PrivGaussMS.theorem_B_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T04:10:18.510665+00:00
 -- url     : https://prove2.me/theorems/0458d4f1-5cd3-4afb-94fb-496ce90e163b
 -- title:

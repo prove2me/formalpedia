@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c2.hex_93.Def_OracleStateHSP_queryOp
 -- name    : OracleStateHSP_queryOp
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T11:29:16.27475+00:00
 -- url     : https://prove2.me/theorems/c2936592-425d-4b27-982b-96fa0051c4ab
 -- title:

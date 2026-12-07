@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_19.Thm_GlobalTheory_TwInputs_Move_KsIso_rhoStab_iff
 -- name    : GlobalTheory.TwInputs.Move.KsIso.rhoStab_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-05T23:10:50.535797+00:00
 -- url     : https://prove2.me/theorems/dd19adff-c66a-5afc-87b9-fb12776ad998

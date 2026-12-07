@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_15.hex_a5.Thm_InvRiskAlloc_eta_exists
 -- name    : InvRiskAlloc.eta_exists
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:19:14.258347+00:00
 -- url     : https://prove2.me/theorems/15a5c452-4849-485d-af15-24af69444d57
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_e8.Thm_GlobalTheory_SBTransl_exists_nat_subset_nhds
 -- name    : GlobalTheory.SBTransl.exists_nat_subset_nhds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:58:12.435641+00:00
 -- url     : https://prove2.me/theorems/1ae8b0ad-4924-5020-80c3-5e01d250d7c4

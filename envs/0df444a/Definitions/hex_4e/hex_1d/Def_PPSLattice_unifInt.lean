@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4e.hex_1d.Def_PPSLattice_unifInt
 -- name    : PPSLattice_unifInt
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T22:32:21.478021+00:00
 -- url     : https://prove2.me/theorems/4e1dc58c-f9ef-4895-9ca1-6ed56e9de0dd
 -- title:

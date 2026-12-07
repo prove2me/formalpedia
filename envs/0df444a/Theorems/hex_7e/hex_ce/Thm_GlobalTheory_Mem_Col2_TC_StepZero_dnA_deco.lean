@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7e.hex_ce.Thm_GlobalTheory_Mem_Col2_TC_StepZero_dnA_deco
 -- name    : GlobalTheory.Mem.Col2.TC.StepZero.dnA_deco
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-05T23:06:09.625679+00:00
 -- url     : https://prove2.me/theorems/7ecef799-dac1-519d-a97b-7e32574ad135

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_af.hex_2d.Def_KallMayerSLP_RecourseBounds_genEMBound
 -- name    : KallMayerSLP_RecourseBounds_genEMBound
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:13:39.145116+00:00
 -- url     : https://prove2.me/theorems/af2ddfbc-7090-4d57-9cbc-fcbb6a34f3ad
 -- title:

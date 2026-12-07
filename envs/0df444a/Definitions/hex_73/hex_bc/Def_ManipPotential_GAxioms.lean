@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_73.hex_bc.Def_ManipPotential_GAxioms
 -- name    : ManipPotential_GAxioms
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T21:50:23.583472+00:00
 -- url     : https://prove2.me/theorems/73bcd1e2-7f23-4cf8-8909-9843de91683e
 -- title:

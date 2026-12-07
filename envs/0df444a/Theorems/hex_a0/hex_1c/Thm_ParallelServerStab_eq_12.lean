@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_a0.hex_1c.Thm_ParallelServerStab_eq_12
 -- name    : ParallelServerStab.eq_12
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:23:56.418262+00:00
 -- url     : https://prove2.me/theorems/a01cdfcf-7ea0-4f1e-9a6b-6a273f801061
 -- title:

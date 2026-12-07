@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c9.hex_95.Def_KempeCloning_Sector
 -- name    : KempeCloning_Sector
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T15:21:00.227163+00:00
 -- url     : https://prove2.me/theorems/c995b027-9b9a-4e66-be67-d2de1b0e7516
 -- title:

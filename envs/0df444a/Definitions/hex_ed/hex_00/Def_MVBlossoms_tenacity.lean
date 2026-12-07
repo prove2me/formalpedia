@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ed.hex_00.Def_MVBlossoms_tenacity
 -- name    : MVBlossoms_tenacity
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:39:10.599426+00:00
 -- url     : https://prove2.me/theorems/ed000297-5999-4728-a9e7-fb9451ef5e43
 -- title:

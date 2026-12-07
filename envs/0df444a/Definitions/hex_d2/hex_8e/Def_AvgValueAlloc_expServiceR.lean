@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d2.hex_8e.Def_AvgValueAlloc_expServiceR
 -- name    : AvgValueAlloc_expServiceR
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T11:38:22.117418+00:00
 -- url     : https://prove2.me/theorems/d28e5d82-49d6-4e87-b657-022005e0362b
 -- title:

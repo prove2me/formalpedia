@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_dd.hex_53.Def_SysBathGibbs_Coefficient
 -- name    : SysBathGibbs_Coefficient
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:36:10.846001+00:00
 -- url     : https://prove2.me/theorems/dd53185b-4c35-4bd8-abc0-3ab05f9b7f51
 -- title:

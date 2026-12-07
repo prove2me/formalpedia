@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_68.hex_f0.Thm_NontruthfulPA_pessimal_profile
 -- name    : NontruthfulPA.pessimal_profile
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:18:12.43309+00:00
 -- url     : https://prove2.me/theorems/68f0818f-639e-4808-9b62-3db8264be371
 -- title:

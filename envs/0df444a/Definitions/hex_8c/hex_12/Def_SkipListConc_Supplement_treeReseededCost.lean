@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_8c.hex_12.Def_SkipListConc_Supplement_treeReseededCost
 -- name    : SkipListConc_Supplement_treeReseededCost
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T08:00:29.163382+00:00
 -- url     : https://prove2.me/theorems/8c120a9d-8e76-48b0-9c24-4b10250f9a10
 -- title:

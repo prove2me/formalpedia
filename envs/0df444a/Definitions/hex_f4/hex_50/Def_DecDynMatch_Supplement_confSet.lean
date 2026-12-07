@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f4.hex_50.Def_DecDynMatch_Supplement_confSet
 -- name    : DecDynMatch_Supplement_confSet
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T02:25:32.236706+00:00
 -- url     : https://prove2.me/theorems/f45017e7-1bb8-4f20-9b8e-66d918d3b314
 -- title:

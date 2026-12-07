@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0a.hex_58.Thm_GlobalTheory_SchurQuot_exists_const_of_equivariant
 -- name    : GlobalTheory.SchurQuot.exists_const_of_equivariant
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T04:42:07.920468+00:00
 -- url     : https://prove2.me/theorems/0a583504-e6c7-5eb7-92c3-e0b50d3b20dd

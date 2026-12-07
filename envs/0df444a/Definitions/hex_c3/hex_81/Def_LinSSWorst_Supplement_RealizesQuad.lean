@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c3.hex_81.Def_LinSSWorst_Supplement_RealizesQuad
 -- name    : LinSSWorst_Supplement_RealizesQuad
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T12:43:40.442686+00:00
 -- url     : https://prove2.me/theorems/c3813e82-6a2e-4983-a693-5fa1a5172e89
 -- title:

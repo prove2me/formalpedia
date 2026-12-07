@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_09.hex_17.Def_QuantumNoise_IdealNoise
 -- name    : QuantumNoise_IdealNoise
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T04:26:44.887685+00:00
 -- url     : https://prove2.me/theorems/09177edf-d4aa-4e6c-affc-0568b5747bb9
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e3.hex_03.Def_RandLatEnum_Supplement_IsBlockReducedBasis
 -- name    : RandLatEnum_Supplement_IsBlockReducedBasis
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T07:59:42.287567+00:00
 -- url     : https://prove2.me/theorems/e303a8d3-fe32-485c-80ab-9f877f948917
 -- title:

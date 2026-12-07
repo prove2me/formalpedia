@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_8a.hex_e2.Thm_ProcessingNetworks_EntropyIneq_lemma_B_16
 -- name    : ProcessingNetworks.EntropyIneq.lemma_B_16
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T13:28:06.806049+00:00
 -- url     : https://prove2.me/theorems/8ae2b683-4812-4d62-ab09-7f8e97bf2a96
 -- title:

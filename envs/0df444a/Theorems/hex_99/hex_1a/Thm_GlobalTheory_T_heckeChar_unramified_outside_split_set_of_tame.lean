@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_1a.Thm_GlobalTheory_T_heckeChar_unramified_outside_split_set_of_tame
 -- name    : GlobalTheory.T.heckeChar_unramified_outside_split_set_of_tame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:06:55.721689+00:00
 -- url     : https://prove2.me/theorems/991a30b2-3ea8-55dd-9059-22212ccd6778

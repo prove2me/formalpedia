@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_79.Thm_PositivityTheory_Rg_Sw_Glob_DCalcH_evX_dil
 -- name    : PositivityTheory.Rg.Sw.Glob.DCalcH.evX_dil
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:31:01.950414+00:00
 -- url     : https://prove2.me/theorems/9479083b-9d9d-50c1-b14a-efabfd8f5720

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_2f.hex_33.Def_InsiderDonations_Model
 -- name    : InsiderDonations_Model
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T20:20:00.255434+00:00
 -- url     : https://prove2.me/theorems/2f33862e-5ec7-445b-accf-4d91bde1e3bc
 -- title:

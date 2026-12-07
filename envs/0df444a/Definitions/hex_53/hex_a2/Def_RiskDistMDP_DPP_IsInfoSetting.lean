@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_53.hex_a2.Def_RiskDistMDP_DPP_IsInfoSetting
 -- name    : RiskDistMDP_DPP_IsInfoSetting
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:52:37.923049+00:00
 -- url     : https://prove2.me/theorems/53a2f571-2f9b-4a2b-86db-9f67277b96cd
 -- title:

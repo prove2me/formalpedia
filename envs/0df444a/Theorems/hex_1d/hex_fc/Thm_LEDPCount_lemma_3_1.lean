@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_1d.hex_fc.Thm_LEDPCount_lemma_3_1
 -- name    : LEDPCount.lemma_3_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T04:08:04.399819+00:00
 -- url     : https://prove2.me/theorems/1dfc7b1f-65db-4df9-a465-a77da7489329
 -- title:

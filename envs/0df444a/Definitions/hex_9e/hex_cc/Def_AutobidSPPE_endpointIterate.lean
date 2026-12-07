@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9e.hex_cc.Def_AutobidSPPE_endpointIterate
 -- name    : AutobidSPPE_endpointIterate
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T18:02:54.286202+00:00
 -- url     : https://prove2.me/theorems/9ecc59bb-9403-476f-9813-2544bb26ac4e
 -- title:

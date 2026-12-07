@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_9a.hex_ba.Thm_SchmidtKPos_idTensor_posSemidef_of_mem_schmidtClass
 -- name    : SchmidtKPos.idTensor_posSemidef_of_mem_schmidtClass
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:51:54.99707+00:00
 -- url     : https://prove2.me/theorems/9aba3880-2dab-4f22-a18f-0ed6f798c4f5
 -- title:

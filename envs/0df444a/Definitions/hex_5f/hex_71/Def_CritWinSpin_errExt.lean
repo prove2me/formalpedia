@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5f.hex_71.Def_CritWinSpin_errExt
 -- name    : CritWinSpin_errExt
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:40:07.79047+00:00
 -- url     : https://prove2.me/theorems/5f71b2a2-77e8-4434-bff6-4e2c2b90d458
 -- title:

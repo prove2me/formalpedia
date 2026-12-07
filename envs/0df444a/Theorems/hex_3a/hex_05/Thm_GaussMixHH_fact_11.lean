@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_3a.hex_05.Thm_GaussMixHH_fact_11
 -- name    : GaussMixHH.fact_11
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:32:07.21058+00:00
 -- url     : https://prove2.me/theorems/3a05b9bb-37fb-40e8-81a0-393d5c733938
 -- title:

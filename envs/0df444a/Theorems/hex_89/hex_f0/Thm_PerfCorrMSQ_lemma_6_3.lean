@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_89.hex_f0.Thm_PerfCorrMSQ_lemma_6_3
 -- name    : PerfCorrMSQ.lemma_6_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:40:01.052432+00:00
 -- url     : https://prove2.me/theorems/89f09d16-e5c4-43d6-b854-a2729edc53b2
 -- title:

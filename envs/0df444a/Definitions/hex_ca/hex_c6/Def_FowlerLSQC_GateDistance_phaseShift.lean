@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ca.hex_c6.Def_FowlerLSQC_GateDistance_phaseShift
 -- name    : FowlerLSQC_GateDistance_phaseShift
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:36:28.973402+00:00
 -- url     : https://prove2.me/theorems/cac6e129-6a09-4075-a3db-d635c3646b13
 -- title:

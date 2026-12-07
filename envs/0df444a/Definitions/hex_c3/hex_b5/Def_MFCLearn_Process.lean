@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c3.hex_b5.Def_MFCLearn_Process
 -- name    : MFCLearn_Process
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:44:29.093839+00:00
 -- url     : https://prove2.me/theorems/c3b5c500-ded6-45c0-863a-f6b16303960b
 -- title:

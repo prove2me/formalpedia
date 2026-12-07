@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_40.hex_2d.Def_ContPatrol_MetricGraph_IsNetwork
 -- name    : ContPatrol_MetricGraph_IsNetwork
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:10:26.151205+00:00
 -- url     : https://prove2.me/theorems/402d23c7-bc6f-4f75-b51d-0afc0f990c02
 -- title:

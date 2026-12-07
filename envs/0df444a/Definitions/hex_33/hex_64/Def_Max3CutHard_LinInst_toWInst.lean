@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_33.hex_64.Def_Max3CutHard_LinInst_toWInst
 -- name    : Max3CutHard_LinInst_toWInst
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:45:14.727211+00:00
 -- url     : https://prove2.me/theorems/33642db2-fbd2-4069-8b56-0340171cff4c
 -- title:

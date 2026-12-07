@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_b7.hex_b1.Thm_RiskStopTC_attainment_step
 -- name    : RiskStopTC.attainment_step
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:36:06.582349+00:00
 -- url     : https://prove2.me/theorems/b7b16d5a-c414-4553-b3e0-fe3bbaffadf0
 -- title:

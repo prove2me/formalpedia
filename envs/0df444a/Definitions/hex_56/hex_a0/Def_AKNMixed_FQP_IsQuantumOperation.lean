@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_56.hex_a0.Def_AKNMixed_FQP_IsQuantumOperation
 -- name    : AKNMixed_FQP_IsQuantumOperation
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T03:14:31.267298+00:00
 -- url     : https://prove2.me/theorems/56a0d51e-6937-4a68-bbd8-2b3cc70b8045
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_79.hex_71.Def_LiuZhangBRW_Concentration_BRWModel
 -- name    : LiuZhangBRW_Concentration_BRWModel
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:18:37.295196+00:00
 -- url     : https://prove2.me/theorems/79714800-ced2-4b6c-b125-f8bd53b79c76
 -- title:

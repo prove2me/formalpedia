@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3a.hex_0e.Def_MFCLiquidation_Params
 -- name    : MFCLiquidation_Params
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:23:37.261643+00:00
 -- url     : https://prove2.me/theorems/3a0e4d69-1c4c-4ce1-a5b7-35281ebd9865
 -- title:

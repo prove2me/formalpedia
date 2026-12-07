@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f6.hex_cb.Def_NKtLB_alg1N
 -- name    : NKtLB_alg1N
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T05:56:39.131941+00:00
 -- url     : https://prove2.me/theorems/f6cb67df-9a16-427f-abc6-0a751903b9b8
 -- title:

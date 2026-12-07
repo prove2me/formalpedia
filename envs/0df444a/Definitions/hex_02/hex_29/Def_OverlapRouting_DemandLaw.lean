@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_02.hex_29.Def_OverlapRouting_DemandLaw
 -- name    : OverlapRouting_DemandLaw
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T05:34:18.197756+00:00
 -- url     : https://prove2.me/theorems/022953b7-8b18-4855-834c-ee8f2b3f0767
 -- title:

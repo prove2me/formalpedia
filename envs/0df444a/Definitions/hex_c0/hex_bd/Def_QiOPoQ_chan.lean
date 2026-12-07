@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c0.hex_bd.Def_QiOPoQ_chan
 -- name    : QiOPoQ_chan
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:01:29.786527+00:00
 -- url     : https://prove2.me/theorems/c0bdc5f2-be64-47dc-8fe6-508871b9b1eb
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_68.Thm_GlobalTheory_DownLift_GenSplit_placeOp_keep
 -- name    : GlobalTheory.DownLift.GenSplit.placeOp_keep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:31:58.643576+00:00
 -- url     : https://prove2.me/theorems/db6853be-2cba-58ce-a6f1-d80fbf2b24c7

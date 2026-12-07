@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_92.hex_30.Def_FracMPGA_setS
 -- name    : FracMPGA_setS
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:40:52.782501+00:00
 -- url     : https://prove2.me/theorems/9230d80e-2216-4d61-b26d-65499c9ef40d
 -- title:

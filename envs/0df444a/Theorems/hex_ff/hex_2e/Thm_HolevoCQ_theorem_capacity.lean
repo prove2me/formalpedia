@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ff.hex_2e.Thm_HolevoCQ_theorem_capacity
 -- name    : HolevoCQ.theorem_capacity
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T03:18:53.543482+00:00
 -- url     : https://prove2.me/theorems/ff2e38e9-4544-4182-83c1-4f53d70b2afc
 -- title:

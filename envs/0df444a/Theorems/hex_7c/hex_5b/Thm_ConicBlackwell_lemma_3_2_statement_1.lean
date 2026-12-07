@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_7c.hex_5b.Thm_ConicBlackwell_lemma_3_2_statement_1
 -- name    : ConicBlackwell.lemma_3_2_statement_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T12:42:34.884049+00:00
 -- url     : https://prove2.me/theorems/7c5b65d1-50e4-4c51-99b1-e466e9e746d2
 -- title:

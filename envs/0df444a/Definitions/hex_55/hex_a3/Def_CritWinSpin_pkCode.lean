@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_55.hex_a3.Def_CritWinSpin_pkCode
 -- name    : CritWinSpin_pkCode
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:37:37.920195+00:00
 -- url     : https://prove2.me/theorems/55a377d4-10e8-4d9f-b8dd-9d6816d23e0d
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_85.hex_49.Def_NSWBetter_bucket
 -- name    : NSWBetter_bucket
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:51:26.185972+00:00
 -- url     : https://prove2.me/theorems/85494f24-4250-4eb6-a876-09e55e915e1d
 -- title:

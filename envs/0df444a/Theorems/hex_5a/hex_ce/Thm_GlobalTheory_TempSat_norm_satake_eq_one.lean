@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_ce.Thm_GlobalTheory_TempSat_norm_satake_eq_one
 -- name    : GlobalTheory.TempSat.norm_satake_eq_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T03:23:54.108705+00:00
 -- url     : https://prove2.me/theorems/5aceb69c-e17b-5be1-8b84-fa84abf69871

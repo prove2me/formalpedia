@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_76.hex_8d.Thm_InflMaxAdapt_eq_5
 -- name    : InflMaxAdapt.eq_5
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T16:39:49.31611+00:00
 -- url     : https://prove2.me/theorems/768ddee5-079a-4400-a740-9658a531ea50
 -- title:

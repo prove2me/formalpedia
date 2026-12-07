@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_88.hex_0b.Def_MatroidOptGame_UnionIndep
 -- name    : MatroidOptGame_UnionIndep
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T12:49:44.702429+00:00
 -- url     : https://prove2.me/theorems/880b7c96-9d05-48d7-89ed-01d48cc4a28e
 -- title:

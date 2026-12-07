@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_90.hex_d5.Def_AKNMixed_FQP_QGate
 -- name    : AKNMixed_FQP_QGate
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T03:15:38.162007+00:00
 -- url     : https://prove2.me/theorems/90d5ffb5-99f5-4b75-844a-e327e5439835
 -- title:

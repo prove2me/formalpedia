@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_50.hex_cc.Thm_EffHorizonProphet_sharp_single_quantile
 -- name    : EffHorizonProphet.sharp_single_quantile
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T05:46:27.596372+00:00
 -- url     : https://prove2.me/theorems/50cc184d-12d5-40a8-9070-bbd7bdae1345
 -- title:

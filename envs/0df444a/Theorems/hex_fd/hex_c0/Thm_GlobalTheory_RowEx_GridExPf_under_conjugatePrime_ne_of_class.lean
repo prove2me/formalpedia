@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_c0.Thm_GlobalTheory_RowEx_GridExPf_under_conjugatePrime_ne_of_class
 -- name    : GlobalTheory.RowEx.GridExPf.under_conjugatePrime_ne_of_class
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:04:34.409549+00:00
 -- url     : https://prove2.me/theorems/fdc059c9-7289-51a2-8da1-6094cdb1c164

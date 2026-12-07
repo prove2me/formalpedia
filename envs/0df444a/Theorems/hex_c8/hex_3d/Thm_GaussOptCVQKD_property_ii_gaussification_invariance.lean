@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c8.hex_3d.Thm_GaussOptCVQKD_property_ii_gaussification_invariance
 -- name    : GaussOptCVQKD.property_ii_gaussification_invariance
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T16:02:24.51167+00:00
 -- url     : https://prove2.me/theorems/c83d00b5-bf27-489a-a6ce-b7be7a3615c6
 -- title:

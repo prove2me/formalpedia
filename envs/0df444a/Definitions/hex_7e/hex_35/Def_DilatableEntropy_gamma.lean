@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7e.hex_35.Def_DilatableEntropy_gamma
 -- name    : DilatableEntropy_gamma
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T07:50:46.452366+00:00
 -- url     : https://prove2.me/theorems/7e359771-465d-4065-bb1e-06a6277d81fe
 -- title:

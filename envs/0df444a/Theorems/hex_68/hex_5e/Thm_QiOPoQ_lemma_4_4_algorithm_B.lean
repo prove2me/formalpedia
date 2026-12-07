@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_68.hex_5e.Thm_QiOPoQ_lemma_4_4_algorithm_B
 -- name    : QiOPoQ.lemma_4_4_algorithm_B
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:07:59.319846+00:00
 -- url     : https://prove2.me/theorems/685e65bf-71a7-4665-9573-7ee6ede410f9
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_62.hex_db.Def_OptGaussTomo_vecPow
 -- name    : OptGaussTomo_vecPow
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T04:05:34.469259+00:00
 -- url     : https://prove2.me/theorems/62dbffa4-60db-4f81-a805-3d84ad005265
 -- title:

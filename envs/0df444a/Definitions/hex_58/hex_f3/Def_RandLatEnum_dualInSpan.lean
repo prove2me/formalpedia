@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_58.hex_f3.Def_RandLatEnum_dualInSpan
 -- name    : RandLatEnum_dualInSpan
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T23:13:47.984097+00:00
 -- url     : https://prove2.me/theorems/58f38a48-c795-4340-be0a-d1271d5325b3
 -- title:

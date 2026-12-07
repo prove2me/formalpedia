@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3b.hex_1b.Def_PWDB_DBPrimeProgram
 -- name    : PWDB_DBPrimeProgram
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T13:37:53.365136+00:00
 -- url     : https://prove2.me/theorems/3b1bb958-27cb-484f-9c45-8c12e7692408
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_76.hex_11.Def_GeoQAC_Supplement_cutRank
 -- name    : GeoQAC_Supplement_cutRank
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T05:18:52.515142+00:00
 -- url     : https://prove2.me/theorems/76114d46-1de1-4d1f-9a85-c89fccd3c61c
 -- title:

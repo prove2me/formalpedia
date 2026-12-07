@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b1.hex_e5.Def_BauerleRiederMDP_RegimeSwitching_admFrac
 -- name    : BauerleRiederMDP_RegimeSwitching_admFrac
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:23:21.355061+00:00
 -- url     : https://prove2.me/theorems/b1e5c4fc-76b8-4b64-9162-358865647b16
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_71.hex_a7.Def_PhyloCSP_Template
 -- name    : PhyloCSP_Template
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T17:22:08.051822+00:00
 -- url     : https://prove2.me/theorems/71a7648a-66ac-45ef-bf3d-0087d730d677
 -- title:

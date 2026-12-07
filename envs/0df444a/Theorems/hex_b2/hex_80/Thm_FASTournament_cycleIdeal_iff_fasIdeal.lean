@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_b2.hex_80.Thm_FASTournament_cycleIdeal_iff_fasIdeal
 -- name    : FASTournament.cycleIdeal_iff_fasIdeal
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:34:36.461391+00:00
 -- url     : https://prove2.me/theorems/b280b787-bbf0-4236-b94f-743fcdb18c92
 -- title:

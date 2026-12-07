@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0c.hex_a9.Def_PPSLattice_gadget
 -- name    : PPSLattice_gadget
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T22:32:12.862211+00:00
 -- url     : https://prove2.me/theorems/0ca953c9-e706-49f1-a05f-f66a040854ef
 -- title:

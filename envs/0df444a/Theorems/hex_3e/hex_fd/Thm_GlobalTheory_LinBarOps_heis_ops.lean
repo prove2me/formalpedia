@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_fd.Thm_GlobalTheory_LinBarOps_heis_ops
 -- name    : GlobalTheory.LinBarOps.heis_ops
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T07:17:53.129497+00:00
 -- url     : https://prove2.me/theorems/3efdd7c9-52e6-5bd5-bec8-16ab8268560c

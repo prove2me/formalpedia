@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_65.hex_71.Def_ExactAmpDich_Supplement_Codes
 -- name    : ExactAmpDich_Supplement_Codes
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T09:19:06.549205+00:00
 -- url     : https://prove2.me/theorems/6571c102-3fca-42e1-8720-24f98767ba22
 -- title:

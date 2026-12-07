@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ce.hex_01.Def_BundleGerbeStable_BundleGerbe
 -- name    : BundleGerbeStable_BundleGerbe
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:44:03.175834+00:00
 -- url     : https://prove2.me/theorems/ce01425a-443a-4588-af51-46a879042de5
 -- title:

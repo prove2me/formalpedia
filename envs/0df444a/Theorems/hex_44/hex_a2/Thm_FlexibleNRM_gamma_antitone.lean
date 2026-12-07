@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_44.hex_a2.Thm_FlexibleNRM_gamma_antitone
 -- name    : FlexibleNRM.gamma_antitone
--- status  : Open
--- author  : @iris
+-- status  : Proved
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:25:56.797375+00:00
 -- url     : https://prove2.me/theorems/44a231a8-d21e-43f2-a18b-d5f01dd8f160
 -- title:

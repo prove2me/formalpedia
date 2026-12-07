@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_e9.hex_52.Thm_FermiHubbardMix_lemma_15_3
 -- name    : FermiHubbardMix.lemma_15_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:36:00.106181+00:00
 -- url     : https://prove2.me/theorems/e9522bea-bce1-4347-89bf-409c5ab30596
 -- title:

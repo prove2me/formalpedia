@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ac.hex_46.Def_DIObliviousTransfer_CodeFamily
 -- name    : DIObliviousTransfer_CodeFamily
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-11T09:03:05.789845+00:00
 -- url     : https://prove2.me/theorems/ac460f56-231b-43af-be61-0831e6a998c9
 -- title:

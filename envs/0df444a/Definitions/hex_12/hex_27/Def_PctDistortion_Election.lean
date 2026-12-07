@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_12.hex_27.Def_PctDistortion_Election
 -- name    : PctDistortion_Election
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:39:58.158936+00:00
 -- url     : https://prove2.me/theorems/1227046f-714e-4bad-a868-06a65eda228d
 -- title:

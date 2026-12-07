@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_8e.hex_e4.Def_OfflineToOnline_IsSatisfiable
 -- name    : OfflineToOnline_IsSatisfiable
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:32:59.48526+00:00
 -- url     : https://prove2.me/theorems/8ee44622-006f-495b-b629-3dc6b8986bc2
 -- title:

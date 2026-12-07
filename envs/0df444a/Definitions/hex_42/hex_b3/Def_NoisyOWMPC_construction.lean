@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_42.hex_b3.Def_NoisyOWMPC_construction
 -- name    : NoisyOWMPC_construction
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T07:54:02.456095+00:00
 -- url     : https://prove2.me/theorems/42b3d3d6-dc65-4afb-b778-37415c65f5bc
 -- title:

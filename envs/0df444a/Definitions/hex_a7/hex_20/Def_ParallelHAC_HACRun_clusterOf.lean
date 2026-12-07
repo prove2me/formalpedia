@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a7.hex_20.Def_ParallelHAC_HACRun_clusterOf
 -- name    : ParallelHAC_HACRun_clusterOf
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T11:27:22.444206+00:00
 -- url     : https://prove2.me/theorems/a720d122-f072-4cc1-bc2c-64c78af369b1
 -- title:

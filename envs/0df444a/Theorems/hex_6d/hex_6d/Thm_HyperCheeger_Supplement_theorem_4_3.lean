@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_6d.hex_6d.Thm_HyperCheeger_Supplement_theorem_4_3
 -- name    : HyperCheeger.Supplement.theorem_4_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T07:02:07.285892+00:00
 -- url     : https://prove2.me/theorems/6d6d3f4a-d2fa-4830-907f-d620456b6a84
 -- title:

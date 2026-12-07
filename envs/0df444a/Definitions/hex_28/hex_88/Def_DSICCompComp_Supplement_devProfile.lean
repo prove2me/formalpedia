@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_28.hex_88.Def_DSICCompComp_Supplement_devProfile
 -- name    : DSICCompComp_Supplement_devProfile
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T14:24:36.480185+00:00
 -- url     : https://prove2.me/theorems/28888ac4-4d7d-443b-88d9-82a75238011e
 -- title:

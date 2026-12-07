@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_74.hex_42.Def_CombOpt_MatroidIntersectionPolytope_IsOptimal82
 -- name    : CombOpt_MatroidIntersectionPolytope_IsOptimal82
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:41:37.197726+00:00
 -- url     : https://prove2.me/theorems/744275ac-4ff4-4849-b270-a4d5365718be
 -- title:

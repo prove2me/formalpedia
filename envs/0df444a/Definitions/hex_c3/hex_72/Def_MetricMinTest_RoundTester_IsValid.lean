@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c3.hex_72.Def_MetricMinTest_RoundTester_IsValid
 -- name    : MetricMinTest_RoundTester_IsValid
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T03:09:47.31199+00:00
 -- url     : https://prove2.me/theorems/c3729b8d-d571-4ae4-9989-4b57949e41ec
 -- title:

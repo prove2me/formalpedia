@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_55.hex_d4.Def_PricingInvCensored_Controller
 -- name    : PricingInvCensored_Controller
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:50:11.632555+00:00
 -- url     : https://prove2.me/theorems/55d4f458-10d3-4b77-9e02-71e2f073f8eb
 -- title:

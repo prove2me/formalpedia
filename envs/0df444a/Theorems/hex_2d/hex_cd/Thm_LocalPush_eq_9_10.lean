@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_2d.hex_cd.Thm_LocalPush_eq_9_10
 -- name    : LocalPush.eq_9_10
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T23:06:07.285901+00:00
 -- url     : https://prove2.me/theorems/2dcd45fa-8f44-4ff0-b2fb-fd6bbd9c4b50
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a1.hex_50.Def_AgnosticTNS_Supplement_groupState
 -- name    : AgnosticTNS_Supplement_groupState
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T01:39:53.657288+00:00
 -- url     : https://prove2.me/theorems/a150c154-64ba-49de-86df-9000b30acc22
 -- title:

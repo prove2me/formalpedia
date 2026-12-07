@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_5d.hex_6e.Thm_WICanon_theorem_3_1
 -- name    : WICanon.theorem_3_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T11:08:13.406506+00:00
 -- url     : https://prove2.me/theorems/5d6e5f0f-c601-48c1-91f7-87892fea9ccf
 -- title:

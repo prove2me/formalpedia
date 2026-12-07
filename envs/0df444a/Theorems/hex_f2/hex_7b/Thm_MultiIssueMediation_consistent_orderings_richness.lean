@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_f2.hex_7b.Thm_MultiIssueMediation_consistent_orderings_richness
 -- name    : MultiIssueMediation.consistent_orderings_richness
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:19:50.044534+00:00
 -- url     : https://prove2.me/theorems/f27b7c5e-efc3-44ee-91ec-9db3fbf99c56
 -- title:

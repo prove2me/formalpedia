@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_86.Thm_GlobalTheory_T_norm_mem_norm_group
 -- name    : GlobalTheory.T.norm_mem_norm_group
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:08:05.856193+00:00
 -- url     : https://prove2.me/theorems/ec8679f0-97f3-5adf-b7a2-66ab8a931832

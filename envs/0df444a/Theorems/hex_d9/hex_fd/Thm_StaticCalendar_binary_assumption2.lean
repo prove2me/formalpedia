@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_d9.hex_fd.Thm_StaticCalendar_binary_assumption2
 -- name    : StaticCalendar.binary_assumption2
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T04:26:48.528502+00:00
 -- url     : https://prove2.me/theorems/d9fd4457-6c2a-4d64-af1a-5f064fcb2340
 -- title:

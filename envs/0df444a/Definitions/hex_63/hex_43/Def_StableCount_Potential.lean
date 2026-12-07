@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_63.hex_43.Def_StableCount_Potential
 -- name    : StableCount_Potential
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:49:51.483134+00:00
 -- url     : https://prove2.me/theorems/6343e687-3525-47c0-a942-22a80d4a69cb
 -- title:

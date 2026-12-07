@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4e.hex_a7.Def_LiftSAParity_Supplement_IsBlockLocalDist
 -- name    : LiftSAParity_Supplement_IsBlockLocalDist
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T14:12:21.9752+00:00
 -- url     : https://prove2.me/theorems/4ea72b94-0f16-4ccf-a4c7-9359485a05ef
 -- title:

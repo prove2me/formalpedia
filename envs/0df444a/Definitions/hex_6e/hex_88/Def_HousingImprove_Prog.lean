@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_6e.hex_88.Def_HousingImprove_Prog
 -- name    : HousingImprove_Prog
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T15:26:15.821365+00:00
 -- url     : https://prove2.me/theorems/6e8831ca-8c69-43e3-8eb3-b9492270345e
 -- title:

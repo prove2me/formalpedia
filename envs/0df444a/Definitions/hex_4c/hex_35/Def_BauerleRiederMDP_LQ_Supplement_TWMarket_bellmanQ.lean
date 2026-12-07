@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4c.hex_35.Def_BauerleRiederMDP_LQ_Supplement_TWMarket_bellmanQ
 -- name    : BauerleRiederMDP_LQ_Supplement_TWMarket_bellmanQ
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-26T23:34:26.906421+00:00
 -- url     : https://prove2.me/theorems/4c3516f6-1fc7-4f8e-8960-dde338a55f6a
 -- title:

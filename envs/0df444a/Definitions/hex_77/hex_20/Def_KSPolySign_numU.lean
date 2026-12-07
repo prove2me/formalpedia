@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_77.hex_20.Def_KSPolySign_numU
 -- name    : KSPolySign_numU
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T22:35:16.947291+00:00
 -- url     : https://prove2.me/theorems/77206fad-dc7d-42fc-8a50-4c349f2c18d9
 -- title:

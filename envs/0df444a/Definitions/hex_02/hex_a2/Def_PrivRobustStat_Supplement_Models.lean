@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_02.hex_a2.Def_PrivRobustStat_Supplement_Models
 -- name    : PrivRobustStat_Supplement_Models
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T07:02:33.785208+00:00
 -- url     : https://prove2.me/theorems/02a2cebc-a4b1-4ce1-b620-4989840d7a72
 -- title:

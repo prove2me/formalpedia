@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_8c.hex_b9.Def_BayesBAI_empMean
 -- name    : BayesBAI_empMean
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T07:54:10.142981+00:00
 -- url     : https://prove2.me/theorems/8cb9d775-9a56-419d-85eb-de07b43f4b52
 -- title:

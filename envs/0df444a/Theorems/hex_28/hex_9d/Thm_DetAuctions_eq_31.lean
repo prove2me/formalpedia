@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_28.hex_9d.Thm_DetAuctions_eq_31
 -- name    : DetAuctions.eq_31
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:17:18.015133+00:00
 -- url     : https://prove2.me/theorems/289db276-9fe3-41ab-bf43-bf53a59e7e32
 -- title:

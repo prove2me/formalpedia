@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0a.hex_e2.Thm_GlobalTheory_T_exists_inertiaFixed_integral_of_separating_element
 -- name    : GlobalTheory.T.exists_inertiaFixed_integral_of_separating_element
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:08:15.297705+00:00
 -- url     : https://prove2.me/theorems/0ae26ce6-7fdf-5d97-9da6-702625668151

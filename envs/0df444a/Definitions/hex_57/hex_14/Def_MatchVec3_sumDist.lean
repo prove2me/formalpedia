@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_57.hex_14.Def_MatchVec3_sumDist
 -- name    : MatchVec3_sumDist
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:40:53.812194+00:00
 -- url     : https://prove2.me/theorems/5714b9e3-d4d5-47ee-ad90-49d3b91312a0
 -- title:

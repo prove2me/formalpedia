@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_7f.hex_16.Thm_KallMayerSLP_SimpleRecourse_lemma_2_15
 -- name    : KallMayerSLP.SimpleRecourse.lemma_2_15
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:13:20.533368+00:00
 -- url     : https://prove2.me/theorems/7f16b1bc-4ad3-4202-a90e-40012fb8e389
 -- title:

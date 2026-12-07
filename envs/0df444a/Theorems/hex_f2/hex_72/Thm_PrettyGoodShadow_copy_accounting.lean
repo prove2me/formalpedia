@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_f2.hex_72.Thm_PrettyGoodShadow_copy_accounting
 -- name    : PrettyGoodShadow.copy_accounting
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:31:13.449956+00:00
 -- url     : https://prove2.me/theorems/f2727e0e-22ff-43a2-86db-0b521bf65eaf
 -- title:

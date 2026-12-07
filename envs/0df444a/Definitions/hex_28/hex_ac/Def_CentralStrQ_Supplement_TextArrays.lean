@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_28.hex_ac.Def_CentralStrQ_Supplement_TextArrays
 -- name    : CentralStrQ_Supplement_TextArrays
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T09:20:57.761062+00:00
 -- url     : https://prove2.me/theorems/28acc8b3-4df8-4e6d-b669-429917305adb
 -- title:

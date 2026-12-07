@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_e2.hex_c6.Thm_MaskingHardness_Supplement_theorem_1_16
 -- name    : MaskingHardness.Supplement.theorem_1_16
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T05:35:07.768192+00:00
 -- url     : https://prove2.me/theorems/e2c60069-aade-4970-8809-25ba8a5415ae
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_6f.hex_aa.Def_PreservePast_Supplement_HidesRecords
 -- name    : PreservePast_Supplement_HidesRecords
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-22T04:28:36.912543+00:00
 -- url     : https://prove2.me/theorems/6faa3ac6-db50-49f8-a56d-f0f9c83ab55c
 -- title:

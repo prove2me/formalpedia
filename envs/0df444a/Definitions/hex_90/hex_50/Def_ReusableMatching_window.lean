@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_90.hex_50.Def_ReusableMatching_window
 -- name    : ReusableMatching_window
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T05:30:30.989125+00:00
 -- url     : https://prove2.me/theorems/90506d23-f8bd-452d-a776-05f0d6f48c6c
 -- title:

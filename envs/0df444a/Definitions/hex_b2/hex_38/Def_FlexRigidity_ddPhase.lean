@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b2.hex_38.Def_FlexRigidity_ddPhase
 -- name    : FlexRigidity_ddPhase
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:18:31.985699+00:00
 -- url     : https://prove2.me/theorems/b238ddd9-33d7-4600-a8ba-f15e6760bab0
 -- title:

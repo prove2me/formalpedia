@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_7c.Thm_GlobalTheory_ArchIsom_acts_norm_sq_eq
 -- name    : GlobalTheory.ArchIsom.acts_norm_sq_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:45:36.868158+00:00
 -- url     : https://prove2.me/theorems/5d7cabe8-2ff8-5d39-87d7-85aa5c38d134

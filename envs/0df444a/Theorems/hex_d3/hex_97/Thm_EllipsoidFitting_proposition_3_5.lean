@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_d3.hex_97.Thm_EllipsoidFitting_proposition_3_5
 -- name    : EllipsoidFitting.proposition_3_5
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:44:53.778541+00:00
 -- url     : https://prove2.me/theorems/d397fbc8-162b-4cde-87c2-d286608b70e0
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_19.hex_d2.Thm_PersistQMem_lemma_6_3
 -- name    : PersistQMem.lemma_6_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T08:48:21.876325+00:00
 -- url     : https://prove2.me/theorems/19d20d7d-6e2a-4888-a93e-5b6efc7d6b46
 -- title:

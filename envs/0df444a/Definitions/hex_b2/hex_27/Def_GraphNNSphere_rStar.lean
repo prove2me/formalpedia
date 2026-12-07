@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b2.hex_27.Def_GraphNNSphere_rStar
 -- name    : GraphNNSphere_rStar
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T06:37:26.110964+00:00
 -- url     : https://prove2.me/theorems/b227377f-510d-4bdc-a379-9cedef5104e5
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_8a.hex_34.Thm_RandOrderCSP_lemma_10_14
 -- name    : RandOrderCSP.lemma_10_14
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:10:40.147179+00:00
 -- url     : https://prove2.me/theorems/8a34b4f6-9307-4b96-85bb-10832347bc8f
 -- title:

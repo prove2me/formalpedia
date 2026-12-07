@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_11.hex_19.Def_FowlerLSQC_Canonical_InChamber
 -- name    : FowlerLSQC_Canonical_InChamber
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:34:52.591873+00:00
 -- url     : https://prove2.me/theorems/1119f705-813f-4f37-963a-c6e42c03695b
 -- title:

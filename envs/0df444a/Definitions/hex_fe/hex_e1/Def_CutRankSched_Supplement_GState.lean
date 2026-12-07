@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_fe.hex_e1.Def_CutRankSched_Supplement_GState
 -- name    : CutRankSched_Supplement_GState
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T09:43:45.671049+00:00
 -- url     : https://prove2.me/theorems/fee1cd45-d2c2-41f5-8679-55806249bf9a
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_cc.hex_69.Thm_FuchsThesis_Types_theorem_2_5
 -- name    : FuchsThesis.Types.theorem_2_5
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T15:21:45.006986+00:00
 -- url     : https://prove2.me/theorems/cc690b9e-3111-4b0f-85de-fab20e256245
 -- title:

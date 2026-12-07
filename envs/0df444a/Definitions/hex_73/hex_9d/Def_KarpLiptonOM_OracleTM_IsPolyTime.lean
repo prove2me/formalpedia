@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_73.hex_9d.Def_KarpLiptonOM_OracleTM_IsPolyTime
 -- name    : KarpLiptonOM_OracleTM_IsPolyTime
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:44:59.939866+00:00
 -- url     : https://prove2.me/theorems/739d4733-88e9-4989-8d2d-caf9e6cb1e40
 -- title:

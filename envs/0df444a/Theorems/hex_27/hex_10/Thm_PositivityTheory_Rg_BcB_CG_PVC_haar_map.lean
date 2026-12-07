@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_10.Thm_PositivityTheory_Rg_BcB_CG_PVC_haar_map
 -- name    : PositivityTheory.Rg.BcB.CG.PVC.haar_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:31:07.886846+00:00
 -- url     : https://prove2.me/theorems/27100252-8c63-5c49-bf98-b56b69b1fb38

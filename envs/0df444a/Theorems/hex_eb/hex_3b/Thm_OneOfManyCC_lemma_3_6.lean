@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_eb.hex_3b.Thm_OneOfManyCC_lemma_3_6
 -- name    : OneOfManyCC.lemma_3_6
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T07:52:47.23798+00:00
 -- url     : https://prove2.me/theorems/eb3b55a5-9476-4c42-b837-8f6f670979f0
 -- title:

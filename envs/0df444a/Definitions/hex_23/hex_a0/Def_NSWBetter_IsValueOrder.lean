@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_23.hex_a0.Def_NSWBetter_IsValueOrder
 -- name    : NSWBetter_IsValueOrder
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:51:25.404464+00:00
 -- url     : https://prove2.me/theorems/23a0527f-f9fa-4b68-9b89-6a99e95e0aad
 -- title:

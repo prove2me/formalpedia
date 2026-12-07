@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_01.hex_ca.Def_ManipPotential_Supplement_IRVSurvives
 -- name    : ManipPotential_Supplement_IRVSurvives
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T01:03:27.190885+00:00
 -- url     : https://prove2.me/theorems/01caa2f3-15c3-45b3-a2e3-3e8a11c9160c
 -- title:

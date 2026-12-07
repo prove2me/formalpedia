@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_45.Thm_GlobalTheory_DefPt_IntNorm_integral_and_norm_le
 -- name    : GlobalTheory.DefPt.IntNorm.integral_and_norm_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-05T18:55:06.434365+00:00
 -- url     : https://prove2.me/theorems/3545f691-ad27-5d1a-8bc0-fd2aa8ae3331

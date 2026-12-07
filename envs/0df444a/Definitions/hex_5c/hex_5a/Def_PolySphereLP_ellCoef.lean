@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5c.hex_5a.Def_PolySphereLP_ellCoef
 -- name    : PolySphereLP_ellCoef
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:56:32.809217+00:00
 -- url     : https://prove2.me/theorems/5c5aceba-cbb7-4f85-84eb-b2e0212e4c2d
 -- title:

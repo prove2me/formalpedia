@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_68.hex_df.Def_TransitoryQueue_load
 -- name    : TransitoryQueue_load
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:01:09.527606+00:00
 -- url     : https://prove2.me/theorems/68dfc34c-e6e0-4eea-b107-4dc8d3aeb242
 -- title:

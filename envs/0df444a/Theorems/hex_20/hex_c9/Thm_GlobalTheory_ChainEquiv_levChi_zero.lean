@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_c9.Thm_GlobalTheory_ChainEquiv_levChi_zero
 -- name    : GlobalTheory.ChainEquiv.levChi_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:24:55.934381+00:00
 -- url     : https://prove2.me/theorems/20c9d0d4-277f-55fe-8537-3d2fe39348f6

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_74.hex_70.Thm_TolProdTest_lemma_3_6
 -- name    : TolProdTest.lemma_3_6
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T03:27:55.136118+00:00
 -- url     : https://prove2.me/theorems/7470e65d-a6f7-4989-867e-94c6f7f4f3fb
 -- title:

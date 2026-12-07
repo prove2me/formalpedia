@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_04.hex_36.Def_StableVotingDistortion_offset
 -- name    : StableVotingDistortion_offset
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:03:42.279712+00:00
 -- url     : https://prove2.me/theorems/0436ea82-eefe-4aa7-a2c4-7a54abf7ba09
 -- title:

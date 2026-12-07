@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_6d.Thm_GlobalTheory_ModifLift_spMap_fst_surjective_sqZero
 -- name    : GlobalTheory.ModifLift.spMap_fst_surjective_sqZero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:54:25.48266+00:00
 -- url     : https://prove2.me/theorems/666def4d-d5c0-54da-99a2-ff4478ccbd55

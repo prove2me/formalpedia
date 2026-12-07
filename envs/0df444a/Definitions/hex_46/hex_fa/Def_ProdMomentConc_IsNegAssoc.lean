@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_46.hex_fa.Def_ProdMomentConc_IsNegAssoc
 -- name    : ProdMomentConc_IsNegAssoc
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T09:12:17.586513+00:00
 -- url     : https://prove2.me/theorems/46faeb12-8078-4415-867b-e05f7c1b5727
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c4.hex_88.Def_SamplingAC0_lineDNF
 -- name    : SamplingAC0_lineDNF
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:45:32.70831+00:00
 -- url     : https://prove2.me/theorems/c4886c5c-6d78-4eb4-b7eb-efa6f72ed313
 -- title:

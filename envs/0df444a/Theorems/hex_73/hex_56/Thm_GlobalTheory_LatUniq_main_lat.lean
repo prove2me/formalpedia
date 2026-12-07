@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_56.Thm_GlobalTheory_LatUniq_main_lat
 -- name    : GlobalTheory.LatUniq.main_lat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:44:46.13523+00:00
 -- url     : https://prove2.me/theorems/7356d9bc-1ab2-59ef-9d10-08a59667f5c4

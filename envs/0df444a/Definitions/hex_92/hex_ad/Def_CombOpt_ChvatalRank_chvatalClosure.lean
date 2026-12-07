@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_92.hex_ad.Def_CombOpt_ChvatalRank_chvatalClosure
 -- name    : CombOpt_ChvatalRank_chvatalClosure
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:07:39.183875+00:00
 -- url     : https://prove2.me/theorems/92ad1634-e5f8-489a-b9b0-72e602771ab2
 -- title:

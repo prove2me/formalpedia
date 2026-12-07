@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_a4.Thm_GlobalTheory_OffVTrig_one_mem_TPv
 -- name    : GlobalTheory.OffVTrig.one_mem_TPv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-05T21:08:45.053052+00:00
 -- url     : https://prove2.me/theorems/b1a4cd9d-0c31-54f7-96ab-5784da6d2256

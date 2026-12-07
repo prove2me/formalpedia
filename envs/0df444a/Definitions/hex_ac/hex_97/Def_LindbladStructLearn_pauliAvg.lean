@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ac.hex_97.Def_LindbladStructLearn_pauliAvg
 -- name    : LindbladStructLearn_pauliAvg
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T21:48:14.760845+00:00
 -- url     : https://prove2.me/theorems/ac972320-bd77-40bd-9255-b84432498df3
 -- title:

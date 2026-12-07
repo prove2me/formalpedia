@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_2e.hex_a7.Def_MaxEntOCRS_IsMaxEntropy
 -- name    : MaxEntOCRS_IsMaxEntropy
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:32:19.853014+00:00
 -- url     : https://prove2.me/theorems/2ea79bf4-6f81-4c9b-9296-a8ac0ec0f231
 -- title:

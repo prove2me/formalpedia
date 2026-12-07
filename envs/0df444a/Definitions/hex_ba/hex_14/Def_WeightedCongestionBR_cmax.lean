@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ba.hex_14.Def_WeightedCongestionBR_cmax
 -- name    : WeightedCongestionBR_cmax
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:16:28.082974+00:00
 -- url     : https://prove2.me/theorems/ba14a4f2-bc21-4607-8d5f-8c60c7e26004
 -- title:

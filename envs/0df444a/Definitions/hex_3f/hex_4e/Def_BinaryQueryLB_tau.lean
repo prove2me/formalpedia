@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3f.hex_4e.Def_BinaryQueryLB_tau
 -- name    : BinaryQueryLB_tau
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:43:55.144392+00:00
 -- url     : https://prove2.me/theorems/3f4e8c75-e564-4ab4-ab82-3d3f648e0143
 -- title:

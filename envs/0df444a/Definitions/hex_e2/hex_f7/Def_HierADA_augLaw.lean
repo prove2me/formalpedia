@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e2.hex_f7.Def_HierADA_augLaw
 -- name    : HierADA_augLaw
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T18:04:34.467145+00:00
 -- url     : https://prove2.me/theorems/e2f7b182-d943-4f74-bde0-0f3f7bbb88b6
 -- title:

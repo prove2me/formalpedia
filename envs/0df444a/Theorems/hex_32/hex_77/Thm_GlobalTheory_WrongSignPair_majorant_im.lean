@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_77.Thm_GlobalTheory_WrongSignPair_majorant_im
 -- name    : GlobalTheory.WrongSignPair.majorant_im
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:21:54.242665+00:00
 -- url     : https://prove2.me/theorems/32773a9e-7510-5103-9f0b-a44b905464ae

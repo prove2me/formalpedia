@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_65.hex_20.Def_NewtonLCP_Handicap
 -- name    : NewtonLCP_Handicap
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:27:58.545225+00:00
 -- url     : https://prove2.me/theorems/65201f72-9f82-4f74-887f-510b8294707e
 -- title:

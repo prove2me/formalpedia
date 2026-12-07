@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_59.hex_11.Def_EntangledPIR_Strategy
 -- name    : EntangledPIR_Strategy
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T11:07:59.890139+00:00
 -- url     : https://prove2.me/theorems/59110cde-0fb6-473a-8f58-55d0c8830237
 -- title:

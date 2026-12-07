@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_8c.hex_aa.Def_SparseDisc_Supplement_incidenceGraph
 -- name    : SparseDisc_Supplement_incidenceGraph
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-17T03:01:45.944204+00:00
 -- url     : https://prove2.me/theorems/8caa6e0a-3fed-4e1a-bcfb-fbfbfbdd5185
 -- title:

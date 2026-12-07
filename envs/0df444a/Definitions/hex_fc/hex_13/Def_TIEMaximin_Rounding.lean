@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_fc.hex_13.Def_TIEMaximin_Rounding
 -- name    : TIEMaximin_Rounding
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:39:15.032371+00:00
 -- url     : https://prove2.me/theorems/fc13754d-4372-4441-9f66-689a2a0cb0c5
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_17.hex_db.Def_IntADSat_Supplement_UnitFrameConditions
 -- name    : IntADSat_Supplement_UnitFrameConditions
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T08:48:13.685219+00:00
 -- url     : https://prove2.me/theorems/17db370b-3dee-4563-b055-4fe140ca6a0c
 -- title:

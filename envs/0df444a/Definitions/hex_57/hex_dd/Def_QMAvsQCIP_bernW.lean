@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_57.hex_dd.Def_QMAvsQCIP_bernW
 -- name    : QMAvsQCIP_bernW
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T02:44:29.782141+00:00
 -- url     : https://prove2.me/theorems/57ddca42-c2ba-46ce-ada8-911c9ad52f0a
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_73.Thm_PositivityTheory_ThKF0_omega_rel
 -- name    : PositivityTheory.ThKF0.omega_rel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:58:40.856488+00:00
 -- url     : https://prove2.me/theorems/7f736aca-16b7-5d6b-a29e-6ebac0ae4ec9

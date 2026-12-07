@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_cd.hex_1f.Def_GnpColoring_blocks
 -- name    : GnpColoring_blocks
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:31:23.94167+00:00
 -- url     : https://prove2.me/theorems/cd1f9921-5b93-473d-b36f-587474b45912
 -- title:

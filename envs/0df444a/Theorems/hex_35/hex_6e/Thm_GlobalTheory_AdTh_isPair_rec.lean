@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_6e.Thm_GlobalTheory_AdTh_isPair_rec
 -- name    : GlobalTheory.AdTh.isPair_rec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:37:15.08356+00:00
 -- url     : https://prove2.me/theorems/356ee40c-d7b5-5c40-b484-8a4b3c5b5ccc

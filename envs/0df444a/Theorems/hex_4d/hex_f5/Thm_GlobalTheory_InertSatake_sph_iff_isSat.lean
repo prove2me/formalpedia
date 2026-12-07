@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_f5.Thm_GlobalTheory_InertSatake_sph_iff_isSat
 -- name    : GlobalTheory.InertSatake.sph_iff_isSat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:41:43.234855+00:00
 -- url     : https://prove2.me/theorems/4df5a699-f667-5a14-8b09-b96b09c96d41

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_7c.hex_c7.Thm_KTSPBounds_subpath_averaging
 -- name    : KTSPBounds.subpath_averaging
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:38:33.349778+00:00
 -- url     : https://prove2.me/theorems/7cc798c3-9596-451e-b6ee-bfcf1573cc58
 -- title:

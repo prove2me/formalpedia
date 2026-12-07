@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_34.hex_4b.Def_FairShares_bundle
 -- name    : FairShares_bundle
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:11:37.871106+00:00
 -- url     : https://prove2.me/theorems/344b4770-e868-41d1-92df-7b7870ef352e
 -- title:

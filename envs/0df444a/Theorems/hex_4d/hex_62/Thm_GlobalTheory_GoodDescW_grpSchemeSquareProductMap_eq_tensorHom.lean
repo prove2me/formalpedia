@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_62.Thm_GlobalTheory_GoodDescW_grpSchemeSquareProductMap_eq_tensorHom
 -- name    : GlobalTheory.GoodDescW.grpSchemeSquareProductMap_eq_tensorHom
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:40:53.75818+00:00
 -- url     : https://prove2.me/theorems/4d6298da-c20b-57e1-a3be-0d89e3aa553e

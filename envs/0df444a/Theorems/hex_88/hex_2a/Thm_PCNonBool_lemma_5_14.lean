@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_88.hex_2a.Thm_PCNonBool_lemma_5_14
 -- name    : PCNonBool.lemma_5_14
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T11:38:17.573025+00:00
 -- url     : https://prove2.me/theorems/882a15ae-1de8-4745-82ac-b4ff64a4e3c5
 -- title:

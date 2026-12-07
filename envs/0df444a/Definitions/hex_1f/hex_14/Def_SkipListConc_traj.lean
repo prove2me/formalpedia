@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_1f.hex_14.Def_SkipListConc_traj
 -- name    : SkipListConc_traj
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T12:51:40.651127+00:00
 -- url     : https://prove2.me/theorems/1f14d680-568f-486e-836c-323122bc5336
 -- title:

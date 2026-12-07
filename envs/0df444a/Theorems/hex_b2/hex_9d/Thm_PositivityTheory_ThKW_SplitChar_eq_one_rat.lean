@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b2.hex_9d.Thm_PositivityTheory_ThKW_SplitChar_eq_one_rat
 -- name    : PositivityTheory.ThKW.SplitChar.eq_one_rat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T03:06:32.116676+00:00
 -- url     : https://prove2.me/theorems/b29d4201-bc04-5c3e-8c90-7cd4b9299a31

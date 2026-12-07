@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_09.hex_04.Def_RandomLPIPM_Supplement_tilt
 -- name    : RandomLPIPM_Supplement_tilt
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T08:50:32.973071+00:00
 -- url     : https://prove2.me/theorems/0904c202-4ee3-4b69-8cb2-2bf55b07fd9a
 -- title:

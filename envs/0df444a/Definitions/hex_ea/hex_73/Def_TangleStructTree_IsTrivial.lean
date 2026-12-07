@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ea.hex_73.Def_TangleStructTree_IsTrivial
 -- name    : TangleStructTree_IsTrivial
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:52:11.279563+00:00
 -- url     : https://prove2.me/theorems/ea73b2a1-abf4-4c93-80e1-c03a2727b7e3
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a4.hex_63.Def_CubicProductLB_Supplement_negCountP
 -- name    : CubicProductLB_Supplement_negCountP
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T04:35:25.528198+00:00
 -- url     : https://prove2.me/theorems/a4630e92-3ea5-4c1d-b9e6-7523356d3147
 -- title:

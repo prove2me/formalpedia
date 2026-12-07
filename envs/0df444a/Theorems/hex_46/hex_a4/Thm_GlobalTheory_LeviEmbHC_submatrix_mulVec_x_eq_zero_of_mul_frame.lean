@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_a4.Thm_GlobalTheory_LeviEmbHC_submatrix_mulVec_x_eq_zero_of_mul_frame
 -- name    : GlobalTheory.LeviEmbHC.submatrix_mulVec_x_eq_zero_of_mul_frame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T03:36:03.74512+00:00
 -- url     : https://prove2.me/theorems/46a4eaa6-e045-5234-8f7e-52731669b82f

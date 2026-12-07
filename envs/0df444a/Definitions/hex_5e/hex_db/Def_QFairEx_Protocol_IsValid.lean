@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5e.hex_db.Def_QFairEx_Protocol_IsValid
 -- name    : QFairEx_Protocol_IsValid
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:22:14.778087+00:00
 -- url     : https://prove2.me/theorems/5edb12c8-50e6-424d-98db-b2da2d278229
 -- title:

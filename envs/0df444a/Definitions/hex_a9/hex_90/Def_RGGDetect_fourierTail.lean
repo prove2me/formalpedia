@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a9.hex_90.Def_RGGDetect_fourierTail
 -- name    : RGGDetect_fourierTail
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:37:25.479829+00:00
 -- url     : https://prove2.me/theorems/a9909df5-c5d2-4a2e-9e7e-42d0f56b2d55
 -- title:

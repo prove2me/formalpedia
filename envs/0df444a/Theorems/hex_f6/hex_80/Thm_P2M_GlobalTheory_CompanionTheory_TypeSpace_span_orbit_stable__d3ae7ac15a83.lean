@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_80.Thm_P2M_GlobalTheory_CompanionTheory_TypeSpace_span_orbit_stable__d3ae7ac15a83
 -- name    : P2M_GlobalTheory_CompanionTheory_TypeSpace_span_orbit_stable__d3ae7ac15a83
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:26:53.668515+00:00
 -- url     : https://prove2.me/theorems/f680cc87-adc9-54e8-a23f-aa783c4e8145

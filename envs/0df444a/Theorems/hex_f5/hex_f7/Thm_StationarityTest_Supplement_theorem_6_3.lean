@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_f5.hex_f7.Thm_StationarityTest_Supplement_theorem_6_3
 -- name    : StationarityTest.Supplement.theorem_6_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T00:48:29.385071+00:00
 -- url     : https://prove2.me/theorems/f5f7289c-865b-4f1e-9d00-298b51632cb8
 -- title:

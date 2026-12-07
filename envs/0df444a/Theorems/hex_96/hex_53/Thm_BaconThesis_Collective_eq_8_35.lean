@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_96.hex_53.Thm_BaconThesis_Collective_eq_8_35
 -- name    : BaconThesis.Collective.eq_8_35
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:14:17.217067+00:00
 -- url     : https://prove2.me/theorems/9653038e-a190-4781-8a71-695015bddbb0
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_44.Thm_GlobalTheory_SympFramesD_symp_framesD
 -- name    : GlobalTheory.SympFramesD.symp_framesD
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T04:16:08.18453+00:00
 -- url     : https://prove2.me/theorems/46446e08-5ac0-5329-9bd5-6d6031fc9a51

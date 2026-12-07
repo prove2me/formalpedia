@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_af.hex_df.Thm_SupplyRevenue_lemma_5_1
 -- name    : SupplyRevenue.lemma_5_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T05:48:32.039206+00:00
 -- url     : https://prove2.me/theorems/afdf208c-700c-47eb-9432-fd46fabd27b2
 -- title:

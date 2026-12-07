@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_84.hex_bc.Def_GeomRescale_Ff
 -- name    : GeomRescale_Ff
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:13:35.015509+00:00
 -- url     : https://prove2.me/theorems/84bca322-7d08-416b-92a2-23647e45a31a
 -- title:

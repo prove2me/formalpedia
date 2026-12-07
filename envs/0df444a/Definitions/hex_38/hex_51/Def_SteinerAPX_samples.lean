@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_38.hex_51.Def_SteinerAPX_samples
 -- name    : SteinerAPX_samples
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:35:57.621493+00:00
 -- url     : https://prove2.me/theorems/38519b79-71f8-4e99-99fc-0f0847c06ae8
 -- title:

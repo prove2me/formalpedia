@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_6a.hex_d1.Thm_BosonicLearn_eq_210
 -- name    : BosonicLearn.eq_210
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T07:15:26.834907+00:00
 -- url     : https://prove2.me/theorems/6ad1a9b1-6f58-467e-961f-30ef5f200294
 -- title:

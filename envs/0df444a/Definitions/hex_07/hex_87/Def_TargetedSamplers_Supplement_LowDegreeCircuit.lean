@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_07.hex_87.Def_TargetedSamplers_Supplement_LowDegreeCircuit
 -- name    : TargetedSamplers_Supplement_LowDegreeCircuit
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T02:13:24.026948+00:00
 -- url     : https://prove2.me/theorems/0787ec0a-09f7-4dc0-85a2-e4c6c8011860
 -- title:

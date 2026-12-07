@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_8f.hex_3c.Def_WildeQIT_QMemory_qRelEntropy
 -- name    : WildeQIT_QMemory_qRelEntropy
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T17:56:15.116506+00:00
 -- url     : https://prove2.me/theorems/8f3cc850-bd86-4b6c-a64d-c4aa4e97f143
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_b3.hex_22.Thm_FairDiffusionLimit_lemma_22
 -- name    : FairDiffusionLimit.lemma_22
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:29:28.27771+00:00
 -- url     : https://prove2.me/theorems/b322a1ec-658e-4126-8620-fb00d23d33e9
 -- title:

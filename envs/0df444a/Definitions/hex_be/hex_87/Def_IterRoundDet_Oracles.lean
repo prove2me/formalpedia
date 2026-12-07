@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_be.hex_87.Def_IterRoundDet_Oracles
 -- name    : IterRoundDet_Oracles
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T15:53:35.354268+00:00
 -- url     : https://prove2.me/theorems/be877f48-f791-49d8-82e1-a2fead830705
 -- title:

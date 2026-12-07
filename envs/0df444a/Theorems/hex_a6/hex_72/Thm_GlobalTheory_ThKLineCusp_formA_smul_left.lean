@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a6.hex_72.Thm_GlobalTheory_ThKLineCusp_formA_smul_left
 -- name    : GlobalTheory.ThKLineCusp.formA_smul_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:15:22.761652+00:00
 -- url     : https://prove2.me/theorems/a6728378-63df-5393-b771-198aa44477f4

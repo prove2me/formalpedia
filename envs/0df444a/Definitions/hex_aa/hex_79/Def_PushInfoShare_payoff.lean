@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_aa.hex_79.Def_PushInfoShare_payoff
 -- name    : PushInfoShare_payoff
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:46:10.106258+00:00
 -- url     : https://prove2.me/theorems/aa79698e-9383-4e73-b2d7-40c2adff635f
 -- title:

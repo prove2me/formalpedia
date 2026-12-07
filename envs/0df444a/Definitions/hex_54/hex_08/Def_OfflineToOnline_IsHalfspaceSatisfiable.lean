@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_54.hex_08.Def_OfflineToOnline_IsHalfspaceSatisfiable
 -- name    : OfflineToOnline_IsHalfspaceSatisfiable
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:33:41.960745+00:00
 -- url     : https://prove2.me/theorems/540876ba-b927-4f9a-bae9-a5181e7b1262
 -- title:

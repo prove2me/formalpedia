@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_90.Thm_GlobalTheory_ThK_PlaneCo_GlueEv_restr_isEv
 -- name    : GlobalTheory.ThK.PlaneCo.GlueEv.restr_isEv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T06:18:11.393895+00:00
 -- url     : https://prove2.me/theorems/a990600d-d56b-573e-8d46-c3c47a50df50

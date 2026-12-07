@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_8b.Thm_GlobalTheory_UnivGood_conjPl_ne_of_split
 -- name    : GlobalTheory.UnivGood.conjPl_ne_of_split
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:20:42.131747+00:00
 -- url     : https://prove2.me/theorems/708bb9be-0290-5e8b-bb20-c96f7494dc87

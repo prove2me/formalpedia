@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c9.hex_0a.Def_CatalystQLB_Query_OracleCircuit_segmentOp
 -- name    : CatalystQLB_Query_OracleCircuit_segmentOp
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T20:21:49.96467+00:00
 -- url     : https://prove2.me/theorems/c90ab521-5ac8-4cef-90aa-b36250d9b4a3
 -- title:

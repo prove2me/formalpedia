@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_2f.hex_95.Def_GamblersFallacy_Supplement_CPUGS
 -- name    : GamblersFallacy_Supplement_CPUGS
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-27T00:14:26.04368+00:00
 -- url     : https://prove2.me/theorems/2f957ec7-f6dd-4622-8a10-73995a33a50a
 -- title:

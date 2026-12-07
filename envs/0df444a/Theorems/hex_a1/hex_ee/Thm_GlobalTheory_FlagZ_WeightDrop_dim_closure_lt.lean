@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_ee.Thm_GlobalTheory_FlagZ_WeightDrop_dim_closure_lt
 -- name    : GlobalTheory.FlagZ.WeightDrop.dim_closure_lt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T06:45:38.60876+00:00
 -- url     : https://prove2.me/theorems/a1eeb503-2542-5eb3-98a9-8f93cc49bccc

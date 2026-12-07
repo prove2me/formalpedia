@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_da.hex_5f.Def_CubicPermFPRAS_routing
 -- name    : CubicPermFPRAS_routing
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T09:56:54.829552+00:00
 -- url     : https://prove2.me/theorems/da5f1760-d8d4-49fb-9f60-9e52bc6a90a5
 -- title:

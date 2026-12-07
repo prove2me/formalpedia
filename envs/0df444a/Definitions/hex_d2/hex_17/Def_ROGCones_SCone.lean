@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d2.hex_17.Def_ROGCones_SCone
 -- name    : ROGCones_SCone
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T20:20:07.39635+00:00
 -- url     : https://prove2.me/theorems/d21755b3-e1a4-43f2-b5ad-cc7dac66b0df
 -- title:

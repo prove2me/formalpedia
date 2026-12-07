@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_91.hex_e7.Thm_RestrictedDec_Supplement_theorem_5
 -- name    : RestrictedDec.Supplement.theorem_5
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T13:38:45.31204+00:00
 -- url     : https://prove2.me/theorems/91e7c1fe-ddeb-4ab4-8695-e081a9a89faa
 -- title:

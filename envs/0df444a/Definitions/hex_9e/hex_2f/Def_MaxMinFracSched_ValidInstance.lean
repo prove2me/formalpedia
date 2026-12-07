@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9e.hex_2f.Def_MaxMinFracSched_ValidInstance
 -- name    : MaxMinFracSched_ValidInstance
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:18:58.777022+00:00
 -- url     : https://prove2.me/theorems/9e2f5190-b0de-4505-9f19-4109779fcd79
 -- title:

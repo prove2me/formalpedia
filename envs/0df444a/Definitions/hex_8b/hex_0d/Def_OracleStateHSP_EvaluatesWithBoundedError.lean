@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_8b.hex_0d.Def_OracleStateHSP_EvaluatesWithBoundedError
 -- name    : OracleStateHSP_EvaluatesWithBoundedError
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T11:32:42.619743+00:00
 -- url     : https://prove2.me/theorems/8b0def1b-3be7-418e-a9b1-3ad895eba586
 -- title:

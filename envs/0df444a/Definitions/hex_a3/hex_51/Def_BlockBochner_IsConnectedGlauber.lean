@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a3.hex_51.Def_BlockBochner_IsConnectedGlauber
 -- name    : BlockBochner_IsConnectedGlauber
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:39:53.956202+00:00
 -- url     : https://prove2.me/theorems/a351ca94-5656-4f16-b18e-960e021c0ab6
 -- title:

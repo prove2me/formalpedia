@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4d.hex_fd.Def_NondualOpt_seqCoverNum
 -- name    : NondualOpt_seqCoverNum
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T23:59:43.561125+00:00
 -- url     : https://prove2.me/theorems/4dfd9e5a-bfe6-4ade-84c4-8556e5b9b2ce
 -- title:

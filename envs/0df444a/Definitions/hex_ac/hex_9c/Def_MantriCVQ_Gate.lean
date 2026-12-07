@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ac.hex_9c.Def_MantriCVQ_Gate
 -- name    : MantriCVQ_Gate
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T11:08:18.580205+00:00
 -- url     : https://prove2.me/theorems/ac9cac9d-e8b8-4191-a6a4-467e656683c1
 -- title:

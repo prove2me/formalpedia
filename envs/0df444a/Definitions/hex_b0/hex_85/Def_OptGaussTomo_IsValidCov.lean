@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b0.hex_85.Def_OptGaussTomo_IsValidCov
 -- name    : OptGaussTomo_IsValidCov
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T04:06:24.4886+00:00
 -- url     : https://prove2.me/theorems/b085f407-0af0-4162-aea8-f283d5c5b121
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c5.hex_ca.Thm_DQILocal_Recon_lemma_4_1
 -- name    : DQILocal.Recon.lemma_4_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T04:07:12.152306+00:00
 -- url     : https://prove2.me/theorems/c5ca2113-e9b6-413c-ba55-36aacf6d496c
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ef.hex_22.Thm_QDSGibbs_Supplement_theorem_1_1
 -- name    : QDSGibbs.Supplement.theorem_1_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T14:31:01.098929+00:00
 -- url     : https://prove2.me/theorems/ef22f99b-16b3-4e0a-95f1-196f3ba517b6
 -- title:

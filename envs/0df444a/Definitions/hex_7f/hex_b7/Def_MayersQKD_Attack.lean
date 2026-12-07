@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7f.hex_b7.Def_MayersQKD_Attack
 -- name    : MayersQKD_Attack
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:43:26.931857+00:00
 -- url     : https://prove2.me/theorems/7fb7bd50-c620-4dbc-8661-c6a4d560c7d5
 -- title:

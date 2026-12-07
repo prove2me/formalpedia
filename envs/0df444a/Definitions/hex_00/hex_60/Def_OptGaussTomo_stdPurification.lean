@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_00.hex_60.Def_OptGaussTomo_stdPurification
 -- name    : OptGaussTomo_stdPurification
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T04:05:44.883282+00:00
 -- url     : https://prove2.me/theorems/00605a3c-a327-4128-a817-eedf95f5d310
 -- title:

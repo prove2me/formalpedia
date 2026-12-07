@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_59.hex_55.Def_OrderedExperts_paidLoss
 -- name    : OrderedExperts_paidLoss
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:35:37.50572+00:00
 -- url     : https://prove2.me/theorems/5955145b-7259-4e3c-b3cf-97e4c8189760
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ce.hex_25.Def_CatalystQLB_Query_searchSuccess
 -- name    : CatalystQLB_Query_searchSuccess
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T20:22:57.931244+00:00
 -- url     : https://prove2.me/theorems/ce2555d0-c035-451d-a41a-d39885ab998a
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_66.hex_e1.Def_OneOfManyCC_mass
 -- name    : OneOfManyCC_mass
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T07:52:07.222201+00:00
 -- url     : https://prove2.me/theorems/66e15a6c-012c-4f95-b0e1-f06a4cb7d074
 -- title:

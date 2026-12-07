@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_ae.Thm_GlobalTheory_T_involution_fixes_polynomial_image
 -- name    : GlobalTheory.T.involution_fixes_polynomial_image
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:09:53.469508+00:00
 -- url     : https://prove2.me/theorems/d4aed44f-080b-5e32-9b99-b83a527518c4

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_61.Thm_GlobalTheory_CompanionTheory_WeilSiegel_FreeTrans_transitive_free_isotropic
 -- name    : GlobalTheory.CompanionTheory.WeilSiegel.FreeTrans.transitive_free_isotropic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T03:05:43.806721+00:00
 -- url     : https://prove2.me/theorems/90619671-c41b-5da3-a35f-bdf148860a90

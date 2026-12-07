@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_51.hex_5e.Def_OptQJunta_Supplement_ChanAlg
 -- name    : OptQJunta_Supplement_ChanAlg
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T00:13:52.252216+00:00
 -- url     : https://prove2.me/theorems/515e622c-bfbb-45e5-b932-7b9d218bf03e
 -- title:

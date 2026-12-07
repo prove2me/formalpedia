@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_90.hex_a9.Def_PottsCIZeroFree_Supplement_fieldNormPinned
 -- name    : PottsCIZeroFree_Supplement_fieldNormPinned
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T14:35:32.516784+00:00
 -- url     : https://prove2.me/theorems/90a98fb0-bc3b-4a8b-9915-33d9cad09ba5
 -- title:

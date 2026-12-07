@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e9.hex_27.Def_KTCenter_LP1
 -- name    : KTCenter_LP1
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T11:28:44.561071+00:00
 -- url     : https://prove2.me/theorems/e927fcd5-13f1-4f86-8432-f7cb0d385054
 -- title:

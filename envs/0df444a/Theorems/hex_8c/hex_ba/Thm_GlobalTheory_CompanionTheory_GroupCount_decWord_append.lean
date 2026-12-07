@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_ba.Thm_GlobalTheory_CompanionTheory_GroupCount_decWord_append
 -- name    : GlobalTheory.CompanionTheory.GroupCount.decWord_append
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:26:29.149905+00:00
 -- url     : https://prove2.me/theorems/8cbae0bb-43b8-55da-8ad8-10dc972304de

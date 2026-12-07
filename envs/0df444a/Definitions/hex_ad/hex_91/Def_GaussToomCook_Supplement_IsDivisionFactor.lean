@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ad.hex_91.Def_GaussToomCook_Supplement_IsDivisionFactor
 -- name    : GaussToomCook_Supplement_IsDivisionFactor
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T23:54:56.113292+00:00
 -- url     : https://prove2.me/theorems/ad9112e0-1d94-4872-a2e9-9f1942d00d40
 -- title:

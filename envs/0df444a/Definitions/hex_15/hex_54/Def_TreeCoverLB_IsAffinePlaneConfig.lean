@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_15.hex_54.Def_TreeCoverLB_IsAffinePlaneConfig
 -- name    : TreeCoverLB_IsAffinePlaneConfig
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:22:02.943211+00:00
 -- url     : https://prove2.me/theorems/1554038a-0a93-4e65-a284-010ccab5b875
 -- title:

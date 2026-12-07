@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_80.Thm_GlobalTheory_SupEq_iso_MKStable
 -- name    : GlobalTheory.SupEq.iso_MKStable
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:04:41.916187+00:00
 -- url     : https://prove2.me/theorems/7980d389-8b9d-5a90-877d-5a366b5eaebb

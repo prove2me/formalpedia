@@ -1,0 +1,147 @@
+-- Prove2me | solution 1 for GlobalTheory.VacNormMean.eq_of_inf_fin
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-1
+-- created : 2026-12-07T00:28:25.624483+00:00
+-- url     : https://prove2.me/submissions/81041ab1-2bd5-4f40-9e95-c84f83a2ed3e
+
+import Mathlib
+import Definitions.hex_2d.hex_36.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_GoodModModT
+import Definitions.hex_96.hex_b4.Def_Formalism_LocalToGlobal_IndefiniteReal_LevelTypeEquivalence_FDMSubCompact
+import Definitions.hex_77.hex_b5.Def_Formalism_LocalToGlobal_IndefiniteReal_LevelTypeEquivalence_GinfCSecondCountable
+import Definitions.hex_af.hex_e7.Def_Development_AbelianVarietyTheory_Proofs_AdelicLatticeProofs_SelfDualLatticePairingDual
+import Definitions.hex_c1.hex_c0.Def_Development_AbelianVarietyTheory_Proofs_AdelicLatticeProofs_IsOpenNsmulCompletedHomLatticeFiniteAdelic
+import Definitions.hex_b8.hex_ef.Def_Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_ExistsUniqueAdelicMatrixRealComponentsFinitePart
+import Definitions.hex_5a.hex_c4.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_LintegralNormSqEqToL2
+import Definitions.hex_16.hex_2e.Def_Development_AbelianVarietyTheory_Proofs_FoundationProofs_VacuumTranslateConjugateJetBound
+import Definitions.hex_d6.hex_6c.Def_Development_AbelianVarietyTheory_Proofs_FoundationProofs_InducedTypeThetaGenusOnePermutes
+import Definitions.hex_e5.hex_cb.Def_Development_AbelianVarietyTheory_Proofs_SiegelThetaTransformation_SelfDualCLatP
+import Definitions.hex_e1.hex_c0.Def_Development_AbelianVarietyTheory_Proofs_HeightProofs_IsTopologicalRingAE
+import Definitions.hex_e7.hex_ff.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_ThetaLineReadingAdelicNormEqTorusMeanSquare
+import Theorems.hex_42.hex_29.Thm_Formalism_ELL_FormalGroupQuadraticJets_hv
+import Theorems.hex_0c.hex_55.Thm_Formalism_FourierDecayAlt_P_CapelliAbstractCharacter_IsPol_map
+import Theorems.hex_99.hex_d3.Thm_Formalism_FourierDecayAlt_P_LEx1_L2
+import Theorems.hex_45.hex_b3.Thm_Formalism_FourierDecayAlt_P_LEx2_L2
+import Theorems.hex_f4.hex_f5.Thm_Formalism_FourierDecayAlt_P_Qx2_Good_map_zero
+import Theorems.hex_76.hex_4d.Thm_Formalism_FourierDecayAlt_P_Qx8_IsLin_map_zero
+import Theorems.hex_58.hex_40.Thm_Formalism_HC_An_Induces_unique
+import Theorems.hex_c3.hex_70.Thm_Formalism_HC_HostRaw_ActsAs_unique
+import Theorems.hex_7f.hex_fb.Thm_Formalism_IndefR_FWT_RhoIs_unique
+import Theorems.hex_89.hex_a6.Thm_Formalism_IndefR_Lift_IsAdjOf_unique
+import Theorems.hex_20.hex_f5.Thm_Formalism_IndefR_Lift_IsBu_unique
+import Theorems.hex_f3.hex_37.Thm_Formalism_IndefR_Lift_IsIo_unique
+import Theorems.hex_67.hex_a5.Thm_Formalism_IndefR_Lift_IsKap_unique
+import Theorems.hex_2c.hex_cd.Thm_Formalism_IndefR_Lift_IsLamP_unique
+import Theorems.hex_f3.hex_0f.Thm_Formalism_IndefR_Lift_IsThetaP_unique
+import Theorems.hex_81.hex_cb.Thm_Formalism_L2_Host_ActsAs_unique
+import Theorems.hex_8b.hex_a7.Thm_Formalism_L2_Th1_F_EndoZ_T_unique
+import Theorems.hex_57.hex_9c.Thm_GlobalTheory_ArcTransport_GtRel_unique
+import Theorems.hex_5d.hex_df.Thm_GlobalTheory_ArcTransport_IsTransport_unique
+import Theorems.hex_77.hex_b2.Thm_GlobalTheory_CMVal_ExpAt_unique
+import Theorems.hex_c8.hex_b5.Thm_GlobalTheory_CMVal_IsHeckeL_unique
+import Theorems.hex_bf.hex_2a.Thm_GlobalTheory_CMVal_IsLatSum_unique
+import Theorems.hex_f3.hex_1c.Thm_GlobalTheory_CMVal_IsToricSum_unique
+import Theorems.hex_74.hex_c7.Thm_GlobalTheory_Cartier_SecMaps_unique
+import Theorems.hex_35.hex_6b.Thm_GlobalTheory_CharVal_MaxV_unique
+import Theorems.hex_07.hex_e2.Thm_GlobalTheory_ConstFam_SecThrough_unique
+import Theorems.hex_31.hex_0c.Thm_GlobalTheory_Cont_CoeffAt_unique
+import Theorems.hex_d9.hex_30.Thm_GlobalTheory_Cont_HolValueAt_unique
+import Theorems.hex_16.hex_d7.Thm_GlobalTheory_Cont_ValueAt_unique
+import Theorems.hex_45.hex_7c.Thm_GlobalTheory_Dec_IsFdegG_unique
+import Theorems.hex_cf.hex_0b.Thm_GlobalTheory_Dec_IsOpOf_unique
+import Theorems.hex_3d.hex_38.Thm_GlobalTheory_Eis_EisCoeffAt_unique
+import Theorems.hex_1e.hex_9b.Thm_GlobalTheory_Eis_EisValueAt_unique
+import Theorems.hex_5e.hex_d4.Thm_GlobalTheory_Eis_ZetaCoeffAt_unique
+import Theorems.hex_65.hex_b6.Thm_GlobalTheory_Eis_ZetaValueAt_unique
+import Theorems.hex_ae.hex_0e.Thm_GlobalTheory_FinWeilForm_unique
+import Theorems.hex_75.hex_73.Thm_GlobalTheory_FramedBaseChange_unique
+import Theorems.hex_5f.hex_27.Thm_GlobalTheory_FunObj_IsSquareConst_unique
+import Theorems.hex_d1.hex_f7.Thm_GlobalTheory_GO_PlTie_WtEq_unique
+import Theorems.hex_53.hex_ff.Thm_GlobalTheory_Grid_InCosetOf_unique
+import Theorems.hex_d2.hex_90.Thm_GlobalTheory_Grow_IsQuotIntL1_unique
+import Theorems.hex_00.hex_d6.Thm_GlobalTheory_HasQExpansion_unique
+import Theorems.hex_b9.hex_18.Thm_GlobalTheory_HeckeGal_IsLAdicOf_unique
+import Theorems.hex_a8.hex_b2.Thm_GlobalTheory_HkB_LocSplit_map
+import Theorems.hex_c8.hex_ee.Thm_GlobalTheory_HolHom_IsDerivAt_unique
+import Theorems.hex_b7.hex_4c.Thm_GlobalTheory_IdemModTwo_SplitAt_unique
+import Theorems.hex_18.hex_69.Thm_GlobalTheory_IndefiniteRowSideFullHecke_ClassZetaValuationBounds_ToricDenominatorLevel_exact
+import Theorems.hex_b6.hex_c3.Thm_GlobalTheory_IndefiniteRowSideFullHecke_FrameConstantVectors_IsFrameConst_unique
+import Theorems.hex_2f.hex_b9.Thm_GlobalTheory_IndefiniteRowSideFullHecke_LabelSettingScalars_IsLValue_unique
+import Theorems.hex_ea.hex_69.Thm_GlobalTheory_IndefiniteRowSideFullHecke_LabelSettingScalars_IsUpTop_unique
+import Theorems.hex_7d.hex_fb.Thm_GlobalTheory_IndefiniteRowSideFullHecke_TensorNormSquareBounds_IsTensorMap_unique
+import Theorems.hex_cb.hex_ad.Thm_GlobalTheory_IndefiniteRowSideFullHecke_VolumePerpendicular_IsVol_unique
+import Theorems.hex_29.hex_46.Thm_GlobalTheory_IsHilbertPoly_unique
+import Theorems.hex_a3.hex_2c.Thm_GlobalTheory_LFun_HasSatGL_unique
+import Theorems.hex_f6.hex_57.Thm_GlobalTheory_LFun_IsCont_unique
+import Theorems.hex_25.hex_08.Thm_GlobalTheory_LFun_IsSatVecGL_unique
+import Theorems.hex_e0.hex_2e.Thm_GlobalTheory_LFun_IsSatVecU_map
+import Theorems.hex_a1.hex_9e.Thm_GlobalTheory_LGrp_HasGJValue_unique
+import Theorems.hex_d3.hex_30.Thm_GlobalTheory_LGrp_HasGJ_unique
+import Theorems.hex_8f.hex_90.Thm_GlobalTheory_Mem_Col2_HasRes_unique
+import Theorems.hex_27.hex_5c.Thm_GlobalTheory_NormExact_Reads_unique
+import Theorems.hex_15.hex_09.Thm_GlobalTheory_OnTies_IsClassSum_unique
+import Theorems.hex_fe.hex_08.Thm_GlobalTheory_Orb_IsCharFn_unique
+import Theorems.hex_8b.hex_6c.Thm_GlobalTheory_Orb_IsQuotMeasure_unique
+import Theorems.hex_23.hex_15.Thm_GlobalTheory_Orb_IsRegSS_map
+import Theorems.hex_14.hex_32.Thm_GlobalTheory_Published_FlathFactorisation_unique
+import Theorems.hex_4f.hex_e3.Thm_GlobalTheory_Published_IsArtinMap_unique
+import Theorems.hex_da.hex_be.Thm_GlobalTheory_Published_IsHilbertClassField_unique
+import Theorems.hex_e2.hex_49.Thm_GlobalTheory_RatAut_IsScalar_unique
+import Theorems.hex_1a.hex_31.Thm_GlobalTheory_RealInd_IsIndModel_unique
+import Theorems.hex_fc.hex_7d.Thm_GlobalTheory_RestrMeas_IsHaarProd_map
+import Theorems.hex_8f.hex_7e.Thm_GlobalTheory_RestrMeas_IsHaarProd_unique
+import Theorems.hex_0a.hex_f3.Thm_GlobalTheory_SecGlue_Can_unique
+import Theorems.hex_13.hex_a5.Thm_GlobalTheory_SecRingIso_Corresp_unique
+import Theorems.hex_74.hex_bd.Thm_GlobalTheory_SecRingIso_FnCorresp_unique
+import Theorems.hex_37.hex_6f.Thm_GlobalTheory_SegreCoord_Loc_unique
+import Theorems.hex_37.hex_64.Thm_GlobalTheory_SegreCoord_RankOne_map
+import Theorems.hex_9c.hex_3d.Thm_GlobalTheory_SqZero_UnitInChart_map
+import Theorems.hex_46.hex_50.Thm_GlobalTheory_StdUnn_exists_unique_of_comp_finPart
+import Theorems.hex_18.hex_9c.Thm_GlobalTheory_StepData_IsColChar_unique
+import Theorems.hex_e5.hex_52.Thm_GlobalTheory_ThetaConj_CjF_unique
+import Theorems.hex_30.hex_ba.Thm_GlobalTheory_ThetaFn_HasAnConst_unique
+import Theorems.hex_54.hex_65.Thm_GlobalTheory_ThetaFn_IsPullConst_unique
+import Theorems.hex_9e.hex_c5.Thm_GlobalTheory_TorusUnit_IsCharNear_unique
+import Theorems.hex_66.hex_da.Thm_GlobalTheory_UU_CubWeil_unique
+import Theorems.hex_7f.hex_54.Thm_GlobalTheory_UU_TorusCompat_unique
+import Theorems.hex_4e.hex_57.Thm_GlobalTheory_WeilM_IsTilde_unique
+import Theorems.hex_27.hex_f7.Thm_GlobalTheory_ZH_RatModel_IsHom_unique
+import Theorems.hex_6a.hex_f2.Thm_P2M_Formalism_L2_GlobalTheoryTheory_IntegralLatticeDensity_SO_h__d2ef8bc85e9d
+import Theorems.hex_d1.hex_6b.Thm_P2M_GlobalTheory_FourthRootStd_h__b075c7be4d2f
+import Theorems.hex_e5.hex_3b.Thm_ReciprocityTheory_ChartRestriction_G_I2_IsU_unique
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open NumberField MeasureTheory IsDedekindDomain UniqueFactorizationMonoid
+open scoped Classical Pointwise
+open Formalism.BasicNotions Formalism.BasicNotions.TH Formalism.MainNotions.GlobalTheoryTheory.GenusMassVolumes Formalism.L2.Theta Formalism.IndefR Formalism.IndefR.Datum Formalism.IndefR.Links
+open GlobalTheory.NormSum (Pair Tup minorPol ratG intG Cls gam)
+open GlobalTheory.NormDict GlobalTheory.NormExact GlobalTheory.ChiGrid GlobalTheory.FunObj GlobalTheory.FunObj.SqNum
+open GlobalTheory.SqTop (modT)
+open GlobalTheory.BottomIPData (sfB)
+open GlobalTheory.IndefiniteRowSideFullHecke.SphericalVolumeLift (FinPl Lat IsFockVec IsSphOff volQ)
+open GlobalTheory.IndefiniteRowSideFullHecke.SphericalZero (ip)
+open GlobalTheory.Core.Rk.IP (openOff integrand wcoef)
+open GlobalTheory.StdLoc (glVol blockIdx)
+attribute [local instance] Formalism.BasicNotions.Host.cmStar
+open GlobalTheory.NormRatio
+open GlobalTheory GlobalTheory.VacNormMean
+open Formalism.MainNotions.TaylorLogMetric (VC embT tor0 Hf lamOf YYl embV)
+open Formalism.MainNotions.StandardLatticesGL3 (stdL La0)
+variable {D : D7}
+namespace GlobalTheory.VacNormMean
+theorem _root_.solution {θ : InfFam D} (hθ : IsInfFam θ) {S T : HSp D} {u v : WO S T} (hu : u.map (infPart D) = 0)
+    (hv : v.map (infPart D) = 0) (h : u.map (finPart D) = v.map (finPart D)) : u = v := by
+  have hz : ∀ {u : WO S T}, u.map (infPart D) = 0 → ∀ τ, compAt θ τ u = 0 := fun {u} hu τ => by
+    funext i j
+    have : infPart D (u i j) = 0 := congrFun (congrFun hu i) j
+    change θ τ (infPart D (u i j)) = 0
+    rw [this, RingHom.map_zero]
+  exact (GlobalTheory.StdUnn.exists_unique_of_comp_finPart D θ hθ _ _ (fun _ => 0) v).unique ⟨hz hu, h⟩ ⟨hz hv, rfl⟩
+end GlobalTheory.VacNormMean

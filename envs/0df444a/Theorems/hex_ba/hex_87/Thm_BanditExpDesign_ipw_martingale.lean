@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ba.hex_87.Thm_BanditExpDesign_ipw_martingale
 -- name    : BanditExpDesign.ipw_martingale
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:36:26.266233+00:00
 -- url     : https://prove2.me/theorems/ba87f081-e896-4727-ad7a-cede588ec682
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_95.Thm_GlobalTheory_ThK_PlaneCo_VacSB_coefLin_incM
 -- name    : GlobalTheory.ThK.PlaneCo.VacSB.coefLin_incM
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:13:23.906999+00:00
 -- url     : https://prove2.me/theorems/93955aa3-cf44-5f79-a3aa-a42f7a1aaed1

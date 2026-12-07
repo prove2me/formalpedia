@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b7.hex_8c.Def_FourierRankQLB_VH
 -- name    : FourierRankQLB_VH
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T00:42:14.214103+00:00
 -- url     : https://prove2.me/theorems/b78c1674-9344-4663-ae09-e362d614bb5c
 -- title:

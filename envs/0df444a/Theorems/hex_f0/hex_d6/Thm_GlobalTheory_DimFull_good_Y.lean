@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_d6.Thm_GlobalTheory_DimFull_good_Y
 -- name    : GlobalTheory.DimFull.good_Y
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:05:34.616735+00:00
 -- url     : https://prove2.me/theorems/f0d6f06b-7548-5cd5-91b9-9dbb5a7a6fcc

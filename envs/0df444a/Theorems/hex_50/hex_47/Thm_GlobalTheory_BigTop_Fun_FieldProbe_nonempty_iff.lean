@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_47.Thm_GlobalTheory_BigTop_Fun_FieldProbe_nonempty_iff
 -- name    : GlobalTheory.BigTop.Fun.FieldProbe.nonempty_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:42:25.105332+00:00
 -- url     : https://prove2.me/theorems/504731be-f838-5971-af4e-3ccea73aa13f

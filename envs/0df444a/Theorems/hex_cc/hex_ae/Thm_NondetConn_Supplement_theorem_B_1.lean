@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_cc.hex_ae.Thm_NondetConn_Supplement_theorem_B_1
 -- name    : NondetConn.Supplement.theorem_B_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-17T04:14:07.631947+00:00
 -- url     : https://prove2.me/theorems/ccae8111-15b8-47b5-b447-7dd3cd220caa
 -- title:

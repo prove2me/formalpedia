@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_d4.Thm_GlobalTheory_T_gramKernelSign_nonsplit_baseChange_eq
 -- name    : GlobalTheory.T.gramKernelSign_nonsplit_baseChange_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-05T21:07:48.962591+00:00
 -- url     : https://prove2.me/theorems/83d4b9d1-7e8d-5f8e-b7c1-a87d5984ecd1

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7a.hex_78.Def_KhintchineTwoRegime_Abound
 -- name    : KhintchineTwoRegime_Abound
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T06:33:47.866422+00:00
 -- url     : https://prove2.me/theorems/7a78a57c-235d-4f91-8be0-40263885bf04
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a3.hex_3c.Def_AndOrSched_LP1Optimal
 -- name    : AndOrSched_LP1Optimal
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:30:20.826023+00:00
 -- url     : https://prove2.me/theorems/a33cf18b-45b2-4388-b7ed-333e691799a7
 -- title:

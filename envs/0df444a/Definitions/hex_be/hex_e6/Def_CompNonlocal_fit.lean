@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_be.hex_e6.Def_CompNonlocal_fit
 -- name    : CompNonlocal_fit
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:39:09.671277+00:00
 -- url     : https://prove2.me/theorems/bee6d78c-a3f1-490a-86ad-0c634f8271bf
 -- title:

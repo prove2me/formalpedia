@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_7c.Thm_CompanionTheory_WaveGrid_Ball_wave_ball_estimate_dual
 -- name    : CompanionTheory.WaveGrid.Ball.wave_ball_estimate_dual
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-05T23:29:01.113235+00:00
 -- url     : https://prove2.me/theorems/427c585e-d1ef-5f87-b2d2-d7f3f886b034

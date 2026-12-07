@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_8f.hex_9c.Def_MemQueryFeas_regionV
 -- name    : MemQueryFeas_regionV
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:36:24.957998+00:00
 -- url     : https://prove2.me/theorems/8f9cb09a-0d05-4e43-8dfd-01872878a267
 -- title:

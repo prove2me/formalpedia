@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_eb.hex_1a.Def_RSSubspaceDesign_MultBound
 -- name    : RSSubspaceDesign_MultBound
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T22:23:06.159952+00:00
 -- url     : https://prove2.me/theorems/eb1ac3fb-d0e9-4ddc-b999-3d40fc442c5b
 -- title:

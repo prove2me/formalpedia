@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_26.hex_8d.Def_FourierRankQLB_QueryCircuit_finalState
 -- name    : FourierRankQLB_QueryCircuit_finalState
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T00:40:54.084528+00:00
 -- url     : https://prove2.me/theorems/268d2deb-a778-44a5-b701-ac2a4794012a
 -- title:

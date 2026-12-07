@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_2f.hex_f5.Def_KhintchineTwoRegime_J
 -- name    : KhintchineTwoRegime_J
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T06:33:49.766673+00:00
 -- url     : https://prove2.me/theorems/2ff5bba9-30b0-4617-8014-be2367594459
 -- title:

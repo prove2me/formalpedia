@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_35.hex_af.Thm_LearnManip_lemma_EC_2
 -- name    : LearnManip.lemma_EC_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T18:56:11.189006+00:00
 -- url     : https://prove2.me/theorems/35af7796-1cb9-4f48-a08b-b57223e4a818
 -- title:

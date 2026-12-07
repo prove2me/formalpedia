@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_69.hex_e2.Def_QNatProofs_MHLevel
 -- name    : QNatProofs_MHLevel
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T22:01:39.475993+00:00
 -- url     : https://prove2.me/theorems/69e24615-02f0-40c8-94c4-17c4f58c654a
 -- title:

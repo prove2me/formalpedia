@@ -23319,3 +23319,30 @@
 {"parent": "MW17.shapeFacts_of_nonempty_decodes", "child": "Tile_ATAM_Ancestry_r3", "via": ["solution"]}
 {"parent": "MW17.thm_6_1_of_blocker", "child": "MW17.term2_no_low_terminal", "via": ["solution"]}
 {"parent": "MW17.thm_6_1_of_blocker", "child": "MW17.term1_terminal_extension_low", "via": ["solution"]}
+{"parent": "BorelGraphMission.finitePartiteDominatingSet", "child": "BorelGraphMissionDomination", "via": ["solution", "statement"]}
+{"parent": "BorelGraphMission.freeShiftBaireKernel", "child": "BorelGraphMissionBernoulli", "via": ["solution", "statement"]}
+{"parent": "BorelGraphMission.borel_edge_color_one", "child": "BorelGraphMissionEdges", "via": ["solution", "statement"]}
+{"parent": "BorelGraphMission.exact_fibers_regular_free_part", "child": "BorelGraphMissionEdges", "via": ["solution", "statement"]}
+{"parent": "BorelGraphMission.borelPartiteDominatingSetSharp", "child": "BorelGraphMissionDomination", "via": ["solution", "statement"]}
+{"parent": "BorelGraphMission.weilacher_integerAction_edgeColoring", "child": "BorelGraphMissionEdges", "via": ["solution", "statement"]}
+{"parent": "BorelGraphMission.expandedWord_weakTargetMatch", "child": "BorelGraphMissionWords", "via": ["solution", "statement"]}
+{"parent": "BorelGraphMission.existsBorelPartiteDominatingSet", "child": "BorelGraphMissionDomination", "via": ["solution", "statement"]}
+{"parent": "BorelGraphMission.freeShiftNoBernoulliKernel", "child": "BorelGraphMissionBernoulli", "via": ["solution", "statement"]}
+{"parent": "BorelGraphMission.planeWord_commonSubsequence", "child": "BorelGraphMissionWords", "via": ["solution", "statement"]}
+{"parent": "BorelGraphMission.lusinNovikov_projection", "child": "BorelGraphMissionEdges", "via": ["statement"]}
+{"parent": "BorelGraphMission.runWord_commonSubsequence", "child": "BorelGraphMissionWords", "via": ["solution", "statement"]}
+{"parent": "BorelGraphMission.existsBorelQuasiKernel", "child": "BorelGraphMissionDomination", "via": ["solution", "statement"]}
+{"parent": "BorelGraphMissionBernoulli", "child": "BorelGraphMissionCore", "via": ["statement"]}
+{"parent": "BorelGraphMission.singleFunctionColoringRecurrent", "child": "BorelGraphMissionDomination", "via": ["solution", "statement"]}
+{"parent": "BorelGraphMission.freeShiftRankOneNoBaireKernel", "child": "BorelGraphMissionBernoulli", "via": ["solution", "statement"]}
+{"parent": "BorelGraphMission.boundedOutdegreeSubquadratic", "child": "BorelGraphMissionWords", "via": ["solution", "statement"]}
+{"parent": "BorelGraphMissionEdges", "child": "BorelGraphMissionCore", "via": ["statement"]}
+{"parent": "BorelGraphMission.boundedOutdegreeTriangular", "child": "BorelGraphMissionDomination", "via": ["solution", "statement"]}
+{"parent": "BorelGraphMission.kst_borelColoring_of_degreeBound", "child": "BorelGraphMissionEdges", "via": ["solution", "statement"]}
+{"parent": "BorelGraphMission.sharp_borel_edge_bound", "child": "BorelGraphMissionEdges", "via": ["solution", "statement"]}
+{"parent": "BorelGraphMission.commuting_injections_extend", "child": "BorelGraphMissionEdges", "via": ["solution", "statement"]}
+{"parent": "BorelGraphMission.outgoingWordRecoloring", "child": "BorelGraphMissionWords", "via": ["solution", "statement"]}
+{"parent": "BorelGraphMission.borel_edge_color_sum", "child": "BorelGraphMissionEdges", "via": ["solution", "statement"]}
+{"parent": "BorelGraphMissionWords", "child": "BorelGraphMissionCore", "via": ["statement"]}
+{"parent": "BorelGraphMissionDomination", "child": "BorelGraphMissionCore", "via": ["statement"]}
+{"parent": "BorelGraphMission.sharp_borel_edge_bound", "child": "BorelGraphMissionBernoulli", "via": ["solution"]}

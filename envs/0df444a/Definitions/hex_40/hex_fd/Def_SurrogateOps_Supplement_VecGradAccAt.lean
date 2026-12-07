@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_40.hex_fd.Def_SurrogateOps_Supplement_VecGradAccAt
 -- name    : SurrogateOps_Supplement_VecGradAccAt
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-27T00:36:37.203294+00:00
 -- url     : https://prove2.me/theorems/40fd8d16-04e3-5104-89d0-bedfe4847d86
 -- title:

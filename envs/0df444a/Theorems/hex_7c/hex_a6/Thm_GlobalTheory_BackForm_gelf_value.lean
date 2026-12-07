@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_a6.Thm_GlobalTheory_BackForm_gelf_value
 -- name    : GlobalTheory.BackForm.gelf_value
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-05T21:17:56.669925+00:00
 -- url     : https://prove2.me/theorems/7ca69ee4-2f14-560e-a564-097283f2bdc8

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_82.Thm_GlobalTheory_TflipField_smallF_mem
 -- name    : GlobalTheory.TflipField.smallF_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:17:01.08209+00:00
 -- url     : https://prove2.me/theorems/bb824839-08a6-5526-b340-966f7c596acb

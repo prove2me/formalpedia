@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_fb.Thm_GlobalTheory_DivSum_eq_prod_sub
 -- name    : GlobalTheory.DivSum.eq_prod_sub
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:30:11.365617+00:00
 -- url     : https://prove2.me/theorems/32fb29c7-649b-588f-88c3-64255b082d62

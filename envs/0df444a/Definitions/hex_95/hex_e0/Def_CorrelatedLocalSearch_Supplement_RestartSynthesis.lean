@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_95.hex_e0.Def_CorrelatedLocalSearch_Supplement_RestartSynthesis
 -- name    : CorrelatedLocalSearch_Supplement_RestartSynthesis
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-17T02:02:45.604557+00:00
 -- url     : https://prove2.me/theorems/95e07210-6f05-4b11-a294-304588c13c37
 -- title:

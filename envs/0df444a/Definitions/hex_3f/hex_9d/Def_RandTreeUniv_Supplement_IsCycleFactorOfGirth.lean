@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3f.hex_9d.Def_RandTreeUniv_Supplement_IsCycleFactorOfGirth
 -- name    : RandTreeUniv_Supplement_IsCycleFactorOfGirth
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T21:37:46.22457+00:00
 -- url     : https://prove2.me/theorems/3f9dff61-4967-4a05-85c9-dc58c0a518ae
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_2f.hex_69.Thm_MinSumFPT_Supplement_theorem_40
 -- name    : MinSumFPT.Supplement.theorem_40
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T01:19:43.386791+00:00
 -- url     : https://prove2.me/theorems/2f69ab8e-624a-42c7-9d57-0a74a00e7222
 -- title:

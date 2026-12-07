@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_92.hex_76.Def_SybilClinch_ExactSettle
 -- name    : SybilClinch_ExactSettle
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:39:58.816895+00:00
 -- url     : https://prove2.me/theorems/9276f9ba-b144-437f-8efb-3672dca7cd5d
 -- title:

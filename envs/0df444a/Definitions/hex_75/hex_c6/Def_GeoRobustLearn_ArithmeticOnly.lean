@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_75.hex_c6.Def_GeoRobustLearn_ArithmeticOnly
 -- name    : GeoRobustLearn_ArithmeticOnly
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T04:07:26.464482+00:00
 -- url     : https://prove2.me/theorems/75c6063f-3ee2-4bbb-89db-15a3ca2bb190
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_33.hex_8b.Thm_LowRankIndicator_lp7_unbounded_direction
 -- name    : LowRankIndicator.lp7_unbounded_direction
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:18:29.36985+00:00
 -- url     : https://prove2.me/theorems/338b2346-f657-4d23-ae2c-c77048b62717
 -- title:

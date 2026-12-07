@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_78.Thm_GlobalTheory_ThetaSiegelRat_row_decomp
 -- name    : GlobalTheory.ThetaSiegelRat.row_decomp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:14:05.653698+00:00
 -- url     : https://prove2.me/theorems/7978a98c-dbce-553a-ad1f-5ca1e5948a07

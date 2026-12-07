@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_8a.Thm_GlobalTheory_SourceOperatorLemmas_om_tgt_mul
 -- name    : GlobalTheory.SourceOperatorLemmas.om_tgt_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:59:47.290196+00:00
 -- url     : https://prove2.me/theorems/fd8ac64c-c983-524d-8c81-044780018312

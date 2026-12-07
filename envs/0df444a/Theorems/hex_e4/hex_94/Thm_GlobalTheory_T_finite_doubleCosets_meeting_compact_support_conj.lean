@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_94.Thm_GlobalTheory_T_finite_doubleCosets_meeting_compact_support_conj
 -- name    : GlobalTheory.T.finite_doubleCosets_meeting_compact_support_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:05:21.192559+00:00
 -- url     : https://prove2.me/theorems/e4941a6f-c8e4-569c-93c3-cfdb4cd1ed26

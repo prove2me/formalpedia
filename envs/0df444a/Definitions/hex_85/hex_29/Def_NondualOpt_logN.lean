@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_85.hex_29.Def_NondualOpt_logN
 -- name    : NondualOpt_logN
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T23:57:41.485817+00:00
 -- url     : https://prove2.me/theorems/85295c75-fafd-45ef-a04b-c49e0cb4c62a
 -- title:

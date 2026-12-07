@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9c.hex_aa.Def_ScholtesStab_MPCC_MPCCLICQ
 -- name    : ScholtesStab_MPCC_MPCCLICQ
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:21:02.244335+00:00
 -- url     : https://prove2.me/theorems/9caa68c4-6839-49bb-9cfa-71641317e949
 -- title:

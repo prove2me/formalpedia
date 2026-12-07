@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0e.hex_f9.Def_SingleInteraction_Supplement_StoqMA
 -- name    : SingleInteraction_Supplement_StoqMA
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T06:01:40.282244+00:00
 -- url     : https://prove2.me/theorems/0ef94a98-3d0e-4195-b9e2-3f1e814c69ca
 -- title:

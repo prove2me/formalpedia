@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_91.hex_05.Thm_PartPredAlloc_lemma_8
 -- name    : PartPredAlloc.lemma_8
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:16:28.355033+00:00
 -- url     : https://prove2.me/theorems/9105f376-3070-41a6-9a96-c9b3434782f7
 -- title:

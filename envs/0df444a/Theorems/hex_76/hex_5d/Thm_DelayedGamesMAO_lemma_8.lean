@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_76.hex_5d.Thm_DelayedGamesMAO_lemma_8
 -- name    : DelayedGamesMAO.lemma_8
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:26:41.310665+00:00
 -- url     : https://prove2.me/theorems/765dd9c2-e2a0-4aae-a4fa-18637dea0a7c
 -- title:

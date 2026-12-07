@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_62.hex_cb.Thm_IntQuotHNP_lattice_6_basis
 -- name    : IntQuotHNP.lattice_6_basis
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:54:03.865489+00:00
 -- url     : https://prove2.me/theorems/62cb7e64-2f0b-4fa3-9dda-c761f2e74d77
 -- title:

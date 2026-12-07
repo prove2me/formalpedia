@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_25.hex_7a.Def_WildeQIT_ErasureClassical_holevoInfo
 -- name    : WildeQIT_ErasureClassical_holevoInfo
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T18:36:54.258205+00:00
 -- url     : https://prove2.me/theorems/257ae98a-fe9d-493a-aa2b-b6aa996af6c9
 -- title:

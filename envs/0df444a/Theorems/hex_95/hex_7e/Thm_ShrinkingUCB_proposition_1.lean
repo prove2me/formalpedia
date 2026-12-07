@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_95.hex_7e.Thm_ShrinkingUCB_proposition_1
 -- name    : ShrinkingUCB.proposition_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:19:51.716097+00:00
 -- url     : https://prove2.me/theorems/957edd8b-d538-44bb-adc4-d997b78b57db
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_90.hex_24.Def_SublinearSteiner_Multigraph
 -- name    : SublinearSteiner_Multigraph
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:39:23.758864+00:00
 -- url     : https://prove2.me/theorems/9024ac40-c9b0-4fd6-a508-cb9e32f7eae8
 -- title:

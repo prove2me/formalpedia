@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_8c.hex_f9.Def_DualRCD_IsRCDRun
 -- name    : DualRCD_IsRCDRun
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:46:16.697025+00:00
 -- url     : https://prove2.me/theorems/8cf9bc62-2111-4e68-b6a1-7a2759c1dc76
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_4a.hex_b1.Thm_LiuZhangBRW_Concentration_Supplement_theorem_5_1
 -- name    : LiuZhangBRW.Concentration.Supplement.theorem_5_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T09:04:16.073898+00:00
 -- url     : https://prove2.me/theorems/4ab13ba3-5496-4c5a-87a2-5ed2c073f237
 -- title:

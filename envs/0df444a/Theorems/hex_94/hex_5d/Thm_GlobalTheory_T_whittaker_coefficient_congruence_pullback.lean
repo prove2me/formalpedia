@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_5d.Thm_GlobalTheory_T_whittaker_coefficient_congruence_pullback
 -- name    : GlobalTheory.T.whittaker_coefficient_congruence_pullback
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:12:09.422361+00:00
 -- url     : https://prove2.me/theorems/945d99b3-64b9-5e42-9943-6ee02cd143b1

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d8.hex_35.Def_CoverModular_Supplement_h
 -- name    : CoverModular_Supplement_h
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-27T01:14:46.817772+00:00
 -- url     : https://prove2.me/theorems/d8353b03-b152-416e-a99a-a86dd8bd0a16
 -- title:

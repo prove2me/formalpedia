@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_81.hex_3e.Def_LiuZhangBRW_Concentration_IsLipschitzInIncrement
 -- name    : LiuZhangBRW_Concentration_IsLipschitzInIncrement
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:19:13.379464+00:00
 -- url     : https://prove2.me/theorems/813eb67d-c2b9-4065-8f0f-547fe7d11ba8
 -- title:

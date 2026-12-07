@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_cd.hex_b1.Thm_DetCCHard_theorem_A_3
 -- name    : DetCCHard.theorem_A_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:38:16.333945+00:00
 -- url     : https://prove2.me/theorems/cdb195c1-6764-46ce-a7bb-e23aa1e036e4
 -- title:

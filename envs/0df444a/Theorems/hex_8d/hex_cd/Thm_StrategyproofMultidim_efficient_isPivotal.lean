@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_8d.hex_cd.Thm_StrategyproofMultidim_efficient_isPivotal
 -- name    : StrategyproofMultidim.efficient_isPivotal
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:14:24.75085+00:00
 -- url     : https://prove2.me/theorems/8dcdcc3d-edc8-4a08-9c2a-f2e0f13a4e91
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_28.hex_da.Thm_SparseDisc_kostochka_thomason_degeneracy
 -- name    : SparseDisc.kostochka_thomason_degeneracy
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:52:11.581046+00:00
 -- url     : https://prove2.me/theorems/28da03b9-022c-41ca-9ee5-c527a60c9702
 -- title:

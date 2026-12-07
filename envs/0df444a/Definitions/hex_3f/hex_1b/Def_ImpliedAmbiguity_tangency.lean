@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3f.hex_1b.Def_ImpliedAmbiguity_tangency
 -- name    : ImpliedAmbiguity_tangency
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T18:05:06.301031+00:00
 -- url     : https://prove2.me/theorems/3f1b8830-011d-4236-9a12-e9842f3e72f9
 -- title:

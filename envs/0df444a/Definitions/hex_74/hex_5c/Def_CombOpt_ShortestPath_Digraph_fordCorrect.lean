@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_74.hex_5c.Def_CombOpt_ShortestPath_Digraph_fordCorrect
 -- name    : CombOpt_ShortestPath_Digraph_fordCorrect
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:02:48.392958+00:00
 -- url     : https://prove2.me/theorems/745cdeb9-03d2-416c-b364-d90419fd80cb
 -- title:

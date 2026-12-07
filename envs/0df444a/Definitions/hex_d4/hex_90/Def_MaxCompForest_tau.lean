@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d4.hex_90.Def_MaxCompForest_tau
 -- name    : MaxCompForest_tau
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T06:35:35.712436+00:00
 -- url     : https://prove2.me/theorems/d490442f-6697-4dd8-8bbb-9b21241b4d88
 -- title:

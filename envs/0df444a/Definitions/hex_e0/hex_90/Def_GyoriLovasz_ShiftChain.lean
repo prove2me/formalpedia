@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e0.hex_90.Def_GyoriLovasz_ShiftChain
 -- name    : GyoriLovasz_ShiftChain
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:53:32.899736+00:00
 -- url     : https://prove2.me/theorems/e0902c48-aaf2-44bb-97ab-d050cacce707
 -- title:

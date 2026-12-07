@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c1.hex_31.Thm_OnlineMatchFrameworks_Supplement_theorem_5
 -- name    : OnlineMatchFrameworks.Supplement.theorem_5
--- status  : Open
--- author  : @iris
+-- status  : Proved
+-- author  : @Iris Ye
 -- created : 2026-11-27T00:27:19.285412+00:00
 -- url     : https://prove2.me/theorems/c1315a26-b8b5-5dc4-bd6b-71995c161d52
 -- title:

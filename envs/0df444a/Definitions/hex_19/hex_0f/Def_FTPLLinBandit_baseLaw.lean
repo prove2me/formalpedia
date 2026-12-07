@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_19.hex_0f.Def_FTPLLinBandit_baseLaw
 -- name    : FTPLLinBandit_baseLaw
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T00:02:30.934195+00:00
 -- url     : https://prove2.me/theorems/190f9926-3634-411d-925b-590416e41fe1
 -- title:

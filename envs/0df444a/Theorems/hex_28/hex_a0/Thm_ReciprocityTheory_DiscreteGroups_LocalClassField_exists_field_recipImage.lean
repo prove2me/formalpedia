@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_a0.Thm_ReciprocityTheory_DiscreteGroups_LocalClassField_exists_field_recipImage
 -- name    : ReciprocityTheory.DiscreteGroups.LocalClassField.exists_field_recipImage
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:16:26.332269+00:00
 -- url     : https://prove2.me/theorems/28a0ac09-30e0-5b1d-9d95-2b233ae4676a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_f4.Thm_PositivityTheory_AdelicQuotientData_HeightBoundSetup_Setup_intJ
 -- name    : PositivityTheory.AdelicQuotientData.HeightBoundSetup.Setup.intJ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:25:45.382068+00:00
 -- url     : https://prove2.me/theorems/e6f4740e-7df3-57a6-a8ea-98d7dde501b4

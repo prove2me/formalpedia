@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3d.hex_7a.Def_LeGallBrownianMap_IsPTree
 -- name    : LeGallBrownianMap_IsPTree
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:37:05.285145+00:00
 -- url     : https://prove2.me/theorems/3d7ad720-d872-4e86-aa26-5962321477c4
 -- title:

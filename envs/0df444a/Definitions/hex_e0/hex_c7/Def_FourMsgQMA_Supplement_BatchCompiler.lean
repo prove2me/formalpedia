@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e0.hex_c7.Def_FourMsgQMA_Supplement_BatchCompiler
 -- name    : FourMsgQMA_Supplement_BatchCompiler
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T16:30:08.658547+00:00
 -- url     : https://prove2.me/theorems/e0c79cb1-059c-41a0-a091-e76ec8f81dcd
 -- title:

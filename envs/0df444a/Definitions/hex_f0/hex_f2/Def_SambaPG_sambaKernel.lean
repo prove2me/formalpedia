@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f0.hex_f2.Def_SambaPG_sambaKernel
 -- name    : SambaPG_sambaKernel
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:37:49.86259+00:00
 -- url     : https://prove2.me/theorems/f0f26659-025d-4000-ad17-ccce599137e5
 -- title:

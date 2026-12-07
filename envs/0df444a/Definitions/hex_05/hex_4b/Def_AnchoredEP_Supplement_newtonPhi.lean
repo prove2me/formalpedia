@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_05.hex_4b.Def_AnchoredEP_Supplement_newtonPhi
 -- name    : AnchoredEP_Supplement_newtonPhi
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T07:04:54.015446+00:00
 -- url     : https://prove2.me/theorems/054b1b11-761d-4b00-891b-2d90510b9cb7
 -- title:

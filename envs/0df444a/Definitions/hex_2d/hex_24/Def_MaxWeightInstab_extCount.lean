@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_2d.hex_24.Def_MaxWeightInstab_extCount
 -- name    : MaxWeightInstab_extCount
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:12:30.473521+00:00
 -- url     : https://prove2.me/theorems/2d2495fc-8af9-4b59-9ae5-d444a7494c03
 -- title:

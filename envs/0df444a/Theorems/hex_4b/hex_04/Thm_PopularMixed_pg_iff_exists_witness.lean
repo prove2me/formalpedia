@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_4b.hex_04.Thm_PopularMixed_pg_iff_exists_witness
 -- name    : PopularMixed.pg_iff_exists_witness
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T18:55:24.247991+00:00
 -- url     : https://prove2.me/theorems/4b04c6a5-0196-42e4-b46f-8625b8894da6
 -- title:

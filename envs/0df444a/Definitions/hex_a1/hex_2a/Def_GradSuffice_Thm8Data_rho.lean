@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a1.hex_2a.Def_GradSuffice_Thm8Data_rho
 -- name    : GradSuffice_Thm8Data_rho
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:21:48.961317+00:00
 -- url     : https://prove2.me/theorems/a12a5e8e-a85b-4dcc-85c3-e6bbee076991
 -- title:

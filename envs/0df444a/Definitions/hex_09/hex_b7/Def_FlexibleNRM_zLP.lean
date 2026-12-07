@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_09.hex_b7.Def_FlexibleNRM_zLP
 -- name    : FlexibleNRM_zLP
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:24:36.51723+00:00
 -- url     : https://prove2.me/theorems/09b71852-685e-4c98-8c4c-36c112bd8122
 -- title:

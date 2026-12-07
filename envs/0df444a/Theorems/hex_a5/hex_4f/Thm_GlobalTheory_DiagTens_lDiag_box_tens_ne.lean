@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_4f.Thm_GlobalTheory_DiagTens_lDiag_box_tens_ne
 -- name    : GlobalTheory.DiagTens.lDiag_box_tens_ne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:32:18.883983+00:00
 -- url     : https://prove2.me/theorems/a54f97ab-20a0-5af4-8a2a-dc0618d060d0

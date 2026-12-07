@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_a0.hex_c7.Thm_MonoidProdQ_adv_lower_bound
 -- name    : MonoidProdQ.adv_lower_bound
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T04:55:29.210329+00:00
 -- url     : https://prove2.me/theorems/a0c7afaf-69aa-4c37-abe0-ccca8b32eef8
 -- title:

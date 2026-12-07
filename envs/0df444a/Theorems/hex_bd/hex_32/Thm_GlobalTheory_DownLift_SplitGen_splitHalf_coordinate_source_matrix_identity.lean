@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_32.Thm_GlobalTheory_DownLift_SplitGen_splitHalf_coordinate_source_matrix_identity
 -- name    : GlobalTheory.DownLift.SplitGen.splitHalf_coordinate_source_matrix_identity
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:36:26.139+00:00
 -- url     : https://prove2.me/theorems/bd320a0b-6782-5552-9ee8-0f5d73b0da82

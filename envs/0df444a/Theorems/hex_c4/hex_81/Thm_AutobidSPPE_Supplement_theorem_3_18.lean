@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c4.hex_81.Thm_AutobidSPPE_Supplement_theorem_3_18
 -- name    : AutobidSPPE.Supplement.theorem_3_18
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T03:06:21.514204+00:00
 -- url     : https://prove2.me/theorems/c481263c-aa2e-4663-b19b-2181112ce4f2
 -- title:

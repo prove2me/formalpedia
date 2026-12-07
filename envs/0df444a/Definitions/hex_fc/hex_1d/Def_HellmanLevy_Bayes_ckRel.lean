@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_fc.hex_1d.Def_HellmanLevy_Bayes_ckRel
 -- name    : HellmanLevy_Bayes_ckRel
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T18:54:30.319237+00:00
 -- url     : https://prove2.me/theorems/fc1d8389-77f8-4440-8d15-930004f3f6bb
 -- title:

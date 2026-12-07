@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a7.hex_51.Def_GeoSemialgCSP_valJ
 -- name    : GeoSemialgCSP_valJ
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:49:29.957199+00:00
 -- url     : https://prove2.me/theorems/a751f7be-2f83-4311-afab-073a7e7538f6
 -- title:

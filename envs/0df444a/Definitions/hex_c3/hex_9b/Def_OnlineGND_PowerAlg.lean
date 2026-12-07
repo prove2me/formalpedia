@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c3.hex_9b.Def_OnlineGND_PowerAlg
 -- name    : OnlineGND_PowerAlg
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:21:48.946405+00:00
 -- url     : https://prove2.me/theorems/c39b96c3-6302-4c48-94c5-056034f4eb87
 -- title:

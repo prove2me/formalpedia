@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a8.hex_cc.Def_SingleInteraction_sihHam
 -- name    : SingleInteraction_sihHam
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T07:55:32.382071+00:00
 -- url     : https://prove2.me/theorems/a8ccd0af-eb05-4496-ae69-5482be337868
 -- title:

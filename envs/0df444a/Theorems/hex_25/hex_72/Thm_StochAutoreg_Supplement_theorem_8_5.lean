@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_25.hex_72.Thm_StochAutoreg_Supplement_theorem_8_5
 -- name    : StochAutoreg.Supplement.theorem_8_5
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T03:29:00.112545+00:00
 -- url     : https://prove2.me/theorems/2572a045-962d-4a8d-acd5-b611292d65f8
 -- title:

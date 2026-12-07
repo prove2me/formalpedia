@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_11.hex_ef.Def_LawLocalComp_activity
 -- name    : LawLocalComp_activity
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T03:11:42.965804+00:00
 -- url     : https://prove2.me/theorems/11ef7307-02be-4b30-a0c0-612ec7178289
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_35.Thm_GlobalTheory_ThetaSep_main
 -- name    : GlobalTheory.ThetaSep.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-05T22:37:22.125093+00:00
 -- url     : https://prove2.me/theorems/9b35da47-4764-5956-804e-c1c1fd98c2cf

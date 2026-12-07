@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_bc.hex_a3.Thm_DarkKnights_appendix_A
 -- name    : DarkKnights.appendix_A
--- status  : Open
--- author  : @iris
+-- status  : Proved
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:42:25.506382+00:00
 -- url     : https://prove2.me/theorems/bca36e05-7327-4042-8c41-ca67fbace130
 -- title:

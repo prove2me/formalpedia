@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f1.hex_19.Def_SeqExpDiffusion_gammaOf
 -- name    : SeqExpDiffusion_gammaOf
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:08:57.632457+00:00
 -- url     : https://prove2.me/theorems/f11902a8-8ea5-493a-b336-d5067c06c2ac
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_8e.hex_e2.Thm_NCPComm_theorem_3_14
 -- name    : NCPComm.theorem_3_14
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:00:23.386306+00:00
 -- url     : https://prove2.me/theorems/8ee215dd-7ac5-4ebb-8091-10fe8b3485c9
 -- title:

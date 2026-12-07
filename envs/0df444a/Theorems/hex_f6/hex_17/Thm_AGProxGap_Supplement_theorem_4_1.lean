@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_f6.hex_17.Thm_AGProxGap_Supplement_theorem_4_1
 -- name    : AGProxGap.Supplement.theorem_4_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T08:21:09.83023+00:00
 -- url     : https://prove2.me/theorems/f6170cb4-d39e-4b85-9fde-c70957502061
 -- title:

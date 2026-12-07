@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9a.hex_66.Def_LawLocalComp_activeMean
 -- name    : LawLocalComp_activeMean
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T03:12:30.811854+00:00
 -- url     : https://prove2.me/theorems/9a66dc4e-1ded-436a-b55e-8e2cd980a6f8
 -- title:

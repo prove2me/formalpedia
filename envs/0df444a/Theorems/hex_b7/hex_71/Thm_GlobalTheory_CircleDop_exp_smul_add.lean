@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_71.Thm_GlobalTheory_CircleDop_exp_smul_add
 -- name    : GlobalTheory.CircleDop.exp_smul_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:21:16.958486+00:00
 -- url     : https://prove2.me/theorems/b7719be8-bf22-5944-9484-3eb34bd22adb

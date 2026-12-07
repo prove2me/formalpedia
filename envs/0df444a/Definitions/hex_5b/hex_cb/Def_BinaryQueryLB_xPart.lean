@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5b.hex_cb.Def_BinaryQueryLB_xPart
 -- name    : BinaryQueryLB_xPart
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:43:50.698962+00:00
 -- url     : https://prove2.me/theorems/5bcbd712-253e-495f-bf17-647cdad12c88
 -- title:

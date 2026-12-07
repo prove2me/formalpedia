@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4b.hex_10.Def_KSPolySign_certB
 -- name    : KSPolySign_certB
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T22:36:23.055234+00:00
 -- url     : https://prove2.me/theorems/4b10d73a-fee9-4b1a-9158-f173fdff6f43
 -- title:

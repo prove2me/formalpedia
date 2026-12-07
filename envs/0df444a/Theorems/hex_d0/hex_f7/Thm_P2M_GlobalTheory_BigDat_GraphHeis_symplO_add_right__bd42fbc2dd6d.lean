@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_f7.Thm_P2M_GlobalTheory_BigDat_GraphHeis_symplO_add_right__bd42fbc2dd6d
 -- name    : P2M_GlobalTheory_BigDat_GraphHeis_symplO_add_right__bd42fbc2dd6d
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:31:53.722999+00:00
 -- url     : https://prove2.me/theorems/d0f76af5-2d7c-545d-8d42-3320660c51e5

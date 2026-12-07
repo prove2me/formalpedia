@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_fb.Thm_P2M_Formalism_L2_SG_Pf_ProdE__Of_conj_2dfe319d79c8
 -- name    : P2M_Formalism_L2_SG_Pf_ProdE__Of_conj_2dfe319d79c8
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:28:30.930208+00:00
 -- url     : https://prove2.me/theorems/b4fb597c-0ebc-5f74-9364-bce0984f2745

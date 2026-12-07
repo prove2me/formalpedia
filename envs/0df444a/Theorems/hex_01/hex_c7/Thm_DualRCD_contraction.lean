@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_01.hex_c7.Thm_DualRCD_contraction
 -- name    : DualRCD.contraction
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:51:05.499079+00:00
 -- url     : https://prove2.me/theorems/01c7483f-cbbd-470f-8e21-7a54b2d923f7
 -- title:

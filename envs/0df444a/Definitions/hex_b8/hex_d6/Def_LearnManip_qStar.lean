@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b8.hex_d6.Def_LearnManip_qStar
 -- name    : LearnManip_qStar
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T18:57:36.816835+00:00
 -- url     : https://prove2.me/theorems/b8d600f0-ad36-4c99-96e3-515d386ceef1
 -- title:

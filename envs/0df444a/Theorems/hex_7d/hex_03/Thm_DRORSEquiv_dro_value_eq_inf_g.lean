@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_7d.hex_03.Thm_DRORSEquiv_dro_value_eq_inf_g
 -- name    : DRORSEquiv.dro_value_eq_inf_g
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T13:38:31.944714+00:00
 -- url     : https://prove2.me/theorems/7d03bf97-fb07-474b-9065-8f9aa96e2c4b
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_21.hex_bc.Def_SQMeanEstimation_ValidVSTATAnswers
 -- name    : SQMeanEstimation_ValidVSTATAnswers
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:16:48.795275+00:00
 -- url     : https://prove2.me/theorems/21bc7c4e-a47e-422e-b034-ded0488de9a2
 -- title:

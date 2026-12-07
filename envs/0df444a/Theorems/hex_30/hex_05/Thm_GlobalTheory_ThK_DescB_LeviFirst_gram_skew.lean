@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_05.Thm_GlobalTheory_ThK_DescB_LeviFirst_gram_skew
 -- name    : GlobalTheory.ThK.DescB.LeviFirst.gram_skew
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:12:46.619132+00:00
 -- url     : https://prove2.me/theorems/300576cd-aef4-5b46-ab33-3907d802664d

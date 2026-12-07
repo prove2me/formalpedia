@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_a9.hex_7d.Thm_DeepQOperator_Supplement_theorem_7
 -- name    : DeepQOperator.Supplement.theorem_7
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T13:43:55.280373+00:00
 -- url     : https://prove2.me/theorems/a97d947c-1702-4877-a712-a2789eadad4c
 -- title:

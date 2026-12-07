@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_2c.hex_97.Def_NonstatNV_Model_NoiseMGFBound
 -- name    : NonstatNV_Model_NoiseMGFBound
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T14:02:47.916616+00:00
 -- url     : https://prove2.me/theorems/2c976c9e-2be1-4318-8397-18f74f95150c
 -- title:

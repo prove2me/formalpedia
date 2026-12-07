@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d9.hex_00.Def_WeightedEdgeColor_WGraph
 -- name    : WeightedEdgeColor_WGraph
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T02:45:25.542442+00:00
 -- url     : https://prove2.me/theorems/d9006843-bb6f-4b39-a4a5-4494bfde674d
 -- title:

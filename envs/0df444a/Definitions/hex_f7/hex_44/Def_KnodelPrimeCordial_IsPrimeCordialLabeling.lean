@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f7.hex_44.Def_KnodelPrimeCordial_IsPrimeCordialLabeling
 -- name    : KnodelPrimeCordial_IsPrimeCordialLabeling
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-12T05:59:05.094169+00:00
 -- url     : https://prove2.me/theorems/f7442430-571c-4573-a557-d686eb1cbe2d
 -- title:

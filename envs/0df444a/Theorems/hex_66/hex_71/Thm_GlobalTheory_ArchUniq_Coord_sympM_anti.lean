@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_71.Thm_GlobalTheory_ArchUniq_Coord_sympM_anti
 -- name    : GlobalTheory.ArchUniq.Coord.sympM_anti
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:31:08.919667+00:00
 -- url     : https://prove2.me/theorems/667158f9-1323-50a0-8a40-1578273a7d60

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_70.hex_3b.Thm_MatrixLewis_lemma_3_12
 -- name    : MatrixLewis.lemma_3_12
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T03:13:51.44513+00:00
 -- url     : https://prove2.me/theorems/703b8e77-fa20-4e7b-9168-812ed155aeda
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_80.Thm_GlobalTheory_T_exists_fock_vacuum_gaussian_frames
 -- name    : GlobalTheory.T.exists_fock_vacuum_gaussian_frames
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T04:25:20.671097+00:00
 -- url     : https://prove2.me/theorems/c6804f48-8d42-5d74-9187-8b92a6fd52ba

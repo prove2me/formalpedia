@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_fd.hex_2a.Def_NashOrTriangle_payoffRow
 -- name    : NashOrTriangle_payoffRow
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T21:43:29.167197+00:00
 -- url     : https://prove2.me/theorems/fd2a80a0-83a1-4805-8216-862ac1ee349c
 -- title:

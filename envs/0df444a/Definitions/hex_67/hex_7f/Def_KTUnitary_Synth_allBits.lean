@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_67.hex_7f.Def_KTUnitary_Synth_allBits
 -- name    : KTUnitary_Synth_allBits
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T03:27:56.685379+00:00
 -- url     : https://prove2.me/theorems/677fb440-c9c5-4310-b397-35cf80dc73ab
 -- title:

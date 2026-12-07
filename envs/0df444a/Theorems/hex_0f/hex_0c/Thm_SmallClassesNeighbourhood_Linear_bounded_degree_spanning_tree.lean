@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_0c.Thm_SmallClassesNeighbourhood_Linear_bounded_degree_spanning_tree
 -- name    : SmallClassesNeighbourhood.Linear.bounded_degree_spanning_tree
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-09T16:35:08.851203+00:00
 -- url     : https://prove2.me/theorems/0f0cf930-3a7a-404a-a347-85ef2dbcfccc

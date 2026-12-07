@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_1f.hex_56.Def_ThinShellSampling_LSI
 -- name    : ThinShellSampling_LSI
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T04:45:30.100429+00:00
 -- url     : https://prove2.me/theorems/1f560555-190a-426a-b450-a559163c7974
 -- title:

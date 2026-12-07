@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d7.hex_50.Def_GradSuffice_IsAccurate
 -- name    : GradSuffice_IsAccurate
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:21:24.933536+00:00
 -- url     : https://prove2.me/theorems/d750a7c0-bbdb-4772-81df-40f54c7a9004
 -- title:

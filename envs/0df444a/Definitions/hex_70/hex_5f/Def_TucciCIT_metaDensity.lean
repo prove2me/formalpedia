@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_70.hex_5f.Def_TucciCIT_metaDensity
 -- name    : TucciCIT_metaDensity
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T15:29:10.481987+00:00
 -- url     : https://prove2.me/theorems/705f1f8b-ec79-4103-ae8a-8d5174c65ce3
 -- title:

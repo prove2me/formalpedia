@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_62.hex_53.Def_DynOracleConn_Gadget
 -- name    : DynOracleConn_Gadget
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T20:50:20.148229+00:00
 -- url     : https://prove2.me/theorems/62530fdf-a983-46f0-a188-2cba56879f72
 -- title:

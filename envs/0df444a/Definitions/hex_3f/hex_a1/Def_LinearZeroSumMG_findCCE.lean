@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3f.hex_a1.Def_LinearZeroSumMG_findCCE
 -- name    : LinearZeroSumMG_findCCE
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:52:01.081484+00:00
 -- url     : https://prove2.me/theorems/3fa1de90-c0d5-4a7c-b73d-b065b626a00d
 -- title:

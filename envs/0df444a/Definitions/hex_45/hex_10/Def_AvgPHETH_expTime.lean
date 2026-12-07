@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_45.hex_10.Def_AvgPHETH_expTime
 -- name    : AvgPHETH_expTime
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:29:46.614196+00:00
 -- url     : https://prove2.me/theorems/45101701-e092-48dd-95f9-ac1356e0aa19
 -- title:

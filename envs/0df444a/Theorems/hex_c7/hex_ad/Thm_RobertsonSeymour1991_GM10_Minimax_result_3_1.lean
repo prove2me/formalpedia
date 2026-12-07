@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_ad.Thm_RobertsonSeymour1991_GM10_Minimax_result_3_1
 -- name    : RobertsonSeymour1991.GM10.Minimax.result_3_1
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-06T15:12:15.669182+00:00
 -- url     : https://prove2.me/theorems/c7ad621a-f2b2-4c2d-9d2c-8e6d5743c3fa

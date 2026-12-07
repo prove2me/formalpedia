@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_27.hex_1c.Def_SpencerEight_Supplement_IsSelfDualBasis
 -- name    : SpencerEight_Supplement_IsSelfDualBasis
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T23:50:36.240241+00:00
 -- url     : https://prove2.me/theorems/271ca144-1c04-49bc-80dd-5ffba575bc50
 -- title:

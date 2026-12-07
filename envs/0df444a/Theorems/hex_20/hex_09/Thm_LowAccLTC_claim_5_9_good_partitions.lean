@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_20.hex_09.Thm_LowAccLTC_claim_5_9_good_partitions
 -- name    : LowAccLTC.claim_5_9_good_partitions
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:38:09.097303+00:00
 -- url     : https://prove2.me/theorems/2009f68d-defe-47f6-8865-109be4f13ae7
 -- title:

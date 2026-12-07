@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_98.hex_79.Def_HypClass1_IsPseudorandom3
 -- name    : HypClass1_IsPseudorandom3
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T07:25:08.547701+00:00
 -- url     : https://prove2.me/theorems/98792cd8-43d0-4b4f-ac92-bc56e5ab431a
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_04.hex_23.Def_FairFacilityLoc_IsGroupEffect
 -- name    : FairFacilityLoc_IsGroupEffect
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T11:10:14.942189+00:00
 -- url     : https://prove2.me/theorems/0423be2a-f01d-4517-937f-01d96636215f
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_35.hex_7e.Def_KashUpgrade_Schedule
 -- name    : KashUpgrade_Schedule
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:19:15.422156+00:00
 -- url     : https://prove2.me/theorems/357efcf3-6fa8-43b3-99d2-2854b62353ec
 -- title:

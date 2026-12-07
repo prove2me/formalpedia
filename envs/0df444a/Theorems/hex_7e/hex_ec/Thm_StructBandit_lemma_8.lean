@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_7e.hex_ec.Thm_StructBandit_lemma_8
 -- name    : StructBandit.lemma_8
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T13:36:28.312151+00:00
 -- url     : https://prove2.me/theorems/7eec01f9-a14f-4941-86da-d5e68c0e321d
 -- title:

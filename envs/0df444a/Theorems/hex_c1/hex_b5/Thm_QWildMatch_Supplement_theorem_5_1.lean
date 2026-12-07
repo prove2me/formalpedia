@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c1.hex_b5.Thm_QWildMatch_Supplement_theorem_5_1
 -- name    : QWildMatch.Supplement.theorem_5_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T10:22:06.105098+00:00
 -- url     : https://prove2.me/theorems/c1b5b078-f355-4be5-961a-5ac502342e34
 -- title:

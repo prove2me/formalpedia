@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_f1.Thm_GlobalTheory_ArchUniq_SchrLip_norm_iteratedFDeriv_le_div
 -- name    : GlobalTheory.ArchUniq.SchrLip.norm_iteratedFDeriv_le_div
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:22:50.945221+00:00
 -- url     : https://prove2.me/theorems/bef1efa6-071e-5f42-b5bb-c81bbac1ccc4

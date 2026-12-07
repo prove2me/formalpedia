@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_44.hex_9f.Thm_RevRedSAT_theorem_6_12
 -- name    : RevRedSAT.theorem_6_12
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T04:48:57.960879+00:00
 -- url     : https://prove2.me/theorems/449f165a-c6fb-40c4-968d-a218fdf5c5a8
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_0b.hex_92.Thm_FairFacilityLoc_proposition_3_24
 -- name    : FairFacilityLoc.proposition_3_24
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T11:14:39.24099+00:00
 -- url     : https://prove2.me/theorems/0b92134d-cc46-4692-9af3-f6aa34688201
 -- title:

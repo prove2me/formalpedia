@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_35.hex_9b.Thm_GaussDiffSVP_proposition_4_4
 -- name    : GaussDiffSVP.proposition_4_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T22:02:22.348854+00:00
 -- url     : https://prove2.me/theorems/359bf84c-a23c-4c46-a759-f2de49848d47
 -- title:

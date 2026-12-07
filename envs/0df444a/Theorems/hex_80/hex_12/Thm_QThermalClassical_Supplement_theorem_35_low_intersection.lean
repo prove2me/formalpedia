@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_80.hex_12.Thm_QThermalClassical_Supplement_theorem_35_low_intersection
 -- name    : QThermalClassical.Supplement.theorem_35_low_intersection
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T03:42:22.356125+00:00
 -- url     : https://prove2.me/theorems/80123e91-c47a-4193-88b7-4a9e75b8c938
 -- title:

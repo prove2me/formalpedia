@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_bd.hex_70.Def_SSNonExt_sourceClass
 -- name    : SSNonExt_sourceClass
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T05:54:55.463102+00:00
 -- url     : https://prove2.me/theorems/bd70d1f4-e0b8-4151-8a08-21458299b1ae
 -- title:

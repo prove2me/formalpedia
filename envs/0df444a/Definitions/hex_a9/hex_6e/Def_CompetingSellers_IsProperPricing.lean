@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a9.hex_6e.Def_CompetingSellers_IsProperPricing
 -- name    : CompetingSellers_IsProperPricing
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T03:04:15.466721+00:00
 -- url     : https://prove2.me/theorems/a96ee8f9-017f-4711-b1f7-d3ce54696047
 -- title:

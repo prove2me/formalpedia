@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4f.hex_cc.Def_ShadowBootstrap_braket
 -- name    : ShadowBootstrap_braket
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:22:04.839303+00:00
 -- url     : https://prove2.me/theorems/4fcc938a-31d0-43be-9857-d4d631da14a1
 -- title:

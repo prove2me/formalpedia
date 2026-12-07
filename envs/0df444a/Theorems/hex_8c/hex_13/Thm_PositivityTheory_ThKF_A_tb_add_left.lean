@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_13.Thm_PositivityTheory_ThKF_A_tb_add_left
 -- name    : PositivityTheory.ThKF.A.tb_add_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:35:44.2297+00:00
 -- url     : https://prove2.me/theorems/8c137f41-312d-528c-8386-18fbb2407ed8

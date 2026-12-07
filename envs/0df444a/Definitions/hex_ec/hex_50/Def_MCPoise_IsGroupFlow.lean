@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ec.hex_50.Def_MCPoise_IsGroupFlow
 -- name    : MCPoise_IsGroupFlow
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:34:41.392918+00:00
 -- url     : https://prove2.me/theorems/ec506ff6-d8dd-4f38-b1c4-f5f8b127cc7b
 -- title:

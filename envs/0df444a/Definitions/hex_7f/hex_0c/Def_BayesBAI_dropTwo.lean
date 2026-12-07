@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7f.hex_0c.Def_BayesBAI_dropTwo
 -- name    : BayesBAI_dropTwo
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T07:52:54.516415+00:00
 -- url     : https://prove2.me/theorems/7f0c8189-a6a2-42f0-b7a1-bc5bd9952c1e
 -- title:

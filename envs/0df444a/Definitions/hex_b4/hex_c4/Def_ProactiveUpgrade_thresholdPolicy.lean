@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b4.hex_c4.Def_ProactiveUpgrade_thresholdPolicy
 -- name    : ProactiveUpgrade_thresholdPolicy
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T07:51:27.316512+00:00
 -- url     : https://prove2.me/theorems/b4c40a0e-2c91-4d06-ae81-83bf5ba7a795
 -- title:

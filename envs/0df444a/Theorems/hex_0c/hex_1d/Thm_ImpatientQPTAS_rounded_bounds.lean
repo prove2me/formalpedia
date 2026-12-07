@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_0c.hex_1d.Thm_ImpatientQPTAS_rounded_bounds
 -- name    : ImpatientQPTAS.rounded_bounds
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T21:01:49.555538+00:00
 -- url     : https://prove2.me/theorems/0c1da105-381d-4b31-b727-e7f2c57f33b8
 -- title:

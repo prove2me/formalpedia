@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_58.hex_d4.Thm_LiqPremiaEq_lemma_7_6
 -- name    : LiqPremiaEq.lemma_7_6
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:02:05.390994+00:00
 -- url     : https://prove2.me/theorems/58d426a6-236e-4185-90f1-8d5d8ec0eac2
 -- title:

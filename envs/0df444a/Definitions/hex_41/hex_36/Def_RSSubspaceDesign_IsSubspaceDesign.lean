@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_41.hex_36.Def_RSSubspaceDesign_IsSubspaceDesign
 -- name    : RSSubspaceDesign_IsSubspaceDesign
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T22:23:03.582608+00:00
 -- url     : https://prove2.me/theorems/41366926-05ec-470c-a962-a7e289d0c8d5
 -- title:

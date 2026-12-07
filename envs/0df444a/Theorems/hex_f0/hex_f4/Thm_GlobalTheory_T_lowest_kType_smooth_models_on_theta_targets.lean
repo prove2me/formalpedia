@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_f4.Thm_GlobalTheory_T_lowest_kType_smooth_models_on_theta_targets
 -- name    : GlobalTheory.T.lowest_kType_smooth_models_on_theta_targets
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:10:09.596652+00:00
 -- url     : https://prove2.me/theorems/f0f4ec88-4a38-5841-84b4-6d42870891f3

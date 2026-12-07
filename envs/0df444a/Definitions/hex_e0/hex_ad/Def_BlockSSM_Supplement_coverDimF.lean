@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e0.hex_ad.Def_BlockSSM_Supplement_coverDimF
 -- name    : BlockSSM_Supplement_coverDimF
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T05:04:28.595586+00:00
 -- url     : https://prove2.me/theorems/e0ad56c2-82fd-4c23-9942-1e7b46ec52bb
 -- title:

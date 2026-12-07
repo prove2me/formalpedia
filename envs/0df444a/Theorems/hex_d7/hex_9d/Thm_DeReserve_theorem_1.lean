@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_d7.hex_9d.Thm_DeReserve_theorem_1
 -- name    : DeReserve.theorem_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T20:22:27.31863+00:00
 -- url     : https://prove2.me/theorems/d79d4840-ad1b-4692-8fdb-5c0251cf4e2d
 -- title:

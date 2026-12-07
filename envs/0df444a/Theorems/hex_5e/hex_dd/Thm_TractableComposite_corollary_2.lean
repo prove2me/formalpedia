@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_5e.hex_dd.Thm_TractableComposite_corollary_2
 -- name    : TractableComposite.corollary_2
--- status  : Open
--- author  : @iris
+-- status  : Proved
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:54:40.475605+00:00
 -- url     : https://prove2.me/theorems/5eddf0c6-ffbe-422d-a0b1-942ef63575c7
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_db.hex_b0.Def_LeastMajorized_maxSetFn
 -- name    : LeastMajorized_maxSetFn
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:47:37.5918+00:00
 -- url     : https://prove2.me/theorems/dbb0a613-7692-4e98-a606-5c40eb854091
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_9e.Thm_GlobalTheory_Mem_Th_e_eE_mem
 -- name    : GlobalTheory.Mem.Th.e_eE_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:46:54.284892+00:00
 -- url     : https://prove2.me/theorems/2d9e8561-74ac-564d-96eb-12bb4a5f2d4c

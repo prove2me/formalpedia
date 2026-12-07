@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_3a.Thm_GlobalTheory_BSP_bk_ev_injective__953a84
 -- name    : GlobalTheory.BSP.bk_ev_injective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:21:14.76642+00:00
 -- url     : https://prove2.me/theorems/953a8413-3e7d-5d36-b45a-34e169f28dff

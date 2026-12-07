@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_11.hex_18.Def_OfflineToOnline_IsApproachable
 -- name    : OfflineToOnline_IsApproachable
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:34:08.886706+00:00
 -- url     : https://prove2.me/theorems/11187afa-748d-4c6d-aaa0-2297b197919f
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d8.hex_2a.Def_LowDepthPRF_Pseudorandom
 -- name    : LowDepthPRF_Pseudorandom
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:35:45.027353+00:00
 -- url     : https://prove2.me/theorems/d82a3661-a145-4357-b8dd-ed33f780f67c
 -- title:

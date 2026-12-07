@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b2.hex_bb.Thm_PositivityTheory_Rg_BcB_CG_hasCompactSupport_ent
 -- name    : PositivityTheory.Rg.BcB.CG.hasCompactSupport_ent
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:31:22.805885+00:00
 -- url     : https://prove2.me/theorems/b2bb9394-ab2b-5bfe-8fd9-0a542f317bd6

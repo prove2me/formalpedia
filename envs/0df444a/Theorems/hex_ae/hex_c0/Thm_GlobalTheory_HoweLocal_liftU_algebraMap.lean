@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_c0.Thm_GlobalTheory_HoweLocal_liftU_algebraMap
 -- name    : GlobalTheory.HoweLocal.liftU_algebraMap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:38:57.134887+00:00
 -- url     : https://prove2.me/theorems/aec0c6ac-5624-5af4-97ed-d057dd35c579

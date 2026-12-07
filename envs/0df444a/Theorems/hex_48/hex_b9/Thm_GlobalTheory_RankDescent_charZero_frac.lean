@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_b9.Thm_GlobalTheory_RankDescent_charZero_frac
 -- name    : GlobalTheory.RankDescent.charZero_frac
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:53:16.386053+00:00
 -- url     : https://prove2.me/theorems/48b97837-57f9-590f-8fbb-104f307cecad

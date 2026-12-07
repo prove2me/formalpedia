@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7b.hex_03.Def_ShamirLeak_chi
 -- name    : ShamirLeak_chi
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T09:11:55.295011+00:00
 -- url     : https://prove2.me/theorems/7b0336e4-f901-49a6-b90e-00e9dce2ad34
 -- title:

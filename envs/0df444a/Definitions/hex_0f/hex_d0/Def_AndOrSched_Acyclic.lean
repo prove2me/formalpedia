@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0f.hex_d0.Def_AndOrSched_Acyclic
 -- name    : AndOrSched_Acyclic
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:27:26.117518+00:00
 -- url     : https://prove2.me/theorems/0fd092f8-06f2-48a8-95ad-6cc3a5630e30
 -- title:

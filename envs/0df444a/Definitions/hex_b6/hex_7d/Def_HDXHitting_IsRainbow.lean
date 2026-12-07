@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b6.hex_7d.Def_HDXHitting_IsRainbow
 -- name    : HDXHitting_IsRainbow
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T17:56:27.223149+00:00
 -- url     : https://prove2.me/theorems/b67dd821-48b7-44d2-8191-f7d88646d406
 -- title:

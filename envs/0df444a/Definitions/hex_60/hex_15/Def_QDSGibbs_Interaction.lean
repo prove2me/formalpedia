@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_60.hex_15.Def_QDSGibbs_Interaction
 -- name    : QDSGibbs_Interaction
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:34:13.443477+00:00
 -- url     : https://prove2.me/theorems/60155897-4e9f-4079-9bc3-9a7db0406087
 -- title:

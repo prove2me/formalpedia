@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e6.hex_42.Def_QueryDepthMIS_pathEvent
 -- name    : QueryDepthMIS_pathEvent
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T22:32:32.71434+00:00
 -- url     : https://prove2.me/theorems/e6424999-5ca0-4c03-987f-712f6cdb4dd8
 -- title:

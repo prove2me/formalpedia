@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_d4.Thm_GlobalTheory_BSP_BK_descent_step
 -- name    : GlobalTheory.BSP.BK.descent_step
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T04:01:24.191629+00:00
 -- url     : https://prove2.me/theorems/36d46cff-46c9-5def-ae9e-92a1789f8238

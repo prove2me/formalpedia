@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_bf.Thm_MTSActionPredictions_SyncRestart_eq_5
 -- name    : MTSActionPredictions.SyncRestart.eq_5
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-10T01:58:34.597893+00:00
 -- url     : https://prove2.me/theorems/c4bf2d71-6916-4f4f-955d-5b45f11c7c78

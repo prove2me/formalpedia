@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5c.hex_77.Def_AcceptSubcube_roundDraws
 -- name    : AcceptSubcube_roundDraws
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T22:03:09.007433+00:00
 -- url     : https://prove2.me/theorems/5c771c09-7993-46cc-9e2b-26f305066b78
 -- title:

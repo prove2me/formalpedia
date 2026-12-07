@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_d7.hex_93.Thm_FermionModewise_main_result
 -- name    : FermionModewise.main_result
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:34:05.788906+00:00
 -- url     : https://prove2.me/theorems/d793eb4c-fe7e-4c81-bc7f-ab5cfa735883
 -- title:

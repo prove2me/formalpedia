@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_9c.hex_37.Thm_ArgmaxDeFinetti_Supplement_theorem_6_1
 -- name    : ArgmaxDeFinetti.Supplement.theorem_6_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T08:46:52.793259+00:00
 -- url     : https://prove2.me/theorems/9c3788ef-dea6-4a4d-b98f-53fc1cd2447f
 -- title:

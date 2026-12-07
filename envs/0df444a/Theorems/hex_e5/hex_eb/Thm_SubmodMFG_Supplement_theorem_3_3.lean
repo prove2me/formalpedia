@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_e5.hex_eb.Thm_SubmodMFG_Supplement_theorem_3_3
 -- name    : SubmodMFG.Supplement.theorem_3_3
--- status  : Open
--- author  : @iris
+-- status  : Proved
+-- author  : @Iris Ye
 -- created : 2026-11-27T01:24:13.746525+00:00
 -- url     : https://prove2.me/theorems/e5eb2d33-6482-5020-bae8-f68a3ee03cf2
 -- title:

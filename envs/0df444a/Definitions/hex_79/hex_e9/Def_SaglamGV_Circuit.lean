@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_79.hex_e9.Def_SaglamGV_Circuit
 -- name    : SaglamGV_Circuit
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-12T06:47:42.665866+00:00
 -- url     : https://prove2.me/theorems/79e9685b-4710-43fd-be5d-a7a35bfb1821
 -- title:

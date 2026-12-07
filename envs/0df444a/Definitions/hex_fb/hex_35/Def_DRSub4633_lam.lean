@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_fb.hex_35.Def_DRSub4633_lam
 -- name    : DRSub4633_lam
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T00:02:17.391613+00:00
 -- url     : https://prove2.me/theorems/fb35cbcf-7bde-497a-9dac-e2fc9b453ade
 -- title:

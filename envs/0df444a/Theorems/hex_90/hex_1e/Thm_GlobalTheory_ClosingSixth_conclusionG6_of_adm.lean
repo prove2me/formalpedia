@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_1e.Thm_GlobalTheory_ClosingSixth_conclusionG6_of_adm
 -- name    : GlobalTheory.ClosingSixth.conclusionG6_of_adm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-05T20:17:01.705486+00:00
 -- url     : https://prove2.me/theorems/901e7cc3-b6b6-5683-8c36-315f6af80226

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_6e.hex_89.Def_MultiServerAppt_Ss
 -- name    : MultiServerAppt_Ss
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T18:56:52.315209+00:00
 -- url     : https://prove2.me/theorems/6e89a36e-d607-4fb1-a868-f685a0014ef1
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4e.hex_36.Def_MultimodularDocks_IsBikeGreedyRun
 -- name    : MultimodularDocks_IsBikeGreedyRun
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:36:34.77898+00:00
 -- url     : https://prove2.me/theorems/4e3613cf-c180-4e1e-91d3-e4f8c2e09362
 -- title:

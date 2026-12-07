@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_e3.hex_a0.Thm_HDXConc_Supplement_theorem_1_3
 -- name    : HDXConc.Supplement.theorem_1_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T03:35:16.526565+00:00
 -- url     : https://prove2.me/theorems/e3a03876-4810-4f3e-8596-1b68401ffe63
 -- title:

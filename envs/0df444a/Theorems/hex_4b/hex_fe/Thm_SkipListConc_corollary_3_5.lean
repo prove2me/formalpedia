@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_4b.hex_fe.Thm_SkipListConc_corollary_3_5
 -- name    : SkipListConc.corollary_3_5
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T12:53:12.729757+00:00
 -- url     : https://prove2.me/theorems/4bfe720a-07f9-4015-99e5-accd48a6a228
 -- title:

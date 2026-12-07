@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_6f.hex_b7.Def_BernoulliPoA_prophetSmoothParams
 -- name    : BernoulliPoA_prophetSmoothParams
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T12:42:58.825124+00:00
 -- url     : https://prove2.me/theorems/6fb76180-2083-4c84-a85e-87251ca0e4e9
 -- title:

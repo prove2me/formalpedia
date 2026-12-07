@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d9.hex_52.Def_MultitaskContracts_Supplement_clippedContract
 -- name    : MultitaskContracts_Supplement_clippedContract
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T14:05:23.88966+00:00
 -- url     : https://prove2.me/theorems/d9525fa2-6013-45af-a2f5-0a072d674757
 -- title:

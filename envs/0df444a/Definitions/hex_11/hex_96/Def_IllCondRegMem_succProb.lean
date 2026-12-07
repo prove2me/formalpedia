@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_11.hex_96.Def_IllCondRegMem_succProb
 -- name    : IllCondRegMem_succProb
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T09:57:36.979564+00:00
 -- url     : https://prove2.me/theorems/11966578-7282-455c-92a1-d7c63dd1b769
 -- title:

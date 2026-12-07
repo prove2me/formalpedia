@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_05.Thm_GlobalTheory_LeviFrame_frame_facts
 -- name    : GlobalTheory.LeviFrame.frame_facts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T00:42:39.935433+00:00
 -- url     : https://prove2.me/theorems/ca05bd35-f7f6-5063-ad85-d4df5500c869

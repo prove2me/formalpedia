@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_61.hex_3b.Def_BoundEntGauss_aliceTranspose
 -- name    : BoundEntGauss_aliceTranspose
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:47:49.944205+00:00
 -- url     : https://prove2.me/theorems/613bba80-fb47-439e-b483-d99c533273e8
 -- title:

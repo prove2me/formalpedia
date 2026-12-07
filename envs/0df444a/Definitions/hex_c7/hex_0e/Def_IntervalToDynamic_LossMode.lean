@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c7.hex_0e.Def_IntervalToDynamic_LossMode
 -- name    : IntervalToDynamic_LossMode
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:19:44.441204+00:00
 -- url     : https://prove2.me/theorems/c70e292a-266c-49ca-9000-ff6eaa476976
 -- title:

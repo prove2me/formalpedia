@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f2.hex_06.Def_BetheKS_multitypeGW
 -- name    : BetheKS_multitypeGW
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:35:03.618237+00:00
 -- url     : https://prove2.me/theorems/f2061e42-012c-4b1c-88eb-923d849b6d35
 -- title:

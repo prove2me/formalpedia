@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_8c.Thm_GlobalTheory_ThetaProjEquiv_extV_left
 -- name    : GlobalTheory.ThetaProjEquiv.extV_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:41:10.583332+00:00
 -- url     : https://prove2.me/theorems/d58c434f-1b1a-50dc-8ef4-097573399560

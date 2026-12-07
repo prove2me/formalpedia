@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ae.hex_b6.Def_QubitFreqSensing_Propagator
 -- name    : QubitFreqSensing_Propagator
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:22:04.148741+00:00
 -- url     : https://prove2.me/theorems/aeb63d19-0c8f-48de-8f8d-c48b66caf3e2
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5b.hex_ff.Def_NearestDSM_lastBlock
 -- name    : NearestDSM_lastBlock
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:18:59.570029+00:00
 -- url     : https://prove2.me/theorems/5bffbcc4-8ed3-4530-affa-b6b5d7f4f40e
 -- title:

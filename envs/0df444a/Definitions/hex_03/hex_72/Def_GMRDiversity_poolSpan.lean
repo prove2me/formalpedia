@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_03.hex_72.Def_GMRDiversity_poolSpan
 -- name    : GMRDiversity_poolSpan
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-12T06:39:26.205051+00:00
 -- url     : https://prove2.me/theorems/037231a6-9eab-440f-ab11-e4ffff91a774
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_7d.hex_c8.Thm_GaussToomCook_Supplement_theorem_6_1
 -- name    : GaussToomCook.Supplement.theorem_6_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T23:56:06.083097+00:00
 -- url     : https://prove2.me/theorems/7dc85b13-596f-422f-b4c0-adc5171eabe3
 -- title:

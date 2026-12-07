@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_21.hex_4a.Def_ReserveLB_wExact
 -- name    : ReserveLB_wExact
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:34:07.100489+00:00
 -- url     : https://prove2.me/theorems/214a4d5b-6c1d-4b1a-a147-3deeba5cb3a8
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_40.Thm_GlobalTheory_SupFull_bound_of_coprime_mul
 -- name    : GlobalTheory.SupFull.bound_of_coprime_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T03:39:48.925996+00:00
 -- url     : https://prove2.me/theorems/ef40b376-107d-5f50-8f29-d6b511f32ade

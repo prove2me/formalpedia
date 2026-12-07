@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_8d.hex_84.Thm_ReverseLogisticsNEBS_lemma_1
 -- name    : ReverseLogisticsNEBS.lemma_1
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:50:45.561785+00:00
 -- url     : https://prove2.me/theorems/8d847226-60e8-44b5-b33f-86ffc33c08d1
 -- title:

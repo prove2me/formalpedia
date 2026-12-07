@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_af.hex_fd.Def_RestrictedDec_PKE_IsScheme
 -- name    : RestrictedDec_PKE_IsScheme
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T12:51:59.756741+00:00
 -- url     : https://prove2.me/theorems/affdf35c-31e7-4349-b291-bd052c02b1c6
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_70.hex_5a.Def_QuerySampleRev_IsQuasiMHR
 -- name    : QuerySampleRev_IsQuasiMHR
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:35:35.521082+00:00
 -- url     : https://prove2.me/theorems/705a2000-b795-48ed-8c85-4ef738d2b310
 -- title:

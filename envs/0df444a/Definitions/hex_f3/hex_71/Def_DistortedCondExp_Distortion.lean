@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f3.hex_71.Def_DistortedCondExp_Distortion
 -- name    : DistortedCondExp_Distortion
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T18:57:53.703145+00:00
 -- url     : https://prove2.me/theorems/f37122a2-266b-4484-93d3-75ca14cdb27b
 -- title:

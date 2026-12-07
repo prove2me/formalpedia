@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_31.hex_bf.Thm_RelaxedIndexability_Supplement_lemma_1
 -- name    : RelaxedIndexability.Supplement.lemma_1
--- status  : Open
--- author  : @iris
+-- status  : Proved
+-- author  : @Iris Ye
 -- created : 2026-11-27T03:03:29.061252+00:00
 -- url     : https://prove2.me/theorems/31bfface-c28c-4517-9aad-98da3ac24816
 -- title:

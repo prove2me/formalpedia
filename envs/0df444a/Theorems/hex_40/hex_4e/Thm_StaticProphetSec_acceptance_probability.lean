@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_40.hex_4e.Thm_StaticProphetSec_acceptance_probability
 -- name    : StaticProphetSec.acceptance_probability
--- status  : Open
--- author  : @iris
+-- status  : Proved
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:11:01.38689+00:00
 -- url     : https://prove2.me/theorems/404ef449-f526-4835-ba4b-f424d7c0ee29
 -- title:

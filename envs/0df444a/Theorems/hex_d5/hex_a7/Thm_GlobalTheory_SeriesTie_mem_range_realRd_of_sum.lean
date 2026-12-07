@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_a7.Thm_GlobalTheory_SeriesTie_mem_range_realRd_of_sum
 -- name    : GlobalTheory.SeriesTie.mem_range_realRd_of_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-05T22:53:51.242359+00:00
 -- url     : https://prove2.me/theorems/d5a77fa0-d65f-5065-a5b5-cecee3860ced

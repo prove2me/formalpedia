@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_18.hex_23.Def_MatSemiBurnside_F
 -- name    : MatSemiBurnside_F
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:37:22.139115+00:00
 -- url     : https://prove2.me/theorems/18234e26-d322-4639-909a-343fdb3543b7
 -- title:

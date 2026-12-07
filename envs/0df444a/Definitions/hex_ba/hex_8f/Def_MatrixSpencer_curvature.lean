@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ba.hex_8f.Def_MatrixSpencer_curvature
 -- name    : MatrixSpencer_curvature
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:42:14.415891+00:00
 -- url     : https://prove2.me/theorems/ba8f3100-87d0-4b98-9560-5386ae8d4a5c
 -- title:

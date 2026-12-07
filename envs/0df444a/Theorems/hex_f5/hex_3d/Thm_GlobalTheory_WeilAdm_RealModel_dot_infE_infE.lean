@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_3d.Thm_GlobalTheory_WeilAdm_RealModel_dot_infE_infE
 -- name    : GlobalTheory.WeilAdm.RealModel.dot_infE_infE
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:20:06.49628+00:00
 -- url     : https://prove2.me/theorems/f53dad10-5f5d-5fd3-902a-e2cd92cf9212

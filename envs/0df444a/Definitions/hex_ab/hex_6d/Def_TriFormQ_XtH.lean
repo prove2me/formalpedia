@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ab.hex_6d.Def_TriFormQ_XtH
 -- name    : TriFormQ_XtH
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T21:52:21.222558+00:00
 -- url     : https://prove2.me/theorems/ab6daaea-c60b-4302-875b-8b66ae2f2113
 -- title:

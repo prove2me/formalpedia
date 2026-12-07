@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_49.hex_f0.Def_BBPSSW_Distill_pairsState
 -- name    : BBPSSW_Distill_pairsState
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T03:15:30.489497+00:00
 -- url     : https://prove2.me/theorems/49f00c5c-e864-48ea-888d-b81b2f49fd57
 -- title:

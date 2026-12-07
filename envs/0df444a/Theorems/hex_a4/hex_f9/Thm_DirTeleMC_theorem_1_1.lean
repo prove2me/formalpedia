@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_a4.hex_f9.Thm_DirTeleMC_theorem_1_1
 -- name    : DirTeleMC.theorem_1_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T11:36:43.739134+00:00
 -- url     : https://prove2.me/theorems/a4f9d231-df21-402e-8b17-37ca513eb7bc
 -- title:

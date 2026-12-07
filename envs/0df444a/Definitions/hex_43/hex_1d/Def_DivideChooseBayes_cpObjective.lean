@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_43.hex_1d.Def_DivideChooseBayes_cpObjective
 -- name    : DivideChooseBayes_cpObjective
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:26:15.942302+00:00
 -- url     : https://prove2.me/theorems/431db2a3-3e98-4668-a591-04500fa21bc4
 -- title:

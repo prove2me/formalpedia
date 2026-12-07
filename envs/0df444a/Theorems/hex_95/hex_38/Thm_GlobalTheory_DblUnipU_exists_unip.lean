@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_38.Thm_GlobalTheory_DblUnipU_exists_unip
 -- name    : GlobalTheory.DblUnipU.exists_unip
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:30:45.295099+00:00
 -- url     : https://prove2.me/theorems/9538b32a-6b4e-5e86-8798-1bbe431fe0a2

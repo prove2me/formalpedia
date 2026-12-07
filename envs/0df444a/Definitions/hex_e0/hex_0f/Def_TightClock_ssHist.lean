@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e0.hex_0f.Def_TightClock_ssHist
 -- name    : TightClock_ssHist
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T05:06:55.648283+00:00
 -- url     : https://prove2.me/theorems/e00f53c4-7f7d-45bc-870f-6d0e5d402e86
 -- title:

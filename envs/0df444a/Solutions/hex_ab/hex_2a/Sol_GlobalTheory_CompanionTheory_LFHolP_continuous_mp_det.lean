@@ -1,0 +1,44 @@
+-- Prove2me | solution 1 for GlobalTheory.CompanionTheory.LFHolP.continuous_mp_det
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-1
+-- created : 2026-12-06T18:12:11.961349+00:00
+-- url     : https://prove2.me/submissions/061fda56-d0b8-4d49-8ae3-32be90cbfe43
+
+import Mathlib
+import Definitions.hex_5f.hex_9c.Def_PositivityTheory_AutomorphicForms_PublishedInputs_CuspidalContinuity_ArchimedeanCuspidal_GaugeTopology_FComb
+import Definitions.hex_10.hex_91.Def_PositivityTheory_AutomorphicForms_PublishedInputs_CuspidalContinuity_ArchimedeanCuspidal_GaugeTopology_GTorus
+import Definitions.hex_5e.hex_cd.Def_GroundTheory_AutomorphicForms_GL2_InnerProductParamHolo
+import Definitions.hex_c1.hex_34.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_RankinSelbergMeromorphicContinuation
+import Definitions.hex_98.hex_0b.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_LocalTorusIntegralIdentity
+import Definitions.hex_be.hex_c7.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_LocalFourierTransformIdentity
+import Definitions.hex_30.hex_4a.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_IwasawaDecompositionGlTwoHolds
+import Definitions.hex_98.hex_52.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_IwasawaCoordinatesBoundedRegion
+import Definitions.hex_55.hex_a3.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_IwasawaRegionMeasureBound
+import Definitions.hex_57.hex_8a.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_LocalUnramifiedShellFormula
+import Definitions.hex_b3.hex_bf.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_WhittakerIwasawaGrowthBound
+import Definitions.hex_d8.hex_21.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_GeometricSumBelowThreshold
+import Definitions.hex_6d.hex_4f.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_IntegrableZFOfBound
+import Definitions.hex_08.hex_43.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_LocalHolomorphyInParameter
+import Theorems.hex_c9.hex_6d.Thm_GlobalTheory_CompanionTheory_LFHolP_dk_pos
+import Theorems.hex_42.hex_9c.Thm_GlobalTheory_CompanionTheory_LFHolP_continuous_dk
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+noncomputable section
+open MeasureTheory Matrix GroundTheory.LocalField GroundTheory.Automorphic Filter Topology
+open scoped ValuativeRel ENNReal
+open GlobalTheory GlobalTheory.CompanionTheory GlobalTheory.CompanionTheory.LFHolP
+open Ad3 Ad3.LFS
+variable {F : Type} [Field F] [ValuativeRel F] [TopologicalSpace F] [IsNonarchimedeanLocalField F]
+  [MeasurableSpace F] [BorelSpace F]
+namespace GlobalTheory.CompanionTheory.LFHolP
+theorem _root_.solution (z : ℂ) : Continuous fun k : GL (Fin 2) F => mp (GeneralLinearGroup.det k) z := by
+  have h : Continuous fun k : GL (Fin 2) F => ((dk k : ℝ) : ℂ) := Complex.continuous_ofReal.comp continuous_dk
+  exact h.cpow continuous_const fun k => Complex.ofReal_mem_slitPlane.2 (dk_pos k)
+end GlobalTheory.CompanionTheory.LFHolP

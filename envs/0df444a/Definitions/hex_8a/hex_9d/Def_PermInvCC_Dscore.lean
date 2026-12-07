@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_8a.hex_9d.Def_PermInvCC_Dscore
 -- name    : PermInvCC_Dscore
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T20:25:45.402355+00:00
 -- url     : https://prove2.me/theorems/8a9d27a3-b841-4ef8-9118-1126d5956f53
 -- title:

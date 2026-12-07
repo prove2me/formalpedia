@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e2.hex_dd.Def_QPSpinParisi_PsiB
 -- name    : QPSpinParisi_PsiB
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:14:50.746987+00:00
 -- url     : https://prove2.me/theorems/e2dd77f4-8c61-4c69-b4ee-93fdc7472c23
 -- title:

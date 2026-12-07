@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e4.hex_f9.Def_LatentMixDRO_uncertaintySet
 -- name    : LatentMixDRO_uncertaintySet
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:23:44.835022+00:00
 -- url     : https://prove2.me/theorems/e4f9fa20-1f7a-4c6f-ad3a-3d273c302427
 -- title:

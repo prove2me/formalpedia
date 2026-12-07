@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_f3.hex_e3.Thm_MarkovCLTRate_taylor_remainders
 -- name    : MarkovCLTRate.taylor_remainders
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:28:29.180923+00:00
 -- url     : https://prove2.me/theorems/f3e3f751-ff13-4de9-bbd7-54def9817f92
 -- title:

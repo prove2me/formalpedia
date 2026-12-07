@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_01.Thm_GlobalTheory_RhoLowProof_squareTopTwistPlaces_coprime_splitPlaces
 -- name    : GlobalTheory.RhoLowProof.squareTopTwistPlaces_coprime_splitPlaces
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:56:38.568485+00:00
 -- url     : https://prove2.me/theorems/e5010092-b48c-54e4-996c-99d65108d250

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_51.hex_94.Def_PhyloCSP_Predicate
 -- name    : PhyloCSP_Predicate
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T17:23:50.264684+00:00
 -- url     : https://prove2.me/theorems/5194bb41-4bbe-40fe-8a5e-a6e91c479d41
 -- title:

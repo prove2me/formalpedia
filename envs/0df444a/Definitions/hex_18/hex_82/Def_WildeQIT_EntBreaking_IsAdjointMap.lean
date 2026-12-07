@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_18.hex_82.Def_WildeQIT_EntBreaking_IsAdjointMap
 -- name    : WildeQIT_EntBreaking_IsAdjointMap
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T04:26:13.202478+00:00
 -- url     : https://prove2.me/theorems/1882ceaf-a755-4e02-887f-3e66f6b9b874
 -- title:

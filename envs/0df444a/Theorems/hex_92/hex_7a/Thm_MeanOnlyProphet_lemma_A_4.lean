@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_92.hex_7a.Thm_MeanOnlyProphet_lemma_A_4
 -- name    : MeanOnlyProphet.lemma_A_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T03:26:36.892049+00:00
 -- url     : https://prove2.me/theorems/927a8d87-2bda-4f96-b774-e26ee13c0d6e
 -- title:

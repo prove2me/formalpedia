@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e1.hex_43.Def_RandOrderCSP_CSP
 -- name    : RandOrderCSP_CSP
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:06:57.78561+00:00
 -- url     : https://prove2.me/theorems/e143de15-718f-4bcc-b33f-78a9e99b67ae
 -- title:

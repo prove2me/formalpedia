@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_2b.hex_c8.Def_AgnosticTNS_Run_Kupto
 -- name    : AgnosticTNS_Run_Kupto
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T16:36:39.658497+00:00
 -- url     : https://prove2.me/theorems/2bc8b3a9-c958-41fe-aa68-22a4e4850983
 -- title:

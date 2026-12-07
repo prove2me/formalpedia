@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_21.hex_db.Def_FirstOrderFG_Bset
 -- name    : FirstOrderFG_Bset
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:46:20.425205+00:00
 -- url     : https://prove2.me/theorems/21dbd735-ce20-4645-9c5c-7389f4991e05
 -- title:

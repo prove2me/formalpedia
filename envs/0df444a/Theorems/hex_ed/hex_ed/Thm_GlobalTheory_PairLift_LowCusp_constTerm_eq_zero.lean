@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_ed.Thm_GlobalTheory_PairLift_LowCusp_constTerm_eq_zero
 -- name    : GlobalTheory.PairLift.LowCusp.constTerm_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:00:55.956972+00:00
 -- url     : https://prove2.me/theorems/eded9b26-23b1-59ab-a28e-e8e603fa70ca

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_bc.hex_e2.Def_SparseDisc_Supplement_HasLaterBoundOn
 -- name    : SparseDisc_Supplement_HasLaterBoundOn
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-17T03:05:28.363655+00:00
 -- url     : https://prove2.me/theorems/bce266a0-0223-49a3-bb55-5ab48e3538b1
 -- title:

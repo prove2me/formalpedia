@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_54.hex_1a.Thm_OptLocalHamSim_eq_101
 -- name    : OptLocalHamSim.eq_101
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:32:44.20604+00:00
 -- url     : https://prove2.me/theorems/541a1773-9d0d-4f86-914e-7eb2a3e7ff21
 -- title:

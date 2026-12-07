@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ab.hex_dc.Thm_HWMaskLeak_sqrt_binom_sum_le
 -- name    : HWMaskLeak.sqrt_binom_sum_le
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:30:20.256567+00:00
 -- url     : https://prove2.me/theorems/abdc75be-c65e-4585-8b68-5621cb425ce7
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_7d.hex_b9.Thm_PrivBayesTest_lemma_2_6
 -- name    : PrivBayesTest.lemma_2_6
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T07:25:24.462075+00:00
 -- url     : https://prove2.me/theorems/7db90031-0047-431d-bc18-b5b9af30ef1e
 -- title:

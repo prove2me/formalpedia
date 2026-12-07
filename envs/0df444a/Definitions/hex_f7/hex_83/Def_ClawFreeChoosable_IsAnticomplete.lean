@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f7.hex_83.Def_ClawFreeChoosable_IsAnticomplete
 -- name    : ClawFreeChoosable_IsAnticomplete
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:43:53.137193+00:00
 -- url     : https://prove2.me/theorems/f7833a03-208a-4b51-ad6d-b97223d5ae1e
 -- title:

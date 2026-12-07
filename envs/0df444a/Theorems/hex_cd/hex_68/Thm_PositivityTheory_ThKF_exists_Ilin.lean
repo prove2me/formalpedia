@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_68.Thm_PositivityTheory_ThKF_exists_Ilin
 -- name    : PositivityTheory.ThKF.exists_Ilin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:19:39.889386+00:00
 -- url     : https://prove2.me/theorems/cd68ef59-3d62-519b-8061-042069989b58

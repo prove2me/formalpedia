@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7c.hex_45.Def_MultiCollQ_collisionRel
 -- name    : MultiCollQ_collisionRel
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T23:14:53.310196+00:00
 -- url     : https://prove2.me/theorems/7c4585d3-275a-42a1-bad1-cafb68ad3985
 -- title:

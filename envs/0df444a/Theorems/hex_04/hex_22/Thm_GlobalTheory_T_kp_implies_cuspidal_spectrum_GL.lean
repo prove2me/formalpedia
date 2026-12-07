@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_22.Thm_GlobalTheory_T_kp_implies_cuspidal_spectrum_GL
 -- name    : GlobalTheory.T.kp_implies_cuspidal_spectrum_GL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:07:18.740578+00:00
 -- url     : https://prove2.me/theorems/0422ca77-9a33-5c76-ae52-02bdaff23910

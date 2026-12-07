@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5d.hex_d4.Def_EffHorizonProphet_Supplement_infSampleLaw
 -- name    : EffHorizonProphet_Supplement_infSampleLaw
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T09:56:47.810793+00:00
 -- url     : https://prove2.me/theorems/5dd46d6e-4958-4f2b-a9e1-74adb367cf8c
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_96.hex_2f.Def_PCLAssort_pclEdges
 -- name    : PCLAssort_pclEdges
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:17:34.424997+00:00
 -- url     : https://prove2.me/theorems/962f8852-79c5-4f38-860c-739b1ed1d0d6
 -- title:

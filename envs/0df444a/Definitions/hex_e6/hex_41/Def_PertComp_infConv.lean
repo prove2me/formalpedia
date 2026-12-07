@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e6.hex_41.Def_PertComp_infConv
 -- name    : PertComp_infConv
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:12:19.380226+00:00
 -- url     : https://prove2.me/theorems/e6417371-04f2-4311-a233-f88dabee2ab6
 -- title:

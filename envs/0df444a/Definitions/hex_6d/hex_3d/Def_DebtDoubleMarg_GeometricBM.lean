@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_6d.hex_3d.Def_DebtDoubleMarg_GeometricBM
 -- name    : DebtDoubleMarg_GeometricBM
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:39:12.036017+00:00
 -- url     : https://prove2.me/theorems/6d3dd9a9-c4b2-420d-9f88-85140e26eff2
 -- title:

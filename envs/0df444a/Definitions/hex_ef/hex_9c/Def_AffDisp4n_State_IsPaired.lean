@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ef.hex_9c.Def_AffDisp4n_State_IsPaired
 -- name    : AffDisp4n_State_IsPaired
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T07:58:57.838199+00:00
 -- url     : https://prove2.me/theorems/ef9c3e03-90cc-4cf1-996d-b21d6cbba166
 -- title:

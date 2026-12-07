@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d3.hex_13.Def_WeakStrongMSR_LP
 -- name    : WeakStrongMSR_LP
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T08:26:41.49007+00:00
 -- url     : https://prove2.me/theorems/d313ef8f-d67d-4b8a-bb36-8f5a821cafd9
 -- title:

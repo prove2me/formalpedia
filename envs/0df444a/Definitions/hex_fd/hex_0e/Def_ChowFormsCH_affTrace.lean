@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_fd.hex_0e.Def_ChowFormsCH_affTrace
 -- name    : ChowFormsCH_affTrace
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:58:13.907208+00:00
 -- url     : https://prove2.me/theorems/fd0e6a29-cccc-4960-a12a-3720d17d8838
 -- title:

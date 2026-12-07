@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_41.hex_0f.Thm_TimeSpaceMA_lemma_3_8
 -- name    : TimeSpaceMA.lemma_3_8
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:57:52.989055+00:00
 -- url     : https://prove2.me/theorems/410fdcca-7299-41e6-b5f6-82316ddebf97
 -- title:

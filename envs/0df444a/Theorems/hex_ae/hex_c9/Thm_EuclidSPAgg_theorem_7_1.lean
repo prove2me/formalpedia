@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ae.hex_c9.Thm_EuclidSPAgg_theorem_7_1
 -- name    : EuclidSPAgg.theorem_7_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:41:14.611188+00:00
 -- url     : https://prove2.me/theorems/aec9b055-6a84-4008-999e-736ac578b5a8
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_fa.Thm_GlobalTheory_SchrodingerUniq_good_avg
 -- name    : GlobalTheory.SchrodingerUniq.good_avg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:56:57.371686+00:00
 -- url     : https://prove2.me/theorems/76faed8e-4ff6-5d45-9eee-ed6070e32c6a

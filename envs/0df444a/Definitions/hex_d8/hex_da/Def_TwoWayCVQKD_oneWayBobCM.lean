@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d8.hex_da.Def_TwoWayCVQKD_oneWayBobCM
 -- name    : TwoWayCVQKD_oneWayBobCM
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:44:56.86696+00:00
 -- url     : https://prove2.me/theorems/d8da37e2-a977-4a9c-a85d-3737e776c362
 -- title:

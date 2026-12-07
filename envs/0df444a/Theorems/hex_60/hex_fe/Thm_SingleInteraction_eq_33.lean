@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_60.hex_fe.Thm_SingleInteraction_eq_33
 -- name    : SingleInteraction.eq_33
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T07:57:33.185434+00:00
 -- url     : https://prove2.me/theorems/60fe0a1d-6348-4be5-b311-4ac0f83307f9
 -- title:

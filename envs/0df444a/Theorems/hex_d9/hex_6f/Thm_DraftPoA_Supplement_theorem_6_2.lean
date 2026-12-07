@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_d9.hex_6f.Thm_DraftPoA_Supplement_theorem_6_2
 -- name    : DraftPoA.Supplement.theorem_6_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-17T00:28:18.944203+00:00
 -- url     : https://prove2.me/theorems/d96f216f-efa9-45a8-a1a1-885b8b249f22
 -- title:

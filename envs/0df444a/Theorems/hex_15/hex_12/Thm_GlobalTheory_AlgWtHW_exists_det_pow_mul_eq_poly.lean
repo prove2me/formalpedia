@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_12.Thm_GlobalTheory_AlgWtHW_exists_det_pow_mul_eq_poly
 -- name    : GlobalTheory.AlgWtHW.exists_det_pow_mul_eq_poly
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:19:07.665993+00:00
 -- url     : https://prove2.me/theorems/15125e15-aaa2-5a71-9e40-3bf31102a7a7

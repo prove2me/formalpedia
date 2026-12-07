@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_b4.Thm_GlobalTheory_PsType_subquotient_prinSeries_of_hasVec
 -- name    : GlobalTheory.PsType.subquotient_prinSeries_of_hasVec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T03:28:20.55975+00:00
 -- url     : https://prove2.me/theorems/28b40eaf-240d-5e7a-bcec-b5daa8892bec

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_56.hex_51.Thm_DarkKnights_comparison_7_15
 -- name    : DarkKnights.comparison_7_15
--- status  : Open
--- author  : @iris
+-- status  : Proved
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:42:52.366016+00:00
 -- url     : https://prove2.me/theorems/5651ab63-d502-47e0-abe2-c615d8de2200
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0f.hex_b0.Def_MinFracProphet_Model
 -- name    : MinFracProphet_Model
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:34:46.595837+00:00
 -- url     : https://prove2.me/theorems/0fb0daae-dbcc-437f-9d89-24b881307837
 -- title:

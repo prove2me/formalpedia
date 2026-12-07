@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_c9.Thm_GlobalTheory_IterBochner_isLevi_inv
 -- name    : GlobalTheory.IterBochner.isLevi_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:42:58.198514+00:00
 -- url     : https://prove2.me/theorems/3dc9a416-72b0-5293-ac9e-366c6dcfad27

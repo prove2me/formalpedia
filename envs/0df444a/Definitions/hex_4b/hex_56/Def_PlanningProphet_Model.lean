@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4b.hex_56.Def_PlanningProphet_Model
 -- name    : PlanningProphet_Model
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:10:58.822994+00:00
 -- url     : https://prove2.me/theorems/4b56bb5f-8ec5-4196-945e-4be7fce9d75c
 -- title:

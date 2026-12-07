@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a2.hex_7d.Def_MultimodularDocks_bikeMove
 -- name    : MultimodularDocks_bikeMove
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:35:49.489841+00:00
 -- url     : https://prove2.me/theorems/a27d7e18-bc81-48d1-9d0b-dc52daf1e650
 -- title:

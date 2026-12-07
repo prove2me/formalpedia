@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_2c.hex_dc.Thm_PredAdvice_lemma_3_7
 -- name    : PredAdvice.lemma_3_7
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T11:35:54.249202+00:00
 -- url     : https://prove2.me/theorems/2cdc3e60-3363-4c07-a581-75b18ca76629
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_71.hex_df.Thm_WeakSignalBandit_theorem_1
 -- name    : WeakSignalBandit.theorem_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:31:15.517248+00:00
 -- url     : https://prove2.me/theorems/71dffca3-8b83-4ffc-9e59-385e1b48af47
 -- title:

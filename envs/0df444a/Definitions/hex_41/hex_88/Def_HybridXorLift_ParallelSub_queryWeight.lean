@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_41.hex_88.Def_HybridXorLift_ParallelSub_queryWeight
 -- name    : HybridXorLift_ParallelSub_queryWeight
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T12:13:48.507212+00:00
 -- url     : https://prove2.me/theorems/4188616f-8e2d-4c51-9449-7a4fd14f946c
 -- title:

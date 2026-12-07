@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_df.hex_ec.Def_QLocalCert_Labelling
 -- name    : QLocalCert_Labelling
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:41:27.817911+00:00
 -- url     : https://prove2.me/theorems/dfecf4ce-8b87-4adf-aa3f-fadee6746217
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_73.hex_07.Thm_QuantumNoise_addedNoise_ge_real_ratio
 -- name    : QuantumNoise.addedNoise_ge_real_ratio
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T04:27:54.907869+00:00
 -- url     : https://prove2.me/theorems/7307be07-0cf5-4765-9da1-d3f5330be6d4
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_5d.hex_5c.Thm_AnytimeAdaVR_eq_42
 -- name    : AnytimeAdaVR.eq_42
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:32:07.708484+00:00
 -- url     : https://prove2.me/theorems/5d5c96c9-5938-4a06-9f87-3a2d61aba749
 -- title:

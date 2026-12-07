@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_aa.hex_66.Thm_DSICHardRev_Supplement_theorem_1_4
 -- name    : DSICHardRev.Supplement.theorem_1_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T13:11:37.965728+00:00
 -- url     : https://prove2.me/theorems/aa66b4db-d154-42d5-bfd9-1b8288016f60
 -- title:

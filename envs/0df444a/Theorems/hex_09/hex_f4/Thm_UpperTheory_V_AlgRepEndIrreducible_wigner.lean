@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_f4.Thm_UpperTheory_V_AlgRepEndIrreducible_wigner
 -- name    : UpperTheory.V.AlgRepEndIrreducible.wigner
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-05T22:43:11.881811+00:00
 -- url     : https://prove2.me/theorems/09f495f3-ff23-523a-a1ae-041c5583cc57

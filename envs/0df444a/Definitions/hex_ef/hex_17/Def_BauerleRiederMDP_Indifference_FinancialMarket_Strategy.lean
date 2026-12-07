@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ef.hex_17.Def_BauerleRiederMDP_Indifference_FinancialMarket_Strategy
 -- name    : BauerleRiederMDP_Indifference_FinancialMarket_Strategy
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:27:58.035034+00:00
 -- url     : https://prove2.me/theorems/ef1729d9-bea2-45f0-8b9c-2556028feda2
 -- title:

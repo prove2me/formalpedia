@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c7.hex_b7.Def_RockafellianRelax_conj
 -- name    : RockafellianRelax_conj
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:35:08.083892+00:00
 -- url     : https://prove2.me/theorems/c7b771cf-8544-4436-90a6-43222b605fa8
 -- title:

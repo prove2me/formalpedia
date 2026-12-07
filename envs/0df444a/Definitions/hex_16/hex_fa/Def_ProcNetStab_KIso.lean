@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_16.hex_fa.Def_ProcNetStab_KIso
 -- name    : ProcNetStab_KIso
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T12:42:46.126915+00:00
 -- url     : https://prove2.me/theorems/16fabbb9-45ed-41c5-935c-63ca2c7f0387
 -- title:

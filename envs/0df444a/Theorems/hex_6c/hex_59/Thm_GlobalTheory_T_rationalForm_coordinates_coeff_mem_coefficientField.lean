@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_59.Thm_GlobalTheory_T_rationalForm_coordinates_coeff_mem_coefficientField
 -- name    : GlobalTheory.T.rationalForm_coordinates_coeff_mem_coefficientField
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:10:53.823963+00:00
 -- url     : https://prove2.me/theorems/6c59f605-0b5c-542d-8abb-5fea4e131218

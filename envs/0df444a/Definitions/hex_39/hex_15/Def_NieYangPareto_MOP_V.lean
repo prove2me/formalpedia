@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_39.hex_15.Def_NieYangPareto_MOP_V
 -- name    : NieYangPareto_MOP_V
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:02:46.0956+00:00
 -- url     : https://prove2.me/theorems/3915c418-24bb-45b3-93e4-84424d560eb3
 -- title:

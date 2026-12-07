@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_0a.hex_df.Thm_ApproxDegComp_Supplement_theorem_31
 -- name    : ApproxDegComp.Supplement.theorem_31
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T13:01:57.475887+00:00
 -- url     : https://prove2.me/theorems/0adf9f24-4a1c-4385-87e0-0b276c76f95f
 -- title:

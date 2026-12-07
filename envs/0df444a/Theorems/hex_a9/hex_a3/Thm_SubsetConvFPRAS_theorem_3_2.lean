@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_a9.hex_a3.Thm_SubsetConvFPRAS_theorem_3_2
 -- name    : SubsetConvFPRAS.theorem_3_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T07:19:44.941279+00:00
 -- url     : https://prove2.me/theorems/a9a30e46-2723-47f2-803b-0a34e1a4b56f
 -- title:

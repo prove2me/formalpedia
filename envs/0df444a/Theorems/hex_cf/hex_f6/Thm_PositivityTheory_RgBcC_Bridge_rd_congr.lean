@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_f6.Thm_PositivityTheory_RgBcC_Bridge_rd_congr
 -- name    : PositivityTheory.RgBcC.Bridge.rd_congr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:40:41.195667+00:00
 -- url     : https://prove2.me/theorems/cff666cc-fdab-59a8-a707-7c1970f0ac7d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_84.Thm_GlobalTheory_FormDictEx_isAutFormU_phi
 -- name    : GlobalTheory.FormDictEx.isAutFormU_phi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-05T21:06:39.860534+00:00
 -- url     : https://prove2.me/theorems/c184b617-15ff-522b-a619-0a061d8dc727

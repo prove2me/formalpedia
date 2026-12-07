@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_f4.Thm_GlobalTheory_MtContraHw_omegaV_span
 -- name    : GlobalTheory.MtContraHw.omegaV_span
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T03:15:00.442499+00:00
 -- url     : https://prove2.me/theorems/66f48258-1ba9-50d7-9700-473b120fc413

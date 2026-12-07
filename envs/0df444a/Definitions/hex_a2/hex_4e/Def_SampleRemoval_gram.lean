@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a2.hex_4e.Def_SampleRemoval_gram
 -- name    : SampleRemoval_gram
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T05:02:54.109834+00:00
 -- url     : https://prove2.me/theorems/a24e1fd6-8246-4c38-bd1f-d883ceb65d1b
 -- title:

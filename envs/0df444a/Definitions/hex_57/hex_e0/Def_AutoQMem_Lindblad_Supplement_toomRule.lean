@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_57.hex_e0.Def_AutoQMem_Lindblad_Supplement_toomRule
 -- name    : AutoQMem_Lindblad_Supplement_toomRule
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T05:42:51.421004+00:00
 -- url     : https://prove2.me/theorems/57e0df39-c5a1-4c39-9c0c-0b880329440b
 -- title:

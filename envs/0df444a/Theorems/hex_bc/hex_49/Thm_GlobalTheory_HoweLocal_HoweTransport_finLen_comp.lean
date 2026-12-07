@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_49.Thm_GlobalTheory_HoweLocal_HoweTransport_finLen_comp
 -- name    : GlobalTheory.HoweLocal.HoweTransport.finLen_comp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:37:07.726561+00:00
 -- url     : https://prove2.me/theorems/bc495de6-eadd-50f3-8848-8e6912f78a9b

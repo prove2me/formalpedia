@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e1.hex_52.Def_ZOGlobalLB_Supplement_goldsteinGauge
 -- name    : ZOGlobalLB_Supplement_goldsteinGauge
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-17T01:47:52.312205+00:00
 -- url     : https://prove2.me/theorems/e152b58e-93b2-4096-b2b6-381edabe087b
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_05.hex_c2.Def_CompNonlocal_werner
 -- name    : CompNonlocal_werner
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:41:13.034531+00:00
 -- url     : https://prove2.me/theorems/05c2507e-2440-4f3e-8dbd-33cf3e14a8d4
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3e.hex_c2.Def_SupplierLearning_Params_FirstBestAdmissible
 -- name    : SupplierLearning_Params_FirstBestAdmissible
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:47:33.924982+00:00
 -- url     : https://prove2.me/theorems/3ec2237c-c8e6-4bd6-953d-cdb9cfd03ff3
 -- title:

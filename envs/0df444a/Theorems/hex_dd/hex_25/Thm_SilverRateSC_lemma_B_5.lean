@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_dd.hex_25.Thm_SilverRateSC_lemma_B_5
 -- name    : SilverRateSC.lemma_B_5
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T03:45:45.485056+00:00
 -- url     : https://prove2.me/theorems/dd2571a1-dce7-4136-bd77-7bdfa36e2012
 -- title:

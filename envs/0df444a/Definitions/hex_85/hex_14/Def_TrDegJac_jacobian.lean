@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_85.hex_14.Def_TrDegJac_jacobian
 -- name    : TrDegJac_jacobian
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:36:15.302431+00:00
 -- url     : https://prove2.me/theorems/85149ec4-7bb3-48f6-abd4-69d1757412d7
 -- title:

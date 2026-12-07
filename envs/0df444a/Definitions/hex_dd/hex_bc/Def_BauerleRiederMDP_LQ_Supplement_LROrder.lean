@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_dd.hex_bc.Def_BauerleRiederMDP_LQ_Supplement_LROrder
 -- name    : BauerleRiederMDP_LQ_Supplement_LROrder
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-26T23:21:13.646797+00:00
 -- url     : https://prove2.me/theorems/ddbc6f56-8fb6-4fbd-88f5-740ed5d78280
 -- title:

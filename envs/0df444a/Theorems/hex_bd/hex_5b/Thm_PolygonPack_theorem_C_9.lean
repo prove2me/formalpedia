@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_bd.hex_5b.Thm_PolygonPack_theorem_C_9
 -- name    : PolygonPack.theorem_C_9
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:58:02.367184+00:00
 -- url     : https://prove2.me/theorems/bd5b152a-bd13-41a6-8e23-4730b52126be
 -- title:

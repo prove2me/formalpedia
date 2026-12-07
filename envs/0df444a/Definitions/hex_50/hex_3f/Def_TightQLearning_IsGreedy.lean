@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_50.hex_3f.Def_TightQLearning_IsGreedy
 -- name    : TightQLearning_IsGreedy
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:30:37.381844+00:00
 -- url     : https://prove2.me/theorems/503f2e53-efda-43d1-8507-4099df0a1131
 -- title:

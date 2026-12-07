@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_31.hex_fc.Def_NSWBetter_IsRationalCLP
 -- name    : NSWBetter_IsRationalCLP
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:49:32.997105+00:00
 -- url     : https://prove2.me/theorems/31fcf116-7c12-4691-a63a-8dcaaece95d9
 -- title:

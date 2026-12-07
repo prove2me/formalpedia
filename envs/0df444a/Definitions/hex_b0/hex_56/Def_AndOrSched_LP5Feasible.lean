@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b0.hex_56.Def_AndOrSched_LP5Feasible
 -- name    : AndOrSched_LP5Feasible
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:29:47.326928+00:00
 -- url     : https://prove2.me/theorems/b056b96e-02c4-4579-b6ca-fd74dad610c7
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_01.hex_fb.Def_SecondBestBT_lambdaTermN
 -- name    : SecondBestBT_lambdaTermN
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:44:06.972347+00:00
 -- url     : https://prove2.me/theorems/01fbaec5-3262-4ee5-93b4-72e6edc599a8
 -- title:

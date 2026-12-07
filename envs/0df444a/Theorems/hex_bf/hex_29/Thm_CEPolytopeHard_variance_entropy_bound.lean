@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_bf.hex_29.Thm_CEPolytopeHard_variance_entropy_bound
 -- name    : CEPolytopeHard.variance_entropy_bound
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T17:18:36.052366+00:00
 -- url     : https://prove2.me/theorems/bf29ba03-35f7-4df4-989b-9ef67b57a859
 -- title:

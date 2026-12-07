@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_98.hex_be.Thm_PolyVoting_theorem_3_i
 -- name    : PolyVoting.theorem_3_i
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:50:24.810836+00:00
 -- url     : https://prove2.me/theorems/98be3bae-c301-471b-a713-e4161556bbca
 -- title:

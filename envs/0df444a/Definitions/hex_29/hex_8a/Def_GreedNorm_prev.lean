@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_29.hex_8a.Def_GreedNorm_prev
 -- name    : GreedNorm_prev
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T21:44:39.984905+00:00
 -- url     : https://prove2.me/theorems/298aef8e-543b-425e-a700-87398ddecfe7
 -- title:

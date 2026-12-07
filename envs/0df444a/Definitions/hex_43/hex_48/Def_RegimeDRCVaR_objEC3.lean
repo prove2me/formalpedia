@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_43.hex_48.Def_RegimeDRCVaR_objEC3
 -- name    : RegimeDRCVaR_objEC3
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:22:39.670676+00:00
 -- url     : https://prove2.me/theorems/4348cf8f-ce98-46fb-a920-2d3ffcdf6578
 -- title:

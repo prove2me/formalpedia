@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_8a.hex_74.Def_SparseDisc_DiscLE
 -- name    : SparseDisc_DiscLE
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:49:35.496451+00:00
 -- url     : https://prove2.me/theorems/8a7491d0-9b55-4161-9474-e834de9a9625
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_5a.hex_16.Thm_ScalarMultiRisk_corollary_4_10
 -- name    : ScalarMultiRisk.corollary_4_10
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:25:58.506378+00:00
 -- url     : https://prove2.me/theorems/5a167225-49c6-4752-8c17-5c2fd89d1a01
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_37.Thm_GlobalTheory_T_exists_span_eq_one_mod_of_splits_in_rayClassField
 -- name    : GlobalTheory.T.exists_span_eq_one_mod_of_splits_in_rayClassField
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:05:00.19966+00:00
 -- url     : https://prove2.me/theorems/4b3791ed-6f6e-5be8-9bf9-d9638360c6f4

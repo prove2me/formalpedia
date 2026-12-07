@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_37.hex_21.Thm_UnitaryQIPPSPACE_Supplement_theorem_1_5
 -- name    : UnitaryQIPPSPACE.Supplement.theorem_1_5
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T16:39:42.676052+00:00
 -- url     : https://prove2.me/theorems/37211fa8-5e4f-4e6d-a505-7699b4baccb3
 -- title:

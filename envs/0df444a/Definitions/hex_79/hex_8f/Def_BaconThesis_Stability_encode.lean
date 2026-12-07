@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_79.hex_8f.Def_BaconThesis_Stability_encode
 -- name    : BaconThesis_Stability_encode
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T15:58:09.046021+00:00
 -- url     : https://prove2.me/theorems/798f8212-3336-4c06-8b27-7baf7709f27d
 -- title:

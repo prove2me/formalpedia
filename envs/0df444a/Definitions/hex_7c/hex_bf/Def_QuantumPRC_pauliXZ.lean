@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7c.hex_bf.Def_QuantumPRC_pauliXZ
 -- name    : QuantumPRC_pauliXZ
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T11:33:41.220088+00:00
 -- url     : https://prove2.me/theorems/7cbf39c1-99ad-4c6d-8bcc-73dac777da50
 -- title:

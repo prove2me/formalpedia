@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_c5.Thm_PositivityTheory_AdelicQuotientData_height_param_nonneg_c5
 -- name    : PositivityTheory.AdelicQuotientData.height_param_nonneg.c5
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:31:40.38938+00:00
 -- url     : https://prove2.me/theorems/bac5832d-3c22-5dff-b71a-4433056560a2

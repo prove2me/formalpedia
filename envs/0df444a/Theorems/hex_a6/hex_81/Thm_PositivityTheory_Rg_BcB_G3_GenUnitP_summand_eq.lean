@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a6.hex_81.Thm_PositivityTheory_Rg_BcB_G3_GenUnitP_summand_eq
 -- name    : PositivityTheory.Rg.BcB.G3.GenUnitP.summand_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:31:42.377945+00:00
 -- url     : https://prove2.me/theorems/a681da5a-ae2c-5aca-812a-d949c4caf4c5

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9c.hex_3f.Def_QVolKLS_Supplement_GeneralWarmSpectrum
 -- name    : QVolKLS_Supplement_GeneralWarmSpectrum
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-17T03:32:07.264951+00:00
 -- url     : https://prove2.me/theorems/9c3f71e4-5f53-4792-ad81-d44f69501407
 -- title:

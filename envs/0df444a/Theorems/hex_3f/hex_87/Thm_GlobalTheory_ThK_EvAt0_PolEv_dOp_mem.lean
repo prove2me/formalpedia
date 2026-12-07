@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_87.Thm_GlobalTheory_ThK_EvAt0_PolEv_dOp_mem
 -- name    : GlobalTheory.ThK.EvAt0.PolEv.dOp_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T06:23:14.501765+00:00
 -- url     : https://prove2.me/theorems/3f873fae-75b6-5ad3-b992-91d07ceb1412

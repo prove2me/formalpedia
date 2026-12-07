@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c0.hex_ec.Def_PolyContract_BaseInstance
 -- name    : PolyContract_BaseInstance
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T07:48:30.483132+00:00
 -- url     : https://prove2.me/theorems/c0ec7bdf-97f2-4b55-b75a-80d62d5e8adb
 -- title:

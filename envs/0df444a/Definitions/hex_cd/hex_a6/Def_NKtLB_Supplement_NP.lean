@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_cd.hex_a6.Def_NKtLB_Supplement_NP
 -- name    : NKtLB_Supplement_NP
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T05:29:06.514499+00:00
 -- url     : https://prove2.me/theorems/cda62b97-8717-454b-87c2-c77465993513
 -- title:

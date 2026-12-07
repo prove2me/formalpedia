@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_a9.hex_23.Thm_PriceDelegation_lemma_5
 -- name    : PriceDelegation.lemma_5
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T07:50:34.671474+00:00
 -- url     : https://prove2.me/theorems/a923a4c1-f2ef-453a-9874-65acfa53f6a2
 -- title:

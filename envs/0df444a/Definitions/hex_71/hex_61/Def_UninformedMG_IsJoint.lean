@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_71.hex_61.Def_UninformedMG_IsJoint
 -- name    : UninformedMG_IsJoint
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:39:26.644438+00:00
 -- url     : https://prove2.me/theorems/71613550-d86f-4d72-8fb8-cc2c87bb7317
 -- title:

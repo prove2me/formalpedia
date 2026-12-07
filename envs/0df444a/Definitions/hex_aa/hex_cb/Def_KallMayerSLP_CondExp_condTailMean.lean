@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_aa.hex_cb.Def_KallMayerSLP_CondExp_condTailMean
 -- name    : KallMayerSLP_CondExp_condTailMean
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:10:25.065915+00:00
 -- url     : https://prove2.me/theorems/aacbcec3-13dd-44d4-8feb-dff13c621f72
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_12.hex_bb.Thm_GL2QFT_Supplement_theorem_7_8
 -- name    : GL2QFT.Supplement.theorem_7_8
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T01:44:50.063018+00:00
 -- url     : https://prove2.me/theorems/12bbde52-6358-4ddb-9408-bbf5210c8b16
 -- title:

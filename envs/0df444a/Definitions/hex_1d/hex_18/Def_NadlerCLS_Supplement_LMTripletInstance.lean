@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_1d.hex_18.Def_NadlerCLS_Supplement_LMTripletInstance
 -- name    : NadlerCLS_Supplement_LMTripletInstance
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-17T01:54:24.125184+00:00
 -- url     : https://prove2.me/theorems/1d1883eb-e963-4e55-895c-f6c406025856
 -- title:

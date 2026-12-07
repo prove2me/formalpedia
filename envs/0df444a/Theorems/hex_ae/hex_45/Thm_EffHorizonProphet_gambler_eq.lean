@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ae.hex_45.Thm_EffHorizonProphet_gambler_eq
 -- name    : EffHorizonProphet.gambler_eq
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T05:45:05.570967+00:00
 -- url     : https://prove2.me/theorems/ae45bdaf-9dea-4f8c-b992-21f314a55a97
 -- title:

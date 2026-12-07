@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_dd.hex_16.Thm_BauerleRiederMDP_Contracting_lemma_7_1_4
 -- name    : BauerleRiederMDP.Contracting.lemma_7_1_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:28:26.452241+00:00
 -- url     : https://prove2.me/theorems/dd165018-e3f3-4e9d-94d2-cd7b4da554ae
 -- title:

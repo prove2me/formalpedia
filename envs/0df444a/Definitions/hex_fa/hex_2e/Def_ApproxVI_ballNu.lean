@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_fa.hex_2e.Def_ApproxVI_ballNu
 -- name    : ApproxVI_ballNu
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:14:08.886358+00:00
 -- url     : https://prove2.me/theorems/fa2edfd2-ebc0-4ebd-96d1-463fcb943573
 -- title:

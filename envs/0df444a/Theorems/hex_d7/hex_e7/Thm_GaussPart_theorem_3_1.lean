@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_d7.hex_e7.Thm_GaussPart_theorem_3_1
 -- name    : GaussPart.theorem_3_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T11:30:30.131202+00:00
 -- url     : https://prove2.me/theorems/d7e74dc6-9a59-487f-8495-b415ca569522
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_31.hex_85.Def_AvgCaseTI_Supplement_encodeInstance4
 -- name    : AvgCaseTI_Supplement_encodeInstance4
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T11:28:28.050198+00:00
 -- url     : https://prove2.me/theorems/31852137-9c7a-4d30-b9b5-6c0fc89a3097
 -- title:

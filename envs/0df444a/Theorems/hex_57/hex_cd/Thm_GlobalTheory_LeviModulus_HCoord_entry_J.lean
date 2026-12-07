@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_cd.Thm_GlobalTheory_LeviModulus_HCoord_entry_J
 -- name    : GlobalTheory.LeviModulus.HCoord.entry_J
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:44:06.868958+00:00
 -- url     : https://prove2.me/theorems/57cd6c64-cdb0-5fd7-af7c-26aac0fb852d

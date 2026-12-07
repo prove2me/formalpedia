@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_bc.hex_4e.Thm_AnytimeAdaVR_proposition_C_1_M
 -- name    : AnytimeAdaVR.proposition_C_1_M
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:34:19.245896+00:00
 -- url     : https://prove2.me/theorems/bc4e39ba-6f82-4397-8375-6ca1ad9d5895
 -- title:

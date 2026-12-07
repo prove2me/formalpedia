@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ef.hex_84.Thm_ContractionLemma_Supplement_theorem_5_circuit_counting
 -- name    : ContractionLemma.Supplement.theorem_5_circuit_counting
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T04:24:12.451652+00:00
 -- url     : https://prove2.me/theorems/ef84d005-453b-4698-b2e8-214ed3686c3e
 -- title:

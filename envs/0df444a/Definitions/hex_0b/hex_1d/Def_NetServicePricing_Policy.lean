@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0b.hex_1d.Def_NetServicePricing_Policy
 -- name    : NetServicePricing_Policy
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:36:10.15768+00:00
 -- url     : https://prove2.me/theorems/0b1d1420-f7f5-4379-a924-a74b5b46430b
 -- title:

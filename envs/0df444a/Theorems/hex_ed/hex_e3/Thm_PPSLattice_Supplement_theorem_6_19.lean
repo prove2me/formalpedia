@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ed.hex_e3.Thm_PPSLattice_Supplement_theorem_6_19
 -- name    : PPSLattice.Supplement.theorem_6_19
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-18T08:54:31.464041+00:00
 -- url     : https://prove2.me/theorems/ede35dea-6ade-459a-8655-c0e8b4341d88
 -- title:

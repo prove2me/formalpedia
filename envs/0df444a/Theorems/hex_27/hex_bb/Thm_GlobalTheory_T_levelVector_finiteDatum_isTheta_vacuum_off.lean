@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_bb.Thm_GlobalTheory_T_levelVector_finiteDatum_isTheta_vacuum_off
 -- name    : GlobalTheory.T.levelVector_finiteDatum_isTheta_vacuum_off
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:07:34.978577+00:00
 -- url     : https://prove2.me/theorems/27bb4934-7bbc-5233-ac3c-d78e60aab796

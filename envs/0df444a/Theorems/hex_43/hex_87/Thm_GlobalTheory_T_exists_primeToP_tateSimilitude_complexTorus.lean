@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_87.Thm_GlobalTheory_T_exists_primeToP_tateSimilitude_complexTorus
 -- name    : GlobalTheory.T.exists_primeToP_tateSimilitude_complexTorus
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-05T23:38:25.899505+00:00
 -- url     : https://prove2.me/theorems/438788c3-0cad-5b0a-b089-205d340e6d23

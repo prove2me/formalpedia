@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_9b.hex_6a.Thm_DQILocal_Recon_corollary_5_6
 -- name    : DQILocal.Recon.corollary_5_6
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T04:09:56.865729+00:00
 -- url     : https://prove2.me/theorems/9b6a95a4-ae0f-4d95-b17c-3febdafbb1f7
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_72.hex_c8.Thm_CircTrichotomy_theorem_2_1
 -- name    : CircTrichotomy.theorem_2_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T22:00:33.480416+00:00
 -- url     : https://prove2.me/theorems/72c84aab-df35-46e0-91a6-53dc08f43b02
 -- title:

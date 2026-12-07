@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_11.hex_ac.Def_WiretapFeedback_jointLaw
 -- name    : WiretapFeedback_jointLaw
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T15:23:59.299492+00:00
 -- url     : https://prove2.me/theorems/11ac0d90-ba30-46f4-acdc-398be3a90473
 -- title:

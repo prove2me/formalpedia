@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_74.hex_53.Thm_BeatingGV42_lemma_4_8
 -- name    : BeatingGV42.lemma_4_8
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:34:15.78907+00:00
 -- url     : https://prove2.me/theorems/7453918f-d207-4cf8-a39b-03b88aa35236
 -- title:

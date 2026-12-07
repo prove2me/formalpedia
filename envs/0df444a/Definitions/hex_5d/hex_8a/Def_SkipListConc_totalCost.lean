@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5d.hex_8a.Def_SkipListConc_totalCost
 -- name    : SkipListConc_totalCost
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T12:52:30.238077+00:00
 -- url     : https://prove2.me/theorems/5d8a2f51-c6dc-4fef-83ba-781ba15f20c6
 -- title:

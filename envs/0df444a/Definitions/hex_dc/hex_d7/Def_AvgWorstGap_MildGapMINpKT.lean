@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_dc.hex_d7.Def_AvgWorstGap_MildGapMINpKT
 -- name    : AvgWorstGap_MildGapMINpKT
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T04:51:43.398809+00:00
 -- url     : https://prove2.me/theorems/dcd7c713-2d9b-4c73-a55b-bb0ce616f903
 -- title:

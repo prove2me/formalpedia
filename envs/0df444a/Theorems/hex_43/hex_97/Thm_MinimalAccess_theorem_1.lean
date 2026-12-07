@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_43.hex_97.Thm_MinimalAccess_theorem_1
 -- name    : MinimalAccess.theorem_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:44:03.889763+00:00
 -- url     : https://prove2.me/theorems/43977e25-432a-44e3-825a-96cd3fb10cbf
 -- title:

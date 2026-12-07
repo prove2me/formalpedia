@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_96.hex_b5.Def_ShallowShadows_ShadowNorm_IsStateOneDesign
 -- name    : ShallowShadows_ShadowNorm_IsStateOneDesign
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:31:09.874211+00:00
 -- url     : https://prove2.me/theorems/96b525a2-2ce1-457c-b664-e2b25fe7d545
 -- title:

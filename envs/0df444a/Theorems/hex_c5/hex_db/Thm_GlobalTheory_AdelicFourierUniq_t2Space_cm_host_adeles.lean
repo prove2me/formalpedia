@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_db.Thm_GlobalTheory_AdelicFourierUniq_t2Space_cm_host_adeles
 -- name    : GlobalTheory.AdelicFourierUniq.t2Space_cm_host_adeles
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:21:08.005199+00:00
 -- url     : https://prove2.me/theorems/c5db66cc-0413-53fc-9e8e-e02948a6a8c0

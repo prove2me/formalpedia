@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_29.hex_34.Def_TSDRiem_TSDRun_BlockSmooth
 -- name    : TSDRiem_TSDRun_BlockSmooth
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:27:14.52375+00:00
 -- url     : https://prove2.me/theorems/29342a2d-eafe-4cc9-a72d-fa0ef4542e01
 -- title:

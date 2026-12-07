@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_e8.hex_8f.Thm_IPMJumpLB_theorem_4_1
 -- name    : IPMJumpLB.theorem_4_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:34:35.909808+00:00
 -- url     : https://prove2.me/theorems/e88f1c1d-9b74-46b4-b540-cfc5cd3fe8b0
 -- title:

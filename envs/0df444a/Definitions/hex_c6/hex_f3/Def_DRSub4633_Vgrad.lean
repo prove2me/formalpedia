@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c6.hex_f3.Def_DRSub4633_Vgrad
 -- name    : DRSub4633_Vgrad
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T00:05:33.209991+00:00
 -- url     : https://prove2.me/theorems/c6f30b8c-0814-407d-8add-9595a08cb51e
 -- title:

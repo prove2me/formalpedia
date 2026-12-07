@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_49.Thm_GlobalTheory_SiegelWeilMiddle_Model_weilPair
 -- name    : GlobalTheory.SiegelWeilMiddle.Model.weilPair
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:01:01.974268+00:00
 -- url     : https://prove2.me/theorems/9d493c40-929e-5d28-b44c-9368cba43908

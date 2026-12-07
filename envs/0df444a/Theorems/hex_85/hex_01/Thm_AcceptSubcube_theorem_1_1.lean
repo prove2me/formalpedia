@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_85.hex_01.Thm_AcceptSubcube_theorem_1_1
 -- name    : AcceptSubcube.theorem_1_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T22:01:25.452844+00:00
 -- url     : https://prove2.me/theorems/8501d7a8-5e41-4fde-9149-02e83692e160
 -- title:

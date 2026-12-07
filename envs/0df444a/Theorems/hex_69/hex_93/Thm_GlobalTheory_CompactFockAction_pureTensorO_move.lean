@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_93.Thm_GlobalTheory_CompactFockAction_pureTensorO_move
 -- name    : GlobalTheory.CompactFockAction.pureTensorO_move
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-05T20:47:14.71492+00:00
 -- url     : https://prove2.me/theorems/6993340e-791b-5639-a58a-d326cfa10f74

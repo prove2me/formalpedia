@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_3a.Thm_GlobalTheory_CompanionTheory_ValuationCompleteness_q2
 -- name    : GlobalTheory.CompanionTheory.ValuationCompleteness.q2
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:26:21.078217+00:00
 -- url     : https://prove2.me/theorems/003a2fd2-2199-5c24-ac26-f35db25f444d

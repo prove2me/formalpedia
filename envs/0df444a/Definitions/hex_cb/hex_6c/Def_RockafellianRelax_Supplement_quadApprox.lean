@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_cb.hex_6c.Def_RockafellianRelax_Supplement_quadApprox
 -- name    : RockafellianRelax_Supplement_quadApprox
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-27T03:11:51.156197+00:00
 -- url     : https://prove2.me/theorems/cb6c808d-2756-5d47-8b32-a8e583b495d9
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_d5.Thm_PositivityTheory_Mix_adapted_index_vector_compatibility
 -- name    : PositivityTheory.Mix.adapted_index_vector_compatibility
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:41:29.957431+00:00
 -- url     : https://prove2.me/theorems/8bd52454-3918-554c-bceb-d9954bd95163

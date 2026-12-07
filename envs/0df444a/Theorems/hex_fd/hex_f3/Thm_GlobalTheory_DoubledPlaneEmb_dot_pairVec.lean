@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_f3.Thm_GlobalTheory_DoubledPlaneEmb_dot_pairVec
 -- name    : GlobalTheory.DoubledPlaneEmb.dot_pairVec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:31:13.018993+00:00
 -- url     : https://prove2.me/theorems/fdf3d30b-ed9c-5769-b27b-260a455b3c87

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_1f.Thm_EdgeTransBiCayley_BiAbelian_proposition_4_1_a
 -- name    : EdgeTransBiCayley.BiAbelian.proposition_4_1_a
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-08T12:37:16.277625+00:00
 -- url     : https://prove2.me/theorems/b11f27d8-ea76-4baf-8acd-03b5d930a721

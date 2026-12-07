@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_68.hex_b9.Def_TRSHolderKL_IsCritical
 -- name    : TRSHolderKL_IsCritical
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:53:04.836764+00:00
 -- url     : https://prove2.me/theorems/68b92a1f-be78-4924-bc93-24cfcb0f5f35
 -- title:

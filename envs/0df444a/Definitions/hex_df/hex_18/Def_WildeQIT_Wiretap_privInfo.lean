@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_df.hex_18.Def_WildeQIT_Wiretap_privInfo
 -- name    : WildeQIT_Wiretap_privInfo
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T04:28:01.652999+00:00
 -- url     : https://prove2.me/theorems/df18961e-ccb1-463c-a5c3-102e0fe17b47
 -- title:

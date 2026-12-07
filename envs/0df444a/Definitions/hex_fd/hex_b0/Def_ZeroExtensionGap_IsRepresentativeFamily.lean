@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_fd.hex_b0.Def_ZeroExtensionGap_IsRepresentativeFamily
 -- name    : ZeroExtensionGap_IsRepresentativeFamily
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T11:06:09.648466+00:00
 -- url     : https://prove2.me/theorems/fdb00faf-ee4f-493e-a8b9-cfab88a0d51d
 -- title:

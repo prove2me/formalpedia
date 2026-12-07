@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_0f.Thm_GlobalTheory_UnifGap_exists_unif_norm_gap
 -- name    : GlobalTheory.UnifGap.exists_unif_norm_gap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-05T19:13:04.944396+00:00
 -- url     : https://prove2.me/theorems/cb0fc1af-32d4-567e-a780-b649f120265f

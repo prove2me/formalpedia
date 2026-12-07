@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_9d.Thm_GlobalTheory_FrameTransport_adSwap_inc
 -- name    : GlobalTheory.FrameTransport.adSwap_inc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:37:20.295508+00:00
 -- url     : https://prove2.me/theorems/b79d63bd-36b8-5be7-987b-6732b3e2ba2d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_d9.Thm_GlobalTheory_T_exists_supportedAdele_splitPlace_matrix_coordinate_eq
 -- name    : GlobalTheory.T.exists_supportedAdele_splitPlace_matrix_coordinate_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-05T21:15:57.116826+00:00
 -- url     : https://prove2.me/theorems/e6d92be0-bb58-5144-b661-a85fc60f8754

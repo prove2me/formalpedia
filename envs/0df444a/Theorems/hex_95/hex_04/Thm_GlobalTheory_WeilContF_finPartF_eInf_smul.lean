@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_04.Thm_GlobalTheory_WeilContF_finPartF_eInf_smul
 -- name    : GlobalTheory.WeilContF.finPartF_eInf_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:25:49.747305+00:00
 -- url     : https://prove2.me/theorems/9504209e-be2d-53d5-b2bd-ff0adbb4ba27

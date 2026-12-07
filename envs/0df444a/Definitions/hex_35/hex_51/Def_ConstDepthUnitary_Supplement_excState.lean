@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_35.hex_51.Def_ConstDepthUnitary_Supplement_excState
 -- name    : ConstDepthUnitary_Supplement_excState
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T09:22:18.7732+00:00
 -- url     : https://prove2.me/theorems/3551a8cb-a031-4958-becb-8d7e3569cdfb
 -- title:

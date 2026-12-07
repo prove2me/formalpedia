@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_40.hex_55.Def_PetzMix_petzAmp
 -- name    : PetzMix_petzAmp
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-11T04:13:13.020395+00:00
 -- url     : https://prove2.me/theorems/4055d1d0-4505-418c-8f80-4ae14ae0e122
 -- title:

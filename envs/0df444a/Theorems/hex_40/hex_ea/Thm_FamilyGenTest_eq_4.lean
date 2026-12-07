@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_40.hex_ea.Thm_FamilyGenTest_eq_4
 -- name    : FamilyGenTest.eq_4
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:13:46.868981+00:00
 -- url     : https://prove2.me/theorems/40eac80a-2436-4746-bba6-00af6ec68985
 -- title:

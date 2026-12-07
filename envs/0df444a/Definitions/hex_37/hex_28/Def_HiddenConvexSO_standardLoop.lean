@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_37.hex_28.Def_HiddenConvexSO_standardLoop
 -- name    : HiddenConvexSO_standardLoop
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:30:44.659806+00:00
 -- url     : https://prove2.me/theorems/3728163f-569b-46ec-abc0-1fad69e34f97
 -- title:

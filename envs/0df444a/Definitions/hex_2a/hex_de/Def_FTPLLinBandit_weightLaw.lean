@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_2a.hex_de.Def_FTPLLinBandit_weightLaw
 -- name    : FTPLLinBandit_weightLaw
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T00:02:45.730946+00:00
 -- url     : https://prove2.me/theorems/2ade44f7-e361-40b0-94cc-89aca1698436
 -- title:

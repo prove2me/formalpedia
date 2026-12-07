@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_b4.Thm_GlobalTheory_T_faithfullyFlat_descent_elements_pushout
 -- name    : GlobalTheory.T.faithfullyFlat_descent_elements_pushout
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:03:54.97446+00:00
 -- url     : https://prove2.me/theorems/aeb4c7ba-f915-55b1-80cc-6c7d9ff1ee89

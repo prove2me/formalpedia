@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_a3.hex_26.Thm_KarpLiptonOM_lemma_A_3_8
 -- name    : KarpLiptonOM.lemma_A_3_8
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:42:10.369192+00:00
 -- url     : https://prove2.me/theorems/a32699c2-0cad-44e2-a0c5-65750fa108d2
 -- title:

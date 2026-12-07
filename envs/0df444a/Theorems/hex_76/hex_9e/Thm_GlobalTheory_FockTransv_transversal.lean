@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_9e.Thm_GlobalTheory_FockTransv_transversal
 -- name    : GlobalTheory.FockTransv.transversal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T04:24:27.12095+00:00
 -- url     : https://prove2.me/theorems/769e8731-2692-58c9-853d-3c7447aecec5

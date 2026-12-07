@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c5.hex_97.Thm_QThermalClassical_Supplement_theorem_35_power_law
 -- name    : QThermalClassical.Supplement.theorem_35_power_law
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T03:42:53.674111+00:00
 -- url     : https://prove2.me/theorems/c59703c1-83e2-41a2-96f5-6cf49efe844a
 -- title:

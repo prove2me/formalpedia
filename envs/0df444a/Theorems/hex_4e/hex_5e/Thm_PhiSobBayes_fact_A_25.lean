@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_4e.hex_5e.Thm_PhiSobBayes_fact_A_25
 -- name    : PhiSobBayes.fact_A_25
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T23:10:35.572244+00:00
 -- url     : https://prove2.me/theorems/4e5e3b44-0942-4099-8d38-d9eb92fb13d1
 -- title:

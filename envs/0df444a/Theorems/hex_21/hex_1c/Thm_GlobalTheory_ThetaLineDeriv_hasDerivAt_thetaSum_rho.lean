@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_1c.Thm_GlobalTheory_ThetaLineDeriv_hasDerivAt_thetaSum_rho
 -- name    : GlobalTheory.ThetaLineDeriv.hasDerivAt_thetaSum_rho
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-05T19:19:17.511433+00:00
 -- url     : https://prove2.me/theorems/211c881b-2205-5c51-b4ba-d183ffa569a2

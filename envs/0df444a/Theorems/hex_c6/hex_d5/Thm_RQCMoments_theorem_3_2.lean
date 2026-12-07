@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c6.hex_d5.Thm_RQCMoments_theorem_3_2
 -- name    : RQCMoments.theorem_3_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-11T04:13:23.789551+00:00
 -- url     : https://prove2.me/theorems/c6d50d63-e093-43e7-b0aa-00536d8e6090
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_50.hex_72.Def_FourierRankQLB_chi
 -- name    : FourierRankQLB_chi
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T00:39:32.617293+00:00
 -- url     : https://prove2.me/theorems/5072e305-e045-4245-948b-6e21f10082fd
 -- title:

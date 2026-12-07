@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4f.hex_23.Def_SingleInteraction_Supplement_Interactions
 -- name    : SingleInteraction_Supplement_Interactions
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T06:02:23.056205+00:00
 -- url     : https://prove2.me/theorems/4f239250-6457-409f-9d67-18abf26a7100
 -- title:

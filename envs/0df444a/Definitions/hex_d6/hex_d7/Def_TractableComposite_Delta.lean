@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d6.hex_d7.Def_TractableComposite_Delta
 -- name    : TractableComposite_Delta
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:49:45.801839+00:00
 -- url     : https://prove2.me/theorems/d6d7e1a4-f017-4293-83e1-a95d1527df51
 -- title:

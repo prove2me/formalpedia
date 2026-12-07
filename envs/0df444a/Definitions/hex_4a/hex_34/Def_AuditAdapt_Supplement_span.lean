@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4a.hex_34.Def_AuditAdapt_Supplement_span
 -- name    : AuditAdapt_Supplement_span
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T19:33:54.557284+00:00
 -- url     : https://prove2.me/theorems/4a34ae3b-ffbb-44cc-8d5c-d331ebc24140
 -- title:

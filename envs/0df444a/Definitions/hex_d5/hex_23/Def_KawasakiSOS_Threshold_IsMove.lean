@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d5.hex_23.Def_KawasakiSOS_Threshold_IsMove
 -- name    : KawasakiSOS_Threshold_IsMove
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T21:00:54.261202+00:00
 -- url     : https://prove2.me/theorems/d523152e-5d4c-4f24-9644-fda3f214a93f
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_27.hex_a8.Def_GuhaBroadcast_codewordMeanPhotons
 -- name    : GuhaBroadcast_codewordMeanPhotons
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T15:24:37.924378+00:00
 -- url     : https://prove2.me/theorems/27a8cdee-85f8-4dbf-a07d-c464cd059b67
 -- title:

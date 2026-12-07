@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_eb.hex_9c.Thm_PersistQMem_eq_43_resolvent
 -- name    : PersistQMem.eq_43_resolvent
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T08:46:37.157613+00:00
 -- url     : https://prove2.me/theorems/eb9c461d-49ec-4830-8bce-9ce0f3e4dece
 -- title:

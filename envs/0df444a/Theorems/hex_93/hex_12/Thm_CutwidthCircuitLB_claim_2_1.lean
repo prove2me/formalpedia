@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_93.hex_12.Thm_CutwidthCircuitLB_claim_2_1
 -- name    : CutwidthCircuitLB.claim_2_1
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T07:29:32.063208+00:00
 -- url     : https://prove2.me/theorems/93124e71-5c0d-4318-bb02-d30fd99a46d5
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_80.hex_ea.Def_QSampVerif_cssGroup
 -- name    : QSampVerif_cssGroup
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-11T08:29:47.489031+00:00
 -- url     : https://prove2.me/theorems/80eaf8ba-8516-495b-8f44-008bd035b3e4
 -- title:

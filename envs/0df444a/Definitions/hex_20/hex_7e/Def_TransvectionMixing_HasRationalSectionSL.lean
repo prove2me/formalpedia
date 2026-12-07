@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_20.hex_7e.Def_TransvectionMixing_HasRationalSectionSL
 -- name    : TransvectionMixing_HasRationalSectionSL
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:19:14.280285+00:00
 -- url     : https://prove2.me/theorems/207ed7d2-5fd7-4ad4-9e7d-912f20c79aab
 -- title:

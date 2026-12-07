@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_6d.hex_fe.Def_ParallelSmallWorlds_SEU_calib
 -- name    : ParallelSmallWorlds_SEU_calib
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T18:52:27.696607+00:00
 -- url     : https://prove2.me/theorems/6dfe2e5c-9c9f-417d-b18b-8e5da20d8402
 -- title:

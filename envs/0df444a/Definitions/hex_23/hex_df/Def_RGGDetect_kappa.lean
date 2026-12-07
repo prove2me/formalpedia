@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_23.hex_df.Def_RGGDetect_kappa
 -- name    : RGGDetect_kappa
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:36:31.83932+00:00
 -- url     : https://prove2.me/theorems/23df14a6-71fc-47b1-bef0-4ac2bf6bb90d
 -- title:

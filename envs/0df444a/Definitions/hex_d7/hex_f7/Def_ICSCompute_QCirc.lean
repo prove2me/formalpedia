@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d7.hex_f7.Def_ICSCompute_QCirc
 -- name    : ICSCompute_QCirc
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:46:34.898648+00:00
 -- url     : https://prove2.me/theorems/d7f74dce-bd26-4f77-b103-5fa709e5999f
 -- title:

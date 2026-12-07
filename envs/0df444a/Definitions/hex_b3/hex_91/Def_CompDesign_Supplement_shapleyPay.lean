@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b3.hex_91.Def_CompDesign_Supplement_shapleyPay
 -- name    : CompDesign_Supplement_shapleyPay
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T20:49:27.860789+00:00
 -- url     : https://prove2.me/theorems/b391d458-d0ef-4c50-b442-2bf38c8376a3
 -- title:

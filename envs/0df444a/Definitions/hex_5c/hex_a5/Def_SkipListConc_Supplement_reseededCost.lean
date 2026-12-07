@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5c.hex_a5.Def_SkipListConc_Supplement_reseededCost
 -- name    : SkipListConc_Supplement_reseededCost
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T07:53:11.173579+00:00
 -- url     : https://prove2.me/theorems/5ca5cc77-db5f-4032-b5f7-8c9f1458abbd
 -- title:

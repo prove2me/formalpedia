@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_29.hex_67.Def_BorderDiffEq_InBorderSWS
 -- name    : BorderDiffEq_InBorderSWS
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T22:27:42.898695+00:00
 -- url     : https://prove2.me/theorems/296750c1-70ff-4149-b829-3737dacc1511
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_20.Thm_GlobalTheory_QLog_LiftBasis_exists_lift_isAdapted
 -- name    : GlobalTheory.QLog.LiftBasis.exists_lift_isAdapted
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-05T20:45:27.129369+00:00
 -- url     : https://prove2.me/theorems/cf20225e-c822-5d1a-8917-e5a833719d93

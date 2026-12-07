@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_dd.hex_fc.Thm_SeededShannon_theorem_6_13
 -- name    : SeededShannon.theorem_6_13
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T04:46:45.047652+00:00
 -- url     : https://prove2.me/theorems/ddfc4b12-89a5-4952-a355-d0b9e67dcfe9
 -- title:

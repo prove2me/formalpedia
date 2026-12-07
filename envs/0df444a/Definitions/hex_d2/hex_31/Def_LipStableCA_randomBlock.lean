@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d2.hex_31.Def_LipStableCA_randomBlock
 -- name    : LipStableCA_randomBlock
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T20:50:38.882403+00:00
 -- url     : https://prove2.me/theorems/d231262e-5b7e-4938-8ab9-c5d686845b70
 -- title:

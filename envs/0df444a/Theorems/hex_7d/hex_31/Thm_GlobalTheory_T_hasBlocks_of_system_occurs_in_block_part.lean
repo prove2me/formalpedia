@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_31.Thm_GlobalTheory_T_hasBlocks_of_system_occurs_in_block_part
 -- name    : GlobalTheory.T.hasBlocks_of_system_occurs_in_block_part
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-05T20:07:15.817658+00:00
 -- url     : https://prove2.me/theorems/7d3136ce-73a5-58be-b3d4-9c00b7c18909

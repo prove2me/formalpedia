@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_a1.Thm_RoughSurfaceScattering_vCorr_fderiv_bound_away
 -- name    : RoughSurfaceScattering.vCorr_fderiv_bound_away
--- status  : Open
+-- status  : Proved
 -- author  : @もち
 -- created : 2026-12-03T23:13:04.064508+00:00
 -- url     : https://prove2.me/theorems/64a10fac-5df0-52de-884f-6b55a8e458f0

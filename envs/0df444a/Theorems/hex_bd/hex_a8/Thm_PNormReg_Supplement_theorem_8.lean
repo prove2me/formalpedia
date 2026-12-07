@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_bd.hex_a8.Thm_PNormReg_Supplement_theorem_8
 -- name    : PNormReg.Supplement.theorem_8
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T17:57:07.672418+00:00
 -- url     : https://prove2.me/theorems/bda87af8-c427-40a1-adee-50f333a4a4be
 -- title:

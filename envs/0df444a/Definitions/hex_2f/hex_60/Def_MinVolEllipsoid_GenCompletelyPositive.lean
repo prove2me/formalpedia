@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_2f.hex_60.Def_MinVolEllipsoid_GenCompletelyPositive
 -- name    : MinVolEllipsoid_GenCompletelyPositive
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:43:40.373053+00:00
 -- url     : https://prove2.me/theorems/2f608f40-db97-4843-acd7-e0956652f41e
 -- title:

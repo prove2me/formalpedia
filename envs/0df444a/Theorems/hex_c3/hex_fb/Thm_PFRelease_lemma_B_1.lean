@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c3.hex_fb.Thm_PFRelease_lemma_B_1
 -- name    : PFRelease.lemma_B_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:46:01.902211+00:00
 -- url     : https://prove2.me/theorems/c3fbb37e-4137-4c23-b28c-51099648d2f0
 -- title:

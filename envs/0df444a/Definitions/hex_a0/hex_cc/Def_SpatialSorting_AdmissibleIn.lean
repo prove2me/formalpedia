@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a0.hex_cc.Def_SpatialSorting_AdmissibleIn
 -- name    : SpatialSorting_AdmissibleIn
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:42:58.831176+00:00
 -- url     : https://prove2.me/theorems/a0cce21d-a28a-4840-bfba-54a77fd38284
 -- title:

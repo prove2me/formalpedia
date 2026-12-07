@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f9.hex_e0.Def_GevreyGibbsSep_QReg
 -- name    : GevreyGibbsSep_QReg
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T16:34:50.665914+00:00
 -- url     : https://prove2.me/theorems/f9e08ea9-53b7-47cc-bc36-9e65ce4bd040
 -- title:

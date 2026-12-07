@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_5e.hex_51.Thm_QuantumPRC_theorem_7_1
 -- name    : QuantumPRC.theorem_7_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T11:37:53.993043+00:00
 -- url     : https://prove2.me/theorems/5e518e80-32d4-41d3-aa5e-87a730455a9e
 -- title:

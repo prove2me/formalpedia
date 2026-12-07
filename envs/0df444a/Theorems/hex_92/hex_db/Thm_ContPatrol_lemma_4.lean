@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_92.hex_db.Thm_ContPatrol_lemma_4
 -- name    : ContPatrol.lemma_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:15:33.574802+00:00
 -- url     : https://prove2.me/theorems/92db607e-1c15-4726-8a25-7702779ae23d
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_9b.Thm_GlobalTheory_T_hasGoodReduction_of_unramified_abelianScheme_model
 -- name    : GlobalTheory.T.hasGoodReduction_of_unramified_abelianScheme_model
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:06:45.238607+00:00
 -- url     : https://prove2.me/theorems/399b8d1c-ae9b-5905-a4ba-a0d64b5aba20

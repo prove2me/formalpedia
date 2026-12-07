@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_92.Thm_CompanionTheory_Rg_BcB_G3_param_pfL
 -- name    : CompanionTheory.Rg.BcB.G3.param_pfL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T06:13:50.622472+00:00
 -- url     : https://prove2.me/theorems/eb9297c0-cdaa-5a1f-8f0a-4ab48aad7cce

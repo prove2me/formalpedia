@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_22.hex_fb.Def_PlanarDFVSKernel_dualArc
 -- name    : PlanarDFVSKernel_dualArc
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:34:32.867226+00:00
 -- url     : https://prove2.me/theorems/22fbe465-2981-4bee-bb13-926c3d9df96b
 -- title:

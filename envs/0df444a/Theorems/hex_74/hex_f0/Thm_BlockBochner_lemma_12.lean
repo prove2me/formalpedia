@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_74.hex_f0.Thm_BlockBochner_lemma_12
 -- name    : BlockBochner.lemma_12
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:36:27.409266+00:00
 -- url     : https://prove2.me/theorems/74f0b8da-5bb2-4a13-825a-7f36be2c49a6
 -- title:

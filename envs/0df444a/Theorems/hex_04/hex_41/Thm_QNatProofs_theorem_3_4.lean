@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_04.hex_41.Thm_QNatProofs_theorem_3_4
 -- name    : QNatProofs.theorem_3_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T22:06:11.513688+00:00
 -- url     : https://prove2.me/theorems/044147cf-63ea-41b3-8783-dc8fe481b0d6
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f0.hex_c8.Def_AubinLipschitz_IsPrimalDualSolution
 -- name    : AubinLipschitz_IsPrimalDualSolution
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T18:50:33.295979+00:00
 -- url     : https://prove2.me/theorems/f0c8bdef-90d4-42a6-8e87-76a5422519f0
 -- title:

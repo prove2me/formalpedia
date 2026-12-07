@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_11.hex_66.Thm_KTCenter_lemma_6_2_potential
 -- name    : KTCenter.lemma_6_2_potential
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T11:32:11.843665+00:00
 -- url     : https://prove2.me/theorems/1166bc43-0fae-4a22-9375-63d52d9cd5a4
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_59.hex_95.Def_NSWBetter_ellFrac
 -- name    : NSWBetter_ellFrac
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:54:14.858498+00:00
 -- url     : https://prove2.me/theorems/5995b323-6626-4a0f-bee0-ffe2193f230c
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_61.hex_9d.Def_MaxWeightInstab_hitU
 -- name    : MaxWeightInstab_hitU
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:16:51.69563+00:00
 -- url     : https://prove2.me/theorems/619de4c9-1691-4c3a-91eb-0fa60ca46fc9
 -- title:

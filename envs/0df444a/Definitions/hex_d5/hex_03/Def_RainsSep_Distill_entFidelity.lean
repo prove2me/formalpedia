@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d5.hex_03.Def_RainsSep_Distill_entFidelity
 -- name    : RainsSep_Distill_entFidelity
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T15:56:00.851728+00:00
 -- url     : https://prove2.me/theorems/d5033ad0-792b-403b-bb37-074cf29af50e
 -- title:

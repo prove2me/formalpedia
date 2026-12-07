@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_6c.hex_cb.Def_TwoFoldOPI_zeroSet
 -- name    : TwoFoldOPI_zeroSet
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:43:19.791875+00:00
 -- url     : https://prove2.me/theorems/6ccb996b-c934-4fd0-a4bd-c07522ee3be8
 -- title:

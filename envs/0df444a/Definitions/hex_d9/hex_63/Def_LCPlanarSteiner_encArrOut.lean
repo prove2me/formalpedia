@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d9.hex_63.Def_LCPlanarSteiner_encArrOut
 -- name    : LCPlanarSteiner_encArrOut
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T17:02:30.428281+00:00
 -- url     : https://prove2.me/theorems/d963d97d-037f-4282-ad6e-bb40c6cac8e1
 -- title:

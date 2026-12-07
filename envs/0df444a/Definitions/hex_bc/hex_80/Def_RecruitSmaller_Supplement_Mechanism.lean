@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_bc.hex_80.Def_RecruitSmaller_Supplement_Mechanism
 -- name    : RecruitSmaller_Supplement_Mechanism
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T00:53:50.521201+00:00
 -- url     : https://prove2.me/theorems/bc809107-8dc5-40a3-97a1-5758cf71285a
 -- title:

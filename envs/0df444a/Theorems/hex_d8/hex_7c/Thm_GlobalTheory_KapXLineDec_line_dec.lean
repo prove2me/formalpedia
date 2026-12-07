@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_7c.Thm_GlobalTheory_KapXLineDec_line_dec
 -- name    : GlobalTheory.KapXLineDec.line_dec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T07:43:38.965033+00:00
 -- url     : https://prove2.me/theorems/d87c477e-8bf6-5ab8-a534-37e28d6a5919

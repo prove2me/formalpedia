@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_27.hex_4f.Def_MulticastPoS_game
 -- name    : MulticastPoS_game
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:39:38.743518+00:00
 -- url     : https://prove2.me/theorems/274fe872-5e37-46e9-aa9a-26daae7663b7
 -- title:

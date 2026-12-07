@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0a.hex_c4.Thm_GlobalTheory_SeriesTie_charOf_psiAt_chrEq
 -- name    : GlobalTheory.SeriesTie.charOf_psiAt_chrEq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:57:28.680005+00:00
 -- url     : https://prove2.me/theorems/0ac42d1a-0255-5b43-82ee-0f10acc7c63e

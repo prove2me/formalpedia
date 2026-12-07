@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_98.hex_75.Thm_LiquidWelfareFPA_lambda2_deriv
 -- name    : LiquidWelfareFPA.lambda2_deriv
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T05:32:42.696388+00:00
 -- url     : https://prove2.me/theorems/9875ad5f-df77-418b-996e-ddce98dad8a1
 -- title:

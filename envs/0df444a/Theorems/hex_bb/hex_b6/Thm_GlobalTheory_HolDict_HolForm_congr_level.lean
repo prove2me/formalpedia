@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_b6.Thm_GlobalTheory_HolDict_HolForm_congr_level
 -- name    : GlobalTheory.HolDict.HolForm.congr_level
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:40:23.642051+00:00
 -- url     : https://prove2.me/theorems/bbb69d34-440e-553c-8ebc-0479cb1c1746

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_fa.hex_39.Def_Max3CutHard_betaT
 -- name    : Max3CutHard_betaT
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:42:46.691179+00:00
 -- url     : https://prove2.me/theorems/fa398a02-6dcb-4b0d-9dd3-0ac3c4df8bda
 -- title:

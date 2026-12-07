@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_dc.hex_b2.Thm_DeepQOperator_theorem_6
 -- name    : DeepQOperator.theorem_6
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-12T06:03:30.557963+00:00
 -- url     : https://prove2.me/theorems/dcb22564-80c9-400f-bf7e-bd6729c0d6d3
 -- title:

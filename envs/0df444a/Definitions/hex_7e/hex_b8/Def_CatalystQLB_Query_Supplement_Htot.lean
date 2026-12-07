@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7e.hex_b8.Def_CatalystQLB_Query_Supplement_Htot
 -- name    : CatalystQLB_Query_Supplement_Htot
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T22:00:52.024501+00:00
 -- url     : https://prove2.me/theorems/7eb8f795-1677-407b-89ae-1f4d811484ef
 -- title:

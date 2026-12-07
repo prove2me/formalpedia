@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_17.hex_ff.Def_ProactiveUpgrade_Gen
 -- name    : ProactiveUpgrade_Gen
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T07:49:55.50086+00:00
 -- url     : https://prove2.me/theorems/17ff0431-3f21-4e37-878d-13a1087014a5
 -- title:

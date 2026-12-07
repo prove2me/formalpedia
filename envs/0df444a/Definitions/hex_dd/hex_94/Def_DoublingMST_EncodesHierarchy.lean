@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_dd.hex_94.Def_DoublingMST_EncodesHierarchy
 -- name    : DoublingMST_EncodesHierarchy
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:38:18.993112+00:00
 -- url     : https://prove2.me/theorems/dd940613-ce7c-4802-bad0-219d8b8b5a76
 -- title:

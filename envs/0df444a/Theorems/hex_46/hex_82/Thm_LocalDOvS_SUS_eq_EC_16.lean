@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_46.hex_82.Thm_LocalDOvS_SUS_eq_EC_16
 -- name    : LocalDOvS.SUS.eq_EC_16
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:30:22.826506+00:00
 -- url     : https://prove2.me/theorems/468297be-ff13-41be-9104-808fb9f9921d
 -- title:

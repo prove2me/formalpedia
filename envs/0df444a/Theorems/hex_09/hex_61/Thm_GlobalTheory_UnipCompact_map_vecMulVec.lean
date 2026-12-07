@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_61.Thm_GlobalTheory_UnipCompact_map_vecMulVec
 -- name    : GlobalTheory.UnipCompact.map_vecMulVec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:28:53.023551+00:00
 -- url     : https://prove2.me/theorems/0961f95e-4b57-5182-8346-029c03f0f025

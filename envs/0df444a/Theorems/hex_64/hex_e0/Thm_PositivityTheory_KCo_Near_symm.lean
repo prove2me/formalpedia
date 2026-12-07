@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_e0.Thm_PositivityTheory_KCo_Near_symm
 -- name    : PositivityTheory.KCo.Near.symm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:27:39.984286+00:00
 -- url     : https://prove2.me/theorems/64e0ec13-8245-5c39-bc39-70e286d35fff

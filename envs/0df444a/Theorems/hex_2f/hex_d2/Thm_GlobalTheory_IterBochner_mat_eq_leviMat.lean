@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_d2.Thm_GlobalTheory_IterBochner_mat_eq_leviMat
 -- name    : GlobalTheory.IterBochner.mat_eq_leviMat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:09:28.854188+00:00
 -- url     : https://prove2.me/theorems/2fd2d37c-2973-50e6-8d6a-bc302d518ed6

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_64.hex_e3.Def_QLocalCert_BranchRootedIso
 -- name    : QLocalCert_BranchRootedIso
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:39:15.746185+00:00
 -- url     : https://prove2.me/theorems/64e3c133-2a7c-469e-85d8-7d5ac5d701cc
 -- title:

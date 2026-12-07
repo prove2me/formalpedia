@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_35.hex_db.Def_BoolCSPDel_Con
 -- name    : BoolCSPDel_Con
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T15:54:03.074789+00:00
 -- url     : https://prove2.me/theorems/35db9ea4-65db-4fe9-84f7-a47dc581760f
 -- title:

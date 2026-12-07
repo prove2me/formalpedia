@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9c.hex_31.Def_AdvMultiplayer_Table
 -- name    : AdvMultiplayer_Table
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:54:52.622081+00:00
 -- url     : https://prove2.me/theorems/9c31ce9d-215e-4f55-8223-cdfced587d8d
 -- title:

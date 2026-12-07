@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_96.hex_90.Def_DelayedGamesMAO_Supplement_boldLoad
 -- name    : DelayedGamesMAO_Supplement_boldLoad
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T03:51:45.450205+00:00
 -- url     : https://prove2.me/theorems/96909f8c-6ff4-412a-8659-def0a9cb214a
 -- title:

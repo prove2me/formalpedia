@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_34.Thm_GlobalTheory_CTLawRat_inv_mul_mul_mem_unip_of_stabilizes
 -- name    : GlobalTheory.CTLawRat.inv_mul_mul_mem_unip_of_stabilizes
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T04:33:42.38115+00:00
 -- url     : https://prove2.me/theorems/8d3422d1-3fc0-568b-a344-6c33e71626d0

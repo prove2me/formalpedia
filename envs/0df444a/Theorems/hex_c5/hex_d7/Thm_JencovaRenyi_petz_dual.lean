@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c5.hex_d7.Thm_JencovaRenyi_petz_dual
 -- name    : JencovaRenyi.petz_dual
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:44:42.598916+00:00
 -- url     : https://prove2.me/theorems/c5d70270-eb7b-4b57-8007-85b830ae2b7b
 -- title:

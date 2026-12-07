@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4b.hex_a4.Def_SigmoidWire_Supplement_selFn
 -- name    : SigmoidWire_Supplement_selFn
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T11:39:57.024197+00:00
 -- url     : https://prove2.me/theorems/4ba41946-09b9-465c-a974-2b2b859f4c8c
 -- title:

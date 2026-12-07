@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_f0.hex_2b.Thm_CleveDiVincenzo_Schumacher_try_inverse_disjoint_bits
 -- name    : CleveDiVincenzo.Schumacher.try_inverse_disjoint_bits
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T15:22:40.084985+00:00
 -- url     : https://prove2.me/theorems/f02be5d0-95b1-40b2-aee0-117d1027288e
 -- title:

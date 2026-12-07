@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_54.hex_19.Thm_HolevoEntropyGain_eq_16
 -- name    : HolevoEntropyGain.eq_16
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:21:12.828+00:00
 -- url     : https://prove2.me/theorems/5419fd16-a61e-4ffe-8011-4a77bbea276b
 -- title:

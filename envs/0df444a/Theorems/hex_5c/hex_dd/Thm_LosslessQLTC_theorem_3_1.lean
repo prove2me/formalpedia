@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_5c.hex_dd.Thm_LosslessQLTC_theorem_3_1
 -- name    : LosslessQLTC.theorem_3_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:10:01.691308+00:00
 -- url     : https://prove2.me/theorems/5cddb214-a77f-42cf-9d33-9abfbb2e53cb
 -- title:

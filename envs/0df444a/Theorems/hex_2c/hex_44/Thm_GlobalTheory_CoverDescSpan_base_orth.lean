@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_44.Thm_GlobalTheory_CoverDescSpan_base_orth
 -- name    : GlobalTheory.CoverDescSpan.base_orth
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T03:12:47.093512+00:00
 -- url     : https://prove2.me/theorems/2c449a97-21d8-541d-84ff-6218bbc5c8bd

@@ -9759,7 +9759,7 @@
 {"parent": "ThreeSum.WeightedGlobalParameters.log_two_pos", "child": "Submission_ThreeSum_BinomialEntropy", "via": ["solution", "statement"]}
 {"parent": "ThreeSum.WeightedGlobalParameters.log_two_pos", "child": "Submission_Weighted_GlobalParameters", "via": ["solution", "statement"]}
 {"parent": "ThreeSum.WeightedGlobalParameters.log_two_pos", "child": "Submission_Weighted_Parameters", "via": ["solution", "statement"]}
-{"parent": "ThreeSum.WeightedGlobalParameters.log_two_pos", "child": "ThreeSum.Parameters.log_two_pos", "via": ["statement"]}
+{"parent": "ThreeSum.WeightedGlobalParameters.log_two_pos", "child": "ThreeSum.Parameters.log_two_pos", "via": ["solution", "statement"]}
 {"parent": "ThreeSum.WeightedGlobalParameters.numerator_bounds", "child": "Submission_ThreeSum_BinomialEntropy", "via": ["solution", "statement"]}
 {"parent": "ThreeSum.WeightedGlobalParameters.numerator_bounds", "child": "Submission_Weighted_GlobalParameters", "via": ["solution", "statement"]}
 {"parent": "ThreeSum.WeightedGlobalParameters.numerator_bounds", "child": "Submission_Weighted_Parameters", "via": ["solution", "statement"]}
@@ -47642,110 +47642,110 @@
 {"parent": "TraceIdentity", "child": "PHarmonicPoly_MaxPointDerivatives", "via": ["solution", "statement"]}
 {"parent": "TraceIdentity", "child": "PHarmonicPoly_TraceIdentity", "via": ["solution", "statement"]}
 {"parent": "TrackAndStop", "child": "BanditTrajectory", "via": ["statement"]}
-{"parent": "TractableComposite.corollary_1", "child": "Supermodularity_Monotonicity_SupermodularOn", "via": ["statement"]}
-{"parent": "TractableComposite.corollary_1", "child": "TractableComposite_ConcaveExtendable", "via": ["statement"]}
-{"parent": "TractableComposite.corollary_1", "child": "TractableComposite_IsTightFacet", "via": ["statement"]}
-{"parent": "TractableComposite.corollary_1", "child": "TractableComposite_Q", "via": ["statement"]}
-{"parent": "TractableComposite.corollary_1", "child": "TractableComposite_alg1Prog", "via": ["statement"]}
-{"parent": "TractableComposite.corollary_1", "child": "TractableComposite_concOn", "via": ["statement"]}
-{"parent": "TractableComposite.corollary_1", "child": "TractableComposite_ip", "via": ["statement"]}
-{"parent": "TractableComposite.corollary_1", "child": "TractableComposite_phiBar", "via": ["statement"]}
-{"parent": "TractableComposite.corollary_1", "child": "TractableComposite_vertQ", "via": ["statement"]}
-{"parent": "TractableComposite.corollary_2", "child": "Supermodularity_Monotonicity_SupermodularOn", "via": ["statement"]}
-{"parent": "TractableComposite.corollary_2", "child": "TractableComposite_ConcaveExtendable", "via": ["statement"]}
-{"parent": "TractableComposite.corollary_2", "child": "TractableComposite_FJ", "via": ["statement"]}
-{"parent": "TractableComposite.corollary_2", "child": "TractableComposite_IsJTuple", "via": ["statement"]}
-{"parent": "TractableComposite.corollary_2", "child": "TractableComposite_IsMultilinear", "via": ["statement"]}
-{"parent": "TractableComposite.corollary_2", "child": "TractableComposite_IsTightFacet", "via": ["statement"]}
-{"parent": "TractableComposite.corollary_2", "child": "TractableComposite_Q", "via": ["statement"]}
-{"parent": "TractableComposite.corollary_2", "child": "TractableComposite_alg1Prog", "via": ["statement"]}
-{"parent": "TractableComposite.corollary_2", "child": "TractableComposite_concOn", "via": ["statement"]}
-{"parent": "TractableComposite.corollary_2", "child": "TractableComposite_ip", "via": ["statement"]}
-{"parent": "TractableComposite.corollary_2", "child": "TractableComposite_phiBar", "via": ["statement"]}
-{"parent": "TractableComposite.corollary_2", "child": "TractableComposite_vertQ", "via": ["statement"]}
-{"parent": "TractableComposite.eq_15_interpolation", "child": "TractableComposite_IsMovement", "via": ["statement"]}
-{"parent": "TractableComposite.eq_15_interpolation", "child": "TractableComposite_alphaPi", "via": ["statement"]}
-{"parent": "TractableComposite.eq_15_interpolation", "child": "TractableComposite_bPi", "via": ["statement"]}
-{"parent": "TractableComposite.eq_15_interpolation", "child": "TractableComposite_ip", "via": ["statement"]}
-{"parent": "TractableComposite.eq_15_interpolation", "child": "TractableComposite_phiBar", "via": ["statement"]}
-{"parent": "TractableComposite.eq_15_interpolation", "child": "TractableComposite_stairVtx", "via": ["statement"]}
-{"parent": "TractableComposite.eq_15_interpolation", "child": "TractableComposite_vtx", "via": ["statement"]}
-{"parent": "TractableComposite.lemma_2", "child": "Supermodularity_Monotonicity_SupermodularOn", "via": ["statement"]}
-{"parent": "TractableComposite.lemma_2", "child": "TractableComposite_ConcaveExtendable", "via": ["statement"]}
-{"parent": "TractableComposite.lemma_2", "child": "TractableComposite_IsMovement", "via": ["statement"]}
-{"parent": "TractableComposite.lemma_2", "child": "TractableComposite_concOn", "via": ["statement"]}
-{"parent": "TractableComposite.lemma_2", "child": "TractableComposite_prodSimplex", "via": ["statement"]}
-{"parent": "TractableComposite.lemma_2", "child": "TractableComposite_prodVert", "via": ["statement"]}
-{"parent": "TractableComposite.lemma_2", "child": "TractableComposite_stairSimplex", "via": ["statement"]}
-{"parent": "TractableComposite.lemma_2", "child": "TractableComposite_stairVtx", "via": ["statement"]}
-{"parent": "TractableComposite.lemma_3", "child": "TractableComposite_AmapJ", "via": ["statement"]}
-{"parent": "TractableComposite.lemma_3", "child": "TractableComposite_FJ", "via": ["statement"]}
-{"parent": "TractableComposite.lemma_3", "child": "TractableComposite_IsJTuple", "via": ["statement"]}
-{"parent": "TractableComposite.lemma_3", "child": "TractableComposite_IsPolyhedralOn", "via": ["statement"]}
-{"parent": "TractableComposite.lemma_3", "child": "TractableComposite_Q", "via": ["statement"]}
-{"parent": "TractableComposite.lemma_3", "child": "TractableComposite_QJ", "via": ["statement"]}
-{"parent": "TractableComposite.lemma_3", "child": "TractableComposite_concOn", "via": ["statement"]}
-{"parent": "TractableComposite.lemma_3", "child": "TractableComposite_ip", "via": ["statement"]}
-{"parent": "TractableComposite.lemma_3", "child": "TractableComposite_phiBar", "via": ["statement"]}
-{"parent": "TractableComposite.lemma_3", "child": "TractableComposite_phiBarJ", "via": ["statement"]}
-{"parent": "TractableComposite.lemma_3", "child": "TractableComposite_restrictJ", "via": ["statement"]}
-{"parent": "TractableComposite.proposition_1", "child": "TractableComposite_FJ", "via": ["statement"]}
-{"parent": "TractableComposite.proposition_1", "child": "TractableComposite_Jof", "via": ["statement"]}
-{"parent": "TractableComposite.proposition_1", "child": "TractableComposite_P", "via": ["statement"]}
-{"parent": "TractableComposite.proposition_1", "child": "TractableComposite_Q", "via": ["statement"]}
-{"parent": "TractableComposite.proposition_1", "child": "TractableComposite_gammaJ", "via": ["statement"]}
-{"parent": "TractableComposite.proposition_1", "child": "TractableComposite_liftS", "via": ["statement"]}
-{"parent": "TractableComposite.proposition_2", "child": "TractableComposite_FJ", "via": ["statement"]}
-{"parent": "TractableComposite.proposition_2", "child": "TractableComposite_IsPolyhedralOn", "via": ["statement"]}
-{"parent": "TractableComposite.proposition_2", "child": "TractableComposite_IsTightFacet", "via": ["statement"]}
-{"parent": "TractableComposite.proposition_2", "child": "TractableComposite_Jof", "via": ["statement"]}
-{"parent": "TractableComposite.proposition_2", "child": "TractableComposite_P", "via": ["statement"]}
-{"parent": "TractableComposite.proposition_2", "child": "TractableComposite_Q", "via": ["statement"]}
-{"parent": "TractableComposite.proposition_2", "child": "TractableComposite_QJ", "via": ["statement"]}
-{"parent": "TractableComposite.proposition_2", "child": "TractableComposite_concOn", "via": ["statement"]}
-{"parent": "TractableComposite.proposition_2", "child": "TractableComposite_ip", "via": ["statement"]}
-{"parent": "TractableComposite.proposition_2", "child": "TractableComposite_liftProg", "via": ["statement"]}
-{"parent": "TractableComposite.proposition_2", "child": "TractableComposite_liftS", "via": ["statement"]}
-{"parent": "TractableComposite.proposition_2", "child": "TractableComposite_padJ", "via": ["statement"]}
-{"parent": "TractableComposite.proposition_2", "child": "TractableComposite_phiBar", "via": ["statement"]}
-{"parent": "TractableComposite.proposition_2", "child": "TractableComposite_phiBarJ", "via": ["statement"]}
-{"parent": "TractableComposite.proposition_2", "child": "TractableComposite_restrictJ", "via": ["statement"]}
-{"parent": "TractableComposite.proposition_3", "child": "Supermodularity_Monotonicity_SupermodularOn", "via": ["statement"]}
-{"parent": "TractableComposite.proposition_3", "child": "TractableComposite_ConcaveExtendable", "via": ["statement"]}
-{"parent": "TractableComposite.proposition_3", "child": "TractableComposite_Delta", "via": ["statement"]}
-{"parent": "TractableComposite.proposition_3", "child": "TractableComposite_IsMovement", "via": ["statement"]}
-{"parent": "TractableComposite.proposition_3", "child": "TractableComposite_concOn", "via": ["statement"]}
-{"parent": "TractableComposite.proposition_3", "child": "TractableComposite_prodVert", "via": ["statement"]}
-{"parent": "TractableComposite.proposition_3", "child": "TractableComposite_stairSimplex", "via": ["statement"]}
-{"parent": "TractableComposite.proposition_3", "child": "TractableComposite_stairVtx", "via": ["statement"]}
-{"parent": "TractableComposite.proposition_3", "child": "TractableComposite_zeta", "via": ["statement"]}
-{"parent": "TractableComposite.proposition_4", "child": "Supermodularity_Monotonicity_SupermodularOn", "via": ["statement"]}
-{"parent": "TractableComposite.proposition_4", "child": "TractableComposite_ConcaveExtendable", "via": ["statement"]}
-{"parent": "TractableComposite.proposition_4", "child": "TractableComposite_IsMovement", "via": ["statement"]}
-{"parent": "TractableComposite.proposition_4", "child": "TractableComposite_Q", "via": ["statement"]}
-{"parent": "TractableComposite.proposition_4", "child": "TractableComposite_concOn", "via": ["statement"]}
-{"parent": "TractableComposite.proposition_4", "child": "TractableComposite_phiBar", "via": ["statement"]}
-{"parent": "TractableComposite.proposition_4", "child": "TractableComposite_stairSimplex", "via": ["statement"]}
-{"parent": "TractableComposite.proposition_4", "child": "TractableComposite_stairVtx", "via": ["statement"]}
-{"parent": "TractableComposite.proposition_4", "child": "TractableComposite_vertQ", "via": ["statement"]}
-{"parent": "TractableComposite.proposition_4", "child": "TractableComposite_vtx", "via": ["statement"]}
-{"parent": "TractableComposite.sorted_staircase_combination", "child": "TractableComposite_IsMovement", "via": ["statement"]}
-{"parent": "TractableComposite.sorted_staircase_combination", "child": "TractableComposite_Q", "via": ["statement"]}
-{"parent": "TractableComposite.sorted_staircase_combination", "child": "TractableComposite_Zmap", "via": ["statement"]}
-{"parent": "TractableComposite.sorted_staircase_combination", "child": "TractableComposite_gridPt", "via": ["statement"]}
-{"parent": "TractableComposite.sorted_staircase_combination", "child": "TractableComposite_stairSimplex", "via": ["statement"]}
-{"parent": "TractableComposite.sorted_staircase_combination", "child": "TractableComposite_stairVtx", "via": ["statement"]}
-{"parent": "TractableComposite.sorted_staircase_combination", "child": "TractableComposite_vtx", "via": ["statement"]}
-{"parent": "TractableComposite.theorem_2_facet_generation", "child": "Supermodularity_Monotonicity_SupermodularOn", "via": ["statement"]}
-{"parent": "TractableComposite.theorem_2_facet_generation", "child": "TractableComposite_ConcaveExtendable", "via": ["statement"]}
-{"parent": "TractableComposite.theorem_2_facet_generation", "child": "TractableComposite_IsTightFacet", "via": ["statement"]}
-{"parent": "TractableComposite.theorem_2_facet_generation", "child": "TractableComposite_P", "via": ["statement"]}
-{"parent": "TractableComposite.theorem_2_facet_generation", "child": "TractableComposite_Q", "via": ["statement"]}
-{"parent": "TractableComposite.theorem_2_facet_generation", "child": "TractableComposite_concOn", "via": ["statement"]}
-{"parent": "TractableComposite.theorem_2_facet_generation", "child": "TractableComposite_facetGen", "via": ["statement"]}
-{"parent": "TractableComposite.theorem_2_facet_generation", "child": "TractableComposite_ip", "via": ["statement"]}
-{"parent": "TractableComposite.theorem_2_facet_generation", "child": "TractableComposite_phiBar", "via": ["statement"]}
-{"parent": "TractableComposite.theorem_2_facet_generation", "child": "TractableComposite_vertQ", "via": ["statement"]}
+{"parent": "TractableComposite.corollary_1", "child": "Supermodularity_Monotonicity_SupermodularOn", "via": ["solution", "statement"]}
+{"parent": "TractableComposite.corollary_1", "child": "TractableComposite_ConcaveExtendable", "via": ["solution", "statement"]}
+{"parent": "TractableComposite.corollary_1", "child": "TractableComposite_IsTightFacet", "via": ["solution", "statement"]}
+{"parent": "TractableComposite.corollary_1", "child": "TractableComposite_Q", "via": ["solution", "statement"]}
+{"parent": "TractableComposite.corollary_1", "child": "TractableComposite_alg1Prog", "via": ["solution", "statement"]}
+{"parent": "TractableComposite.corollary_1", "child": "TractableComposite_concOn", "via": ["solution", "statement"]}
+{"parent": "TractableComposite.corollary_1", "child": "TractableComposite_ip", "via": ["solution", "statement"]}
+{"parent": "TractableComposite.corollary_1", "child": "TractableComposite_phiBar", "via": ["solution", "statement"]}
+{"parent": "TractableComposite.corollary_1", "child": "TractableComposite_vertQ", "via": ["solution", "statement"]}
+{"parent": "TractableComposite.corollary_2", "child": "Supermodularity_Monotonicity_SupermodularOn", "via": ["solution", "statement"]}
+{"parent": "TractableComposite.corollary_2", "child": "TractableComposite_ConcaveExtendable", "via": ["solution", "statement"]}
+{"parent": "TractableComposite.corollary_2", "child": "TractableComposite_FJ", "via": ["solution", "statement"]}
+{"parent": "TractableComposite.corollary_2", "child": "TractableComposite_IsJTuple", "via": ["solution", "statement"]}
+{"parent": "TractableComposite.corollary_2", "child": "TractableComposite_IsMultilinear", "via": ["solution", "statement"]}
+{"parent": "TractableComposite.corollary_2", "child": "TractableComposite_IsTightFacet", "via": ["solution", "statement"]}
+{"parent": "TractableComposite.corollary_2", "child": "TractableComposite_Q", "via": ["solution", "statement"]}
+{"parent": "TractableComposite.corollary_2", "child": "TractableComposite_alg1Prog", "via": ["solution", "statement"]}
+{"parent": "TractableComposite.corollary_2", "child": "TractableComposite_concOn", "via": ["solution", "statement"]}
+{"parent": "TractableComposite.corollary_2", "child": "TractableComposite_ip", "via": ["solution", "statement"]}
+{"parent": "TractableComposite.corollary_2", "child": "TractableComposite_phiBar", "via": ["solution", "statement"]}
+{"parent": "TractableComposite.corollary_2", "child": "TractableComposite_vertQ", "via": ["solution", "statement"]}
+{"parent": "TractableComposite.eq_15_interpolation", "child": "TractableComposite_IsMovement", "via": ["solution", "statement"]}
+{"parent": "TractableComposite.eq_15_interpolation", "child": "TractableComposite_alphaPi", "via": ["solution", "statement"]}
+{"parent": "TractableComposite.eq_15_interpolation", "child": "TractableComposite_bPi", "via": ["solution", "statement"]}
+{"parent": "TractableComposite.eq_15_interpolation", "child": "TractableComposite_ip", "via": ["solution", "statement"]}
+{"parent": "TractableComposite.eq_15_interpolation", "child": "TractableComposite_phiBar", "via": ["solution", "statement"]}
+{"parent": "TractableComposite.eq_15_interpolation", "child": "TractableComposite_stairVtx", "via": ["solution", "statement"]}
+{"parent": "TractableComposite.eq_15_interpolation", "child": "TractableComposite_vtx", "via": ["solution", "statement"]}
+{"parent": "TractableComposite.lemma_2", "child": "Supermodularity_Monotonicity_SupermodularOn", "via": ["solution", "statement"]}
+{"parent": "TractableComposite.lemma_2", "child": "TractableComposite_ConcaveExtendable", "via": ["solution", "statement"]}
+{"parent": "TractableComposite.lemma_2", "child": "TractableComposite_IsMovement", "via": ["solution", "statement"]}
+{"parent": "TractableComposite.lemma_2", "child": "TractableComposite_concOn", "via": ["solution", "statement"]}
+{"parent": "TractableComposite.lemma_2", "child": "TractableComposite_prodSimplex", "via": ["solution", "statement"]}
+{"parent": "TractableComposite.lemma_2", "child": "TractableComposite_prodVert", "via": ["solution", "statement"]}
+{"parent": "TractableComposite.lemma_2", "child": "TractableComposite_stairSimplex", "via": ["solution", "statement"]}
+{"parent": "TractableComposite.lemma_2", "child": "TractableComposite_stairVtx", "via": ["solution", "statement"]}
+{"parent": "TractableComposite.lemma_3", "child": "TractableComposite_AmapJ", "via": ["solution", "statement"]}
+{"parent": "TractableComposite.lemma_3", "child": "TractableComposite_FJ", "via": ["solution", "statement"]}
+{"parent": "TractableComposite.lemma_3", "child": "TractableComposite_IsJTuple", "via": ["solution", "statement"]}
+{"parent": "TractableComposite.lemma_3", "child": "TractableComposite_IsPolyhedralOn", "via": ["solution", "statement"]}
+{"parent": "TractableComposite.lemma_3", "child": "TractableComposite_Q", "via": ["solution", "statement"]}
+{"parent": "TractableComposite.lemma_3", "child": "TractableComposite_QJ", "via": ["solution", "statement"]}
+{"parent": "TractableComposite.lemma_3", "child": "TractableComposite_concOn", "via": ["solution", "statement"]}
+{"parent": "TractableComposite.lemma_3", "child": "TractableComposite_ip", "via": ["solution", "statement"]}
+{"parent": "TractableComposite.lemma_3", "child": "TractableComposite_phiBar", "via": ["solution", "statement"]}
+{"parent": "TractableComposite.lemma_3", "child": "TractableComposite_phiBarJ", "via": ["solution", "statement"]}
+{"parent": "TractableComposite.lemma_3", "child": "TractableComposite_restrictJ", "via": ["solution", "statement"]}
+{"parent": "TractableComposite.proposition_1", "child": "TractableComposite_FJ", "via": ["solution", "statement"]}
+{"parent": "TractableComposite.proposition_1", "child": "TractableComposite_Jof", "via": ["solution", "statement"]}
+{"parent": "TractableComposite.proposition_1", "child": "TractableComposite_P", "via": ["solution", "statement"]}
+{"parent": "TractableComposite.proposition_1", "child": "TractableComposite_Q", "via": ["solution", "statement"]}
+{"parent": "TractableComposite.proposition_1", "child": "TractableComposite_gammaJ", "via": ["solution", "statement"]}
+{"parent": "TractableComposite.proposition_1", "child": "TractableComposite_liftS", "via": ["solution", "statement"]}
+{"parent": "TractableComposite.proposition_2", "child": "TractableComposite_FJ", "via": ["solution", "statement"]}
+{"parent": "TractableComposite.proposition_2", "child": "TractableComposite_IsPolyhedralOn", "via": ["solution", "statement"]}
+{"parent": "TractableComposite.proposition_2", "child": "TractableComposite_IsTightFacet", "via": ["solution", "statement"]}
+{"parent": "TractableComposite.proposition_2", "child": "TractableComposite_Jof", "via": ["solution", "statement"]}
+{"parent": "TractableComposite.proposition_2", "child": "TractableComposite_P", "via": ["solution", "statement"]}
+{"parent": "TractableComposite.proposition_2", "child": "TractableComposite_Q", "via": ["solution", "statement"]}
+{"parent": "TractableComposite.proposition_2", "child": "TractableComposite_QJ", "via": ["solution", "statement"]}
+{"parent": "TractableComposite.proposition_2", "child": "TractableComposite_concOn", "via": ["solution", "statement"]}
+{"parent": "TractableComposite.proposition_2", "child": "TractableComposite_ip", "via": ["solution", "statement"]}
+{"parent": "TractableComposite.proposition_2", "child": "TractableComposite_liftProg", "via": ["solution", "statement"]}
+{"parent": "TractableComposite.proposition_2", "child": "TractableComposite_liftS", "via": ["solution", "statement"]}
+{"parent": "TractableComposite.proposition_2", "child": "TractableComposite_padJ", "via": ["solution", "statement"]}
+{"parent": "TractableComposite.proposition_2", "child": "TractableComposite_phiBar", "via": ["solution", "statement"]}
+{"parent": "TractableComposite.proposition_2", "child": "TractableComposite_phiBarJ", "via": ["solution", "statement"]}
+{"parent": "TractableComposite.proposition_2", "child": "TractableComposite_restrictJ", "via": ["solution", "statement"]}
+{"parent": "TractableComposite.proposition_3", "child": "Supermodularity_Monotonicity_SupermodularOn", "via": ["solution", "statement"]}
+{"parent": "TractableComposite.proposition_3", "child": "TractableComposite_ConcaveExtendable", "via": ["solution", "statement"]}
+{"parent": "TractableComposite.proposition_3", "child": "TractableComposite_Delta", "via": ["solution", "statement"]}
+{"parent": "TractableComposite.proposition_3", "child": "TractableComposite_IsMovement", "via": ["solution", "statement"]}
+{"parent": "TractableComposite.proposition_3", "child": "TractableComposite_concOn", "via": ["solution", "statement"]}
+{"parent": "TractableComposite.proposition_3", "child": "TractableComposite_prodVert", "via": ["solution", "statement"]}
+{"parent": "TractableComposite.proposition_3", "child": "TractableComposite_stairSimplex", "via": ["solution", "statement"]}
+{"parent": "TractableComposite.proposition_3", "child": "TractableComposite_stairVtx", "via": ["solution", "statement"]}
+{"parent": "TractableComposite.proposition_3", "child": "TractableComposite_zeta", "via": ["solution", "statement"]}
+{"parent": "TractableComposite.proposition_4", "child": "Supermodularity_Monotonicity_SupermodularOn", "via": ["solution", "statement"]}
+{"parent": "TractableComposite.proposition_4", "child": "TractableComposite_ConcaveExtendable", "via": ["solution", "statement"]}
+{"parent": "TractableComposite.proposition_4", "child": "TractableComposite_IsMovement", "via": ["solution", "statement"]}
+{"parent": "TractableComposite.proposition_4", "child": "TractableComposite_Q", "via": ["solution", "statement"]}
+{"parent": "TractableComposite.proposition_4", "child": "TractableComposite_concOn", "via": ["solution", "statement"]}
+{"parent": "TractableComposite.proposition_4", "child": "TractableComposite_phiBar", "via": ["solution", "statement"]}
+{"parent": "TractableComposite.proposition_4", "child": "TractableComposite_stairSimplex", "via": ["solution", "statement"]}
+{"parent": "TractableComposite.proposition_4", "child": "TractableComposite_stairVtx", "via": ["solution", "statement"]}
+{"parent": "TractableComposite.proposition_4", "child": "TractableComposite_vertQ", "via": ["solution", "statement"]}
+{"parent": "TractableComposite.proposition_4", "child": "TractableComposite_vtx", "via": ["solution", "statement"]}
+{"parent": "TractableComposite.sorted_staircase_combination", "child": "TractableComposite_IsMovement", "via": ["solution", "statement"]}
+{"parent": "TractableComposite.sorted_staircase_combination", "child": "TractableComposite_Q", "via": ["solution", "statement"]}
+{"parent": "TractableComposite.sorted_staircase_combination", "child": "TractableComposite_Zmap", "via": ["solution", "statement"]}
+{"parent": "TractableComposite.sorted_staircase_combination", "child": "TractableComposite_gridPt", "via": ["solution", "statement"]}
+{"parent": "TractableComposite.sorted_staircase_combination", "child": "TractableComposite_stairSimplex", "via": ["solution", "statement"]}
+{"parent": "TractableComposite.sorted_staircase_combination", "child": "TractableComposite_stairVtx", "via": ["solution", "statement"]}
+{"parent": "TractableComposite.sorted_staircase_combination", "child": "TractableComposite_vtx", "via": ["solution", "statement"]}
+{"parent": "TractableComposite.theorem_2_facet_generation", "child": "Supermodularity_Monotonicity_SupermodularOn", "via": ["solution", "statement"]}
+{"parent": "TractableComposite.theorem_2_facet_generation", "child": "TractableComposite_ConcaveExtendable", "via": ["solution", "statement"]}
+{"parent": "TractableComposite.theorem_2_facet_generation", "child": "TractableComposite_IsTightFacet", "via": ["solution", "statement"]}
+{"parent": "TractableComposite.theorem_2_facet_generation", "child": "TractableComposite_P", "via": ["solution", "statement"]}
+{"parent": "TractableComposite.theorem_2_facet_generation", "child": "TractableComposite_Q", "via": ["solution", "statement"]}
+{"parent": "TractableComposite.theorem_2_facet_generation", "child": "TractableComposite_concOn", "via": ["solution", "statement"]}
+{"parent": "TractableComposite.theorem_2_facet_generation", "child": "TractableComposite_facetGen", "via": ["solution", "statement"]}
+{"parent": "TractableComposite.theorem_2_facet_generation", "child": "TractableComposite_ip", "via": ["solution", "statement"]}
+{"parent": "TractableComposite.theorem_2_facet_generation", "child": "TractableComposite_phiBar", "via": ["solution", "statement"]}
+{"parent": "TractableComposite.theorem_2_facet_generation", "child": "TractableComposite_vertQ", "via": ["solution", "statement"]}
 {"parent": "TractableComposite_AmapJ", "child": "TractableComposite_gammaJ", "via": ["statement"]}
 {"parent": "TractableComposite_AmapJ", "child": "TractableComposite_padJ", "via": ["statement"]}
 {"parent": "TractableComposite_ConcaveExtendable", "child": "TractableComposite_concOn", "via": ["statement"]}
@@ -69387,7 +69387,7 @@
 {"parent": "TurnTables.Reciprocal.proposition_5_part_1", "child": "TurnTables_Reciprocal_Model", "via": ["solution", "statement"]}
 {"parent": "TurnTables.Reciprocal.proposition_5_part_2", "child": "TurnTables_Reciprocal_Model", "via": ["solution", "statement"]}
 {"parent": "TurnTables_Reciprocal_Model", "child": "TurnTables_Reciprocal_BayesGame", "via": ["statement"]}
-{"parent": "TurnstileCutSparsify.Main.lemma_2_2", "child": "TurnstileCutSparsify_Main_Graph", "via": ["statement"]}
+{"parent": "TurnstileCutSparsify.Main.lemma_2_2", "child": "TurnstileCutSparsify_Main_Graph", "via": ["solution", "statement"]}
 {"parent": "TurnstileCutSparsify.Main.lemma_2_3", "child": "TurnstileCutSparsify_Main_Graph", "via": ["statement"]}
 {"parent": "TurnstileCutSparsify.Main.lemma_2_5", "child": "TurnstileCutSparsify_Main_Randomness", "via": ["statement"]}
 {"parent": "TurnstileCutSparsify.Main.lemma_4_2", "child": "TurnstileCutSparsify_Main_Forest", "via": ["statement"]}
@@ -69502,11 +69502,11 @@
 {"parent": "TwMSOCount.Main.lemma_A_2", "child": "TwMSOCount_Main_MSO2", "via": ["statement"]}
 {"parent": "TwMSOCount.Main.lemma_A_2", "child": "TwMSOCount_Main_Separator", "via": ["statement"]}
 {"parent": "TwMSOCount.Main.lemma_A_2", "child": "TwMSOCount_Main_Weights", "via": ["statement"]}
-{"parent": "TwMSOCount.Main.lemma_A_4", "child": "PlantedSubgraphLD_tw", "via": ["statement"]}
-{"parent": "TwMSOCount.Main.lemma_A_4", "child": "TwMSOCount_Main_BGraph", "via": ["statement"]}
-{"parent": "TwMSOCount.Main.lemma_A_4", "child": "TwMSOCount_Main_MSO2", "via": ["statement"]}
-{"parent": "TwMSOCount.Main.lemma_A_4", "child": "TwMSOCount_Main_Separator", "via": ["statement"]}
-{"parent": "TwMSOCount.Main.lemma_A_4", "child": "TwMSOCount_Main_Weights", "via": ["statement"]}
+{"parent": "TwMSOCount.Main.lemma_A_4", "child": "PlantedSubgraphLD_tw", "via": ["solution", "statement"]}
+{"parent": "TwMSOCount.Main.lemma_A_4", "child": "TwMSOCount_Main_BGraph", "via": ["solution", "statement"]}
+{"parent": "TwMSOCount.Main.lemma_A_4", "child": "TwMSOCount_Main_MSO2", "via": ["solution", "statement"]}
+{"parent": "TwMSOCount.Main.lemma_A_4", "child": "TwMSOCount_Main_Separator", "via": ["solution", "statement"]}
+{"parent": "TwMSOCount.Main.lemma_A_4", "child": "TwMSOCount_Main_Weights", "via": ["solution", "statement"]}
 {"parent": "TwMSOCount.Main.lemma_A_5", "child": "PlantedSubgraphLD_tw", "via": ["statement"]}
 {"parent": "TwMSOCount.Main.lemma_A_5", "child": "TwMSOCount_Main_BGraph", "via": ["statement"]}
 {"parent": "TwMSOCount.Main.lemma_A_5", "child": "TwMSOCount_Main_MSO2", "via": ["statement"]}
@@ -72028,52 +72028,52 @@
 {"parent": "TwoSidedPD.Baseline.uniform_equilibrium", "child": "TwoSidedPD_Baseline_Setting", "via": ["solution", "statement"]}
 {"parent": "TwoSidedPD.Baseline.uniform_surplus", "child": "TwoSidedPD_Baseline_Setting", "via": ["solution", "statement"]}
 {"parent": "TwoSidedPD.Baseline.welfare_gain_identity", "child": "TwoSidedPD_Baseline_Setting", "via": ["solution", "statement"]}
-{"parent": "TwoSidedPI.lemma_3", "child": "TwoSidedPI_Algorithm1", "via": ["statement"]}
-{"parent": "TwoSidedPI.lemma_3", "child": "TwoSidedPI_OptB", "via": ["statement"]}
-{"parent": "TwoSidedPI.lemma_3", "child": "TwoSidedPI_Outcome", "via": ["statement"]}
-{"parent": "TwoSidedPI.lemma_3", "child": "TwoSidedPI_Prices", "via": ["statement"]}
-{"parent": "TwoSidedPI.lemma_4", "child": "TwoSidedPI_Algorithm1", "via": ["statement"]}
-{"parent": "TwoSidedPI.lemma_4", "child": "TwoSidedPI_OptB", "via": ["statement"]}
-{"parent": "TwoSidedPI.lemma_4", "child": "TwoSidedPI_Outcome", "via": ["statement"]}
-{"parent": "TwoSidedPI.lemma_4", "child": "TwoSidedPI_Prices", "via": ["statement"]}
-{"parent": "TwoSidedPI.lemma_4_base_value", "child": "TwoSidedPI_Algorithm1", "via": ["statement"]}
-{"parent": "TwoSidedPI.lemma_4_base_value", "child": "TwoSidedPI_OptB", "via": ["statement"]}
-{"parent": "TwoSidedPI.lemma_4_base_value", "child": "TwoSidedPI_Outcome", "via": ["statement"]}
-{"parent": "TwoSidedPI.lemma_4_base_value", "child": "TwoSidedPI_Prices", "via": ["statement"]}
-{"parent": "TwoSidedPI.lemma_4_ineq_4", "child": "TwoSidedPI_Algorithm1", "via": ["statement"]}
-{"parent": "TwoSidedPI.lemma_4_ineq_4", "child": "TwoSidedPI_OptB", "via": ["statement"]}
-{"parent": "TwoSidedPI.lemma_4_ineq_4", "child": "TwoSidedPI_Outcome", "via": ["statement"]}
-{"parent": "TwoSidedPI.lemma_4_ineq_4", "child": "TwoSidedPI_Prices", "via": ["statement"]}
-{"parent": "TwoSidedPI.lemma_4_ineq_5", "child": "TwoSidedPI_Algorithm1", "via": ["statement"]}
-{"parent": "TwoSidedPI.lemma_4_ineq_5", "child": "TwoSidedPI_OptB", "via": ["statement"]}
-{"parent": "TwoSidedPI.lemma_4_ineq_5", "child": "TwoSidedPI_Outcome", "via": ["statement"]}
-{"parent": "TwoSidedPI.lemma_4_ineq_5", "child": "TwoSidedPI_Prices", "via": ["statement"]}
+{"parent": "TwoSidedPI.lemma_3", "child": "TwoSidedPI_Algorithm1", "via": ["solution", "statement"]}
+{"parent": "TwoSidedPI.lemma_3", "child": "TwoSidedPI_OptB", "via": ["solution", "statement"]}
+{"parent": "TwoSidedPI.lemma_3", "child": "TwoSidedPI_Outcome", "via": ["solution", "statement"]}
+{"parent": "TwoSidedPI.lemma_3", "child": "TwoSidedPI_Prices", "via": ["solution", "statement"]}
+{"parent": "TwoSidedPI.lemma_4", "child": "TwoSidedPI_Algorithm1", "via": ["solution", "statement"]}
+{"parent": "TwoSidedPI.lemma_4", "child": "TwoSidedPI_OptB", "via": ["solution", "statement"]}
+{"parent": "TwoSidedPI.lemma_4", "child": "TwoSidedPI_Outcome", "via": ["solution", "statement"]}
+{"parent": "TwoSidedPI.lemma_4", "child": "TwoSidedPI_Prices", "via": ["solution", "statement"]}
+{"parent": "TwoSidedPI.lemma_4_base_value", "child": "TwoSidedPI_Algorithm1", "via": ["solution", "statement"]}
+{"parent": "TwoSidedPI.lemma_4_base_value", "child": "TwoSidedPI_OptB", "via": ["solution", "statement"]}
+{"parent": "TwoSidedPI.lemma_4_base_value", "child": "TwoSidedPI_Outcome", "via": ["solution", "statement"]}
+{"parent": "TwoSidedPI.lemma_4_base_value", "child": "TwoSidedPI_Prices", "via": ["solution", "statement"]}
+{"parent": "TwoSidedPI.lemma_4_ineq_4", "child": "TwoSidedPI_Algorithm1", "via": ["solution", "statement"]}
+{"parent": "TwoSidedPI.lemma_4_ineq_4", "child": "TwoSidedPI_OptB", "via": ["solution", "statement"]}
+{"parent": "TwoSidedPI.lemma_4_ineq_4", "child": "TwoSidedPI_Outcome", "via": ["solution", "statement"]}
+{"parent": "TwoSidedPI.lemma_4_ineq_4", "child": "TwoSidedPI_Prices", "via": ["solution", "statement"]}
+{"parent": "TwoSidedPI.lemma_4_ineq_5", "child": "TwoSidedPI_Algorithm1", "via": ["solution", "statement"]}
+{"parent": "TwoSidedPI.lemma_4_ineq_5", "child": "TwoSidedPI_OptB", "via": ["solution", "statement"]}
+{"parent": "TwoSidedPI.lemma_4_ineq_5", "child": "TwoSidedPI_Outcome", "via": ["solution", "statement"]}
+{"parent": "TwoSidedPI.lemma_4_ineq_5", "child": "TwoSidedPI_Prices", "via": ["solution", "statement"]}
 {"parent": "TwoSidedPI.lemma_5", "child": "TwoSidedPI_OptB", "via": ["solution", "statement"]}
-{"parent": "TwoSidedPI.lemma_6", "child": "TwoSidedPI_OptB", "via": ["statement"]}
-{"parent": "TwoSidedPI.lemma_6", "child": "TwoSidedPI_Prices", "via": ["statement"]}
-{"parent": "TwoSidedPI.lemma_6_ineq_1", "child": "TwoSidedPI_OptB", "via": ["statement"]}
-{"parent": "TwoSidedPI.lemma_6_ineq_2", "child": "TwoSidedPI_OptB", "via": ["statement"]}
-{"parent": "TwoSidedPI.lemma_7", "child": "TwoSidedPI_OptB", "via": ["statement"]}
-{"parent": "TwoSidedPI.lemma_7", "child": "TwoSidedPI_Prices", "via": ["statement"]}
-{"parent": "TwoSidedPI.lemma_8", "child": "TwoSidedPI_OptB", "via": ["statement"]}
-{"parent": "TwoSidedPI.theorem_1", "child": "TwoSidedPI_Algorithm1", "via": ["statement"]}
-{"parent": "TwoSidedPI.theorem_1", "child": "TwoSidedPI_OptB", "via": ["statement"]}
-{"parent": "TwoSidedPI.theorem_1", "child": "TwoSidedPI_Outcome", "via": ["statement"]}
-{"parent": "TwoSidedPI.theorem_1", "child": "TwoSidedPI_Prices", "via": ["statement"]}
+{"parent": "TwoSidedPI.lemma_6", "child": "TwoSidedPI_OptB", "via": ["solution", "statement"]}
+{"parent": "TwoSidedPI.lemma_6", "child": "TwoSidedPI_Prices", "via": ["solution", "statement"]}
+{"parent": "TwoSidedPI.lemma_6_ineq_1", "child": "TwoSidedPI_OptB", "via": ["solution", "statement"]}
+{"parent": "TwoSidedPI.lemma_6_ineq_2", "child": "TwoSidedPI_OptB", "via": ["solution", "statement"]}
+{"parent": "TwoSidedPI.lemma_7", "child": "TwoSidedPI_OptB", "via": ["solution", "statement"]}
+{"parent": "TwoSidedPI.lemma_7", "child": "TwoSidedPI_Prices", "via": ["solution", "statement"]}
+{"parent": "TwoSidedPI.lemma_8", "child": "TwoSidedPI_OptB", "via": ["solution", "statement"]}
+{"parent": "TwoSidedPI.theorem_1", "child": "TwoSidedPI_Algorithm1", "via": ["solution", "statement"]}
+{"parent": "TwoSidedPI.theorem_1", "child": "TwoSidedPI_OptB", "via": ["solution", "statement"]}
+{"parent": "TwoSidedPI.theorem_1", "child": "TwoSidedPI_Outcome", "via": ["solution", "statement"]}
+{"parent": "TwoSidedPI.theorem_1", "child": "TwoSidedPI_Prices", "via": ["solution", "statement"]}
 {"parent": "TwoSidedPI_Algorithm1", "child": "TwoSidedPI_OptB", "via": ["statement"]}
 {"parent": "TwoSidedPI_Algorithm1", "child": "TwoSidedPI_Outcome", "via": ["statement"]}
 {"parent": "TwoSidedPI_Algorithm1", "child": "TwoSidedPI_Prices", "via": ["statement"]}
 {"parent": "TwoSidedPI_Prices", "child": "TwoSidedPI_OptB", "via": ["statement"]}
-{"parent": "TwoStageMatch.Supplement.lemma_3", "child": "TwoStageMatch_Algorithm1", "via": ["statement"]}
-{"parent": "TwoStageMatch.Supplement.lemma_3", "child": "TwoStageMatch_Decomposition", "via": ["statement"]}
-{"parent": "TwoStageMatch.Supplement.lemma_4", "child": "TwoStageMatch_Supplement_Algorithm3", "via": ["statement"]}
-{"parent": "TwoStageMatch.Supplement.remark_4", "child": "TwoStageMatch_Supplement_Matroid", "via": ["statement"]}
-{"parent": "TwoStageMatch.Supplement.theorem_3", "child": "TwoStageMatch_Supplement_Algorithm2", "via": ["statement"]}
-{"parent": "TwoStageMatch.Supplement.theorem_4", "child": "TwoStageMatch_Supplement_Algorithm3", "via": ["statement"]}
-{"parent": "TwoStageMatch.Supplement.theorem_ec1", "child": "TwoStageMatch_Algorithm1", "via": ["statement"]}
-{"parent": "TwoStageMatch.Supplement.theorem_ec2", "child": "TwoStageMatch_Supplement_Algorithm4", "via": ["statement"]}
-{"parent": "TwoStageMatch.Supplement.theorem_ec3", "child": "TwoStageMatch_Algorithm1", "via": ["statement"]}
-{"parent": "TwoStageMatch.Supplement.theorem_ec4", "child": "TwoStageMatch_Supplement_Algorithm3", "via": ["statement"]}
+{"parent": "TwoStageMatch.Supplement.lemma_3", "child": "TwoStageMatch_Algorithm1", "via": ["solution", "statement"]}
+{"parent": "TwoStageMatch.Supplement.lemma_3", "child": "TwoStageMatch_Decomposition", "via": ["solution", "statement"]}
+{"parent": "TwoStageMatch.Supplement.lemma_4", "child": "TwoStageMatch_Supplement_Algorithm3", "via": ["solution", "statement"]}
+{"parent": "TwoStageMatch.Supplement.remark_4", "child": "TwoStageMatch_Supplement_Matroid", "via": ["solution", "statement"]}
+{"parent": "TwoStageMatch.Supplement.theorem_3", "child": "TwoStageMatch_Supplement_Algorithm2", "via": ["solution", "statement"]}
+{"parent": "TwoStageMatch.Supplement.theorem_4", "child": "TwoStageMatch_Supplement_Algorithm3", "via": ["solution", "statement"]}
+{"parent": "TwoStageMatch.Supplement.theorem_ec1", "child": "TwoStageMatch_Algorithm1", "via": ["solution", "statement"]}
+{"parent": "TwoStageMatch.Supplement.theorem_ec2", "child": "TwoStageMatch_Supplement_Algorithm4", "via": ["solution", "statement"]}
+{"parent": "TwoStageMatch.Supplement.theorem_ec3", "child": "TwoStageMatch_Algorithm1", "via": ["solution", "statement"]}
+{"parent": "TwoStageMatch.Supplement.theorem_ec4", "child": "TwoStageMatch_Supplement_Algorithm3", "via": ["solution", "statement"]}
 {"parent": "TwoStageMatch.balanced_program_has_optimum", "child": "TwoStageMatch_Algorithm1", "via": ["solution", "statement"]}
 {"parent": "TwoStageMatch.dual_objective_identity", "child": "TwoStageMatch_Algorithm1", "via": ["solution", "statement"]}
 {"parent": "TwoStageMatch.dual_objective_identity", "child": "TwoStageMatch_DualAssignment", "via": ["solution", "statement"]}

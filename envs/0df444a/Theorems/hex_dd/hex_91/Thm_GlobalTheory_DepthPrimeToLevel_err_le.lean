@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_91.Thm_GlobalTheory_DepthPrimeToLevel_err_le
 -- name    : GlobalTheory.DepthPrimeToLevel.err_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:33:28.255388+00:00
 -- url     : https://prove2.me/theorems/dd9156e1-f5d2-5fc1-885d-e13cb431fe56

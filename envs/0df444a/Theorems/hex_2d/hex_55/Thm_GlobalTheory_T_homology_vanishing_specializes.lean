@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_55.Thm_GlobalTheory_T_homology_vanishing_specializes
 -- name    : GlobalTheory.T.homology_vanishing_specializes
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:40:36.544174+00:00
 -- url     : https://prove2.me/theorems/2d55659b-ace1-52df-818f-8e91fd985285

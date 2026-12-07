@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_1c.hex_34.Def_HardyFLocal_Lattice
 -- name    : HardyFLocal_Lattice
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:39:13.338259+00:00
 -- url     : https://prove2.me/theorems/1c344ab8-dfa0-486f-b2c6-fbbb600771e8
 -- title:

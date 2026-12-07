@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f2.hex_b7.Def_XOSMax_cliquePhase
 -- name    : XOSMax_cliquePhase
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:25:26.270604+00:00
 -- url     : https://prove2.me/theorems/f2b74c60-db42-4dc0-8036-73e51e74860c
 -- title:

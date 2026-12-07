@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_62.hex_b2.Thm_GaussPart_lemma_3_7
 -- name    : GaussPart.lemma_3_7
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T11:31:48.174018+00:00
 -- url     : https://prove2.me/theorems/62b2ee43-e42a-4c1e-b5aa-214057645986
 -- title:

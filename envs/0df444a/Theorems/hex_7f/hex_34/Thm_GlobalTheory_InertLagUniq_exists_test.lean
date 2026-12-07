@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_34.Thm_GlobalTheory_InertLagUniq_exists_test
 -- name    : GlobalTheory.InertLagUniq.exists_test
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-05T19:50:02.991764+00:00
 -- url     : https://prove2.me/theorems/7f34d15e-8ce6-5e05-b4ac-24a92ab04770

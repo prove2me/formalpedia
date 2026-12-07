@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a7.hex_96.Def_SeededShannon_Supplement_OSeededCode
 -- name    : SeededShannon_Supplement_OSeededCode
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T03:41:58.614+00:00
 -- url     : https://prove2.me/theorems/a7968fe7-32eb-4425-b3a5-ce9bf2444a19
 -- title:

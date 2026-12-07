@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_2a.Thm_GlobalTheory_T_coefficient_model_top_classes_map
 -- name    : GlobalTheory.T.coefficient_model_top_classes_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T06:57:48.19035+00:00
 -- url     : https://prove2.me/theorems/7c2a1543-8155-513e-ac93-628e41f92431

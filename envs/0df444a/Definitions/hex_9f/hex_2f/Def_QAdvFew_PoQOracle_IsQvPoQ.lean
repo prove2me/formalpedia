@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9f.hex_2f.Def_QAdvFew_PoQOracle_IsQvPoQ
 -- name    : QAdvFew_PoQOracle_IsQvPoQ
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:53:24.485612+00:00
 -- url     : https://prove2.me/theorems/9f2fc735-c185-4192-ab74-ef3b7f189984
 -- title:

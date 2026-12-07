@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_dd.hex_37.Def_MultiIssueMediation_Model
 -- name    : MultiIssueMediation_Model
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:18:01.280987+00:00
 -- url     : https://prove2.me/theorems/dd378557-2584-4cab-bff3-5924acdbe36d
 -- title:

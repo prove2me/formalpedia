@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_bf.hex_c6.Def_FRouting_RoutingStrategy
 -- name    : FRouting_RoutingStrategy
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T11:09:59.029511+00:00
 -- url     : https://prove2.me/theorems/bfc68c2f-a1d7-45c8-a846-bd1814ce329b
 -- title:

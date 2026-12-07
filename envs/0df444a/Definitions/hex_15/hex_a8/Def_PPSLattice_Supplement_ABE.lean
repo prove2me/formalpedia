@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_15.hex_a8.Def_PPSLattice_Supplement_ABE
 -- name    : PPSLattice_Supplement_ABE
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-18T08:17:18.557222+00:00
 -- url     : https://prove2.me/theorems/15a82172-0daa-41bd-bf82-71e9b5f88392
 -- title:

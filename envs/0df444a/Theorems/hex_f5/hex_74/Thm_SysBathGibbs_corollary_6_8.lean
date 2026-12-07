@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_f5.hex_74.Thm_SysBathGibbs_corollary_6_8
 -- name    : SysBathGibbs.corollary_6_8
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:37:02.211898+00:00
 -- url     : https://prove2.me/theorems/f574b8d5-76fc-49d8-b916-a36a83d13473
 -- title:

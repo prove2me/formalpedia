@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_80.hex_e2.Thm_TimeSpaceMA_lemma_A_5
 -- name    : TimeSpaceMA.lemma_A_5
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:57:29.308191+00:00
 -- url     : https://prove2.me/theorems/80e21bef-5451-4821-b113-178f63b3bb96
 -- title:

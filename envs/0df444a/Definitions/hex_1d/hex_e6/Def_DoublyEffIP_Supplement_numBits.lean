@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_1d.hex_e6.Def_DoublyEffIP_Supplement_numBits
 -- name    : DoublyEffIP_Supplement_numBits
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T01:35:07.797056+00:00
 -- url     : https://prove2.me/theorems/1de6ae0f-10a2-4a42-a6f8-0dca36b05d34
 -- title:

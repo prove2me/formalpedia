@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_f1.Thm_GlobalTheory_RowTransport_diag_one_mem
 -- name    : GlobalTheory.RowTransport.diag_one_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:00:53.774033+00:00
 -- url     : https://prove2.me/theorems/95f1bd61-409f-5e17-a511-a095bdd16684

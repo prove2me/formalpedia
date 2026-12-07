@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_53.Thm_GlobalTheory_CompHS_IsKS_val_eq_of_ksIso
 -- name    : GlobalTheory.CompHS.IsKS.val_eq_of_ksIso
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-05T23:27:46.413288+00:00
 -- url     : https://prove2.me/theorems/90535229-5a47-5c5a-beda-e153ea596536

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_2e.Thm_PositivityTheory_KCo_eq_locIdele
 -- name    : PositivityTheory.KCo.eq_locIdele
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:46:42.32054+00:00
 -- url     : https://prove2.me/theorems/142eb305-7eb8-5f08-9e44-1251d1f56c1a

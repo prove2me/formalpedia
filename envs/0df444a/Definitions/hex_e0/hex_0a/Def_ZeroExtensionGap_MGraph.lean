@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e0.hex_0a.Def_ZeroExtensionGap_MGraph
 -- name    : ZeroExtensionGap_MGraph
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T11:02:03.565098+00:00
 -- url     : https://prove2.me/theorems/e00a039f-fa46-4b83-895f-1ad40837cac9
 -- title:

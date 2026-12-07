@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_b6.hex_59.Thm_PathRecording_Supplement_theorem_5_9
 -- name    : PathRecording.Supplement.theorem_5_9
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T04:34:02.069231+00:00
 -- url     : https://prove2.me/theorems/b65931f1-9787-4620-8142-762d30c2aad7
 -- title:

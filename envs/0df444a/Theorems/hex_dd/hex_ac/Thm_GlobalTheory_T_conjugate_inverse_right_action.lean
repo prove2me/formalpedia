@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_ac.Thm_GlobalTheory_T_conjugate_inverse_right_action
 -- name    : GlobalTheory.T.conjugate_inverse_right_action
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:03:42.255507+00:00
 -- url     : https://prove2.me/theorems/ddac7d4a-89f0-5eaa-905e-8222ff01a650

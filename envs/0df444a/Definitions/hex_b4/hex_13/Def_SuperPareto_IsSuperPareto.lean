@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b4.hex_13.Def_SuperPareto_IsSuperPareto
 -- name    : SuperPareto_IsSuperPareto
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:15:16.490263+00:00
 -- url     : https://prove2.me/theorems/b4137b6f-fec1-4573-ab7d-bd4a4acbf5c8
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_5c.hex_f1.Thm_FDivToolkit_proposition_2
 -- name    : FDivToolkit.proposition_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:22:50.305735+00:00
 -- url     : https://prove2.me/theorems/5cf10852-5c2c-473a-8c0b-ea6ffdc8b3eb
 -- title:

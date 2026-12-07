@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b8.hex_9a.Def_RollingProbeQN_Convex_mOf
 -- name    : RollingProbeQN_Convex_mOf
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:19:41.252734+00:00
 -- url     : https://prove2.me/theorems/b89aa288-0a6b-42e2-b2da-3d798ecae59c
 -- title:

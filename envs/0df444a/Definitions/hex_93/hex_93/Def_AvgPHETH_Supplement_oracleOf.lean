@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_93.hex_93.Def_AvgPHETH_Supplement_oracleOf
 -- name    : AvgPHETH_Supplement_oracleOf
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-22T04:41:47.196515+00:00
 -- url     : https://prove2.me/theorems/93930be1-7d46-4494-a5b0-bcdfe1ce5d38
 -- title:

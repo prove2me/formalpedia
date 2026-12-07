@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_51.Thm_P2M_GlobalTheory_DoubledPlaneEmb_incM_transpose__580a5573f737
 -- name    : P2M_GlobalTheory_DoubledPlaneEmb_incM_transpose__580a5573f737
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:26:18.164956+00:00
 -- url     : https://prove2.me/theorems/04515ef0-e9aa-56c4-b287-c10052614a78

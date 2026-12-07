@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_b8.hex_a0.Thm_Chi2QEC_photonLoss_hamming_bound
 -- name    : Chi2QEC.photonLoss_hamming_bound
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:45:27.245139+00:00
 -- url     : https://prove2.me/theorems/b8a0e731-538c-42f2-86f9-c378128f0130
 -- title:

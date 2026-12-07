@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_3c.hex_65.Thm_OnlineDiscUniv_lemma_3_1
 -- name    : OnlineDiscUniv.lemma_3_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T23:15:53.51633+00:00
 -- url     : https://prove2.me/theorems/3c65e4a7-0b6e-44d7-9562-c54af82cc22b
 -- title:

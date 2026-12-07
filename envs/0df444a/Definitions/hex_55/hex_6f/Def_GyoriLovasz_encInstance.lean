@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_55.hex_6f.Def_GyoriLovasz_encInstance
 -- name    : GyoriLovasz_encInstance
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:50:45.968295+00:00
 -- url     : https://prove2.me/theorems/556f654d-db4b-4bff-9086-2e509fdbb295
 -- title:

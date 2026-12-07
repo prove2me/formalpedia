@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ca.hex_a6.Def_HeilmanMax3Cut_Karc
 -- name    : HeilmanMax3Cut_Karc
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:27:08.277211+00:00
 -- url     : https://prove2.me/theorems/caa67776-e85b-4331-baeb-4d2997606fef
 -- title:

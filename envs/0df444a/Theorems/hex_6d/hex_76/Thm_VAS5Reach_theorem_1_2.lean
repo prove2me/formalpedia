@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_6d.hex_76.Thm_VAS5Reach_theorem_1_2
 -- name    : VAS5Reach.theorem_1_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T22:27:31.587893+00:00
 -- url     : https://prove2.me/theorems/6d760d91-613c-40ca-8e97-de5e89271e78
 -- title:

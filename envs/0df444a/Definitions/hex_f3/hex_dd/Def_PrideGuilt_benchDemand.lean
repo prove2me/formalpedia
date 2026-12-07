@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f3.hex_dd.Def_PrideGuilt_benchDemand
 -- name    : PrideGuilt_benchDemand
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T18:54:45.959072+00:00
 -- url     : https://prove2.me/theorems/f3dd73ed-0c1c-418c-9084-90dabbae0485
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ce.hex_1b.Def_HousingRI_SamePref
 -- name    : HousingRI_SamePref
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:10:41.642074+00:00
 -- url     : https://prove2.me/theorems/ce1b1a7c-8dc6-4d04-8403-82bfaed5f972
 -- title:

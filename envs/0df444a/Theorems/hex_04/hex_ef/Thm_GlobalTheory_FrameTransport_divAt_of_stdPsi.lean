@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_ef.Thm_GlobalTheory_FrameTransport_divAt_of_stdPsi
 -- name    : GlobalTheory.FrameTransport.divAt_of_stdPsi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T01:57:55.13047+00:00
 -- url     : https://prove2.me/theorems/04ef8175-3f5a-5550-9492-206a5d1ac211

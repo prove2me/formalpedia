@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_71.hex_90.Def_SmoothedNash_Supplement_IsAlg4Trace
 -- name    : SmoothedNash_Supplement_IsAlg4Trace
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T23:05:39.619659+00:00
 -- url     : https://prove2.me/theorems/719003ed-f7da-4867-b443-e84d56b1a4ed
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_13.hex_6e.Def_PrivRobustStat_Machine
 -- name    : PrivRobustStat_Machine
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:48:16.109786+00:00
 -- url     : https://prove2.me/theorems/136eea66-ff32-468f-8f13-6866e0fa50d1
 -- title:

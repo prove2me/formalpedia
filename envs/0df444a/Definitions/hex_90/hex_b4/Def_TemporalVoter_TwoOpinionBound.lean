@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_90.hex_b4.Def_TemporalVoter_TwoOpinionBound
 -- name    : TemporalVoter_TwoOpinionBound
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:13:09.23456+00:00
 -- url     : https://prove2.me/theorems/90b4cd1d-2b89-4425-bdb6-4d2b850db7a8
 -- title:

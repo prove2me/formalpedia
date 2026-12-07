@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_53.hex_b1.Thm_PolySampIso_lemma_24
 -- name    : PolySampIso.lemma_24
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:28:20.386611+00:00
 -- url     : https://prove2.me/theorems/53b1513d-6fff-43ba-944d-4edc4e353429
 -- title:

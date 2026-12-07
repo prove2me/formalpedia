@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_b6.hex_61.Thm_MantriCVQ_Supplement_theorem_1_3
 -- name    : MantriCVQ.Supplement.theorem_1_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T09:07:37.122593+00:00
 -- url     : https://prove2.me/theorems/b661b026-a4a6-4530-aa68-3efc40365806
 -- title:

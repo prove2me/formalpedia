@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_9c.Thm_GlobalTheory_ChainTheta_chTh_ok_of_colIn
 -- name    : GlobalTheory.ChainTheta.chTh_ok_of_colIn
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T13:56:23.430482+00:00
 -- url     : https://prove2.me/theorems/e19ceb9a-c67c-5842-8fbc-ccd94ac1e0f6

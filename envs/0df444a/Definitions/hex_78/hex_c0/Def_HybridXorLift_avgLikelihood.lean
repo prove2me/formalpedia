@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_78.hex_c0.Def_HybridXorLift_avgLikelihood
 -- name    : HybridXorLift_avgLikelihood
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T12:18:45.376764+00:00
 -- url     : https://prove2.me/theorems/78c051ab-7736-4a73-b905-71a6c7837a1f
 -- title:

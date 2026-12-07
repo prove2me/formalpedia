@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_7e.hex_cb.Thm_SaglamGV_walkProb_eq
 -- name    : SaglamGV.walkProb_eq
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-12T06:50:32.417043+00:00
 -- url     : https://prove2.me/theorems/7ecb7b61-c0b2-41a9-9825-b542611c0a52
 -- title:

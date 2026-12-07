@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_5e.Thm_PositivityTheory_ThKF_A_archimedean_evaluation_vector
 -- name    : PositivityTheory.ThKF.A.archimedean_evaluation_vector
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:21:18.787487+00:00
 -- url     : https://prove2.me/theorems/e25ef92c-a35e-5ead-8dcf-0358dbca9d2e

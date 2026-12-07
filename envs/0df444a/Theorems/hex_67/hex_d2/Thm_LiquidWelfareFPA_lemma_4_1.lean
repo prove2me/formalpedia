@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_67.hex_d2.Thm_LiquidWelfareFPA_lemma_4_1
 -- name    : LiquidWelfareFPA.lemma_4_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T05:35:31.99224+00:00
 -- url     : https://prove2.me/theorems/67d216f1-afd7-4fe3-a32e-7c6210349478
 -- title:

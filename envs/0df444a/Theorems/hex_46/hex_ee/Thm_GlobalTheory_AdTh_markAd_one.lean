@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_ee.Thm_GlobalTheory_AdTh_markAd_one
 -- name    : GlobalTheory.AdTh.markAd_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:40:11.566678+00:00
 -- url     : https://prove2.me/theorems/46eeb515-cb0a-5d5b-a48e-5a3347fef809

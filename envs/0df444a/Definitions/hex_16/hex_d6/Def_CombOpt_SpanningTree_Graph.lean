@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_16.hex_d6.Def_CombOpt_SpanningTree_Graph
 -- name    : CombOpt_SpanningTree_Graph
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:00:20.848288+00:00
 -- url     : https://prove2.me/theorems/16d65806-0943-428c-90ff-eef4b91a8393
 -- title:

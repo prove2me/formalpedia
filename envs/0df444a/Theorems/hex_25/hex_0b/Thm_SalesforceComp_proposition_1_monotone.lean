@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_25.hex_0b.Thm_SalesforceComp_proposition_1_monotone
 -- name    : SalesforceComp.proposition_1_monotone
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:25:19.604432+00:00
 -- url     : https://prove2.me/theorems/250b8aaf-6b01-41bf-8af4-7966c590a000
 -- title:

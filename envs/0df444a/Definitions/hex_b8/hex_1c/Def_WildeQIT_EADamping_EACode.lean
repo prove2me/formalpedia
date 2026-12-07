@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b8.hex_1c.Def_WildeQIT_EADamping_EACode
 -- name    : WildeQIT_EADamping_EACode
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T18:37:12.117513+00:00
 -- url     : https://prove2.me/theorems/b81c4b9a-17c7-4a56-aab9-da0c6ce43f60
 -- title:

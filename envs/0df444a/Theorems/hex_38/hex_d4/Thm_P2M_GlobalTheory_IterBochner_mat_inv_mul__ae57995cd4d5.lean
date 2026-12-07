@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_d4.Thm_P2M_GlobalTheory_IterBochner_mat_inv_mul__ae57995cd4d5
 -- name    : P2M_GlobalTheory_IterBochner_mat_inv_mul__ae57995cd4d5
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:28:03.427477+00:00
 -- url     : https://prove2.me/theorems/38d46a3d-e21b-5988-9d53-adef989f03c0

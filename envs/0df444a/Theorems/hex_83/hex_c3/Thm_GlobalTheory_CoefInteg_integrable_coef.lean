@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_c3.Thm_GlobalTheory_CoefInteg_integrable_coef
 -- name    : GlobalTheory.CoefInteg.integrable_coef
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:23:37.810786+00:00
 -- url     : https://prove2.me/theorems/83c34eed-9b3b-5293-83f4-4b70d7f9741e

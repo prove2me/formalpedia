@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_04.hex_c9.Thm_GraphonCheeger_theorem_4_33
 -- name    : GraphonCheeger.theorem_4_33
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T05:01:51.630613+00:00
 -- url     : https://prove2.me/theorems/04c9bf4c-57d2-460b-9a4c-9da5ffe69faa
 -- title:

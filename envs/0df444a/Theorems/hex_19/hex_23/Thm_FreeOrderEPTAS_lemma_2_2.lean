@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_19.hex_23.Thm_FreeOrderEPTAS_lemma_2_2
 -- name    : FreeOrderEPTAS.lemma_2_2
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:26:06.067099+00:00
 -- url     : https://prove2.me/theorems/1923aba9-5b00-488d-b64e-95d3f7c1ea82
 -- title:

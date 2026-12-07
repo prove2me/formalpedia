@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_81.hex_22.Thm_MaxCompForest_theorem_2_4
 -- name    : MaxCompForest.theorem_2_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T06:38:01.154586+00:00
 -- url     : https://prove2.me/theorems/812296ff-5234-4028-8098-9fca1c1d04d8
 -- title:

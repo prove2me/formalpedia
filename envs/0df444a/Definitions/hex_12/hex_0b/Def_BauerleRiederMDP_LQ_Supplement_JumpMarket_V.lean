@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_12.hex_0b.Def_BauerleRiederMDP_LQ_Supplement_JumpMarket_V
 -- name    : BauerleRiederMDP_LQ_Supplement_JumpMarket_V
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-26T23:18:43.224004+00:00
 -- url     : https://prove2.me/theorems/120b7e65-6aad-458e-9136-bf24e8997f87
 -- title:

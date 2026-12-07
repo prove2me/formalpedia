@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_cd.hex_ec.Thm_LearnCollude_eq_18
 -- name    : LearnCollude.eq_18
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T14:05:14.015673+00:00
 -- url     : https://prove2.me/theorems/cdec8b98-610d-4c50-af14-c341e58903c3
 -- title:

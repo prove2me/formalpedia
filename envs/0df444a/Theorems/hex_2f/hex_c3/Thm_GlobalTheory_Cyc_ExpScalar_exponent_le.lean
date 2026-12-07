@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_c3.Thm_GlobalTheory_Cyc_ExpScalar_exponent_le
 -- name    : GlobalTheory.Cyc.ExpScalar.exponent_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:28:43.422013+00:00
 -- url     : https://prove2.me/theorems/2fc3f80e-3030-516f-b6ed-35369a618b76

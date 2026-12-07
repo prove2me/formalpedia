@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_8d.hex_2e.Def_ReplicableDecisions_Supplement_compressedExperiment
 -- name    : ReplicableDecisions_Supplement_compressedExperiment
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T02:04:19.821734+00:00
 -- url     : https://prove2.me/theorems/8d2e7a98-967a-4bfd-a7f0-772d6a77fc94
 -- title:

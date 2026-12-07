@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_94.hex_84.Def_LearnCollude_Assumption1
 -- name    : LearnCollude_Assumption1
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T14:03:19.036847+00:00
 -- url     : https://prove2.me/theorems/948432e4-1aa3-4bc6-ab16-19150f0eacfc
 -- title:

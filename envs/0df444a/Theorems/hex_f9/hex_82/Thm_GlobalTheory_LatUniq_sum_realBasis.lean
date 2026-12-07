@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_82.Thm_GlobalTheory_LatUniq_sum_realBasis
 -- name    : GlobalTheory.LatUniq.sum_realBasis
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:44:54.53427+00:00
 -- url     : https://prove2.me/theorems/f98272c2-a82a-5b25-b97d-80906e60813d

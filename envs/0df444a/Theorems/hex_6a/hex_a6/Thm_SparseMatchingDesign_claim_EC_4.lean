@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_6a.hex_a6.Thm_SparseMatchingDesign_claim_EC_4
 -- name    : SparseMatchingDesign.claim_EC_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:17:47.141417+00:00
 -- url     : https://prove2.me/theorems/6aa6d286-ce23-48d0-b9e7-522f5868b134
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b2.hex_17.Def_FourierRankQLB_POVM
 -- name    : FourierRankQLB_POVM
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T00:38:14.412611+00:00
 -- url     : https://prove2.me/theorems/b217ead2-b8e4-4dd7-98b9-8576e4e1a758
 -- title:

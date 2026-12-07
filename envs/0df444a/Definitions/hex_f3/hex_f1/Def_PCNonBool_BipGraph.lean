@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f3.hex_f1.Def_PCNonBool_BipGraph
 -- name    : PCNonBool_BipGraph
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T11:26:59.573203+00:00
 -- url     : https://prove2.me/theorems/f3f1a40c-370e-40fc-9b59-a67da4e4c3da
 -- title:

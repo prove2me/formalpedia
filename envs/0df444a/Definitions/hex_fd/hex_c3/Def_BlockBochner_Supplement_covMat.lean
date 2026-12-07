@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_fd.hex_c3.Def_BlockBochner_Supplement_covMat
 -- name    : BlockBochner_Supplement_covMat
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T08:31:27.835369+00:00
 -- url     : https://prove2.me/theorems/fdc386c9-07b7-4a35-89b0-7b61e4703e0f
 -- title:

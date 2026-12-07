@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_16.Thm_GlobalTheory_Core_Rk_Exh_Model_hypotheses
 -- name    : GlobalTheory.Core.Rk.Exh.Model.hypotheses
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:39:20.117284+00:00
 -- url     : https://prove2.me/theorems/5a160c61-6c01-5f4c-a568-ab748759917f

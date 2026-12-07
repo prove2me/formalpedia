@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_8a.hex_69.Def_BayesBAI_simpleRegret
 -- name    : BayesBAI_simpleRegret
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T07:58:02.303313+00:00
 -- url     : https://prove2.me/theorems/8a6989ed-6f2f-4b22-9303-26f9a40590b5
 -- title:

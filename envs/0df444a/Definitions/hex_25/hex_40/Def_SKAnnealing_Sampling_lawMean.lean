@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_25.hex_40.Def_SKAnnealing_Sampling_lawMean
 -- name    : SKAnnealing_Sampling_lawMean
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:14:40.745471+00:00
 -- url     : https://prove2.me/theorems/25404eac-d0c1-46d2-8d08-e55fad0645ae
 -- title:

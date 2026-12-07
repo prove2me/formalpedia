@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_da.hex_f6.Thm_QuadPTFLearn_fact_8_5
 -- name    : QuadPTFLearn.fact_8_5
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T03:22:46.00381+00:00
 -- url     : https://prove2.me/theorems/daf6a5af-e3c1-410a-aa42-720c438a28c1
 -- title:

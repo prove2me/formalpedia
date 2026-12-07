@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7d.hex_df.Def_CombOpt_TotalUnimodularity_IsMinimalNonemptyFace
 -- name    : CombOpt_TotalUnimodularity_IsMinimalNonemptyFace
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:04:53.291471+00:00
 -- url     : https://prove2.me/theorems/7ddf1e13-7b2d-4cf6-a736-8912b34f73e1
 -- title:

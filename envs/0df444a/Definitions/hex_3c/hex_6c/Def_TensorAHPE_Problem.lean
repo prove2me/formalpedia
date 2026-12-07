@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3c.hex_6c.Def_TensorAHPE_Problem
 -- name    : TensorAHPE_Problem
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:26:01.523934+00:00
 -- url     : https://prove2.me/theorems/3c6cbce9-8367-4594-a270-ded130769fc0
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_7b.Thm_GlobalTheory_UAut_Model_isSqInt_of_bounded
 -- name    : GlobalTheory.UAut.Model.isSqInt_of_bounded
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:39:53.965064+00:00
 -- url     : https://prove2.me/theorems/b87b1c6b-d6d7-5587-8bc4-5d5d6a9c5107

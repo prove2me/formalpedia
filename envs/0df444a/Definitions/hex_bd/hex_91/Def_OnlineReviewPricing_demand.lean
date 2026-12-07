@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_bd.hex_91.Def_OnlineReviewPricing_demand
 -- name    : OnlineReviewPricing_demand
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T04:26:32.201184+00:00
 -- url     : https://prove2.me/theorems/bd9159c3-cee7-47a9-9a54-9aac594c8be2
 -- title:

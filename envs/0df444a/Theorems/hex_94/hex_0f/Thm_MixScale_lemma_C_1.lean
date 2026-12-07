@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_94.hex_0f.Thm_MixScale_lemma_C_1
 -- name    : MixScale.lemma_C_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:10:16.824135+00:00
 -- url     : https://prove2.me/theorems/940fb3e4-dc42-4602-8c19-44c8c313067c
 -- title:

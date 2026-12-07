@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_d7.hex_01.Thm_LowRankMEG_theorem_5_invariants
 -- name    : LowRankMEG.theorem_5_invariants
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:53:18.352155+00:00
 -- url     : https://prove2.me/theorems/d701336d-5bb0-4b52-871c-ade530f8b998
 -- title:

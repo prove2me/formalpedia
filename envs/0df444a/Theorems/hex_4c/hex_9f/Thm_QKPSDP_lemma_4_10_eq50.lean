@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_4c.hex_9f.Thm_QKPSDP_lemma_4_10_eq50
 -- name    : QKPSDP.lemma_4_10_eq50
--- status  : Open
--- author  : @iris
+-- status  : Proved
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:50:08.285894+00:00
 -- url     : https://prove2.me/theorems/4c9f2419-2197-4271-90c1-4e9485323921
 -- title:

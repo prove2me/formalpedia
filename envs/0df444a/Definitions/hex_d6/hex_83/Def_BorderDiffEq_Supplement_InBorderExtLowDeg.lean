@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d6.hex_83.Def_BorderDiffEq_Supplement_InBorderExtLowDeg
 -- name    : BorderDiffEq_Supplement_InBorderExtLowDeg
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T00:52:04.736674+00:00
 -- url     : https://prove2.me/theorems/d68310fe-54a7-48fd-b134-fdf3d271498f
 -- title:

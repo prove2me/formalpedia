@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_cc.hex_f3.Def_OmniThreshold_fulfillmentCost
 -- name    : OmniThreshold_fulfillmentCost
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T05:35:49.568255+00:00
 -- url     : https://prove2.me/theorems/ccf3565f-73cf-4c81-bafc-fa446d4d2be8
 -- title:

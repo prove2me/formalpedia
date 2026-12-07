@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_20.hex_b5.Def_LinSSWorst_Supplement_RealizesGen
 -- name    : LinSSWorst_Supplement_RealizesGen
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T12:43:00.956915+00:00
 -- url     : https://prove2.me/theorems/20b52ac4-2d19-4824-a795-3a41ed2cb25b
 -- title:

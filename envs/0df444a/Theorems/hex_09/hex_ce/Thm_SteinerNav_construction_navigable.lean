@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_09.hex_ce.Thm_SteinerNav_construction_navigable
 -- name    : SteinerNav.construction_navigable
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:47:32.560805+00:00
 -- url     : https://prove2.me/theorems/09cee49c-1f06-4413-96b7-1dec10d519f1
 -- title:

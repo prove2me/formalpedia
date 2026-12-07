@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_e6.hex_31.Thm_FairKMeans_Supplement_theorem_7
 -- name    : FairKMeans.Supplement.theorem_7
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T03:03:09.710758+00:00
 -- url     : https://prove2.me/theorems/e6310dc4-bc03-45bb-be11-8cb8b21af90d
 -- title:

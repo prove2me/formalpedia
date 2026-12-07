@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_6b.hex_85.Thm_SkipListConc_theorem_C
 -- name    : SkipListConc.theorem_C
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T12:53:52.816794+00:00
 -- url     : https://prove2.me/theorems/6b856755-12ee-492f-bfe3-52d912ae6ed9
 -- title:

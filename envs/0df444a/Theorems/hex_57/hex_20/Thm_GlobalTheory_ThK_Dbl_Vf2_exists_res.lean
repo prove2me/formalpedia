@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_20.Thm_GlobalTheory_ThK_Dbl_Vf2_exists_res
 -- name    : GlobalTheory.ThK.Dbl.Vf2.exists_res
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:19:01.751603+00:00
 -- url     : https://prove2.me/theorems/5720435d-1c17-5d86-a52d-8cc02d3dc911

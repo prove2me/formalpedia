@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_53.hex_3b.Thm_ThinShellSampling_theorem_1_4
 -- name    : ThinShellSampling.theorem_1_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T04:46:20.078717+00:00
 -- url     : https://prove2.me/theorems/533bfa7b-cf62-4099-a7f4-59d8fc0cae4c
 -- title:

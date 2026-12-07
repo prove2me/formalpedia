@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f6.hex_94.Def_MultimodularDocks_Feasible
 -- name    : MultimodularDocks_Feasible
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:35:40.706231+00:00
 -- url     : https://prove2.me/theorems/f6948136-2846-4893-b4a3-0487a924221d
 -- title:

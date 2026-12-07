@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_79.hex_6d.Thm_DivQuotient_proposition_1
 -- name    : DivQuotient.proposition_1
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T07:54:14.734284+00:00
 -- url     : https://prove2.me/theorems/796d3049-486a-404a-acc2-f78a3b4307f0
 -- title:

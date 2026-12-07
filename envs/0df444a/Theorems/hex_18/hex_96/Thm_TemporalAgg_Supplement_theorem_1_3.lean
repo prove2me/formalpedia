@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_18.hex_96.Thm_TemporalAgg_Supplement_theorem_1_3
 -- name    : TemporalAgg.Supplement.theorem_1_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T06:19:07.67756+00:00
 -- url     : https://prove2.me/theorems/18965a81-3cf8-439f-83eb-7ce8096e7314
 -- title:

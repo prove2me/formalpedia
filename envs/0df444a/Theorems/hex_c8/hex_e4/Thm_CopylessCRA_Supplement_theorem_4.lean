@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c8.hex_e4.Thm_CopylessCRA_Supplement_theorem_4
 -- name    : CopylessCRA.Supplement.theorem_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-17T02:59:21.025369+00:00
 -- url     : https://prove2.me/theorems/c8e46ac4-01ed-4b35-bbde-fc10771d3c95
 -- title:

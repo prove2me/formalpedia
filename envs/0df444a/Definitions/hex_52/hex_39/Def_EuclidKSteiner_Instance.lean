@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_52.hex_39.Def_EuclidKSteiner_Instance
 -- name    : EuclidKSteiner_Instance
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:14:53.246689+00:00
 -- url     : https://prove2.me/theorems/5239e62d-9293-4826-b631-4050fc7601f0
 -- title:

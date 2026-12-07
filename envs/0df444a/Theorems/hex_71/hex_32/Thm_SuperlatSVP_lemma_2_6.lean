@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_71.hex_32.Thm_SuperlatSVP_lemma_2_6
 -- name    : SuperlatSVP.lemma_2_6
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T21:45:51.948632+00:00
 -- url     : https://prove2.me/theorems/7132d7c1-0953-4f15-a007-933d76d54e05
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ce.hex_e6.Def_EulerSparsify_RatGraphU
 -- name    : EulerSparsify_RatGraphU
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:32:47.539267+00:00
 -- url     : https://prove2.me/theorems/cee6dac1-1518-421c-932f-f082de9932b9
 -- title:

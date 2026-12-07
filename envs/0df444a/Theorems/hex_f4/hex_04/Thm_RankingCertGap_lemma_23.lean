@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_f4.hex_04.Thm_RankingCertGap_lemma_23
 -- name    : RankingCertGap.lemma_23
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:52:40.079242+00:00
 -- url     : https://prove2.me/theorems/f404ec71-1924-4c35-b270-0f6996ec4200
 -- title:

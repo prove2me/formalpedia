@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_87.hex_99.Def_RobustFcstAgg_gaussInst
 -- name    : RobustFcstAgg_gaussInst
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:45:06.922999+00:00
 -- url     : https://prove2.me/theorems/8799aa0c-db9f-4f5f-9c85-13a94d6e682f
 -- title:

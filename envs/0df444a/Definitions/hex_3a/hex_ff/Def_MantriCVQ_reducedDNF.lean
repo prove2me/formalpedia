@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3a.hex_ff.Def_MantriCVQ_reducedDNF
 -- name    : MantriCVQ_reducedDNF
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T11:13:42.589629+00:00
 -- url     : https://prove2.me/theorems/3aff995d-8aa3-40a2-95a9-10ec18a063dc
 -- title:

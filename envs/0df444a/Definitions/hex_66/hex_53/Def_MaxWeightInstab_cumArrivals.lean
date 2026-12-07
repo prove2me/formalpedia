@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_66.hex_53.Def_MaxWeightInstab_cumArrivals
 -- name    : MaxWeightInstab_cumArrivals
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:17:56.194987+00:00
 -- url     : https://prove2.me/theorems/6653161e-9d17-4b8e-b32e-8b426f9eaf54
 -- title:

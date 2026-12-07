@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_7c.Thm_ReciprocityTheory_DiscreteGroups_LocalClassField_IsRecip_mem_subG_iff
 -- name    : ReciprocityTheory.DiscreteGroups.LocalClassField.IsRecip.mem_subG_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T00:36:11.611612+00:00
 -- url     : https://prove2.me/theorems/e77c31b1-5744-5ea5-9cd0-917716e8c84e

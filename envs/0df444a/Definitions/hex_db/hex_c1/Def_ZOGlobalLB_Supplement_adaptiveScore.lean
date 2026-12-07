@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_db.hex_c1.Def_ZOGlobalLB_Supplement_adaptiveScore
 -- name    : ZOGlobalLB_Supplement_adaptiveScore
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-17T01:49:56.292246+00:00
 -- url     : https://prove2.me/theorems/dbc132fd-da76-4c38-864c-dd7d95042919
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_92.hex_8c.Thm_LeGallBrownianMap_theorem_2_3
 -- name    : LeGallBrownianMap.theorem_2_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:44:36.42828+00:00
 -- url     : https://prove2.me/theorems/928c8bb4-81f3-486d-9ff7-14d95769b0bc
 -- title:

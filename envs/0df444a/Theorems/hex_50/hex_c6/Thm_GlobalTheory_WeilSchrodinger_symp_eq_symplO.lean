@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_c6.Thm_GlobalTheory_WeilSchrodinger_symp_eq_symplO
 -- name    : GlobalTheory.WeilSchrodinger.symp_eq_symplO
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-05T20:56:26.418159+00:00
 -- url     : https://prove2.me/theorems/50c6e81b-18b4-54ee-84ce-5ee2383903fc

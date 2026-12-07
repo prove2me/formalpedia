@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_cc.hex_92.Thm_SubmodMFG_Supplement_remark_7_6
 -- name    : SubmodMFG.Supplement.remark_7_6
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-27T01:28:42.464194+00:00
 -- url     : https://prove2.me/theorems/cc929c10-3cf8-43fb-8ef8-a4cc150709cd
 -- title:

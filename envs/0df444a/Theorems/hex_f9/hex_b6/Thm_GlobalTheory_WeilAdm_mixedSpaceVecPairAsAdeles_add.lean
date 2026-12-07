@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_b6.Thm_GlobalTheory_WeilAdm_mixedSpaceVecPairAsAdeles_add
 -- name    : GlobalTheory.WeilAdm.mixedSpaceVecPairAsAdeles_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:22:03.081657+00:00
 -- url     : https://prove2.me/theorems/f9b68d99-2d4d-5e6f-a481-73bf4cafbe3d

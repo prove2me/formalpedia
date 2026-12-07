@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a3.hex_9a.Def_StochAutoreg_Supplement_tailBits
 -- name    : StochAutoreg_Supplement_tailBits
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T03:17:42.89061+00:00
 -- url     : https://prove2.me/theorems/a39a663a-e059-46bb-ab3f-b565b839d301
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_df.hex_6d.Thm_WildeQIT_Packing_eq_16_109
 -- name    : WildeQIT.Packing.eq_16_109
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T17:56:25.752755+00:00
 -- url     : https://prove2.me/theorems/df6df21d-0b0d-436d-9795-2c92a8d080e6
 -- title:

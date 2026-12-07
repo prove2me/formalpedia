@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a4.hex_a1.Def_ShamirLLR_nilSmooth
 -- name    : ShamirLLR_nilSmooth
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T08:26:29.408337+00:00
 -- url     : https://prove2.me/theorems/a4a1baed-cf72-4296-89a3-1a65f20cadf2
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_be.hex_5e.Def_SqrtQueries_clockOp
 -- name    : SqrtQueries_clockOp
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T13:29:04.987772+00:00
 -- url     : https://prove2.me/theorems/be5e1ef6-d828-4f73-bc28-d5abcf76698f
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_58.hex_bd.Thm_HypClass1_theorem_8_2
 -- name    : HypClass1.theorem_8_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T07:30:45.581209+00:00
 -- url     : https://prove2.me/theorems/58bd4f5e-d200-4b61-9974-cf9879ab47d5
 -- title:

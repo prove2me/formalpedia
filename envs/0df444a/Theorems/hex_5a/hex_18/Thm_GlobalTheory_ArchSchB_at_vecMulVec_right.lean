@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_18.Thm_GlobalTheory_ArchSchB_at_vecMulVec_right
 -- name    : GlobalTheory.ArchSchB.at_vecMulVec_right
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:23:16.815566+00:00
 -- url     : https://prove2.me/theorems/5a1866bd-12be-55fe-9a4d-d462924ad9f5

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_83.hex_f6.Def_SharpConsist_psi
 -- name    : SharpConsist_psi
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T12:11:52.014059+00:00
 -- url     : https://prove2.me/theorems/83f6b59d-d7b5-4804-8ced-4998ea75dc5c
 -- title:

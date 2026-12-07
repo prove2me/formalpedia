@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_e3.Thm_GlobalTheory_SplitCorr_absNorm_conjPl
 -- name    : GlobalTheory.SplitCorr.absNorm_conjPl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:02:59.535139+00:00
 -- url     : https://prove2.me/theorems/12e374e8-c01d-5da3-b2a2-f3e26ab6fe16

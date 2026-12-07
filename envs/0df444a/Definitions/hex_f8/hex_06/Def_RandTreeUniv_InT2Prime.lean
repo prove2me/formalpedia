@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f8.hex_06.Def_RandTreeUniv_InT2Prime
 -- name    : RandTreeUniv_InT2Prime
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T23:13:02.373193+00:00
 -- url     : https://prove2.me/theorems/f8068548-d8d7-4b1b-87c1-ebacf9d33cf3
 -- title:

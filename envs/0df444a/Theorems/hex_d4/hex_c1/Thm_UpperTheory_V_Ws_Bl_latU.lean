@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_c1.Thm_UpperTheory_V_Ws_Bl_latU
 -- name    : UpperTheory.V.Ws.Bl.latU
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:37:30.773969+00:00
 -- url     : https://prove2.me/theorems/d4c13c43-2908-510e-8faf-97b1601f2b2f

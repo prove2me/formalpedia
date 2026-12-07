@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d0.hex_79.Def_SmoothedNash_Supplement_initDir
 -- name    : SmoothedNash_Supplement_initDir
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T23:04:58.255859+00:00
 -- url     : https://prove2.me/theorems/d079b1a1-9c53-4966-8f47-4521c11a6812
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e6.hex_8f.Def_SpedalieriQHT_hoeffdingP
 -- name    : SpedalieriQHT_hoeffdingP
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:47:50.362622+00:00
 -- url     : https://prove2.me/theorems/e68fbc3a-136e-4c6d-a201-1d27d9ac5bfc
 -- title:

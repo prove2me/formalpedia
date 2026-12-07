@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_7f.Thm_GlobalTheory_RayInFrac_span_inf_span
 -- name    : GlobalTheory.RayInFrac.span_inf_span
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:55:38.075477+00:00
 -- url     : https://prove2.me/theorems/287fe3b6-fced-5ae3-941e-74ce8982d617

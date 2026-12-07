@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_51.hex_21.Def_FasterSFM_BlockDAG
 -- name    : FasterSFM_BlockDAG
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:33:53.978415+00:00
 -- url     : https://prove2.me/theorems/51218c27-a019-469d-b45c-a3d643d43d46
 -- title:

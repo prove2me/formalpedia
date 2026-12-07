@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_8a.hex_01.Def_CompNonlocal_decDir
 -- name    : CompNonlocal_decDir
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:42:02.224924+00:00
 -- url     : https://prove2.me/theorems/8a01a1f4-af5c-49d2-85b7-d1be850cc7e3
 -- title:

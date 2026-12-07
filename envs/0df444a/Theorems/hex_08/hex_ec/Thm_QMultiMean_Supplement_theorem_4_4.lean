@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_08.hex_ec.Thm_QMultiMean_Supplement_theorem_4_4
 -- name    : QMultiMean.Supplement.theorem_4_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T04:16:37.931873+00:00
 -- url     : https://prove2.me/theorems/08ec9db9-a77c-4cc6-944d-913bcd770247
 -- title:

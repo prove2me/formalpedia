@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_a0.hex_1b.Thm_CombOpt_TJoin_cut_parity
 -- name    : CombOpt.TJoin.cut_parity
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:06:50.021983+00:00
 -- url     : https://prove2.me/theorems/a01b0064-cc16-463d-9dc8-31c62df7b9e6
 -- title:

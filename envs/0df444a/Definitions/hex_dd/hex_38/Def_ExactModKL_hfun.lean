@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_dd.hex_38.Def_ExactModKL_hfun
 -- name    : ExactModKL_hfun
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T07:56:01.056104+00:00
 -- url     : https://prove2.me/theorems/dd38799e-4a46-48cc-83d6-57cef8068b96
 -- title:

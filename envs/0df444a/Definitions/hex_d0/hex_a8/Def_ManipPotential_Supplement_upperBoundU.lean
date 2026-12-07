@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d0.hex_a8.Def_ManipPotential_Supplement_upperBoundU
 -- name    : ManipPotential_Supplement_upperBoundU
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T01:01:28.482195+00:00
 -- url     : https://prove2.me/theorems/d0a89be1-fc08-4ab5-8a68-2f0cf9f17e4b
 -- title:

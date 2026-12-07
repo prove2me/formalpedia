@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_82.hex_fc.Thm_CubeSampling_lemma_4_3
 -- name    : CubeSampling.lemma_4_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T12:19:00.571359+00:00
 -- url     : https://prove2.me/theorems/82fc69a6-34cf-435f-a63e-6874b8960178
 -- title:

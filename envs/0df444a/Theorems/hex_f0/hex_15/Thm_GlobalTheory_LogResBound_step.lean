@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_15.Thm_GlobalTheory_LogResBound_step
 -- name    : GlobalTheory.LogResBound.step
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:45:14.950723+00:00
 -- url     : https://prove2.me/theorems/f0156cba-91e5-540d-934d-ca9c25361640

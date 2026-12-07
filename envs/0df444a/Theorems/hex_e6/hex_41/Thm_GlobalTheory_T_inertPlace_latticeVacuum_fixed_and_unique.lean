@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_41.Thm_GlobalTheory_T_inertPlace_latticeVacuum_fixed_and_unique
 -- name    : GlobalTheory.T.inertPlace_latticeVacuum_fixed_and_unique
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T06:16:07.326114+00:00
 -- url     : https://prove2.me/theorems/e64170a4-e6ff-52e7-8dae-8ac2ef5e7acd

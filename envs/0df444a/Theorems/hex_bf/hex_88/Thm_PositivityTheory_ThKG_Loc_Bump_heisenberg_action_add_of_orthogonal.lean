@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_88.Thm_PositivityTheory_ThKG_Loc_Bump_heisenberg_action_add_of_orthogonal
 -- name    : PositivityTheory.ThKG.Loc.Bump.heisenberg_action_add_of_orthogonal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:19:40.707475+00:00
 -- url     : https://prove2.me/theorems/bf888064-f210-5166-8418-214cf19f79fa

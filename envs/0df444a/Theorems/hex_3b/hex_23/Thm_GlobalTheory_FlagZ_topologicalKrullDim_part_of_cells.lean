@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_23.Thm_GlobalTheory_FlagZ_topologicalKrullDim_part_of_cells
 -- name    : GlobalTheory.FlagZ.topologicalKrullDim_part_of_cells
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:35:52.310042+00:00
 -- url     : https://prove2.me/theorems/3b23c3b7-a287-513d-bc22-796887a6501a

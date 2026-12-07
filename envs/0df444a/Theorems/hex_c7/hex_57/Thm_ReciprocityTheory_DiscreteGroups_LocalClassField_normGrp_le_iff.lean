@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_57.Thm_ReciprocityTheory_DiscreteGroups_LocalClassField_normGrp_le_iff
 -- name    : ReciprocityTheory.DiscreteGroups.LocalClassField.normGrp_le_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:35:25.587706+00:00
 -- url     : https://prove2.me/theorems/c757bc80-7b16-5ad8-93b0-4d8a8e82794a

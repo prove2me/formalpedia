@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_39.hex_c2.Thm_WeightedCoordGames_theorem_3
 -- name    : WeightedCoordGames.theorem_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:25:44.979555+00:00
 -- url     : https://prove2.me/theorems/39c26c11-1c02-455d-ab7b-1f0740f06021
 -- title:

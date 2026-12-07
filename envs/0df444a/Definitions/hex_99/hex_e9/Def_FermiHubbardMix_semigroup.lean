@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_99.hex_e9.Def_FermiHubbardMix_semigroup
 -- name    : FermiHubbardMix_semigroup
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:30:37.885033+00:00
 -- url     : https://prove2.me/theorems/99e9ac52-b68e-4d2a-a4fb-61b2130a9fb0
 -- title:

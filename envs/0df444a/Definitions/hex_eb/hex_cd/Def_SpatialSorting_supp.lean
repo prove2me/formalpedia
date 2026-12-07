@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_eb.hex_cd.Def_SpatialSorting_supp
 -- name    : SpatialSorting_supp
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:40:51.543726+00:00
 -- url     : https://prove2.me/theorems/ebcdf1b9-070c-4a67-802e-2b39691ffb13
 -- title:

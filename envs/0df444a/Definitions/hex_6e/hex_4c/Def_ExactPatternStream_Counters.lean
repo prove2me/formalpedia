@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_6e.hex_4c.Def_ExactPatternStream_Counters
 -- name    : ExactPatternStream_Counters
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T11:02:17.535293+00:00
 -- url     : https://prove2.me/theorems/6e4cb6fd-08e3-4157-a059-42f66f5444fb
 -- title:

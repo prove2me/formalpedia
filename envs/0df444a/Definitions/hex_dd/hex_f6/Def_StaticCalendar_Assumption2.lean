@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_dd.hex_f6.Def_StaticCalendar_Assumption2
 -- name    : StaticCalendar_Assumption2
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T04:25:51.70839+00:00
 -- url     : https://prove2.me/theorems/ddf6b366-3895-4683-82d6-9b5b76833a26
 -- title:

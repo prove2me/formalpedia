@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f6.hex_e7.Def_DRAllocCV_IsFavoredAgentTypeII
 -- name    : DRAllocCV_IsFavoredAgentTypeII
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:12:49.956005+00:00
 -- url     : https://prove2.me/theorems/f6e7d763-6e92-4a1f-88d8-7d5b0faafb01
 -- title:

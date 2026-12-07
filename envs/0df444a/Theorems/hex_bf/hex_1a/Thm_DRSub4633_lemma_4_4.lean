@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_bf.hex_1a.Thm_DRSub4633_lemma_4_4
 -- name    : DRSub4633.lemma_4_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T23:57:48.089788+00:00
 -- url     : https://prove2.me/theorems/bf1a2a99-17e5-4df0-b92a-4d46072a07aa
 -- title:

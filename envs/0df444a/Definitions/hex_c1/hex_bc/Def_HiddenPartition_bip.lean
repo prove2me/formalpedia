@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c1.hex_bc.Def_HiddenPartition_bip
 -- name    : HiddenPartition_bip
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T11:26:30.718297+00:00
 -- url     : https://prove2.me/theorems/c1bceddc-7fc6-4b5c-8424-417dd1271320
 -- title:

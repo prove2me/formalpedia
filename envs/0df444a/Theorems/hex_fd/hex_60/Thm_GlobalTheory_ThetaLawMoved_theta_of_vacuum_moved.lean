@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_60.Thm_GlobalTheory_ThetaLawMoved_theta_of_vacuum_moved
 -- name    : GlobalTheory.ThetaLawMoved.theta_of_vacuum_moved
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-05T23:10:26.06048+00:00
 -- url     : https://prove2.me/theorems/fd603fa2-33cc-5774-a3b5-17616cf59ffb

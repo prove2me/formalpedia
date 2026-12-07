@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_7a.Thm_GlobalTheory_RawLiftTrans_norm_integral_star_mul_sq_le
 -- name    : GlobalTheory.RawLiftTrans.norm_integral_star_mul_sq_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:54:07.436658+00:00
 -- url     : https://prove2.me/theorems/677aa6cd-3918-5d89-857e-dbfb0a2a89a5

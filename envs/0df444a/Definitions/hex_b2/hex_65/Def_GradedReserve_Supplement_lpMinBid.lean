@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b2.hex_65.Def_GradedReserve_Supplement_lpMinBid
 -- name    : GradedReserve_Supplement_lpMinBid
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T03:42:57.5993+00:00
 -- url     : https://prove2.me/theorems/b265407a-f078-47df-8c2a-d83dd5b8a21c
 -- title:

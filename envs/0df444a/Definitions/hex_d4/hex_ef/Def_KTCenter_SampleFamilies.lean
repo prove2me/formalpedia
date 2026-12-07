@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d4.hex_ef.Def_KTCenter_SampleFamilies
 -- name    : KTCenter_SampleFamilies
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T11:29:51.632184+00:00
 -- url     : https://prove2.me/theorems/d4ef67bb-08dd-4dc8-9724-e4e06ae51e20
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e7.hex_d8.Def_BeliefDominance_Problem
 -- name    : BeliefDominance_Problem
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T04:24:56.967485+00:00
 -- url     : https://prove2.me/theorems/e7d8f3f5-5a0d-4bda-9380-a44f0a204e4a
 -- title:

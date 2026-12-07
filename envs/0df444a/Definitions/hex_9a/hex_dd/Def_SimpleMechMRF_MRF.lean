@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9a.hex_dd.Def_SimpleMechMRF_MRF
 -- name    : SimpleMechMRF_MRF
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:12:18.312042+00:00
 -- url     : https://prove2.me/theorems/9add1e1d-cd84-4508-b1b5-8412d0a72beb
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_85.Thm_GlobalTheory_T_holomorphic_discrete_series_models_unitarily_equivalent
 -- name    : GlobalTheory.T.holomorphic_discrete_series_models_unitarily_equivalent
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:06:01.765601+00:00
 -- url     : https://prove2.me/theorems/5785bb33-fc83-554c-82f7-0c2cabfe075d

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_53.hex_e9.Thm_QuerySampleRev_Supplement_theorem_40
 -- name    : QuerySampleRev.Supplement.theorem_40
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T07:27:31.269168+00:00
 -- url     : https://prove2.me/theorems/53e9251d-af5d-4913-abf0-98338906a082
 -- title:

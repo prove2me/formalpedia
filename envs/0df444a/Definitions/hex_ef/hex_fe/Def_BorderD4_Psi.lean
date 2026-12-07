@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ef.hex_fe.Def_BorderD4_Psi
 -- name    : BorderD4_Psi
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T15:59:10.758461+00:00
 -- url     : https://prove2.me/theorems/effe67a4-d7da-4bec-8d67-dab546adf1c7
 -- title:

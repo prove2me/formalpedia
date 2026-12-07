@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_19.hex_bc.Def_ImpatientMatching_MarkovRule
 -- name    : ImpatientMatching_MarkovRule
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T05:49:30.446258+00:00
 -- url     : https://prove2.me/theorems/19bcca63-6994-4bf5-83e4-003c1ad8acdf
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_fc.hex_8a.Thm_LowDimMeanEst_theorem_8
 -- name    : LowDimMeanEst.theorem_8
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T05:01:54.945041+00:00
 -- url     : https://prove2.me/theorems/fc8a29db-e2de-440d-8096-580960e092ea
 -- title:

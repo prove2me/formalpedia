@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_5e.Thm_PositivityTheory_Rg_Sw_Glob_DCalcH_crd_false
 -- name    : PositivityTheory.Rg.Sw.Glob.DCalcH.crd_false
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:31:44.507591+00:00
 -- url     : https://prove2.me/theorems/985eb560-729b-560b-9cdc-d58645fde845

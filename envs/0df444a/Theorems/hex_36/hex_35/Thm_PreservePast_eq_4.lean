@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_36.hex_35.Thm_PreservePast_eq_4
 -- name    : PreservePast.eq_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T10:40:18.284378+00:00
 -- url     : https://prove2.me/theorems/36357dd6-f0b8-445d-bd47-ebdf728c3519
 -- title:

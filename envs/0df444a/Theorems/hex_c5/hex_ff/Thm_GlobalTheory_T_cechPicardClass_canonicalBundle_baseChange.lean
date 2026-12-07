@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_ff.Thm_GlobalTheory_T_cechPicardClass_canonicalBundle_baseChange
 -- name    : GlobalTheory.T.cechPicardClass_canonicalBundle_baseChange
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:02:09.822832+00:00
 -- url     : https://prove2.me/theorems/c5ff5ac0-8bb1-5bbf-8239-c87dfe5448be

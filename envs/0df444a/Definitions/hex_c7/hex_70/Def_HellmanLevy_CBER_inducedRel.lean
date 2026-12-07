@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c7.hex_70.Def_HellmanLevy_CBER_inducedRel
 -- name    : HellmanLevy_CBER_inducedRel
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T18:53:39.853028+00:00
 -- url     : https://prove2.me/theorems/c770b2cd-9d46-4028-bd5f-837c86ada45d
 -- title:

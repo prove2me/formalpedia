@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_dc.hex_af.Def_CritWinSpin_SpinLaw
 -- name    : CritWinSpin_SpinLaw
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:35:03.581862+00:00
 -- url     : https://prove2.me/theorems/dcaf04ba-4de8-475a-a9d6-4b0f46ad6524
 -- title:

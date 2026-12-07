@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9a.hex_b5.Def_MultitaskContracts_Instance
 -- name    : MultitaskContracts_Instance
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T22:31:43.767251+00:00
 -- url     : https://prove2.me/theorems/9ab5ca37-a86f-4b17-ab3c-c0476a7df014
 -- title:

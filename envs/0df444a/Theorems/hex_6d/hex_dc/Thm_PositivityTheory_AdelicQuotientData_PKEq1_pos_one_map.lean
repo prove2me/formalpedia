@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_dc.Thm_PositivityTheory_AdelicQuotientData_PKEq1_pos_one_map
 -- name    : PositivityTheory.AdelicQuotientData.PKEq1.pos_one_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:29:28.511778+00:00
 -- url     : https://prove2.me/theorems/6ddc8dfd-30ec-5fea-8910-941af62d9cac

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_c5.Thm_PositivityTheory_Rg_BcB_CG_vcBridge
 -- name    : PositivityTheory.Rg.BcB.CG.vcBridge
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:19:20.359781+00:00
 -- url     : https://prove2.me/theorems/82c5a027-bb9c-5203-8939-3f27f77035a3

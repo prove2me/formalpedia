@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_e5.Thm_GlobalTheory_RatSplitLat_stab_iff
 -- name    : GlobalTheory.RatSplitLat.stab_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:53:14.744587+00:00
 -- url     : https://prove2.me/theorems/a1e5a246-48a3-56e4-b4ca-b2ba4131671d

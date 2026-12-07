@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_25.hex_44.Thm_MobilePromo_exploration_bound
 -- name    : MobilePromo.exploration_bound
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:21:39.156741+00:00
 -- url     : https://prove2.me/theorems/254424c2-b743-4120-a89b-b589f201e491
 -- title:

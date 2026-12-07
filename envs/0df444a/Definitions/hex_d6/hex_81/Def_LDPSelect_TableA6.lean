@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d6.hex_81.Def_LDPSelect_TableA6
 -- name    : LDPSelect_TableA6
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T15:56:38.437446+00:00
 -- url     : https://prove2.me/theorems/d68158d0-6a11-4d86-8cff-a479c4cc9323
 -- title:

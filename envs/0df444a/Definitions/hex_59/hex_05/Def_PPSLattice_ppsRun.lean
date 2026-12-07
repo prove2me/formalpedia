@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_59.hex_05.Def_PPSLattice_ppsRun
 -- name    : PPSLattice_ppsRun
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T22:36:02.043434+00:00
 -- url     : https://prove2.me/theorems/5905e979-fcfa-42ec-957b-24b4e36d7564
 -- title:

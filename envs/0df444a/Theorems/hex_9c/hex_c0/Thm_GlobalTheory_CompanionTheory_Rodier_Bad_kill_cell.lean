@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_c0.Thm_GlobalTheory_CompanionTheory_Rodier_Bad_kill_cell
 -- name    : GlobalTheory.CompanionTheory.Rodier.Bad.kill_cell
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:25:31.841747+00:00
 -- url     : https://prove2.me/theorems/9cc06036-2e7b-5f8e-ade5-fd53ba6cc429

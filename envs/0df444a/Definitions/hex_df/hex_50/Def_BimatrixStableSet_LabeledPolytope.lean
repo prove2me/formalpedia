@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_df.hex_50.Def_BimatrixStableSet_LabeledPolytope
 -- name    : BimatrixStableSet_LabeledPolytope
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:19:09.044997+00:00
 -- url     : https://prove2.me/theorems/df5069f4-304c-495c-a797-c3e35a23c48a
 -- title:

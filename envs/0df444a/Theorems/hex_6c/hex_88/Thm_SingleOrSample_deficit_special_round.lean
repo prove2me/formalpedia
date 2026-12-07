@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_6c.hex_88.Thm_SingleOrSample_deficit_special_round
 -- name    : SingleOrSample.deficit_special_round
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T20:48:35.336909+00:00
 -- url     : https://prove2.me/theorems/6c88ba0d-338e-4d6a-b938-86d81772f38b
 -- title:

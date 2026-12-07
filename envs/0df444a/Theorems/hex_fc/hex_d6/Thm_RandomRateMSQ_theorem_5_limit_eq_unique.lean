@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_fc.hex_d6.Thm_RandomRateMSQ_theorem_5_limit_eq_unique
 -- name    : RandomRateMSQ.theorem_5_limit_eq_unique
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T08:26:16.722025+00:00
 -- url     : https://prove2.me/theorems/fcd68a3b-bc80-462d-98c0-9077366e7449
 -- title:

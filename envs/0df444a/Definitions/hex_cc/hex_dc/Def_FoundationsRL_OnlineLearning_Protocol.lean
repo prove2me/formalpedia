@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_cc.hex_dc.Def_FoundationsRL_OnlineLearning_Protocol
 -- name    : FoundationsRL_OnlineLearning_Protocol
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:17:39.238996+00:00
 -- url     : https://prove2.me/theorems/ccdcf33e-d00b-4dd8-a202-525e59f5e862
 -- title:

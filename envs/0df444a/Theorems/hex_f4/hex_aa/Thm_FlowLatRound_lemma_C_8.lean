@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_f4.hex_aa.Thm_FlowLatRound_lemma_C_8
 -- name    : FlowLatRound.lemma_C_8
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T09:58:45.321067+00:00
 -- url     : https://prove2.me/theorems/f4aa8a8f-a048-4481-99ce-c6594e333a27
 -- title:

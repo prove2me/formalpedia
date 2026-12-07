@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_3f.Thm_GlobalTheory_FlipRun_exists_decomp
 -- name    : GlobalTheory.FlipRun.exists_decomp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T04:36:48.191946+00:00
 -- url     : https://prove2.me/theorems/493f9d16-8c35-5e39-9a9b-89a4c0990bc9

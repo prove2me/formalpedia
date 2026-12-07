@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_db.hex_ca.Def_CNFLearnMQ_Supplement_SampleMachine
 -- name    : CNFLearnMQ_Supplement_SampleMachine
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T06:03:07.759198+00:00
 -- url     : https://prove2.me/theorems/dbca89a2-fcbc-4911-bc99-6eff87e21997
 -- title:

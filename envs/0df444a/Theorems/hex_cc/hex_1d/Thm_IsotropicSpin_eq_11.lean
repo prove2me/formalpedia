@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_cc.hex_1d.Thm_IsotropicSpin_eq_11
 -- name    : IsotropicSpin.eq_11
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T04:24:56.4663+00:00
 -- url     : https://prove2.me/theorems/cc1d3077-d2ca-4c40-a579-3c771e52f2b8
 -- title:

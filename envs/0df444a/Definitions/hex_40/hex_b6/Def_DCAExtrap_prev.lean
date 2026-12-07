@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_40.hex_b6.Def_DCAExtrap_prev
 -- name    : DCAExtrap_prev
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:22:42.846351+00:00
 -- url     : https://prove2.me/theorems/40b6a7bf-36c6-4158-a3b7-21a2116cd74f
 -- title:

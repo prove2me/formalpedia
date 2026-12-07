@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_15.hex_55.Def_ZeroOneSimplex_IsLemma5Path
 -- name    : ZeroOneSimplex_IsLemma5Path
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:50:36.96934+00:00
 -- url     : https://prove2.me/theorems/15552b6f-15e8-47d0-b9b8-89f850bc334d
 -- title:

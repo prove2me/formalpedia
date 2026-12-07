@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f2.hex_64.Def_QGChasing_cpdEta
 -- name    : QGChasing_cpdEta
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:27:22.115807+00:00
 -- url     : https://prove2.me/theorems/f264ad1b-f147-49f9-a53e-65de22de2c0a
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_4f.Thm_GlobalTheory_ChainOnto_QuotVal_val_quot_ne_one
 -- name    : GlobalTheory.ChainOnto.QuotVal.val_quot_ne_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-05T23:28:42.138477+00:00
 -- url     : https://prove2.me/theorems/b34f3afb-c9cc-5785-bed3-f3dad6fd85a4

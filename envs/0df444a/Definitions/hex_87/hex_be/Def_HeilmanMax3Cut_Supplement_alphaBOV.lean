@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_87.hex_be.Def_HeilmanMax3Cut_Supplement_alphaBOV
 -- name    : HeilmanMax3Cut_Supplement_alphaBOV
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T06:01:43.890471+00:00
 -- url     : https://prove2.me/theorems/87bec8a5-3913-48b4-8519-e8e4fa7ef670
 -- title:

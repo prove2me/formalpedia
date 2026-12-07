@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_ad.Thm_GlobalTheory_DimFull_rel_of_E
 -- name    : GlobalTheory.DimFull.rel_of_E
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:31:22.005475+00:00
 -- url     : https://prove2.me/theorems/9cade323-1d43-5530-8a7d-2a72efaca4ab

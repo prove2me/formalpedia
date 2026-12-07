@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_8d.hex_94.Def_SmolenskyAC_Wiring
 -- name    : SmolenskyAC_Wiring
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:47:39.842202+00:00
 -- url     : https://prove2.me/theorems/8d94529d-c2d0-4faa-8424-517751400f39
 -- title:

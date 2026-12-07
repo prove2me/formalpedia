@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_2a.hex_1e.Thm_PctDistortion_lemma_4
 -- name    : PctDistortion.lemma_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:42:25.511203+00:00
 -- url     : https://prove2.me/theorems/2a1e114e-2dc7-4fdc-afc4-25a33a727d86
 -- title:

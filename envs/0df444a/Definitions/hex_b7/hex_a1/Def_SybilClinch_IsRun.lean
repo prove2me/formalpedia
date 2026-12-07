@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b7.hex_a1.Def_SybilClinch_IsRun
 -- name    : SybilClinch_IsRun
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:43:48.087304+00:00
 -- url     : https://prove2.me/theorems/b7a10176-d915-4e3d-83b0-362296fe0bd1
 -- title:

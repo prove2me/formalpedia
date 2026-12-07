@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_44.Thm_GlobalTheory_CompanionTheory_RmHol_mem_GLs_of_isUnit
 -- name    : GlobalTheory.CompanionTheory.RmHol.mem_GLs_of_isUnit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:24:47.231607+00:00
 -- url     : https://prove2.me/theorems/73449d6d-fc15-56b2-9bb5-7e9484a9b8e2

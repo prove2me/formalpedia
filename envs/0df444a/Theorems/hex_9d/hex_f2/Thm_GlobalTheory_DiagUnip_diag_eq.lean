@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_f2.Thm_GlobalTheory_DiagUnip_diag_eq
 -- name    : GlobalTheory.DiagUnip.diag_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:30:45.341911+00:00
 -- url     : https://prove2.me/theorems/9df24086-4be3-543a-b634-5a30fcd04582

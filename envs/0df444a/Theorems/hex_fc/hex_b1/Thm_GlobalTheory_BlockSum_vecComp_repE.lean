@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_b1.Thm_GlobalTheory_BlockSum_vecComp_repE
 -- name    : GlobalTheory.BlockSum.vecComp_repE
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:01:38.200616+00:00
 -- url     : https://prove2.me/theorems/fcb14329-d10b-5a06-848c-57ca3f883965

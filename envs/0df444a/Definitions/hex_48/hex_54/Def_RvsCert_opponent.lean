@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_48.hex_54.Def_RvsCert_opponent
 -- name    : RvsCert_opponent
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-12T06:38:22.298258+00:00
 -- url     : https://prove2.me/theorems/4854649e-fedf-46ac-88dc-499ec32ec0ee
 -- title:

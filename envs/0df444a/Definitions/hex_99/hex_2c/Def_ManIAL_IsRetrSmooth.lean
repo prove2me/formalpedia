@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_99.hex_2c.Def_ManIAL_IsRetrSmooth
 -- name    : ManIAL_IsRetrSmooth
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:12:10.155384+00:00
 -- url     : https://prove2.me/theorems/992c66a3-1b5b-4cdc-8b5d-a2131172ca87
 -- title:

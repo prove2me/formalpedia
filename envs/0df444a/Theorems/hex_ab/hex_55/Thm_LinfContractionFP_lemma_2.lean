@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ab.hex_55.Thm_LinfContractionFP_lemma_2
 -- name    : LinfContractionFP.lemma_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T12:20:37.027008+00:00
 -- url     : https://prove2.me/theorems/ab55f766-df3e-44ba-8ece-c888c16861c4
 -- title:

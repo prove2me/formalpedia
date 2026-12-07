@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_aa.hex_8c.Thm_NetServicePricing_fact_8
 -- name    : NetServicePricing.fact_8
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:36:11.626928+00:00
 -- url     : https://prove2.me/theorems/aa8cc751-d096-440c-a6ef-8c6fe3e9087e
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_89.Thm_GlobalTheory_CoverFrameRead_exists_latEquiv
 -- name    : GlobalTheory.CoverFrameRead.exists_latEquiv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:05:35.633072+00:00
 -- url     : https://prove2.me/theorems/4589f093-2934-5987-9acf-e546dfb1e51b

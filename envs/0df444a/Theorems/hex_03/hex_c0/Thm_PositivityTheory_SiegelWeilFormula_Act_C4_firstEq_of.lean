@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_c0.Thm_PositivityTheory_SiegelWeilFormula_Act_C4_firstEq_of
 -- name    : PositivityTheory.SiegelWeilFormula.Act.C4.firstEq_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T05:46:31.011139+00:00
 -- url     : https://prove2.me/theorems/03c02615-c639-5f84-9d5f-0d9683d46de0

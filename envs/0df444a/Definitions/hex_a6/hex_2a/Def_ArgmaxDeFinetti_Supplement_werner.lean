@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a6.hex_2a.Def_ArgmaxDeFinetti_Supplement_werner
 -- name    : ArgmaxDeFinetti_Supplement_werner
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T08:42:21.428197+00:00
 -- url     : https://prove2.me/theorems/a62a50d7-cc8d-44a4-92d2-0695bffbe70d
 -- title:

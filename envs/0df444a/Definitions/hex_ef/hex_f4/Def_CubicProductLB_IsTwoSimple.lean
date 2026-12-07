@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ef.hex_f4.Def_CubicProductLB_IsTwoSimple
 -- name    : CubicProductLB_IsTwoSimple
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:16:05.965757+00:00
 -- url     : https://prove2.me/theorems/eff4aca8-ee3d-4d17-ac5a-6a9f0544fab5
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_dc.hex_e1.Thm_DynOracleConn_lemma_3_2
 -- name    : DynOracleConn.lemma_3_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T20:50:52.186642+00:00
 -- url     : https://prove2.me/theorems/dce1db63-ef61-4409-a03b-0a6d2864466f
 -- title:

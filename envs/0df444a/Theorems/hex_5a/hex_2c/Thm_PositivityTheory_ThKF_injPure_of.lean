@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_2c.Thm_PositivityTheory_ThKF_injPure_of
 -- name    : PositivityTheory.ThKF.injPure_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:34:43.769567+00:00
 -- url     : https://prove2.me/theorems/5a2ccbcc-2b24-5d08-9565-f7dc55d60b56

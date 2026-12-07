@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_da.hex_8d.Def_DerandSq_delta
 -- name    : DerandSq_delta
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T05:57:09.244687+00:00
 -- url     : https://prove2.me/theorems/da8dd903-7c88-47d7-b3a3-f6ac7913f551
 -- title:

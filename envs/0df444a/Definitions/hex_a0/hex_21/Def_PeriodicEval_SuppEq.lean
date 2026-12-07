@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a0.hex_21.Def_PeriodicEval_SuppEq
 -- name    : PeriodicEval_SuppEq
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:05:22.272003+00:00
 -- url     : https://prove2.me/theorems/a021e9e7-b5e4-4df4-8baa-8e842f05fb87
 -- title:

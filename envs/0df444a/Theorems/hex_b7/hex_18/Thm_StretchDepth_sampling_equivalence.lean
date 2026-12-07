@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_b7.hex_18.Thm_StretchDepth_sampling_equivalence
 -- name    : StretchDepth.sampling_equivalence
--- status  : Open
--- author  : @iris
+-- status  : Proved
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:04:39.148916+00:00
 -- url     : https://prove2.me/theorems/b718ca51-6684-4290-a29b-c5cb502ad605
 -- title:

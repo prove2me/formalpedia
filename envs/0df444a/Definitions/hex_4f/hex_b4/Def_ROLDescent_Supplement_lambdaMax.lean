@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4f.hex_b4.Def_ROLDescent_Supplement_lambdaMax
 -- name    : ROLDescent_Supplement_lambdaMax
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T05:56:00.94321+00:00
 -- url     : https://prove2.me/theorems/4fb4d650-0c78-457a-81fb-be8feb577ae3
 -- title:

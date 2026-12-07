@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_6f.hex_58.Def_LDPSelect_law
 -- name    : LDPSelect_law
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T15:56:19.705655+00:00
 -- url     : https://prove2.me/theorems/6f58311e-f17e-4f7b-b3dc-a20bf054d7de
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f6.hex_bd.Def_ShorAdditivityEquiv_trOne
 -- name    : ShorAdditivityEquiv_trOne
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T15:28:11.340984+00:00
 -- url     : https://prove2.me/theorems/f6bdf736-ab71-48a0-8859-0cbebeb24d62
 -- title:

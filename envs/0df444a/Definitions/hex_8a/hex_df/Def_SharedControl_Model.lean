@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_8a.hex_df.Def_SharedControl_Model
 -- name    : SharedControl_Model
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T18:05:06.918988+00:00
 -- url     : https://prove2.me/theorems/8adf6304-76f4-49da-a9ba-c46dd1bd3c2f
 -- title:

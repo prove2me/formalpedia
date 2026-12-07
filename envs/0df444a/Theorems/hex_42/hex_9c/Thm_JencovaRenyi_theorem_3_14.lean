@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_42.hex_9c.Thm_JencovaRenyi_theorem_3_14
 -- name    : JencovaRenyi.theorem_3_14
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:45:44.946229+00:00
 -- url     : https://prove2.me/theorems/429c9fdc-ba50-4c85-9aa4-32d7bd6f23a5
 -- title:

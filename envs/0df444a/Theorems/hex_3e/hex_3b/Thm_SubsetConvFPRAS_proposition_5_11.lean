@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_3e.hex_3b.Thm_SubsetConvFPRAS_proposition_5_11
 -- name    : SubsetConvFPRAS.proposition_5_11
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T07:19:44.769458+00:00
 -- url     : https://prove2.me/theorems/3e3b3d05-ae65-4f49-87a6-ccddb9965651
 -- title:

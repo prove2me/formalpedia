@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_e3.hex_60.Thm_ContPatrol_theorem_1
 -- name    : ContPatrol.theorem_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:15:10.105205+00:00
 -- url     : https://prove2.me/theorems/e3601726-669d-4850-86bd-abcfe2d8bded
 -- title:

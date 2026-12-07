@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_65.hex_c9.Def_MinVolEllipsoid_GenCopositive
 -- name    : MinVolEllipsoid_GenCopositive
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:43:44.12362+00:00
 -- url     : https://prove2.me/theorems/65c91cea-d154-464c-9295-c7de8516c4ef
 -- title:

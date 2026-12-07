@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_45.hex_01.Def_SparseBatchBandit_ModelC
 -- name    : SparseBatchBandit_ModelC
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:23:02.856741+00:00
 -- url     : https://prove2.me/theorems/4501f1cf-8813-4ca3-8fb0-831aec6abfc8
 -- title:

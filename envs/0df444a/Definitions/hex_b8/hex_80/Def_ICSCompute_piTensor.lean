@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b8.hex_80.Def_ICSCompute_piTensor
 -- name    : ICSCompute_piTensor
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:45:06.742982+00:00
 -- url     : https://prove2.me/theorems/b8803947-6cb3-43ed-b07d-d22a961a2d45
 -- title:

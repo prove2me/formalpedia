@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_7f.hex_a1.Thm_DynBrooks_lemma_4_24
 -- name    : DynBrooks.lemma_4_24
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T04:08:23.531195+00:00
 -- url     : https://prove2.me/theorems/7fa1912a-ca50-4fee-8195-7d2715730214
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3b.hex_e1.Def_MultiServerAppt_SystemLaw
 -- name    : MultiServerAppt_SystemLaw
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:04:19.024986+00:00
 -- url     : https://prove2.me/theorems/3be143bb-fd94-41be-b7f2-a51a2b5d4e20
 -- title:

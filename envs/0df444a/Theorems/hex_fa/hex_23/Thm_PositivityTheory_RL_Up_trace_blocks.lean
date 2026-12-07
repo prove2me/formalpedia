@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_23.Thm_PositivityTheory_RL_Up_trace_blocks
 -- name    : PositivityTheory.RL.Up.trace_blocks
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T03:19:27.03713+00:00
 -- url     : https://prove2.me/theorems/fa23b67a-297f-59c6-8d74-12bb7ca7810b

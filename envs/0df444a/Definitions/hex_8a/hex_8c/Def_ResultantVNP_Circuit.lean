@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_8a.hex_8c.Def_ResultantVNP_Circuit
 -- name    : ResultantVNP_Circuit
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T22:25:02.193012+00:00
 -- url     : https://prove2.me/theorems/8a8c7c4e-2db4-490f-87af-9da31095d437
 -- title:

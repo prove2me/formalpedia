@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d1.hex_73.Def_BauerleRiederMDP_TransactionCosts_ConcaveOnE
 -- name    : BauerleRiederMDP_TransactionCosts_ConcaveOnE
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:25:15.863275+00:00
 -- url     : https://prove2.me/theorems/d173caa4-c9cb-4951-8220-c85c0776c249
 -- title:

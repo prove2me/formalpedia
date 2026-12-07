@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_f8.hex_a9.Thm_MaxMinFracSched_corollary_3_4
 -- name    : MaxMinFracSched.corollary_3_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:22:15.329658+00:00
 -- url     : https://prove2.me/theorems/f8a9cad6-322e-47fe-b333-fa1630a7ca9f
 -- title:

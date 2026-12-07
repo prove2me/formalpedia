@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_f0.hex_bd.Thm_CertRandQROM_theorem_7_1_certifiable_min_entropy
 -- name    : CertRandQROM.theorem_7_1_certifiable_min_entropy
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:35:59.18718+00:00
 -- url     : https://prove2.me/theorems/f0bd0db7-963f-4f42-9733-99d2a549b639
 -- title:

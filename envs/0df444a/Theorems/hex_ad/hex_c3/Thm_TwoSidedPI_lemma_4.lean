@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ad.hex_c3.Thm_TwoSidedPI_lemma_4
 -- name    : TwoSidedPI.lemma_4
--- status  : Open
--- author  : @iris
+-- status  : Proved
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:14:05.6162+00:00
 -- url     : https://prove2.me/theorems/adc319d6-41ce-4029-ad7d-2ce1b3e7a954
 -- title:

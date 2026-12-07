@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_4e.Thm_GlobalTheory_RankCoinv_exists_boxFn_mem_lowRank_sup_twistSpan
 -- name    : GlobalTheory.RankCoinv.exists_boxFn_mem_lowRank_sup_twistSpan
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T23:13:06.669247+00:00
 -- url     : https://prove2.me/theorems/8a4ebcd9-73c7-5731-8678-88921ace509c

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_52.hex_fa.Thm_ABPOnline_lemma_2_3
 -- name    : ABPOnline.lemma_2_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:57:15.209183+00:00
 -- url     : https://prove2.me/theorems/52fae402-a4a7-440d-8da0-78a3f0b3aba9
 -- title:

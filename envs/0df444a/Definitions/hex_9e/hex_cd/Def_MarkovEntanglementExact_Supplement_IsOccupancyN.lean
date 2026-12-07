@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9e.hex_cd.Def_MarkovEntanglementExact_Supplement_IsOccupancyN
 -- name    : MarkovEntanglementExact_Supplement_IsOccupancyN
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-27T00:47:50.687853+00:00
 -- url     : https://prove2.me/theorems/9ecd465b-57f1-5190-b143-33d26570a62c
 -- title:

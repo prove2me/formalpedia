@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_15.hex_c4.Def_PCNonBool_boundaryOn
 -- name    : PCNonBool_boundaryOn
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T11:27:46.026606+00:00
 -- url     : https://prove2.me/theorems/15c4c1b9-6730-4cc8-9a03-e37034c0b3c9
 -- title:

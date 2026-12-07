@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_07.hex_13.Thm_FermiHubbardMix_Supplement_theorem_6_4
 -- name    : FermiHubbardMix.Supplement.theorem_6_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T00:05:17.535714+00:00
 -- url     : https://prove2.me/theorems/07130e7d-7621-4f31-b9ce-c28d90794c97
 -- title:

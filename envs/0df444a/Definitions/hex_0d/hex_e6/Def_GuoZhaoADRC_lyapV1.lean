@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0d.hex_e6.Def_GuoZhaoADRC_lyapV1
 -- name    : GuoZhaoADRC_lyapV1
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:37:46.409439+00:00
 -- url     : https://prove2.me/theorems/0de64cb4-030b-4ee8-8be5-b3afbfdc46e3
 -- title:

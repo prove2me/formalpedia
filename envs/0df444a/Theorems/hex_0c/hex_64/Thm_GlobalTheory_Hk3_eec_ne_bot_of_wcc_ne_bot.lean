@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_64.Thm_GlobalTheory_Hk3_eec_ne_bot_of_wcc_ne_bot
 -- name    : GlobalTheory.Hk3.eec_ne_bot_of_wcc_ne_bot
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T04:03:20.154835+00:00
 -- url     : https://prove2.me/theorems/0c64ed4a-13ff-5e34-9c3f-eb253587c81d

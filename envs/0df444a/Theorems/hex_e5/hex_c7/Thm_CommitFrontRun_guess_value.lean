@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_e5.hex_c7.Thm_CommitFrontRun_guess_value
 -- name    : CommitFrontRun.guess_value
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:43:06.009315+00:00
 -- url     : https://prove2.me/theorems/e5c7c4d2-8396-4333-b8b6-b196bd5936b7
 -- title:

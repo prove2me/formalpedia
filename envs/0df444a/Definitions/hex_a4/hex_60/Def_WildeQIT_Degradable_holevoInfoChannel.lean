@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a4.hex_60.Def_WildeQIT_Degradable_holevoInfoChannel
 -- name    : WildeQIT_Degradable_holevoInfoChannel
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T17:57:35.495852+00:00
 -- url     : https://prove2.me/theorems/a4609f17-6935-4dd1-99d7-f91b4a3cf332
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_93.hex_49.Def_QuadSDE_Generator
 -- name    : QuadSDE_Generator
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:15:30.498447+00:00
 -- url     : https://prove2.me/theorems/934930f9-0315-4ad7-8456-e01e7fcf4f7a
 -- title:

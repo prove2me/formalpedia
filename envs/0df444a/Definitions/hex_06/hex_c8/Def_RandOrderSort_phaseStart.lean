@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_06.hex_c8.Def_RandOrderSort_phaseStart
 -- name    : RandOrderSort_phaseStart
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:03:07.824596+00:00
 -- url     : https://prove2.me/theorems/06c8ba6b-fbd9-41a9-a1e0-ad420635bb58
 -- title:

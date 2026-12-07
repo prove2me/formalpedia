@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_25.Thm_ReciprocityTheory_DiscreteGroups_LocalClassField_stable_inv_of_stable
 -- name    : ReciprocityTheory.DiscreteGroups.LocalClassField.stable_inv_of_stable
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:35:30.519479+00:00
 -- url     : https://prove2.me/theorems/e22558ba-e06f-501f-a698-762bbf390390

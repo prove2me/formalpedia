@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d1.hex_50.Def_SYKEdge_Krylov
 -- name    : SYKEdge_Krylov
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T13:07:28.92621+00:00
 -- url     : https://prove2.me/theorems/d150b398-1aeb-4357-b49c-6c57ed8fc4fe
 -- title:

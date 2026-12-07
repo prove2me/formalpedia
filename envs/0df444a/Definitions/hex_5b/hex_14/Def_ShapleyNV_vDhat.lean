@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5b.hex_14.Def_ShapleyNV_vDhat
 -- name    : ShapleyNV_vDhat
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:53:52.190562+00:00
 -- url     : https://prove2.me/theorems/5b14b150-0028-4608-ba61-9bc710e6e14e
 -- title:

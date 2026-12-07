@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_14.hex_b9.Def_TechBreakthrough_Model_hitTransform
 -- name    : TechBreakthrough_Model_hitTransform
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:34:31.985434+00:00
 -- url     : https://prove2.me/theorems/14b9402a-dbc7-4434-8210-b869d0f3b4b0
 -- title:

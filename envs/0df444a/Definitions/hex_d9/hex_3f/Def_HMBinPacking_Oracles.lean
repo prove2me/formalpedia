@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d9.hex_3f.Def_HMBinPacking_Oracles
 -- name    : HMBinPacking_Oracles
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T00:00:59.764259+00:00
 -- url     : https://prove2.me/theorems/d93f6f8e-1177-4e7f-a692-949f793630e7
 -- title:

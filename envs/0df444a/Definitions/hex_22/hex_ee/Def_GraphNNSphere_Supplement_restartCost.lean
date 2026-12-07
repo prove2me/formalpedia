@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_22.hex_ee.Def_GraphNNSphere_Supplement_restartCost
 -- name    : GraphNNSphere_Supplement_restartCost
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T09:47:54.582477+00:00
 -- url     : https://prove2.me/theorems/22eec9c0-755a-408d-816b-580fa1263556
 -- title:

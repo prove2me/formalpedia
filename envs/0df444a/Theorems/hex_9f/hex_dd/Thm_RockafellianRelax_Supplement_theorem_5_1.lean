@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_9f.hex_dd.Thm_RockafellianRelax_Supplement_theorem_5_1
 -- name    : RockafellianRelax.Supplement.theorem_5_1
--- status  : Open
--- author  : @iris
+-- status  : Proved
+-- author  : @Iris Ye
 -- created : 2026-11-27T03:19:56.603011+00:00
 -- url     : https://prove2.me/theorems/9fdd8778-99cb-5166-961e-58e44d9a9905
 -- title:

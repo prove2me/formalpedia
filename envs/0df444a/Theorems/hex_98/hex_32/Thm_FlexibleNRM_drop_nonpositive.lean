@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_98.hex_32.Thm_FlexibleNRM_drop_nonpositive
 -- name    : FlexibleNRM.drop_nonpositive
--- status  : Open
--- author  : @iris
+-- status  : Proved
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:25:43.282251+00:00
 -- url     : https://prove2.me/theorems/9832a13f-938d-4578-800c-e7c92a802165
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_03.hex_b8.Thm_PelagicFF_Supplement_theorem_6_2
 -- name    : PelagicFF.Supplement.theorem_6_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T21:30:18.614425+00:00
 -- url     : https://prove2.me/theorems/03b80747-8222-49a1-a8a0-74c74431c69d
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_91.hex_f4.Def_AnytimeAdaVR_smReport
 -- name    : AnytimeAdaVR_smReport
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:33:12.101201+00:00
 -- url     : https://prove2.me/theorems/91f47208-ff04-47ec-b25a-2d8408ace424
 -- title:

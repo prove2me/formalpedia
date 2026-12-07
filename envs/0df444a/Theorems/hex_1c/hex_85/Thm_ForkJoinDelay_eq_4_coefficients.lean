@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_1c.hex_85.Thm_ForkJoinDelay_eq_4_coefficients
 -- name    : ForkJoinDelay.eq_4_coefficients
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:30:49.901316+00:00
 -- url     : https://prove2.me/theorems/1c8560e0-7866-47ef-bd18-043299021380
 -- title:

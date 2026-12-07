@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_54.Thm_PositivityTheory_Ar2_LocalDVRModel_frac_of_val
 -- name    : PositivityTheory.Ar2.LocalDVRModel.frac_of_val
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:32:36.531547+00:00
 -- url     : https://prove2.me/theorems/3054573e-afbd-5460-a6d3-809d1a9fd13f

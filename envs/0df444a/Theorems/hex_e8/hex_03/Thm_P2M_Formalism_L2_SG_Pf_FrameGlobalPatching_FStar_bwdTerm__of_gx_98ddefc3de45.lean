@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_03.Thm_P2M_Formalism_L2_SG_Pf_FrameGlobalPatching_FStar_bwdTerm__of_gx_98ddefc3de45
 -- name    : P2M_Formalism_L2_SG_Pf_FrameGlobalPatching_FStar_bwdTerm__of_gx_98ddefc3de45
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:27:24.656961+00:00
 -- url     : https://prove2.me/theorems/e8038630-834e-5544-bb68-ede415c3d659

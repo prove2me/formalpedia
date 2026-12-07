@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_49.hex_2c.Def_GrothendieckLB_IsAdmissible
 -- name    : GrothendieckLB_IsAdmissible
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:51:13.282269+00:00
 -- url     : https://prove2.me/theorems/492ca3f6-b2ae-4d4b-a6c6-299abbc466ef
 -- title:

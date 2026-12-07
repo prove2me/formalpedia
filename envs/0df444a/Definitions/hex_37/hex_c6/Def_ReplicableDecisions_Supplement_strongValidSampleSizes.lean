@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_37.hex_c6.Def_ReplicableDecisions_Supplement_strongValidSampleSizes
 -- name    : ReplicableDecisions_Supplement_strongValidSampleSizes
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T02:00:10.106212+00:00
 -- url     : https://prove2.me/theorems/37c6357a-4d15-47e2-a38f-18eea3c5c6c4
 -- title:

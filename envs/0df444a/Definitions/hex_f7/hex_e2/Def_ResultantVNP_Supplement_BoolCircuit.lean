@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f7.hex_e2.Def_ResultantVNP_Supplement_BoolCircuit
 -- name    : ResultantVNP_Supplement_BoolCircuit
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T06:56:35.720332+00:00
 -- url     : https://prove2.me/theorems/f7e2d7c2-0461-4366-9940-f43c4d8edcc1
 -- title:

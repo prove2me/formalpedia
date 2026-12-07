@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_93.hex_51.Def_BauerleRiederMDP_MeanRisk_lagrangian
 -- name    : BauerleRiederMDP_MeanRisk_lagrangian
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:28:01.445717+00:00
 -- url     : https://prove2.me/theorems/9351142d-1395-4c64-ab14-434eb6e3947e
 -- title:

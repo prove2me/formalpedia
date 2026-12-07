@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_8a.hex_d9.Def_LinMaxLoad_condAvgLin
 -- name    : LinMaxLoad_condAvgLin
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T16:34:47.843442+00:00
 -- url     : https://prove2.me/theorems/8ad9d911-ce49-4e0f-aef6-ac20cf45e180
 -- title:

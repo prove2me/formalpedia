@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_ce.Thm_GlobalTheory_SchwartzHadamard_smooth_bound
 -- name    : GlobalTheory.SchwartzHadamard.smooth_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:56:52.080688+00:00
 -- url     : https://prove2.me/theorems/c6ced62a-2c80-587b-ab2c-079f396674a4

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_fe.hex_13.Def_FuchsThesis_Chernoff_productDist
 -- name    : FuchsThesis_Chernoff_productDist
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T15:55:18.381982+00:00
 -- url     : https://prove2.me/theorems/fe1313ba-0e9d-47ca-97ec-416b174399f9
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7f.hex_49.Def_QuantumNoise_addedNoise
 -- name    : QuantumNoise_addedNoise
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T04:27:10.582336+00:00
 -- url     : https://prove2.me/theorems/7f495935-c088-493c-85b5-bec66aa1bb8b
 -- title:

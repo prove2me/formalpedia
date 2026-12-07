@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_a2.hex_93.Thm_MemQueryFeas_proposition_3
 -- name    : MemQueryFeas.proposition_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:40:39.878201+00:00
 -- url     : https://prove2.me/theorems/a2933028-2827-4a0e-b40c-8cb69b5966dc
 -- title:

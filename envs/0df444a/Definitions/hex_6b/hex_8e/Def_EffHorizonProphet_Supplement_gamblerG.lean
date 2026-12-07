@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_6b.hex_8e.Def_EffHorizonProphet_Supplement_gamblerG
 -- name    : EffHorizonProphet_Supplement_gamblerG
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T10:02:26.897255+00:00
 -- url     : https://prove2.me/theorems/6b8eb2e1-e25f-4c2d-b2fb-614f806ad487
 -- title:

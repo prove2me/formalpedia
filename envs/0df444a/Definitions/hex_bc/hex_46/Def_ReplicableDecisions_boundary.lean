@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_bc.hex_46.Def_ReplicableDecisions_boundary
 -- name    : ReplicableDecisions_boundary
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:01:20.782592+00:00
 -- url     : https://prove2.me/theorems/bc46fd7f-14c7-4d64-af37-ce3d442165d5
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_4e.Thm_GlobalTheory_IwEmb_closedEmb
 -- name    : GlobalTheory.IwEmb.closedEmb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:09:05.997896+00:00
 -- url     : https://prove2.me/theorems/fd4ef7b9-89e6-55dc-b55c-11da095c90c2

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_bd.hex_fd.Thm_PPSLattice_Supplement_theorem_A_6
 -- name    : PPSLattice.Supplement.theorem_A_6
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-18T09:16:39.515247+00:00
 -- url     : https://prove2.me/theorems/bdfd1055-5090-4adf-a1d6-98aade8d7be0
 -- title:

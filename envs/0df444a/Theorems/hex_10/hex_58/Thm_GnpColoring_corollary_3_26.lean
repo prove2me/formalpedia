@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_10.hex_58.Thm_GnpColoring_corollary_3_26
 -- name    : GnpColoring.corollary_3_26
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:36:17.721966+00:00
 -- url     : https://prove2.me/theorems/10586e8c-c9b6-43d5-8247-40aa8c290c28
 -- title:

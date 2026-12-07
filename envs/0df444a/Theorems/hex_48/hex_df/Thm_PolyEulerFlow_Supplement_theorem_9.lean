@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_48.hex_df.Thm_PolyEulerFlow_Supplement_theorem_9
 -- name    : PolyEulerFlow.Supplement.theorem_9
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T01:08:03.279559+00:00
 -- url     : https://prove2.me/theorems/48dfa7d3-3e33-45aa-9e25-f9b89358dff8
 -- title:

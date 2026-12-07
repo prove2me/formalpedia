@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_dc.hex_6a.Def_ModLatSVP_encModule
 -- name    : ModLatSVP_encModule
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T12:14:43.898215+00:00
 -- url     : https://prove2.me/theorems/dc6aa5af-7d9e-4423-828c-bfe7312e0c9a
 -- title:

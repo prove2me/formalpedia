@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_ea.Thm_GlobalTheory_FormDictEx_fpt_of_mem_inf
 -- name    : GlobalTheory.FormDictEx.fpt_of_mem_inf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:33:59.308699+00:00
 -- url     : https://prove2.me/theorems/f0ea0621-c1bc-59d7-9f0f-63bc9a614c74

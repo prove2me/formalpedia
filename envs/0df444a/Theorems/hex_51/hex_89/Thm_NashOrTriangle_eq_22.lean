@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_51.hex_89.Thm_NashOrTriangle_eq_22
 -- name    : NashOrTriangle.eq_22
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T21:45:26.972202+00:00
 -- url     : https://prove2.me/theorems/51898068-cf9c-4fad-90d0-9baf72b8fd41
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_f1.hex_77.Thm_ThinShellSampling_lemma_6_3
 -- name    : ThinShellSampling.lemma_6_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T04:48:03.12638+00:00
 -- url     : https://prove2.me/theorems/f177dc71-d48d-4785-8a63-15f2e8089ba4
 -- title:

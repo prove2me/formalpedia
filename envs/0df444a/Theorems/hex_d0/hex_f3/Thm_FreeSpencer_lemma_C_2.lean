@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_d0.hex_f3.Thm_FreeSpencer_lemma_C_2
 -- name    : FreeSpencer.lemma_C_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:09:31.928999+00:00
 -- url     : https://prove2.me/theorems/d0f37051-801d-4499-8fa6-a91036e2cf1f
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_cd.hex_25.Def_GuardedSSSP_Supplement_SeededQueryLayout
 -- name    : GuardedSSSP_Supplement_SeededQueryLayout
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T01:20:49.24121+00:00
 -- url     : https://prove2.me/theorems/cd25d47d-0494-4ff3-8ecc-6214bd8aad16
 -- title:

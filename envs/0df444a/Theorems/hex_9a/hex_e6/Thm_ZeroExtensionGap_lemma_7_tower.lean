@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_9a.hex_e6.Thm_ZeroExtensionGap_lemma_7_tower
 -- name    : ZeroExtensionGap.lemma_7_tower
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T11:05:05.47603+00:00
 -- url     : https://prove2.me/theorems/9ae6f508-1cd9-4fe7-b210-ede910e40d81
 -- title:

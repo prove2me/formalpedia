@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_6c.hex_38.Thm_PackingLPAccel_theorem_5_5
 -- name    : PackingLPAccel.theorem_5_5
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T05:41:36.995926+00:00
 -- url     : https://prove2.me/theorems/6c38f0b3-3459-415b-9654-d44468ecccba
 -- title:

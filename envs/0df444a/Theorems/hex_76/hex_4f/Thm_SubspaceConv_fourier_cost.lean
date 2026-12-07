@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_76.hex_4f.Thm_SubspaceConv_fourier_cost
 -- name    : SubspaceConv.fourier_cost
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T23:17:13.992185+00:00
 -- url     : https://prove2.me/theorems/764fde5d-7419-407a-97ed-1f8fc6e48f2c
 -- title:

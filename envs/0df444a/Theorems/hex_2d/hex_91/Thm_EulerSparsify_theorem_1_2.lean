@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_2d.hex_91.Thm_EulerSparsify_theorem_1_2
 -- name    : EulerSparsify.theorem_1_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:38:04.332087+00:00
 -- url     : https://prove2.me/theorems/2d915e10-cbe7-4334-ad40-7eb42ecb1001
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_70.hex_31.Def_MinSumFPT_Supplement_CNF3
 -- name    : MinSumFPT_Supplement_CNF3
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T01:17:49.876833+00:00
 -- url     : https://prove2.me/theorems/70314f4c-008e-4b58-a73a-2197114a7417
 -- title:

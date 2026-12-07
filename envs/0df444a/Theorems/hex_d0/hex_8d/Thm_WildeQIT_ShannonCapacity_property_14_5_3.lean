@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_d0.hex_8d.Thm_WildeQIT_ShannonCapacity_property_14_5_3
 -- name    : WildeQIT.ShannonCapacity.property_14_5_3
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T18:36:01.779947+00:00
 -- url     : https://prove2.me/theorems/d08d7925-4d5d-413c-82cc-e5450233d648
 -- title:

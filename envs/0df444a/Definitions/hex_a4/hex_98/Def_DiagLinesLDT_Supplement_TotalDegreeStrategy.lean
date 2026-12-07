@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a4.hex_98.Def_DiagLinesLDT_Supplement_TotalDegreeStrategy
 -- name    : DiagLinesLDT_Supplement_TotalDegreeStrategy
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-17T04:21:16.175195+00:00
 -- url     : https://prove2.me/theorems/a49805f6-a60b-492c-9442-40507a022ad1
 -- title:

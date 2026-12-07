@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e4.hex_2d.Def_HSElemKernel_phiF
 -- name    : HSElemKernel_phiF
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T17:27:21.777088+00:00
 -- url     : https://prove2.me/theorems/e42df58d-8b45-4cb9-837e-6b1b4530058f
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_bf.hex_ea.Def_CombOpt_TutteBerge_Multigraph_Path_length
 -- name    : CombOpt_TutteBerge_Multigraph_Path_length
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:06:32.166213+00:00
 -- url     : https://prove2.me/theorems/bfea11e8-2a0a-43a7-a149-b8b509e5ed31
 -- title:

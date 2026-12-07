@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a7.hex_f4.Def_RiskStopTC_nested
 -- name    : RiskStopTC_nested
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:34:17.890554+00:00
 -- url     : https://prove2.me/theorems/a7f4aef4-6232-482c-a885-52f489d89728
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_8e.hex_cb.Def_AgnGaussTomo_LL
 -- name    : AgnGaussTomo_LL
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T20:20:20.092204+00:00
 -- url     : https://prove2.me/theorems/8ecbfbd8-dd0e-4ecf-b5b6-2693873db735
 -- title:

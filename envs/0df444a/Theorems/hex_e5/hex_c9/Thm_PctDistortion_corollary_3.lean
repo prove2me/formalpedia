@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_e5.hex_c9.Thm_PctDistortion_corollary_3
 -- name    : PctDistortion.corollary_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:43:24.468599+00:00
 -- url     : https://prove2.me/theorems/e5c9fda6-13c0-45a3-8273-31a4644bd123
 -- title:

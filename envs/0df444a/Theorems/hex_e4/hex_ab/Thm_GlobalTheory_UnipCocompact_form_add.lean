@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_ab.Thm_GlobalTheory_UnipCocompact_form_add
 -- name    : GlobalTheory.UnipCocompact.form_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:45:50.24753+00:00
 -- url     : https://prove2.me/theorems/e4aba6fc-0b6f-5af1-bec5-9a3316142259

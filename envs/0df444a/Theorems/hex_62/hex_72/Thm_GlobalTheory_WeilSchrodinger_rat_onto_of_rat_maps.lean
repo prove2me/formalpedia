@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_72.Thm_GlobalTheory_WeilSchrodinger_rat_onto_of_rat_maps
 -- name    : GlobalTheory.WeilSchrodinger.rat_onto_of_rat_maps
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:27:53.581485+00:00
 -- url     : https://prove2.me/theorems/6272dda9-09db-57b6-ba25-a22673b752ea

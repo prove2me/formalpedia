@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_34.hex_4f.Def_MulticastPoS_nonresidual
 -- name    : MulticastPoS_nonresidual
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:38:51.385177+00:00
 -- url     : https://prove2.me/theorems/344ff87e-9583-4d0b-96c6-e9b0fb017480
 -- title:

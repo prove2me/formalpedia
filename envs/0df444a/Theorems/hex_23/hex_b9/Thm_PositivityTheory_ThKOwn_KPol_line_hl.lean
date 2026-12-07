@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_b9.Thm_PositivityTheory_ThKOwn_KPol_line_hl
 -- name    : PositivityTheory.ThKOwn.KPol.line_hl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:42:31.773926+00:00
 -- url     : https://prove2.me/theorems/23b9f58b-cbb2-5350-bf5b-ca24304eeb76

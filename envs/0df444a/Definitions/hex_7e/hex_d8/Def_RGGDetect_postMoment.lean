@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7e.hex_d8.Def_RGGDetect_postMoment
 -- name    : RGGDetect_postMoment
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:37:44.270201+00:00
 -- url     : https://prove2.me/theorems/7ed82158-f771-44cc-9ff6-25ca5719d13d
 -- title:

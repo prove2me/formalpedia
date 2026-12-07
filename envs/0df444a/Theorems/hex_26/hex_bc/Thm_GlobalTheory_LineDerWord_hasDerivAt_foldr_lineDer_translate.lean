@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_bc.Thm_GlobalTheory_LineDerWord_hasDerivAt_foldr_lineDer_translate
 -- name    : GlobalTheory.LineDerWord.hasDerivAt_foldr_lineDer_translate
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:43:36.096639+00:00
 -- url     : https://prove2.me/theorems/26bcac3c-ab91-5aea-ad7d-c9664a997fae

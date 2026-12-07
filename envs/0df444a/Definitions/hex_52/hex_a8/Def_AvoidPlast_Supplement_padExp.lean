@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_52.hex_a8.Def_AvoidPlast_Supplement_padExp
 -- name    : AvoidPlast_Supplement_padExp
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T09:00:33.86041+00:00
 -- url     : https://prove2.me/theorems/52a897ea-4dea-48c6-a99a-546f595a1cd8
 -- title:

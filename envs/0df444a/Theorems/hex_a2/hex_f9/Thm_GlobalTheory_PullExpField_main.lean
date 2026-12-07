@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_f9.Thm_GlobalTheory_PullExpField_main
 -- name    : GlobalTheory.PullExpField.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-05T22:32:18.777783+00:00
 -- url     : https://prove2.me/theorems/a2f925f3-0a08-5638-b0cc-a7854dcb6bc2

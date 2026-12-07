@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5e.hex_af.Def_AKSZigZag_RegisterAssignment
 -- name    : AKSZigZag_RegisterAssignment
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T07:17:57.339976+00:00
 -- url     : https://prove2.me/theorems/5eaf85dc-02a2-43a8-b6a1-ef8bcc14bec6
 -- title:

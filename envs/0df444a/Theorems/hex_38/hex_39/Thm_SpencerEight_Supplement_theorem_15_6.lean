@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_38.hex_39.Thm_SpencerEight_Supplement_theorem_15_6
 -- name    : SpencerEight.Supplement.theorem_15_6
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T23:53:38.155204+00:00
 -- url     : https://prove2.me/theorems/3839d492-cdb8-42b5-ab21-6673da1169b4
 -- title:

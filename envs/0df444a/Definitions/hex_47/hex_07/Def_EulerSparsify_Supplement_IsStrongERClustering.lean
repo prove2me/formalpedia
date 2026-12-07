@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_47.hex_07.Def_EulerSparsify_Supplement_IsStrongERClustering
 -- name    : EulerSparsify_Supplement_IsStrongERClustering
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T09:32:20.524657+00:00
 -- url     : https://prove2.me/theorems/4707348c-de4a-4fba-b478-308e42c6a010
 -- title:

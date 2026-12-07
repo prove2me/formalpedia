@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_29.hex_5b.Def_SybilClinch_outsiderPhi
 -- name    : SybilClinch_outsiderPhi
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:37:44.604206+00:00
 -- url     : https://prove2.me/theorems/295bd5fd-2622-40bc-99fb-61ec1c657e3c
 -- title:

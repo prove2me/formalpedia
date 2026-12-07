@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_9b.hex_a0.Thm_MultiParamQEC_eq_19_frame_form
 -- name    : MultiParamQEC.eq_19_frame_form
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:37:56.671904+00:00
 -- url     : https://prove2.me/theorems/9ba000c1-7755-4087-ace7-d475ce1d02da
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_3d.Thm_GlobalTheory_StabLineLevi_proj_x
 -- name    : GlobalTheory.StabLineLevi.proj_x
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:46:09.547486+00:00
 -- url     : https://prove2.me/theorems/e13d49db-5b8d-5ee4-9a88-b694bb0224f1

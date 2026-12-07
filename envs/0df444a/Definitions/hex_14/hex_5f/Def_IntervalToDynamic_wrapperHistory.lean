@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_14.hex_5f.Def_IntervalToDynamic_wrapperHistory
 -- name    : IntervalToDynamic_wrapperHistory
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:22:54.188198+00:00
 -- url     : https://prove2.me/theorems/145f7e10-c61c-44cf-aa28-a252692eb9a6
 -- title:

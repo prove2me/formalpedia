@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7d.hex_bf.Def_JRCurvedQFT_Symmetries_fieldSpace
 -- name    : JRCurvedQFT_Symmetries_fieldSpace
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T07:03:57.5332+00:00
 -- url     : https://prove2.me/theorems/7dbf60fc-fc10-4e95-89b7-24f9faf4ffbe
 -- title:

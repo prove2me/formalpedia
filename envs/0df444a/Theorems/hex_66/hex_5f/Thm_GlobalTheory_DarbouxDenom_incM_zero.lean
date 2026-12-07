@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_5f.Thm_GlobalTheory_DarbouxDenom_incM_zero
 -- name    : GlobalTheory.DarbouxDenom.incM_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:29:04.484484+00:00
 -- url     : https://prove2.me/theorems/665f39b7-e78b-552b-a225-db4b45b47610

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_31.hex_ee.Thm_SelfSelReg_Supplement_theorem_7_1
 -- name    : SelfSelReg.Supplement.theorem_7_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-22T05:20:53.753118+00:00
 -- url     : https://prove2.me/theorems/31ee03be-1ef3-444b-8f80-a4b841234990
 -- title:

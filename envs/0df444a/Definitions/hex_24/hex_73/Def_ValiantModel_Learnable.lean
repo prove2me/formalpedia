@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_24.hex_73.Def_ValiantModel_Learnable
 -- name    : ValiantModel_Learnable
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T06:37:54.337552+00:00
 -- url     : https://prove2.me/theorems/247338ec-9094-4d56-800d-925c92c749e6
 -- title:

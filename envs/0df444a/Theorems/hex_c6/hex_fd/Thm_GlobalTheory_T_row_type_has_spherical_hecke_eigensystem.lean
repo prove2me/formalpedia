@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_fd.Thm_GlobalTheory_T_row_type_has_spherical_hecke_eigensystem
 -- name    : GlobalTheory.T.row_type_has_spherical_hecke_eigensystem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T04:23:55.052175+00:00
 -- url     : https://prove2.me/theorems/c6fd6db0-2939-5a5a-8f4e-7032c00ab320

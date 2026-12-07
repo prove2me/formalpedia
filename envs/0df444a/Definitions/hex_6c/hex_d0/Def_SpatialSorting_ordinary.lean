@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_6c.hex_d0.Def_SpatialSorting_ordinary
 -- name    : SpatialSorting_ordinary
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:42:08.125315+00:00
 -- url     : https://prove2.me/theorems/6cd07441-4d39-4c7a-821f-be461d80678e
 -- title:

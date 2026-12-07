@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_24.Thm_GlobalTheory_FockLieQuad_quadOp_X_mul
 -- name    : GlobalTheory.FockLieQuad.quadOp_X_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:34:46.564436+00:00
 -- url     : https://prove2.me/theorems/f724e9d6-654a-5304-930f-47ba73368594

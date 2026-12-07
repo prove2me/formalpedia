@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_e9.Thm_GlobalTheory_T_rationalCompatibility_of_local_identifications
 -- name    : GlobalTheory.T.rationalCompatibility_of_local_identifications
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T05:40:23.787914+00:00
 -- url     : https://prove2.me/theorems/3ee91c55-a934-5806-a42f-2e1a40529e44

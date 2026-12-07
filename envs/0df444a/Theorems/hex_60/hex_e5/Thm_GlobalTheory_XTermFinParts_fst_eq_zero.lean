@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_e5.Thm_GlobalTheory_XTermFinParts_fst_eq_zero
 -- name    : GlobalTheory.XTermFinParts.fst_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:50:23.316232+00:00
 -- url     : https://prove2.me/theorems/60e5a274-d7db-5344-99a9-4c5756eb071e

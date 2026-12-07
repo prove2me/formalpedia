@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_4e.Thm_GlobalTheory_ExportPin_Model_classSum_of_pin
 -- name    : GlobalTheory.ExportPin.Model.classSum_of_pin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:41:24.840109+00:00
 -- url     : https://prove2.me/theorems/124ea559-42ab-5745-8546-998389debacd

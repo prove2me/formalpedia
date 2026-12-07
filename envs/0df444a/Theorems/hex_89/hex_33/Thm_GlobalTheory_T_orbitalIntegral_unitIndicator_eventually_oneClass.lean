@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_33.Thm_GlobalTheory_T_orbitalIntegral_unitIndicator_eventually_oneClass
 -- name    : GlobalTheory.T.orbitalIntegral_unitIndicator_eventually_oneClass
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T07:06:49.665145+00:00
 -- url     : https://prove2.me/theorems/89338f81-b297-5f82-be70-8d790c0ba235

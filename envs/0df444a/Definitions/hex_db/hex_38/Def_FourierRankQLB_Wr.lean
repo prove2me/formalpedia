@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_db.hex_38.Def_FourierRankQLB_Wr
 -- name    : FourierRankQLB_Wr
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T00:42:18.375013+00:00
 -- url     : https://prove2.me/theorems/db383db0-d466-4d82-bc29-b35fa93187be
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c8.hex_1a.Thm_QCopyMono_eq_2
 -- name    : QCopyMono.eq_2
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:43:03.720078+00:00
 -- url     : https://prove2.me/theorems/c81abc10-6bd0-4424-b161-80d309659bba
 -- title:

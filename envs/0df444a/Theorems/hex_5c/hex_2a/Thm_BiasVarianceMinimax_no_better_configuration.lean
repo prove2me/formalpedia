@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_5c.hex_2a.Thm_BiasVarianceMinimax_no_better_configuration
 -- name    : BiasVarianceMinimax.no_better_configuration
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:32:45.491119+00:00
 -- url     : https://prove2.me/theorems/5c2a9e54-979c-4385-aa62-df763ac90241
 -- title:

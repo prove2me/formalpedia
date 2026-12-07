@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_10.hex_55.Thm_TentNoise_lemma_B_5
 -- name    : TentNoise.lemma_B_5
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-12T06:43:24.488796+00:00
 -- url     : https://prove2.me/theorems/10559ee3-c734-4aa0-a4b3-a926ad72ee7e
 -- title:

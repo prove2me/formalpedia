@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_d2.hex_b6.Thm_PFRelease_theorem_4_3
 -- name    : PFRelease.theorem_4_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:47:08.035705+00:00
 -- url     : https://prove2.me/theorems/d2b6dbfa-d1df-4f47-a75b-75a7ea0912ee
 -- title:

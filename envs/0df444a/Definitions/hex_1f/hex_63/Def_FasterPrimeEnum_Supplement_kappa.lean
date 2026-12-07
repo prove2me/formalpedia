@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_1f.hex_63.Def_FasterPrimeEnum_Supplement_kappa
 -- name    : FasterPrimeEnum_Supplement_kappa
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T05:48:23.370267+00:00
 -- url     : https://prove2.me/theorems/1f63be8d-d89e-4dbc-8a06-fdc5602105b2
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_6b.hex_a7.Def_MaxObjBandit_regret
 -- name    : MaxObjBandit_regret
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:33:54.554931+00:00
 -- url     : https://prove2.me/theorems/6ba7321f-7259-4b39-aa0b-808ef034c707
 -- title:

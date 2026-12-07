@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_c9.Thm_GlobalTheory_T_conjugate_top_bound_of_inputs
 -- name    : GlobalTheory.T.conjugate_top_bound_of_inputs
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T07:02:29.365354+00:00
 -- url     : https://prove2.me/theorems/b3c9127d-59a4-5649-a05f-03efeebbb50d

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_10.hex_69.Def_OfflineToOnline_polarCone
 -- name    : OfflineToOnline_polarCone
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:33:14.049367+00:00
 -- url     : https://prove2.me/theorems/10695457-558b-4d14-afa6-5bc141185551
 -- title:

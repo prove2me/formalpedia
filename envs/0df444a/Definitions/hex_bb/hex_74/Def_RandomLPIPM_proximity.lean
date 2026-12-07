@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_bb.hex_74.Def_RandomLPIPM_proximity
 -- name    : RandomLPIPM_proximity
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T03:09:02.847821+00:00
 -- url     : https://prove2.me/theorems/bb74a4a1-bc89-4c7b-b8dd-0af4f8b59a93
 -- title:

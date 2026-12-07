@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_af.hex_32.Def_OptQJunta_Supplement_IsJuntaC
 -- name    : OptQJunta_Supplement_IsJuntaC
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T00:13:18.772921+00:00
 -- url     : https://prove2.me/theorems/af324ee7-7eb0-4e42-ab1a-9f0118eb1808
 -- title:

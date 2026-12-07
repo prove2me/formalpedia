@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d7.hex_72.Def_OptimalSpectrum_Entangled_BucketOutcome
 -- name    : OptimalSpectrum_Entangled_BucketOutcome
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T07:18:09.651195+00:00
 -- url     : https://prove2.me/theorems/d772c4b2-c8a2-4c15-9ddd-438c113e2232
 -- title:

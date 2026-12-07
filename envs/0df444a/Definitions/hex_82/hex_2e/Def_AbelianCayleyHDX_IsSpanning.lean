@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_82.hex_2e.Def_AbelianCayleyHDX_IsSpanning
 -- name    : AbelianCayleyHDX_IsSpanning
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T22:34:19.443661+00:00
 -- url     : https://prove2.me/theorems/822ec7e7-4e94-4553-82fd-15d745433b34
 -- title:

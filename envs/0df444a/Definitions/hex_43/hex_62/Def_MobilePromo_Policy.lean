@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_43.hex_62.Def_MobilePromo_Policy
 -- name    : MobilePromo_Policy
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:16:39.846522+00:00
 -- url     : https://prove2.me/theorems/4362b006-5e72-4ade-acb9-90e22739ebc3
 -- title:

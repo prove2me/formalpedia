@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_19.Thm_PositivityTheory_Rg_BcB_CG_InfiniteConvergence_coeff_defect_X_pow
 -- name    : PositivityTheory.Rg.BcB.CG.InfiniteConvergence.coeff_defect_X_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:51:15.317999+00:00
 -- url     : https://prove2.me/theorems/9a19f9f7-75e7-5ca9-a64f-54d78c105d73

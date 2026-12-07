@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_85.hex_49.Def_PreprocOWS_Supplement_searchWinPost
 -- name    : PreprocOWS_Supplement_searchWinPost
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T03:09:39.20957+00:00
 -- url     : https://prove2.me/theorems/85499d59-68eb-4147-83a2-8e74ff2e2253
 -- title:

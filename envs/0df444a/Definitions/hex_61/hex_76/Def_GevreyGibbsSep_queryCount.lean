@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_61.hex_76.Def_GevreyGibbsSep_queryCount
 -- name    : GevreyGibbsSep_queryCount
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T16:40:28.065684+00:00
 -- url     : https://prove2.me/theorems/61763260-3866-49ce-84a4-affa1bffccf7
 -- title:

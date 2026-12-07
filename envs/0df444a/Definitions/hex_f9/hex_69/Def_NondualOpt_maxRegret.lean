@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f9.hex_69.Def_NondualOpt_maxRegret
 -- name    : NondualOpt_maxRegret
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T23:57:40.108919+00:00
 -- url     : https://prove2.me/theorems/f9696409-1ad4-4a3a-9bdb-75c8aeba6e7c
 -- title:

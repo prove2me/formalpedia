@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_e4.Thm_GlobalTheory_LeviNorm_absE_det_pow_ne
 -- name    : GlobalTheory.LeviNorm.absE_det_pow_ne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:45:13.145279+00:00
 -- url     : https://prove2.me/theorems/10e4fd6f-cc1c-524f-8937-d9146c458aa1

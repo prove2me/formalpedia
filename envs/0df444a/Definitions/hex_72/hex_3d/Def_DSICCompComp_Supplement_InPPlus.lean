@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_72.hex_3d.Def_DSICCompComp_Supplement_InPPlus
 -- name    : DSICCompComp_Supplement_InPPlus
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T14:27:01.460605+00:00
 -- url     : https://prove2.me/theorems/723dbfaf-3007-4b6a-bf25-058dfe43a2fd
 -- title:

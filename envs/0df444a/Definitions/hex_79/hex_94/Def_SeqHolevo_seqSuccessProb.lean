@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_79.hex_94.Def_SeqHolevo_seqSuccessProb
 -- name    : SeqHolevo_seqSuccessProb
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T17:58:36.751987+00:00
 -- url     : https://prove2.me/theorems/7994f552-2de6-4ebe-9848-04740e5079f1
 -- title:

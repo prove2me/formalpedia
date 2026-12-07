@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b2.hex_62.Def_LinSysAmp_Supplement_KeyAgreement
 -- name    : LinSysAmp_Supplement_KeyAgreement
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T02:48:56.886202+00:00
 -- url     : https://prove2.me/theorems/b2620f9e-ff91-4b24-9b5a-6cf8877f5b0c
 -- title:

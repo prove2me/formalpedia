@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_02.hex_0f.Def_GeomDRSub_drawLaw
 -- name    : GeomDRSub_drawLaw
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:10:13.151409+00:00
 -- url     : https://prove2.me/theorems/020ff7a5-0236-434f-abcf-c6ef6feff9df
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_d5.Thm_GlobalTheory_chernInt_indep_of_iso
 -- name    : GlobalTheory.chernInt_indep_of_iso
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:21:04.444703+00:00
 -- url     : https://prove2.me/theorems/09d50992-e1ff-5481-828b-222c1974daab

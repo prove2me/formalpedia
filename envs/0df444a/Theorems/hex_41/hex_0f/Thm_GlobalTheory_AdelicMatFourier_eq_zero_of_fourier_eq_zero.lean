@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_0f.Thm_GlobalTheory_AdelicMatFourier_eq_zero_of_fourier_eq_zero
 -- name    : GlobalTheory.AdelicMatFourier.eq_zero_of_fourier_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-05T21:18:57.663133+00:00
 -- url     : https://prove2.me/theorems/410f79a3-be9a-5b29-9d2c-611ef10e7da8

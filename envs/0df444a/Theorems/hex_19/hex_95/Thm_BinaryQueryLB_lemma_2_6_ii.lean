@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_19.hex_95.Thm_BinaryQueryLB_lemma_2_6_ii
 -- name    : BinaryQueryLB.lemma_2_6_ii
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:48:33.730821+00:00
 -- url     : https://prove2.me/theorems/19955e86-b98e-41f4-9358-0530075202b4
 -- title:

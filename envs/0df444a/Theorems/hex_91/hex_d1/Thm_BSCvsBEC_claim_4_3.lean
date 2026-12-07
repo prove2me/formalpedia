@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_91.hex_d1.Thm_BSCvsBEC_claim_4_3
 -- name    : BSCvsBEC.claim_4_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T08:40:21.945237+00:00
 -- url     : https://prove2.me/theorems/91d13805-5d91-434b-8360-7404fbe5fd22
 -- title:

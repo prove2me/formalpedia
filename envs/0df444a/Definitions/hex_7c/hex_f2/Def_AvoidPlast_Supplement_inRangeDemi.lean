@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7c.hex_f2.Def_AvoidPlast_Supplement_inRangeDemi
 -- name    : AvoidPlast_Supplement_inRangeDemi
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T09:05:16.123289+00:00
 -- url     : https://prove2.me/theorems/7cf2f5ec-9886-489f-8d6d-eeabfb34a54f
 -- title:

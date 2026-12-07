@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ff.hex_eb.Thm_ProcessingNetworks_CTMCFoster_uniformized_irreducible
 -- name    : ProcessingNetworks.CTMCFoster.uniformized_irreducible
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T13:27:39.77372+00:00
 -- url     : https://prove2.me/theorems/ffeb11af-4948-4d92-95f0-6f4550071dc1
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c6.hex_c2.Def_AdditiveConvexity_IsAdditivelyConvexOn
 -- name    : AdditiveConvexity_IsAdditivelyConvexOn
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T07:49:21.467139+00:00
 -- url     : https://prove2.me/theorems/c6c2c9e1-baea-4d7d-a1b9-53672aa5ef71
 -- title:

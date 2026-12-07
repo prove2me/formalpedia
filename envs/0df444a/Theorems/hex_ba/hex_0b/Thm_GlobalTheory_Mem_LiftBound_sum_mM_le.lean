@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_0b.Thm_GlobalTheory_Mem_LiftBound_sum_mM_le
 -- name    : GlobalTheory.Mem.LiftBound.sum_mM_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:47:30.88454+00:00
 -- url     : https://prove2.me/theorems/ba0bcebc-5043-5187-85e8-f2b9e838654b

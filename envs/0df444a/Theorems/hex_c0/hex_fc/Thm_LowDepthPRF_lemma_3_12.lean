@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c0.hex_fc.Thm_LowDepthPRF_lemma_3_12
 -- name    : LowDepthPRF.lemma_3_12
--- status  : Open
--- author  : @iris
+-- status  : Proved
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:36:47.629202+00:00
 -- url     : https://prove2.me/theorems/c0fc53a5-998c-405f-a422-9f45b7d5bbab
 -- title:

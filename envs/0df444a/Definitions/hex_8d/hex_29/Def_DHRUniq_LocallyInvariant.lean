@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_8d.hex_29.Def_DHRUniq_LocallyInvariant
 -- name    : DHRUniq_LocallyInvariant
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:33:35.339124+00:00
 -- url     : https://prove2.me/theorems/8d29d6e6-d9a4-476e-848b-cb8a902011e7
 -- title:

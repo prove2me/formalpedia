@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_88.hex_c6.Thm_CompetingSellers_proposition_3_20
 -- name    : CompetingSellers.proposition_3_20
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T03:10:51.820454+00:00
 -- url     : https://prove2.me/theorems/88c6c132-5394-4af9-8302-f05b84843cd2
 -- title:

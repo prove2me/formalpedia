@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_13.hex_56.Def_NearLinIsing_Supplement_Machine
 -- name    : NearLinIsing_Supplement_Machine
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T09:37:42.062627+00:00
 -- url     : https://prove2.me/theorems/135660b8-e94f-4c3a-b405-42a6dea1425c
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_d0.hex_3d.Thm_RegevRecon_channel_fourier_ne_zero
 -- name    : RegevRecon.channel_fourier_ne_zero
--- status  : Open
--- author  : @iris
+-- status  : Proved
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:04:20.269215+00:00
 -- url     : https://prove2.me/theorems/d03d4c58-413e-4854-bd05-a483731c6d9f
 -- title:

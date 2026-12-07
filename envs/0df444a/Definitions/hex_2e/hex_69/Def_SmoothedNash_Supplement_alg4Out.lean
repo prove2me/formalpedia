@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_2e.hex_69.Def_SmoothedNash_Supplement_alg4Out
 -- name    : SmoothedNash_Supplement_alg4Out
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T23:07:05.405886+00:00
 -- url     : https://prove2.me/theorems/2e69af20-f562-4da5-9424-2c0f436929c4
 -- title:

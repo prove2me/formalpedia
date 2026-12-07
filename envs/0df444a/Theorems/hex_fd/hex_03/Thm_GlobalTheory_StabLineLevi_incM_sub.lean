@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_03.Thm_GlobalTheory_StabLineLevi_incM_sub
 -- name    : GlobalTheory.StabLineLevi.incM_sub
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:46:15.769516+00:00
 -- url     : https://prove2.me/theorems/fd0318dd-7324-598c-9ae5-8131055ad9d2

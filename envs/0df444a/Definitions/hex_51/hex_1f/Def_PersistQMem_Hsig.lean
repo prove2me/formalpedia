@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_51.hex_1f.Def_PersistQMem_Hsig
 -- name    : PersistQMem_Hsig
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T08:42:43.302198+00:00
 -- url     : https://prove2.me/theorems/511f3ea7-d4ba-47ea-afd8-83b851f7f69f
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_41.hex_32.Def_OptGaussTomo_fermiHaar
 -- name    : OptGaussTomo_fermiHaar
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T04:06:35.82004+00:00
 -- url     : https://prove2.me/theorems/4132940b-f4d2-467a-9d7a-953737f9be76
 -- title:

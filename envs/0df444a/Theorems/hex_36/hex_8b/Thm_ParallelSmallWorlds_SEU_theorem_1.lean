@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_36.hex_8b.Thm_ParallelSmallWorlds_SEU_theorem_1
 -- name    : ParallelSmallWorlds.SEU.theorem_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T18:54:27.416391+00:00
 -- url     : https://prove2.me/theorems/368bd5d4-fe7d-434f-ac2b-12876d13af70
 -- title:

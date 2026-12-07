@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_45.hex_f5.Def_DelayedGamesMAO_Ain
 -- name    : DelayedGamesMAO_Ain
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:23:42.971814+00:00
 -- url     : https://prove2.me/theorems/45f5c5fe-a682-413d-b288-500fc3461e36
 -- title:

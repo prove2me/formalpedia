@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_c1.Thm_PositivityTheory_Rg_BcB_G3_StructP_fac_roots
 -- name    : PositivityTheory.Rg.BcB.G3.StructP.fac_roots
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:32:39.348354+00:00
 -- url     : https://prove2.me/theorems/77c1e315-37bc-51fc-90ab-dab2e2a6484d

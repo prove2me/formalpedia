@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_1c.hex_43.Thm_BaconThesis_Control_eq_3_5
 -- name    : BaconThesis.Control.eq_3_5
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T15:58:56.246376+00:00
 -- url     : https://prove2.me/theorems/1c43c43d-da61-49a9-8007-3dbda351c445
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_dc.hex_9d.Def_SymCircMM_Circuit
 -- name    : SymCircMM_Circuit
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T17:29:38.176906+00:00
 -- url     : https://prove2.me/theorems/dc9d40be-48ff-4b49-8c8b-564b0024ed46
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_48.hex_56.Def_RepellingPairs_IntegralFlow
 -- name    : RepellingPairs_IntegralFlow
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T11:05:23.621616+00:00
 -- url     : https://prove2.me/theorems/4856164b-954a-4fcb-b112-bf3a8e54799d
 -- title:

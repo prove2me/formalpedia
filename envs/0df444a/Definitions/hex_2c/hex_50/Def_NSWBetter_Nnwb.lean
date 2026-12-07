@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_2c.hex_50.Def_NSWBetter_Nnwb
 -- name    : NSWBetter_Nnwb
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:57:38.253487+00:00
 -- url     : https://prove2.me/theorems/2c50fd6a-e76c-4593-9d47-dee75f47eef4
 -- title:

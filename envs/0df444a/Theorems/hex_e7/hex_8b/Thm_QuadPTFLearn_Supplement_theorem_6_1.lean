@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_e7.hex_8b.Thm_QuadPTFLearn_Supplement_theorem_6_1
 -- name    : QuadPTFLearn.Supplement.theorem_6_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T03:42:38.038079+00:00
 -- url     : https://prove2.me/theorems/e78b7923-8c21-461b-a081-8871f474665d
 -- title:

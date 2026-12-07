@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ba.hex_b1.Def_QGChasing_cpdGamma
 -- name    : QGChasing_cpdGamma
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:26:32.446987+00:00
 -- url     : https://prove2.me/theorems/bab1aa08-630e-4dee-861f-c0586451237c
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_7a.hex_b2.Thm_GenCountSampleLLL_lemma_6_2
 -- name    : GenCountSampleLLL.lemma_6_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T04:56:18.344568+00:00
 -- url     : https://prove2.me/theorems/7ab2d045-e5ff-433f-a09e-afe69be4f05e
 -- title:

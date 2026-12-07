@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_45.hex_9d.Thm_GevreyGibbsSep_corollary_1
 -- name    : GevreyGibbsSep.corollary_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T16:45:07.830208+00:00
 -- url     : https://prove2.me/theorems/459d3697-e946-4cf8-9a3f-69842b040571
 -- title:

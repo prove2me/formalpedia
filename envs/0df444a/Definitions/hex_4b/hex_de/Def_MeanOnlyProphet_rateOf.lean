@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4b.hex_de.Def_MeanOnlyProphet_rateOf
 -- name    : MeanOnlyProphet_rateOf
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T03:22:05.073202+00:00
 -- url     : https://prove2.me/theorems/4bde4262-d274-4615-a4ea-a81a58f1b2e4
 -- title:

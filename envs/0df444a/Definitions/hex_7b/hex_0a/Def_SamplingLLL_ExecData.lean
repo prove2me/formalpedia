@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7b.hex_0a.Def_SamplingLLL_ExecData
 -- name    : SamplingLLL_ExecData
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T15:56:23.981215+00:00
 -- url     : https://prove2.me/theorems/7b0a1332-f30f-4b42-a2c8-7ccbc1ba9130
 -- title:

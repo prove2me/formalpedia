@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e1.hex_4b.Def_SpatialSorting_Zhat
 -- name    : SpatialSorting_Zhat
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:50:10.784198+00:00
 -- url     : https://prove2.me/theorems/e14bd326-cbcf-4034-be35-8bb639b0ae2c
 -- title:

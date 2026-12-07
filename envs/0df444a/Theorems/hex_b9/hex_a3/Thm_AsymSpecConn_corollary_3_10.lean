@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_b9.hex_a3.Thm_AsymSpecConn_corollary_3_10
 -- name    : AsymSpecConn.corollary_3_10
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T06:40:53.673715+00:00
 -- url     : https://prove2.me/theorems/b9a3bb10-e691-4a1d-bd6f-eb5d4c13acff
 -- title:

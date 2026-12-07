@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_74.hex_d5.Thm_OptGaussTomo_corollary_4_1
 -- name    : OptGaussTomo.corollary_4_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T04:07:48.968502+00:00
 -- url     : https://prove2.me/theorems/74d5c2d1-01c1-43da-b7a4-8c934616093b
 -- title:

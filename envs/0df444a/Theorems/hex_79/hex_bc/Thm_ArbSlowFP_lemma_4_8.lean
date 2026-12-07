@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_79.hex_bc.Thm_ArbSlowFP_lemma_4_8
 -- name    : ArbSlowFP.lemma_4_8
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T20:52:15.190966+00:00
 -- url     : https://prove2.me/theorems/79bcfbb3-4bbd-49d8-8529-b35295be055f
 -- title:

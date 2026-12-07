@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_cc.hex_47.Thm_AcceptSubcube_Supplement_theorem_4_11
 -- name    : AcceptSubcube.Supplement.theorem_4_11
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T01:52:22.702798+00:00
 -- url     : https://prove2.me/theorems/cc474825-28c0-42ba-9967-1dba7576ab1d
 -- title:

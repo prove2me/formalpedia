@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_56.hex_9c.Def_FermiHubbardMix_Supplement_lindFRQ
 -- name    : FermiHubbardMix_Supplement_lindFRQ
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T00:02:05.557309+00:00
 -- url     : https://prove2.me/theorems/569c464c-bc74-4c69-a3c6-7ad02e7f4964
 -- title:

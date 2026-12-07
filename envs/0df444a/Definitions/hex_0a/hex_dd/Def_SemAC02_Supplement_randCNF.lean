@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0a.hex_dd.Def_SemAC02_Supplement_randCNF
 -- name    : SemAC02_Supplement_randCNF
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T19:44:03.916946+00:00
 -- url     : https://prove2.me/theorems/0add1cbc-ab05-465e-b2cb-723689b7909a
 -- title:

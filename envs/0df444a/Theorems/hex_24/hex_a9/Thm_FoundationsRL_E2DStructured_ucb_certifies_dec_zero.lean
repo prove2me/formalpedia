@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_24.hex_a9.Thm_FoundationsRL_E2DStructured_ucb_certifies_dec_zero
 -- name    : FoundationsRL.E2DStructured.ucb_certifies_dec_zero
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:26:34.737756+00:00
 -- url     : https://prove2.me/theorems/24a933de-dbed-473a-a799-1e2cc9c69372
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_6d.hex_1f.Thm_FanInSemigroup_lemma_2_2
 -- name    : FanInSemigroup.lemma_2_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:32:49.912807+00:00
 -- url     : https://prove2.me/theorems/6d1f6479-985f-4b38-9085-9433033947ee
 -- title:

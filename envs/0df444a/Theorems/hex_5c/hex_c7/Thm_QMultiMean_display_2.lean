@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_5c.hex_c7.Thm_QMultiMean_display_2
 -- name    : QMultiMean.display_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-11T04:09:47.21293+00:00
 -- url     : https://prove2.me/theorems/5cc7c26a-4fb6-4af9-b43a-ad6749a9ec02
 -- title:

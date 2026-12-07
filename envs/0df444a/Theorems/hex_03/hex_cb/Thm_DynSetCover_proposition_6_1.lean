@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_03.hex_cb.Thm_DynSetCover_proposition_6_1
 -- name    : DynSetCover.proposition_6_1
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:47:51.826909+00:00
 -- url     : https://prove2.me/theorems/03cb4da6-492f-4e0c-9050-6ecb0df8ca0a
 -- title:

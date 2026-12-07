@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_97.hex_7d.Thm_GapAgnosticGS_theorem_3_8
 -- name    : GapAgnosticGS.theorem_3_8
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:36:38.387299+00:00
 -- url     : https://prove2.me/theorems/977d5a62-d12b-430c-81d8-d2d713053cd8
 -- title:

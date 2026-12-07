@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_cd.Thm_GlobalTheory_SobClass_isArchUnit_der
 -- name    : GlobalTheory.SobClass.isArchUnit_der
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:02:34.478126+00:00
 -- url     : https://prove2.me/theorems/cacd3575-cd94-5e36-9859-0334c14612fa

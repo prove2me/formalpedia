@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0d.hex_b0.Def_PathRecording_pathOracle
 -- name    : PathRecording_pathOracle
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T08:07:44.793468+00:00
 -- url     : https://prove2.me/theorems/0db087dd-1ad5-4251-8409-2af96eb09005
 -- title:

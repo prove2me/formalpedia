@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c5.hex_0d.Thm_AssignToSeatRM_rdp_choice_lower_bound
 -- name    : AssignToSeatRM.rdp_choice_lower_bound
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:26:52.216628+00:00
 -- url     : https://prove2.me/theorems/c50d9f10-394a-4a9e-a370-388e44f020ab
 -- title:

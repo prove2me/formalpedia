@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_12.Thm_GlobalTheory_DetTranslate_conj_translates_det
 -- name    : GlobalTheory.DetTranslate.conj_translates_det
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T05:52:05.587482+00:00
 -- url     : https://prove2.me/theorems/22124399-04c7-5593-918b-8b1cb3756bd1

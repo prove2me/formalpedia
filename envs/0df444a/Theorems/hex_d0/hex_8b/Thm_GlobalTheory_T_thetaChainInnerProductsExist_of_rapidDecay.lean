@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_8b.Thm_GlobalTheory_T_thetaChainInnerProductsExist_of_rapidDecay
 -- name    : GlobalTheory.T.thetaChainInnerProductsExist_of_rapidDecay
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T06:45:47.420037+00:00
 -- url     : https://prove2.me/theorems/d08b4d57-a2a8-5909-823a-28bb90145579

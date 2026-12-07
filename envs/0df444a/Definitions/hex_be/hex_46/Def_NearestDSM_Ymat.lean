@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_be.hex_46.Def_NearestDSM_Ymat
 -- name    : NearestDSM_Ymat
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:17:30.110578+00:00
 -- url     : https://prove2.me/theorems/be46ba6f-5fc8-4caf-bb25-1b25faffbef9
 -- title:

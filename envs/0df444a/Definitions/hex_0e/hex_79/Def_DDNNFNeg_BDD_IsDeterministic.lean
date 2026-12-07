@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0e.hex_79.Def_DDNNFNeg_BDD_IsDeterministic
 -- name    : DDNNFNeg_BDD_IsDeterministic
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T07:22:00.009321+00:00
 -- url     : https://prove2.me/theorems/0e797dc1-7c7c-4032-9ab1-ea3a046cb5f5
 -- title:

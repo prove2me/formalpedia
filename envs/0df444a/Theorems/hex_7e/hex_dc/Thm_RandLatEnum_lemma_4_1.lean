@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_7e.hex_dc.Thm_RandLatEnum_lemma_4_1
 -- name    : RandLatEnum.lemma_4_1
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T23:14:48.395908+00:00
 -- url     : https://prove2.me/theorems/7edcef7a-d9c8-4702-94e0-ee69b7d03486
 -- title:

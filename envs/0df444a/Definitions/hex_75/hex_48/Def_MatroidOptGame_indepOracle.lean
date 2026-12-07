@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_75.hex_48.Def_MatroidOptGame_indepOracle
 -- name    : MatroidOptGame_indepOracle
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T12:49:46.339861+00:00
 -- url     : https://prove2.me/theorems/7548fe14-c9fb-4eae-a418-8b8a81d8bbc4
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_70.hex_d2.Def_AdvMultiplayer_armOrdinary
 -- name    : AdvMultiplayer_armOrdinary
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:59:56.30306+00:00
 -- url     : https://prove2.me/theorems/70d25bad-776d-45ea-9b33-bbe07b66a7d7
 -- title:

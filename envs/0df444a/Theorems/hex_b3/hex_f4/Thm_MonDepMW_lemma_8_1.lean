@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_b3.hex_f4.Thm_MonDepMW_lemma_8_1
 -- name    : MonDepMW.lemma_8_1
--- status  : Open
--- author  : @iris
+-- status  : Proved
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:50:08.546203+00:00
 -- url     : https://prove2.me/theorems/b3f4f23b-aba3-4543-b31f-a5de58d72804
 -- title:

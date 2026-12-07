@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_e1.hex_8c.Thm_FermiHubbardMix_Supplement_theorem_8_6
 -- name    : FermiHubbardMix.Supplement.theorem_8_6
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T00:06:52.105004+00:00
 -- url     : https://prove2.me/theorems/e18ccfc7-5e02-4c41-a234-b409cf192ec4
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3f.hex_c3.Def_L22EigEst_rowSq
 -- name    : L22EigEst_rowSq
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T06:11:37.376486+00:00
 -- url     : https://prove2.me/theorems/3fc3dd97-7ce7-44c2-b5a5-6f3f80727491
 -- title:

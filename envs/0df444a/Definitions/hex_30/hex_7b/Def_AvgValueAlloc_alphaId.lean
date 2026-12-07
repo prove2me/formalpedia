@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_30.hex_7b.Def_AvgValueAlloc_alphaId
 -- name    : AvgValueAlloc_alphaId
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T11:36:26.548206+00:00
 -- url     : https://prove2.me/theorems/307bb451-1bb9-4a81-809e-1d49788c3825
 -- title:

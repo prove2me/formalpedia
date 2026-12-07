@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_d0.Thm_GlobalTheory_SplitDblPar_diagonalFixingDoublingMatrix_mem_integralSiegelParabolic
 -- name    : GlobalTheory.SplitDblPar.diagonalFixingDoublingMatrix_mem_integralSiegelParabolic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:00:43.52665+00:00
 -- url     : https://prove2.me/theorems/a8d0a1e9-16b8-51c4-a5d3-6fd35e8af140

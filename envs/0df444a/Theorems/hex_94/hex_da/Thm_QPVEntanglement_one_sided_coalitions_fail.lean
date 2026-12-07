@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_94.hex_da.Thm_QPVEntanglement_one_sided_coalitions_fail
 -- name    : QPVEntanglement.one_sided_coalitions_fail
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-11T08:38:09.103249+00:00
 -- url     : https://prove2.me/theorems/94dae3e9-d1b9-4f02-9caa-d21cd80acd44
 -- title:

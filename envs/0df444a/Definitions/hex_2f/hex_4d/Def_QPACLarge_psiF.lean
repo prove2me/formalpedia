@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_2f.hex_4d.Def_QPACLarge_psiF
 -- name    : QPACLarge_psiF
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:06:20.404176+00:00
 -- url     : https://prove2.me/theorems/2f4d451e-4b2c-4bc5-b043-5680364f4104
 -- title:

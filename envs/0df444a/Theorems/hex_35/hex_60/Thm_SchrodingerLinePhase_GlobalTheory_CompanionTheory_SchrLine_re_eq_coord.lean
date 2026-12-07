@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_60.Thm_SchrodingerLinePhase_GlobalTheory_CompanionTheory_SchrLine_re_eq_coord
 -- name    : SchrodingerLinePhase.GlobalTheory.CompanionTheory.SchrLine.re_eq_coord
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:35:38.070637+00:00
 -- url     : https://prove2.me/theorems/35602132-ccab-5550-8ac7-6bfef3cba4ce

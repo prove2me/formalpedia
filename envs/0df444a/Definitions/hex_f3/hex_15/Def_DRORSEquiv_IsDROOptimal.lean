@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f3.hex_15.Def_DRORSEquiv_IsDROOptimal
 -- name    : DRORSEquiv_IsDROOptimal
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T13:36:55.112238+00:00
 -- url     : https://prove2.me/theorems/f315b89f-0498-4bd5-9a50-88710f036a9a
 -- title:

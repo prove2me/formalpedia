@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_97.hex_b9.Def_FirstChoiceDesign_Case2b
 -- name    : FirstChoiceDesign_Case2b
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:26:52.920061+00:00
 -- url     : https://prove2.me/theorems/97b9cef5-0695-41d7-9e02-61e624b52a56
 -- title:

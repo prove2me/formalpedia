@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_da.hex_8b.Thm_BanditExpDesign_theorem_ec_1
 -- name    : BanditExpDesign.theorem_ec_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:35:24.381601+00:00
 -- url     : https://prove2.me/theorems/da8bc713-6f9b-4278-82af-9a30874b4124
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_64.hex_73.Def_ScutaruFid_IsDensityOperator
 -- name    : ScutaruFid_IsDensityOperator
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T17:56:25.312021+00:00
 -- url     : https://prove2.me/theorems/6473dfc5-ad3a-4b9d-97d0-11c1c1975e41
 -- title:

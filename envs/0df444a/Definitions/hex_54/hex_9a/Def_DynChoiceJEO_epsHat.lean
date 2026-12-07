@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_54.hex_9a.Def_DynChoiceJEO_epsHat
 -- name    : DynChoiceJEO_epsHat
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:38:53.344017+00:00
 -- url     : https://prove2.me/theorems/549a2f0b-ec38-4cc8-ac78-d5f34a8936a1
 -- title:

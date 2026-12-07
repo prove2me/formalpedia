@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_74.hex_35.Def_DevContest_Policy
 -- name    : DevContest_Policy
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:50:16.988273+00:00
 -- url     : https://prove2.me/theorems/74359dbf-d4c4-4a6d-837a-e13e1b8cc8c1
 -- title:

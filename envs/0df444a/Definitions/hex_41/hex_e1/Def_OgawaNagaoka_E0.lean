@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_41.hex_e1.Def_OgawaNagaoka_E0
 -- name    : OgawaNagaoka_E0
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T15:24:18.77693+00:00
 -- url     : https://prove2.me/theorems/41e1a5e5-a469-463f-96b8-8ef78ab3f649
 -- title:

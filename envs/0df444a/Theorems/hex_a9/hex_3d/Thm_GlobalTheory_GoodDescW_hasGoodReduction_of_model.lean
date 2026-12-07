@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_3d.Thm_GlobalTheory_GoodDescW_hasGoodReduction_of_model
 -- name    : GlobalTheory.GoodDescW.hasGoodReduction_of_model
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:40:06.101492+00:00
 -- url     : https://prove2.me/theorems/a93da8b8-1acf-5159-a880-8970266f0783

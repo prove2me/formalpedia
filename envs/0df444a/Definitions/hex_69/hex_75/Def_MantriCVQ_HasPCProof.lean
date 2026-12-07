@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_69.hex_75.Def_MantriCVQ_HasPCProof
 -- name    : MantriCVQ_HasPCProof
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T11:12:49.272216+00:00
 -- url     : https://prove2.me/theorems/69754c86-c80c-4c8b-8284-211a05d833e8
 -- title:

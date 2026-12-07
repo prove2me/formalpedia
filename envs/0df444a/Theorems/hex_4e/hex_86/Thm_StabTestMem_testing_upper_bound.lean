@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_4e.hex_86.Thm_StabTestMem_testing_upper_bound
 -- name    : StabTestMem.testing_upper_bound
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T09:13:02.934034+00:00
 -- url     : https://prove2.me/theorems/4e86eb31-1fa6-4ba7-a39f-b9f50561e5ef
 -- title:

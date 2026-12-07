@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_2e.hex_ae.Thm_SponsoredAssort_prior_independent
 -- name    : SponsoredAssort.prior_independent
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:55:34.811926+00:00
 -- url     : https://prove2.me/theorems/2eae2fdb-ca7c-4c2c-ba9d-3d107d884154
 -- title:

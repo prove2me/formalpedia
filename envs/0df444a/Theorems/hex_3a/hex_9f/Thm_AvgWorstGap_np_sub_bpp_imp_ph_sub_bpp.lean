@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_3a.hex_9f.Thm_AvgWorstGap_np_sub_bpp_imp_ph_sub_bpp
 -- name    : AvgWorstGap.np_sub_bpp_imp_ph_sub_bpp
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T04:48:55.567211+00:00
 -- url     : https://prove2.me/theorems/3a9f38bc-1977-4d59-aa24-d63d5f6e14fa
 -- title:

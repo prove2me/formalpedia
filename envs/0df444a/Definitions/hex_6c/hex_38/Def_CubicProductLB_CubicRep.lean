@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_6c.hex_38.Def_CubicProductLB_CubicRep
 -- name    : CubicProductLB_CubicRep
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:19:49.238869+00:00
 -- url     : https://prove2.me/theorems/6c389310-0879-45fd-89a5-a2a5d3cef096
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_5a.hex_d8.Thm_AccelSGDGrowth_moment_integrability
 -- name    : AccelSGDGrowth.moment_integrability
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:32:41.943589+00:00
 -- url     : https://prove2.me/theorems/5ad87d2e-6de0-4e28-87d2-c3a0cca60b82
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_d1.Thm_GlobalTheory_ThK_towerA_of
 -- name    : GlobalTheory.ThK.towerA_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T04:12:46.177135+00:00
 -- url     : https://prove2.me/theorems/59d19c54-a3b4-5b0b-968f-8cc416255a91

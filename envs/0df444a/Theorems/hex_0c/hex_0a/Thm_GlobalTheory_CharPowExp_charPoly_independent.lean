@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_0a.Thm_GlobalTheory_CharPowExp_charPoly_independent
 -- name    : GlobalTheory.CharPowExp.charPoly_independent
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:30:50.166817+00:00
 -- url     : https://prove2.me/theorems/0c0a2bbd-8fb7-5465-a47f-b7875e5da0a5

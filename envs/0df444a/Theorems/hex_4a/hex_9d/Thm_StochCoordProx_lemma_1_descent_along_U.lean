@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_4a.hex_9d.Thm_StochCoordProx_lemma_1_descent_along_U
 -- name    : StochCoordProx.lemma_1_descent_along_U
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:33:17.060201+00:00
 -- url     : https://prove2.me/theorems/4a9d4704-3995-423f-94c0-8e05cf0cd625
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_71.hex_75.Def_NoisyOWMPC_OWFExists
 -- name    : NoisyOWMPC_OWFExists
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T07:54:59.07285+00:00
 -- url     : https://prove2.me/theorems/717500bc-527f-48d6-a2ba-d6bcb96cff81
 -- title:

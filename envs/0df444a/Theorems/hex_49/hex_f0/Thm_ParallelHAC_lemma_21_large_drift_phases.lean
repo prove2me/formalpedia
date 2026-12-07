@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_49.hex_f0.Thm_ParallelHAC_lemma_21_large_drift_phases
 -- name    : ParallelHAC.lemma_21_large_drift_phases
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T11:30:09.322266+00:00
 -- url     : https://prove2.me/theorems/49f0b190-e90c-4628-a489-a0f90b284e61
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_52.hex_4b.Def_FreeSpencer_pot
 -- name    : FreeSpencer_pot
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:04:29.144189+00:00
 -- url     : https://prove2.me/theorems/524b01a0-6fea-4c10-86bc-8e7bfcea5b1d
 -- title:

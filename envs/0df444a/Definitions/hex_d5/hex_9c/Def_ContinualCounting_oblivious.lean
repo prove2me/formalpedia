@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d5.hex_9c.Def_ContinualCounting_oblivious
 -- name    : ContinualCounting_oblivious
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:41:39.373511+00:00
 -- url     : https://prove2.me/theorems/d59c53ea-f0e7-4de0-8248-80a6fcfe0cce
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_32.hex_5a.Def_ContPatrol_MetricGraph_dist
 -- name    : ContPatrol_MetricGraph_dist
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:11:51.010475+00:00
 -- url     : https://prove2.me/theorems/325abc3c-b786-4e60-b1d3-303d27eccaa9
 -- title:

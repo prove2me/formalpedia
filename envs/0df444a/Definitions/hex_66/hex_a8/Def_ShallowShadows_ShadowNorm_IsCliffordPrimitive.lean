@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_66.hex_a8.Def_ShallowShadows_ShadowNorm_IsCliffordPrimitive
 -- name    : ShallowShadows_ShadowNorm_IsCliffordPrimitive
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:33:26.912753+00:00
 -- url     : https://prove2.me/theorems/66a85bed-a56d-4c4b-90ea-ffdd1de82a38
 -- title:

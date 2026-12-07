@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3b.hex_d3.Def_SmoothNestedSim_empiricalNorm
 -- name    : SmoothNestedSim_empiricalNorm
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:37:15.957449+00:00
 -- url     : https://prove2.me/theorems/3bd356ea-0688-4c60-b144-ea821dc3fa1f
 -- title:

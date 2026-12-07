@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c7.hex_f1.Thm_IsotropicSpin_eq_7
 -- name    : IsotropicSpin.eq_7
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T04:25:16.558207+00:00
 -- url     : https://prove2.me/theorems/c7f1c100-acb8-4dd0-9231-32a1c6f7d0ab
 -- title:

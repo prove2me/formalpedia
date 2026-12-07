@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ba.hex_57.Thm_ParriloTheta_lemma_6_4
 -- name    : ParriloTheta.lemma_6_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:29:11.412979+00:00
 -- url     : https://prove2.me/theorems/ba573897-183f-4721-b8c6-e1b3091cdc3b
 -- title:

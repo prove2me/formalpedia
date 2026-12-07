@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_f8.hex_73.Thm_LeGallBrownianMap_proposition_6_1
 -- name    : LeGallBrownianMap.proposition_6_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:45:50.227301+00:00
 -- url     : https://prove2.me/theorems/f873b9f5-db41-4223-a4d5-872287ee7c7d
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c8.hex_91.Def_ProjFPOracle_alphaFactor
 -- name    : ProjFPOracle_alphaFactor
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:31:53.927852+00:00
 -- url     : https://prove2.me/theorems/c89160d6-7c35-42ca-ba13-50da63dbba32
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0a.hex_ce.Def_QuasiPolyTrace_fourier
 -- name    : QuasiPolyTrace_fourier
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:30:57.076375+00:00
 -- url     : https://prove2.me/theorems/0ace4b98-4668-49c6-a988-90d816083f3f
 -- title:

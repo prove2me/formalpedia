@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_27.hex_e0.Def_CoRSuccGap_refGk
 -- name    : CoRSuccGap_refGk
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T21:48:29.515762+00:00
 -- url     : https://prove2.me/theorems/27e0c0b8-9103-45a4-8c05-19d6899c66c6
 -- title:

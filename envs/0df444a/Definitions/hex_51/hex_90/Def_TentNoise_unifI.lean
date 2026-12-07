@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_51.hex_90.Def_TentNoise_unifI
 -- name    : TentNoise_unifI
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-12T06:39:54.261529+00:00
 -- url     : https://prove2.me/theorems/5190a38e-778b-433c-b319-10f4a7f8977b
 -- title:

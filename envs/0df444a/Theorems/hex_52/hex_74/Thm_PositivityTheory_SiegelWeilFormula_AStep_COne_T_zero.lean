@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_74.Thm_PositivityTheory_SiegelWeilFormula_AStep_COne_T_zero
 -- name    : PositivityTheory.SiegelWeilFormula.AStep.COne.T_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:34:19.048731+00:00
 -- url     : https://prove2.me/theorems/5274451d-5d03-55c3-883c-bd76877da8cc

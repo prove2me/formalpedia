@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ad.hex_46.Def_ComplementarySourcing_Supplement_FixedPriceM_game
 -- name    : ComplementarySourcing_Supplement_FixedPriceM_game
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-27T03:44:34.439149+00:00
 -- url     : https://prove2.me/theorems/ad4641b5-6c1e-44ad-8919-ee9b755afec8
 -- title:

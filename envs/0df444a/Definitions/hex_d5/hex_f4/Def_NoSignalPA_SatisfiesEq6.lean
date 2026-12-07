@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d5.hex_f4.Def_NoSignalPA_SatisfiesEq6
 -- name    : NoSignalPA_SatisfiesEq6
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T16:05:20.888205+00:00
 -- url     : https://prove2.me/theorems/d5f46768-b0f2-45a8-a4c7-fe2b8783a40e
 -- title:

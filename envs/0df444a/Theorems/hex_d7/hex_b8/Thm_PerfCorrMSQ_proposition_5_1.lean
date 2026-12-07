@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_d7.hex_b8.Thm_PerfCorrMSQ_proposition_5_1
 -- name    : PerfCorrMSQ.proposition_5_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:41:19.577798+00:00
 -- url     : https://prove2.me/theorems/d7b8a8b5-2e81-417b-8eed-5509b0f6a9e3
 -- title:

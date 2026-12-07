@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f5.hex_0f.Def_LearnVsOpt_Supplement_Weak
 -- name    : LearnVsOpt_Supplement_Weak
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T04:21:21.135599+00:00
 -- url     : https://prove2.me/theorems/f50f63df-75c6-47c0-84b2-d988540f1fb4
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_45.hex_f6.Thm_PrivBayesTest_Supplement_theorem_1_7
 -- name    : PrivBayesTest.Supplement.theorem_1_7
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T08:11:54.908504+00:00
 -- url     : https://prove2.me/theorems/45f6c307-08f0-4a55-94c2-98ba43240bbf
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_8a.Thm_UpperTheory_ConvolutionTheory_R2_Fo_fkLe
 -- name    : UpperTheory.ConvolutionTheory.R2.Fo.fkLe
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:19:01.969763+00:00
 -- url     : https://prove2.me/theorems/9f8aa0af-52b9-5b06-8a49-3a03804adb00

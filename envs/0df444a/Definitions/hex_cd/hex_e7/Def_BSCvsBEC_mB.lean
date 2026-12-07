@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_cd.hex_e7.Def_BSCvsBEC_mB
 -- name    : BSCvsBEC_mB
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T08:29:46.112379+00:00
 -- url     : https://prove2.me/theorems/cde7037b-aa4e-43ef-aeda-6a5ade85be1c
 -- title:

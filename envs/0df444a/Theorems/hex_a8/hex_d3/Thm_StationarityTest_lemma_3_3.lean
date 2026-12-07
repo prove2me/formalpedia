@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_a8.hex_d3.Thm_StationarityTest_lemma_3_3
 -- name    : StationarityTest.lemma_3_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:25:33.777862+00:00
 -- url     : https://prove2.me/theorems/a8d3fa41-1312-4519-88ca-cefe3ba6dc66
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_a4.hex_82.Thm_RandOrderCSP_claim_4_5
 -- name    : RandOrderCSP.claim_4_5
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:10:42.414381+00:00
 -- url     : https://prove2.me/theorems/a482ac7d-8db6-4219-b84d-8df73c12f45f
 -- title:

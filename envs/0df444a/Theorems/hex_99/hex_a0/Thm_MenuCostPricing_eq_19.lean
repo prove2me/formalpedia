@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_99.hex_a0.Thm_MenuCostPricing_eq_19
 -- name    : MenuCostPricing.eq_19
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:37:55.556897+00:00
 -- url     : https://prove2.me/theorems/99a02de2-1748-41b1-9986-f212cad29caa
 -- title:

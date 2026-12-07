@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a6.hex_91.Thm_GlobalTheory_SpecFac_coef_prod
 -- name    : GlobalTheory.SpecFac.coef_prod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:59:39.755524+00:00
 -- url     : https://prove2.me/theorems/a69118aa-673c-58f4-a44d-e36be0396fe1

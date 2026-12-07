@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e8.hex_bf.Def_ExitSpirals_coupledMap
 -- name    : ExitSpirals_coupledMap
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:01:45.849327+00:00
 -- url     : https://prove2.me/theorems/e8bf8a84-b132-4ed9-98fc-3bdc6f41ac68
 -- title:

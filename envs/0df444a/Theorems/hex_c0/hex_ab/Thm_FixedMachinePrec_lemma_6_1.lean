@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c0.hex_ab.Thm_FixedMachinePrec_lemma_6_1
 -- name    : FixedMachinePrec.lemma_6_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T03:06:34.674684+00:00
 -- url     : https://prove2.me/theorems/c0ab6f62-5e55-4d8a-92c6-b8f4f481e0ac
 -- title:

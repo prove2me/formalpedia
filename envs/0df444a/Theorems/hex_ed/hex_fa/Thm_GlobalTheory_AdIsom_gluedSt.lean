@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_fa.Thm_GlobalTheory_AdIsom_gluedSt
 -- name    : GlobalTheory.AdIsom.gluedSt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-05T20:14:40.357989+00:00
 -- url     : https://prove2.me/theorems/edfac6b9-f44d-5f52-b1f2-a1586dcf3f35

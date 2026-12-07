@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7d.hex_df.Def_FourierRankQLB_Supplement_cStar
 -- name    : FourierRankQLB_Supplement_cStar
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T23:15:23.468767+00:00
 -- url     : https://prove2.me/theorems/7ddf597d-f1fd-4d35-be4e-0b08551e6212
 -- title:

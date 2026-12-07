@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_de.Thm_GlobalTheory_T_hasSum_compactUnitaryFourier_value_one
 -- name    : GlobalTheory.T.hasSum_compactUnitaryFourier_value_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T05:02:56.571551+00:00
 -- url     : https://prove2.me/theorems/0fdebc49-21a9-5875-a399-6334bc95aec7

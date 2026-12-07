@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_df.hex_bf.Def_GPHigherGauge_Flatness_SurfaceCondition
 -- name    : GPHigherGauge_Flatness_SurfaceCondition
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T17:55:42.957068+00:00
 -- url     : https://prove2.me/theorems/dfbf6575-953c-4706-907c-11b570461a8b
 -- title:

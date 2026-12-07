@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_f8.hex_b9.Thm_DarkKnights_eq_16_17
 -- name    : DarkKnights.eq_16_17
--- status  : Open
--- author  : @iris
+-- status  : Proved
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:42:36.548105+00:00
 -- url     : https://prove2.me/theorems/f8b99149-8f41-411f-8aac-1fbc30071b5f
 -- title:

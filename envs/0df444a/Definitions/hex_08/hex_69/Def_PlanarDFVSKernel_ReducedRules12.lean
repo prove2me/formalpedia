@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_08.hex_69.Def_PlanarDFVSKernel_ReducedRules12
 -- name    : PlanarDFVSKernel_ReducedRules12
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:34:10.559604+00:00
 -- url     : https://prove2.me/theorems/0869c50b-35db-4bf7-8e2c-0e88c6006fdb
 -- title:

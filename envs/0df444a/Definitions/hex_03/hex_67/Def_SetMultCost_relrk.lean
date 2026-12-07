@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_03.hex_67.Def_SetMultCost_relrk
 -- name    : SetMultCost_relrk
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T15:52:59.365138+00:00
 -- url     : https://prove2.me/theorems/0367a46e-cb79-4bf8-84ed-ee6529ff5393
 -- title:

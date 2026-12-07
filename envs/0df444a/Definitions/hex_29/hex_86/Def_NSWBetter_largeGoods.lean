@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_29.hex_86.Def_NSWBetter_largeGoods
 -- name    : NSWBetter_largeGoods
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:54:53.838641+00:00
 -- url     : https://prove2.me/theorems/29862e54-6576-4c0a-b91a-fdbc345e6741
 -- title:

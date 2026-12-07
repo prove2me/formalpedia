@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_aa.hex_d9.Def_ImplicitParityWL_ImplicitSystem
 -- name    : ImplicitParityWL_ImplicitSystem
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:12:31.119202+00:00
 -- url     : https://prove2.me/theorems/aad99f10-d1e2-430d-8e8a-b8202a7f1691
 -- title:

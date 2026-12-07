@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7e.hex_9c.Def_MetricTSPSublinear_IsSubtree
 -- name    : MetricTSPSublinear_IsSubtree
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T22:30:59.449922+00:00
 -- url     : https://prove2.me/theorems/7e9c2f85-be9a-4efc-9234-c1789e11c47d
 -- title:

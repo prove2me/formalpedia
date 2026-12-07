@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a9.hex_fd.Def_QuasiStrictNE_KCp
 -- name    : QuasiStrictNE_KCp
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T13:06:56.09325+00:00
 -- url     : https://prove2.me/theorems/a9fd889d-7cc1-4342-963c-e912bd6b7375
 -- title:

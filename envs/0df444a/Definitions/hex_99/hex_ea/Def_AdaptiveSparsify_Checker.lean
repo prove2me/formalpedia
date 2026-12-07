@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_99.hex_ea.Def_AdaptiveSparsify_Checker
 -- name    : AdaptiveSparsify_Checker
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T05:47:19.513806+00:00
 -- url     : https://prove2.me/theorems/99ea26ec-00ad-482d-be81-f5dd6dc715ae
 -- title:

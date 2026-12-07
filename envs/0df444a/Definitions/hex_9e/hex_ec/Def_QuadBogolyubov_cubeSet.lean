@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9e.hex_ec.Def_QuadBogolyubov_cubeSet
 -- name    : QuadBogolyubov_cubeSet
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:03:11.802212+00:00
 -- url     : https://prove2.me/theorems/9eec879b-311b-4eeb-93ca-972200557248
 -- title:

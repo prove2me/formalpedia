@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7b.hex_16.Def_LCPlanarSteiner_windowGraph
 -- name    : LCPlanarSteiner_windowGraph
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T17:04:45.898124+00:00
 -- url     : https://prove2.me/theorems/7b16ff3d-a275-404f-ad26-ce578823eaba
 -- title:

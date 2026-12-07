@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_4a.hex_95.Thm_BSCvsBEC_Supplement_theorem_4_6
 -- name    : BSCvsBEC.Supplement.theorem_4_6
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T06:41:47.074354+00:00
 -- url     : https://prove2.me/theorems/4a951275-0bef-45c7-b6da-33dee2b3e6fa
 -- title:

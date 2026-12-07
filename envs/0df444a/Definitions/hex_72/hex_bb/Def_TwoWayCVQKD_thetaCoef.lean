@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_72.hex_bb.Def_TwoWayCVQKD_thetaCoef
 -- name    : TwoWayCVQKD_thetaCoef
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:44:01.008133+00:00
 -- url     : https://prove2.me/theorems/72bb1f3b-9f69-4eb7-920d-cfcc9e3c167c
 -- title:

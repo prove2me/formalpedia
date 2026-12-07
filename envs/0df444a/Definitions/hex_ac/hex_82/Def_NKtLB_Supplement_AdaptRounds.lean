@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ac.hex_82.Def_NKtLB_Supplement_AdaptRounds
 -- name    : NKtLB_Supplement_AdaptRounds
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T05:22:18.083763+00:00
 -- url     : https://prove2.me/theorems/ac82eb67-86f5-4f53-99e3-5e486b3181b5
 -- title:

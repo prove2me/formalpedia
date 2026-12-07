@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5b.hex_f5.Def_ReplicableOL_hazardAt
 -- name    : ReplicableOL_hazardAt
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T05:46:25.032269+00:00
 -- url     : https://prove2.me/theorems/5bf50efd-b7ac-4449-84ec-b00cb1d52700
 -- title:

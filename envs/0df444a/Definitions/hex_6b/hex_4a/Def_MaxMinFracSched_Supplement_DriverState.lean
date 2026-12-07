@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_6b.hex_4a.Def_MaxMinFracSched_Supplement_DriverState
 -- name    : MaxMinFracSched_Supplement_DriverState
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T19:20:52.57706+00:00
 -- url     : https://prove2.me/theorems/6b4aae62-04ed-4eb2-a6b7-3767f78ceef5
 -- title:

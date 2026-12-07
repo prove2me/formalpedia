@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_af.hex_24.Def_SupermodDRO_ScenarioAssumptions
 -- name    : SupermodDRO_ScenarioAssumptions
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T13:30:56.003422+00:00
 -- url     : https://prove2.me/theorems/af244b54-96e2-42d0-bc2e-8facdd7b9e96
 -- title:

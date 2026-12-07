@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_fe.hex_61.Thm_TreeCoverLB_lemma_5_5
 -- name    : TreeCoverLB.lemma_5_5
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:24:53.649841+00:00
 -- url     : https://prove2.me/theorems/fe61dbe0-e360-4bd9-89b1-5e9026536e0f
 -- title:

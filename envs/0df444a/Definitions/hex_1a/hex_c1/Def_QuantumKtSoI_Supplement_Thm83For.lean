@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_1a.hex_c1.Def_QuantumKtSoI_Supplement_Thm83For
 -- name    : QuantumKtSoI_Supplement_Thm83For
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-22T04:39:35.013798+00:00
 -- url     : https://prove2.me/theorems/1ac15709-b95f-4fe2-bb4a-cee9bc904a1d
 -- title:

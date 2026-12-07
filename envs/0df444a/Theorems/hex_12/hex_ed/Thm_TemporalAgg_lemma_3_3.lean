@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_12.hex_ed.Thm_TemporalAgg_lemma_3_3
 -- name    : TemporalAgg.lemma_3_3
--- status  : Open
--- author  : @iris
+-- status  : Proved
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:38:01.093602+00:00
 -- url     : https://prove2.me/theorems/12ed317d-337d-471e-a7bc-40a45a1370ec
 -- title:

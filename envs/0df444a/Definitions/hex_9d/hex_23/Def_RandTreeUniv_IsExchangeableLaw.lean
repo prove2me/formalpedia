@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9d.hex_23.Def_RandTreeUniv_IsExchangeableLaw
 -- name    : RandTreeUniv_IsExchangeableLaw
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T23:10:13.516304+00:00
 -- url     : https://prove2.me/theorems/9d2330ef-9b39-4f2f-ac15-e985d8d81eec
 -- title:

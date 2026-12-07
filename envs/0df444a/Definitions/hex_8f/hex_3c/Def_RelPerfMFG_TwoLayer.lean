@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_8f.hex_3c.Def_RelPerfMFG_TwoLayer
 -- name    : RelPerfMFG_TwoLayer
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:28:24.041444+00:00
 -- url     : https://prove2.me/theorems/8f3cd2f1-729f-47c8-90f7-6023ebe46c55
 -- title:

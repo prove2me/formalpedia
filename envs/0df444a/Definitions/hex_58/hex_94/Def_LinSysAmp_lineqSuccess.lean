@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_58.hex_94.Def_LinSysAmp_lineqSuccess
 -- name    : LinSysAmp_lineqSuccess
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T15:57:45.740436+00:00
 -- url     : https://prove2.me/theorems/5894e930-8afc-4df7-9bfb-27620073b794
 -- title:

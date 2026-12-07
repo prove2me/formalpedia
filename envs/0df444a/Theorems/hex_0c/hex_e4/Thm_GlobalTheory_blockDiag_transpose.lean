@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_e4.Thm_GlobalTheory_blockDiag_transpose
 -- name    : GlobalTheory.blockDiag_transpose
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:23:36.25369+00:00
 -- url     : https://prove2.me/theorems/0ce42edd-6e1f-5c5d-9d49-f44fac33ff32

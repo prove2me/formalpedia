@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_73.Thm_GlobalTheory_ThetaCplV_exists_orth_of_types
 -- name    : GlobalTheory.ThetaCplV.exists_orth_of_types
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:13:53.22249+00:00
 -- url     : https://prove2.me/theorems/0973151e-2844-5a8f-931d-2e5aefecb79b

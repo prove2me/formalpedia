@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_30.hex_b7.Def_FOMCMonDep_DecidesWithin
 -- name    : FOMCMonDep_DecidesWithin
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:22:37.943486+00:00
 -- url     : https://prove2.me/theorems/30b7309a-4a82-4909-8cce-d57eaca9991f
 -- title:

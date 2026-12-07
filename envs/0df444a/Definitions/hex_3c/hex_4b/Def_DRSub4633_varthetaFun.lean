@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3c.hex_4b.Def_DRSub4633_varthetaFun
 -- name    : DRSub4633_varthetaFun
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T23:58:17.472149+00:00
 -- url     : https://prove2.me/theorems/3c4ba397-81ef-4cc8-91c1-501e1c59dfe3
 -- title:

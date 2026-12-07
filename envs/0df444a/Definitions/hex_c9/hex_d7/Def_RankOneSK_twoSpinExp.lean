@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c9.hex_d7.Def_RankOneSK_twoSpinExp
 -- name    : RankOneSK_twoSpinExp
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:29:38.316227+00:00
 -- url     : https://prove2.me/theorems/c9d7d827-26d9-46ee-bebd-fdf31339e8f9
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_3f.hex_49.Thm_StateIndepNRM_eq_8
 -- name    : StateIndepNRM.eq_8
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T05:38:50.862196+00:00
 -- url     : https://prove2.me/theorems/3f490eb4-a64d-4591-a1e6-84b58d6504ff
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_77.hex_51.Def_LCPlanarSteiner_tokRootData
 -- name    : LCPlanarSteiner_tokRootData
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T17:06:31.886639+00:00
 -- url     : https://prove2.me/theorems/77517308-616d-40fa-a5e9-6b96580ffd93
 -- title:

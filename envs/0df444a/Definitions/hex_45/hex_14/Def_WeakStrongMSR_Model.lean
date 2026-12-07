@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_45.hex_14.Def_WeakStrongMSR_Model
 -- name    : WeakStrongMSR_Model
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T08:25:39.577124+00:00
 -- url     : https://prove2.me/theorems/4514b900-91b1-483c-a396-022c9074ca74
 -- title:

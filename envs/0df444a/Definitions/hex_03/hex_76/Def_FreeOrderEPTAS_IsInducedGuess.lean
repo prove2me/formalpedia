@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_03.hex_76.Def_FreeOrderEPTAS_IsInducedGuess
 -- name    : FreeOrderEPTAS_IsInducedGuess
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:25:06.3282+00:00
 -- url     : https://prove2.me/theorems/0376861c-1cf8-4bc4-b104-2faf6b1c63a7
 -- title:

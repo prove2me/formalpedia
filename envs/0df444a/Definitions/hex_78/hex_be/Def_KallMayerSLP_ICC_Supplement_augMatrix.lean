@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_78.hex_be.Def_KallMayerSLP_ICC_Supplement_augMatrix
 -- name    : KallMayerSLP_ICC_Supplement_augMatrix
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-27T02:38:20.304363+00:00
 -- url     : https://prove2.me/theorems/78be7f6a-babc-4775-b3e8-740055daa4e4
 -- title:

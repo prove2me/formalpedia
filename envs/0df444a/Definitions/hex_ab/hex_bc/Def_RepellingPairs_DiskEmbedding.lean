@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ab.hex_bc.Def_RepellingPairs_DiskEmbedding
 -- name    : RepellingPairs_DiskEmbedding
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T11:01:20.995362+00:00
 -- url     : https://prove2.me/theorems/abbca988-b519-4db3-b25d-67e3e1f0a64b
 -- title:

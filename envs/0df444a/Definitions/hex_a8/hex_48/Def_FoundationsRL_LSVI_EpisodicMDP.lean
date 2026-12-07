@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a8.hex_48.Def_FoundationsRL_LSVI_EpisodicMDP
 -- name    : FoundationsRL_LSVI_EpisodicMDP
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:22:41.324978+00:00
 -- url     : https://prove2.me/theorems/a84872e6-1c28-4dfc-a22f-f62756dc2f84
 -- title:

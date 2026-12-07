@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_47.hex_44.Def_RollingProbeQN_Convex_hess
 -- name    : RollingProbeQN_Convex_hess
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:18:56.695054+00:00
 -- url     : https://prove2.me/theorems/4744a928-69bd-4d47-91e1-0ffab368eb3c
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_36.hex_ed.Thm_LockingAccInfo_eq11_bloch_representation
 -- name    : LockingAccInfo.eq11_bloch_representation
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:40:59.531881+00:00
 -- url     : https://prove2.me/theorems/36edc6b6-32b7-416c-a751-cb5ffceb37ce
 -- title:

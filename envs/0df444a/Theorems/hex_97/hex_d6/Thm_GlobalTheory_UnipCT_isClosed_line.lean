@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_d6.Thm_GlobalTheory_UnipCT_isClosed_line
 -- name    : GlobalTheory.UnipCT.isClosed_line
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:19:38.707488+00:00
 -- url     : https://prove2.me/theorems/97d67e12-4154-5f0f-80c0-58688fd60f9e

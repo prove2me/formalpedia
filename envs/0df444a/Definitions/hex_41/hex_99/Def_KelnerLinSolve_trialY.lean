@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_41.hex_99.Def_KelnerLinSolve_trialY
 -- name    : KelnerLinSolve_trialY
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T07:55:48.387481+00:00
 -- url     : https://prove2.me/theorems/419936c4-7bef-4278-96a1-b5aa604e538a
 -- title:

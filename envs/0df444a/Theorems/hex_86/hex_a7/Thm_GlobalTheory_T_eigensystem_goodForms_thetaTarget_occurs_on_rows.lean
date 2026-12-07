@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_a7.Thm_GlobalTheory_T_eigensystem_goodForms_thetaTarget_occurs_on_rows
 -- name    : GlobalTheory.T.eigensystem_goodForms_thetaTarget_occurs_on_rows
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T04:12:00.016049+00:00
 -- url     : https://prove2.me/theorems/86a73b9a-0db1-5432-866e-14516bd07a32

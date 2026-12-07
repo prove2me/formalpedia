@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_1a.hex_6a.Def_LatentMixDRO_dist2
 -- name    : LatentMixDRO_dist2
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:23:40.35193+00:00
 -- url     : https://prove2.me/theorems/1a6acfea-36ae-4ec7-8a0d-f42b4fd151f9
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_63.hex_c0.Thm_TreeEdgeRankPC_proposition_3_2
 -- name    : TreeEdgeRankPC.proposition_3_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T06:35:12.616757+00:00
 -- url     : https://prove2.me/theorems/63c01536-6203-4014-9049-5b921e96cafa
 -- title:

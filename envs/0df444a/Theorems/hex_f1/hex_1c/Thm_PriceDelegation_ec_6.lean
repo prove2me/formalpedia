@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_f1.hex_1c.Thm_PriceDelegation_ec_6
 -- name    : PriceDelegation.ec_6
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T07:50:37.500702+00:00
 -- url     : https://prove2.me/theorems/f11c069a-d829-4286-bbee-60c35bfe7741
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_20.hex_97.Def_IntADSat_TopSep
 -- name    : IntADSat_TopSep
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T12:52:51.29656+00:00
 -- url     : https://prove2.me/theorems/2097ec28-d40e-49cb-a2b5-f0e8362a042b
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_87.hex_47.Thm_TangleStructTree_Supplement_theorem_6_3
 -- name    : TangleStructTree.Supplement.theorem_6_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T04:13:04.90688+00:00
 -- url     : https://prove2.me/theorems/8747e024-788f-43c1-a720-781346cd807e
 -- title:

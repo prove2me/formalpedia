@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_b7.Thm_GlobalTheory_TorusPart_pullTorus_gtTorus
 -- name    : GlobalTheory.TorusPart.pullTorus_gtTorus
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-05T22:38:21.150895+00:00
 -- url     : https://prove2.me/theorems/c5b753c3-1ea2-5495-b46f-b5ed29325b32

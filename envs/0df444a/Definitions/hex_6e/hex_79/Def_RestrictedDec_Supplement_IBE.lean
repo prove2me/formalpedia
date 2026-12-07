@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_6e.hex_79.Def_RestrictedDec_Supplement_IBE
 -- name    : RestrictedDec_Supplement_IBE
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T13:27:18.899511+00:00
 -- url     : https://prove2.me/theorems/6e79c4f6-2225-4599-9e6e-53d8f9594f8b
 -- title:

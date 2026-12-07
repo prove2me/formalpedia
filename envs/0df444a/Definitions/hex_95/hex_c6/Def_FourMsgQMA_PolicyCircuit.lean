@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_95.hex_c6.Def_FourMsgQMA_PolicyCircuit
 -- name    : FourMsgQMA_PolicyCircuit
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-11T08:29:13.998065+00:00
 -- url     : https://prove2.me/theorems/95c65128-1d28-4214-81d0-a0423c1a123f
 -- title:

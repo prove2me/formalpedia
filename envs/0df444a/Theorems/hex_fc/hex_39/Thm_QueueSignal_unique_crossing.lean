@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_fc.hex_39.Thm_QueueSignal_unique_crossing
 -- name    : QueueSignal.unique_crossing
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T18:06:44.403101+00:00
 -- url     : https://prove2.me/theorems/fc395667-50a2-4207-b3f7-071a0105088b
 -- title:

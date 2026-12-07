@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4c.hex_b8.Def_WildeQIT_Degradable_PureEnsemble
 -- name    : WildeQIT_Degradable_PureEnsemble
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T17:56:14.562899+00:00
 -- url     : https://prove2.me/theorems/4cb8240f-efb4-4777-811d-0644c5ce4452
 -- title:

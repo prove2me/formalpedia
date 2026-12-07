@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_81.hex_62.Def_HiddenPartition_Supplement_HasDrawingWithin
 -- name    : HiddenPartition_Supplement_HasDrawingWithin
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T19:02:55.833749+00:00
 -- url     : https://prove2.me/theorems/8162bf67-047f-4da7-a3c8-3f18bff3b528
 -- title:

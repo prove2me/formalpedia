@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_36.hex_fd.Thm_NearOptOWF_Supplement_theorem_5_2
 -- name    : NearOptOWF.Supplement.theorem_5_2
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T07:14:43.759822+00:00
 -- url     : https://prove2.me/theorems/36fdb9cc-2c7e-4ad7-9c0a-3c19a0a43ee4
 -- title:

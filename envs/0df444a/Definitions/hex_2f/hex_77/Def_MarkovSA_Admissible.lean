@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_2f.hex_77.Def_MarkovSA_Admissible
 -- name    : MarkovSA_Admissible
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:51:00.201136+00:00
 -- url     : https://prove2.me/theorems/2f77a2dd-2873-443e-bf96-69829bf12741
 -- title:

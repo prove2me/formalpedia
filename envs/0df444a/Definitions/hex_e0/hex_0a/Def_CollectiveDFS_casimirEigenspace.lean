@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e0.hex_0a.Def_CollectiveDFS_casimirEigenspace
 -- name    : CollectiveDFS_casimirEigenspace
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T16:03:45.414001+00:00
 -- url     : https://prove2.me/theorems/e00ad9db-9685-4104-b154-90f8aa14f172
 -- title:

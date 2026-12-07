@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_2b.Thm_EdgeTransBiCayley_BiDihedrant_proposition_2_2
 -- name    : EdgeTransBiCayley.BiDihedrant.proposition_2_2
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-08T12:36:37.044695+00:00
 -- url     : https://prove2.me/theorems/032b0ad8-5bb2-40f3-937d-230aa0759cff

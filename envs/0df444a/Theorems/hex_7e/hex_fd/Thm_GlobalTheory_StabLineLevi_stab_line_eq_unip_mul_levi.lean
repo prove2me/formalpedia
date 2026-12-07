@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7e.hex_fd.Thm_GlobalTheory_StabLineLevi_stab_line_eq_unip_mul_levi
 -- name    : GlobalTheory.StabLineLevi.stab_line_eq_unip_mul_levi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:44:08.644853+00:00
 -- url     : https://prove2.me/theorems/7efd06a5-22ee-5f84-8406-4eac799d5325

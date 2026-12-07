@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_d0.Thm_GlobalTheory_LevScalar_det_ne_zero_of_gram
 -- name    : GlobalTheory.LevScalar.det_ne_zero_of_gram
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:44:15.124716+00:00
 -- url     : https://prove2.me/theorems/c2d0b983-8763-5ad1-929c-be309317d838

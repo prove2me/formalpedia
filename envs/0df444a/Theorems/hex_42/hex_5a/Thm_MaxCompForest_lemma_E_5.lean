@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_42.hex_5a.Thm_MaxCompForest_lemma_E_5
 -- name    : MaxCompForest.lemma_E_5
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T06:41:46.117591+00:00
 -- url     : https://prove2.me/theorems/425a5c2f-b682-4c8a-ac32-5f6f4d897930
 -- title:

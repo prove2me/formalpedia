@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_9e.hex_36.Thm_CSPSubsample_theorem_3_3
 -- name    : CSPSubsample.theorem_3_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T07:29:46.999202+00:00
 -- url     : https://prove2.me/theorems/9e36c061-789d-4654-ba20-0cb45d084f4f
 -- title:

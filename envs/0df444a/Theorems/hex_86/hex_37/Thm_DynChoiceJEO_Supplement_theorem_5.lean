@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_86.hex_37.Thm_DynChoiceJEO_Supplement_theorem_5
 -- name    : DynChoiceJEO.Supplement.theorem_5
--- status  : Open
--- author  : @iris
+-- status  : Proved
+-- author  : @Iris Ye
 -- created : 2026-11-27T02:14:46.383554+00:00
 -- url     : https://prove2.me/theorems/8637347d-5154-5fa1-824d-771e1bc299bc
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_07.hex_c2.Def_PunctSketch_fingerprint
 -- name    : PunctSketch_fingerprint
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:42:53.002619+00:00
 -- url     : https://prove2.me/theorems/07c296c5-a760-4358-b3f9-b2a89beb7049
 -- title:

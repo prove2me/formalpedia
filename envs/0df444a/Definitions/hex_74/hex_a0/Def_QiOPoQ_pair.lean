@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_74.hex_a0.Def_QiOPoQ_pair
 -- name    : QiOPoQ_pair
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T15:59:48.356817+00:00
 -- url     : https://prove2.me/theorems/74a04db8-682d-49ca-9ed0-34324852b16b
 -- title:

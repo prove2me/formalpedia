@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_90.hex_8a.Def_CondGeoVerif_Supplement_IsSmoothIsoLaw
 -- name    : CondGeoVerif_Supplement_IsSmoothIsoLaw
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T02:10:51.949583+00:00
 -- url     : https://prove2.me/theorems/908a1194-5714-4983-97e7-61267192a910
 -- title:

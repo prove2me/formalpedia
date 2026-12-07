@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_8a.hex_d8.Def_SupplierLearning_Params_kinkPoint
 -- name    : SupplierLearning_Params_kinkPoint
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:46:06.36899+00:00
 -- url     : https://prove2.me/theorems/8ad8ed12-165b-4024-bc41-8614232e03a0
 -- title:

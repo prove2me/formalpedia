@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_15.hex_7d.Thm_NoPerfectRandComp_Supplement_theorem_9_1
 -- name    : NoPerfectRandComp.Supplement.theorem_9_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T10:26:07.178471+00:00
 -- url     : https://prove2.me/theorems/157d584d-86e0-4cc5-9980-5ec9a30fcffd
 -- title:

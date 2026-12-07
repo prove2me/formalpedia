@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f9.hex_d0.Def_DerandSq_Supplement_rotTree
 -- name    : DerandSq_Supplement_rotTree
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T20:03:11.50158+00:00
 -- url     : https://prove2.me/theorems/f9d04b4c-f3b1-4285-a7fc-c90503a729f8
 -- title:

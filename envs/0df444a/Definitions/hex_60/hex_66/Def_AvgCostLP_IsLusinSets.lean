@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_60.hex_66.Def_AvgCostLP_IsLusinSets
 -- name    : AvgCostLP_IsLusinSets
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:28:23.257716+00:00
 -- url     : https://prove2.me/theorems/60669257-c5af-4d23-8fd7-99e46fa990b3
 -- title:

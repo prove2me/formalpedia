@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7f.hex_0b.Def_EulerianLE_SameCircuit
 -- name    : EulerianLE_SameCircuit
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:56:05.597117+00:00
 -- url     : https://prove2.me/theorems/7f0b9fab-20a9-4083-94f6-21c7ff589cad
 -- title:

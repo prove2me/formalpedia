@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_80.hex_fa.Def_CubeSampling_Irate
 -- name    : CubeSampling_Irate
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T12:14:29.354149+00:00
 -- url     : https://prove2.me/theorems/80faf0d5-835c-4934-b98e-ef293e64dd65
 -- title:

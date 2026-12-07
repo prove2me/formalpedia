@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_55.hex_f5.Def_DRSub4633_kappa
 -- name    : DRSub4633_kappa
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T00:01:08.225645+00:00
 -- url     : https://prove2.me/theorems/55f5a378-cf9c-4fa0-93c5-f4b456b88e48
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_24.hex_ff.Thm_AggCG_proposition_I_4
 -- name    : AggCG.proposition_I_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:09:21.551205+00:00
 -- url     : https://prove2.me/theorems/24ffbedf-b9b4-4847-9121-f6b7af9ed7cd
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_56.Thm_GlobalTheory_T_det_derivatives_div_jacobian_independent
 -- name    : GlobalTheory.T.det_derivatives_div_jacobian_independent
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T07:44:59.096482+00:00
 -- url     : https://prove2.me/theorems/625649bf-d5ce-5aa4-8239-af6b6d98a78c

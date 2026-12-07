@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f2.hex_f0.Def_CombOpt_ShortestPath_fordInit
 -- name    : CombOpt_ShortestPath_fordInit
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:02:35.090926+00:00
 -- url     : https://prove2.me/theorems/f2f0205b-8591-488e-8d9f-2b0609f77087
 -- title:

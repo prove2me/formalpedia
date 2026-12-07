@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_5b.Thm_GlobalTheory_T_line_to_GAd_derivative
 -- name    : GlobalTheory.T.line_to_GAd_derivative
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T07:07:49.662482+00:00
 -- url     : https://prove2.me/theorems/d45be255-ecc6-59a3-a4c9-6f624941e8b8

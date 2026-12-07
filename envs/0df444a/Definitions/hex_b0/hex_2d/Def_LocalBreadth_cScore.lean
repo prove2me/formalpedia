@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b0.hex_2d.Def_LocalBreadth_cScore
 -- name    : LocalBreadth_cScore
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:53:08.645957+00:00
 -- url     : https://prove2.me/theorems/b02dfe64-7be0-40d8-aea0-c8269e600cc9
 -- title:

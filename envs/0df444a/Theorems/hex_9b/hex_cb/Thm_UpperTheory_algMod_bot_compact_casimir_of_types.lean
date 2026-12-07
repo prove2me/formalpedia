@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_cb.Thm_UpperTheory_algMod_bot_compact_casimir_of_types
 -- name    : UpperTheory.algMod_bot_compact_casimir_of_types
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:37:44.222909+00:00
 -- url     : https://prove2.me/theorems/9bcbc610-a6d0-5386-9063-16e687ebd3d6

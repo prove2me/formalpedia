@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_58.hex_cf.Def_CombOpt_MinCostFlow_Digraph_IsOptimalFlow
 -- name    : CombOpt_MinCostFlow_Digraph_IsOptimalFlow
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:02:51.217999+00:00
 -- url     : https://prove2.me/theorems/58cf699a-f823-48e3-bd8d-0d35450242bb
 -- title:

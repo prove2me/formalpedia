@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_43.hex_73.Def_ShallowSym_ShiftConstraint
 -- name    : ShallowSym_ShiftConstraint
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:58:24.408789+00:00
 -- url     : https://prove2.me/theorems/43737f27-0844-4ff7-8dd3-74b0339bdcbd
 -- title:

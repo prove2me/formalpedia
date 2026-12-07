@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_d8.hex_66.Thm_LearningBasedRO_Supplement_theorem_3
 -- name    : LearningBasedRO.Supplement.theorem_3
--- status  : Open
--- author  : @iris
+-- status  : Proved
+-- author  : @Iris Ye
 -- created : 2026-11-27T02:17:15.198428+00:00
 -- url     : https://prove2.me/theorems/d866b943-cd04-4274-bdf1-3950d3a6c01a
 -- title:

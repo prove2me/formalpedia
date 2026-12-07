@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ec.hex_1a.Def_ForgetAlt_Matching
 -- name    : ForgetAlt_Matching
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T17:19:54.681063+00:00
 -- url     : https://prove2.me/theorems/ec1a6d32-7117-4f4f-87c5-bf45e7ed55f7
 -- title:

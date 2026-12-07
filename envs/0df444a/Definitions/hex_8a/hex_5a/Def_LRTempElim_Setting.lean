@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_8a.hex_5a.Def_LRTempElim_Setting
 -- name    : LRTempElim_Setting
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T03:25:50.89743+00:00
 -- url     : https://prove2.me/theorems/8a5a57b2-f267-47a9-b1f8-3d532922d91b
 -- title:

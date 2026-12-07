@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ff.hex_f5.Def_RobustQSC_fourier
 -- name    : RobustQSC_fourier
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T20:47:33.961187+00:00
 -- url     : https://prove2.me/theorems/fff58ecb-2bf7-48e0-8dfc-1537b8d2e6a7
 -- title:

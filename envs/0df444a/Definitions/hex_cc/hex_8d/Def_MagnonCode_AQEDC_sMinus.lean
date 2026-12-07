@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_cc.hex_8d.Def_MagnonCode_AQEDC_sMinus
 -- name    : MagnonCode_AQEDC_sMinus
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:37:34.040486+00:00
 -- url     : https://prove2.me/theorems/cc8d807e-2d33-4d6b-bf39-2172de70d6a3
 -- title:

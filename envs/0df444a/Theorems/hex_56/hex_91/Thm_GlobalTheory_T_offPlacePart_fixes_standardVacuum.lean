@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_91.Thm_GlobalTheory_T_offPlacePart_fixes_standardVacuum
 -- name    : GlobalTheory.T.offPlacePart_fixes_standardVacuum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:09:05.403523+00:00
 -- url     : https://prove2.me/theorems/56917d4c-bcbf-5fed-bdd2-0a7c48c34b26

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_19.hex_b2.Def_DQILocal_Recon_Spectra
 -- name    : DQILocal_Recon_Spectra
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T04:04:58.214068+00:00
 -- url     : https://prove2.me/theorems/19b2dd94-316d-4c04-9d42-0c0abe736f52
 -- title:

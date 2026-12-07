@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7e.hex_95.Thm_GlobalTheory_HL_MovedTermLoc_map_inv_of_det
 -- name    : GlobalTheory.HL.MovedTermLoc.map_inv_of_det
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:39:56.461346+00:00
 -- url     : https://prove2.me/theorems/7e959d8c-be81-54c6-968a-4f46938d7f6c

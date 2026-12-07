@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_f8.Thm_GlobalTheory_ThK_Dbl_pair_ne_zero
 -- name    : GlobalTheory.ThK.Dbl.pair_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:12:29.914755+00:00
 -- url     : https://prove2.me/theorems/eaf81a22-80ce-50f3-85ac-cc4ddd1f0837

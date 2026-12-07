@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_19.Thm_GlobalTheory_ThK_CycGen_smul_pure
 -- name    : GlobalTheory.ThK.CycGen.smul_pure
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:17:30.236261+00:00
 -- url     : https://prove2.me/theorems/c119db28-cc7b-533a-abfe-fb8f55b88ae2

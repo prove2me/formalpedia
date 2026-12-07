@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_76.hex_35.Def_DuanCV_Gauss_standardFormII
 -- name    : DuanCV_Gauss_standardFormII
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T15:55:35.008729+00:00
 -- url     : https://prove2.me/theorems/7635b43b-e43c-4295-a45e-772fbf51b882
 -- title:

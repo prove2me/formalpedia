@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_75.hex_de.Def_TreeMultiflow_load
 -- name    : TreeMultiflow_load
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T23:58:55.116002+00:00
 -- url     : https://prove2.me/theorems/75de4f2e-85ae-4535-ab42-3dc263942ab2
 -- title:

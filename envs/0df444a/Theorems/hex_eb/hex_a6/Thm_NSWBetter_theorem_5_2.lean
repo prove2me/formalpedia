@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_eb.hex_a6.Thm_NSWBetter_theorem_5_2
 -- name    : NSWBetter.theorem_5_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T07:02:13.6373+00:00
 -- url     : https://prove2.me/theorems/eba647f9-8930-4897-b5ef-9694f7d9ace5
 -- title:

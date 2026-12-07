@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_8e.hex_42.Def_QuantumKtSoI_Supplement_ExactBlock
 -- name    : QuantumKtSoI_Supplement_ExactBlock
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-22T04:37:43.387807+00:00
 -- url     : https://prove2.me/theorems/8e429e27-d662-456d-be27-c2ad00520452
 -- title:

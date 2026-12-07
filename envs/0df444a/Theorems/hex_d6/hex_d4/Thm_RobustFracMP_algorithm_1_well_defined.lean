@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_d6.hex_d4.Thm_RobustFracMP_algorithm_1_well_defined
 -- name    : RobustFracMP.algorithm_1_well_defined
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T17:57:58.851634+00:00
 -- url     : https://prove2.me/theorems/d6d490c1-808e-4db6-9e19-07684b0b90ea
 -- title:

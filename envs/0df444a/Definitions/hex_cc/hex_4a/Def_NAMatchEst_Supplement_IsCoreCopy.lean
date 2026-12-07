@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_cc.hex_4a.Def_NAMatchEst_Supplement_IsCoreCopy
 -- name    : NAMatchEst_Supplement_IsCoreCopy
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T07:38:42.444202+00:00
 -- url     : https://prove2.me/theorems/cc4a81a1-7ec5-4bb9-b072-bbc9e94b65c3
 -- title:

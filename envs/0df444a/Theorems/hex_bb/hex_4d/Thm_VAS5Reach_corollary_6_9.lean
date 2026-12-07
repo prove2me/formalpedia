@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_bb.hex_4d.Thm_VAS5Reach_corollary_6_9
 -- name    : VAS5Reach.corollary_6_9
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T22:29:27.345445+00:00
 -- url     : https://prove2.me/theorems/bb4ddc29-dec5-4d66-9ffd-6c3f193013dc
 -- title:

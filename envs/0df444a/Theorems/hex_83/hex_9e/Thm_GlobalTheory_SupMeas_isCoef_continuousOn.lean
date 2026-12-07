@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_9e.Thm_GlobalTheory_SupMeas_isCoef_continuousOn
 -- name    : GlobalTheory.SupMeas.isCoef_continuousOn
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-05T21:05:30.648523+00:00
 -- url     : https://prove2.me/theorems/839ed474-2f30-5e1b-ab2c-575d7c00b330

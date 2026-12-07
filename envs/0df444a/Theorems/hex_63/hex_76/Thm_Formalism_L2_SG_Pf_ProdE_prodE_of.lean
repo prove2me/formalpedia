@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_76.Thm_Formalism_L2_SG_Pf_ProdE_prodE_of
 -- name    : Formalism.L2.SG.Pf.ProdE.prodE_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-05T21:19:46.304871+00:00
 -- url     : https://prove2.me/theorems/6376a2f1-a365-5007-a21e-b4510daaec69

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_db.hex_3e.Thm_LowRankMEG_eq_29
 -- name    : LowRankMEG.eq_29
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:51:04.764368+00:00
 -- url     : https://prove2.me/theorems/db3ec38b-da63-4fc2-9357-e3fc4944ca54
 -- title:

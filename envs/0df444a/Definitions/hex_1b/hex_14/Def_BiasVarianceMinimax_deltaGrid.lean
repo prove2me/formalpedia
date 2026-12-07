@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_1b.hex_14.Def_BiasVarianceMinimax_deltaGrid
 -- name    : BiasVarianceMinimax_deltaGrid
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:30:00.363152+00:00
 -- url     : https://prove2.me/theorems/1b146ab3-1f0a-44ae-af82-234023a61754
 -- title:

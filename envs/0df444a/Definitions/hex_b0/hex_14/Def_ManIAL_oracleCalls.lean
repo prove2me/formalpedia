@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b0.hex_14.Def_ManIAL_oracleCalls
 -- name    : ManIAL_oracleCalls
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:12:03.835596+00:00
 -- url     : https://prove2.me/theorems/b0141c16-2f17-4f99-90cd-fbda4d7c4446
 -- title:

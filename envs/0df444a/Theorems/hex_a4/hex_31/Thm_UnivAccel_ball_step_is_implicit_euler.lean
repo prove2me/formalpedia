@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_a4.hex_31.Thm_UnivAccel_ball_step_is_implicit_euler
 -- name    : UnivAccel.ball_step_is_implicit_euler
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:20:31.87212+00:00
 -- url     : https://prove2.me/theorems/a431b1c9-5ec2-4dba-84aa-6cc31df05b3f
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_26.Thm_GlobalTheory_SymSemistable_exists_finite_range
 -- name    : GlobalTheory.SymSemistable.exists_finite_range
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:02:28.007355+00:00
 -- url     : https://prove2.me/theorems/ff2613da-30ac-5d2f-b70f-bb77a31be071

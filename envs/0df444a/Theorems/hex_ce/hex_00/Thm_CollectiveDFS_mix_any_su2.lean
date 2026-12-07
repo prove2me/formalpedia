@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ce.hex_00.Thm_CollectiveDFS_mix_any_su2
 -- name    : CollectiveDFS.mix_any_su2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T16:09:08.070241+00:00
 -- url     : https://prove2.me/theorems/ce00ec85-c0a6-4fa3-985b-1f2dff20d58b
 -- title:

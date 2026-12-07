@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_16.hex_5b.Def_LearnVsOpt_Errors
 -- name    : LearnVsOpt_Errors
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T11:04:22.741092+00:00
 -- url     : https://prove2.me/theorems/165b8713-12fe-4d2e-ac3d-a8658d23f323
 -- title:

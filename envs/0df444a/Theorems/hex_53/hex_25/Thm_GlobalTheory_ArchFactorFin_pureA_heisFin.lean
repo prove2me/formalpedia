@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_25.Thm_GlobalTheory_ArchFactorFin_pureA_heisFin
 -- name    : GlobalTheory.ArchFactorFin.pureA_heisFin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:24:58.606378+00:00
 -- url     : https://prove2.me/theorems/53251611-22df-592f-84ad-1df2c7d50333

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_a3.Thm_GlobalTheory_UnipCompact_shear_of
 -- name    : GlobalTheory.UnipCompact.shear_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:28:47.173559+00:00
 -- url     : https://prove2.me/theorems/9ea3fbe9-9450-5e84-a168-ef794d3678b1

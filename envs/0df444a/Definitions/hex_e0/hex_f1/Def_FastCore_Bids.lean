@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e0.hex_f1.Def_FastCore_Bids
 -- name    : FastCore_Bids
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:28:10.658987+00:00
 -- url     : https://prove2.me/theorems/e0f14508-f12a-493b-9d4e-e76aa61e1cec
 -- title:

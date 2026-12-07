@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_2e.hex_ff.Def_DoublingMST_NetHierarchy
 -- name    : DoublingMST_NetHierarchy
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:29:33.853008+00:00
 -- url     : https://prove2.me/theorems/2effbffb-0c73-424a-ac4f-490926133881
 -- title:

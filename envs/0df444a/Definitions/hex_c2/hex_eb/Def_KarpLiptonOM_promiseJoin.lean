@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c2.hex_eb.Def_KarpLiptonOM_promiseJoin
 -- name    : KarpLiptonOM_promiseJoin
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:37:59.82879+00:00
 -- url     : https://prove2.me/theorems/c2ebf4e4-af66-4a9a-829c-56fd14603ffa
 -- title:

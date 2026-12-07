@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ca.hex_64.Thm_DelayedGLCB_proposition_1_1
 -- name    : DelayedGLCB.proposition_1_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T08:25:14.63355+00:00
 -- url     : https://prove2.me/theorems/ca64ccf0-0d24-4e05-b130-b99ea3b82592
 -- title:

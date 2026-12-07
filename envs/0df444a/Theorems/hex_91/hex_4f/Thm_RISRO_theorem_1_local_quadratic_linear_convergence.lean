@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_91.hex_4f.Thm_RISRO_theorem_1_local_quadratic_linear_convergence
 -- name    : RISRO.theorem_1_local_quadratic_linear_convergence
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T10:34:01.938441+00:00
 -- url     : https://prove2.me/theorems/914f6c51-cf0b-4be5-98f5-632dfefd3300
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c8.hex_41.Def_QAdvFew_PoQOracle_ML
 -- name    : QAdvFew_PoQOracle_ML
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:48:54.841339+00:00
 -- url     : https://prove2.me/theorems/c841facd-89af-4898-b356-182d4e0a9dbf
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_fc.hex_8a.Thm_RiemSmoothSD_theorem_4_3_cluster
 -- name    : RiemSmoothSD.theorem_4_3_cluster
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:28:16.226686+00:00
 -- url     : https://prove2.me/theorems/fc8a90e0-24ce-485c-8899-86d4f0c8c8aa
 -- title:

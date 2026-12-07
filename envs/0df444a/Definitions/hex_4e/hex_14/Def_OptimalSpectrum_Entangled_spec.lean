@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4e.hex_14.Def_OptimalSpectrum_Entangled_spec
 -- name    : OptimalSpectrum_Entangled_spec
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T07:18:06.166813+00:00
 -- url     : https://prove2.me/theorems/4e14789b-f11b-475a-b794-00ac7682c0c2
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_66.hex_e1.Def_EuclidSPAgg_IsTranslationEquivariant
 -- name    : EuclidSPAgg_IsTranslationEquivariant
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:40:35.718901+00:00
 -- url     : https://prove2.me/theorems/66e1a907-b259-4601-b6e3-223bb84ab113
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e3.hex_a0.Def_TIESched_FracMech
 -- name    : TIESched_FracMech
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T00:44:48.874935+00:00
 -- url     : https://prove2.me/theorems/e3a003b4-9898-4f7f-b0a4-f98cfcf7719b
 -- title:

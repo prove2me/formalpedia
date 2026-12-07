@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_95.hex_e4.Thm_FreeReplExchange_lemma_1
 -- name    : FreeReplExchange.lemma_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T23:18:22.634498+00:00
 -- url     : https://prove2.me/theorems/95e4cece-aa80-4815-a876-add06911a543
 -- title:

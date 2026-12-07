@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_cb.hex_6a.Def_MinimalAccess_DeferredAcceptance
 -- name    : MinimalAccess_DeferredAcceptance
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:43:19.535209+00:00
 -- url     : https://prove2.me/theorems/cb6ad5f1-7cec-4dc5-90a8-20d935af5313
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_b0.hex_59.Thm_PhiSobBayes_fact_A_22
 -- name    : PhiSobBayes.fact_A_22
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T23:08:15.581867+00:00
 -- url     : https://prove2.me/theorems/b05987c2-5661-418a-98e4-91c2794aa8d1
 -- title:

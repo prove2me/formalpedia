@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_39.hex_ea.Def_RobustMultiStop_IsLatticeSpace
 -- name    : RobustMultiStop_IsLatticeSpace
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:29:25.746407+00:00
 -- url     : https://prove2.me/theorems/39ea8dce-5921-47a8-94c3-27e013795dad
 -- title:

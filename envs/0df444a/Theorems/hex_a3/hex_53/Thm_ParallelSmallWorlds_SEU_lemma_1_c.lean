@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_a3.hex_53.Thm_ParallelSmallWorlds_SEU_lemma_1_c
 -- name    : ParallelSmallWorlds.SEU.lemma_1_c
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T18:53:56.284011+00:00
 -- url     : https://prove2.me/theorems/a3533808-db31-46e0-bc84-2c85bb28f9cc
 -- title:

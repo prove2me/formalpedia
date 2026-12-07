@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_91.hex_fa.Def_CollectiveDFS_exchange
 -- name    : CollectiveDFS_exchange
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T16:01:17.763019+00:00
 -- url     : https://prove2.me/theorems/91fa0b20-9737-4b15-8a35-6d6d553397aa
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a9.hex_34.Def_SpencerEight_tiltedGamma
 -- name    : SpencerEight_tiltedGamma
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T11:11:01.978131+00:00
 -- url     : https://prove2.me/theorems/a934131c-b18a-4072-9055-2470bce68ca7
 -- title:

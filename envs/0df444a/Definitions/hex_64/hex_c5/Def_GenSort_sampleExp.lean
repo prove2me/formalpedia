@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_64.hex_c5.Def_GenSort_sampleExp
 -- name    : GenSort_sampleExp
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T03:26:19.224408+00:00
 -- url     : https://prove2.me/theorems/64c5e9e7-ec4b-45dd-b1d3-deb87788e8f2
 -- title:

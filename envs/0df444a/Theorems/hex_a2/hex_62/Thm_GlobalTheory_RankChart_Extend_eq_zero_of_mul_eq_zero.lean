@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_62.Thm_GlobalTheory_RankChart_Extend_eq_zero_of_mul_eq_zero
 -- name    : GlobalTheory.RankChart.Extend.eq_zero_of_mul_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:00:05.784833+00:00
 -- url     : https://prove2.me/theorems/a26282ca-81af-5499-be79-792d1addb222

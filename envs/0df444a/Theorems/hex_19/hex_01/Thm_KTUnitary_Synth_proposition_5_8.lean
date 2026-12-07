@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_19.hex_01.Thm_KTUnitary_Synth_proposition_5_8
 -- name    : KTUnitary.Synth.proposition_5_8
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T03:37:49.824344+00:00
 -- url     : https://prove2.me/theorems/19019686-3bf2-4b75-85f1-9fb274cf0a20
 -- title:

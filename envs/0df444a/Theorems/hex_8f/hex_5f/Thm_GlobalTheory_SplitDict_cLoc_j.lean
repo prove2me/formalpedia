@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_5f.Thm_GlobalTheory_SplitDict_cLoc_j
 -- name    : GlobalTheory.SplitDict.cLoc_j
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:02:13.826664+00:00
 -- url     : https://prove2.me/theorems/8f5f370a-8fea-5db5-9dcd-47a30f1c208c

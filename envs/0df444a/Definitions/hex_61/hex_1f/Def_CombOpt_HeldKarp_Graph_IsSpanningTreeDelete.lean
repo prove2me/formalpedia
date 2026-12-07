@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_61.hex_1f.Def_CombOpt_HeldKarp_Graph_IsSpanningTreeDelete
 -- name    : CombOpt_HeldKarp_Graph_IsSpanningTreeDelete
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:10:26.552556+00:00
 -- url     : https://prove2.me/theorems/611f2ba1-cd7f-4da2-9f67-3e1e7b2aba3e
 -- title:

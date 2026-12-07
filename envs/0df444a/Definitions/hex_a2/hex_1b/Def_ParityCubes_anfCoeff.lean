@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a2.hex_1b.Def_ParityCubes_anfCoeff
 -- name    : ParityCubes_anfCoeff
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T10:15:55.528679+00:00
 -- url     : https://prove2.me/theorems/a21b07de-4dcc-465d-84ca-ab78d9d2270c
 -- title:

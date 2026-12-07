@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_e2.Thm_GlobalTheory_SchwartzHadamard_exists_schwartz_average
 -- name    : GlobalTheory.SchwartzHadamard.exists_schwartz_average
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:55:47.909001+00:00
 -- url     : https://prove2.me/theorems/95e25559-caa5-5f07-a81f-e0ad576d5e11

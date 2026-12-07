@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_e3.Thm_PositivityTheory_Sph_gen_of
 -- name    : PositivityTheory.Sph.gen_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:33:35.194199+00:00
 -- url     : https://prove2.me/theorems/8fe320e1-e16a-574a-a8a1-db9c9534544e

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_88.hex_2f.Def_ZKSheafPCP_GluingInput
 -- name    : ZKSheafPCP_GluingInput
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:12:14.96021+00:00
 -- url     : https://prove2.me/theorems/882f865b-c1f8-4510-b110-4ed2042f5ba8
 -- title:

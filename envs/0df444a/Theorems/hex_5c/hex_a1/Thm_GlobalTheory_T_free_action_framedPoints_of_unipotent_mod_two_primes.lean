@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_a1.Thm_GlobalTheory_T_free_action_framedPoints_of_unipotent_mod_two_primes
 -- name    : GlobalTheory.T.free_action_framedPoints_of_unipotent_mod_two_primes
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-05T23:09:33.815088+00:00
 -- url     : https://prove2.me/theorems/5ca1df5f-2c27-5399-b0b7-92a4c935893f

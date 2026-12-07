@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_99.hex_bf.Thm_SetDefinedGraphs_theorem_4_12
 -- name    : SetDefinedGraphs.theorem_4_12
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T22:26:29.067116+00:00
 -- url     : https://prove2.me/theorems/99bfdc05-9fa2-4824-a2d7-2fd4d2faf4d7
 -- title:

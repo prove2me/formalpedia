@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_c6.Thm_GlobalTheory_T_evenThetaChain_finiteDimensional_and_peterssonProducts
 -- name    : GlobalTheory.T.evenThetaChain_finiteDimensional_and_peterssonProducts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T06:48:41.645126+00:00
 -- url     : https://prove2.me/theorems/c7c684b5-5d1a-5d09-ab74-24901dcbf951

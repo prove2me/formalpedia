@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_0c.Thm_GlobalTheory_KerCommon_eNat_fixed_of_vec
 -- name    : GlobalTheory.KerCommon.eNat_fixed_of_vec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:40:52.360499+00:00
 -- url     : https://prove2.me/theorems/540c09ad-ed5d-5b9f-92fe-c1951c4b99e1

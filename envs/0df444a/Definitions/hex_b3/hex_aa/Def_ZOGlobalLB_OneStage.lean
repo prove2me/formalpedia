@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b3.hex_aa.Def_ZOGlobalLB_OneStage
 -- name    : ZOGlobalLB_OneStage
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T03:48:59.85181+00:00
 -- url     : https://prove2.me/theorems/b3aaf0c0-0d1f-4be9-ad33-b6f25cdd3fb9
 -- title:

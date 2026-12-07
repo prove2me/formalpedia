@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_23.hex_d1.Thm_GaussTesting_theorem_8_1
 -- name    : GaussTesting.theorem_8_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T17:02:13.511788+00:00
 -- url     : https://prove2.me/theorems/23d1ea9f-a4d5-49ca-9fd2-b930da43d351
 -- title:

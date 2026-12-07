@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_2d.Thm_GlobalTheory_FinLatF_symplOHF_skew
 -- name    : GlobalTheory.FinLatF.symplOHF_skew
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T00:41:35.208595+00:00
 -- url     : https://prove2.me/theorems/6e2d423f-a1de-5f85-9eae-4099d44175e2

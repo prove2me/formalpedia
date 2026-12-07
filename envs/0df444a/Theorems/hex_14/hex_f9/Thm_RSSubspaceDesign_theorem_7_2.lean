@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_14.hex_f9.Thm_RSSubspaceDesign_theorem_7_2
 -- name    : RSSubspaceDesign.theorem_7_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T22:28:27.267352+00:00
 -- url     : https://prove2.me/theorems/14f9332d-fd82-43fe-b806-6034f314f766
 -- title:

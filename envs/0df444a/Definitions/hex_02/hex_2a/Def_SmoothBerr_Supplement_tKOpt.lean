@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_02.hex_2a.Def_SmoothBerr_Supplement_tKOpt
 -- name    : SmoothBerr_Supplement_tKOpt
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T03:54:48.425399+00:00
 -- url     : https://prove2.me/theorems/022abc3a-1b0b-4693-b827-5e5664020acb
 -- title:

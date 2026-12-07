@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_08.hex_d5.Def_CombOpt_TutteBerge_Multigraph_Path_IsAlternating
 -- name    : CombOpt_TutteBerge_Multigraph_Path_IsAlternating
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:06:02.395024+00:00
 -- url     : https://prove2.me/theorems/08d5d4a3-c6f7-4071-8950-55625fa0bac9
 -- title:

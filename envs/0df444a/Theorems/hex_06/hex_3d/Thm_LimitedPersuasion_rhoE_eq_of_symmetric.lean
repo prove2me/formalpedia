@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_06.hex_3d.Thm_LimitedPersuasion_rhoE_eq_of_symmetric
 -- name    : LimitedPersuasion.rhoE_eq_of_symmetric
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:24:55.519877+00:00
 -- url     : https://prove2.me/theorems/063dd4e0-2c4e-43f3-9129-e6c683b3c801
 -- title:

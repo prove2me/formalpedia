@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_94.Thm_GlobalTheory_Chain_RealLine_itLine
 -- name    : GlobalTheory.Chain.RealLine.itLine
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-05T21:17:50.083114+00:00
 -- url     : https://prove2.me/theorems/1694918c-d07a-5f1a-a9c2-90ed6316ae77

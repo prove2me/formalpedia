@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e0.hex_f1.Def_SamplingLLL_Supplement_r2Data
 -- name    : SamplingLLL_Supplement_r2Data
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-22T04:47:43.241438+00:00
 -- url     : https://prove2.me/theorems/e0f1b628-d946-4908-a265-c323b2ff6693
 -- title:

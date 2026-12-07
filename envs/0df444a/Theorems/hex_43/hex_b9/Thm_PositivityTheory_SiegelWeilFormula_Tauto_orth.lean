@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_b9.Thm_PositivityTheory_SiegelWeilFormula_Tauto_orth
 -- name    : PositivityTheory.SiegelWeilFormula.Tauto.orth
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T03:29:42.840539+00:00
 -- url     : https://prove2.me/theorems/43b964db-7d4a-5f69-9ce3-e79d039a96eb

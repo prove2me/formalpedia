@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_fb.hex_ff.Def_KashUpgrade_thresholdObjective
 -- name    : KashUpgrade_thresholdObjective
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:19:57.782651+00:00
 -- url     : https://prove2.me/theorems/fbff02dc-1b9e-4d85-9ccd-88e36619a44e
 -- title:

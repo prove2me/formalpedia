@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_6f.hex_1b.Def_HalfIndMatch_Lval
 -- name    : HalfIndMatch_Lval
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:09:59.902482+00:00
 -- url     : https://prove2.me/theorems/6f1bd37e-1cb5-4330-8c44-b020336af25f
 -- title:

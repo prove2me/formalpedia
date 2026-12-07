@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dc.hex_90.Thm_GlobalTheory_SchrodingerUniq_coeff_zero_eq_zero
 -- name    : GlobalTheory.SchrodingerUniq.coeff_zero_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-05T20:58:05.361285+00:00
 -- url     : https://prove2.me/theorems/dc90d7ad-ca4c-5831-999d-2de185f06cc2

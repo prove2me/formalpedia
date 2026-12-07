@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a4.hex_48.Def_ManipPotential_delta
 -- name    : ManipPotential_delta
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T21:42:39.668994+00:00
 -- url     : https://prove2.me/theorems/a4482a4d-a01b-47cb-9aa9-155a17f366b7
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_97.hex_e2.Thm_FlowLatRound_theorem_3_9
 -- name    : FlowLatRound.theorem_3_9
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T09:58:37.543826+00:00
 -- url     : https://prove2.me/theorems/97e2db08-95fd-46b4-9f4e-05214184a3ec
 -- title:

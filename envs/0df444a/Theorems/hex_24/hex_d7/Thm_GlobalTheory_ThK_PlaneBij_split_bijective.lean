@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_d7.Thm_GlobalTheory_ThK_PlaneBij_split_bijective
 -- name    : GlobalTheory.ThK.PlaneBij.split_bijective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:15:31.585559+00:00
 -- url     : https://prove2.me/theorems/24d780f8-d6bd-5d1a-99c4-5193505e22d1

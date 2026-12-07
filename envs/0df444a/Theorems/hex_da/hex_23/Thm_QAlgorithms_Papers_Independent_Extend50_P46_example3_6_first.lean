@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_23.Thm_QAlgorithms_Papers_Independent_Extend50_P46_example3_6_first
 -- name    : QAlgorithms.Papers.Independent.Extend50.P46.example3_6_first
--- status  : Open
+-- status  : Proved
 -- author  : @Gohan
 -- created : 2026-10-29T21:19:03.736855+00:00
 -- url     : https://prove2.me/theorems/da23f350-f6ff-4ba3-88ed-4dbb9b429157

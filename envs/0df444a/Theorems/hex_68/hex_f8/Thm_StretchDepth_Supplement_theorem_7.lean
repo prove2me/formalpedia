@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_68.hex_f8.Thm_StretchDepth_Supplement_theorem_7
 -- name    : StretchDepth.Supplement.theorem_7
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T08:14:02.723223+00:00
 -- url     : https://prove2.me/theorems/68f8b65f-d304-42e9-a909-4f1b5bfb8e5b
 -- title:

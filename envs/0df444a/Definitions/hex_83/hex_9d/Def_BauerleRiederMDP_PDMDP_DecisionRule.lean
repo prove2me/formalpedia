@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_83.hex_9d.Def_BauerleRiederMDP_PDMDP_DecisionRule
 -- name    : BauerleRiederMDP_PDMDP_DecisionRule
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:30:53.537044+00:00
 -- url     : https://prove2.me/theorems/839d7af1-9846-43ac-a3cc-89acbd427bb9
 -- title:

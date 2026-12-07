@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_2e.hex_41.Thm_SecSampling_Supplement_lemma_6
 -- name    : SecSampling.Supplement.lemma_6
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-26T22:01:46.951794+00:00
 -- url     : https://prove2.me/theorems/2e413833-c85a-47a8-b87f-e6511628d013
 -- title:

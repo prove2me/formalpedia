@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f0.hex_d1.Def_AuditAdapt_openLoopMarginal
 -- name    : AuditAdapt_openLoopMarginal
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-12T06:00:35.964563+00:00
 -- url     : https://prove2.me/theorems/f0d1bc49-2dac-4d5f-abe0-7d99a85c9319
 -- title:

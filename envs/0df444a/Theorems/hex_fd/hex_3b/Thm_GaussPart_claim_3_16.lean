@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_fd.hex_3b.Thm_GaussPart_claim_3_16
 -- name    : GaussPart.claim_3_16
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T11:32:13.514312+00:00
 -- url     : https://prove2.me/theorems/fd3b62bb-b32c-4f9a-91e4-c9743977eb5e
 -- title:

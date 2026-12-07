@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_ea.Thm_GlobalTheory_T_exists_isAdicCompletionMap_of_fg
 -- name    : GlobalTheory.T.exists_isAdicCompletionMap_of_fg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:14:15.986819+00:00
 -- url     : https://prove2.me/theorems/d5eacd6c-2cb2-560f-912d-75af0b6396b8

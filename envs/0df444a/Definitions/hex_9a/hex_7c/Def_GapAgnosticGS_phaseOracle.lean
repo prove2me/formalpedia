@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9a.hex_7c.Def_GapAgnosticGS_phaseOracle
 -- name    : GapAgnosticGS_phaseOracle
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:28:38.305957+00:00
 -- url     : https://prove2.me/theorems/9a7ca0c6-0aa6-4919-90e5-16690238ed68
 -- title:

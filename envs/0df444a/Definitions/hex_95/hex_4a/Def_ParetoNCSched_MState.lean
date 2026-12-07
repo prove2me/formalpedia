@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_95.hex_4a.Def_ParetoNCSched_MState
 -- name    : ParetoNCSched_MState
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T03:04:28.883043+00:00
 -- url     : https://prove2.me/theorems/954a0e7b-3814-4e37-a7b4-501f5229ef71
 -- title:

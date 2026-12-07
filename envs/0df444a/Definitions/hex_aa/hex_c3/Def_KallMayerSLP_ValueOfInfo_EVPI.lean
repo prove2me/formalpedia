@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_aa.hex_c3.Def_KallMayerSLP_ValueOfInfo_EVPI
 -- name    : KallMayerSLP_ValueOfInfo_EVPI
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:15:34.072828+00:00
 -- url     : https://prove2.me/theorems/aac30994-89f8-4d93-915d-b1a5d3ea2559
 -- title:

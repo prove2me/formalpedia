@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0d.hex_9c.Def_SingleInteraction_UniformFamily
 -- name    : SingleInteraction_UniformFamily
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T07:54:48.891483+00:00
 -- url     : https://prove2.me/theorems/0d9cc8ff-4bb7-43cc-9284-8e018233cb21
 -- title:

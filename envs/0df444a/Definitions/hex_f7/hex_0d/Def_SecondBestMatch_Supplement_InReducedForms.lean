@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f7.hex_0d.Def_SecondBestMatch_Supplement_InReducedForms
 -- name    : SecondBestMatch_Supplement_InReducedForms
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T00:42:17.60223+00:00
 -- url     : https://prove2.me/theorems/f70d2336-50e1-4c18-b819-e995d24d4f02
 -- title:

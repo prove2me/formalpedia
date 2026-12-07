@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_d7.hex_e9.Thm_CVStabilizer_normalizer_eq_orthogonal
 -- name    : CVStabilizer.normalizer_eq_orthogonal
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T15:21:14.110854+00:00
 -- url     : https://prove2.me/theorems/d7e9d67c-68bd-4805-8230-696f553602f9
 -- title:

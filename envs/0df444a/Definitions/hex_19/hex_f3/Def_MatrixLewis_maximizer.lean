@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_19.hex_f3.Def_MatrixLewis_maximizer
 -- name    : MatrixLewis_maximizer
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T03:11:17.422226+00:00
 -- url     : https://prove2.me/theorems/19f3c709-b4b3-4b2e-8f9f-420ae68bc8ae
 -- title:

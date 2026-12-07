@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_1a.Thm_GlobalTheory_ArchDecay_SchAStab_hasDerivAt_line
 -- name    : GlobalTheory.ArchDecay.SchAStab.hasDerivAt_line
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T00:52:06.822114+00:00
 -- url     : https://prove2.me/theorems/361abf83-da6c-51a1-9e00-329f2711520e

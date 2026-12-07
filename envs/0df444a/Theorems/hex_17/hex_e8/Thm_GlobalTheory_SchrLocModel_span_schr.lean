@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_e8.Thm_GlobalTheory_SchrLocModel_span_schr
 -- name    : GlobalTheory.SchrLocModel.span_schr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:58:23.764961+00:00
 -- url     : https://prove2.me/theorems/17e83438-ffc4-5858-878e-e46f4172ecba

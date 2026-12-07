@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d3.hex_02.Def_GenSort_Promise
 -- name    : GenSort_Promise
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T03:23:22.856237+00:00
 -- url     : https://prove2.me/theorems/d3021bcd-20be-48e5-b43b-f305a8391352
 -- title:

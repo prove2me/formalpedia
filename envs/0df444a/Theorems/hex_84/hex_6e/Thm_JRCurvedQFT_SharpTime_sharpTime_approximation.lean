@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_84.hex_6e.Thm_JRCurvedQFT_SharpTime_sharpTime_approximation
 -- name    : JRCurvedQFT.SharpTime.sharpTime_approximation
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T18:39:10.955034+00:00
 -- url     : https://prove2.me/theorems/846e155c-3dae-4fab-9be9-b0e2af083854
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_32.Thm_GlobalTheory_MtRead_Red_resS_castE_iff
 -- name    : GlobalTheory.MtRead.Red.resS_castE_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:49:33.163771+00:00
 -- url     : https://prove2.me/theorems/b732ff32-6db9-5c5e-88bf-756ed1a94844

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_fb.hex_49.Def_MonoidProdQ_Supplement_joinClosure
 -- name    : MonoidProdQ_Supplement_joinClosure
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T11:08:08.778398+00:00
 -- url     : https://prove2.me/theorems/fb49ee72-8e45-4110-b9f8-a93daed5b5ad
 -- title:

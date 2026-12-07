@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_a5.Thm_GlobalTheory_CompanionTheory_Ar_Flat_RuleVal_exists_log_norm
 -- name    : GlobalTheory.CompanionTheory.Ar.Flat.RuleVal.exists_log_norm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T03:25:40.673064+00:00
 -- url     : https://prove2.me/theorems/97a5a2a5-e947-5cbf-9410-c38b4c80ce3b

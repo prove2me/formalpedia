@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_e5.hex_97.Thm_PhiSobBayes_eq_46_posterior_averaging
 -- name    : PhiSobBayes.eq_46_posterior_averaging
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T23:07:11.463078+00:00
 -- url     : https://prove2.me/theorems/e5972975-6b87-4ba5-97fb-e55ff31365c7
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_1e.hex_79.Thm_ReplParity_proposition_3_5
 -- name    : ReplParity.proposition_3_5
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T11:45:09.842207+00:00
 -- url     : https://prove2.me/theorems/1e795f51-68a4-48b3-820e-d4f8d9461b9d
 -- title:

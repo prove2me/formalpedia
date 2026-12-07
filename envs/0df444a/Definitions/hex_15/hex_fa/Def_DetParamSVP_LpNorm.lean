@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_15.hex_fa.Def_DetParamSVP_LpNorm
 -- name    : DetParamSVP_LpNorm
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:49:36.9058+00:00
 -- url     : https://prove2.me/theorems/15fa8463-efa6-4778-b12c-4e6b0a61d488
 -- title:

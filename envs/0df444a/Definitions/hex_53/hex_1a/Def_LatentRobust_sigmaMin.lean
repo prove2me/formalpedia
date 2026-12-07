@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_53.hex_1a.Def_LatentRobust_sigmaMin
 -- name    : LatentRobust_sigmaMin
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:18:33.445623+00:00
 -- url     : https://prove2.me/theorems/531a429e-4a03-4c9b-b4d4-7dbf837f4f89
 -- title:

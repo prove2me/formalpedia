@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_63.hex_96.Thm_SchmidtKPos_exists_hermitian_witness
 -- name    : SchmidtKPos.exists_hermitian_witness
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:50:48.756596+00:00
 -- url     : https://prove2.me/theorems/6396a56d-51f9-4233-9bd6-0ee3be068ac7
 -- title:

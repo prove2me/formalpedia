@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_71.Thm_P2M_GlobalTheory_LeviEmbHC__T_mul_2eac58ee7efe
 -- name    : P2M_GlobalTheory_LeviEmbHC__T_mul_2eac58ee7efe
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T03:37:13.338481+00:00
 -- url     : https://prove2.me/theorems/ae71355a-e119-5c66-b7a5-2513572bf47b

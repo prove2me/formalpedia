@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_a7.hex_fb.Thm_RealAPSP_Supplement_theorem_1_3
 -- name    : RealAPSP.Supplement.theorem_1_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T04:04:07.024313+00:00
 -- url     : https://prove2.me/theorems/a7fb5027-2614-4bcd-af11-2ded0274c546
 -- title:

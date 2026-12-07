@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_78.hex_25.Thm_GnpColoring_lemma_3_27
 -- name    : GnpColoring.lemma_3_27
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:36:21.011502+00:00
 -- url     : https://prove2.me/theorems/78256a97-9d13-499a-8289-f05feeae14cf
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_2e.Thm_PositivityTheory_AdelicQuotientData_open_decomposition_of_G0
 -- name    : PositivityTheory.AdelicQuotientData.open_decomposition_of_G0
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:35:17.231304+00:00
 -- url     : https://prove2.me/theorems/8e2e600f-793b-58f8-acdf-75d376021f69

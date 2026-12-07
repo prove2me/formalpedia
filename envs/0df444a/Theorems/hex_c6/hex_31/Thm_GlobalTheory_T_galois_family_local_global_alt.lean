@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_31.Thm_GlobalTheory_T_galois_family_local_global_alt
 -- name    : GlobalTheory.T.galois_family_local_global_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T05:52:45.419498+00:00
 -- url     : https://prove2.me/theorems/c631a0bb-cf37-51d1-a207-d74934aa0e77

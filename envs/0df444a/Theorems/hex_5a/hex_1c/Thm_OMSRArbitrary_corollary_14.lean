@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_5a.hex_1c.Thm_OMSRArbitrary_corollary_14
 -- name    : OMSRArbitrary.corollary_14
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:38:46.947728+00:00
 -- url     : https://prove2.me/theorems/5a1cb11d-efb3-448f-8896-5c9f3d81aeac
 -- title:

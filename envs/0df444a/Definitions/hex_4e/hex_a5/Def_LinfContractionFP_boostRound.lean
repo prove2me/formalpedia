@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4e.hex_a5.Def_LinfContractionFP_boostRound
 -- name    : LinfContractionFP_boostRound
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T12:13:26.765974+00:00
 -- url     : https://prove2.me/theorems/4ea5ffe0-0642-4009-940f-6bfe2999bfc8
 -- title:

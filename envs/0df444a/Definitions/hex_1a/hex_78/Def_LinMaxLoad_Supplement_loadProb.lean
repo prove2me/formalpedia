@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_1a.hex_78.Def_LinMaxLoad_Supplement_loadProb
 -- name    : LinMaxLoad_Supplement_loadProb
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T08:21:59.500045+00:00
 -- url     : https://prove2.me/theorems/1a784f3b-6b03-4c66-9e6b-955208e00ec3
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_76.Thm_GlobalTheory_T_localSign_full_charpoly_eq_one
 -- name    : GlobalTheory.T.localSign_full_charpoly_eq_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:06:37.337716+00:00
 -- url     : https://prove2.me/theorems/b47660a9-b7e5-50e7-a99b-4b40121259e8

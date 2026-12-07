@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e6.hex_fd.Def_AggCG_pdimClass
 -- name    : AggCG_pdimClass
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:08:14.370208+00:00
 -- url     : https://prove2.me/theorems/e6fdd915-b2c2-4f57-b024-503b6ac1d075
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4a.hex_1f.Def_AbelianCayleyHDX_IsTwoSidedSpectralExpander
 -- name    : AbelianCayleyHDX_IsTwoSidedSpectralExpander
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T22:25:38.420478+00:00
 -- url     : https://prove2.me/theorems/4a1fcc47-469b-435d-9c48-bd4d42afc9dc
 -- title:

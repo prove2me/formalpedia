@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_58.hex_5b.Thm_RecordInaccuracy_theorem_1_b
 -- name    : RecordInaccuracy.theorem_1_b
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:14:45.371082+00:00
 -- url     : https://prove2.me/theorems/585b9979-ba12-459f-9783-30a154b22840
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_30.hex_45.Def_MayersQKD_HasSmallDistance
 -- name    : MayersQKD_HasSmallDistance
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:45:50.059013+00:00
 -- url     : https://prove2.me/theorems/304581e7-484a-4e4e-9a40-fdc03559a4dc
 -- title:

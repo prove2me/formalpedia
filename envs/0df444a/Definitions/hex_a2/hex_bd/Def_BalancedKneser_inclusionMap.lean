@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a2.hex_bd.Def_BalancedKneser_inclusionMap
 -- name    : BalancedKneser_inclusionMap
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:44:25.413193+00:00
 -- url     : https://prove2.me/theorems/a2bd2d1c-48df-4b66-82ad-fda1fe3219b7
 -- title:

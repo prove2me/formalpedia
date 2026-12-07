@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_dd.hex_0f.Def_Z2PostSamp_Construction
 -- name    : Z2PostSamp_Construction
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T13:07:47.738999+00:00
 -- url     : https://prove2.me/theorems/dd0f3288-7c1d-40f5-9845-2b943a0ba924
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_bf.hex_70.Def_EnvelopeMSLP_MSLP_IsOptimalPolicy
 -- name    : EnvelopeMSLP_MSLP_IsOptimalPolicy
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:29:16.622591+00:00
 -- url     : https://prove2.me/theorems/bf704837-8219-4458-9ad8-db0840adab69
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_59.hex_88.Def_ChurnServiceMode_optPolicy
 -- name    : ChurnServiceMode_optPolicy
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:52:50.390193+00:00
 -- url     : https://prove2.me/theorems/5988670a-256b-4775-aa2e-f47658db2d15
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_69.hex_a3.Def_StabTestMem_IsLagrangian
 -- name    : StabTestMem_IsLagrangian
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T09:09:27.85934+00:00
 -- url     : https://prove2.me/theorems/69a3f87a-7ac0-4994-86cd-2a7485e716a6
 -- title:

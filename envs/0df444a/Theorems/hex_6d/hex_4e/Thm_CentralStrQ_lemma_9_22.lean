@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_6d.hex_4e.Thm_CentralStrQ_lemma_9_22
 -- name    : CentralStrQ.lemma_9_22
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T17:22:33.122205+00:00
 -- url     : https://prove2.me/theorems/6d4e8653-ab8f-4ada-a043-2de7c8444fb5
 -- title:

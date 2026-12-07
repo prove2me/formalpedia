@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e4.hex_c7.Def_SATotalCoeffLB_qrank
 -- name    : SATotalCoeffLB_qrank
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T17:19:45.88712+00:00
 -- url     : https://prove2.me/theorems/e4c7d210-eb93-4532-becb-760ca3e2c36d
 -- title:

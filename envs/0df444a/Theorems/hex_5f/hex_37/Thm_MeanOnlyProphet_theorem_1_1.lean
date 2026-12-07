@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_5f.hex_37.Thm_MeanOnlyProphet_theorem_1_1
 -- name    : MeanOnlyProphet.theorem_1_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T03:27:07.010844+00:00
 -- url     : https://prove2.me/theorems/5f37df70-a0d4-4635-b8ce-d1783f887439
 -- title:

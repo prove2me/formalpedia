@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_09.Thm_GlobalTheory_ThetaSiegelRat_mul_diagCols_transpose
 -- name    : GlobalTheory.ThetaSiegelRat.mul_diagCols_transpose
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:14:19.955433+00:00
 -- url     : https://prove2.me/theorems/e4098321-c09a-50c7-847c-a0daabc7aa62

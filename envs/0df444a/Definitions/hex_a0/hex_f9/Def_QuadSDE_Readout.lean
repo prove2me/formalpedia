@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a0.hex_f9.Def_QuadSDE_Readout
 -- name    : QuadSDE_Readout
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:16:28.020191+00:00
 -- url     : https://prove2.me/theorems/a0f9dd6f-6626-4a41-a4b3-9165ff94f170
 -- title:

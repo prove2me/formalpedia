@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a3.hex_41.Def_ARTreeCover_Supplement_IsAlmostRamseyEmbedding
 -- name    : ARTreeCover_Supplement_IsAlmostRamseyEmbedding
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T04:03:22.653562+00:00
 -- url     : https://prove2.me/theorems/a341179a-8c50-47a5-a6f7-ffc77f324e44
 -- title:

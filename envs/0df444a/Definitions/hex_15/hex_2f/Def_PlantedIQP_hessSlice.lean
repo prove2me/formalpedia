@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_15.hex_2f.Def_PlantedIQP_hessSlice
 -- name    : PlantedIQP_hessSlice
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T07:19:23.971004+00:00
 -- url     : https://prove2.me/theorems/152f2a6e-6cb4-4eac-9033-ba3cb3bf594b
 -- title:

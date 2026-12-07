@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_b7.hex_18.Thm_SamplingAC0_claim_13
 -- name    : SamplingAC0.claim_13
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:47:34.67341+00:00
 -- url     : https://prove2.me/theorems/b718e31c-01f5-463d-9a14-578351779c15
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d9.hex_65.Def_BlindNRMLS_hardProblem
 -- name    : BlindNRMLS_hardProblem
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:49:14.899722+00:00
 -- url     : https://prove2.me/theorems/d965996c-bff6-4eb5-8e44-13f034b6396e
 -- title:

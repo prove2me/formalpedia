@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_62.hex_a1.Def_EulerianLE_IsComposable
 -- name    : EulerianLE_IsComposable
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:56:58.53173+00:00
 -- url     : https://prove2.me/theorems/62a1b64e-1d18-48e9-9197-0ff449d0dd35
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_27.hex_70.Def_CombOpt_ShortestPath_Digraph_FordReachable
 -- name    : CombOpt_ShortestPath_Digraph_FordReachable
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:04:50.20845+00:00
 -- url     : https://prove2.me/theorems/2770e392-8617-4ab5-8713-39b715d9824b
 -- title:

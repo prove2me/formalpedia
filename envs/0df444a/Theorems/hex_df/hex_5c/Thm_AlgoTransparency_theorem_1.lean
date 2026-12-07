@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_df.hex_5c.Thm_AlgoTransparency_theorem_1
 -- name    : AlgoTransparency.theorem_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:54:51.828617+00:00
 -- url     : https://prove2.me/theorems/df5c1910-b358-4e7b-aa66-0380489a3d26
 -- title:

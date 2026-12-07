@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_8b.hex_8a.Thm_CompPermOracle_proposition_4_8
 -- name    : CompPermOracle.proposition_4_8
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T20:55:19.150208+00:00
 -- url     : https://prove2.me/theorems/8b8aea51-36ea-4748-8ca9-48fa1702a634
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_cd.hex_44.Thm_LosslessCond_corollary_1_2
 -- name    : LosslessCond.corollary_1_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T11:33:55.346015+00:00
 -- url     : https://prove2.me/theorems/cd44f370-9a5f-45e6-99b3-0fbe08c690fb
 -- title:

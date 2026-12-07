@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_40.hex_01.Def_OmniMix_FinDist_expect
 -- name    : OmniMix_FinDist_expect
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:38:57.311685+00:00
 -- url     : https://prove2.me/theorems/40015289-92bb-40a7-926c-e4590c0726ef
 -- title:

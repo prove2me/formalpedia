@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_bf.Thm_PositivityTheory_SiegelWeilFormula_kunf_mem_stabiliser_iff_frame_lower_block
 -- name    : PositivityTheory.SiegelWeilFormula.kunf.mem_stabiliser_iff_frame_lower_block
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-05T20:54:15.678779+00:00
 -- url     : https://prove2.me/theorems/4bbfb5d7-b48d-5b6b-9700-14889585b413

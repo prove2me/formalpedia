@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_55.hex_58.Thm_RobustQSC_proposition_4
 -- name    : RobustQSC.proposition_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T20:50:59.564994+00:00
 -- url     : https://prove2.me/theorems/5558ed20-fc7a-4d50-8e88-eeff53beb773
 -- title:

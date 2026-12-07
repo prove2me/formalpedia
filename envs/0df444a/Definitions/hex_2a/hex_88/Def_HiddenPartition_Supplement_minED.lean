@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_2a.hex_88.Def_HiddenPartition_Supplement_minED
 -- name    : HiddenPartition_Supplement_minED
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T18:59:27.861214+00:00
 -- url     : https://prove2.me/theorems/2a882b07-e32f-48a1-bf8c-46c7cfb12af1
 -- title:

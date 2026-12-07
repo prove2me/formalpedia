@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_08.hex_cd.Def_TolProdTest_highProj
 -- name    : TolProdTest_highProj
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T03:25:32.657868+00:00
 -- url     : https://prove2.me/theorems/08cd60eb-e801-40d4-b9cc-3ada72fcf653
 -- title:

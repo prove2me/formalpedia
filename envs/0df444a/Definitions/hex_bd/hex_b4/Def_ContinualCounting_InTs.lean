@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_bd.hex_b4.Def_ContinualCounting_InTs
 -- name    : ContinualCounting_InTs
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:42:57.262828+00:00
 -- url     : https://prove2.me/theorems/bdb40fd2-3a01-47b8-9d9e-5f06256054c0
 -- title:

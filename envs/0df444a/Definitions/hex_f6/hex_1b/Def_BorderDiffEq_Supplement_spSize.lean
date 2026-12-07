@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f6.hex_1b.Def_BorderDiffEq_Supplement_spSize
 -- name    : BorderDiffEq_Supplement_spSize
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T00:49:06.788708+00:00
 -- url     : https://prove2.me/theorems/f61b6bff-5397-4998-b3f2-0266fc637b96
 -- title:

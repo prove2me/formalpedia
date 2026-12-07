@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_01.hex_33.Def_LocalSweepFT_SpaceTimeGraph
 -- name    : LocalSweepFT_SpaceTimeGraph
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-11T08:38:25.868929+00:00
 -- url     : https://prove2.me/theorems/01332dba-55fd-4430-9eba-8c5495dcbefd
 -- title:

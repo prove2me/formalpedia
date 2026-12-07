@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e1.hex_aa.Def_DRSub4633_hScalar
 -- name    : DRSub4633_hScalar
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T23:59:21.5269+00:00
 -- url     : https://prove2.me/theorems/e1aac1c6-869a-4659-92d0-9f92af74497b
 -- title:

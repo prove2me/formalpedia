@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_da.hex_6e.Def_PPSLattice_PPS_Efficient
 -- name    : PPSLattice_PPS_Efficient
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T22:34:30.645534+00:00
 -- url     : https://prove2.me/theorems/da6e6ec4-447b-4471-95bc-615aff9434e7
 -- title:

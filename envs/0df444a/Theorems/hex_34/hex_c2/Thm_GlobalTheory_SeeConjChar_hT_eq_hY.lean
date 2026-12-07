@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_c2.Thm_GlobalTheory_SeeConjChar_hT_eq_hY
 -- name    : GlobalTheory.SeeConjChar.hT_eq_hY
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:57:41.810665+00:00
 -- url     : https://prove2.me/theorems/34c2e995-63cb-5a28-a6ea-4fcb6ca7e339

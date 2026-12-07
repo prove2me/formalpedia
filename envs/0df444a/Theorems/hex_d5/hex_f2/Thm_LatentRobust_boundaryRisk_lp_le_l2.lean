@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_d5.hex_f2.Thm_LatentRobust_boundaryRisk_lp_le_l2
 -- name    : LatentRobust.boundaryRisk_lp_le_l2
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:20:37.196109+00:00
 -- url     : https://prove2.me/theorems/d5f26318-b413-43f7-a00d-0f906e82771e
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_de.hex_43.Def_GuoZhaoADRC_Xi
 -- name    : GuoZhaoADRC_Xi
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:37:58.544988+00:00
 -- url     : https://prove2.me/theorems/de439320-4e1d-4941-af7d-5604e42fc0a1
 -- title:

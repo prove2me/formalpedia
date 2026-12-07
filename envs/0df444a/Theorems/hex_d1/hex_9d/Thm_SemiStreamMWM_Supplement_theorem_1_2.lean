@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_d1.hex_9d.Thm_SemiStreamMWM_Supplement_theorem_1_2
 -- name    : SemiStreamMWM.Supplement.theorem_1_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T02:36:00.980342+00:00
 -- url     : https://prove2.me/theorems/d19d2e52-e96a-4c13-9347-2debbf19be48
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_65.hex_82.Def_BayesClock_maximalSets
 -- name    : BayesClock_maximalSets
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:12:10.046974+00:00
 -- url     : https://prove2.me/theorems/6582016b-e810-4af1-af0f-5c1bd83772ba
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_83.Thm_GlobalTheory_LevelSupport_exists_val_ge
 -- name    : GlobalTheory.LevelSupport.exists_val_ge
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:43:20.706671+00:00
 -- url     : https://prove2.me/theorems/4783178f-6c39-5498-a2fb-1b38e249fe61

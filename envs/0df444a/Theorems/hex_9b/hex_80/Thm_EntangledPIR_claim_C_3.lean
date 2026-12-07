@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_9b.hex_80.Thm_EntangledPIR_claim_C_3
 -- name    : EntangledPIR.claim_C_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T11:12:21.382906+00:00
 -- url     : https://prove2.me/theorems/9b800795-f14b-4bdc-9668-89e94199b989
 -- title:

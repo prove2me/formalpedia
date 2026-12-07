@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ef.hex_8d.Thm_PhiSobBayes_Supplement_theorem_4_6
 -- name    : PhiSobBayes.Supplement.theorem_4_6
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T08:44:59.470198+00:00
 -- url     : https://prove2.me/theorems/ef8d87b1-e1b3-4cb9-872b-1a1eb4e07f96
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_de.hex_f8.Def_QFairEx_Protocol_pAcc
 -- name    : QFairEx_Protocol_pAcc
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:24:25.507948+00:00
 -- url     : https://prove2.me/theorems/def8a09a-0ff7-4a3c-a239-f67ee60f4db1
 -- title:

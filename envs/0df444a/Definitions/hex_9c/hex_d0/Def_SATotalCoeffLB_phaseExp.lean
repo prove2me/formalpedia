@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9c.hex_d0.Def_SATotalCoeffLB_phaseExp
 -- name    : SATotalCoeffLB_phaseExp
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T17:19:12.480752+00:00
 -- url     : https://prove2.me/theorems/9cd075af-5a7a-423a-981b-4d66fe875637
 -- title:

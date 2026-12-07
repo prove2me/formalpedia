@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_69.hex_a0.Thm_TolProdTest_theorem_1_1
 -- name    : TolProdTest.theorem_1_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T03:26:35.380003+00:00
 -- url     : https://prove2.me/theorems/69a04716-34f1-4449-bdca-d3b66160eae3
 -- title:

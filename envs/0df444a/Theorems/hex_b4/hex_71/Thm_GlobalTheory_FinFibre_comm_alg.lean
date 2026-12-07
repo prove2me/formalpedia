@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_71.Thm_GlobalTheory_FinFibre_comm_alg
 -- name    : GlobalTheory.FinFibre.comm_alg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:34:24.898334+00:00
 -- url     : https://prove2.me/theorems/b471fd16-aaaf-5280-8383-daff18f510eb

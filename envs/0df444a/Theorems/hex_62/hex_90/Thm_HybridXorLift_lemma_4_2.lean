@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_62.hex_90.Thm_HybridXorLift_lemma_4_2
 -- name    : HybridXorLift.lemma_4_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T12:23:12.007017+00:00
 -- url     : https://prove2.me/theorems/62907582-bb39-45d6-9881-6ad541eb3d0a
 -- title:

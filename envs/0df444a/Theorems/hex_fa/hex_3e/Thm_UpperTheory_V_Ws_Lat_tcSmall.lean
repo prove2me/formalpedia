@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_3e.Thm_UpperTheory_V_Ws_Lat_tcSmall
 -- name    : UpperTheory.V.Ws.Lat.tcSmall
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:38:54.948996+00:00
 -- url     : https://prove2.me/theorems/fa3e59f5-968d-5c7b-808b-c711cacd5d4a

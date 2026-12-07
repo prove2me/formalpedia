@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_e7.Thm_P2M_GlobalTheory_ConeSmallMid_ne_of_re_ne__bf667b7fe43a
 -- name    : P2M_GlobalTheory_ConeSmallMid_ne_of_re_ne__bf667b7fe43a
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:27:02.674773+00:00
 -- url     : https://prove2.me/theorems/4be72c7a-a980-54e1-8685-e91e8d626b91

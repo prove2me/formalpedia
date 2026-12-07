@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_35.hex_92.Def_OracleStateHSP_hiddenSubgroup
 -- name    : OracleStateHSP_hiddenSubgroup
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T11:29:33.923007+00:00
 -- url     : https://prove2.me/theorems/3592b816-cc7a-47b8-b174-8477bcd43092
 -- title:

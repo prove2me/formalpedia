@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d3.hex_14.Def_MeanBudgetXC_Supplement_binaryCap
 -- name    : MeanBudgetXC_Supplement_binaryCap
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T02:10:50.822642+00:00
 -- url     : https://prove2.me/theorems/d3144f85-bcf1-43c0-8120-a2b9f4711e65
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ef.hex_e4.Thm_ToricMemory_eq_50
 -- name    : ToricMemory.eq_50
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T15:22:58.504549+00:00
 -- url     : https://prove2.me/theorems/efe4f1e5-e8a8-4e13-bcaa-5835defc8b3b
 -- title:

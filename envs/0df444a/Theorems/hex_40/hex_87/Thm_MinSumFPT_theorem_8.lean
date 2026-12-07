@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_40.hex_87.Thm_MinSumFPT_theorem_8
 -- name    : MinSumFPT.theorem_8
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T17:16:37.273193+00:00
 -- url     : https://prove2.me/theorems/408796ae-2c9a-43d0-87d2-aacc49a47e17
 -- title:

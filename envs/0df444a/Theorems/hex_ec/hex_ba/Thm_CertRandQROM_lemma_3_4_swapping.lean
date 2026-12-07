@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ec.hex_ba.Thm_CertRandQROM_lemma_3_4_swapping
 -- name    : CertRandQROM.lemma_3_4_swapping
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:33:14.615261+00:00
 -- url     : https://prove2.me/theorems/ecba0866-9cd2-458e-b2ca-1351c0635fc1
 -- title:

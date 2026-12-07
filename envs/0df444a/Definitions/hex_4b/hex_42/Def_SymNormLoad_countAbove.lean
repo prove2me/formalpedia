@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4b.hex_42.Def_SymNormLoad_countAbove
 -- name    : SymNormLoad_countAbove
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:28:43.735207+00:00
 -- url     : https://prove2.me/theorems/4b428c14-8819-456d-9e79-4211f02daaeb
 -- title:

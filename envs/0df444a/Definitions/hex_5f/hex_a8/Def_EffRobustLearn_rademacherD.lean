@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5f.hex_a8.Def_EffRobustLearn_rademacherD
 -- name    : EffRobustLearn_rademacherD
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:32:22.928472+00:00
 -- url     : https://prove2.me/theorems/5fa81d19-108d-46cf-80f6-8e7f45ac1e12
 -- title:

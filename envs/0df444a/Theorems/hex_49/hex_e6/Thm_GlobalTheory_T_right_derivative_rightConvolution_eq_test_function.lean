@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_e6.Thm_GlobalTheory_T_right_derivative_rightConvolution_eq_test_function
 -- name    : GlobalTheory.T.right_derivative_rightConvolution_eq_test_function
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:09:20.890267+00:00
 -- url     : https://prove2.me/theorems/49e61a30-64e6-56f1-bfdb-413620bbf450

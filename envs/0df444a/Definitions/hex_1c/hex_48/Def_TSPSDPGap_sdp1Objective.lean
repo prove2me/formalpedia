@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_1c.hex_48.Def_TSPSDPGap_sdp1Objective
 -- name    : TSPSDPGap_sdp1Objective
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:37:52.369981+00:00
 -- url     : https://prove2.me/theorems/1c48e086-6508-4f0d-b767-4f7afd8e78f7
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_3e.hex_80.Thm_LearnCollude_cycle_count
 -- name    : LearnCollude.cycle_count
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T14:05:08.835144+00:00
 -- url     : https://prove2.me/theorems/3e80eac1-1877-48ee-b516-8513b53ac527
 -- title:

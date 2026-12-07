@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c0.hex_8d.Def_GyoriLovasz_DG
 -- name    : GyoriLovasz_DG
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:48:33.571856+00:00
 -- url     : https://prove2.me/theorems/c08dc97b-f6a0-498b-bde7-0acccb44e99b
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_73.hex_b8.Thm_CharPSComp_eq_9
 -- name    : CharPSComp.eq_9
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T13:08:52.817168+00:00
 -- url     : https://prove2.me/theorems/73b80902-fdfe-44b5-8d66-e7fd7ed05a4d
 -- title:

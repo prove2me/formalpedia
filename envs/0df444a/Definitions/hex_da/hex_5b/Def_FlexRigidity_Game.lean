@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_da.hex_5b.Def_FlexRigidity_Game
 -- name    : FlexRigidity_Game
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:17:53.859517+00:00
 -- url     : https://prove2.me/theorems/da5bb372-30cc-4036-81f6-e70bf7f1975a
 -- title:

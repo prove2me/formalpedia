@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_62.Thm_UpperTheory_ConvolutionTheory_R2_M_borK
 -- name    : UpperTheory.ConvolutionTheory.R2.M.borK
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T03:09:21.56949+00:00
 -- url     : https://prove2.me/theorems/06623347-f35a-468d-a6f7-9868d1034225

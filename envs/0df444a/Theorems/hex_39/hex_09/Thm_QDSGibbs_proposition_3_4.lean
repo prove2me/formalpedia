@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_39.hex_09.Thm_QDSGibbs_proposition_3_4
 -- name    : QDSGibbs.proposition_3_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:37:37.477215+00:00
 -- url     : https://prove2.me/theorems/3909c55d-5da3-4bde-b8eb-3f1ca44e438a
 -- title:

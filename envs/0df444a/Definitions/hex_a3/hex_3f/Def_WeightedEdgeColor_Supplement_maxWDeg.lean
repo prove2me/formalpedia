@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a3.hex_3f.Def_WeightedEdgeColor_Supplement_maxWDeg
 -- name    : WeightedEdgeColor_Supplement_maxWDeg
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T04:36:29.288027+00:00
 -- url     : https://prove2.me/theorems/a33f97c9-68b2-4020-aa14-259e021aee0d
 -- title:

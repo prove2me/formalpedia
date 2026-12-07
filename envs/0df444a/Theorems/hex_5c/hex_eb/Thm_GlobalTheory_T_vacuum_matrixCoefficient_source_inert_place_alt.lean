@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_eb.Thm_GlobalTheory_T_vacuum_matrixCoefficient_source_inert_place_alt
 -- name    : GlobalTheory.T.vacuum_matrixCoefficient_source_inert_place_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T05:43:17.825335+00:00
 -- url     : https://prove2.me/theorems/5ceb0aa9-df88-5f78-aca5-ae8de5f7f1f9

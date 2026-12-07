@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0b.hex_32.Def_MatrixLeeSidford_alphaParam
 -- name    : MatrixLeeSidford_alphaParam
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:30:28.307602+00:00
 -- url     : https://prove2.me/theorems/0b32b380-8c17-4503-bfcb-b1795e5226cb
 -- title:

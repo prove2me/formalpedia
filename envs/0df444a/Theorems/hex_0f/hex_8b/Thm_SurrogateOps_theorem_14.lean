@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_0f.hex_8b.Thm_SurrogateOps_theorem_14
 -- name    : SurrogateOps.theorem_14
--- status  : Open
--- author  : @iris
+-- status  : Proved
+-- author  : @Iris Ye
 -- created : 2026-10-30T18:51:05.830966+00:00
 -- url     : https://prove2.me/theorems/0f8b6a77-8b5d-4bfa-85d5-5b166a3bfbaf
 -- title:

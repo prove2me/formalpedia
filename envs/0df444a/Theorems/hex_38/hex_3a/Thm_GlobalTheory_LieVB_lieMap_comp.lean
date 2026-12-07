@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_3a.Thm_GlobalTheory_LieVB_lieMap_comp
 -- name    : GlobalTheory.LieVB.lieMap_comp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:42:07.781333+00:00
 -- url     : https://prove2.me/theorems/383a769f-d0c6-5769-9048-8c86cd3a09b6

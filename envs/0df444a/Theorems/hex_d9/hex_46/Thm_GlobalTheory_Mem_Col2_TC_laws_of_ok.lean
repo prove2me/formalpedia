@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_46.Thm_GlobalTheory_Mem_Col2_TC_laws_of_ok
 -- name    : GlobalTheory.Mem.Col2.TC.laws_of_ok
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T04:15:33.719485+00:00
 -- url     : https://prove2.me/theorems/d9465bdf-8ed5-56cf-bd0c-ded39e8b7aa9

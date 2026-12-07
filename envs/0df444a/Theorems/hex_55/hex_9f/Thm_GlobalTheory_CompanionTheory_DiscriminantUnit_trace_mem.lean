@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_9f.Thm_GlobalTheory_CompanionTheory_DiscriminantUnit_trace_mem
 -- name    : GlobalTheory.CompanionTheory.DiscriminantUnit.trace_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:29:33.821755+00:00
 -- url     : https://prove2.me/theorems/559f97ae-5969-50f5-a113-a4d84dfb4cd6

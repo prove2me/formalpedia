@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4a.hex_7e.Def_IntroDelayAMDP_tabParams
 -- name    : IntroDelayAMDP_tabParams
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T05:45:03.536445+00:00
 -- url     : https://prove2.me/theorems/4a7ee79b-ebf5-4613-892a-ac992448f5b7
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5a.hex_0b.Def_WildeQIT_Purification_IsPurification
 -- name    : WildeQIT_Purification_IsPurification
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T17:19:54.762133+00:00
 -- url     : https://prove2.me/theorems/5a0b1f7d-e04e-4cc3-90e8-b3fe79b06e01
 -- title:

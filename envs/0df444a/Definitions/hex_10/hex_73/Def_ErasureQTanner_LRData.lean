@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_10.hex_73.Def_ErasureQTanner_LRData
 -- name    : ErasureQTanner_LRData
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:06:01.580001+00:00
 -- url     : https://prove2.me/theorems/107336f6-f43b-409e-9fc0-eeb4b16e29f8
 -- title:

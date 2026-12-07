@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_53.hex_83.Def_MWMSLagrange_Instance_Nset
 -- name    : MWMSLagrange_Instance_Nset
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:01:39.541632+00:00
 -- url     : https://prove2.me/theorems/5383911b-e857-49c4-a713-0449688a64f4
 -- title:

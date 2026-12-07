@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_3e.Thm_GlobalTheory_StdAtPrime_isIdemSum_idem
 -- name    : GlobalTheory.StdAtPrime.isIdemSum_idem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:02:06.087978+00:00
 -- url     : https://prove2.me/theorems/953e67c7-cb24-5355-b372-85e9209e9eb3

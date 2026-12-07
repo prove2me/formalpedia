@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_c9.Thm_GlobalTheory_T_unitary_fixing_vector_preserves
 -- name    : GlobalTheory.T.unitary_fixing_vector_preserves
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:10:39.642623+00:00
 -- url     : https://prove2.me/theorems/c2c9d6e8-89ca-5e0a-8c45-cee3d736200d

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_32.hex_fe.Thm_NeebLieExt_lemma_II_5
 -- name    : NeebLieExt.lemma_II_5
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T17:19:14.439252+00:00
 -- url     : https://prove2.me/theorems/32fecba6-4435-436b-b5fc-cdf79e8b0fab
 -- title:

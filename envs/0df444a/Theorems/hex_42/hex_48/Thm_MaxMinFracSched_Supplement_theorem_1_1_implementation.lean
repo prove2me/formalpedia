@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_42.hex_48.Thm_MaxMinFracSched_Supplement_theorem_1_1_implementation
 -- name    : MaxMinFracSched.Supplement.theorem_1_1_implementation
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T19:23:58.376962+00:00
 -- url     : https://prove2.me/theorems/424863bc-cda5-4079-a41d-b16dc3c5860c
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_d2.Thm_GlobalTheory_T_config_B_matched_integral
 -- name    : GlobalTheory.T.config_B_matched_integral
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T04:32:36.18654+00:00
 -- url     : https://prove2.me/theorems/96d24e8b-399d-58e8-b6e5-c5599738b17d

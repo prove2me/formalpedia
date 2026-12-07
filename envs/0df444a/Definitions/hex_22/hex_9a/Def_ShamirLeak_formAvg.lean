@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_22.hex_9a.Def_ShamirLeak_formAvg
 -- name    : ShamirLeak_formAvg
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T09:11:59.357659+00:00
 -- url     : https://prove2.me/theorems/229a6278-af98-4066-8ba2-775643e49d80
 -- title:

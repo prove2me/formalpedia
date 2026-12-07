@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ae.hex_dd.Def_NondetConn_cyclicOrder
 -- name    : NondetConn_cyclicOrder
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T06:21:27.52976+00:00
 -- url     : https://prove2.me/theorems/aedd6544-1497-494c-8405-81edb361597d
 -- title:

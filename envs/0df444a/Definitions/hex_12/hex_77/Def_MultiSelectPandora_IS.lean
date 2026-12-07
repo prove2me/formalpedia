@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_12.hex_77.Def_MultiSelectPandora_IS
 -- name    : MultiSelectPandora_IS
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:23:49.14579+00:00
 -- url     : https://prove2.me/theorems/1277674a-66a7-4648-af84-8fff97344eab
 -- title:

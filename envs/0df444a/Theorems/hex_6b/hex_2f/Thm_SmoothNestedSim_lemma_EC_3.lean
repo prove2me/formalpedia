@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_6b.hex_2f.Thm_SmoothNestedSim_lemma_EC_3
 -- name    : SmoothNestedSim.lemma_EC_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:39:03.330158+00:00
 -- url     : https://prove2.me/theorems/6b2f1c8b-8f3e-4812-bda4-7fa252f856e8
 -- title:

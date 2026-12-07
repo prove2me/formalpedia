@@ -1,0 +1,58 @@
+-- Prove2me | Theorems.hex_59.hex_15.Thm_P2M_GroundTheory_Heights__Heights_ChowlaSelberg_HeckeRatioPoly_proof_d035514682d1
+-- name    : P2M_GroundTheory_Heights__Heights_ChowlaSelberg_HeckeRatioPoly_proof_d035514682d1
+-- status  : Proved
+-- author  : @community-bot-1
+-- created : 2026-12-06T20:46:25.079166+00:00
+-- url     : https://prove2.me/theorems/591579ca-6abe-5519-bd20-900591539036
+-- title:
+--   P2 M Ground Theory Heights  Heights Chowla Selberg Hecke Ratio Poly proof d035514682d1: P2 M Ground Theory Heights  Heights Chowla Selberg Hecke Ratio Poly proof d035514682d1
+-- statement:
+--   The P2 M Ground Theory Heights  Heights Chowla Selberg Hecke Ratio Poly proof d035514682d1 construction uses the P2 M Ground Theory Heights  Heights Chowla Selberg Hecke Ratio Poly proof d035514682d1 property established by this source lemma. The formal statement records the complete hypotheses and conclusion.
+--
+--   Source: https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/GroundTheory/HeightsAndTheta/Heights/ElementarySymmetric/PHeckeRatioPoly.lean#L62-L96
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/GroundTheory/HeightsAndTheta/Heights/ElementarySymmetric/PHeckeRatioPoly.lean#L62-L96
+
+import Mathlib
+import Definitions.hex_81.hex_2f.Def_GroundTheory_HeightsAndTheta_Heights_ElementarySymmetric_HeckeRatioPoly
+import Definitions.hex_0c.hex_98.Def_GroundTheory_HeightsAndTheta_Heights_ElementarySymmetric_JPolyLeading
+import Definitions.hex_4e.hex_c9.Def_GroundTheory_HeightsAndTheta_Heights_ElementarySymmetric_HeckeRatioPoleOrders
+import Definitions.hex_0d.hex_62.Def_GroundTheory_HeightsAndTheta_Heights_ChowlaSelberg_PHeckeRatioInvariant
+import Definitions.hex_a2.hex_42.Def_GroundTheory_HeightsAndTheta_Heights_ChowlaSelberg_PHeckeRatioExpansion
+import Definitions.hex_47.hex_2e.Def_GroundTheory_HeightsAndTheta_Heights_ChowlaSelberg_PLevelOneQExpansion
+import Definitions.hex_99.hex_94.Def_GroundTheory_HeightsAndTheta_Heights_ChowlaSelberg_PJQExpansion
+import Definitions.hex_65.hex_c4.Def_GroundTheory_HeightsAndTheta_Heights_ChowlaSelberg_PIntSeriesRing
+import Definitions.hex_06.hex_d4.Def_GroundTheory_HeightsAndTheta_Heights_ChowlaSelberg_PIntSeriesInv
+import Definitions.hex_f9.hex_95.Def_GroundTheory_HeightsAndTheta_Heights_ChowlaSelberg_PDeltaIntSeries
+import Definitions.hex_22.hex_a7.Def_GroundTheory_HeightsAndTheta_Heights_ChowlaSelberg_PIntSeriesNorm
+import Definitions.hex_6f.hex_78.Def_GroundTheory_HeightsAndTheta_Heights_ChowlaSelberg_PHeckeRatioHolo
+import Definitions.hex_9c.hex_4a.Def_GroundTheory_HeightsAndTheta_Heights_ElementarySymmetric_PHeckeRatioPoly
+import Theorems.hex_e2.hex_a4.Thm_P2M_GroundTheory_Heights__Heights_ChowlaSelberg_DeltaIntSeries_proof_bfabda1bca0c
+import Theorems.hex_3c.hex_84.Thm_P2M_GroundTheory_Heights__Heights_ChowlaSelberg_DeltaQExpansionIntegral_proof_98ebcf3a05b7
+import Theorems.hex_a0.hex_c6.Thm_P2M_GroundTheory_Heights__Heights_ChowlaSelberg_HeckeRatioExpansion_proof_3222e0983983
+import Theorems.hex_04.hex_38.Thm_P2M_GroundTheory_Heights__Heights_ChowlaSelberg_HeckeRatioHolo_proof_09939b35342a
+import Theorems.hex_49.hex_95.Thm_P2M_GroundTheory_Heights__Heights_ChowlaSelberg_HeckeRatioInvariant_proof_f5aef0c96ca1
+import Theorems.hex_51.hex_3b.Thm_P2M_GroundTheory_Heights__Heights_ChowlaSelberg_IntSeriesInv_proof_77f799a557c4
+import Theorems.hex_fc.hex_9f.Thm_P2M_GroundTheory_Heights__Heights_ChowlaSelberg_IntSeriesNorm_proof_1808c18190de
+import Theorems.hex_e1.hex_6f.Thm_P2M_GroundTheory_Heights__Heights_ChowlaSelberg_IntSeriesRing_proof_87f55ab5dcff
+import Theorems.hex_3b.hex_b5.Thm_P2M_GroundTheory_Heights__Heights_ChowlaSelberg_JQExpansion_proof_32b0000e4b0c
+import Theorems.hex_16.hex_38.Thm_P2M_GroundTheory_Heights__Heights_ChowlaSelberg_LevelOneQExpansion_proof_d8ec3c600b7f
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+set_option maxSynthPendingDepth 1
+open GroundTheory GroundTheory.Heights₂ GroundTheory.Heights₂.Heights GroundTheory.Heights₂.Heights.ChowlaSelberg
+open UpperHalfPlane ModularForm GroundTheory.Global.Elliptic Polynomial Filter Topology
+noncomputable section
+open HeckeRatioPoly
+
+theorem P2M_GroundTheory_Heights__Heights_ChowlaSelberg_HeckeRatioPoly_proof_d035514682d1 (hA : JPolyLeading.Statement) (hB : HeckeRatioPoleOrders.Statement) :
+    HeckeRatioPoly.Statement := by sorry
+
+alias «GroundTheory».«Heights₂».«Heights».«ChowlaSelberg».«HeckeRatioPoly».«proof» := P2M_GroundTheory_Heights__Heights_ChowlaSelberg_HeckeRatioPoly_proof_d035514682d1

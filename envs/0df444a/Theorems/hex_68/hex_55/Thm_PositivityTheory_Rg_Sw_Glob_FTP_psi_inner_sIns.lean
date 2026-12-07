@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_55.Thm_PositivityTheory_Rg_Sw_Glob_FTP_psi_inner_sIns
 -- name    : PositivityTheory.Rg.Sw.Glob.FTP.psi_inner_sIns
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T04:28:51.986153+00:00
 -- url     : https://prove2.me/theorems/68556dcb-cab9-58b6-b7c1-c47892887959

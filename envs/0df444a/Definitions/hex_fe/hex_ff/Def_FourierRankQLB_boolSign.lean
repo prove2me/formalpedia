@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_fe.hex_ff.Def_FourierRankQLB_boolSign
 -- name    : FourierRankQLB_boolSign
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T00:38:12.06519+00:00
 -- url     : https://prove2.me/theorems/feff8f33-13d4-4f2d-9446-22552f1b4cfc
 -- title:

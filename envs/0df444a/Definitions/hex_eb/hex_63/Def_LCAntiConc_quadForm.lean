@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_eb.hex_63.Def_LCAntiConc_quadForm
 -- name    : LCAntiConc_quadForm
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:47:06.040564+00:00
 -- url     : https://prove2.me/theorems/eb633dd2-5598-4f73-8142-d8c641ddf3cd
 -- title:

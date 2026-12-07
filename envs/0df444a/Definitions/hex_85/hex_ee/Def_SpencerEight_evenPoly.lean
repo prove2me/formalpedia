@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_85.hex_ee.Def_SpencerEight_evenPoly
 -- name    : SpencerEight_evenPoly
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T11:09:37.929432+00:00
 -- url     : https://prove2.me/theorems/85ee742b-8adf-4ddd-b77d-7259ee7d9053
 -- title:

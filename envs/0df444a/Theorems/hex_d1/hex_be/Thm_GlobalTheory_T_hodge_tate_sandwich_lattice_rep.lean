@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_be.Thm_GlobalTheory_T_hodge_tate_sandwich_lattice_rep
 -- name    : GlobalTheory.T.hodge_tate_sandwich_lattice_rep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T06:08:27.455493+00:00
 -- url     : https://prove2.me/theorems/d1be5721-aa2f-50b2-bc82-5962c1c6f7a5

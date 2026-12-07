@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f0.hex_4b.Def_XOSMax_IsMaximizerApprox
 -- name    : XOSMax_IsMaximizerApprox
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:23:42.068606+00:00
 -- url     : https://prove2.me/theorems/f04b696d-220a-454a-837e-f0eb660b8056
 -- title:

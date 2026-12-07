@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_e2.hex_f0.Thm_ProcNetStab_lemma_3
 -- name    : ProcNetStab.lemma_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T12:46:19.098768+00:00
 -- url     : https://prove2.me/theorems/e2f0f2fe-8a7d-44c8-b7cf-b173082e803b
 -- title:

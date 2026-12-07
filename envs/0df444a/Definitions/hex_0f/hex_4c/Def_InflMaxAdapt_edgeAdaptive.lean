@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0f.hex_4c.Def_InflMaxAdapt_edgeAdaptive
 -- name    : InflMaxAdapt_edgeAdaptive
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T16:36:58.929411+00:00
 -- url     : https://prove2.me/theorems/0f4cfb0b-e58a-4e4a-b63a-92460ec8a898
 -- title:

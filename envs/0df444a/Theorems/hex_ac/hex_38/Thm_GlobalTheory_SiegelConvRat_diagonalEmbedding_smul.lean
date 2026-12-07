@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_38.Thm_GlobalTheory_SiegelConvRat_diagonalEmbedding_smul
 -- name    : GlobalTheory.SiegelConvRat.diagonalEmbedding_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:00:10.06846+00:00
 -- url     : https://prove2.me/theorems/ac380d74-1ecc-598f-937c-63d9f2b72ea3

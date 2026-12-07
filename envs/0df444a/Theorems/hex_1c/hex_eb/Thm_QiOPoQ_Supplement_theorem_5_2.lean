@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_1c.hex_eb.Thm_QiOPoQ_Supplement_theorem_5_2
 -- name    : QiOPoQ.Supplement.theorem_5_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T05:12:37.605346+00:00
 -- url     : https://prove2.me/theorems/1ceb1dac-ce63-4f84-a546-e5c108875055
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_d2.Thm_GlobalTheory_MovedSplitEq_supp_inv
 -- name    : GlobalTheory.MovedSplitEq.supp_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:14:35.818765+00:00
 -- url     : https://prove2.me/theorems/ead20106-3562-580f-897d-62d404431ab1

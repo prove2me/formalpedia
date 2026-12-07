@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_e2.hex_08.Thm_DecodablePOMDP_lemma_3
 -- name    : DecodablePOMDP.lemma_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:27:02.954246+00:00
 -- url     : https://prove2.me/theorems/e208ac72-fef0-4fc9-b91a-2bfdbfe8ce49
 -- title:

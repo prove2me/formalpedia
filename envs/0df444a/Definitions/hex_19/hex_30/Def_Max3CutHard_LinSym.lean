@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_19.hex_30.Def_Max3CutHard_LinSym
 -- name    : Max3CutHard_LinSym
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:42:43.288254+00:00
 -- url     : https://prove2.me/theorems/1930575d-cf47-41eb-9857-452604ba45fb
 -- title:

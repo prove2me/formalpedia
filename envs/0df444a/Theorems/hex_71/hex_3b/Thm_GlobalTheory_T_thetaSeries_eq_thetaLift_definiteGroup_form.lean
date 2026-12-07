@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_3b.Thm_GlobalTheory_T_thetaSeries_eq_thetaLift_definiteGroup_form
 -- name    : GlobalTheory.T.thetaSeries_eq_thetaLift_definiteGroup_form
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T03:43:18.283549+00:00
 -- url     : https://prove2.me/theorems/713b2fa1-9dde-59b5-a82d-91ffc91f7442

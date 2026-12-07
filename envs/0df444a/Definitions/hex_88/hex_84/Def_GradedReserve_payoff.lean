@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_88.hex_84.Def_GradedReserve_payoff
 -- name    : GradedReserve_payoff
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:32:40.96054+00:00
 -- url     : https://prove2.me/theorems/8884a71c-8ac7-4859-806a-0171e1b39471
 -- title:

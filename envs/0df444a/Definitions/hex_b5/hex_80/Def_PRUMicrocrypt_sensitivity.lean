@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b5.hex_80.Def_PRUMicrocrypt_sensitivity
 -- name    : PRUMicrocrypt_sensitivity
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T22:26:50.376702+00:00
 -- url     : https://prove2.me/theorems/b580aef4-e20d-4279-ba90-fd8b6720d1a0
 -- title:

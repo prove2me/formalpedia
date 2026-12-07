@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ec.hex_33.Thm_QuantumPRC_lemma_8_8
 -- name    : QuantumPRC.lemma_8_8
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T11:36:16.735194+00:00
 -- url     : https://prove2.me/theorems/ec3302e1-53ac-4f91-8573-31ed05c72c77
 -- title:

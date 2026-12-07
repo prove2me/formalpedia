@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5e.hex_1b.Def_MatMulTimeLP_Sampler
 -- name    : MatMulTimeLP_Sampler
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T05:50:22.845306+00:00
 -- url     : https://prove2.me/theorems/5e1b5410-4112-4c0c-80ec-62f01ba60780
 -- title:

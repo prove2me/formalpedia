@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_36.hex_9e.Def_SaglamGV_Analytic
 -- name    : SaglamGV_Analytic
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-12T06:46:12.6222+00:00
 -- url     : https://prove2.me/theorems/369e27b3-31f6-4375-b7fd-aeb2d9a3f5f3
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_4f.hex_ca.Thm_PrivRobustStat_proposition_2
 -- name    : PrivRobustStat.proposition_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:50:17.138601+00:00
 -- url     : https://prove2.me/theorems/4fcaf446-ae6f-4bd9-8531-af694a97b50f
 -- title:

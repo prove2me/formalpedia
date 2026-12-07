@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_30.hex_df.Def_OnlineMatchFrameworks_Supplement_PatienceLP
 -- name    : OnlineMatchFrameworks_Supplement_PatienceLP
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-27T00:20:37.510829+00:00
 -- url     : https://prove2.me/theorems/30df26d1-33ae-5dd6-bf4c-8af02eeb1f1f
 -- title:

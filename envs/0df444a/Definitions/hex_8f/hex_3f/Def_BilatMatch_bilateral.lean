@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_8f.hex_3f.Def_BilatMatch_bilateral
 -- name    : BilatMatch_bilateral
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T04:07:58.496209+00:00
 -- url     : https://prove2.me/theorems/8f3fa724-b14d-4e77-81d9-f54fcefd5ef3
 -- title:

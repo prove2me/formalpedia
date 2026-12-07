@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_0a.Thm_GlobalTheory_T_norm_exp_character_single
 -- name    : GlobalTheory.T.norm_exp_character_single
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-05T19:11:03.857606+00:00
 -- url     : https://prove2.me/theorems/e10aa2eb-b388-5403-8bc3-bc5dcd0c5baf

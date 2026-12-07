@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_55.hex_77.Def_UnivAccel_IsBallOracle
 -- name    : UnivAccel_IsBallOracle
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:18:47.481515+00:00
 -- url     : https://prove2.me/theorems/5577ce38-0d53-43ff-ac0f-3b24717073ec
 -- title:

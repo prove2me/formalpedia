@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_da.hex_6d.Thm_CubicPermFPRAS_proposition_15
 -- name    : CubicPermFPRAS.proposition_15
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T09:58:41.655195+00:00
 -- url     : https://prove2.me/theorems/da6db8ff-4cae-4ec4-88ea-86a3e43ddd4e
 -- title:

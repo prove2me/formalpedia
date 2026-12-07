@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_7a.Thm_GlobalTheory_T_det_complexHessian_fubiniStudy_potential
 -- name    : GlobalTheory.T.det_complexHessian_fubiniStudy_potential
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:04:01.779323+00:00
 -- url     : https://prove2.me/theorems/8f7a23d3-b9c6-5d57-a972-14831f21b39e

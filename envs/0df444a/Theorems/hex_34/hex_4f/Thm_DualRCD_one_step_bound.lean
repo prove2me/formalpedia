@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_34.hex_4f.Thm_DualRCD_one_step_bound
 -- name    : DualRCD.one_step_bound
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:47:37.971526+00:00
 -- url     : https://prove2.me/theorems/344ff5e7-beb7-40d1-9563-afba383a66bf
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_d1.hex_db.Thm_NKtLB_lemma_45
 -- name    : NKtLB.lemma_45
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T06:14:47.57142+00:00
 -- url     : https://prove2.me/theorems/d1db49c3-6f49-4c1e-829b-825e54f21bc0
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_18.hex_95.Thm_AdaOGD_lemma_3_10
 -- name    : AdaOGD.lemma_3_10
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:21:14.366921+00:00
 -- url     : https://prove2.me/theorems/1895cc96-590c-41cc-9e36-5ff1e21ef34c
 -- title:

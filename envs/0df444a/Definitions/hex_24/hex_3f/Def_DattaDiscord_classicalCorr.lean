@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_24.hex_3f.Def_DattaDiscord_classicalCorr
 -- name    : DattaDiscord_classicalCorr
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T15:24:48.279166+00:00
 -- url     : https://prove2.me/theorems/243f87c2-d0ce-4157-bdb0-c467ebc78b57
 -- title:

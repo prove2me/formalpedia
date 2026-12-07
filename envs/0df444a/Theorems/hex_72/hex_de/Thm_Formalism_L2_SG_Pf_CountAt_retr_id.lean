@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_de.Thm_Formalism_L2_SG_Pf_CountAt_retr_id
 -- name    : Formalism.L2.SG.Pf.CountAt.retr_id
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:20:11.033137+00:00
 -- url     : https://prove2.me/theorems/72dea7d2-ffbe-5a86-b3c9-b915e31dec70

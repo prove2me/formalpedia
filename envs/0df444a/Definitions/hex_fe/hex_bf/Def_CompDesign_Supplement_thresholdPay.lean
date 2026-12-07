@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_fe.hex_bf.Def_CompDesign_Supplement_thresholdPay
 -- name    : CompDesign_Supplement_thresholdPay
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T20:50:50.394574+00:00
 -- url     : https://prove2.me/theorems/febfdfeb-6e97-4e82-931f-a3745e00bb2c
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_83.hex_44.Thm_FreeReplExchange_round_polytime
 -- name    : FreeReplExchange.round_polytime
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T23:19:17.822231+00:00
 -- url     : https://prove2.me/theorems/834433f6-4def-49c6-9708-4baa3796b288
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0c.hex_91.Def_NSWBetter_IsFrac
 -- name    : NSWBetter_IsFrac
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:49:16.475203+00:00
 -- url     : https://prove2.me/theorems/0c915a44-d713-4105-b91d-29fbf1a00115
 -- title:

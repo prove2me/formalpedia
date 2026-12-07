@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_70.hex_a5.Def_DynHaussler_QCount
 -- name    : DynHaussler_QCount
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:35:30.489308+00:00
 -- url     : https://prove2.me/theorems/70a506d2-ad52-42f4-a1f5-04d2ba58acb3
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_34.hex_0c.Def_ShadowBootstrap_recon
 -- name    : ShadowBootstrap_recon
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:24:09.879678+00:00
 -- url     : https://prove2.me/theorems/340cccbb-3d98-4828-ae10-62f60b10ba56
 -- title:

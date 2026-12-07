@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a2.hex_3d.Def_ReplicableOL_Supplement_Chain
 -- name    : ReplicableOL_Supplement_Chain
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T09:15:14.973575+00:00
 -- url     : https://prove2.me/theorems/a23d7138-8994-4463-89c9-7384a02572a0
 -- title:

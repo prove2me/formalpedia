@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_cb.hex_f9.Def_OppenheimRelay_mergeCondEntropy
 -- name    : OppenheimRelay_mergeCondEntropy
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T15:27:53.212693+00:00
 -- url     : https://prove2.me/theorems/cbf95c7e-9e88-4b06-9c27-318aab338c3c
 -- title:

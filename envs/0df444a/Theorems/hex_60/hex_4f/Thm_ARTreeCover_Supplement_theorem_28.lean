@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_60.hex_4f.Thm_ARTreeCover_Supplement_theorem_28
 -- name    : ARTreeCover.Supplement.theorem_28
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T04:11:42.044924+00:00
 -- url     : https://prove2.me/theorems/604fb00f-6538-461c-b3f9-2f9c745bd32e
 -- title:

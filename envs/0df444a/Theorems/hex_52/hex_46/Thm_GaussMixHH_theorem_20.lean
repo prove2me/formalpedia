@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_52.hex_46.Thm_GaussMixHH_theorem_20
 -- name    : GaussMixHH.theorem_20
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:33:54.641269+00:00
 -- url     : https://prove2.me/theorems/52463fcb-6ef8-4922-b933-a332d4e52465
 -- title:

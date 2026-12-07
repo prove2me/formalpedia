@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_2a.hex_a6.Def_ContractionLemma_Splitting_modeSet
 -- name    : ContractionLemma_Splitting_modeSet
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:01:09.188183+00:00
 -- url     : https://prove2.me/theorems/2aa63808-d65c-4c4a-a857-aa51d73780fd
 -- title:

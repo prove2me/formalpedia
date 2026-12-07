@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9b.hex_7b.Def_UninformedMG_Run
 -- name    : UninformedMG_Run
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:42:04.380464+00:00
 -- url     : https://prove2.me/theorems/9b7bbab5-e2b3-4289-b240-37b7e26510e7
 -- title:

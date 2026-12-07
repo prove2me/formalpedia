@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a9.hex_57.Def_TSDRiem_TSDRun_Ptk
 -- name    : TSDRiem_TSDRun_Ptk
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:28:20.050978+00:00
 -- url     : https://prove2.me/theorems/a957bf45-75af-4c26-a6c5-124fe28ec8d7
 -- title:

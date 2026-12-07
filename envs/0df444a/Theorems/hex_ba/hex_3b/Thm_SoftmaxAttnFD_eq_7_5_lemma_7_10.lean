@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ba.hex_3b.Thm_SoftmaxAttnFD_eq_7_5_lemma_7_10
 -- name    : SoftmaxAttnFD.eq_7_5_lemma_7_10
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:02:43.616704+00:00
 -- url     : https://prove2.me/theorems/ba3b9b9e-aa13-4bd2-814c-549311a559ee
 -- title:

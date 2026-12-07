@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_0c.hex_06.Thm_ByzSigT_observation_4_7
 -- name    : ByzSigT.observation_4_7
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:00:02.054675+00:00
 -- url     : https://prove2.me/theorems/0c06a249-a41f-405c-8d59-4a1e250ef986
 -- title:

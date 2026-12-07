@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_fe.hex_1c.Def_CutRankSched_Supplement_circuitUnitary
 -- name    : CutRankSched_Supplement_circuitUnitary
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T09:39:32.768069+00:00
 -- url     : https://prove2.me/theorems/fe1cbe6c-92bf-4b3e-ad0e-ae494e028e03
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_b9.hex_13.Thm_CharPSComp_lemma_7
 -- name    : CharPSComp.lemma_7
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T13:08:48.187286+00:00
 -- url     : https://prove2.me/theorems/b913a1a5-67fa-44b2-969a-ce1cec515d42
 -- title:

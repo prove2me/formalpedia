@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_8b.hex_93.Thm_PacingComplexity_theorem_3
 -- name    : PacingComplexity.theorem_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T13:28:59.664161+00:00
 -- url     : https://prove2.me/theorems/8b93bcdf-1b2a-4b06-a7b8-e3a2ad36ab4a
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_d3.Thm_GlobalTheory_ThetaLevel_schr_fin_fix
 -- name    : GlobalTheory.ThetaLevel.schr_fin_fix
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-05T22:57:31.142033+00:00
 -- url     : https://prove2.me/theorems/abd30124-5ffe-519f-9f25-22bc29e48c2a

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_af.hex_e1.Def_FOMCMonDep_ConstructionSeq
 -- name    : FOMCMonDep_ConstructionSeq
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:24:24.135162+00:00
 -- url     : https://prove2.me/theorems/afe10fb8-ff52-4c78-89ce-1a1fad8b8e9d
 -- title:

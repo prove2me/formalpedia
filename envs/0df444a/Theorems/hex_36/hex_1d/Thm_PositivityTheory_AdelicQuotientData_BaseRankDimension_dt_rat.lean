@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_1d.Thm_PositivityTheory_AdelicQuotientData_BaseRankDimension_dt_rat
 -- name    : PositivityTheory.AdelicQuotientData.BaseRankDimension.dt_rat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:29:21.516224+00:00
 -- url     : https://prove2.me/theorems/361d83aa-3d6b-5110-86ca-c1788e6f8ff7

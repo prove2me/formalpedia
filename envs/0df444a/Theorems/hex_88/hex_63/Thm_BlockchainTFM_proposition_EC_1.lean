@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_88.hex_63.Thm_BlockchainTFM_proposition_EC_1
 -- name    : BlockchainTFM.proposition_EC_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T14:03:39.001592+00:00
 -- url     : https://prove2.me/theorems/8863ed56-3149-4a66-b720-3d5626e850df
 -- title:

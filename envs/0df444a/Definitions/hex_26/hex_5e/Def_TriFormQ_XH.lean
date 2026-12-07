@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_26.hex_5e.Def_TriFormQ_XH
 -- name    : TriFormQ_XH
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T21:48:51.543001+00:00
 -- url     : https://prove2.me/theorems/265e704c-6bc6-4011-a9a7-d6a1e107d2b6
 -- title:

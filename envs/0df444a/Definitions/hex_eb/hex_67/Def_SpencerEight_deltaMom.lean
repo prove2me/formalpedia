@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_eb.hex_67.Def_SpencerEight_deltaMom
 -- name    : SpencerEight_deltaMom
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T11:09:58.207665+00:00
 -- url     : https://prove2.me/theorems/eb67d10d-3a6b-4188-be5b-81adb9655ab4
 -- title:

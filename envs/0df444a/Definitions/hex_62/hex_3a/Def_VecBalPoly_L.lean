@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_62.hex_3a.Def_VecBalPoly_L
 -- name    : VecBalPoly_L
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T23:13:54.876739+00:00
 -- url     : https://prove2.me/theorems/623a2918-65fe-49b1-a40a-f002f345fdc2
 -- title:

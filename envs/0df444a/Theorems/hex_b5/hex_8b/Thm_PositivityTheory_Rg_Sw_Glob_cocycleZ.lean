@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_8b.Thm_PositivityTheory_Rg_Sw_Glob_cocycleZ
 -- name    : PositivityTheory.Rg.Sw.Glob.cocycleZ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T05:49:15.662816+00:00
 -- url     : https://prove2.me/theorems/b58b920d-d99c-564b-9c3a-d2d385cb08dd

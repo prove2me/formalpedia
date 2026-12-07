@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c3.hex_7d.Def_DeepQOperator_Quantizer
 -- name    : DeepQOperator_Quantizer
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-12T06:00:04.999794+00:00
 -- url     : https://prove2.me/theorems/c37d73df-ea7a-4f02-8eda-475a72f6b43c
 -- title:

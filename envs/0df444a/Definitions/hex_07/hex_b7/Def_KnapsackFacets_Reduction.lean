@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_07.hex_b7.Def_KnapsackFacets_Reduction
 -- name    : KnapsackFacets_Reduction
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:13:23.511745+00:00
 -- url     : https://prove2.me/theorems/07b76101-3fe7-4055-8dc5-1119031cd551
 -- title:

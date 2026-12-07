@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b6.hex_f5.Def_PottsCIZeroFree_Supplement_holantPoly
 -- name    : PottsCIZeroFree_Supplement_holantPoly
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T14:35:47.556448+00:00
 -- url     : https://prove2.me/theorems/b6f5c4b9-2ac8-430e-ba26-418bda51a8c5
 -- title:

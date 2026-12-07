@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e1.hex_e8.Def_DissolveCDF_betaX
 -- name    : DissolveCDF_betaX
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:34:24.237003+00:00
 -- url     : https://prove2.me/theorems/e1e866eb-2cce-44d8-9ee6-cbe0d77d7464
 -- title:

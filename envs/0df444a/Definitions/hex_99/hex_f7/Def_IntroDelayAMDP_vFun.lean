@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_99.hex_f7.Def_IntroDelayAMDP_vFun
 -- name    : IntroDelayAMDP_vFun
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T05:44:09.229008+00:00
 -- url     : https://prove2.me/theorems/99f72dd1-8236-4a6a-a133-0d4d866e1bd7
 -- title:

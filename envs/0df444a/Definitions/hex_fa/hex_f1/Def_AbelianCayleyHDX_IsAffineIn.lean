@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_fa.hex_f1.Def_AbelianCayleyHDX_IsAffineIn
 -- name    : AbelianCayleyHDX_IsAffineIn
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T22:31:12.717164+00:00
 -- url     : https://prove2.me/theorems/faf11955-87ce-4e30-8f40-d02c0e89c546
 -- title:

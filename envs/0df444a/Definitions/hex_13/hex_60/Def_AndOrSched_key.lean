@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_13.hex_60.Def_AndOrSched_key
 -- name    : AndOrSched_key
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:29:50.047207+00:00
 -- url     : https://prove2.me/theorems/13608aa3-e0ef-465a-a3de-ca24e1234279
 -- title:

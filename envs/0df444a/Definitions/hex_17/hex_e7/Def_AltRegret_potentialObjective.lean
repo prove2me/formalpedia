@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_17.hex_e7.Def_AltRegret_potentialObjective
 -- name    : AltRegret_potentialObjective
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T00:07:17.198464+00:00
 -- url     : https://prove2.me/theorems/17e7ab8e-f7e5-4e5b-821c-964a897f1b64
 -- title:

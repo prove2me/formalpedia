@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c0.hex_11.Thm_CalendarDependentRM_theorem_4_1
 -- name    : CalendarDependentRM.theorem_4_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T05:37:36.873236+00:00
 -- url     : https://prove2.me/theorems/c0118cea-e48e-43c8-be4a-c8dc81dc7965
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f3.hex_dc.Def_PSDPolyApprox_chi
 -- name    : PSDPolyApprox_chi
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T07:49:54.724982+00:00
 -- url     : https://prove2.me/theorems/f3dc89f4-41ea-4708-a8c9-741b0646ea33
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_f0.Thm_GlobalTheory_T_heisenbergDeriv_archimedeanLift_traceFormula
 -- name    : GlobalTheory.T.heisenbergDeriv_archimedeanLift_traceFormula
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T05:35:47.194907+00:00
 -- url     : https://prove2.me/theorems/08f006dc-b228-5ae2-872c-9586a4084aac

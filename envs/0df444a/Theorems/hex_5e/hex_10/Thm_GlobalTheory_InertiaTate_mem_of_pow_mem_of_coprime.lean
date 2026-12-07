@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_10.Thm_GlobalTheory_InertiaTate_mem_of_pow_mem_of_coprime
 -- name    : GlobalTheory.InertiaTate.mem_of_pow_mem_of_coprime
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:41:06.350561+00:00
 -- url     : https://prove2.me/theorems/5e10a94a-064f-548d-83ec-faf4085e2ba6

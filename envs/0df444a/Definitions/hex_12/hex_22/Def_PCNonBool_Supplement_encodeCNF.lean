@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_12.hex_22.Def_PCNonBool_Supplement_encodeCNF
 -- name    : PCNonBool_Supplement_encodeCNF
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T02:26:07.002119+00:00
 -- url     : https://prove2.me/theorems/12228272-5311-4e21-acd6-bef282edc581
 -- title:

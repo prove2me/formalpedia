@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ed.hex_16.Def_QuantumLTF_Membership_Supplement_IsBooleanTree
 -- name    : QuantumLTF_Membership_Supplement_IsBooleanTree
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T10:34:12.791714+00:00
 -- url     : https://prove2.me/theorems/ed160302-94c0-425a-b048-dbb1ad057e6a
 -- title:

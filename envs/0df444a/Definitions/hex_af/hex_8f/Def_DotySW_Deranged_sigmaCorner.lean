@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_af.hex_8f.Def_DotySW_Deranged_sigmaCorner
 -- name    : DotySW_Deranged_sigmaCorner
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:37:43.450357+00:00
 -- url     : https://prove2.me/theorems/af8f1551-7e6b-45af-9a16-8c505e67c79c
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_a1.hex_43.Thm_PADMPriv_theorem_4_1
 -- name    : PADMPriv.theorem_4_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T03:11:26.077997+00:00
 -- url     : https://prove2.me/theorems/a14329e9-8138-4ab7-bb3b-a087a8b5e84b
 -- title:

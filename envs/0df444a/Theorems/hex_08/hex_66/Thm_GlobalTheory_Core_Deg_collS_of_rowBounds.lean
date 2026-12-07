@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_66.Thm_GlobalTheory_Core_Deg_collS_of_rowBounds
 -- name    : GlobalTheory.Core.Deg.collS_of_rowBounds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-05T22:25:31.270286+00:00
 -- url     : https://prove2.me/theorems/0866b960-4adf-5c92-b413-9c419d298185

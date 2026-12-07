@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_dd.Thm_P2M_GlobalTheory_Core_Rk_TopOnto_multT_rel__3d4f402e8353
 -- name    : P2M_GlobalTheory_Core_Rk_TopOnto_multT_rel__3d4f402e8353
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:27:46.735601+00:00
 -- url     : https://prove2.me/theorems/dbdd3605-d2be-5dc3-b7bc-9a137ac71b4f

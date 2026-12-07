@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ea.hex_f2.Def_NSWBetter_FiniteObj
 -- name    : NSWBetter_FiniteObj
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:49:37.802191+00:00
 -- url     : https://prove2.me/theorems/eaf215a7-45e4-4921-89c9-af4cfc1e20e3
 -- title:

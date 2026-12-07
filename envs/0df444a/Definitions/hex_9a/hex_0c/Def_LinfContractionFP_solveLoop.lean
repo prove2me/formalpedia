@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9a.hex_0c.Def_LinfContractionFP_solveLoop
 -- name    : LinfContractionFP_solveLoop
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T12:13:24.344174+00:00
 -- url     : https://prove2.me/theorems/9a0c508d-9cc5-4d56-b1e6-d5c60d1e1875
 -- title:

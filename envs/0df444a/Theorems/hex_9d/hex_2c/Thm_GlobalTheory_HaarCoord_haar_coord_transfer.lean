@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_2c.Thm_GlobalTheory_HaarCoord_haar_coord_transfer
 -- name    : GlobalTheory.HaarCoord.haar_coord_transfer
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:36:30.0011+00:00
 -- url     : https://prove2.me/theorems/9d2cc7e5-a4e0-59c1-b1c5-d33d0a461b0d

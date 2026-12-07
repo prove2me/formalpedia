@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_74.hex_96.Def_ResistantSets_IsStrictlyNonPolar
 -- name    : ResistantSets_IsStrictlyNonPolar
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:26:08.455207+00:00
 -- url     : https://prove2.me/theorems/7496072d-96a2-4ff1-b2bb-02b121ef55a7
 -- title:

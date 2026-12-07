@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_1d.hex_31.Def_StaticCalendar_lpObjective
 -- name    : StaticCalendar_lpObjective
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T04:25:55.518323+00:00
 -- url     : https://prove2.me/theorems/1d315335-dc54-4e80-8e04-9f4d9ce1823e
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_67.hex_66.Thm_ModFormPIR_theorem_7_1
 -- name    : ModFormPIR.theorem_7_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:00:20.714196+00:00
 -- url     : https://prove2.me/theorems/6766897c-be8b-4097-b135-4db177b18775
 -- title:

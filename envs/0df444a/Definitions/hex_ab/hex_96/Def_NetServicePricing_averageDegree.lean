@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ab.hex_96.Def_NetServicePricing_averageDegree
 -- name    : NetServicePricing_averageDegree
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:36:59.229343+00:00
 -- url     : https://prove2.me/theorems/ab96296e-8dbd-4803-b2c4-f6f2e4c79c10
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_80.Thm_GlobalTheory_T_cmTypeNorm_generator_of_kummerField_le
 -- name    : GlobalTheory.T.cmTypeNorm_generator_of_kummerField_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:04:25.047549+00:00
 -- url     : https://prove2.me/theorems/39800d74-6aed-5cc9-a5c4-9d542daf4f02

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_33.hex_52.Def_DecrNbhdCover_ApproxBall
 -- name    : DecrNbhdCover_ApproxBall
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T11:03:00.820688+00:00
 -- url     : https://prove2.me/theorems/3352c234-da55-4c76-8f4b-594979ca0779
 -- title:

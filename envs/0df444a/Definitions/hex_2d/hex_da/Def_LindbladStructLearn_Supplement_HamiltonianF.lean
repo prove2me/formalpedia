@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_2d.hex_da.Def_LindbladStructLearn_Supplement_HamiltonianF
 -- name    : LindbladStructLearn_Supplement_HamiltonianF
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T08:40:39.157359+00:00
 -- url     : https://prove2.me/theorems/2dda5b0b-5af2-409a-95f9-2ed0ce47a83e
 -- title:

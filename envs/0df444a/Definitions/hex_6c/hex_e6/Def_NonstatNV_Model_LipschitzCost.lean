@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_6c.hex_e6.Def_NonstatNV_Model_LipschitzCost
 -- name    : NonstatNV_Model_LipschitzCost
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T14:03:34.576057+00:00
 -- url     : https://prove2.me/theorems/6ce63b6b-e4d6-44a5-ad91-d7928eb576a3
 -- title:

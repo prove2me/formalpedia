@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4b.hex_2e.Def_BeyondDS_Supplement_execStatic
 -- name    : BeyondDS_Supplement_execStatic
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-22T05:07:57.796997+00:00
 -- url     : https://prove2.me/theorems/4b2e68e8-86a9-4ea1-a5b2-a53514ac07b1
 -- title:

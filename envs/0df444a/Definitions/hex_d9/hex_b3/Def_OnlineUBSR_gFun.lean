@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d9.hex_b3.Def_OnlineUBSR_gFun
 -- name    : OnlineUBSR_gFun
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:18:12.954996+00:00
 -- url     : https://prove2.me/theorems/d9b3b64d-6cdd-4ba3-ae1a-0b3dc49b748d
 -- title:

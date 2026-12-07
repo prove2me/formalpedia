@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_94.hex_05.Def_WeightedCongestionBR_maxBitLen
 -- name    : WeightedCongestionBR_maxBitLen
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:18:17.095909+00:00
 -- url     : https://prove2.me/theorems/94051f31-69f9-48b8-9b05-5b5a7c31a9e0
 -- title:

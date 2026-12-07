@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_80.hex_f1.Def_ScarceIdeas_moment
 -- name    : ScarceIdeas_moment
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:14:49.65631+00:00
 -- url     : https://prove2.me/theorems/80f16aad-4b53-4fdf-b0d7-95d7a1f66817
 -- title:

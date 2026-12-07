@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_1d.Thm_GlobalTheory_StabLineLevi_gram_right
 -- name    : GlobalTheory.StabLineLevi.gram_right
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:45:32.018641+00:00
 -- url     : https://prove2.me/theorems/3f1d94a6-6586-558d-b2cc-96327f711cb6

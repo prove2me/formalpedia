@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_6c.Thm_GlobalTheory_SplitSvN_scalar_of_coeff
 -- name    : GlobalTheory.SplitSvN.scalar_of_coeff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:01:00.104533+00:00
 -- url     : https://prove2.me/theorems/986c48ee-6efe-514d-a1a7-809ccd336fba

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_c1.Thm_GlobalTheory_T_full_rank_box_indicator_representation
 -- name    : GlobalTheory.T.full_rank_box_indicator_representation
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:06:15.498095+00:00
 -- url     : https://prove2.me/theorems/d5c16c62-412d-5ad5-8d16-0b372d683f66

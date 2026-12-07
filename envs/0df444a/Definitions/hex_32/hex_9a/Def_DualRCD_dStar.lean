@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_32.hex_9a.Def_DualRCD_dStar
 -- name    : DualRCD_dStar
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:47:21.922978+00:00
 -- url     : https://prove2.me/theorems/329a0d91-d1f1-4014-a3ab-65cdbf6d5a4e
 -- title:

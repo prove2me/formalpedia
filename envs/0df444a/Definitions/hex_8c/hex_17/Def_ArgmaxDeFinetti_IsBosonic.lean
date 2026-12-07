@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_8c.hex_17.Def_ArgmaxDeFinetti_IsBosonic
 -- name    : ArgmaxDeFinetti_IsBosonic
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:41:28.470735+00:00
 -- url     : https://prove2.me/theorems/8c17350f-ed95-4bf0-a736-0e305d5706ea
 -- title:

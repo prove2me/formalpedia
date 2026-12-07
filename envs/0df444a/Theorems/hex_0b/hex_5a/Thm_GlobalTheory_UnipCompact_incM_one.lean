@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_5a.Thm_GlobalTheory_UnipCompact_incM_one
 -- name    : GlobalTheory.UnipCompact.incM_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:25:18.401699+00:00
 -- url     : https://prove2.me/theorems/0b5ad317-1118-5d94-a3cb-1ee24ed32028

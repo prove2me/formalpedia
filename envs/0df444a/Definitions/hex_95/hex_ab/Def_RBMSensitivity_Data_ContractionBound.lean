@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_95.hex_ab.Def_RBMSensitivity_Data_ContractionBound
 -- name    : RBMSensitivity_Data_ContractionBound
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:33:58.877724+00:00
 -- url     : https://prove2.me/theorems/95ab6b37-e09c-40e0-a6e7-9320c87ae739
 -- title:

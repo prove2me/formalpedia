@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_79.hex_a0.Def_RobustFracMP_ring
 -- name    : RobustFracMP_ring
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T17:58:22.477203+00:00
 -- url     : https://prove2.me/theorems/79a0d81f-1e39-46c6-aa37-ae615162a509
 -- title:

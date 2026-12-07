@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4f.hex_1e.Def_PrivBayesTest_clipLLR
 -- name    : PrivBayesTest_clipLLR
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T07:23:52.059415+00:00
 -- url     : https://prove2.me/theorems/4f1e4763-8b60-4050-a858-15d4a63856f8
 -- title:

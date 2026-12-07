@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_5e.hex_bc.Thm_QCopyMono_lemma_6
 -- name    : QCopyMono.lemma_6
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:43:46.535206+00:00
 -- url     : https://prove2.me/theorems/5ebca37a-c9a5-4de0-a780-aa4248b2b94b
 -- title:

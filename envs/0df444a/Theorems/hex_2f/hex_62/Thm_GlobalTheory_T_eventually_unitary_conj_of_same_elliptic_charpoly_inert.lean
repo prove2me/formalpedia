@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_62.Thm_GlobalTheory_T_eventually_unitary_conj_of_same_elliptic_charpoly_inert
 -- name    : GlobalTheory.T.eventually_unitary_conj_of_same_elliptic_charpoly_inert
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-05T23:09:46.111585+00:00
 -- url     : https://prove2.me/theorems/2f62eb29-36ec-56a9-9520-a59b553b1782

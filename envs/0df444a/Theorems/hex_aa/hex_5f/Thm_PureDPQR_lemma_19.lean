@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_aa.hex_5f.Thm_PureDPQR_lemma_19
 -- name    : PureDPQR.lemma_19
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T07:59:24.335215+00:00
 -- url     : https://prove2.me/theorems/aa5fd458-611f-4fb1-b636-6462a5ec7487
 -- title:

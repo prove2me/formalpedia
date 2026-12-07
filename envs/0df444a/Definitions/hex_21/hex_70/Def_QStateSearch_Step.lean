@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_21.hex_70.Def_QStateSearch_Step
 -- name    : QStateSearch_Step
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T17:16:28.481094+00:00
 -- url     : https://prove2.me/theorems/2170f501-3bd1-4c57-8c04-f35c001b0fba
 -- title:

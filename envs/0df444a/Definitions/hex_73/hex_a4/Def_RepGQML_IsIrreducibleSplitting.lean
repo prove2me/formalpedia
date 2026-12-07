@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_73.hex_a4.Def_RepGQML_IsIrreducibleSplitting
 -- name    : RepGQML_IsIrreducibleSplitting
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:43:27.600525+00:00
 -- url     : https://prove2.me/theorems/73a45f23-ee1e-4125-a862-fa1a7eca0c90
 -- title:

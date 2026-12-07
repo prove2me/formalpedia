@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_70.Thm_P2M_MainStatements_WeightKernel_PArchGroup_cT_star__fb667ffa9975
 -- name    : P2M_MainStatements_WeightKernel_PArchGroup_cT_star__fb667ffa9975
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:28:34.90752+00:00
 -- url     : https://prove2.me/theorems/c770af91-ed70-53fd-8ec4-ed0dc87ec944

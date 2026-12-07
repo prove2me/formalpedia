@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_1e.Thm_GlobalTheory_CompHS_snd_eq_sum_of_basis
 -- name    : GlobalTheory.CompHS.snd_eq_sum_of_basis
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:27:50.864706+00:00
 -- url     : https://prove2.me/theorems/5f1e7361-21e1-5a55-a325-87dd8fbf5475

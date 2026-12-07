@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d1.hex_b6.Def_MagnonCode_AQEDC_Psi
 -- name    : MagnonCode_AQEDC_Psi
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:38:25.874057+00:00
 -- url     : https://prove2.me/theorems/d1b6e337-57a6-45a2-9e57-d8e37d9f10d0
 -- title:

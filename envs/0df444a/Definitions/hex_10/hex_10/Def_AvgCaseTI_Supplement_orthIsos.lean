@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_10.hex_10.Def_AvgCaseTI_Supplement_orthIsos
 -- name    : AvgCaseTI_Supplement_orthIsos
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T11:30:40.606337+00:00
 -- url     : https://prove2.me/theorems/1010c7ad-6dd9-4312-b594-a41ff5482149
 -- title:

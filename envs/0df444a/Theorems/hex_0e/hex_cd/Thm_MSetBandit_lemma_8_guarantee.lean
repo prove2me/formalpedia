@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_0e.hex_cd.Thm_MSetBandit_lemma_8_guarantee
 -- name    : MSetBandit.lemma_8_guarantee
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T00:42:58.633203+00:00
 -- url     : https://prove2.me/theorems/0ecdaea3-180a-48e4-a305-24a9a5f9889a
 -- title:

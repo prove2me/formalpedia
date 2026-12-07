@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a1.hex_89.Def_AbelianCayleyHDX_relationComplex
 -- name    : AbelianCayleyHDX_relationComplex
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T22:31:16.650133+00:00
 -- url     : https://prove2.me/theorems/a1899f4b-dfeb-4dd6-9f31-de139d6b1b4d
 -- title:

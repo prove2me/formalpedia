@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e6.hex_03.Def_CallCountPOPBR_IsCompletion
 -- name    : CallCountPOPBR_IsCompletion
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T08:05:18.727196+00:00
 -- url     : https://prove2.me/theorems/e60341fa-ab8f-4296-baf2-818bbffef3a1
 -- title:

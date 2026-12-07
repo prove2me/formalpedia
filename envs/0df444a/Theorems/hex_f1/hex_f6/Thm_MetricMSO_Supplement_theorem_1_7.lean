@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_f1.hex_f6.Thm_MetricMSO_Supplement_theorem_1_7
 -- name    : MetricMSO.Supplement.theorem_1_7
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T02:00:37.329126+00:00
 -- url     : https://prove2.me/theorems/f1f689cb-8e67-418a-8c87-4b126c102e8a
 -- title:

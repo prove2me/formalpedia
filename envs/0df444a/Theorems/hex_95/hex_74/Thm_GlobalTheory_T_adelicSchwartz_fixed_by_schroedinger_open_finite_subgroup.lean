@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_74.Thm_GlobalTheory_T_adelicSchwartz_fixed_by_schroedinger_open_finite_subgroup
 -- name    : GlobalTheory.T.adelicSchwartz_fixed_by_schroedinger_open_finite_subgroup
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-05T18:46:59.009376+00:00
 -- url     : https://prove2.me/theorems/95743095-088a-5709-93dc-55cf2a8b0d27

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4c.hex_cc.Def_AndOrSched_tau
 -- name    : AndOrSched_tau
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:26:17.109343+00:00
 -- url     : https://prove2.me/theorems/4ccce20e-f2c4-47d0-888a-b5d94fa9bd36
 -- title:

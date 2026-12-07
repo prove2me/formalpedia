@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ab.hex_95.Def_KTUnitary_Synth_PromisePSPACE
 -- name    : KTUnitary_Synth_PromisePSPACE
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T03:26:46.074146+00:00
 -- url     : https://prove2.me/theorems/ab95ebd0-b2ac-48e4-b27c-bd567883e627
 -- title:

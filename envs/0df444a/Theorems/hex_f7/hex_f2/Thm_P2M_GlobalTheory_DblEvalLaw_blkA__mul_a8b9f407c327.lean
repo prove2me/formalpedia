@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_f2.Thm_P2M_GlobalTheory_DblEvalLaw_blkA__mul_a8b9f407c327
 -- name    : P2M_GlobalTheory_DblEvalLaw_blkA__mul_a8b9f407c327
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:24:28.636405+00:00
 -- url     : https://prove2.me/theorems/f7f289f4-330e-575c-b693-e235eee3242c

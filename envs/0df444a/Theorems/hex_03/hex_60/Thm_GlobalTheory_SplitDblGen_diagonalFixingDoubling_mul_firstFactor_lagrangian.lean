@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_60.Thm_GlobalTheory_SplitDblGen_diagonalFixingDoubling_mul_firstFactor_lagrangian
 -- name    : GlobalTheory.SplitDblGen.diagonalFixingDoubling_mul_firstFactor_lagrangian
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:02:17.322636+00:00
 -- url     : https://prove2.me/theorems/0360a742-19e7-5fe1-b8af-11dbdfdc9368

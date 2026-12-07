@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_48.hex_03.Def_LinfContractionFP_firstIndex
 -- name    : LinfContractionFP_firstIndex
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T12:12:09.189523+00:00
 -- url     : https://prove2.me/theorems/480322c4-b2a8-493c-a48f-9aeefde01a18
 -- title:

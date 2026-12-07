@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_80.hex_54.Def_TRSHolderKL_IsSingularIn
 -- name    : TRSHolderKL_IsSingularIn
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:51:09.306984+00:00
 -- url     : https://prove2.me/theorems/8054cb12-9f65-49c0-96fc-18f6eb03f3ab
 -- title:

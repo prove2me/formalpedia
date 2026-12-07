@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_ac.Thm_GlobalTheory_SgInf_BeRankOne_isBesselMapSm_smul
 -- name    : GlobalTheory.SgInf.BeRankOne.isBesselMapSm_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:58:45.047994+00:00
 -- url     : https://prove2.me/theorems/e8ac8126-d298-5db6-9e6a-073013502c99

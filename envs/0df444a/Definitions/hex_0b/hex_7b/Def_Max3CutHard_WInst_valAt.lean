@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0b.hex_7b.Def_Max3CutHard_WInst_valAt
 -- name    : Max3CutHard_WInst_valAt
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:44:54.138264+00:00
 -- url     : https://prove2.me/theorems/0b7b3911-8579-4684-b320-d1ab1d645471
 -- title:

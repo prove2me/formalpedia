@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ac.hex_cb.Thm_AvgCaseTI_corollary_2_4
 -- name    : AvgCaseTI.corollary_2_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:44:25.125205+00:00
 -- url     : https://prove2.me/theorems/accb50f2-b711-433e-8de1-0b5cfd9bc94d
 -- title:

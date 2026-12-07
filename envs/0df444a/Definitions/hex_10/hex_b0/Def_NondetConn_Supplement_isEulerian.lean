@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_10.hex_b0.Def_NondetConn_Supplement_isEulerian
 -- name    : NondetConn_Supplement_isEulerian
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-17T04:09:12.163136+00:00
 -- url     : https://prove2.me/theorems/10b046ff-cf2c-4c01-8306-80654e7479c8
 -- title:

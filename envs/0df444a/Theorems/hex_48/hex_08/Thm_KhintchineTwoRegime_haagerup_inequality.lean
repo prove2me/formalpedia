@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_48.hex_08.Thm_KhintchineTwoRegime_haagerup_inequality
 -- name    : KhintchineTwoRegime.haagerup_inequality
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T06:35:09.119707+00:00
 -- url     : https://prove2.me/theorems/48088b55-f4a6-4d8b-ad61-3e2801aefb64
 -- title:

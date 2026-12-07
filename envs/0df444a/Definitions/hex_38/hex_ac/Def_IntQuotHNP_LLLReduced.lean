@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_38.hex_ac.Def_IntQuotHNP_LLLReduced
 -- name    : IntQuotHNP_LLLReduced
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:52:12.406506+00:00
 -- url     : https://prove2.me/theorems/38ac1ab5-56ae-422e-a557-8dbf96ca9735
 -- title:

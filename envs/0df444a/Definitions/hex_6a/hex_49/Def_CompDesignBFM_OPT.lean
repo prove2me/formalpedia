@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_6a.hex_49.Def_CompDesignBFM_OPT
 -- name    : CompDesignBFM_OPT
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T06:32:33.019249+00:00
 -- url     : https://prove2.me/theorems/6a490ddb-de29-40ec-a60b-8603e6c501cb
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_3c.Thm_GlobalTheory_LineDerWord_contDiff_cons
 -- name    : GlobalTheory.LineDerWord.contDiff_cons
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:11:48.344866+00:00
 -- url     : https://prove2.me/theorems/933c8677-b15a-5f69-b55f-356511698820

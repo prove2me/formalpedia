@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_70.hex_d3.Def_ReadTwiceCount_DTree
 -- name    : ReadTwiceCount_DTree
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:39:27.244215+00:00
 -- url     : https://prove2.me/theorems/70d3efca-a9bf-42e7-b7ee-b997e4e100e4
 -- title:

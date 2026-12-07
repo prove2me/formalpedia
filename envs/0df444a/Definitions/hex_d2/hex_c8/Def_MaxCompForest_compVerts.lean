@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d2.hex_c8.Def_MaxCompForest_compVerts
 -- name    : MaxCompForest_compVerts
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T06:35:55.795198+00:00
 -- url     : https://prove2.me/theorems/d2c8a18a-b7ce-4947-8303-d61fceaa3367
 -- title:

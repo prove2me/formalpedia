@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c2.hex_f1.Def_QWildMatch_Supplement_textOracleGate
 -- name    : QWildMatch_Supplement_textOracleGate
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T10:18:44.687535+00:00
 -- url     : https://prove2.me/theorems/c2f1d9f3-a431-4ef7-a85b-dd8de226c01a
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_63.hex_c4.Thm_DetANN_lemma_7_2
 -- name    : DetANN.lemma_7_2
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:26:42.947478+00:00
 -- url     : https://prove2.me/theorems/63c40975-35a6-48e9-8bf7-37c2f542fe29
 -- title:

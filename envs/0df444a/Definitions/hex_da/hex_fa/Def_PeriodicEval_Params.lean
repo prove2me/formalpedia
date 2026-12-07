@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_da.hex_fa.Def_PeriodicEval_Params
 -- name    : PeriodicEval_Params
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:05:26.159157+00:00
 -- url     : https://prove2.me/theorems/dafa879c-e5a1-42f6-b823-48aedd8b9a09
 -- title:

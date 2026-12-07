@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_84.hex_13.Def_PolyContract_CcutInstance
 -- name    : PolyContract_CcutInstance
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T07:47:17.23522+00:00
 -- url     : https://prove2.me/theorems/841320e9-aa1a-4c9b-8c60-392ea7986084
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_94.Thm_GlobalTheory_T_isNegHermitianSquare_curvature_boundedDomainHodgeGram
 -- name    : GlobalTheory.T.isNegHermitianSquare_curvature_boundedDomainHodgeGram
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:05:48.04007+00:00
 -- url     : https://prove2.me/theorems/8794d55e-ce30-5348-8a19-ff80098f55e3

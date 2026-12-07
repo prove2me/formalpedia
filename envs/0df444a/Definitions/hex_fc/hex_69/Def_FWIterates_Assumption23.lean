@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_fc.hex_69.Def_FWIterates_Assumption23
 -- name    : FWIterates_Assumption23
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:23:27.363656+00:00
 -- url     : https://prove2.me/theorems/fc69d0f3-9c25-46df-86f5-10cea2e1a549
 -- title:

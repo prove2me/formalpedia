@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a5.hex_c1.Def_GreedNorm_IsValidConf
 -- name    : GreedNorm_IsValidConf
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T21:43:45.730039+00:00
 -- url     : https://prove2.me/theorems/a5c1f407-8e1d-47f1-ac19-1482747ffbd0
 -- title:

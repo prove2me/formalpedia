@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_1c.hex_d0.Thm_CloudCostOpt_lb_le_opt
 -- name    : CloudCostOpt.lb_le_opt
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T12:11:30.108511+00:00
 -- url     : https://prove2.me/theorems/1cd08830-88d8-4be4-ba89-9e313a127001
 -- title:

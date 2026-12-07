@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5e.hex_69.Def_TetraOT_Supplement_multiRun
 -- name    : TetraOT_Supplement_multiRun
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T00:39:45.44781+00:00
 -- url     : https://prove2.me/theorems/5e698bf9-73e2-49d5-8474-4c0078ac7899
 -- title:

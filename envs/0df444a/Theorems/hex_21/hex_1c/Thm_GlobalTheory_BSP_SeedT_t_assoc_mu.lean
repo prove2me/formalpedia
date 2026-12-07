@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_1c.Thm_GlobalTheory_BSP_SeedT_t_assoc_mu
 -- name    : GlobalTheory.BSP.SeedT.t_assoc_mu
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-05T21:18:14.301565+00:00
 -- url     : https://prove2.me/theorems/211c02c6-a4e1-58a6-94a2-a8f831c244d0

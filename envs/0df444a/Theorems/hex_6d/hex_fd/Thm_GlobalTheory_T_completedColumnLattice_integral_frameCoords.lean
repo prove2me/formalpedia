@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_fd.Thm_GlobalTheory_T_completedColumnLattice_integral_frameCoords
 -- name    : GlobalTheory.T.completedColumnLattice_integral_frameCoords
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T03:51:25.731758+00:00
 -- url     : https://prove2.me/theorems/6dfd5aab-59e3-5dad-aefb-1249bc0402e7

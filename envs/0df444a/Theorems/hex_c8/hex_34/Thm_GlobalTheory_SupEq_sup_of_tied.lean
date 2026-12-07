@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_34.Thm_GlobalTheory_SupEq_sup_of_tied
 -- name    : GlobalTheory.SupEq.sup_of_tied
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:01:34.829197+00:00
 -- url     : https://prove2.me/theorems/c83443e4-ba21-5ad6-9997-91c9204e0ea4

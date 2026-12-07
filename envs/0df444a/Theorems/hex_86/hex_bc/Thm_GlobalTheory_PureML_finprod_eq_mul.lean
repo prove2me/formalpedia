@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_bc.Thm_GlobalTheory_PureML_finprod_eq_mul
 -- name    : GlobalTheory.PureML.finprod_eq_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:14:01.118637+00:00
 -- url     : https://prove2.me/theorems/86bc8e67-be58-5e54-b82e-141bca9bc1a4

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_79.hex_17.Def_CompetingKS_qOT
 -- name    : CompetingKS_qOT
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:16:02.359003+00:00
 -- url     : https://prove2.me/theorems/7917c491-fd83-48a8-b886-15766bd22a40
 -- title:

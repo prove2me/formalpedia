@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b0.hex_9d.Def_AbelianCayleyHDX_Supplement_LinkConnected
 -- name    : AbelianCayleyHDX_Supplement_LinkConnected
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T10:04:08.353179+00:00
 -- url     : https://prove2.me/theorems/b09d6db1-0cc1-4756-aed1-4f5936a7978a
 -- title:

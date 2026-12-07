@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_02.hex_fd.Def_NadlerCLS_Supplement_HausdorffBound
 -- name    : NadlerCLS_Supplement_HausdorffBound
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-17T01:53:47.714645+00:00
 -- url     : https://prove2.me/theorems/02fd7b88-1626-4478-a242-59b4d14170d6
 -- title:

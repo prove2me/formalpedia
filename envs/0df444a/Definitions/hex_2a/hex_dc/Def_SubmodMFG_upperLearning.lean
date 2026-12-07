@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_2a.hex_dc.Def_SubmodMFG_upperLearning
 -- name    : SubmodMFG_upperLearning
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:17:02.495993+00:00
 -- url     : https://prove2.me/theorems/2adc317b-d9bc-48d5-b330-81b89b2444d9
 -- title:

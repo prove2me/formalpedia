@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_07.hex_e0.Thm_PCNonBool_Supplement_theorem_6_2
 -- name    : PCNonBool.Supplement.theorem_6_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T02:29:19.83505+00:00
 -- url     : https://prove2.me/theorems/07e04434-d7ad-47f0-86c0-caf6d06eac66
 -- title:

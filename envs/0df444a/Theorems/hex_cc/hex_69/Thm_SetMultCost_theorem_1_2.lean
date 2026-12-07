@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_cc.hex_69.Thm_SetMultCost_theorem_1_2
 -- name    : SetMultCost.theorem_1_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T15:55:08.431694+00:00
 -- url     : https://prove2.me/theorems/cc695c69-3d2c-4509-82ca-536900829dcd
 -- title:

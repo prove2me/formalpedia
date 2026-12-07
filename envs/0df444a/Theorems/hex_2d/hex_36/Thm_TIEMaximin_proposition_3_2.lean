@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_2d.hex_36.Thm_TIEMaximin_proposition_3_2
 -- name    : TIEMaximin.proposition_3_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:42:27.777662+00:00
 -- url     : https://prove2.me/theorems/2d361f83-4b24-42db-b0e1-69f4f775ed0b
 -- title:

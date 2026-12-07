@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c6.hex_1d.Def_UnknownBudgetAdwords_Generic
 -- name    : UnknownBudgetAdwords_Generic
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:21:19.424621+00:00
 -- url     : https://prove2.me/theorems/c61dfc53-84ef-4aa8-9105-216b897e970f
 -- title:

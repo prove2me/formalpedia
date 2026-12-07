@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2b.hex_1c.Thm_GlobalTheory_Eis_ContModel_hypotheses_inhabited
 -- name    : GlobalTheory.Eis.ContModel.hypotheses_inhabited
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:41:15.179865+00:00
 -- url     : https://prove2.me/theorems/2b1ca920-61af-58e2-9e76-17c61d2bc6f1

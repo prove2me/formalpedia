@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_cd.hex_1a.Thm_PopRAM_fact_4_meeting
 -- name    : PopRAM.fact_4_meeting
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T03:25:38.42948+00:00
 -- url     : https://prove2.me/theorems/cd1aba8c-e30c-4dbf-b33d-4328f6ec8fdf
 -- title:

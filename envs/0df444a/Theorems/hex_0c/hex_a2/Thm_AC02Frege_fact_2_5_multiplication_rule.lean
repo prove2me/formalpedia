@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_0c.hex_a2.Thm_AC02Frege_fact_2_5_multiplication_rule
 -- name    : AC02Frege.fact_2_5_multiplication_rule
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:48:30.063179+00:00
 -- url     : https://prove2.me/theorems/0ca2bd56-533e-4885-b430-d28510e1f6c0
 -- title:

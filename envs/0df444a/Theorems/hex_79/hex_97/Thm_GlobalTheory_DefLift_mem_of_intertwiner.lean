@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_97.Thm_GlobalTheory_DefLift_mem_of_intertwiner
 -- name    : GlobalTheory.DefLift.mem_of_intertwiner
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T03:50:12.953494+00:00
 -- url     : https://prove2.me/theorems/7997be60-2535-5b86-b2e7-74d71cc32956

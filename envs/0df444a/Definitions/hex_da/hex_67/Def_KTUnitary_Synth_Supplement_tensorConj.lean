@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_da.hex_67.Def_KTUnitary_Synth_Supplement_tensorConj
 -- name    : KTUnitary_Synth_Supplement_tensorConj
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T08:14:36.174773+00:00
 -- url     : https://prove2.me/theorems/da676526-8d19-4f37-94d6-17b53e554975
 -- title:

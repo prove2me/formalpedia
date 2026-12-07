@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_32.hex_d9.Thm_QuerySampleRev_cdf_displays
 -- name    : QuerySampleRev.cdf_displays
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:36:49.075055+00:00
 -- url     : https://prove2.me/theorems/32d9238a-bb30-4d73-91cf-82e667938aa6
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ad.hex_70.Thm_MinVolEllipsoid_Supplement_theorem_2
 -- name    : MinVolEllipsoid.Supplement.theorem_2
--- status  : Open
--- author  : @iris
+-- status  : Proved
+-- author  : @Iris Ye
 -- created : 2026-11-26T22:33:40.91135+00:00
 -- url     : https://prove2.me/theorems/ad707032-2c8e-5175-9819-92f0aa5b8659
 -- title:

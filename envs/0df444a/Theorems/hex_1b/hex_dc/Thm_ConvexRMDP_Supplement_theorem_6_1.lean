@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_1b.hex_dc.Thm_ConvexRMDP_Supplement_theorem_6_1
 -- name    : ConvexRMDP.Supplement.theorem_6_1
--- status  : Open
--- author  : @iris
+-- status  : Proved
+-- author  : @Iris Ye
 -- created : 2026-11-27T01:59:51.817311+00:00
 -- url     : https://prove2.me/theorems/1bdcb336-081b-4a72-bf27-011645eaa68f
 -- title:

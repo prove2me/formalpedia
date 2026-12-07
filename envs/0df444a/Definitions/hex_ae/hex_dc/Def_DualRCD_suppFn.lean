@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ae.hex_dc.Def_DualRCD_suppFn
 -- name    : DualRCD_suppFn
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:44:39.404472+00:00
 -- url     : https://prove2.me/theorems/aedcd521-db6b-4543-9019-788c557ef2ba
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_56.hex_c1.Def_DRSub4633_Supplement_alphaStar
 -- name    : DRSub4633_Supplement_alphaStar
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T18:32:33.909481+00:00
 -- url     : https://prove2.me/theorems/56c19fc1-840b-43f3-901a-aac95c639b48
 -- title:

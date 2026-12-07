@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_81.hex_88.Thm_Z2PostSamp_lemma_3_7
 -- name    : Z2PostSamp.lemma_3_7
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T13:10:00.270735+00:00
 -- url     : https://prove2.me/theorems/8188c620-749d-47eb-91fe-0d9e232b1176
 -- title:

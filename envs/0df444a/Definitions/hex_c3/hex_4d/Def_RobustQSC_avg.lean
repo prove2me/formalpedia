@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c3.hex_4d.Def_RobustQSC_avg
 -- name    : RobustQSC_avg
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T20:48:49.327203+00:00
 -- url     : https://prove2.me/theorems/c34d58dd-c670-4011-ae64-1be379aa444c
 -- title:

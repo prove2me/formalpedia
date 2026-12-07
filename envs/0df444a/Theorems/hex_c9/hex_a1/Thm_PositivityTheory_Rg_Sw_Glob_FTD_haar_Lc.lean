@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_a1.Thm_PositivityTheory_Rg_Sw_Glob_FTD_haar_Lc
 -- name    : PositivityTheory.Rg.Sw.Glob.FTD.haar_Lc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:33:17.533402+00:00
 -- url     : https://prove2.me/theorems/c9a1c445-ae67-5a2a-ad92-99785631d0bb

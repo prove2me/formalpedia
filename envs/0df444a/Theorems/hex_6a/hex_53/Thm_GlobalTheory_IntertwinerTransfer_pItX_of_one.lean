@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_53.Thm_GlobalTheory_IntertwinerTransfer_pItX_of_one
 -- name    : GlobalTheory.IntertwinerTransfer.pItX_of_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:46:14.358292+00:00
 -- url     : https://prove2.me/theorems/6a539bb1-c65d-5e8f-a2a1-04320a4c844e

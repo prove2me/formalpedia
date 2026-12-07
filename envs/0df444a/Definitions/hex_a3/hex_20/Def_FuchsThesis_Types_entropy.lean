@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a3.hex_20.Def_FuchsThesis_Types_entropy
 -- name    : FuchsThesis_Types_entropy
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T15:20:55.451139+00:00
 -- url     : https://prove2.me/theorems/a320aea0-3d03-4f96-b0d5-b8ea74d74f29
 -- title:

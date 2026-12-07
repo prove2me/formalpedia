@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a6.hex_c8.Def_HWMaskLeak_Wcent
 -- name    : HWMaskLeak_Wcent
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:29:34.420999+00:00
 -- url     : https://prove2.me/theorems/a6c83354-6c33-4a08-bb22-0a9d899dcc21
 -- title:

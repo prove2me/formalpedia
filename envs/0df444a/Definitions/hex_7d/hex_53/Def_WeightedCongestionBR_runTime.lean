@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7d.hex_53.Def_WeightedCongestionBR_runTime
 -- name    : WeightedCongestionBR_runTime
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:19:09.112166+00:00
 -- url     : https://prove2.me/theorems/7d531498-fa37-4b05-89c6-77761adc74ed
 -- title:

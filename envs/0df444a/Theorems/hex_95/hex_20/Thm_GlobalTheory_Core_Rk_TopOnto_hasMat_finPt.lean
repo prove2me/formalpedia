@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_20.Thm_GlobalTheory_Core_Rk_TopOnto_hasMat_finPt
 -- name    : GlobalTheory.Core.Rk.TopOnto.hasMat_finPt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:35:01.883225+00:00
 -- url     : https://prove2.me/theorems/9520ed3f-39a7-5c53-8770-0449b4fc7a4e

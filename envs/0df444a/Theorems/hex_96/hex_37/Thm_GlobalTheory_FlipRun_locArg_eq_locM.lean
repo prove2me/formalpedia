@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_37.Thm_GlobalTheory_FlipRun_locArg_eq_locM
 -- name    : GlobalTheory.FlipRun.locArg_eq_locM
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:08:13.396181+00:00
 -- url     : https://prove2.me/theorems/963740a1-39e9-545e-98c3-c166ae90543c

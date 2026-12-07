@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ff.hex_d3.Def_MinrankTW_Supplement_fixedFree
 -- name    : MinrankTW_Supplement_fixedFree
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T13:03:42.937632+00:00
 -- url     : https://prove2.me/theorems/ffd305dc-7a71-4d5c-af7d-497e13afbdff
 -- title:

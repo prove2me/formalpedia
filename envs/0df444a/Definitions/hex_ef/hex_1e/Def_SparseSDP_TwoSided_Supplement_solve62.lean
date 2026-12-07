@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ef.hex_1e.Def_SparseSDP_TwoSided_Supplement_solve62
 -- name    : SparseSDP_TwoSided_Supplement_solve62
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T01:32:52.427203+00:00
 -- url     : https://prove2.me/theorems/ef1ebe9f-3fb7-456f-b941-dec6154f0792
 -- title:

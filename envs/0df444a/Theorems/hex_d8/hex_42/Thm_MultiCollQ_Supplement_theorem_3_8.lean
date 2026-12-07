@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_d8.hex_42.Thm_MultiCollQ_Supplement_theorem_3_8
 -- name    : MultiCollQ.Supplement.theorem_3_8
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T10:59:52.106643+00:00
 -- url     : https://prove2.me/theorems/d8420dff-6023-4f8f-9f4d-bc18c55f830a
 -- title:

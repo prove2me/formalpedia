@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_bb.hex_7f.Def_ProphetBipartite_optValue
 -- name    : ProphetBipartite_optValue
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:50:15.734404+00:00
 -- url     : https://prove2.me/theorems/bb7fca8e-0d63-4d3b-81b6-09ac795613b2
 -- title:

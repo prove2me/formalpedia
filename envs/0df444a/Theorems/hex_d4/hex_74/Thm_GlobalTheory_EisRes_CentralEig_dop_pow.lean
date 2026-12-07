@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_74.Thm_GlobalTheory_EisRes_CentralEig_dop_pow
 -- name    : GlobalTheory.EisRes.CentralEig.dop_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T03:36:50.062253+00:00
 -- url     : https://prove2.me/theorems/d474941d-5937-557a-b324-6c68220b7520

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_da.hex_64.Def_LovaszECCKernel_IsGraphCode
 -- name    : LovaszECCKernel_IsGraphCode
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:56:04.512493+00:00
 -- url     : https://prove2.me/theorems/da645021-7fdd-4beb-93d2-2aa75349c80e
 -- title:

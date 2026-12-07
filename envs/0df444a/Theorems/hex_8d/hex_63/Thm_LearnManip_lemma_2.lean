@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_8d.hex_63.Thm_LearnManip_lemma_2
 -- name    : LearnManip.lemma_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T18:54:55.700877+00:00
 -- url     : https://prove2.me/theorems/8d63babb-662d-406e-a59b-f54fc4d31a3b
 -- title:

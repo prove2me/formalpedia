@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_d2.hex_fc.Thm_DataValidation_value_eq_max_obtainable
 -- name    : DataValidation.value_eq_max_obtainable
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T05:50:27.429309+00:00
 -- url     : https://prove2.me/theorems/d2fc5654-7b2e-4285-83bc-fcfd36df37e6
 -- title:

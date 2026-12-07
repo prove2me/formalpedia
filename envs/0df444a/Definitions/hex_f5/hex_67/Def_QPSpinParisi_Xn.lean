@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f5.hex_67.Def_QPSpinParisi_Xn
 -- name    : QPSpinParisi_Xn
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:03:42.290972+00:00
 -- url     : https://prove2.me/theorems/f5677b0b-b79b-477c-91e9-69a9cc71aa4d
 -- title:

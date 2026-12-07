@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4f.hex_8d.Def_PctDistortion_percentileCost
 -- name    : PctDistortion_percentileCost
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:40:03.461199+00:00
 -- url     : https://prove2.me/theorems/4f8d7834-ac82-4624-9e35-efd9274a7964
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_55.hex_51.Def_FasterPrimeEnum_Rejected
 -- name    : FasterPrimeEnum_Rejected
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T10:38:51.746491+00:00
 -- url     : https://prove2.me/theorems/5551be8c-ba2b-4214-9f75-d6eb3feb86ce
 -- title:

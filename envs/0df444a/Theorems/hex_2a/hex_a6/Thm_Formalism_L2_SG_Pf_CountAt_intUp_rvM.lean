@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_a6.Thm_Formalism_L2_SG_Pf_CountAt_intUp_rvM
 -- name    : Formalism.L2.SG.Pf.CountAt.intUp_rvM
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:19:47.570066+00:00
 -- url     : https://prove2.me/theorems/2aa6eb02-cce6-55a6-92e4-d9cbd867a7d0

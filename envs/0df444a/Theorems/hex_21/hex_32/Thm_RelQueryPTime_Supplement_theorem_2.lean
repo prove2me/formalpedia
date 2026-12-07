@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_21.hex_32.Thm_RelQueryPTime_Supplement_theorem_2
 -- name    : RelQueryPTime.Supplement.theorem_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T06:44:39.410594+00:00
 -- url     : https://prove2.me/theorems/21326535-a6eb-4b7d-8299-2855873580c0
 -- title:

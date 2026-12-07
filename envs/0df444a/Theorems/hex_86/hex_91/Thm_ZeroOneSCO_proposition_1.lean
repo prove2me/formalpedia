@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_86.hex_91.Thm_ZeroOneSCO_proposition_1
 -- name    : ZeroOneSCO.proposition_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:52:13.52826+00:00
 -- url     : https://prove2.me/theorems/8691308f-0176-4648-a824-357eddb82300
 -- title:

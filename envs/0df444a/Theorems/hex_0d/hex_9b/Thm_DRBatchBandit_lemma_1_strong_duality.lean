@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_0d.hex_9b.Thm_DRBatchBandit_lemma_1_strong_duality
 -- name    : DRBatchBandit.lemma_1_strong_duality
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:24:58.046847+00:00
 -- url     : https://prove2.me/theorems/0d9bd580-dacb-48d0-a833-5f8ac6a1bc21
 -- title:

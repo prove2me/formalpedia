@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_2e.Thm_GlobalTheory_TflipField_nu_mem
 -- name    : GlobalTheory.TflipField.nu_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:18:39.551719+00:00
 -- url     : https://prove2.me/theorems/e52eacab-6ee3-5152-a17d-ac5b70d5868e

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_27.hex_40.Def_CubeSampling_coordSum
 -- name    : CubeSampling_coordSum
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T12:14:58.060091+00:00
 -- url     : https://prove2.me/theorems/27406fa1-a305-40d2-8c02-35f23e666dd6
 -- title:

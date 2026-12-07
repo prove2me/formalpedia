@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d5.hex_49.Def_PCNonBool_Step
 -- name    : PCNonBool_Step
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T11:35:08.919195+00:00
 -- url     : https://prove2.me/theorems/d5491139-1aee-4552-9f83-ce7908b15262
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_22.hex_8b.Def_EffHorizonProphet_truncGeomMoment
 -- name    : EffHorizonProphet_truncGeomMoment
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T05:41:51.082563+00:00
 -- url     : https://prove2.me/theorems/228b6e94-7028-4d5d-88d1-5e623034c350
 -- title:

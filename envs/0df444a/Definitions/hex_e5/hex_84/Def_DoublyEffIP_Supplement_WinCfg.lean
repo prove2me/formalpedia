@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e5.hex_84.Def_DoublyEffIP_Supplement_WinCfg
 -- name    : DoublyEffIP_Supplement_WinCfg
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T01:38:02.293132+00:00
 -- url     : https://prove2.me/theorems/e5846592-8f77-4843-8025-ef528f7af222
 -- title:

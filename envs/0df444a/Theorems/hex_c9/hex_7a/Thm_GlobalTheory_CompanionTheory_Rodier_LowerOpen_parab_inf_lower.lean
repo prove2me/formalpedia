@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_7a.Thm_GlobalTheory_CompanionTheory_Rodier_LowerOpen_parab_inf_lower
 -- name    : GlobalTheory.CompanionTheory.Rodier.LowerOpen.parab_inf_lower
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:25:49.61457+00:00
 -- url     : https://prove2.me/theorems/c97aba3d-5adf-56c5-92e3-26ab23397314

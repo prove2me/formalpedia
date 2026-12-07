@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b1.hex_55.Def_RandPurIso_Completion_StatefulCirc
 -- name    : RandPurIso_Completion_StatefulCirc
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:28:28.082413+00:00
 -- url     : https://prove2.me/theorems/b1550a46-455c-42de-96b4-c4b48852b59d
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7a.hex_04.Def_RelaxedIndexability_Supplement_historyValue
 -- name    : RelaxedIndexability_Supplement_historyValue
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-27T03:00:21.948361+00:00
 -- url     : https://prove2.me/theorems/7a045590-2528-4498-a7bb-6a7f55520827
 -- title:

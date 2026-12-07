@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_73.Thm_GlobalTheory_InertSatakeGiven_continuous_of_valuation_eq
 -- name    : GlobalTheory.InertSatakeGiven.continuous_of_valuation_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:43:21.652458+00:00
 -- url     : https://prove2.me/theorems/8473c5e6-27d0-58b7-afdf-d2ea0c5e02e0

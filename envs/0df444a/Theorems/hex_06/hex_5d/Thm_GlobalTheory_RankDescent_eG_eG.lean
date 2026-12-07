@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_5d.Thm_GlobalTheory_RankDescent_eG_eG
 -- name    : GlobalTheory.RankDescent.eG_eG
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:52:39.638837+00:00
 -- url     : https://prove2.me/theorems/065dc0e3-a575-5b85-9141-1bb5dc2abe50

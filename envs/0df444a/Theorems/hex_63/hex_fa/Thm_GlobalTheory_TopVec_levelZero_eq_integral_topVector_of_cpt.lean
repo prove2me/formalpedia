@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_fa.Thm_GlobalTheory_TopVec_levelZero_eq_integral_topVector_of_cpt
 -- name    : GlobalTheory.TopVec.levelZero_eq_integral_topVector_of_cpt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:14:34.509303+00:00
 -- url     : https://prove2.me/theorems/63fac336-7a70-5ae9-9049-f923a4cf14d7

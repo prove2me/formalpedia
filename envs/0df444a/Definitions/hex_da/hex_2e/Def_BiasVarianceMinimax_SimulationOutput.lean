@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_da.hex_2e.Def_BiasVarianceMinimax_SimulationOutput
 -- name    : BiasVarianceMinimax_SimulationOutput
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:30:01.567803+00:00
 -- url     : https://prove2.me/theorems/da2e8d89-2ff8-4854-80a1-e27500b58763
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_e7.Thm_GlobalTheory_T_injective_and_range_of_prism_cover
 -- name    : GlobalTheory.T.injective_and_range_of_prism_cover
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T00:42:22.551131+00:00
 -- url     : https://prove2.me/theorems/91e79662-8ccb-55fe-b628-c27a0f0ae0a9

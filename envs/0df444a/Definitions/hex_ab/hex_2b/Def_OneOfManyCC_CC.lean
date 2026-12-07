@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ab.hex_2b.Def_OneOfManyCC_CC
 -- name    : OneOfManyCC_CC
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T07:52:53.423687+00:00
 -- url     : https://prove2.me/theorems/ab2b10a0-f3f1-4e56-91e7-d5299217a6e8
 -- title:

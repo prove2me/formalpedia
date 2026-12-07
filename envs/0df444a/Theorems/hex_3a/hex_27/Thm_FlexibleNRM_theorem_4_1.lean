@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_3a.hex_27.Thm_FlexibleNRM_theorem_4_1
 -- name    : FlexibleNRM.theorem_4_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:28:05.946403+00:00
 -- url     : https://prove2.me/theorems/3a27dce6-31ff-461b-90a5-e475beb87e66
 -- title:

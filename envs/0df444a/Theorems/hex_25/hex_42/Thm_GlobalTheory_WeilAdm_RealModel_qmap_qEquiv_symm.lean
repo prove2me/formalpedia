@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_42.Thm_GlobalTheory_WeilAdm_RealModel_qmap_qEquiv_symm
 -- name    : GlobalTheory.WeilAdm.RealModel.qmap_qEquiv_symm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:22:02.388692+00:00
 -- url     : https://prove2.me/theorems/2542bdfa-dddb-53cb-8a6d-75d7564cf79d

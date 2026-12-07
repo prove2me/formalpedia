@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_f9.Thm_PositivityTheory_AdelicQuotientData_PKEq2_continuous_lastRow
 -- name    : PositivityTheory.AdelicQuotientData.PKEq2.continuous_lastRow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:27:49.285688+00:00
 -- url     : https://prove2.me/theorems/1cf9bacc-931b-54fa-9b29-6bff1ab6d6a6

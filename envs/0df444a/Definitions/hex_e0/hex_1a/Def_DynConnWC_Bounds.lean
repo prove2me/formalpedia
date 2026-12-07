@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e0.hex_1a.Def_DynConnWC_Bounds
 -- name    : DynConnWC_Bounds
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:39:33.797293+00:00
 -- url     : https://prove2.me/theorems/e01a6bf1-4180-4a22-ac42-e885683644a9
 -- title:

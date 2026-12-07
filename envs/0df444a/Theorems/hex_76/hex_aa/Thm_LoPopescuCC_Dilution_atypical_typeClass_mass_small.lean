@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_76.hex_aa.Thm_LoPopescuCC_Dilution_atypical_typeClass_mass_small
 -- name    : LoPopescuCC.Dilution.atypical_typeClass_mass_small
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:42:46.054771+00:00
 -- url     : https://prove2.me/theorems/76aaee12-fa5c-411b-80e0-2fb290b17b71
 -- title:

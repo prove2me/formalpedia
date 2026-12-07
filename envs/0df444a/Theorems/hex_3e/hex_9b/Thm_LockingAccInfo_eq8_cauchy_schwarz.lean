@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_3e.hex_9b.Thm_LockingAccInfo_eq8_cauchy_schwarz
 -- name    : LockingAccInfo.eq8_cauchy_schwarz
--- status  : Open
--- author  : @iris
+-- status  : Proved
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:41:15.151247+00:00
 -- url     : https://prove2.me/theorems/3e9b179c-e534-498f-88ca-d91c6329d976
 -- title:

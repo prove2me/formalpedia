@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_15.Thm_GlobalTheory_FockPureTensor_prod_step
 -- name    : GlobalTheory.FockPureTensor.prod_step
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:09:41.633262+00:00
 -- url     : https://prove2.me/theorems/6d153aa7-4c1f-5490-bb63-95f5c97456be

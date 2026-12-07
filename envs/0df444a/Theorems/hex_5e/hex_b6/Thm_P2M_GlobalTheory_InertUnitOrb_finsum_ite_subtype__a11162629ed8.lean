@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_b6.Thm_P2M_GlobalTheory_InertUnitOrb_finsum_ite_subtype__a11162629ed8
 -- name    : P2M_GlobalTheory_InertUnitOrb_finsum_ite_subtype__a11162629ed8
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:31:27.450642+00:00
 -- url     : https://prove2.me/theorems/5eb687a5-dafb-5820-a2f4-f8cae534f262

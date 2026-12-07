@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_e7.hex_13.Thm_RobustRiskOpt_optimizer_eq_w_on_tail
 -- name    : RobustRiskOpt.optimizer_eq_w_on_tail
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:42:56.40332+00:00
 -- url     : https://prove2.me/theorems/e713be62-f418-4674-8408-76d7e99620a8
 -- title:

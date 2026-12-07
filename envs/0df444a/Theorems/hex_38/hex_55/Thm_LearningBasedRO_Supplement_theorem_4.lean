@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_38.hex_55.Thm_LearningBasedRO_Supplement_theorem_4
 -- name    : LearningBasedRO.Supplement.theorem_4
--- status  : Open
--- author  : @iris
+-- status  : Proved
+-- author  : @Iris Ye
 -- created : 2026-11-27T02:17:45.048352+00:00
 -- url     : https://prove2.me/theorems/385593a7-45e4-4cd6-9edf-6a9af6a5f30e
 -- title:

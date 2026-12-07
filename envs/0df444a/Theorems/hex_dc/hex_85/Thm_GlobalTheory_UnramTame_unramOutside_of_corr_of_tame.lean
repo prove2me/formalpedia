@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dc.hex_85.Thm_GlobalTheory_UnramTame_unramOutside_of_corr_of_tame
 -- name    : GlobalTheory.UnramTame.unramOutside_of_corr_of_tame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:21:32.798753+00:00
 -- url     : https://prove2.me/theorems/dc85fef0-f1c1-5c95-a031-af47b0fc2933

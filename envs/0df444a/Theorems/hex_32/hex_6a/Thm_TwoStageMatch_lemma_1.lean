@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_32.hex_6a.Thm_TwoStageMatch_lemma_1
 -- name    : TwoStageMatch.lemma_1
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T05:33:15.17092+00:00
 -- url     : https://prove2.me/theorems/326aff15-e3d2-416f-9636-a9bbae0ac476
 -- title:

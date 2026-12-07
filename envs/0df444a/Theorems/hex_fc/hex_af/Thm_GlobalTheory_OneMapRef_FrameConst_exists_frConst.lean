@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_af.Thm_GlobalTheory_OneMapRef_FrameConst_exists_frConst
 -- name    : GlobalTheory.OneMapRef.FrameConst.exists_frConst
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:50:22.226217+00:00
 -- url     : https://prove2.me/theorems/fcaf7fed-d1cb-5881-9eaa-cf3e0dd308af

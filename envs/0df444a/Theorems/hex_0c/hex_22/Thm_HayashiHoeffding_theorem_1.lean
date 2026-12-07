@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_0c.hex_22.Thm_HayashiHoeffding_theorem_1
 -- name    : HayashiHoeffding.theorem_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T03:19:24.520751+00:00
 -- url     : https://prove2.me/theorems/0c22fb64-c521-46f9-9086-652960f13dec
 -- title:

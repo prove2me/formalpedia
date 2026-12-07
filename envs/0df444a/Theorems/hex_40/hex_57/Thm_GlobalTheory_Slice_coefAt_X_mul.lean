@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_57.Thm_GlobalTheory_Slice_coefAt_X_mul
 -- name    : GlobalTheory.Slice.coefAt_X_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:59:24.797431+00:00
 -- url     : https://prove2.me/theorems/4057b30e-3017-5d99-ae56-3334efc168d5

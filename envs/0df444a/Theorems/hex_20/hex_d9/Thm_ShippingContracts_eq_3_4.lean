@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_20.hex_d9.Thm_ShippingContracts_eq_3_4
 -- name    : ShippingContracts.eq_3_4
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T07:54:33.468029+00:00
 -- url     : https://prove2.me/theorems/20d964d1-6bc9-4036-8cb9-55e19cadab7b
 -- title:

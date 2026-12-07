@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_73.Thm_GlobalTheory_KHwExist_kop_pos
 -- name    : GlobalTheory.KHwExist.kop_pos
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:10:44.355398+00:00
 -- url     : https://prove2.me/theorems/a3731c53-b47c-5bd8-8008-30ffc25af1bf

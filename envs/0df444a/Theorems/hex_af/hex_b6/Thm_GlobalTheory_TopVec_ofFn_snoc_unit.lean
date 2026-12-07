@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_b6.Thm_GlobalTheory_TopVec_ofFn_snoc_unit
 -- name    : GlobalTheory.TopVec.ofFn_snoc_unit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:15:26.334739+00:00
 -- url     : https://prove2.me/theorems/afb68a8c-df84-5f6a-b6e9-7d04b74b749a

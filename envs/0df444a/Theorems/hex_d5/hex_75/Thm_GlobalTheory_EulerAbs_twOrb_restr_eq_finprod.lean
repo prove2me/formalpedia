@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_75.Thm_GlobalTheory_EulerAbs_twOrb_restr_eq_finprod
 -- name    : GlobalTheory.EulerAbs.twOrb_restr_eq_finprod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:31:43.943457+00:00
 -- url     : https://prove2.me/theorems/d5755952-b85d-5d2e-b87e-c005f514159f

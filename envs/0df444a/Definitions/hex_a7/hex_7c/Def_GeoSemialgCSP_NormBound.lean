@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a7.hex_7c.Def_GeoSemialgCSP_NormBound
 -- name    : GeoSemialgCSP_NormBound
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:51:30.385013+00:00
 -- url     : https://prove2.me/theorems/a77cd9fb-3576-4a44-8150-999b08a3bc44
 -- title:

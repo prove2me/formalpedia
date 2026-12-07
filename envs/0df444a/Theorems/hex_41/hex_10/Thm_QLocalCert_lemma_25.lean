@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_41.hex_10.Thm_QLocalCert_lemma_25
 -- name    : QLocalCert.lemma_25
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:41:46.528126+00:00
 -- url     : https://prove2.me/theorems/4110ba65-aa3a-4366-9405-75486cd788d0
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_38.hex_0f.Def_ErrAmpOV_Supplement_ZPSorts
 -- name    : ErrAmpOV_Supplement_ZPSorts
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T09:16:09.335319+00:00
 -- url     : https://prove2.me/theorems/380f66e2-42c4-422f-aa95-a69c5d829102
 -- title:

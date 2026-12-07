@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_19.hex_43.Def_CubeSampling_Lambda
 -- name    : CubeSampling_Lambda
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T12:15:13.606961+00:00
 -- url     : https://prove2.me/theorems/19431f24-4a9e-4b28-979d-e4d7fcebbb2b
 -- title:

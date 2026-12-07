@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_4e.hex_58.Thm_MatroidSensOracle_theorem_3_7
 -- name    : MatroidSensOracle.theorem_3_7
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:51:20.330889+00:00
 -- url     : https://prove2.me/theorems/4e589404-fc94-443c-9345-a78b76e446a1
 -- title:

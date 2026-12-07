@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_9f.hex_52.Thm_MaxObjBandit_eq_89
 -- name    : MaxObjBandit.eq_89
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:34:31.159913+00:00
 -- url     : https://prove2.me/theorems/9f5234b7-4745-43b3-9087-ace20c7c2185
 -- title:

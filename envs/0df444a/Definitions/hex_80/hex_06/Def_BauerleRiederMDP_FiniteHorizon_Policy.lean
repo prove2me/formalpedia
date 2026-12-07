@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_80.hex_06.Def_BauerleRiederMDP_FiniteHorizon_Policy
 -- name    : BauerleRiederMDP_FiniteHorizon_Policy
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:23:08.961387+00:00
 -- url     : https://prove2.me/theorems/8006043a-5a51-4140-9181-e930aa2a5d89
 -- title:

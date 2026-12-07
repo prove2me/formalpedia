@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_7b.hex_4f.Thm_KallMayerSLP_CondExp_eq_4_33
 -- name    : KallMayerSLP.CondExp.eq_4_33
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:12:00.741074+00:00
 -- url     : https://prove2.me/theorems/7b4f1455-4e75-4932-b199-ee158c8aba07
 -- title:

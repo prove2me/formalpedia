@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_eb.hex_52.Def_StrategicObfuscation_exampleBelief
 -- name    : StrategicObfuscation_exampleBelief
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T18:52:24.945656+00:00
 -- url     : https://prove2.me/theorems/eb522166-6d1c-4b88-bf95-3d45860acedb
 -- title:

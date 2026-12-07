@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_38.hex_3a.Def_AvgPHETH_HasWitnessLength
 -- name    : AvgPHETH_HasWitnessLength
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:31:25.162418+00:00
 -- url     : https://prove2.me/theorems/383a12b4-3313-4ff3-97f6-5f9c35d82c6a
 -- title:

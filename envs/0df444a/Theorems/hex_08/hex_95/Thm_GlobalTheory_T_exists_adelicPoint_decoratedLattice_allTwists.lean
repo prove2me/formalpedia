@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_95.Thm_GlobalTheory_T_exists_adelicPoint_decoratedLattice_allTwists
 -- name    : GlobalTheory.T.exists_adelicPoint_decoratedLattice_allTwists
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T12:45:54.674777+00:00
 -- url     : https://prove2.me/theorems/089597f4-4e20-5e88-8d2c-f32d49faed59

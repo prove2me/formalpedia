@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_8e.hex_c3.Def_OnDemandCoord_Coordinates
 -- name    : OnDemandCoord_Coordinates
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:21:17.057444+00:00
 -- url     : https://prove2.me/theorems/8ec30928-269b-41c3-a572-7bbafd6242fd
 -- title:

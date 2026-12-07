@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_84.hex_41.Def_CombOpt_ShortestPath_pathCost
 -- name    : CombOpt_ShortestPath_pathCost
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:00:21.479442+00:00
 -- url     : https://prove2.me/theorems/84418d0a-a97c-4cca-a192-00a529c8fdec
 -- title:

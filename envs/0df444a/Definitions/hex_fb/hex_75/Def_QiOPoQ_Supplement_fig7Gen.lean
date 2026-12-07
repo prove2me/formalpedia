@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_fb.hex_75.Def_QiOPoQ_Supplement_fig7Gen
 -- name    : QiOPoQ_Supplement_fig7Gen
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T04:52:37.371032+00:00
 -- url     : https://prove2.me/theorems/fb7598ce-00c9-4b58-a8de-e283bdd8a2d6
 -- title:

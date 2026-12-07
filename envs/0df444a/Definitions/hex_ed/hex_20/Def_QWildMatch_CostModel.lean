@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ed.hex_20.Def_QWildMatch_CostModel
 -- name    : QWildMatch_CostModel
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T10:15:23.523455+00:00
 -- url     : https://prove2.me/theorems/ed20e1c9-17da-4f5f-b4a0-33522858bb66
 -- title:

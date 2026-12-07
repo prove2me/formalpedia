@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_74.hex_e9.Thm_QuasiPolyTrace_lemma_16
 -- name    : QuasiPolyTrace.lemma_16
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:32:52.695902+00:00
 -- url     : https://prove2.me/theorems/74e9d538-797a-4e5d-abf0-c7f375e47379
 -- title:

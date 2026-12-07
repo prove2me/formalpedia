@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_23.hex_19.Def_UnitaryQIPPSPACE_diamondDist
 -- name    : UnitaryQIPPSPACE_diamondDist
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:27:54.549756+00:00
 -- url     : https://prove2.me/theorems/23193a4f-c3a4-4526-a49f-6f9ff66fea56
 -- title:

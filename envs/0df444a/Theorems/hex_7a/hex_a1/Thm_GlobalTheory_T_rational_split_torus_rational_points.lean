@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_a1.Thm_GlobalTheory_T_rational_split_torus_rational_points
 -- name    : GlobalTheory.T.rational_split_torus_rational_points
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:10:30.652049+00:00
 -- url     : https://prove2.me/theorems/7aa14e40-f397-55f6-9f6d-d8ff7810be2f

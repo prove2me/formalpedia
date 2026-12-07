@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_bd.hex_76.Def_MeanBudgetXC_Supplement_momentBody
 -- name    : MeanBudgetXC_Supplement_momentBody
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T02:09:25.587418+00:00
 -- url     : https://prove2.me/theorems/bd76dbb0-0dce-423a-9bb6-ca4444a353ef
 -- title:

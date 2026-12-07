@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_88.hex_f7.Def_MultiThinkCoT_IsConsistentOracle
 -- name    : MultiThinkCoT_IsConsistentOracle
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-12T06:41:58.822375+00:00
 -- url     : https://prove2.me/theorems/88f75614-7f1b-46b3-a587-b5c040b870ed
 -- title:

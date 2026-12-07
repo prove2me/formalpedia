@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_63.hex_c3.Def_UnitaryQIPPSPACE_Protocol417_F
 -- name    : UnitaryQIPPSPACE_Protocol417_F
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:34:25.465096+00:00
 -- url     : https://prove2.me/theorems/63c3605e-0208-41bf-b684-a8c5c852696e
 -- title:

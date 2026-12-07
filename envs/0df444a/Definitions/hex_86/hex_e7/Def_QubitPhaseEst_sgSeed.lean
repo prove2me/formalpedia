@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_86.hex_e7.Def_QubitPhaseEst_sgSeed
 -- name    : QubitPhaseEst_sgSeed
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T17:19:48.11119+00:00
 -- url     : https://prove2.me/theorems/86e7a8f1-59f4-46d0-bb38-2a90f9f3f6f7
 -- title:

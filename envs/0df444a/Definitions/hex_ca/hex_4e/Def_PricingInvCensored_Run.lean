@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ca.hex_4e.Def_PricingInvCensored_Run
 -- name    : PricingInvCensored_Run
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:51:00.354401+00:00
 -- url     : https://prove2.me/theorems/ca4ecc17-618f-45b9-92f5-8e4352acb3d1
 -- title:

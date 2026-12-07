@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e1.hex_0a.Def_PermInvCC_Supplement_Qcc
 -- name    : PermInvCC_Supplement_Qcc
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T06:52:34.50021+00:00
 -- url     : https://prove2.me/theorems/e10a440e-2fc6-4569-b76d-8658ec873ee8
 -- title:

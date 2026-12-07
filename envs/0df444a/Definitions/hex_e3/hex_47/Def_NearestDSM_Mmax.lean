@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e3.hex_47.Def_NearestDSM_Mmax
 -- name    : NearestDSM_Mmax
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:18:23.923457+00:00
 -- url     : https://prove2.me/theorems/e3478625-1195-4716-9e76-ea128c1679f4
 -- title:

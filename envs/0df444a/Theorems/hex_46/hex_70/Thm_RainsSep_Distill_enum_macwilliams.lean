@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_46.hex_70.Thm_RainsSep_Distill_enum_macwilliams
 -- name    : RainsSep.Distill.enum_macwilliams
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T16:01:36.777847+00:00
 -- url     : https://prove2.me/theorems/467035fb-e099-4d7d-a33e-be84e6e2d4ea
 -- title:

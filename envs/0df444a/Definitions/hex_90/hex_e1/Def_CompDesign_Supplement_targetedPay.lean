@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_90.hex_e1.Def_CompDesign_Supplement_targetedPay
 -- name    : CompDesign_Supplement_targetedPay
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T20:52:37.29896+00:00
 -- url     : https://prove2.me/theorems/90e1d5b9-4576-43eb-80cc-16b2a15c9be1
 -- title:

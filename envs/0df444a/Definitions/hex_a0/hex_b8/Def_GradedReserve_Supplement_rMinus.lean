@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a0.hex_b8.Def_GradedReserve_Supplement_rMinus
 -- name    : GradedReserve_Supplement_rMinus
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T03:45:38.512011+00:00
 -- url     : https://prove2.me/theorems/a0b88e58-cc6e-49e2-925a-43917c60e354
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_e0.Thm_GlobalTheory_T_heisenbergOp_doubledGram_doublingThetaTensor
 -- name    : GlobalTheory.T.heisenbergOp_doubledGram_doublingThetaTensor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T04:16:53.659459+00:00
 -- url     : https://prove2.me/theorems/7de05b8d-b2fe-5c54-8459-3e982c0ac298

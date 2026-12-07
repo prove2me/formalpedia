@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ee.hex_24.Def_TreeEdgeRankPC_NC1
 -- name    : TreeEdgeRankPC_NC1
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T06:34:21.463199+00:00
 -- url     : https://prove2.me/theorems/ee246b99-d07c-43b6-a5d1-266542a9a4b7
 -- title:

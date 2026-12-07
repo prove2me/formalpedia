@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_83.Thm_PositivityTheory_SiegelWeilFormula_Act_C5_eisenstein_term_expansion
 -- name    : PositivityTheory.SiegelWeilFormula.Act.C5.eisenstein_term_expansion
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T06:59:19.291582+00:00
 -- url     : https://prove2.me/theorems/9d83791e-efc2-5623-bf08-7f7744bb84e8

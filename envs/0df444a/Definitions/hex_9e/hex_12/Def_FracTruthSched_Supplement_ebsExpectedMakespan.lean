@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9e.hex_12.Def_FracTruthSched_Supplement_ebsExpectedMakespan
 -- name    : FracTruthSched_Supplement_ebsExpectedMakespan
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T21:16:38.554569+00:00
 -- url     : https://prove2.me/theorems/9e126237-6201-4633-b355-d4f7f3de54d4
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_64.hex_f8.Thm_DRBatchBandit_eq_A1_ipw_identity
 -- name    : DRBatchBandit.eq_A1_ipw_identity
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:25:05.551642+00:00
 -- url     : https://prove2.me/theorems/64f8b2b6-901b-45aa-a1f3-c80802576d19
 -- title:

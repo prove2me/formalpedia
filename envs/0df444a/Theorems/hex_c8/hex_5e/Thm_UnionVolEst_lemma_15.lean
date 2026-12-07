@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c8.hex_5e.Thm_UnionVolEst_lemma_15
 -- name    : UnionVolEst.lemma_15
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T08:06:13.26914+00:00
 -- url     : https://prove2.me/theorems/c85eb9ef-5e34-45f8-b017-16a5e31a678f
 -- title:

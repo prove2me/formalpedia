@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_a0.Thm_GlobalTheory_DimPartsFull_dimParts_of_schur
 -- name    : GlobalTheory.DimPartsFull.dimParts_of_schur
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T04:03:50.046886+00:00
 -- url     : https://prove2.me/theorems/07a078fe-a78c-5401-aaa0-ef4c20e91f4b

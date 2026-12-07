@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_6f.hex_49.Thm_TrustIPM_eq_21
 -- name    : TrustIPM.eq_21
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:18:09.53682+00:00
 -- url     : https://prove2.me/theorems/6f499848-e6fa-4c76-ad4a-dc2aafbf9cb0
 -- title:

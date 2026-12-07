@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_bd.hex_9e.Def_RBMSensitivity_Data_IsStationaryJoint
 -- name    : RBMSensitivity_Data_IsStationaryJoint
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:32:24.354347+00:00
 -- url     : https://prove2.me/theorems/bd9e7006-0c8b-4b51-aa85-1c9427070a35
 -- title:

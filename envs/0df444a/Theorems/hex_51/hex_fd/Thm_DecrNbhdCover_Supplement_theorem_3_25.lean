@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_51.hex_fd.Thm_DecrNbhdCover_Supplement_theorem_3_25
 -- name    : DecrNbhdCover.Supplement.theorem_3_25
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-22T04:33:05.511446+00:00
 -- url     : https://prove2.me/theorems/51fdac94-8ea5-4682-839b-77d0080105da
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_33.hex_04.Def_OptTwoSrcExt_Supplement_goldDefect
 -- name    : OptTwoSrcExt_Supplement_goldDefect
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T08:36:44.868275+00:00
 -- url     : https://prove2.me/theorems/33043fff-cc25-4362-8f29-e492a724632c
 -- title:

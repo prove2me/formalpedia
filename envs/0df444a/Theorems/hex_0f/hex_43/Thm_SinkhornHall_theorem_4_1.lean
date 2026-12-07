@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_0f.hex_43.Thm_SinkhornHall_theorem_4_1
 -- name    : SinkhornHall.theorem_4_1
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:38:44.567983+00:00
 -- url     : https://prove2.me/theorems/0f434966-cc9d-4ed7-8c21-8ad0570c9ec4
 -- title:

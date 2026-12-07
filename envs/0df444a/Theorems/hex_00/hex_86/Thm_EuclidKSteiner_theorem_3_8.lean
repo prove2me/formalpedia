@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_00.hex_86.Thm_EuclidKSteiner_theorem_3_8
 -- name    : EuclidKSteiner.theorem_3_8
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:20:50.490056+00:00
 -- url     : https://prove2.me/theorems/0086378e-b10f-40b3-831f-2b6b48521a7c
 -- title:

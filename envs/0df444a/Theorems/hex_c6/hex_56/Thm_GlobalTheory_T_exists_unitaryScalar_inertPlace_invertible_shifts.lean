@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_56.Thm_GlobalTheory_T_exists_unitaryScalar_inertPlace_invertible_shifts
 -- name    : GlobalTheory.T.exists_unitaryScalar_inertPlace_invertible_shifts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:05:51.250539+00:00
 -- url     : https://prove2.me/theorems/c65682d9-22f5-555c-aaa5-87f4a9fcbbe9

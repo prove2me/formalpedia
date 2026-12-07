@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_dc.hex_c4.Def_SparseBatchBandit_Standing
 -- name    : SparseBatchBandit_Standing
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:33:05.575977+00:00
 -- url     : https://prove2.me/theorems/dcc4d32f-43e6-4d9c-91cc-9b41fbc53083
 -- title:

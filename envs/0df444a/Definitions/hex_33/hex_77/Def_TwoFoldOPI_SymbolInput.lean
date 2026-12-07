@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_33.hex_77.Def_TwoFoldOPI_SymbolInput
 -- name    : TwoFoldOPI_SymbolInput
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:45:35.750892+00:00
 -- url     : https://prove2.me/theorems/33775d29-f904-42fe-9ed0-461428135231
 -- title:

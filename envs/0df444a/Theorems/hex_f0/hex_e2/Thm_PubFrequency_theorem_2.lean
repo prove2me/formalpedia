@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_f0.hex_e2.Thm_PubFrequency_theorem_2
 -- name    : PubFrequency.theorem_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:31:04.070206+00:00
 -- url     : https://prove2.me/theorems/f0e23a7d-7e3e-4a11-ba66-789770235014
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b1.hex_51.Def_QuerySampleRev_Supplement_IsRegular
 -- name    : QuerySampleRev_Supplement_IsRegular
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T07:17:22.215114+00:00
 -- url     : https://prove2.me/theorems/b151ed47-df94-49d9-b94f-283da02a9335
 -- title:

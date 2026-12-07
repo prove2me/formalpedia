@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_6f.Thm_GlobalTheory_TowerSurj_mul_embMat_jY
 -- name    : GlobalTheory.TowerSurj.mul_embMat_jY
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-05T23:09:05.068518+00:00
 -- url     : https://prove2.me/theorems/2c6f4495-5517-5df0-a462-30c33d45c989

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_51.hex_f7.Thm_DesignTest_Supplement_theorem_6_6
 -- name    : DesignTest.Supplement.theorem_6_6
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T09:18:08.871197+00:00
 -- url     : https://prove2.me/theorems/51f73535-1133-4f75-b836-d1b2b19230d0
 -- title:

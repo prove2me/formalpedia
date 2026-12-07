@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_40.hex_57.Def_IntADSat_wordVec
 -- name    : IntADSat_wordVec
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T12:50:26.938936+00:00
 -- url     : https://prove2.me/theorems/40577a7c-84a7-4ad2-84f2-8954978c4bcd
 -- title:

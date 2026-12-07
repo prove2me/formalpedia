@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_74.hex_02.Def_GevreyGibbsSep_torusRep
 -- name    : GevreyGibbsSep_torusRep
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T16:35:47.511142+00:00
 -- url     : https://prove2.me/theorems/74022afc-ebbf-452f-a01c-c099ee428609
 -- title:

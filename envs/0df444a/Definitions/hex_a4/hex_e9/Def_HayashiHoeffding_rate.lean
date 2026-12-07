@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a4.hex_e9.Def_HayashiHoeffding_rate
 -- name    : HayashiHoeffding_rate
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T03:15:54.814854+00:00
 -- url     : https://prove2.me/theorems/a4e95c48-1427-4519-915d-f0fd299bfcad
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_32.hex_1d.Thm_TradeAgentNV_equation_33
 -- name    : TradeAgentNV.equation_33
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T10:31:10.185771+00:00
 -- url     : https://prove2.me/theorems/321de62d-154c-4d8b-ad09-9eb50b5f2c5b
 -- title:

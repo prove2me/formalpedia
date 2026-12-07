@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_a2.hex_78.Thm_FewExperts_sec4_2_sampling_bound
 -- name    : FewExperts.sec4_2_sampling_bound
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:55:05.45521+00:00
 -- url     : https://prove2.me/theorems/a278f04a-e093-475d-af54-bd034bc618b0
 -- title:

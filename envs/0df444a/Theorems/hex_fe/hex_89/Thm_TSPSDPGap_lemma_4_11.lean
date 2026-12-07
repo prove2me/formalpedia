@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_fe.hex_89.Thm_TSPSDPGap_lemma_4_11
 -- name    : TSPSDPGap.lemma_4_11
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:39:18.041109+00:00
 -- url     : https://prove2.me/theorems/fe89ec79-807e-42f4-b7b2-60569e5d4155
 -- title:

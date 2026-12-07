@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_55.hex_89.Def_SeededShannon_Supplement_NoisyMcEliece
 -- name    : SeededShannon_Supplement_NoisyMcEliece
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T03:42:38.457776+00:00
 -- url     : https://prove2.me/theorems/55896cc3-022b-447f-874f-a6963f2bca97
 -- title:

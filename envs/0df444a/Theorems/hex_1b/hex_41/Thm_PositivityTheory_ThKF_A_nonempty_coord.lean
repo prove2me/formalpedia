@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_41.Thm_PositivityTheory_ThKF_A_nonempty_coord
 -- name    : PositivityTheory.ThKF.A.nonempty_coord
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-05T22:43:35.908588+00:00
 -- url     : https://prove2.me/theorems/1b4124c1-a609-5d20-808f-4794f701d172

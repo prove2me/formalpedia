@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_5a.Thm_GlobalTheory_OneMapRef_FrameConst_isMov_one
 -- name    : GlobalTheory.OneMapRef.FrameConst.isMov_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:53:43.52687+00:00
 -- url     : https://prove2.me/theorems/765a1722-aefe-54c1-9b6f-4d64d68e04b1

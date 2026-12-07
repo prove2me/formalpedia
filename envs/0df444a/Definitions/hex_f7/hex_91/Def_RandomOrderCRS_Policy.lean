@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f7.hex_91.Def_RandomOrderCRS_Policy
 -- name    : RandomOrderCRS_Policy
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:20:28.407119+00:00
 -- url     : https://prove2.me/theorems/f79189f7-7d91-4b70-bc04-2b5901880c85
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_8c.hex_05.Thm_DRBatchBandit_cover_FPi
 -- name    : DRBatchBandit.cover_FPi
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:25:08.180259+00:00
 -- url     : https://prove2.me/theorems/8c05b10d-9712-49cc-a778-c9b572efa3e3
 -- title:

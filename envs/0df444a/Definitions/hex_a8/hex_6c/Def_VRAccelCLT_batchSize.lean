@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a8.hex_6c.Def_VRAccelCLT_batchSize
 -- name    : VRAccelCLT_batchSize
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:20:11.105971+00:00
 -- url     : https://prove2.me/theorems/a86cdd18-0fb7-47c9-88c5-d3b4b333d40f
 -- title:

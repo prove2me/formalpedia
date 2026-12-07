@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_39.Thm_GlobalTheory_T_flip_bound_of_published_inputs
 -- name    : GlobalTheory.T.flip_bound_of_published_inputs
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T05:46:35.48254+00:00
 -- url     : https://prove2.me/theorems/1a3919f1-9f35-5a37-976d-7b7f6277a768

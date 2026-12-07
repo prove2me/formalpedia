@@ -1,0 +1,32 @@
+-- Prove2me | solution 2 for Formalism.IndefR.TopMult.coef_rho
+-- status  : ACCEPTED   (prove)
+-- author  : @もち
+-- created : 2026-12-07T10:52:09.852057+00:00
+-- url     : https://prove2.me/submissions/bfc1f319-decf-416b-81ae-f2b9f24db371
+
+import Definitions.hex_a6.hex_de.Def_Formalism_LocalToGlobal_IndefiniteReal_LinksChar
+import Definitions.hex_93.hex_c7.Def_Formalism_LocalToGlobal_IndefiniteReal_IsMultMapUnivZero
+import Definitions.hex_77.hex_b5.Def_Formalism_LocalToGlobal_IndefiniteReal_LevelTypeEquivalence_GinfCSecondCountable
+import Definitions.hex_89.hex_74.Def_Formalism_LocalToGlobal_IndefiniteReal_LevelTypeEquivalence_ContinuousSplitInv
+import Definitions.hex_64.hex_3e.Def_Formalism_LocalToGlobal_BesselHermitianTheta_TiedDef
+import Definitions.hex_23.hex_95.Def_Formalism_LocalToGlobal_IndefiniteReal_TopMult
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+noncomputable section
+open Formalism.BasicNotions Formalism.BasicNotions.TH Formalism.MainNotions.GlobalTheoryTheory.GenusMassVolumes Formalism.MainNotions.StandardLattice MeasureTheory IsDedekindDomain NumberField
+open Formalism.L2.Theta Formalism.IndefR.Mult Formalism.IndefR.Links Formalism.IndefR.Lev
+open scoped TensorProduct InnerProductSpace
+open Formalism Formalism.IndefR Formalism.IndefR.TopMult
+attribute [local instance] Formalism.BasicNotions.Host.cmStar
+variable {D : D7} {V : HSp D} {S : D.what₂.Tau → SPar} (θ : Datum.InfFam D) (M : DSModel V S) (c : CoefA V)
+  (pr : c.W →ₗ[ℂ] SmT M →ₗ[ℂ] ℂ)
+variable {θ M c pr}
+variable {J' : Subgroup (Bridge.Gf V)} {χ' : J' →* ℂˣ} {F : Bridge.Gf V → c.W}
+theorem solution (γ : GA D V) (hγ : γ ∈ GQ V) (w : c.W) : c.coef.ρ ⟨γ, hγ⟩ w = c.ρ γ w := by 
+  first | rfl | exact Iff.rfl | (ext; rfl) | simp

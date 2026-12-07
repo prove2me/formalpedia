@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_7f.hex_8a.Thm_JRCurvedQFT_Symmetries_reflected_quantization
 -- name    : JRCurvedQFT.Symmetries.reflected_quantization
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T07:07:15.757207+00:00
 -- url     : https://prove2.me/theorems/7f8a4daa-73ca-48da-86d8-7234f482add0
 -- title:

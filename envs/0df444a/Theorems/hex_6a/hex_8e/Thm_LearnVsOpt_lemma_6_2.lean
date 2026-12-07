@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_6a.hex_8e.Thm_LearnVsOpt_lemma_6_2
 -- name    : LearnVsOpt.lemma_6_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T11:07:29.546619+00:00
 -- url     : https://prove2.me/theorems/6a8e48a7-8675-40d7-a07a-9522e132cff5
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_13.hex_b8.Thm_FuchsThesis_Types_theorem_2_4
 -- name    : FuchsThesis.Types.theorem_2_4
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T15:21:56.810965+00:00
 -- url     : https://prove2.me/theorems/13b828c4-8280-4499-bad1-e5c9f6962c56
 -- title:

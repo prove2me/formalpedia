@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_a2.Thm_GlobalTheory_T_exists_fockPolynomialIso_graded_isometry
 -- name    : GlobalTheory.T.exists_fockPolynomialIso_graded_isometry
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:04:43.179104+00:00
 -- url     : https://prove2.me/theorems/83a2dadb-a83e-52bd-8297-584cbfcd1681

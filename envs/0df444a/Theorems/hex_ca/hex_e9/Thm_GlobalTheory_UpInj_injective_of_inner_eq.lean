@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_e9.Thm_GlobalTheory_UpInj_injective_of_inner_eq
 -- name    : GlobalTheory.UpInj.injective_of_inner_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:28:17.004252+00:00
 -- url     : https://prove2.me/theorems/cae955a9-941e-5f3c-920d-9a44fb2f2b6b

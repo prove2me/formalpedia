@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_bf.Thm_PositivityTheory_ThKF0_Adp_gs_one
 -- name    : PositivityTheory.ThKF0.Adp.gs_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T03:14:56.755565+00:00
 -- url     : https://prove2.me/theorems/33bfa4b7-2787-54a7-bc0b-34656144d3a9

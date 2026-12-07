@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_55.hex_f0.Def_MWCSherali_nuZ
 -- name    : MWCSherali_nuZ
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T12:11:12.720383+00:00
 -- url     : https://prove2.me/theorems/55f02456-a51a-4570-a623-4854b3ddd283
 -- title:

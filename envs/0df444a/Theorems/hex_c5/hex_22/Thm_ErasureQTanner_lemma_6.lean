@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c5.hex_22.Thm_ErasureQTanner_lemma_6
 -- name    : ErasureQTanner.lemma_6
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:06:49.475433+00:00
 -- url     : https://prove2.me/theorems/c5229bb4-f677-4d37-80d3-81e88a53cd3c
 -- title:

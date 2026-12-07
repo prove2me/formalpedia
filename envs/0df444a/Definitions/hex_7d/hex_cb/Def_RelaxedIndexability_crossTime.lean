@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7d.hex_cb.Def_RelaxedIndexability_crossTime
 -- name    : RelaxedIndexability_crossTime
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:19:28.319126+00:00
 -- url     : https://prove2.me/theorems/7dcbda94-2a43-4e1b-a658-0245cd5aad75
 -- title:

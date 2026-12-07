@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d0.hex_5d.Def_FulfillFlex_horizonLaw
 -- name    : FulfillFlex_horizonLaw
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T04:25:17.696144+00:00
 -- url     : https://prove2.me/theorems/d05da149-eeaf-418c-9e26-63bc4346537f
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_af.hex_60.Def_ManipPotential_ExtRanking
 -- name    : ManipPotential_ExtRanking
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T21:44:42.306193+00:00
 -- url     : https://prove2.me/theorems/af607650-d436-4b94-a40d-9ffe706474f2
 -- title:

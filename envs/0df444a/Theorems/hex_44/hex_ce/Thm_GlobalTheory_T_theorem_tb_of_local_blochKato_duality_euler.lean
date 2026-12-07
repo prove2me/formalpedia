@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_ce.Thm_GlobalTheory_T_theorem_tb_of_local_blochKato_duality_euler
 -- name    : GlobalTheory.T.theorem_tb_of_local_blochKato_duality_euler
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T05:27:40.131171+00:00
 -- url     : https://prove2.me/theorems/44cefa85-0495-5173-a9a2-6259f3df8118

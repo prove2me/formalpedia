@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_8a.hex_96.Thm_DetANN_eq_27
 -- name    : DetANN.eq_27
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:26:33.140632+00:00
 -- url     : https://prove2.me/theorems/8a96755d-0c25-4fcb-8d13-f607613acf6f
 -- title:

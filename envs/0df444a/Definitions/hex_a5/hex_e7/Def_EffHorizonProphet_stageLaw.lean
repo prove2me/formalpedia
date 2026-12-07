@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a5.hex_e7.Def_EffHorizonProphet_stageLaw
 -- name    : EffHorizonProphet_stageLaw
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T05:40:46.381418+00:00
 -- url     : https://prove2.me/theorems/a5e78a73-108d-490a-bde2-6cf8cb814024
 -- title:

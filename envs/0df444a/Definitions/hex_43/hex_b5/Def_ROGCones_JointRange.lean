@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_43.hex_b5.Def_ROGCones_JointRange
 -- name    : ROGCones_JointRange
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T20:20:09.784765+00:00
 -- url     : https://prove2.me/theorems/43b553c6-cc94-4f00-b087-af8d99780f23
 -- title:

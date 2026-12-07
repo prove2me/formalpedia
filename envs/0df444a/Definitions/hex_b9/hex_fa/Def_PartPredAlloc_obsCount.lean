@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b9.hex_fa.Def_PartPredAlloc_obsCount
 -- name    : PartPredAlloc_obsCount
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:17:17.69299+00:00
 -- url     : https://prove2.me/theorems/b9faba28-19df-4519-9156-fa6fcb4843ee
 -- title:

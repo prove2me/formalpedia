@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ca.hex_6e.Def_EuclidSPAgg_medianRatio
 -- name    : EuclidSPAgg_medianRatio
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:43:19.339514+00:00
 -- url     : https://prove2.me/theorems/ca6eb7c6-9875-425f-92e2-4c4009fb948b
 -- title:

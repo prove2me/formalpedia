@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_17.hex_ba.Def_AdviceBonus_Advisor
 -- name    : AdviceBonus_Advisor
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:44:56.609094+00:00
 -- url     : https://prove2.me/theorems/17bab636-5e51-4036-958d-52c8985885e4
 -- title:

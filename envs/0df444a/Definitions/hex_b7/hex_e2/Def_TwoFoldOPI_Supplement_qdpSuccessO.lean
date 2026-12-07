@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b7.hex_e2.Def_TwoFoldOPI_Supplement_qdpSuccessO
 -- name    : TwoFoldOPI_Supplement_qdpSuccessO
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T14:03:08.969515+00:00
 -- url     : https://prove2.me/theorems/b7e29733-74ee-4ca0-992c-617310af186b
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_2f.hex_8c.Def_StrategyproofMultidim_PosProfile
 -- name    : StrategyproofMultidim_PosProfile
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:11:35.815762+00:00
 -- url     : https://prove2.me/theorems/2f8c7037-e106-4601-be6e-661f6fbad9ef
 -- title:

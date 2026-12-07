@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b2.hex_50.Def_WICanon_TranscriptFamily
 -- name    : WICanon_TranscriptFamily
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T11:03:19.063089+00:00
 -- url     : https://prove2.me/theorems/b2502b5e-09a1-41d3-838e-81da85e69e6d
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_b3.Thm_GlobalTheory_T_arithInterChangeOfMetric_of_mixedInductive
 -- name    : GlobalTheory.T.arithInterChangeOfMetric_of_mixedInductive
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:01:49.118121+00:00
 -- url     : https://prove2.me/theorems/eeb3f60e-b20b-5d2a-9a03-5616e3da612c

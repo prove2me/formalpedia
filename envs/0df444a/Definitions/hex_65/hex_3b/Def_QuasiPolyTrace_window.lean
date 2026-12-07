@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_65.hex_3b.Def_QuasiPolyTrace_window
 -- name    : QuasiPolyTrace_window
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:30:53.939977+00:00
 -- url     : https://prove2.me/theorems/653bdc5c-4024-4677-9ef4-be9a4b2833ce
 -- title:

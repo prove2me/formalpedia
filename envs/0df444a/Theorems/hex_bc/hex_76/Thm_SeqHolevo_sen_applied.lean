@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_bc.hex_76.Thm_SeqHolevo_sen_applied
 -- name    : SeqHolevo.sen_applied
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T18:00:10.119934+00:00
 -- url     : https://prove2.me/theorems/bc76cd53-4537-45ae-8e2a-158fa9ee2c7e
 -- title:

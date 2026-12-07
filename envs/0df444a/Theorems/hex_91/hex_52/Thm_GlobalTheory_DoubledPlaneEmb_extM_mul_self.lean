@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_52.Thm_GlobalTheory_DoubledPlaneEmb_extM_mul_self
 -- name    : GlobalTheory.DoubledPlaneEmb.extM_mul_self
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:06:51.653971+00:00
 -- url     : https://prove2.me/theorems/91525249-4c95-5a33-a563-e1d08ecd2d7c

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_31.hex_20.Thm_SNPTreedepth_Supplement_theorem_55
 -- name    : SNPTreedepth.Supplement.theorem_55
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T04:57:11.842005+00:00
 -- url     : https://prove2.me/theorems/31203c8c-77a2-4b3a-8e6b-aa58b0da8669
 -- title:

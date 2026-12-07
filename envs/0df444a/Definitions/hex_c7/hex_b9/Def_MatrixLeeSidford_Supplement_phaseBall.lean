@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c7.hex_b9.Def_MatrixLeeSidford_Supplement_phaseBall
 -- name    : MatrixLeeSidford_Supplement_phaseBall
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T15:15:57.658571+00:00
 -- url     : https://prove2.me/theorems/c7b9e434-b4bb-47ba-9a5a-83d095a66307
 -- title:

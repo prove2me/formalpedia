@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b9.hex_b7.Def_PrideGuilt_profit
 -- name    : PrideGuilt_profit
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T18:58:56.180268+00:00
 -- url     : https://prove2.me/theorems/b9b7d061-c673-4651-af01-2e2bb17844a5
 -- title:

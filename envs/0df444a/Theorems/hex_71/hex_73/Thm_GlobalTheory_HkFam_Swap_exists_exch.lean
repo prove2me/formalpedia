@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_73.Thm_GlobalTheory_HkFam_Swap_exists_exch
 -- name    : GlobalTheory.HkFam.Swap.exists_exch
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:41:39.945076+00:00
 -- url     : https://prove2.me/theorems/71730ca8-835a-5303-a359-4c85cab918ec

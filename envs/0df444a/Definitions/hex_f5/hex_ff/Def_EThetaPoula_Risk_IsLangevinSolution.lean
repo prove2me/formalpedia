@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f5.hex_ff.Def_EThetaPoula_Risk_IsLangevinSolution
 -- name    : EThetaPoula_Risk_IsLangevinSolution
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:22:37.961945+00:00
 -- url     : https://prove2.me/theorems/f5ff3aea-0e39-4dd2-8bdd-178dc5b00d68
 -- title:

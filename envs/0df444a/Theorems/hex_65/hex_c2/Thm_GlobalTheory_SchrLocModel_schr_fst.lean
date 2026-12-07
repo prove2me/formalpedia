@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_c2.Thm_GlobalTheory_SchrLocModel_schr_fst
 -- name    : GlobalTheory.SchrLocModel.schr_fst
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:57:05.917482+00:00
 -- url     : https://prove2.me/theorems/65c23554-7282-58da-8252-d0edfb16ef91

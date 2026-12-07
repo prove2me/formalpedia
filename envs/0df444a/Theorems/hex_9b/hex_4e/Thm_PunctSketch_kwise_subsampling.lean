@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_9b.hex_4e.Thm_PunctSketch_kwise_subsampling
 -- name    : PunctSketch.kwise_subsampling
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:44:52.994495+00:00
 -- url     : https://prove2.me/theorems/9b4e7980-6a87-4a14-a929-abffaae86e26
 -- title:

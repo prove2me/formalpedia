@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_f9.Thm_GlobalTheory_CompanionTheory_DiscriminantUnit_smul_mem
 -- name    : GlobalTheory.CompanionTheory.DiscriminantUnit.smul_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:29:54.571864+00:00
 -- url     : https://prove2.me/theorems/f2f91676-2e77-5228-816d-8a34266267cc

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_eb.Thm_GlobalTheory_RefForm_exists_refForm
 -- name    : GlobalTheory.RefForm.exists_refForm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:55:55.696547+00:00
 -- url     : https://prove2.me/theorems/51ebf68d-387e-5739-a781-55a4bb6587fd

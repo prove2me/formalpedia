@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_05.hex_16.Thm_InfoShareH2_step1_bound
 -- name    : InfoShareH2.step1_bound
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:29:55.198255+00:00
 -- url     : https://prove2.me/theorems/0516fb35-6c35-4ca2-9c89-b50b425273c0
 -- title:

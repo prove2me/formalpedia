@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_33.hex_13.Thm_KMPMixing_lemma_A_7
 -- name    : KMPMixing.lemma_A_7
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:12:20.869661+00:00
 -- url     : https://prove2.me/theorems/3313209c-a67b-4fea-a339-615066621204
 -- title:

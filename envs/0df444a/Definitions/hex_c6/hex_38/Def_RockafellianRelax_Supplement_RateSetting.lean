@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c6.hex_38.Def_RockafellianRelax_Supplement_RateSetting
 -- name    : RockafellianRelax_Supplement_RateSetting
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-27T03:12:40.858503+00:00
 -- url     : https://prove2.me/theorems/c6389b57-9e0d-4d29-b31d-4a00b484c3b1
 -- title:

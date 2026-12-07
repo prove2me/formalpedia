@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_e0.hex_4e.Thm_ParityCubes_lemma_2_1
 -- name    : ParityCubes.lemma_2_1
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T10:16:39.235193+00:00
 -- url     : https://prove2.me/theorems/e04e2ac1-8ae7-4df2-b834-435b4120ef27
 -- title:

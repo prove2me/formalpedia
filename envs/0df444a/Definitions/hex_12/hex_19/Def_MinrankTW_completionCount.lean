@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_12.hex_19.Def_MinrankTW_completionCount
 -- name    : MinrankTW_completionCount
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:33:00.411126+00:00
 -- url     : https://prove2.me/theorems/121983f6-9091-463a-8f5a-9a0a9b8810d8
 -- title:

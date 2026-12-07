@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_94.hex_6d.Thm_WeakStrongMSR_theorem_1_2
 -- name    : WeakStrongMSR.theorem_1_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T08:27:56.942967+00:00
 -- url     : https://prove2.me/theorems/946d90ac-7553-4f50-94cc-0a52d4cf86ec
 -- title:

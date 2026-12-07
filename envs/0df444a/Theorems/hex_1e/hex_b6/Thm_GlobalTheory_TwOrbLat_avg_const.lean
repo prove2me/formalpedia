@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_b6.Thm_GlobalTheory_TwOrbLat_avg_const
 -- name    : GlobalTheory.TwOrbLat.avg_const
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:21:35.757179+00:00
 -- url     : https://prove2.me/theorems/1eb6f45b-db45-5866-bbae-d4829f1592df

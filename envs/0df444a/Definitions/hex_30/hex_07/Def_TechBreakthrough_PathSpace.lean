@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_30.hex_07.Def_TechBreakthrough_PathSpace
 -- name    : TechBreakthrough_PathSpace
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:31:44.920572+00:00
 -- url     : https://prove2.me/theorems/30075ba1-9a59-4190-9933-d28595ce9979
 -- title:

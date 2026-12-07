@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ca.hex_4b.Thm_HopRamsey_lemma_1
 -- name    : HopRamsey.lemma_1
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T21:49:44.820879+00:00
 -- url     : https://prove2.me/theorems/ca4bd46a-a795-4db4-9061-b03689470511
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_58.hex_d0.Def_BlockchainNV_PiStar
 -- name    : BlockchainNV_PiStar
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:42:31.808094+00:00
 -- url     : https://prove2.me/theorems/58d041f9-cbfc-4ae4-a8ae-c3e6e0b31863
 -- title:

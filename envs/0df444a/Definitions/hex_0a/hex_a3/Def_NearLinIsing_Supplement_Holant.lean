@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0a.hex_a3.Def_NearLinIsing_Supplement_Holant
 -- name    : NearLinIsing_Supplement_Holant
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T09:38:30.520033+00:00
 -- url     : https://prove2.me/theorems/0aa3d152-d4f1-4b0d-b86c-b82dc0ca8724
 -- title:

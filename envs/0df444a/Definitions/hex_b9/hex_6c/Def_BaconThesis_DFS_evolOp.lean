@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b9.hex_6c.Def_BaconThesis_DFS_evolOp
 -- name    : BaconThesis_DFS_evolOp
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T15:58:07.113421+00:00
 -- url     : https://prove2.me/theorems/b96cd0a1-f4ba-4c78-b9a0-639d2299775e
 -- title:

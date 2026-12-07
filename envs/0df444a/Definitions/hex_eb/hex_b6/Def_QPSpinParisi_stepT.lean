@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_eb.hex_b6.Def_QPSpinParisi_stepT
 -- name    : QPSpinParisi_stepT
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:03:54.208529+00:00
 -- url     : https://prove2.me/theorems/ebb6885e-db4e-4c56-97b1-2bb16c311e53
 -- title:

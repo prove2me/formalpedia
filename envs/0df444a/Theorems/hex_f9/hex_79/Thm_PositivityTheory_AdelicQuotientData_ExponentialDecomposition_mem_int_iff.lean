@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_79.Thm_PositivityTheory_AdelicQuotientData_ExponentialDecomposition_mem_int_iff
 -- name    : PositivityTheory.AdelicQuotientData.ExponentialDecomposition.mem_int_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:23:45.912712+00:00
 -- url     : https://prove2.me/theorems/f9796934-5124-56d6-bca4-df84f30546ec

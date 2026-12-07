@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_34.Thm_GlobalTheory_Mem_Col2_KerRat_pair_smul
 -- name    : GlobalTheory.Mem.Col2.KerRat.pair_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:47:34.835375+00:00
 -- url     : https://prove2.me/theorems/4434e2d9-41a5-5683-ad47-9f7dcae6964d

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_89.hex_0a.Def_HOTrap_cubeInterior
 -- name    : HOTrap_cubeInterior
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T00:46:09.915993+00:00
 -- url     : https://prove2.me/theorems/890a66bc-b185-42ff-bc4c-25614b68d84f
 -- title:

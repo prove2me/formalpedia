@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_fe.hex_bd.Def_TwoFoldOPI_Supplement_ansatzY0
 -- name    : TwoFoldOPI_Supplement_ansatzY0
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T13:56:12.474959+00:00
 -- url     : https://prove2.me/theorems/febd087f-ebfb-4a32-9bea-4bb381e0088b
 -- title:

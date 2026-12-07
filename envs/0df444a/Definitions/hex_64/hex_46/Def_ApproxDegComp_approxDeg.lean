@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_64.hex_46.Def_ApproxDegComp_approxDeg
 -- name    : ApproxDegComp_approxDeg
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:32:38.305162+00:00
 -- url     : https://prove2.me/theorems/644646d1-7eb2-47eb-887e-7575252cf7d7
 -- title:

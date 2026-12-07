@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3e.hex_95.Def_QKPSDP_TangentSpace
 -- name    : QKPSDP_TangentSpace
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:49:08.638994+00:00
 -- url     : https://prove2.me/theorems/3e9594d7-1cb4-4200-a98d-3f65089a25c4
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_70.hex_c7.Thm_BilateralProfitRegular_corollary_3_1
 -- name    : BilateralProfitRegular.corollary_3_1
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-13T19:19:14.073927+00:00
 -- url     : https://prove2.me/theorems/70c79663-d801-4917-8ffa-d2216cc1bf1f
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_31.hex_df.Thm_ConicBlackwell_Supplement_lemma_D_1
 -- name    : ConicBlackwell.Supplement.lemma_D_1
--- status  : Open
--- author  : @iris
+-- status  : Proved
+-- author  : @Iris Ye
 -- created : 2026-11-27T01:49:23.550599+00:00
 -- url     : https://prove2.me/theorems/31dfab53-7a1b-597b-a7ed-adf07dcc63e2
 -- title:

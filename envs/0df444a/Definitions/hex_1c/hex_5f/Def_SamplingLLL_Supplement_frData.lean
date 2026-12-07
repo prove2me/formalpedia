@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_1c.hex_5f.Def_SamplingLLL_Supplement_frData
 -- name    : SamplingLLL_Supplement_frData
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-22T04:49:47.141022+00:00
 -- url     : https://prove2.me/theorems/1c5fdf6c-5a8b-420f-a5ee-aebb1977a6d3
 -- title:

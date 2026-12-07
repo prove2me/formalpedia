@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_a7.Thm_GlobalTheory_SplitLagrF_exists_open_sep
 -- name    : GlobalTheory.SplitLagrF.exists_open_sep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T07:45:57.425109+00:00
 -- url     : https://prove2.me/theorems/17a70ed9-aa42-5eeb-a9cb-a2fae38b51dd

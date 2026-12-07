@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_6d.hex_0f.Def_SecondBestBT_Supplement_globalRatio
 -- name    : SecondBestBT_Supplement_globalRatio
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T09:32:39.363974+00:00
 -- url     : https://prove2.me/theorems/6d0fb089-bc9b-4c63-a424-502187c17dd0
 -- title:

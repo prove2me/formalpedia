@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ea.hex_7b.Def_CloudCostOpt_usage
 -- name    : CloudCostOpt_usage
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T12:07:05.881721+00:00
 -- url     : https://prove2.me/theorems/ea7bbf08-9819-46b8-8199-cd34c76149e1
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_57.hex_88.Def_OnlineCAP_VirtualPt
 -- name    : OnlineCAP_VirtualPt
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T07:23:41.982202+00:00
 -- url     : https://prove2.me/theorems/57889622-c8bb-4604-91a6-96742dc2bb8b
 -- title:

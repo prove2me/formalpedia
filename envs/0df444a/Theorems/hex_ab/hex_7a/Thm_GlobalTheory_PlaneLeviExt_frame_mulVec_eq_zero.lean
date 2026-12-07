@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_7a.Thm_GlobalTheory_PlaneLeviExt_frame_mulVec_eq_zero
 -- name    : GlobalTheory.PlaneLeviExt.frame_mulVec_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:51:12.943775+00:00
 -- url     : https://prove2.me/theorems/ab7a4bc9-4776-5694-b8bb-a7c741c89253

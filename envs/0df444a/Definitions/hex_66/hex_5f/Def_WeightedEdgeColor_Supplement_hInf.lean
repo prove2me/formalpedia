@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_66.hex_5f.Def_WeightedEdgeColor_Supplement_hInf
 -- name    : WeightedEdgeColor_Supplement_hInf
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T04:37:04.088195+00:00
 -- url     : https://prove2.me/theorems/665f287f-a2e7-413a-8170-71340d6bf59f
 -- title:

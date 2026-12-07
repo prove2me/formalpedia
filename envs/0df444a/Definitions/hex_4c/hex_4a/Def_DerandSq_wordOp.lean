@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4c.hex_4a.Def_DerandSq_wordOp
 -- name    : DerandSq_wordOp
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T05:56:43.306206+00:00
 -- url     : https://prove2.me/theorems/4c4a2788-deed-489c-bd11-2376c3bb6b30
 -- title:

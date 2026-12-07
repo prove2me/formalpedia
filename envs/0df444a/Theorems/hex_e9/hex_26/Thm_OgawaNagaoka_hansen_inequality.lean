@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_e9.hex_26.Thm_OgawaNagaoka_hansen_inequality
 -- name    : OgawaNagaoka.hansen_inequality
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T15:23:16.082991+00:00
 -- url     : https://prove2.me/theorems/e9260115-c4ef-4cf2-b04b-aff6811a716b
 -- title:

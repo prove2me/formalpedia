@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_09.Thm_GlobalTheory_T_weightedTrace_conjFrameToRealLie_loweringOperator
 -- name    : GlobalTheory.T.weightedTrace_conjFrameToRealLie_loweringOperator
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:23:23.228317+00:00
 -- url     : https://prove2.me/theorems/a5093aab-7890-5b5b-9dd5-50435ed778e7

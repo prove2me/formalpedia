@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ea.hex_11.Def_ForkJoinDelay_IsFJModel
 -- name    : ForkJoinDelay_IsFJModel
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:28:32.524588+00:00
 -- url     : https://prove2.me/theorems/ea1167ee-9b92-4fc1-918f-53f58b4beaf1
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e5.hex_98.Def_AgnHalfMem_AgnLearnsUnder
 -- name    : AgnHalfMem_AgnLearnsUnder
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T09:13:08.524684+00:00
 -- url     : https://prove2.me/theorems/e5986dd5-a72b-4435-96d1-0669149e6f53
 -- title:

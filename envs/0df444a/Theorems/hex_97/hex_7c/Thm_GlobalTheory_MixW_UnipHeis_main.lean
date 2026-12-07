@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_7c.Thm_GlobalTheory_MixW_UnipHeis_main
 -- name    : GlobalTheory.MixW.UnipHeis.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:41:46.835199+00:00
 -- url     : https://prove2.me/theorems/977ca053-c38c-54f5-b398-71c6ac0c197f

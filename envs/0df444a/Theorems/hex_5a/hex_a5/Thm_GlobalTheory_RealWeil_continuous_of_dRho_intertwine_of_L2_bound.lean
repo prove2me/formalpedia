@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_a5.Thm_GlobalTheory_RealWeil_continuous_of_dRho_intertwine_of_L2_bound
 -- name    : GlobalTheory.RealWeil.continuous_of_dRho_intertwine_of_L2_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:55:02.290485+00:00
 -- url     : https://prove2.me/theorems/5aa5512d-8c32-51ac-bebe-e33de1bf1e9d

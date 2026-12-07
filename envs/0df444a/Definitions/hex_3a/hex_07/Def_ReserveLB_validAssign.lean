@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3a.hex_07.Def_ReserveLB_validAssign
 -- name    : ReserveLB_validAssign
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:29:07.204864+00:00
 -- url     : https://prove2.me/theorems/3a074721-2244-4be7-b50c-9a1ad7b1f92b
 -- title:

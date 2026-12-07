@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_d3.Thm_GlobalTheory_SobClass_wordH_append
 -- name    : GlobalTheory.SobClass.wordH_append
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:02:32.418501+00:00
 -- url     : https://prove2.me/theorems/ced3829b-a0ed-5bb9-95b6-04caa6654a24

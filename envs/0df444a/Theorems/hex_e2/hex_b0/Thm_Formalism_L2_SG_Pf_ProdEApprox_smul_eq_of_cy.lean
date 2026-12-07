@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_b0.Thm_Formalism_L2_SG_Pf_ProdEApprox_smul_eq_of_cy
 -- name    : Formalism.L2.SG.Pf.ProdEApprox.smul_eq_of_cy
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:20:11.290437+00:00
 -- url     : https://prove2.me/theorems/e2b0bde4-fa73-5192-b038-03f7f3f54cc2

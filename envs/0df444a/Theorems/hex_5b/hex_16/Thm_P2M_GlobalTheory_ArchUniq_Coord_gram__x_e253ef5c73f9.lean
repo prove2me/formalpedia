@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_16.Thm_P2M_GlobalTheory_ArchUniq_Coord_gram__x_e253ef5c73f9
 -- name    : P2M_GlobalTheory_ArchUniq_Coord_gram__x_e253ef5c73f9
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:39:43.944825+00:00
 -- url     : https://prove2.me/theorems/5b164a0a-32fb-5890-a84f-f88a7c392df1

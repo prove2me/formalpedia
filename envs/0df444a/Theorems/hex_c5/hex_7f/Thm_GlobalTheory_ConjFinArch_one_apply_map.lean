@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_7f.Thm_GlobalTheory_ConjFinArch_one_apply_map
 -- name    : GlobalTheory.ConjFinArch.one_apply_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:29:08.830402+00:00
 -- url     : https://prove2.me/theorems/c57f6508-f239-5827-98dc-bade29381e9e

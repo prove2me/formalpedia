@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_21.hex_c8.Thm_PolyVoting_proposition_1
 -- name    : PolyVoting.proposition_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:50:09.44896+00:00
 -- url     : https://prove2.me/theorems/21c81747-c4e9-4a5b-a799-f6a09056441c
 -- title:

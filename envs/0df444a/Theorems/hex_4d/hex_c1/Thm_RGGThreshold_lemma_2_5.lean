@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_4d.hex_c1.Thm_RGGThreshold_lemma_2_5
 -- name    : RGGThreshold.lemma_2_5
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T17:59:57.712071+00:00
 -- url     : https://prove2.me/theorems/4dc1c270-ee07-4dc1-84e0-4fc369e91e68
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_49.hex_47.Def_WildeQIT_Compression_Supplement_quantumRegion
 -- name    : WildeQIT_Compression_Supplement_quantumRegion
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-27T04:05:23.007796+00:00
 -- url     : https://prove2.me/theorems/49478f07-7917-53ca-a98b-3641d1397eb3
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_75.hex_44.Def_AnchoredEP_Supplement_newtonBisect
 -- name    : AnchoredEP_Supplement_newtonBisect
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T07:05:51.783787+00:00
 -- url     : https://prove2.me/theorems/7544a841-a047-4025-a547-f137a9e8a779
 -- title:

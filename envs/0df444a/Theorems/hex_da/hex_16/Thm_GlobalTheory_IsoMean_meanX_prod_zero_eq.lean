@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_16.Thm_GlobalTheory_IsoMean_meanX_prod_zero_eq
 -- name    : GlobalTheory.IsoMean.meanX_prod_zero_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:41:45.465436+00:00
 -- url     : https://prove2.me/theorems/da16f77c-4db2-5c3b-b1b2-360aba8e141b

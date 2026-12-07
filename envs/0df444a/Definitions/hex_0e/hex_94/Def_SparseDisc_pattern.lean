@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0e.hex_94.Def_SparseDisc_pattern
 -- name    : SparseDisc_pattern
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:50:51.556188+00:00
 -- url     : https://prove2.me/theorems/0e944c98-5c81-48c2-8309-ad132bb4b182
 -- title:

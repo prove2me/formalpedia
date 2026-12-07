@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_9a.hex_9c.Thm_NadlerCLS_lemma_C_8
 -- name    : NadlerCLS.lemma_C_8
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T22:06:41.236792+00:00
 -- url     : https://prove2.me/theorems/9a9ce651-cee9-4bba-80f5-f22a2c83f44a
 -- title:

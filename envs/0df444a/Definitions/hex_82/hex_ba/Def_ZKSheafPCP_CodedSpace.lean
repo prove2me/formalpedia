@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_82.hex_ba.Def_ZKSheafPCP_CodedSpace
 -- name    : ZKSheafPCP_CodedSpace
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:09:39.53819+00:00
 -- url     : https://prove2.me/theorems/82ba4118-a0f3-4204-8b4f-d62bad90146a
 -- title:

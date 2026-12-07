@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9b.hex_3d.Def_CoupledLearning_Fprod
 -- name    : CoupledLearning_Fprod
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:38:09.836305+00:00
 -- url     : https://prove2.me/theorems/9b3dfd3f-2aee-476d-a379-d3884c9fa90b
 -- title:

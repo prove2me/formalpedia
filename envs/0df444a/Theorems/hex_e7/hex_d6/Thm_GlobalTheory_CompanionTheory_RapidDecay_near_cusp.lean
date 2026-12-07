@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_d6.Thm_GlobalTheory_CompanionTheory_RapidDecay_near_cusp
 -- name    : GlobalTheory.CompanionTheory.RapidDecay.near_cusp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-05T22:25:02.452496+00:00
 -- url     : https://prove2.me/theorems/e7d6a199-ac74-5f24-9345-9dc3d8b35a09

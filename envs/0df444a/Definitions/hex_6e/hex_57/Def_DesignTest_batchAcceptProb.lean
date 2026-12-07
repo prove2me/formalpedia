@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_6e.hex_57.Def_DesignTest_batchAcceptProb
 -- name    : DesignTest_batchAcceptProb
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-11T04:12:16.171324+00:00
 -- url     : https://prove2.me/theorems/6e5735fa-4fc5-4fc4-857d-016f929a5fed
 -- title:

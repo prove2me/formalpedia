@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_2c.hex_42.Def_InfHorizonVP_IsRegularAt
 -- name    : InfHorizonVP_IsRegularAt
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:17:19.143624+00:00
 -- url     : https://prove2.me/theorems/2c42f8bc-715d-45ab-9641-0855553de9bf
 -- title:

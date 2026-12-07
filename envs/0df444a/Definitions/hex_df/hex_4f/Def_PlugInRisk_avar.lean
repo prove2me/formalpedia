@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_df.hex_4f.Def_PlugInRisk_avar
 -- name    : PlugInRisk_avar
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:25:30.511044+00:00
 -- url     : https://prove2.me/theorems/df4fcd50-6f54-477f-97c4-c7246a797929
 -- title:

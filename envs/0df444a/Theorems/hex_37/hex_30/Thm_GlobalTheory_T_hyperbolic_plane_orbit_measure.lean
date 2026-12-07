@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_30.Thm_GlobalTheory_T_hyperbolic_plane_orbit_measure
 -- name    : GlobalTheory.T.hyperbolic_plane_orbit_measure
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T04:48:38.174549+00:00
 -- url     : https://prove2.me/theorems/37301d3b-72f4-5cb1-8df9-bc864b11cf99

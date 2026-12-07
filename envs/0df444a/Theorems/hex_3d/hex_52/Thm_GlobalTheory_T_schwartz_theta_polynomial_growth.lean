@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_52.Thm_GlobalTheory_T_schwartz_theta_polynomial_growth
 -- name    : GlobalTheory.T.schwartz_theta_polynomial_growth
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T07:19:55.234089+00:00
 -- url     : https://prove2.me/theorems/3d521cab-8fbb-5e17-abeb-544eec18e9bc

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_53.hex_68.Thm_DynTradeFinance_proposition_1
 -- name    : DynTradeFinance.proposition_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:21:57.799566+00:00
 -- url     : https://prove2.me/theorems/53685ed9-1ce3-446a-9003-a8cfbb4a665d
 -- title:

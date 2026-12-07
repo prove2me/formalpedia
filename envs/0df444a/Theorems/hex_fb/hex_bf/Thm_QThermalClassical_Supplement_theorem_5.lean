@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_fb.hex_bf.Thm_QThermalClassical_Supplement_theorem_5
 -- name    : QThermalClassical.Supplement.theorem_5
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T03:41:06.703384+00:00
 -- url     : https://prove2.me/theorems/fbbfc2e6-d3a9-4728-ab78-118ac7e17266
 -- title:

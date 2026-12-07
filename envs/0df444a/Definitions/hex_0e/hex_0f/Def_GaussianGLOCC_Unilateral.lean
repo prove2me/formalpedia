@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0e.hex_0f.Def_GaussianGLOCC_Unilateral
 -- name    : GaussianGLOCC_Unilateral
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T15:23:43.098494+00:00
 -- url     : https://prove2.me/theorems/0e0fc7de-aa71-4f17-89eb-b06d43423886
 -- title:

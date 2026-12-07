@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ce.hex_d7.Thm_OceanPlastic_corollary_1a
 -- name    : OceanPlastic.corollary_1a
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:52:35.771943+00:00
 -- url     : https://prove2.me/theorems/ced7d7b5-b387-4bd4-82c0-898d427b080c
 -- title:

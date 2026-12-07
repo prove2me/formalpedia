@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_72.hex_d6.Thm_JinMaoSubsetSum_lemma_3_2_dilation_count
 -- name    : JinMaoSubsetSum.lemma_3_2_dilation_count
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T10:39:13.673397+00:00
 -- url     : https://prove2.me/theorems/72d60394-9a1d-4322-a66a-fd3f0b5c1f36
 -- title:

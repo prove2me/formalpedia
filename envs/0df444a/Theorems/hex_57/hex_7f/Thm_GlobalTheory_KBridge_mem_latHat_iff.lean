@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_7f.Thm_GlobalTheory_KBridge_mem_latHat_iff
 -- name    : GlobalTheory.KBridge.mem_latHat_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T00:43:15.710233+00:00
 -- url     : https://prove2.me/theorems/577f20dc-4e4c-537b-96ca-19edb92b8790

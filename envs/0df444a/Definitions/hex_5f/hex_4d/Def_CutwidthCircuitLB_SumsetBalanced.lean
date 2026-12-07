@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5f.hex_4d.Def_CutwidthCircuitLB_SumsetBalanced
 -- name    : CutwidthCircuitLB_SumsetBalanced
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T07:24:27.050572+00:00
 -- url     : https://prove2.me/theorems/5f4d8837-8726-4730-9370-ff1f8359c538
 -- title:

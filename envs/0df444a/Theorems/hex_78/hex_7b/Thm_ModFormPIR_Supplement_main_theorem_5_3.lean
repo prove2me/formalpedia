@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_78.hex_7b.Thm_ModFormPIR_Supplement_main_theorem_5_3
 -- name    : ModFormPIR.Supplement.main_theorem_5_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T06:48:18.10169+00:00
 -- url     : https://prove2.me/theorems/787b2830-b60d-418f-a467-f48d1565911c
 -- title:

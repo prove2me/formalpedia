@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_67.Thm_GlobalTheory_SiegelCov_chi_adele
 -- name    : GlobalTheory.SiegelCov.chi_adele
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:58:59.860794+00:00
 -- url     : https://prove2.me/theorems/2c67e50e-d603-5ca2-a5e0-35130612dd9c

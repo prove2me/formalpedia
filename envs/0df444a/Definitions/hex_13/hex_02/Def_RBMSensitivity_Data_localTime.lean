@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_13.hex_02.Def_RBMSensitivity_Data_localTime
 -- name    : RBMSensitivity_Data_localTime
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:31:35.617994+00:00
 -- url     : https://prove2.me/theorems/13024a03-9761-42e3-b149-74d735303392
 -- title:

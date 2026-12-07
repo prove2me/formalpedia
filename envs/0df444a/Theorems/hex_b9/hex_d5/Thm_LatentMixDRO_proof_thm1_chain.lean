@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_b9.hex_d5.Thm_LatentMixDRO_proof_thm1_chain
 -- name    : LatentMixDRO.proof_thm1_chain
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:26:59.11384+00:00
 -- url     : https://prove2.me/theorems/b9d5934b-501d-4edf-95d7-b42eea89da4e
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_88.hex_d4.Def_DIObliviousTransfer_protocol12
 -- name    : DIObliviousTransfer_protocol12
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-11T09:14:40.005236+00:00
 -- url     : https://prove2.me/theorems/88d4c416-b0ca-439e-804e-c986e8387f43
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_bf.hex_58.Def_SublinearSteiner_FinMetric
 -- name    : SublinearSteiner_FinMetric
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:39:20.241949+00:00
 -- url     : https://prove2.me/theorems/bf58abbb-e521-4778-b774-fdf2d0adc22b
 -- title:

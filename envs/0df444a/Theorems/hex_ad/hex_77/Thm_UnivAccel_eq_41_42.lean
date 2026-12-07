@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ad.hex_77.Thm_UnivAccel_eq_41_42
 -- name    : UnivAccel.eq_41_42
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:19:53.625894+00:00
 -- url     : https://prove2.me/theorems/ad7762ed-fa32-40c7-80d7-9faba222e23a
 -- title:

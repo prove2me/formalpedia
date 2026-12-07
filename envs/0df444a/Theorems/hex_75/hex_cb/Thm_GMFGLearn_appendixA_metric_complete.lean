@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_75.hex_cb.Thm_GMFGLearn_appendixA_metric_complete
 -- name    : GMFGLearn.appendixA_metric_complete
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T18:54:27.711032+00:00
 -- url     : https://prove2.me/theorems/75cb9ad9-bf79-40ac-a1e7-6497553106ed
 -- title:

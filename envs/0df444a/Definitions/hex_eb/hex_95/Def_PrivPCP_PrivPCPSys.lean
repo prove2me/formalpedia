@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_eb.hex_95.Def_PrivPCP_PrivPCPSys
 -- name    : PrivPCP_PrivPCPSys
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T21:44:16.111724+00:00
 -- url     : https://prove2.me/theorems/eb959800-bfe8-4d71-b21e-dc401c3e865c
 -- title:

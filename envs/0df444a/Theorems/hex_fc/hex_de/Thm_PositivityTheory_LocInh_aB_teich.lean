@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_de.Thm_PositivityTheory_LocInh_aB_teich
 -- name    : PositivityTheory.LocInh.aB_teich
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T03:51:25.942688+00:00
 -- url     : https://prove2.me/theorems/fcde41d4-eaf4-5430-a371-f19c5caaa923

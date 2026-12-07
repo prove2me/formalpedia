@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_ef.Thm_UpperTheory_ConvolutionTheory_R2_M_lintegral_unipotent_quotient_right_invariant
 -- name    : UpperTheory.ConvolutionTheory.R2.M.lintegral_unipotent_quotient_right_invariant
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:18:31.898724+00:00
 -- url     : https://prove2.me/theorems/0befefad-3421-5b13-a793-0f6c0a42688b

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_6d.hex_de.Def_AffDisp4n_Acyclic
 -- name    : AffDisp4n_Acyclic
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T07:56:10.616681+00:00
 -- url     : https://prove2.me/theorems/6ddeee3f-eb0e-4ecf-a4d6-8b0f480fdd1f
 -- title:

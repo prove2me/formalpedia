@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d6.hex_ad.Def_CombOpt_HeldKarp_Graph_IsOneTree
 -- name    : CombOpt_HeldKarp_Graph_IsOneTree
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:11:43.06881+00:00
 -- url     : https://prove2.me/theorems/d6ad3643-aac7-499d-adb6-65fcd03acf90
 -- title:

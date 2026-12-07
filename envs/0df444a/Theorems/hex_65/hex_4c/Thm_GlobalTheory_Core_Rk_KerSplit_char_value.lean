@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_4c.Thm_GlobalTheory_Core_Rk_KerSplit_char_value
 -- name    : GlobalTheory.Core.Rk.KerSplit.char_value
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-05T22:25:53.378885+00:00
 -- url     : https://prove2.me/theorems/654c0ace-bf17-515f-a20e-a1106f92f34c

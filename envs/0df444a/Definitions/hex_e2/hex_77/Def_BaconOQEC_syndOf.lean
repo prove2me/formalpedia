@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e2.hex_77.Def_BaconOQEC_syndOf
 -- name    : BaconOQEC_syndOf
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:24:52.676636+00:00
 -- url     : https://prove2.me/theorems/e27719f2-1828-4090-9cc4-70628b8adeca
 -- title:

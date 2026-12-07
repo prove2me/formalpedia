@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7f.hex_7d.Def_ExactModKL_exactModulus
 -- name    : ExactModKL_exactModulus
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T07:56:53.348746+00:00
 -- url     : https://prove2.me/theorems/7f7d3cc5-b45b-48e3-a154-707e0ae0c9a7
 -- title:

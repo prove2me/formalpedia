@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3b.hex_42.Def_WildeQIT_QMemory_postMeasState
 -- name    : WildeQIT_QMemory_postMeasState
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T17:56:33.438401+00:00
 -- url     : https://prove2.me/theorems/3b42f307-1d64-4364-836e-83c452ea458d
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_aa.hex_2c.Thm_WildeQIT_QErasure_proposition_24_7_1
 -- name    : WildeQIT.QErasure.proposition_24_7_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T18:40:47.155984+00:00
 -- url     : https://prove2.me/theorems/aa2c51a1-dcfe-45be-99cb-df7e7ae44f7e
 -- title:

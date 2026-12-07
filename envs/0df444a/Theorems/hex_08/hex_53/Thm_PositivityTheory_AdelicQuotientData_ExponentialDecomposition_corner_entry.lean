@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_53.Thm_PositivityTheory_AdelicQuotientData_ExponentialDecomposition_corner_entry
 -- name    : PositivityTheory.AdelicQuotientData.ExponentialDecomposition.corner_entry
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:25:36.00698+00:00
 -- url     : https://prove2.me/theorems/0853cdad-f410-5a54-b1e3-c916282ef118

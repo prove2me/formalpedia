@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_82.hex_ed.Thm_GL2QFT_table_2_completeness
 -- name    : GL2QFT.table_2_completeness
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:19:01.256801+00:00
 -- url     : https://prove2.me/theorems/82ed535a-3e54-41f4-9d5c-737a30e01358
 -- title:

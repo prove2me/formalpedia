@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_15.hex_97.Def_StableCount_Member
 -- name    : StableCount_Member
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:48:55.60006+00:00
 -- url     : https://prove2.me/theorems/1597da80-7d5f-4b74-ab16-6cbcd132d8d2
 -- title:

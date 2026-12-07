@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ea.hex_8f.Thm_DRORSEquiv_rsValue_antitone
 -- name    : DRORSEquiv.rsValue_antitone
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T13:37:57.711328+00:00
 -- url     : https://prove2.me/theorems/ea8f61b1-749e-4ca7-ab0e-2626e07a7bb4
 -- title:

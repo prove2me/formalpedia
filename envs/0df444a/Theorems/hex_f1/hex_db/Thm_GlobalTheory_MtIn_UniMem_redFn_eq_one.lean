@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_db.Thm_GlobalTheory_MtIn_UniMem_redFn_eq_one
 -- name    : GlobalTheory.MtIn.UniMem.redFn_eq_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:48:59.066994+00:00
 -- url     : https://prove2.me/theorems/f1db214a-6b3c-5887-8375-704fb1559699

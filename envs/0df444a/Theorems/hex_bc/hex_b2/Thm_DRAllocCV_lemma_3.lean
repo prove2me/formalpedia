@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_bc.hex_b2.Thm_DRAllocCV_lemma_3
 -- name    : DRAllocCV.lemma_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:13:41.640779+00:00
 -- url     : https://prove2.me/theorems/bcb2f251-528f-4bd3-8873-d1867ae69824
 -- title:

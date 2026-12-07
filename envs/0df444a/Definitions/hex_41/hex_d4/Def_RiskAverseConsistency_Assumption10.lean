@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_41.hex_d4.Def_RiskAverseConsistency_Assumption10
 -- name    : RiskAverseConsistency_Assumption10
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:22:33.311897+00:00
 -- url     : https://prove2.me/theorems/41d4a37e-2b9f-4150-abd5-c86f54389d04
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_db.Thm_PositivityTheory_ThKW_PhaseFourierInjectivity_integrable
 -- name    : PositivityTheory.ThKW.PhaseFourierInjectivity.integrable
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T07:47:45.953484+00:00
 -- url     : https://prove2.me/theorems/08dbf2b7-c762-5f8e-9bfd-df601af97ac2

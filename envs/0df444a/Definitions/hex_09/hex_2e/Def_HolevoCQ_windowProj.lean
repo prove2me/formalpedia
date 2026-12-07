@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_09.hex_2e.Def_HolevoCQ_windowProj
 -- name    : HolevoCQ_windowProj
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T03:14:42.526333+00:00
 -- url     : https://prove2.me/theorems/092efc4d-f188-4183-ac73-8f4a0c53c622
 -- title:

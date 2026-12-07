@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_12.hex_59.Thm_KMeansTaper_Supplement_theorem_4_2
 -- name    : KMeansTaper.Supplement.theorem_4_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-18T06:30:26.462812+00:00
 -- url     : https://prove2.me/theorems/1259742e-476e-496e-be74-439ee302f2ba
 -- title:

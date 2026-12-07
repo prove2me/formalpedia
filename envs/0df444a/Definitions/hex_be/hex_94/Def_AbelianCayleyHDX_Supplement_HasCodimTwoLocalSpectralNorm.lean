@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_be.hex_94.Def_AbelianCayleyHDX_Supplement_HasCodimTwoLocalSpectralNorm
 -- name    : AbelianCayleyHDX_Supplement_HasCodimTwoLocalSpectralNorm
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T10:04:39.781266+00:00
 -- url     : https://prove2.me/theorems/be945d34-2b0e-49b0-aaf6-099fdaf07dd6
 -- title:

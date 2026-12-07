@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_7d.hex_2b.Thm_KramerSaglam_lemma_3_4
 -- name    : KramerSaglam.lemma_3_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:06:12.894209+00:00
 -- url     : https://prove2.me/theorems/7d2b5446-da94-4550-843f-305d4018260f
 -- title:

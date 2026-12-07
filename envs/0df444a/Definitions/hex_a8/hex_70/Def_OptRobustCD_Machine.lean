@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a8.hex_70.Def_OptRobustCD_Machine
 -- name    : OptRobustCD_Machine
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T23:49:58.880898+00:00
 -- url     : https://prove2.me/theorems/a870ce41-1745-4d7c-a683-2e36592332fa
 -- title:

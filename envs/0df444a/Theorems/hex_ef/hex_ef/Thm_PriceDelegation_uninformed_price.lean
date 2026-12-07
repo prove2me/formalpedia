@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ef.hex_ef.Thm_PriceDelegation_uninformed_price
 -- name    : PriceDelegation.uninformed_price
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T07:50:37.722656+00:00
 -- url     : https://prove2.me/theorems/efef8035-e2b8-47a6-bf8a-48485aa37e0d
 -- title:

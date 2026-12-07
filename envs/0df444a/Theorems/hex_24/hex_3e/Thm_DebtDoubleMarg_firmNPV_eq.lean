@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_24.hex_3e.Thm_DebtDoubleMarg_firmNPV_eq
 -- name    : DebtDoubleMarg.firmNPV_eq
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:40:51.105912+00:00
 -- url     : https://prove2.me/theorems/243e6f69-4217-4e45-b7f4-a34506347cc6
 -- title:

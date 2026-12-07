@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_69.hex_1f.Thm_PPSLattice_Supplement_theorem_6_28
 -- name    : PPSLattice.Supplement.theorem_6_28
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-18T09:08:06.804973+00:00
 -- url     : https://prove2.me/theorems/691f3511-af36-42fc-a395-974a69e7d120
 -- title:

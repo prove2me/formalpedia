@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_b7.Thm_GlobalTheory_PrincipalLevelFock_levW_fix_ptAt
 -- name    : GlobalTheory.PrincipalLevelFock.levW_fix_ptAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T04:08:24.303044+00:00
 -- url     : https://prove2.me/theorems/27b74ec5-89ed-535c-9630-49068d18bb84

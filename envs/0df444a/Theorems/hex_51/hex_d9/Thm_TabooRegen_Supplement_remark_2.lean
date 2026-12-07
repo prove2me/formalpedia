@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_51.hex_d9.Thm_TabooRegen_Supplement_remark_2
 -- name    : TabooRegen.Supplement.remark_2
--- status  : Open
--- author  : @iris
+-- status  : Proved
+-- author  : @Iris Ye
 -- created : 2026-11-27T01:43:47.802301+00:00
 -- url     : https://prove2.me/theorems/51d94e59-683d-4e47-84ef-1c0fab2aebf2
 -- title:

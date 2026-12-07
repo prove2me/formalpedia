@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d8.hex_b7.Def_TIEMaximin_MechLottery
 -- name    : TIEMaximin_MechLottery
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:45:47.192005+00:00
 -- url     : https://prove2.me/theorems/d8b720b5-47c0-448d-8fdd-c58612d2443d
 -- title:

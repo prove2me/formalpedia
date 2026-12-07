@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_e6.hex_24.Thm_FuchsVdGraaf_proposition_5_45
 -- name    : FuchsVdGraaf.proposition_5_45
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T03:16:07.674184+00:00
 -- url     : https://prove2.me/theorems/e624eee0-d265-409e-bd33-9a5bb50c3a3e
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_54.hex_8f.Thm_PlanarDFVSKernel_lemma_5_4
 -- name    : PlanarDFVSKernel.lemma_5_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:37:54.603683+00:00
 -- url     : https://prove2.me/theorems/548f9c66-434f-4225-b1d1-7fbe512d20e9
 -- title:

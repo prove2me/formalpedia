@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_3f.Thm_GlobalTheory_ThetaDer_thO_pure_deriv
 -- name    : GlobalTheory.ThetaDer.thO_pure_deriv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T07:46:31.21748+00:00
 -- url     : https://prove2.me/theorems/4c3f8fcc-479b-5714-a5e3-6d32bf0e5108

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_29.hex_ce.Thm_DirTeleMC_lemma_4_2
 -- name    : DirTeleMC.lemma_4_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T11:31:14.024493+00:00
 -- url     : https://prove2.me/theorems/29ce7b3f-96c1-4a2a-9e7d-a9aa1fcb01f9
 -- title:

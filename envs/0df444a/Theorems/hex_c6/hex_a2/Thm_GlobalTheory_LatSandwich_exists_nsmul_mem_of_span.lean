@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_a2.Thm_GlobalTheory_LatSandwich_exists_nsmul_mem_of_span
 -- name    : GlobalTheory.LatSandwich.exists_nsmul_mem_of_span
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-05T23:06:02.899641+00:00
 -- url     : https://prove2.me/theorems/c6a2573b-85a7-5722-bf59-5328aaace8a9

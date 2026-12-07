@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_90.hex_6d.Def_BoundEntGauss_opC
 -- name    : BoundEntGauss_opC
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:48:07.290522+00:00
 -- url     : https://prove2.me/theorems/906d4dbf-d19b-49dc-9a47-f5cf718fdb90
 -- title:

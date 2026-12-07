@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b9.hex_42.Def_ResultantVNP_gridSide
 -- name    : ResultantVNP_gridSide
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T22:24:56.844375+00:00
 -- url     : https://prove2.me/theorems/b942ffca-63b1-4be8-90d2-adf3c2478c06
 -- title:

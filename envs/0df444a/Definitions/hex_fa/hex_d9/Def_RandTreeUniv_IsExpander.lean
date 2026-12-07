@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_fa.hex_d9.Def_RandTreeUniv_IsExpander
 -- name    : RandTreeUniv_IsExpander
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T23:11:08.074379+00:00
 -- url     : https://prove2.me/theorems/fad912f9-2ef9-468a-bd6b-a1ead481c5e8
 -- title:

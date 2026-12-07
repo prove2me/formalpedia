@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_54.hex_f4.Thm_GenExactSched_theorem_4
 -- name    : GenExactSched.theorem_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:45:55.644429+00:00
 -- url     : https://prove2.me/theorems/54f47777-f757-4108-a132-68a116c1097e
 -- title:

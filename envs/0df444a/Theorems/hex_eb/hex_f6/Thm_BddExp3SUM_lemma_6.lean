@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_eb.hex_f6.Thm_BddExp3SUM_lemma_6
 -- name    : BddExp3SUM.lemma_6
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T11:01:07.390409+00:00
 -- url     : https://prove2.me/theorems/ebf6fe3d-08fb-48b5-aa37-b224f399c80f
 -- title:

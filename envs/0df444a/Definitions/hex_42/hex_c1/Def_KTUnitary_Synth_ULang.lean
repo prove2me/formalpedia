@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_42.hex_c1.Def_KTUnitary_Synth_ULang
 -- name    : KTUnitary_Synth_ULang
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T03:27:31.016097+00:00
 -- url     : https://prove2.me/theorems/42c1f8a6-4940-4112-9280-667cce75e887
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c5.hex_de.Thm_ImpatientQPTAS_first_move
 -- name    : ImpatientQPTAS.first_move
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T21:01:45.478916+00:00
 -- url     : https://prove2.me/theorems/c5de8dc2-fdd9-431e-9dcb-c0d91e02ec7a
 -- title:

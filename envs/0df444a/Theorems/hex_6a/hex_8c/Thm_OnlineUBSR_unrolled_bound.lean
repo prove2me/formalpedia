@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_6a.hex_8c.Thm_OnlineUBSR_unrolled_bound
 -- name    : OnlineUBSR.unrolled_bound
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:20:26.40999+00:00
 -- url     : https://prove2.me/theorems/6a8c7a8c-76b1-47a3-99bb-baa59fc5711d
 -- title:

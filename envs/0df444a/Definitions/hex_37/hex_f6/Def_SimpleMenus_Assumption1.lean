@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_37.hex_f6.Def_SimpleMenus_Assumption1
 -- name    : SimpleMenus_Assumption1
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T13:36:45.279447+00:00
 -- url     : https://prove2.me/theorems/37f6b9b3-3d69-4f67-b281-d5eb9ac57b0a
 -- title:

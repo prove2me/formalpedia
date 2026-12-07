@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_59.hex_c3.Def_TemporalAgg_Supplement_prwState
 -- name    : TemporalAgg_Supplement_prwState
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T06:17:56.577285+00:00
 -- url     : https://prove2.me/theorems/59c3dc5b-c8fc-4932-8f77-18c83d7ac091
 -- title:

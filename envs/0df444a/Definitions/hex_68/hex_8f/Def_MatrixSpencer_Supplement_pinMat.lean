@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_68.hex_8f.Def_MatrixSpencer_Supplement_pinMat
 -- name    : MatrixSpencer_Supplement_pinMat
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T19:29:10.750177+00:00
 -- url     : https://prove2.me/theorems/688f67e0-87c7-4018-896d-6bf924868251
 -- title:

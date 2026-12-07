@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_58.hex_a1.Def_RevRedSAT_FiniteAlphabets
 -- name    : RevRedSAT_FiniteAlphabets
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T04:45:31.878421+00:00
 -- url     : https://prove2.me/theorems/58a1a437-167e-4613-9dab-0a1f244938e4
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_93.hex_f9.Thm_CtxSearchTSR_remark_2_3
 -- name    : CtxSearchTSR.remark_2_3
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:35:08.070421+00:00
 -- url     : https://prove2.me/theorems/93f9cff3-cab1-4b78-bbe8-4a0bf6d9a302
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_b1.hex_29.Thm_GradedReserve_convexity_c_concavity_g
 -- name    : GradedReserve.convexity_c_concavity_g
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:35:22.606006+00:00
 -- url     : https://prove2.me/theorems/b129a75d-c51b-492c-8748-a42a4a1ecf37
 -- title:

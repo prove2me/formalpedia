@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_bd.hex_78.Def_RandOrderCSP_compPartition
 -- name    : RandOrderCSP_compPartition
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:07:07.551354+00:00
 -- url     : https://prove2.me/theorems/bd781f28-1e0c-4143-87cd-598178a3df06
 -- title:

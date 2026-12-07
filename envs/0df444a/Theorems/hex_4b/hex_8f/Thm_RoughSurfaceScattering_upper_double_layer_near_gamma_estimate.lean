@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_8f.Thm_RoughSurfaceScattering_upper_double_layer_near_gamma_estimate
 -- name    : RoughSurfaceScattering.upper_double_layer_near_gamma_estimate
--- status  : Open
+-- status  : Proved
 -- author  : @もち
 -- created : 2026-12-04T11:48:35.342702+00:00
 -- url     : https://prove2.me/theorems/4b8f7ca8-9846-52a0-b6b4-7a099261c0f6

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3c.hex_b1.Def_CtxSearchTSR_Supplement_Algorithm3
 -- name    : CtxSearchTSR_Supplement_Algorithm3
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T04:21:41.613349+00:00
 -- url     : https://prove2.me/theorems/3cb1cfb4-271c-417c-8b5f-fc70cd374bf6
 -- title:

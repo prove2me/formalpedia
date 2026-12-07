@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_13.hex_bd.Def_CompDesignBFM_Supplement_worstEqValue
 -- name    : CompDesignBFM_Supplement_worstEqValue
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T21:05:34.809765+00:00
 -- url     : https://prove2.me/theorems/13bde316-a4db-4bfa-9eec-61b8b6bbfae5
 -- title:

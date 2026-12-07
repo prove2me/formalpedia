@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_00.hex_5e.Thm_CompNonlocal_Supplement_theorem_11_impossibility_independent_questions
 -- name    : CompNonlocal.Supplement.theorem_11_impossibility_independent_questions
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T06:16:05.86721+00:00
 -- url     : https://prove2.me/theorems/005e1bca-9802-4795-b716-66d0305b6ec3
 -- title:

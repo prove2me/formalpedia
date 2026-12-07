@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_4f.Thm_GlobalTheory_LineDerSum_hasDerivAt_diag
 -- name    : GlobalTheory.LineDerSum.hasDerivAt_diag
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:44:21.935287+00:00
 -- url     : https://prove2.me/theorems/164f26f3-0102-51d6-9ff8-f38460b02194

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a1.hex_67.Def_LocalSweepFT_failProb
 -- name    : LocalSweepFT_failProb
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-11T08:44:44.849275+00:00
 -- url     : https://prove2.me/theorems/a1679da8-e0f1-45d8-a236-450560418c3f
 -- title:

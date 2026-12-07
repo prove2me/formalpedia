@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_7a.Thm_GlobalTheory_ThK_UnipDom_exists_haar_fundamentalDomain_one
 -- name    : GlobalTheory.ThK.UnipDom.exists_haar_fundamentalDomain_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:14:27.439208+00:00
 -- url     : https://prove2.me/theorems/a57a210c-9ff5-5207-b93d-43ba05ae0f7a

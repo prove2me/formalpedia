@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_59.hex_44.Def_RiskAverseConsistency_IsCaratheodoryOn
 -- name    : RiskAverseConsistency_IsCaratheodoryOn
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:21:24.218669+00:00
 -- url     : https://prove2.me/theorems/59441bf6-af37-40f0-b881-36b226bcfa74
 -- title:

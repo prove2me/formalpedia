@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_29.hex_8e.Thm_CosDensity_Supplement_theorem_4_2
 -- name    : CosDensity.Supplement.theorem_4_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-17T03:18:22.165211+00:00
 -- url     : https://prove2.me/theorems/298e87b9-d810-4ed8-9fda-0f752448be57
 -- title:

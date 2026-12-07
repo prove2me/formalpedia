@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f9.hex_37.Def_QuantumPRC_OCirc
 -- name    : QuantumPRC_OCirc
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T11:34:22.622072+00:00
 -- url     : https://prove2.me/theorems/f93720c4-8016-4c1c-bc01-794a44713d94
 -- title:

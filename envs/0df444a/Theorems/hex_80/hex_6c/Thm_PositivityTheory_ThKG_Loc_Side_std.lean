@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_6c.Thm_PositivityTheory_ThKG_Loc_Side_std
 -- name    : PositivityTheory.ThKG.Loc.Side.std
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T03:29:34.991331+00:00
 -- url     : https://prove2.me/theorems/806c93d2-6630-5f0c-9de0-84e92e0118cd

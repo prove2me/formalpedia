@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ec.hex_a3.Thm_VAS5Reach_lemma_3_2
 -- name    : VAS5Reach.lemma_3_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T22:29:31.854306+00:00
 -- url     : https://prove2.me/theorems/eca319dc-5e90-443b-adaf-5d539a21fc95
 -- title:

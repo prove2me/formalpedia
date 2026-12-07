@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_53.Thm_GlobalTheory_KerCommon_finIdx_of_adm
 -- name    : GlobalTheory.KerCommon.finIdx_of_adm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:40:26.763401+00:00
 -- url     : https://prove2.me/theorems/6853b11e-8d48-5506-86dc-de51be4f4726

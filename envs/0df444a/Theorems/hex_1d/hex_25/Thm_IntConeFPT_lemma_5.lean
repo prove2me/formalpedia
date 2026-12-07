@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_1d.hex_25.Thm_IntConeFPT_lemma_5
 -- name    : IntConeFPT.lemma_5
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T00:44:00.862718+00:00
 -- url     : https://prove2.me/theorems/1d253eb9-bf6a-4342-9219-c48493a2e35c
 -- title:

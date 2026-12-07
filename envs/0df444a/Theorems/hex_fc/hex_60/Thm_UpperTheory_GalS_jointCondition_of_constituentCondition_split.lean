@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_60.Thm_UpperTheory_GalS_jointCondition_of_constituentCondition_split
 -- name    : UpperTheory.GalS.jointCondition_of_constituentCondition_split
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:19:32.020293+00:00
 -- url     : https://prove2.me/theorems/fc603494-6e5f-5d59-a317-f561b74d92b0

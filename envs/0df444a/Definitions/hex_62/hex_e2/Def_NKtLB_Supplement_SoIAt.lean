@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_62.hex_e2.Def_NKtLB_Supplement_SoIAt
 -- name    : NKtLB_Supplement_SoIAt
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T05:23:20.060208+00:00
 -- url     : https://prove2.me/theorems/62e23e2a-4d02-43a8-9999-5e141aa217ca
 -- title:

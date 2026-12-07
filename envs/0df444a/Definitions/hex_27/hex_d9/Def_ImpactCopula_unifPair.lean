@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_27.hex_d9.Def_ImpactCopula_unifPair
 -- name    : ImpactCopula_unifPair
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:53:04.480829+00:00
 -- url     : https://prove2.me/theorems/27d91387-4d7f-48ce-bf5e-ea3c6dcd8e92
 -- title:

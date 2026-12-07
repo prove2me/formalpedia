@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_79.hex_95.Def_PairwiseRealize_Bundles
 -- name    : PairwiseRealize_Bundles
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:55:39.425819+00:00
 -- url     : https://prove2.me/theorems/79957464-4b98-45ef-ac3e-1a712234d3e1
 -- title:

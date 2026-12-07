@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_8b.Thm_GlobalTheory_T_moves_to_determines_unipotent_factorisation
 -- name    : GlobalTheory.T.moves_to_determines_unipotent_factorisation
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-05T19:13:18.758015+00:00
 -- url     : https://prove2.me/theorems/018b47f0-2306-5703-b081-43fef20928cb

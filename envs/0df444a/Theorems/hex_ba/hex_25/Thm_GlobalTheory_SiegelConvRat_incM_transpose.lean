@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_25.Thm_GlobalTheory_SiegelConvRat_incM_transpose
 -- name    : GlobalTheory.SiegelConvRat.incM_transpose
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:13:41.874406+00:00
 -- url     : https://prove2.me/theorems/ba25607a-c0f6-59df-9f80-20cb384aab06

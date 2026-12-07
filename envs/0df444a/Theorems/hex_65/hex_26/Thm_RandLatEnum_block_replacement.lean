@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_65.hex_26.Thm_RandLatEnum_block_replacement
 -- name    : RandLatEnum.block_replacement
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T23:15:45.588448+00:00
 -- url     : https://prove2.me/theorems/65261fef-4d63-48a2-be88-50f5e9589132
 -- title:

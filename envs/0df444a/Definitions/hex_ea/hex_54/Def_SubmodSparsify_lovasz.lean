@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ea.hex_54.Def_SubmodSparsify_lovasz
 -- name    : SubmodSparsify_lovasz
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:21:36.753925+00:00
 -- url     : https://prove2.me/theorems/ea546167-271e-4805-9479-cdc018c31ca4
 -- title:

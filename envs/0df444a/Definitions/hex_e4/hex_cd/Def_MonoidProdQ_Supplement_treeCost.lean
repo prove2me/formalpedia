@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e4.hex_cd.Def_MonoidProdQ_Supplement_treeCost
 -- name    : MonoidProdQ_Supplement_treeCost
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T11:12:21.975413+00:00
 -- url     : https://prove2.me/theorems/e4cd61c2-99ee-4264-8863-ff1b64d24a8e
 -- title:

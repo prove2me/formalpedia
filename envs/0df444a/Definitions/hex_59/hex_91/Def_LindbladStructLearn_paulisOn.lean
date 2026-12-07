@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_59.hex_91.Def_LindbladStructLearn_paulisOn
 -- name    : LindbladStructLearn_paulisOn
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T21:46:52.463992+00:00
 -- url     : https://prove2.me/theorems/5991ecea-26c8-41db-88f4-5625955f0e8d
 -- title:

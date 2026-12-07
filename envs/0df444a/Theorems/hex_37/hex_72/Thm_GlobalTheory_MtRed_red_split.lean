@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_72.Thm_GlobalTheory_MtRed_red_split
 -- name    : GlobalTheory.MtRed.red_split
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-05T20:46:51.032882+00:00
 -- url     : https://prove2.me/theorems/37723793-06de-5a97-8930-f1d218d3df41

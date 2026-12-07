@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_48.hex_08.Def_TechBreakthrough_Model_stopRegion
 -- name    : TechBreakthrough_Model_stopRegion
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:33:22.56198+00:00
 -- url     : https://prove2.me/theorems/480801dc-9b3d-4722-86a6-0b2a58fec761
 -- title:

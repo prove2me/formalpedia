@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4d.hex_60.Def_XOSMax_OracleProg
 -- name    : XOSMax_OracleProg
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:23:43.585991+00:00
 -- url     : https://prove2.me/theorems/4d608953-70fa-4c92-a62d-d48e2bbbc248
 -- title:

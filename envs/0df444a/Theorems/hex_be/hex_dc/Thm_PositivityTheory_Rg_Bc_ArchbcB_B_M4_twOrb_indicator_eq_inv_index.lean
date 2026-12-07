@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_dc.Thm_PositivityTheory_Rg_Bc_ArchbcB_B_M4_twOrb_indicator_eq_inv_index
 -- name    : PositivityTheory.Rg.Bc.ArchbcB.B.M4.twOrb_indicator_eq_inv_index
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-05T19:14:06.116172+00:00
 -- url     : https://prove2.me/theorems/bedc8327-cdf4-5c2b-9b33-8edb3067ab22

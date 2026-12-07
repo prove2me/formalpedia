@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_15.hex_43.Def_BeyondDS_Prog
 -- name    : BeyondDS_Prog
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:07:55.317198+00:00
 -- url     : https://prove2.me/theorems/1543c33a-9c20-4faf-96d5-483e5adf5ce2
 -- title:

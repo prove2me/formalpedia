@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_71.hex_7c.Def_PRUPermLayer_pcEnsemble
 -- name    : PRUPermLayer_pcEnsemble
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T07:26:48.821116+00:00
 -- url     : https://prove2.me/theorems/717cc453-2bc6-48db-b555-c679b3420e1e
 -- title:

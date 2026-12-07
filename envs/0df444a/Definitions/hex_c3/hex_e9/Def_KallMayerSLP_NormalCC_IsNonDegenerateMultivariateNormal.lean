@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c3.hex_e9.Def_KallMayerSLP_NormalCC_IsNonDegenerateMultivariateNormal
 -- name    : KallMayerSLP_NormalCC_IsNonDegenerateMultivariateNormal
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:10:05.633109+00:00
 -- url     : https://prove2.me/theorems/c3e98539-e017-4bf6-9d51-239ccfe713fb
 -- title:

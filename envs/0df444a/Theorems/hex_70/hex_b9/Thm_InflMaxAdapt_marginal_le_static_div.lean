@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_70.hex_b9.Thm_InflMaxAdapt_marginal_le_static_div
 -- name    : InflMaxAdapt.marginal_le_static_div
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T16:37:21.859914+00:00
 -- url     : https://prove2.me/theorems/70b95136-15f9-4aff-b7d7-eb5bf4a2758b
 -- title:

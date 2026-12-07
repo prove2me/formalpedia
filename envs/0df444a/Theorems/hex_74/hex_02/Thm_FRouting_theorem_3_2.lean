@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_74.hex_02.Thm_FRouting_theorem_3_2
 -- name    : FRouting.theorem_3_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T11:09:11.648378+00:00
 -- url     : https://prove2.me/theorems/7402ff08-a501-4be4-bd4b-2cd2c3a44512
 -- title:

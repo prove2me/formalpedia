@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ab.hex_24.Thm_MaxWeightInstab_lemma_6
 -- name    : MaxWeightInstab.lemma_6
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:19:13.691818+00:00
 -- url     : https://prove2.me/theorems/ab24d613-d91d-4139-b6a6-9c098cf0096b
 -- title:

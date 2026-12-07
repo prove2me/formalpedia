@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c7.hex_fa.Def_RandLatEnum_maxPrefixLogDet
 -- name    : RandLatEnum_maxPrefixLogDet
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T23:14:07.623866+00:00
 -- url     : https://prove2.me/theorems/c7faa3af-8568-4340-a963-d253e3a3dd32
 -- title:

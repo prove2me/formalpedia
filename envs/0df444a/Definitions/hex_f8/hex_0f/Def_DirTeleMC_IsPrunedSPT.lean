@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f8.hex_0f.Def_DirTeleMC_IsPrunedSPT
 -- name    : DirTeleMC_IsPrunedSPT
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T11:30:48.440877+00:00
 -- url     : https://prove2.me/theorems/f80f4184-911e-430a-bd88-efa85700ee5b
 -- title:

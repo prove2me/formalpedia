@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_57.Thm_GlobalTheory_Mem_LiftFin_lift_add_right
 -- name    : GlobalTheory.Mem.LiftFin.lift_add_right
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-05T23:07:05.985884+00:00
 -- url     : https://prove2.me/theorems/79571550-1397-5a08-983a-9544b538859e

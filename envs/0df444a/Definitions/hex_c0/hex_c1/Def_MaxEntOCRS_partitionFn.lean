@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c0.hex_c1.Def_MaxEntOCRS_partitionFn
 -- name    : MaxEntOCRS_partitionFn
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:31:45.886199+00:00
 -- url     : https://prove2.me/theorems/c0c14029-8208-4fb1-aa92-66a66d8e43a0
 -- title:

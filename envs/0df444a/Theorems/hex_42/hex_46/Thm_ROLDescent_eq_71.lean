@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_42.hex_46.Thm_ROLDescent_eq_71
 -- name    : ROLDescent.eq_71
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T21:46:45.086146+00:00
 -- url     : https://prove2.me/theorems/42466cd8-ebe7-4472-aa58-e21bb34d7fe9
 -- title:

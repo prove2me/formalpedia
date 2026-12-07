@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_32.hex_8f.Def_GevreyGibbsSep_Supplement_wsFinalState
 -- name    : GevreyGibbsSep_Supplement_wsFinalState
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T09:59:47.300494+00:00
 -- url     : https://prove2.me/theorems/328f8f5c-4d4b-45f7-b5e9-76049092c194
 -- title:

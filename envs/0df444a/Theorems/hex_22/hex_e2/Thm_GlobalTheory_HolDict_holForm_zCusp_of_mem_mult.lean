@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_e2.Thm_GlobalTheory_HolDict_holForm_zCusp_of_mem_mult
 -- name    : GlobalTheory.HolDict.holForm_zCusp_of_mem_mult
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-05T20:16:47.887589+00:00
 -- url     : https://prove2.me/theorems/22e2a9a7-1dd7-5eb7-bd23-02f76520ca3f

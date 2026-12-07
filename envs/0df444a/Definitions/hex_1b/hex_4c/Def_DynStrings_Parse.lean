@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_1b.hex_4c.Def_DynStrings_Parse
 -- name    : DynStrings_Parse
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:53:45.581934+00:00
 -- url     : https://prove2.me/theorems/1b4c0e3b-9ca2-4e97-9922-8f5166c33cb0
 -- title:

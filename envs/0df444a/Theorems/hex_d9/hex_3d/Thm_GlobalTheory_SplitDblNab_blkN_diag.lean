@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_3d.Thm_GlobalTheory_SplitDblNab_blkN_diag
 -- name    : GlobalTheory.SplitDblNab.blkN_diag
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:00:23.988716+00:00
 -- url     : https://prove2.me/theorems/d93d0372-a9e5-5c67-afb9-7c0bd9603374

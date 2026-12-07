@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_34.hex_5d.Def_TightClock_C
 -- name    : TightClock_C
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T04:45:42.265386+00:00
 -- url     : https://prove2.me/theorems/345d4681-a09a-462c-aefa-d6d0b77dc705
 -- title:

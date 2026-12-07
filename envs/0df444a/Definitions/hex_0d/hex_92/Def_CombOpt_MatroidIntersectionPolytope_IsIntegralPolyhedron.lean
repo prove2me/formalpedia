@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0d.hex_92.Def_CombOpt_MatroidIntersectionPolytope_IsIntegralPolyhedron
 -- name    : CombOpt_MatroidIntersectionPolytope_IsIntegralPolyhedron
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:40:03.560305+00:00
 -- url     : https://prove2.me/theorems/0d92ac38-aba3-406b-926e-44634f12e42a
 -- title:

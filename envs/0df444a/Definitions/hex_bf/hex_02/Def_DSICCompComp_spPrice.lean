@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_bf.hex_02.Def_DSICCompComp_spPrice
 -- name    : DSICCompComp_spPrice
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T13:29:04.959473+00:00
 -- url     : https://prove2.me/theorems/bf02eef4-1f06-4508-931a-35816523651a
 -- title:

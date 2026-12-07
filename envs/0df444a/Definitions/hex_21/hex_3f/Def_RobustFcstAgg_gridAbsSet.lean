@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_21.hex_3f.Def_RobustFcstAgg_gridAbsSet
 -- name    : RobustFcstAgg_gridAbsSet
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:41:22.627879+00:00
 -- url     : https://prove2.me/theorems/213f8b52-63cf-49f7-8ef2-88bf6653e177
 -- title:

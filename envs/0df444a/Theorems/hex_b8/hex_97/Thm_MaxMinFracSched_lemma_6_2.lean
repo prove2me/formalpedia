@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_b8.hex_97.Thm_MaxMinFracSched_lemma_6_2
 -- name    : MaxMinFracSched.lemma_6_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:23:45.58148+00:00
 -- url     : https://prove2.me/theorems/b897d9d3-98bd-4210-ae9a-5ab25e1115c0
 -- title:

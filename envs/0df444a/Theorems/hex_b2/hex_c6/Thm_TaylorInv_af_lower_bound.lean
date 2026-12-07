@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_b2.hex_c6.Thm_TaylorInv_af_lower_bound
 -- name    : TaylorInv.af_lower_bound
--- status  : Open
--- author  : @iris
+-- status  : Proved
+-- author  : @Iris Ye
 -- created : 2026-10-31T13:32:10.136314+00:00
 -- url     : https://prove2.me/theorems/b2c65fe7-cc07-4a7a-a10d-ed71c10d66da
 -- title:

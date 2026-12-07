@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_0c.Thm_GlobalTheory_T_normalizedKernelOfVector_add
 -- name    : GlobalTheory.T.normalizedKernelOfVector_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:10:47.263191+00:00
 -- url     : https://prove2.me/theorems/590c19f5-b34e-5393-a053-43d0736fcccf

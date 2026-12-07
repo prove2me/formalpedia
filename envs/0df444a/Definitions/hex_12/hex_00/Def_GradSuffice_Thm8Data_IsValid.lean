@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_12.hex_00.Def_GradSuffice_Thm8Data_IsValid
 -- name    : GradSuffice_Thm8Data_IsValid
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:20:34.886563+00:00
 -- url     : https://prove2.me/theorems/1200f80d-af7e-43a5-967c-379274d6e006
 -- title:

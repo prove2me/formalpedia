@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_85.hex_43.Def_IndefPOMFG_Compensator
 -- name    : IndefPOMFG_Compensator
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:13:19.065398+00:00
 -- url     : https://prove2.me/theorems/85436358-1878-4c54-aef4-0f154f3c59a4
 -- title:

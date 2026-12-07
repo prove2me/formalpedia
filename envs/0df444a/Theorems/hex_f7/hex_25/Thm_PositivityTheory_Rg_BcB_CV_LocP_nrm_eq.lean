@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_25.Thm_PositivityTheory_Rg_BcB_CV_LocP_nrm_eq
 -- name    : PositivityTheory.Rg.BcB.CV.LocP.nrm_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:29:58.366184+00:00
 -- url     : https://prove2.me/theorems/f7251f68-274d-56f3-b49f-4407b9f776d2

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ee.hex_74.Thm_QaryCVP_Supplement_theorem_G_2
 -- name    : QaryCVP.Supplement.theorem_G_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T08:17:47.030844+00:00
 -- url     : https://prove2.me/theorems/ee74c4b1-08b5-47c6-9106-f976ea94565b
 -- title:

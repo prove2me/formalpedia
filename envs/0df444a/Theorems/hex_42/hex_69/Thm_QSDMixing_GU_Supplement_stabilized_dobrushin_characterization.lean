@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_42.hex_69.Thm_QSDMixing_GU_Supplement_stabilized_dobrushin_characterization
 -- name    : QSDMixing.GU.Supplement.stabilized_dobrushin_characterization
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-17T04:43:33.861626+00:00
 -- url     : https://prove2.me/theorems/42696533-3a28-4be3-8b34-4a4a00f9b818
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_71.Thm_GlobalTheory_T_latticeVacuum_heckeIdentity_splitPlace_charts
 -- name    : GlobalTheory.T.latticeVacuum_heckeIdentity_splitPlace_charts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T05:49:39.442952+00:00
 -- url     : https://prove2.me/theorems/007173dd-22e1-53ac-8732-a7b149f64e0c

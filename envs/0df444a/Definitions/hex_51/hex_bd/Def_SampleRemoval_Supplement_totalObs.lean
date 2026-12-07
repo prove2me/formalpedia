@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_51.hex_bd.Def_SampleRemoval_Supplement_totalObs
 -- name    : SampleRemoval_Supplement_totalObs
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-17T02:12:37.16409+00:00
 -- url     : https://prove2.me/theorems/51bd4dd5-c70d-4fa2-8ec2-199d9df2ad6b
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_38.hex_4c.Def_OptimalSignalEnsembles_IsEnsemble
 -- name    : OptimalSignalEnsembles_IsEnsemble
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T03:16:59.61634+00:00
 -- url     : https://prove2.me/theorems/384cf972-da68-48cf-addb-543c5c598d45
 -- title:

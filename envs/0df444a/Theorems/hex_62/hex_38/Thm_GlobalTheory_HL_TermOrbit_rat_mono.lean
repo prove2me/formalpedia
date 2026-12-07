@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_38.Thm_GlobalTheory_HL_TermOrbit_rat_mono
 -- name    : GlobalTheory.HL.TermOrbit.rat_mono
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:35:44.163528+00:00
 -- url     : https://prove2.me/theorems/62387eff-0c12-5001-95a8-a4202321a098

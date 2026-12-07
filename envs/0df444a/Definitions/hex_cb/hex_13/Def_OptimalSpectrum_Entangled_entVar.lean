@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_cb.hex_13.Def_OptimalSpectrum_Entangled_entVar
 -- name    : OptimalSpectrum_Entangled_entVar
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T07:23:27.304213+00:00
 -- url     : https://prove2.me/theorems/cb13000d-5f01-4cd7-b023-b6a834d3cedc
 -- title:

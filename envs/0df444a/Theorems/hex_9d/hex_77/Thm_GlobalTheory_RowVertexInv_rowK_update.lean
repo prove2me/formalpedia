@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_77.Thm_GlobalTheory_RowVertexInv_rowK_update
 -- name    : GlobalTheory.RowVertexInv.rowK_update
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:56:59.612772+00:00
 -- url     : https://prove2.me/theorems/9d77ec21-8781-5c14-a353-8ebaeb4eced8

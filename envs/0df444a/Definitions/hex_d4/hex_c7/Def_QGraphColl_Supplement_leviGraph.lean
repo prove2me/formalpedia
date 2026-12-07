@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d4.hex_c7.Def_QGraphColl_Supplement_leviGraph
 -- name    : QGraphColl_Supplement_leviGraph
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T03:31:10.215271+00:00
 -- url     : https://prove2.me/theorems/d4c7e3ca-91a6-4251-9986-16e4ef91453f
 -- title:

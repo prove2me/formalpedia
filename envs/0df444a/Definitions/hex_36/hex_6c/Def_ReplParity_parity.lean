@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_36.hex_6c.Def_ReplParity_parity
 -- name    : ReplParity_parity
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T11:37:28.70188+00:00
 -- url     : https://prove2.me/theorems/366c050b-3aff-42e0-8fea-a5ce5c278f74
 -- title:

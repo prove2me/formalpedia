@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_67.hex_44.Def_FASTournament_CycleMengerian
 -- name    : FASTournament_CycleMengerian
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:32:22.739082+00:00
 -- url     : https://prove2.me/theorems/67449e23-320e-41ed-b905-0be486928e2e
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_9c.hex_c4.Thm_MarkovCLTRate_theorem_1
 -- name    : MarkovCLTRate.theorem_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:27:11.105696+00:00
 -- url     : https://prove2.me/theorems/9cc4d210-b9ef-4473-897c-277e1fed9fc4
 -- title:

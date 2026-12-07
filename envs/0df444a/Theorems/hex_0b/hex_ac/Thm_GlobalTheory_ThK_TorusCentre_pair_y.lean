@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_ac.Thm_GlobalTheory_ThK_TorusCentre_pair_y
 -- name    : GlobalTheory.ThK.TorusCentre.pair_y
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:12:09.348637+00:00
 -- url     : https://prove2.me/theorems/0bac38e6-b16f-5f65-b6b1-cab134e76345

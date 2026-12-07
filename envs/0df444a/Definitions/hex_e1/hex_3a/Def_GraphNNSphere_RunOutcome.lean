@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e1.hex_3a.Def_GraphNNSphere_RunOutcome
 -- name    : GraphNNSphere_RunOutcome
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T06:37:10.778138+00:00
 -- url     : https://prove2.me/theorems/e13a0d57-33f9-40a6-a7f3-ed0f7cec9704
 -- title:

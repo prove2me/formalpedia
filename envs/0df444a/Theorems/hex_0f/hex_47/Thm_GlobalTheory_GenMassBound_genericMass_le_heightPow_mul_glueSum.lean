@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_47.Thm_GlobalTheory_GenMassBound_genericMass_le_heightPow_mul_glueSum
 -- name    : GlobalTheory.GenMassBound.genericMass_le_heightPow_mul_glueSum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T06:57:15.287577+00:00
 -- url     : https://prove2.me/theorems/0f47d848-99f0-5f5c-b738-84a1d400f2d0

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c5.hex_e9.Def_CutRankSched_Supplement_pauliOp
 -- name    : CutRankSched_Supplement_pauliOp
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T09:37:33.516574+00:00
 -- url     : https://prove2.me/theorems/c5e90af1-f5bc-491e-a477-4a881dae51a2
 -- title:

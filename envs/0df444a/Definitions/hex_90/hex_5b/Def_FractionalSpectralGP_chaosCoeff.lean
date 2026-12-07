@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_90.hex_5b.Def_FractionalSpectralGP_chaosCoeff
 -- name    : FractionalSpectralGP_chaosCoeff
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:25:55.221698+00:00
 -- url     : https://prove2.me/theorems/905b2781-2920-43eb-bf7f-9ab5c881bf88
 -- title:

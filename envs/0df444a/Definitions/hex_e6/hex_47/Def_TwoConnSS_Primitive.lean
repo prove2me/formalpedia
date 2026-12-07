@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e6.hex_47.Def_TwoConnSS_Primitive
 -- name    : TwoConnSS_Primitive
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T04:45:44.459619+00:00
 -- url     : https://prove2.me/theorems/e64702de-273e-4f9d-88e7-d275e704f5f5
 -- title:

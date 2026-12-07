@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_78.hex_68.Thm_PADMPriv_corollary_1
 -- name    : PADMPriv.corollary_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T03:08:28.459121+00:00
 -- url     : https://prove2.me/theorems/78687ad0-ce8e-4e0b-8a97-12994d2b6170
 -- title:

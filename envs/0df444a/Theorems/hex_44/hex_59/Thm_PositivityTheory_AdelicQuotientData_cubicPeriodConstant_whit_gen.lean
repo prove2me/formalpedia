@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_59.Thm_PositivityTheory_AdelicQuotientData_cubicPeriodConstant_whit_gen
 -- name    : PositivityTheory.AdelicQuotientData.cubicPeriodConstant.whit_gen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:30:09.040383+00:00
 -- url     : https://prove2.me/theorems/4459babc-5b55-5f8c-9c63-5838b28886c0

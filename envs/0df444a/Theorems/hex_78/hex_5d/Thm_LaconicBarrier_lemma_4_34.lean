@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_78.hex_5d.Thm_LaconicBarrier_lemma_4_34
 -- name    : LaconicBarrier.lemma_4_34
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:40:12.794726+00:00
 -- url     : https://prove2.me/theorems/785d93db-975d-4f30-a176-39ede5de0ece
 -- title:

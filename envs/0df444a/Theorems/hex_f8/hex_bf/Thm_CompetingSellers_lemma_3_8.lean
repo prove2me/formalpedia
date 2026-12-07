@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_f8.hex_bf.Thm_CompetingSellers_lemma_3_8
 -- name    : CompetingSellers.lemma_3_8
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T03:08:39.610375+00:00
 -- url     : https://prove2.me/theorems/f8bfd442-1b3c-4366-9b2d-fd99b395566a
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_af.Thm_GlobalTheory_DefPt_ReadsPt_reads_smul
 -- name    : GlobalTheory.DefPt.ReadsPt.reads_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:33:45.617362+00:00
 -- url     : https://prove2.me/theorems/06af2030-77d0-586d-b521-55a7c94ebb81

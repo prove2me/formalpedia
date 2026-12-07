@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7b.hex_91.Def_GhostPenalty_InnerSemicontWithinAt
 -- name    : GhostPenalty_InnerSemicontWithinAt
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:34:00.610542+00:00
 -- url     : https://prove2.me/theorems/7b91653e-54bb-4fbf-b18c-5c32dec6b9af
 -- title:

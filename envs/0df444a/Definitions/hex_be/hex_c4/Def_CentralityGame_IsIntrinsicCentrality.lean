@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_be.hex_c4.Def_CentralityGame_IsIntrinsicCentrality
 -- name    : CentralityGame_IsIntrinsicCentrality
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:11:48.239764+00:00
 -- url     : https://prove2.me/theorems/bec4856b-3e66-4cb8-bd64-31867044d0f2
 -- title:

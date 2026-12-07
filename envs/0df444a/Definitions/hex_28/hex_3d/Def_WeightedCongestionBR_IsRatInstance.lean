@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_28.hex_3d.Def_WeightedCongestionBR_IsRatInstance
 -- name    : WeightedCongestionBR_IsRatInstance
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:16:52.21842+00:00
 -- url     : https://prove2.me/theorems/283ddb29-097e-44f0-8ff9-4893b2a53ad6
 -- title:

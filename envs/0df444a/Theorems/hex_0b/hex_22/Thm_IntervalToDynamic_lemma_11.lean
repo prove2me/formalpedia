@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_0b.hex_22.Thm_IntervalToDynamic_lemma_11
 -- name    : IntervalToDynamic.lemma_11
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:24:12.912728+00:00
 -- url     : https://prove2.me/theorems/0b22ae1f-7cfe-42e9-af5b-b2662f4e1a0e
 -- title:

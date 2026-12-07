@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_49.Thm_GlobalTheory_LieInt_exists_exp_unitary
 -- name    : GlobalTheory.LieInt.exists_exp_unitary
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:46:58.955697+00:00
 -- url     : https://prove2.me/theorems/de494f61-ed14-5672-8397-69a83e7ceac9

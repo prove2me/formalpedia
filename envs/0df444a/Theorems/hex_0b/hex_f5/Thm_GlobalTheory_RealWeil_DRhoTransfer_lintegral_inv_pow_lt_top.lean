@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_f5.Thm_GlobalTheory_RealWeil_DRhoTransfer_lintegral_inv_pow_lt_top
 -- name    : GlobalTheory.RealWeil.DRhoTransfer.lintegral_inv_pow_lt_top
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:54:35.849361+00:00
 -- url     : https://prove2.me/theorems/0bf529ba-735a-525c-b818-bda94a792a1e

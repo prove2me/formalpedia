@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0e.hex_15.Def_HyperCheeger_Supplement_IsNonCovering
 -- name    : HyperCheeger_Supplement_IsNonCovering
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T07:01:35.569907+00:00
 -- url     : https://prove2.me/theorems/0e15ccfb-78f2-4456-bff4-c607911c96c8
 -- title:

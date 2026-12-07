@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_73.hex_67.Def_GnpColoring_IsValidPartition
 -- name    : GnpColoring_IsValidPartition
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:34:55.738211+00:00
 -- url     : https://prove2.me/theorems/736765d2-05ac-4d16-8c86-c0e1ba149419
 -- title:

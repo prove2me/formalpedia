@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_14.hex_7a.Def_ConstrSOSP_cellInterp
 -- name    : ConstrSOSP_cellInterp
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:58:41.365584+00:00
 -- url     : https://prove2.me/theorems/147a2564-8439-4739-82df-b0e77341253e
 -- title:

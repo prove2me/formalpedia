@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_0a.hex_d6.Thm_PrivLittlestone_lemma_B_1
 -- name    : PrivLittlestone.lemma_B_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T03:37:29.997209+00:00
 -- url     : https://prove2.me/theorems/0ad6b619-bf9d-44f3-9823-da7032f04df7
 -- title:

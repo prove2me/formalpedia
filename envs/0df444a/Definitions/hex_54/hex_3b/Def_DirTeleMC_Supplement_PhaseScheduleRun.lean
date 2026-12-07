@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_54.hex_3b.Def_DirTeleMC_Supplement_PhaseScheduleRun
 -- name    : DirTeleMC_Supplement_PhaseScheduleRun
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T07:42:11.399415+00:00
 -- url     : https://prove2.me/theorems/543b66cf-dc29-40f9-9c11-3555900c533d
 -- title:

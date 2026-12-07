@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f8.hex_bc.Def_HeilmanMax3Cut_Rst
 -- name    : HeilmanMax3Cut_Rst
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:35:30.132382+00:00
 -- url     : https://prove2.me/theorems/f8bce17b-6f51-4b97-9957-404ae1a1c1a4
 -- title:

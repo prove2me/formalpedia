@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_a3.Thm_P2M_RH_GlobalTheory_LocRatPt_map_mem_UL_8cc043a822df1e38
 -- name    : P2M_RH_GlobalTheory_LocRatPt_map_mem_UL_8cc043a822df1e38
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:35:47.185531+00:00
 -- url     : https://prove2.me/theorems/1ca3076c-a213-5f0c-96cb-78843b9be63b

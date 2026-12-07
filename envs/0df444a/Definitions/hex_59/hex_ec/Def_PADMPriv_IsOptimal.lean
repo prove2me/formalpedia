@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_59.hex_ec.Def_PADMPriv_IsOptimal
 -- name    : PADMPriv_IsOptimal
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T03:06:57.564768+00:00
 -- url     : https://prove2.me/theorems/59ece666-f0fe-4a21-b7f3-e29abfad736f
 -- title:

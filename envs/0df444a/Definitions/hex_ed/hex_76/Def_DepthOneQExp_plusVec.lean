@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ed.hex_76.Def_DepthOneQExp_plusVec
 -- name    : DepthOneQExp_plusVec
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T02:44:25.858187+00:00
 -- url     : https://prove2.me/theorems/ed766381-b104-45a1-9423-377d4eb564f3
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_66.hex_a5.Def_RandomLPIPM_roundBasis
 -- name    : RandomLPIPM_roundBasis
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T03:06:50.964539+00:00
 -- url     : https://prove2.me/theorems/66a5be07-338b-4a83-9954-c224b5ce9aa4
 -- title:

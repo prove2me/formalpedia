@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dc.hex_a5.Thm_GlobalTheory_NormSum_intSt_and_archSt
 -- name    : GlobalTheory.NormSum.intSt_and_archSt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-05T23:06:25.877032+00:00
 -- url     : https://prove2.me/theorems/dca5048f-bc17-5116-8e16-64f40c40a476

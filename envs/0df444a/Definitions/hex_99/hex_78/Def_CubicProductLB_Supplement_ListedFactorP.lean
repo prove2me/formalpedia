@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_99.hex_78.Def_CubicProductLB_Supplement_ListedFactorP
 -- name    : CubicProductLB_Supplement_ListedFactorP
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T04:37:22.683525+00:00
 -- url     : https://prove2.me/theorems/99785a59-d1e1-4616-937e-7db445bc99b0
 -- title:

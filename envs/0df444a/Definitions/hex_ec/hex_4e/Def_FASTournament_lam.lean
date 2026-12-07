@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ec.hex_4e.Def_FASTournament_lam
 -- name    : FASTournament_lam
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:33:21.816022+00:00
 -- url     : https://prove2.me/theorems/ec4ef9fc-5fc2-4e4c-ac04-9cc8c1aaaf46
 -- title:

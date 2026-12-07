@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_04.hex_3f.Def_NestedCRP_Tree
 -- name    : NestedCRP_Tree
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:26:42.188821+00:00
 -- url     : https://prove2.me/theorems/043f5bf0-6606-4c46-9153-c4a67867282a
 -- title:

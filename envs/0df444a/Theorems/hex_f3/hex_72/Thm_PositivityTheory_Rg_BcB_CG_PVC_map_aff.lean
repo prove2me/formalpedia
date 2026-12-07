@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_72.Thm_PositivityTheory_Rg_BcB_CG_PVC_map_aff
 -- name    : PositivityTheory.Rg.BcB.CG.PVC.map_aff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:29:13.806902+00:00
 -- url     : https://prove2.me/theorems/f372e6cc-ef27-5f9c-ada5-37134a71bcca

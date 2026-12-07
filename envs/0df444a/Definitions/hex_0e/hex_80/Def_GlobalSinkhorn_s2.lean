@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0e.hex_80.Def_GlobalSinkhorn_s2
 -- name    : GlobalSinkhorn_s2
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T04:21:29.20863+00:00
 -- url     : https://prove2.me/theorems/0e807e3d-21ae-4e74-9359-f9a03e2068b9
 -- title:

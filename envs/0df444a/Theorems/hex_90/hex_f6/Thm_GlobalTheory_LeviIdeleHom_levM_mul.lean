@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_f6.Thm_GlobalTheory_LeviIdeleHom_levM_mul
 -- name    : GlobalTheory.LeviIdeleHom.levM_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:12:17.676026+00:00
 -- url     : https://prove2.me/theorems/90f6ca2d-b87c-58d5-9fb0-c185b11dd007

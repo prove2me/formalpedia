@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_aa.Thm_GlobalTheory_MtRead_mem_range_of_finOrder
 -- name    : GlobalTheory.MtRead.mem_range_of_finOrder
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:49:07.185498+00:00
 -- url     : https://prove2.me/theorems/01aa4bce-ed04-50b3-98e1-0ff51c145f30

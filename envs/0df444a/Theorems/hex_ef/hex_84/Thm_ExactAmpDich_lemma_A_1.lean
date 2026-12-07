@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ef.hex_84.Thm_ExactAmpDich_lemma_A_1
 -- name    : ExactAmpDich.lemma_A_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:30:21.848915+00:00
 -- url     : https://prove2.me/theorems/ef849323-269f-4e59-803f-dbd489ffc09e
 -- title:

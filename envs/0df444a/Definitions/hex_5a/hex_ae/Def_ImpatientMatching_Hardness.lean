@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5a.hex_ae.Def_ImpatientMatching_Hardness
 -- name    : ImpatientMatching_Hardness
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T05:49:16.971634+00:00
 -- url     : https://prove2.me/theorems/5aaeff16-5841-470d-bbf2-dbef8f8b4fbc
 -- title:

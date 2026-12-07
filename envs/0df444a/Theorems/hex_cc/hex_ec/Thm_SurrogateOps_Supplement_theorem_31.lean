@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_cc.hex_ec.Thm_SurrogateOps_Supplement_theorem_31
 -- name    : SurrogateOps.Supplement.theorem_31
--- status  : Open
--- author  : @iris
+-- status  : Proved
+-- author  : @Iris Ye
 -- created : 2026-11-27T00:43:28.604149+00:00
 -- url     : https://prove2.me/theorems/ccec8fca-514f-47d1-9a47-157c7fa218cb
 -- title:

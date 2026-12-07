@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5d.hex_99.Def_TwoStageMatch_Algorithm1
 -- name    : TwoStageMatch_Algorithm1
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T05:31:23.252494+00:00
 -- url     : https://prove2.me/theorems/5d994092-07c3-415e-bfd3-96e642e60756
 -- title:

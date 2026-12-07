@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_2e.Thm_GlobalTheory_KapOrb_SelfDualPull_exists_unitary_pullLat_eq
 -- name    : GlobalTheory.KapOrb.SelfDualPull.exists_unitary_pullLat_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:40:53.800486+00:00
 -- url     : https://prove2.me/theorems/8d2ea626-335c-5c5c-8954-59af082751f6

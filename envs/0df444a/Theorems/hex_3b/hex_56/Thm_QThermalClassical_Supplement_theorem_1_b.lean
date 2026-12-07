@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_3b.hex_56.Thm_QThermalClassical_Supplement_theorem_1_b
 -- name    : QThermalClassical.Supplement.theorem_1_b
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T03:39:38.919649+00:00
 -- url     : https://prove2.me/theorems/3b5679ef-1ea4-429b-b034-03b172123104
 -- title:

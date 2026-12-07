@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_13.hex_74.Def_TIEMaximin_Mechanism
 -- name    : TIEMaximin_Mechanism
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:40:44.519603+00:00
 -- url     : https://prove2.me/theorems/1374d81f-da1e-43c4-9911-180695cca8b4
 -- title:

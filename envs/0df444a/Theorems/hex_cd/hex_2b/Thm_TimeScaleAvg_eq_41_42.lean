@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_cd.hex_2b.Thm_TimeScaleAvg_eq_41_42
 -- name    : TimeScaleAvg.eq_41_42
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:11:15.870163+00:00
 -- url     : https://prove2.me/theorems/cd2bd302-eba3-4414-a31b-365291e2ea84
 -- title:

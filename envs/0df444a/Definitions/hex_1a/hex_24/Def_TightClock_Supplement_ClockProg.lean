@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_1a.hex_24.Def_TightClock_Supplement_ClockProg
 -- name    : TightClock_Supplement_ClockProg
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T18:01:04.905075+00:00
 -- url     : https://prove2.me/theorems/1a24bfcf-39f7-4c68-a826-8288332dd1bc
 -- title:

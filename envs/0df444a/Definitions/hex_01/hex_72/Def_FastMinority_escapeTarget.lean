@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_01.hex_72.Def_FastMinority_escapeTarget
 -- name    : FastMinority_escapeTarget
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T03:05:20.061843+00:00
 -- url     : https://prove2.me/theorems/0172efb9-998d-4cf1-95e8-36547bd38fd7
 -- title:

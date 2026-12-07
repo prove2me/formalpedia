@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_40.hex_18.Thm_ThinShellSampling_Supplement_theorem_1_1
 -- name    : ThinShellSampling.Supplement.theorem_1_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T07:39:16.155205+00:00
 -- url     : https://prove2.me/theorems/4018ec37-6904-45d6-9b63-a206dada624c
 -- title:

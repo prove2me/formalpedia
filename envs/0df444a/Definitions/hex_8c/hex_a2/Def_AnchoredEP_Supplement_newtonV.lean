@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_8c.hex_a2.Def_AnchoredEP_Supplement_newtonV
 -- name    : AnchoredEP_Supplement_newtonV
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T07:04:27.497948+00:00
 -- url     : https://prove2.me/theorems/8ca221da-444c-4865-bda9-273df8744f39
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_87.hex_f0.Def_SubmodMFG_Supplement_Processes
 -- name    : SubmodMFG_Supplement_Processes
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-27T01:20:32.553803+00:00
 -- url     : https://prove2.me/theorems/87f01b89-647f-4d02-a6ba-b375703efc42
 -- title:

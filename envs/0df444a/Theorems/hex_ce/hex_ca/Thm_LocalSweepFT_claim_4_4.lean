@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ce.hex_ca.Thm_LocalSweepFT_claim_4_4
 -- name    : LocalSweepFT.claim_4_4
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-11T08:39:51.552926+00:00
 -- url     : https://prove2.me/theorems/cecabf1b-d429-4aaa-a9ff-9f6473302e17
 -- title:

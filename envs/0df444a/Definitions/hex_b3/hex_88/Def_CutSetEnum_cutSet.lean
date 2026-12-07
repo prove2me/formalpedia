@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b3.hex_88.Def_CutSetEnum_cutSet
 -- name    : CutSetEnum_cutSet
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:14:12.499003+00:00
 -- url     : https://prove2.me/theorems/b3885985-128e-4f21-b669-5672189b1b1c
 -- title:

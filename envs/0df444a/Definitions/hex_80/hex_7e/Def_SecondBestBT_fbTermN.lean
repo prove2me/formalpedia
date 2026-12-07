@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_80.hex_7e.Def_SecondBestBT_fbTermN
 -- name    : SecondBestBT_fbTermN
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:44:09.733891+00:00
 -- url     : https://prove2.me/theorems/807ee22c-9e7c-4dcd-a683-cfb6440081c0
 -- title:

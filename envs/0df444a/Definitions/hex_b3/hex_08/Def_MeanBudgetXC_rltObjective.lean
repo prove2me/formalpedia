@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b3.hex_08.Def_MeanBudgetXC_rltObjective
 -- name    : MeanBudgetXC_rltObjective
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T05:39:24.35531+00:00
 -- url     : https://prove2.me/theorems/b308d58e-1853-487c-b082-be183529be6c
 -- title:

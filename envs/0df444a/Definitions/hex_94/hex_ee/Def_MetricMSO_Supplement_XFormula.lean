@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_94.hex_ee.Def_MetricMSO_Supplement_XFormula
 -- name    : MetricMSO_Supplement_XFormula
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T01:53:29.070031+00:00
 -- url     : https://prove2.me/theorems/94ee9514-713e-4a7b-8136-e9248d0b6a14
 -- title:

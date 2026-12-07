@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_6e.hex_2c.Def_RailwayRM_Model
 -- name    : RailwayRM_Model
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T05:34:37.864456+00:00
 -- url     : https://prove2.me/theorems/6e2c8af2-5df6-40ad-a8d8-7998357fbe2f
 -- title:

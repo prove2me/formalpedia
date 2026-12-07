@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_19.hex_39.Def_GradSuffice_DetOptimizable
 -- name    : GradSuffice_DetOptimizable
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:21:37.148825+00:00
 -- url     : https://prove2.me/theorems/1939c0a5-2949-4bf7-a0de-cef044fb0b80
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c2.hex_9a.Thm_NondualOpt_lemma_18
 -- name    : NondualOpt.lemma_18
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T23:58:30.739806+00:00
 -- url     : https://prove2.me/theorems/c29aa133-8d03-4948-995e-ff7a3c31fd0f
 -- title:

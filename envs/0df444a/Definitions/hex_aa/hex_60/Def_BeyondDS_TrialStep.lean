@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_aa.hex_60.Def_BeyondDS_TrialStep
 -- name    : BeyondDS_TrialStep
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:05:56.107882+00:00
 -- url     : https://prove2.me/theorems/aa60b2ff-2f5e-436f-9f24-56e4cf128709
 -- title:

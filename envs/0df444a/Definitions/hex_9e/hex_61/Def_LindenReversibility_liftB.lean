@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9e.hex_61.Def_LindenReversibility_liftB
 -- name    : LindenReversibility_liftB
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T03:16:34.317997+00:00
 -- url     : https://prove2.me/theorems/9e61d9c9-acdc-4b5e-9f45-741b9578d643
 -- title:

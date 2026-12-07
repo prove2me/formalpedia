@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_5c.Thm_PositivityTheory_SiegelWeilFormula_Act_C5_eisenstein_rational_invariant_reindex
 -- name    : PositivityTheory.SiegelWeilFormula.Act.C5.eisenstein_rational_invariant_reindex
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T06:45:27.356715+00:00
 -- url     : https://prove2.me/theorems/065ccb0f-4207-56e1-9664-f78e34aa6b8d

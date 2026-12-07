@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_b7.hex_be.Thm_LaconicBarrier_we_laconic_argument
 -- name    : LaconicBarrier.we_laconic_argument
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:44:34.693356+00:00
 -- url     : https://prove2.me/theorems/b7befc04-493d-4776-a228-310114a2f276
 -- title:

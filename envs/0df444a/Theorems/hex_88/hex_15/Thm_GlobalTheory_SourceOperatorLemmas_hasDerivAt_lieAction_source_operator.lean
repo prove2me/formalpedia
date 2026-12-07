@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_15.Thm_GlobalTheory_SourceOperatorLemmas_hasDerivAt_lieAction_source_operator
 -- name    : GlobalTheory.SourceOperatorLemmas.hasDerivAt_lieAction_source_operator
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-05T21:08:30.625438+00:00
 -- url     : https://prove2.me/theorems/8815cd17-15ec-5833-aea9-7d8d5691239c

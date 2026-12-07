@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4b.hex_d2.Def_FiniteMemPOMDP_occMeasure
 -- name    : FiniteMemPOMDP_occMeasure
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:32:17.776211+00:00
 -- url     : https://prove2.me/theorems/4bd2176e-00fa-4d77-9652-5a03f2b49c3d
 -- title:

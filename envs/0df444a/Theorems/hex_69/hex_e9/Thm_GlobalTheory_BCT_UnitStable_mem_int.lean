@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_e9.Thm_GlobalTheory_BCT_UnitStable_mem_int
 -- name    : GlobalTheory.BCT.UnitStable.mem_int
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:19:33.165433+00:00
 -- url     : https://prove2.me/theorems/69e98945-e6e4-5e27-b196-37004ce68a49

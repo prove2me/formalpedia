@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_b9.hex_75.Thm_PrivLittlestone_theorem_1_1
 -- name    : PrivLittlestone.theorem_1_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T03:38:02.760781+00:00
 -- url     : https://prove2.me/theorems/b97501b3-3ec5-4046-abf4-b22f96677b87
 -- title:

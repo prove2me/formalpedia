@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_2a.Thm_PositivityTheory_AdelicQuotientData_WeightCoefficients_bessel
 -- name    : PositivityTheory.AdelicQuotientData.WeightCoefficients.bessel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:32:28.459593+00:00
 -- url     : https://prove2.me/theorems/e52a2ae9-35bf-5054-be61-f2c9f541dc7a

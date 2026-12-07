@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5f.hex_71.Def_SimpleMenus_opt
 -- name    : SimpleMenus_opt
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T13:36:01.161463+00:00
 -- url     : https://prove2.me/theorems/5f71d881-ec94-411b-a71a-c1d154befe59
 -- title:

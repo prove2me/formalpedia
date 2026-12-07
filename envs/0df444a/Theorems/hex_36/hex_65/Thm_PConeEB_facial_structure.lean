@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_36.hex_65.Thm_PConeEB_facial_structure
 -- name    : PConeEB.facial_structure
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:33:46.207731+00:00
 -- url     : https://prove2.me/theorems/3665f0f0-0276-46b9-aff5-ce999396166d
 -- title:

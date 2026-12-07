@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_d9.hex_2f.Thm_SplayDynOpt_lemma_27
 -- name    : SplayDynOpt.lemma_27
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T15:57:40.605497+00:00
 -- url     : https://prove2.me/theorems/d92fcb1c-50f6-421f-ba0a-9666e6ab08c0
 -- title:

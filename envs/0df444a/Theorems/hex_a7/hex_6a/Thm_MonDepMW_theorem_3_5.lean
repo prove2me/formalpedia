@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_a7.hex_6a.Thm_MonDepMW_theorem_3_5
 -- name    : MonDepMW.theorem_3_5
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:51:44.679726+00:00
 -- url     : https://prove2.me/theorems/a76aa60e-b80b-490b-a3ee-bdaf05a93340
 -- title:

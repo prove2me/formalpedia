@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ed.hex_37.Def_GeoSemialgCSP_massB
 -- name    : GeoSemialgCSP_massB
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:47:02.577372+00:00
 -- url     : https://prove2.me/theorems/ed37f983-8c66-4997-869a-0058577a7d99
 -- title:

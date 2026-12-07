@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_f1.Thm_UpperTheory_V_Pa_homBound
 -- name    : UpperTheory.V.Pa.homBound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:35:34.420689+00:00
 -- url     : https://prove2.me/theorems/17f10298-71fb-51a8-9416-9f5c46aa3a6a

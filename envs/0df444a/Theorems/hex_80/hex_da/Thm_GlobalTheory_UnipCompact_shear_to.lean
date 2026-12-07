@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_da.Thm_GlobalTheory_UnipCompact_shear_to
 -- name    : GlobalTheory.UnipCompact.shear_to
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:29:35.610967+00:00
 -- url     : https://prove2.me/theorems/80da0dc5-4127-5667-aa8a-1f0bdbe251eb

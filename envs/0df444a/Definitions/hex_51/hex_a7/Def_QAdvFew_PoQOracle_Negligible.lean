@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_51.hex_a7.Def_QAdvFew_PoQOracle_Negligible
 -- name    : QAdvFew_PoQOracle_Negligible
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:47:56.376644+00:00
 -- url     : https://prove2.me/theorems/51a769a8-1966-4c06-88e3-b00b43bd90b1
 -- title:

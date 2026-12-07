@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_b8.hex_75.Thm_SumReLU_lemma_4_23
 -- name    : SumReLU.lemma_4_23
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T08:28:34.343706+00:00
 -- url     : https://prove2.me/theorems/b87547ea-c17b-46dc-82f2-5e8b23d95896
 -- title:

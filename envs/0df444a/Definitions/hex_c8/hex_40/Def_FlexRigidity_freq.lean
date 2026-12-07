@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c8.hex_40.Def_FlexRigidity_freq
 -- name    : FlexRigidity_freq
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:15:04.20399+00:00
 -- url     : https://prove2.me/theorems/c8407244-3855-417b-84a8-44b72dabb022
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_2b.hex_97.Def_CombOpt_SpanningTree_Graph_gamma
 -- name    : CombOpt_SpanningTree_Graph_gamma
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:01:06.175786+00:00
 -- url     : https://prove2.me/theorems/2b9738a3-6e17-4d38-8080-b64aec2a4d9f
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7c.hex_c8.Def_LindbladStructLearn_pairSupport
 -- name    : LindbladStructLearn_pairSupport
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T21:46:00.507279+00:00
 -- url     : https://prove2.me/theorems/7cc8aa39-c140-469a-b4c1-b8229c969cdd
 -- title:

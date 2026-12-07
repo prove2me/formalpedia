@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_37.hex_20.Def_MobilePromo_Assumption3
 -- name    : MobilePromo_Assumption3
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:16:45.948187+00:00
 -- url     : https://prove2.me/theorems/37206146-88c3-406e-bafa-f44b92e31998
 -- title:

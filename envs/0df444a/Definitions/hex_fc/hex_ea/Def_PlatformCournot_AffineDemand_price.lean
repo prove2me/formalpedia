@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_fc.hex_ea.Def_PlatformCournot_AffineDemand_price
 -- name    : PlatformCournot_AffineDemand_price
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:23:03.276018+00:00
 -- url     : https://prove2.me/theorems/fceac650-a759-4576-8a17-9732028d1a54
 -- title:

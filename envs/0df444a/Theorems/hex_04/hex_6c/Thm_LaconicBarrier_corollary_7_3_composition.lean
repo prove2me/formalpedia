@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_04.hex_6c.Thm_LaconicBarrier_corollary_7_3_composition
 -- name    : LaconicBarrier.corollary_7_3_composition
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:48:02.997882+00:00
 -- url     : https://prove2.me/theorems/046c992d-45af-458d-9794-c804ba2b2fd9
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_bb.hex_c3.Def_TestScoreSubmod_repScore
 -- name    : TestScoreSubmod_repScore
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:47:54.152992+00:00
 -- url     : https://prove2.me/theorems/bbc33716-6f18-478c-b669-ef364eae4a0b
 -- title:

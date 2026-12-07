@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d0.hex_43.Def_IntroDelayAMDP_trajProb
 -- name    : IntroDelayAMDP_trajProb
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T05:43:42.632089+00:00
 -- url     : https://prove2.me/theorems/d0435609-0902-44cc-a205-c1d677f032f8
 -- title:

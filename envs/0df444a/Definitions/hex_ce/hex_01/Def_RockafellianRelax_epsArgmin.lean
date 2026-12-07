@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ce.hex_01.Def_RockafellianRelax_epsArgmin
 -- name    : RockafellianRelax_epsArgmin
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:35:30.776322+00:00
 -- url     : https://prove2.me/theorems/ce0136ae-f0ee-4be6-a8d6-efef289a39f1
 -- title:

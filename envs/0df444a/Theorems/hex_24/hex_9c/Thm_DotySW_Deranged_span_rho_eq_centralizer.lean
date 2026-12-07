@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_24.hex_9c.Thm_DotySW_Deranged_span_rho_eq_centralizer
 -- name    : DotySW.Deranged.span_rho_eq_centralizer
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:36:38.320033+00:00
 -- url     : https://prove2.me/theorems/249c8fda-42da-4e42-832a-8499e083347c
 -- title:

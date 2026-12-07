@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_80.hex_5c.Thm_Max3CutHard_balance_val
 -- name    : Max3CutHard.balance_val
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:47:57.126372+00:00
 -- url     : https://prove2.me/theorems/805cfeee-a6bb-4358-90ca-22ff1911e337
 -- title:

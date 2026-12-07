@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_86.hex_4d.Def_MaxEntOCRS_pairIncProb
 -- name    : MaxEntOCRS_pairIncProb
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:30:15.383656+00:00
 -- url     : https://prove2.me/theorems/864ded64-1e4e-4551-8eba-59158d03eeee
 -- title:

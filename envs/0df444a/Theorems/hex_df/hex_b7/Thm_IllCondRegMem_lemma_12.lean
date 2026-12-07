@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_df.hex_b7.Thm_IllCondRegMem_lemma_12
 -- name    : IllCondRegMem.lemma_12
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T09:56:09.425195+00:00
 -- url     : https://prove2.me/theorems/dfb7bdb2-455b-46bd-988e-78831628d8f2
 -- title:

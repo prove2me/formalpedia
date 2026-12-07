@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_08.Thm_GlobalTheory_SiegelWeilMiddle_Model_integrable_of_weil
 -- name    : GlobalTheory.SiegelWeilMiddle.Model.integrable_of_weil
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:42:54.866484+00:00
 -- url     : https://prove2.me/theorems/23085531-aa37-5739-9e93-d76a3576d5ae

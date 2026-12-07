@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_bb.hex_6b.Def_QGChasing_InFkappa
 -- name    : QGChasing_InFkappa
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:25:40.453038+00:00
 -- url     : https://prove2.me/theorems/bb6bff31-0087-488b-b306-228f64efba70
 -- title:

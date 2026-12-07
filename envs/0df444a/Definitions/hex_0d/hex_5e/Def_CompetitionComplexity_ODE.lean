@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0d.hex_5e.Def_CompetitionComplexity_ODE
 -- name    : CompetitionComplexity_ODE
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:28:34.703609+00:00
 -- url     : https://prove2.me/theorems/0d5e21ca-15ed-4e99-a11a-edd4a1ac0b59
 -- title:

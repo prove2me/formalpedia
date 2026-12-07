@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_76.hex_57.Def_DRBaseline_totalEmissions
 -- name    : DRBaseline_totalEmissions
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:39:53.2633+00:00
 -- url     : https://prove2.me/theorems/76577f4d-dd16-45ec-8ad1-b496b2077698
 -- title:

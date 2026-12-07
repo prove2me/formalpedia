@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_3c.hex_39.Thm_SpectralParab_proposition_5_2
 -- name    : SpectralParab.proposition_5_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:47:08.118676+00:00
 -- url     : https://prove2.me/theorems/3c39414e-b08d-410e-9d21-a39480998d31
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_80.hex_87.Def_MWMSLagrange_bsShip
 -- name    : MWMSLagrange_bsShip
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:01:20.57824+00:00
 -- url     : https://prove2.me/theorems/8087d5af-1823-42fb-9e13-f8d53baca0cd
 -- title:

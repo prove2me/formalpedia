@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_dd.hex_ea.Thm_ParallelHAC_lemma_18_large_merge_phases
 -- name    : ParallelHAC.lemma_18_large_merge_phases
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T11:29:53.407212+00:00
 -- url     : https://prove2.me/theorems/ddeaa0f8-6393-4115-b796-82ba1602d3db
 -- title:

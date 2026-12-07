@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c4.hex_43.Thm_WindowedMatching_price_mono
 -- name    : WindowedMatching.price_mono
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:27:44.406804+00:00
 -- url     : https://prove2.me/theorems/c443304e-bfa5-4478-9da4-8d44186928f4
 -- title:

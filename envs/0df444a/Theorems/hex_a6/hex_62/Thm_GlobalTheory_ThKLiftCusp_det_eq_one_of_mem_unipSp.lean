@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a6.hex_62.Thm_GlobalTheory_ThKLiftCusp_det_eq_one_of_mem_unipSp
 -- name    : GlobalTheory.ThKLiftCusp.det_eq_one_of_mem_unipSp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:18:21.368683+00:00
 -- url     : https://prove2.me/theorems/a662ec02-c989-52bc-be45-e93f4d93d4f0

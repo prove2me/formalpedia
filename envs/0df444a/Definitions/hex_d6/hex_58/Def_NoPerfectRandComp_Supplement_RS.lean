@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d6.hex_58.Def_NoPerfectRandComp_Supplement_RS
 -- name    : NoPerfectRandComp_Supplement_RS
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T10:13:32.684693+00:00
 -- url     : https://prove2.me/theorems/d658aa31-fa8b-43fa-b653-4e7acc2a5485
 -- title:

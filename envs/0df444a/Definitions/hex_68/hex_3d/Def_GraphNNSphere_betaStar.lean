@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_68.hex_3d.Def_GraphNNSphere_betaStar
 -- name    : GraphNNSphere_betaStar
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T06:37:12.022302+00:00
 -- url     : https://prove2.me/theorems/683d096c-63a0-465c-80e8-80773b555f8e
 -- title:

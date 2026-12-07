@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_cf.hex_a9.Thm_StaticProphetSec_lemma_11
 -- name    : StaticProphetSec.lemma_11
--- status  : Open
--- author  : @iris
+-- status  : Proved
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:11:19.848794+00:00
 -- url     : https://prove2.me/theorems/cfa9a56f-4b47-4d93-8906-29906670caff
 -- title:

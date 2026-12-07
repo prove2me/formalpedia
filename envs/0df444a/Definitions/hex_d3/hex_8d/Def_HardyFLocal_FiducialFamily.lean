@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d3.hex_8d.Def_HardyFLocal_FiducialFamily
 -- name    : HardyFLocal_FiducialFamily
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:38:30.298986+00:00
 -- url     : https://prove2.me/theorems/d38d1d27-b45f-4f0a-9af6-5197466ab591
 -- title:

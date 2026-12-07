@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_b6.Thm_GlobalTheory_TanVec_exists_tangent_matrix
 -- name    : GlobalTheory.TanVec.exists_tangent_matrix
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:13:17.333189+00:00
 -- url     : https://prove2.me/theorems/28b6033d-2eb4-57ed-872b-137aaea9ddc8

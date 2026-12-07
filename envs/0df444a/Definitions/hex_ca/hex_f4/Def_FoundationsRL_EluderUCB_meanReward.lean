@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ca.hex_f4.Def_FoundationsRL_EluderUCB_meanReward
 -- name    : FoundationsRL_EluderUCB_meanReward
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:19:40.046872+00:00
 -- url     : https://prove2.me/theorems/caf43c54-36bd-4807-aee2-65b5fd8ff89f
 -- title:

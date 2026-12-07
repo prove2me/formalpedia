@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_79.hex_a7.Thm_OmniThreshold_optimal_filled_eq_min
 -- name    : OmniThreshold.optimal_filled_eq_min
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T05:34:46.566143+00:00
 -- url     : https://prove2.me/theorems/79a750d7-18be-451d-b5e2-7398c1751745
 -- title:

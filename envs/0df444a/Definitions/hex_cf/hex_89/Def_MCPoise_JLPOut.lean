@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_cf.hex_89.Def_MCPoise_JLPOut
 -- name    : MCPoise_JLPOut
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:30:09.696787+00:00
 -- url     : https://prove2.me/theorems/cf8974c8-6886-4312-b1f9-7c214dc42c30
 -- title:

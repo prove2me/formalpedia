@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_a4.Thm_GlobalTheory_CompanionTheory_GroupCount_le_one_of_mul_le
 -- name    : GlobalTheory.CompanionTheory.GroupCount.le_one_of_mul_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:23:19.902654+00:00
 -- url     : https://prove2.me/theorems/50a46608-aad1-5ee9-bf7b-cc86cfa4aa6b

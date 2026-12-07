@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_13.hex_13.Thm_MagnonCode_AQEDC_norm_psiDesc
 -- name    : MagnonCode.AQEDC.norm_psiDesc
--- status  : Open
--- author  : @iris
+-- status  : Proved
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:41:27.757092+00:00
 -- url     : https://prove2.me/theorems/13135745-4427-43fe-9b0e-2d47b084b568
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_42.hex_66.Thm_KTUnitary_Synth_Supplement_theorem_6_19
 -- name    : KTUnitary.Synth.Supplement.theorem_6_19
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T08:20:00.535191+00:00
 -- url     : https://prove2.me/theorems/4266fa08-1e53-48b4-ae28-3ef5229cc35d
 -- title:

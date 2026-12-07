@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_16.hex_8c.Thm_CompetingSellers_Supplement_theorem_1_4_misaligned_model
 -- name    : CompetingSellers.Supplement.theorem_1_4_misaligned_model
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T17:34:09.214382+00:00
 -- url     : https://prove2.me/theorems/168c3255-40de-426e-bdc1-98cf320c6365
 -- title:

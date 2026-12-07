@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f7.hex_84.Def_CutRankSched_encInput
 -- name    : CutRankSched_encInput
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T13:32:22.354177+00:00
 -- url     : https://prove2.me/theorems/f7841e0b-269b-4cd0-80d2-203820f51996
 -- title:

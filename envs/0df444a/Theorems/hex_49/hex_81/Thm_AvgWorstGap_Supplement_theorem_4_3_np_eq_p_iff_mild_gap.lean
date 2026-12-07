@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_49.hex_81.Thm_AvgWorstGap_Supplement_theorem_4_3_np_eq_p_iff_mild_gap
 -- name    : AvgWorstGap.Supplement.theorem_4_3_np_eq_p_iff_mild_gap
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T05:09:08.664225+00:00
 -- url     : https://prove2.me/theorems/4981fdf2-b4a5-4416-8802-929910ac57e7
 -- title:

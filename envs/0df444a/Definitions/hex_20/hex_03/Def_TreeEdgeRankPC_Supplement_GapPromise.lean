@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_20.hex_03.Def_TreeEdgeRankPC_Supplement_GapPromise
 -- name    : TreeEdgeRankPC_Supplement_GapPromise
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T05:09:40.486146+00:00
 -- url     : https://prove2.me/theorems/2003fdb9-6ef8-4fe5-8bdc-b541c2972078
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c9.hex_2f.Thm_GeomDRSub_lemma_5_1
 -- name    : GeomDRSub.lemma_5_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:16:29.3192+00:00
 -- url     : https://prove2.me/theorems/c92fc5dc-b535-4f82-aa6b-f0c175471f4f
 -- title:

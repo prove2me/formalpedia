@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_37.hex_e9.Thm_BeyondDS_lemma_5_4
 -- name    : BeyondDS.lemma_5_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:13:45.614199+00:00
 -- url     : https://prove2.me/theorems/37e99ea6-3cec-4df1-a969-cbcb52d561d8
 -- title:

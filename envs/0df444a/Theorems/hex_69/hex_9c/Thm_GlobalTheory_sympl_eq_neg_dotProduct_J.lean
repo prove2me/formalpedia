@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_9c.Thm_GlobalTheory_sympl_eq_neg_dotProduct_J
 -- name    : GlobalTheory.sympl_eq_neg_dotProduct_J
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:24:20.98757+00:00
 -- url     : https://prove2.me/theorems/699ca606-990b-5212-b211-bdf779e59469

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_74.Thm_GlobalTheory_T_finiteAddChar_conj_eq_prod_placeResidueChars
 -- name    : GlobalTheory.T.finiteAddChar_conj_eq_prod_placeResidueChars
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:06:08.615845+00:00
 -- url     : https://prove2.me/theorems/d7743e0c-d155-57ab-b21b-7a5ebdfcb1c7

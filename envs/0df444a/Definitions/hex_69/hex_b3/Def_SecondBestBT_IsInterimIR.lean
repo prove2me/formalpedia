@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_69.hex_b3.Def_SecondBestBT_IsInterimIR
 -- name    : SecondBestBT_IsInterimIR
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:45:14.318967+00:00
 -- url     : https://prove2.me/theorems/69b34153-ab9d-42df-9454-9678fb8d89c7
 -- title:

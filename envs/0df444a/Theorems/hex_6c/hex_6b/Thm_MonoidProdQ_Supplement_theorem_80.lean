@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_6c.hex_6b.Thm_MonoidProdQ_Supplement_theorem_80
 -- name    : MonoidProdQ.Supplement.theorem_80
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T11:26:04.636505+00:00
 -- url     : https://prove2.me/theorems/6c6bca86-b85d-4bd0-97d9-866af1aa8354
 -- title:

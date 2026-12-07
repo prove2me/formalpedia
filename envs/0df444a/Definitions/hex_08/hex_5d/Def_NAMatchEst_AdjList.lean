@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_08.hex_5d.Def_NAMatchEst_AdjList
 -- name    : NAMatchEst_AdjList
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T02:47:13.758874+00:00
 -- url     : https://prove2.me/theorems/085df1c0-3bdb-47df-a89a-baf4af767590
 -- title:

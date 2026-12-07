@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_60.Thm_GlobalTheory_T_fockPolynomialSubstitution_commute_targetGlAction
 -- name    : GlobalTheory.T.fockPolynomialSubstitution_commute_targetGlAction
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:05:32.017133+00:00
 -- url     : https://prove2.me/theorems/9a605cde-872a-50e3-9bd4-189e25578125

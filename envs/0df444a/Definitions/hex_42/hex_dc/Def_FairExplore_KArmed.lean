@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_42.hex_dc.Def_FairExplore_KArmed
 -- name    : FairExplore_KArmed
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:14:38.674418+00:00
 -- url     : https://prove2.me/theorems/42dc4ee7-96f9-4ab9-9bfb-9db2e54dd918
 -- title:

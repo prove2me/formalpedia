@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_9d.Thm_UpperTheory_Gal_ClosedPhiFromClosedTrace_invQ_holds
 -- name    : UpperTheory.Gal.ClosedPhiFromClosedTrace.invQ_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T07:46:38.479496+00:00
 -- url     : https://prove2.me/theorems/ef9dd510-94fa-5af9-a783-abbc578a4f9d

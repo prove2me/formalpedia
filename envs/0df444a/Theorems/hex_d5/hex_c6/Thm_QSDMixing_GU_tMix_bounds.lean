@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_d5.hex_c6.Thm_QSDMixing_GU_tMix_bounds
 -- name    : QSDMixing.GU.tMix_bounds
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:55:44.133801+00:00
 -- url     : https://prove2.me/theorems/d5c6c394-736d-4e9f-80c0-88450c82db07
 -- title:

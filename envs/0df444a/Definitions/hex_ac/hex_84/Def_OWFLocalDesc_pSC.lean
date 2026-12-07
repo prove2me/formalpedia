@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ac.hex_84.Def_OWFLocalDesc_pSC
 -- name    : OWFLocalDesc_pSC
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:47:03.910302+00:00
 -- url     : https://prove2.me/theorems/ac84bda5-f410-4a75-b11c-ea0b8c44907d
 -- title:

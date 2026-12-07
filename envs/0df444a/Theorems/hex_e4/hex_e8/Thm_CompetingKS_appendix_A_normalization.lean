@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_e4.hex_e8.Thm_CompetingKS_appendix_A_normalization
 -- name    : CompetingKS.appendix_A_normalization
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:17:24.120655+00:00
 -- url     : https://prove2.me/theorems/e4e89d60-00bd-4042-bc40-2d0191a491cc
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_75.hex_86.Def_BinaryQueryLB_CK
 -- name    : BinaryQueryLB_CK
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:43:35.338402+00:00
 -- url     : https://prove2.me/theorems/7586684d-62f9-4c9e-b270-f94493113888
 -- title:

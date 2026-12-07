@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_3a.Thm_GlobalTheory_HoweLocal_map_div_mem_normGroup
 -- name    : GlobalTheory.HoweLocal.map_div_mem_normGroup
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:39:54.249515+00:00
 -- url     : https://prove2.me/theorems/af3ac103-d477-5c92-9ea5-24e4799596c6

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_f6.Thm_UpperTheory_exists_basis_algMod_laplacian_of_types_centre
 -- name    : UpperTheory.exists_basis_algMod_laplacian_of_types_centre
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:36:16.629412+00:00
 -- url     : https://prove2.me/theorems/5bf6fd22-81de-5085-8ad6-137965406b40

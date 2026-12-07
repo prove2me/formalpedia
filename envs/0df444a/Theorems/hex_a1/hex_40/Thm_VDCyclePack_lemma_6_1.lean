@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_a1.hex_40.Thm_VDCyclePack_lemma_6_1
 -- name    : VDCyclePack.lemma_6_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T13:08:39.574199+00:00
 -- url     : https://prove2.me/theorems/a1407a00-9148-438c-8b11-89fe39ef8a5d
 -- title:

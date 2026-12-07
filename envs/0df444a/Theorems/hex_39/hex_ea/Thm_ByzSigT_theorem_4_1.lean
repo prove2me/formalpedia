@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_39.hex_ea.Thm_ByzSigT_theorem_4_1
 -- name    : ByzSigT.theorem_4_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T20:56:30.782698+00:00
 -- url     : https://prove2.me/theorems/39eac105-9a9e-42c3-8ac2-faaee2e30965
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_4f.hex_41.Thm_HellmanLevy_CBER_lemma_A_1
 -- name    : HellmanLevy.CBER.lemma_A_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T18:55:56.113708+00:00
 -- url     : https://prove2.me/theorems/4f4185a7-20fa-48b1-835e-9d1c9c148ea6
 -- title:

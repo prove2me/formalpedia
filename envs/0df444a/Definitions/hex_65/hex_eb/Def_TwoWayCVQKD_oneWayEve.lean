@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_65.hex_eb.Def_TwoWayCVQKD_oneWayEve
 -- name    : TwoWayCVQKD_oneWayEve
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:45:53.528987+00:00
 -- url     : https://prove2.me/theorems/65ebbb1f-7c8f-4b39-8421-74193be0aac5
 -- title:

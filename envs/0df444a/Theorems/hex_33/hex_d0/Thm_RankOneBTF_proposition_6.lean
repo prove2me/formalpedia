@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_33.hex_d0.Thm_RankOneBTF_proposition_6
 -- name    : RankOneBTF.proposition_6
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:24:39.115677+00:00
 -- url     : https://prove2.me/theorems/33d07228-2b85-4c2d-bb53-960c1bf0e40f
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_a9.hex_af.Thm_CutRankSched_dp_invariant
 -- name    : CutRankSched.dp_invariant
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T13:37:13.906754+00:00
 -- url     : https://prove2.me/theorems/a9af513e-022a-4702-80c2-181c70061f79
 -- title:

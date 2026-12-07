@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7e.hex_66.Def_ProxGapTight_distToCode
 -- name    : ProxGapTight_distToCode
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T07:44:27.656483+00:00
 -- url     : https://prove2.me/theorems/7e66d60f-515a-41fc-9699-acae20c8d4c5
 -- title:

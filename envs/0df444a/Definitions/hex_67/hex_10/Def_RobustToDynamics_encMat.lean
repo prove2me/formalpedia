@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_67.hex_10.Def_RobustToDynamics_encMat
 -- name    : RobustToDynamics_encMat
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:37:41.710334+00:00
 -- url     : https://prove2.me/theorems/6710a3bb-7dc1-4044-80d2-cf5180ed66b7
 -- title:

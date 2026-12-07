@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_df.Thm_GlobalTheory_DblVacSiegelAny_chr_det_eq_one_any
 -- name    : GlobalTheory.DblVacSiegelAny.chr_det_eq_one_any
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T05:16:30.712599+00:00
 -- url     : https://prove2.me/theorems/6cdfb381-4e1b-58ce-b956-449fcb6a55ae

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_f4.hex_04.Thm_ContAssortLogit_eq_25
 -- name    : ContAssortLogit.eq_25
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:37:00.280297+00:00
 -- url     : https://prove2.me/theorems/f404b43b-ee13-4f33-8746-d10886a5c190
 -- title:

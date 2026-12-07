@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_cb.Thm_GlobalTheory_Core_Ht2_KernelS_kernel_le_sharp
 -- name    : GlobalTheory.Core.Ht2.KernelS.kernel_le_sharp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-05T22:25:20.271245+00:00
 -- url     : https://prove2.me/theorems/d2cb447d-1e79-52bc-8015-792265055978

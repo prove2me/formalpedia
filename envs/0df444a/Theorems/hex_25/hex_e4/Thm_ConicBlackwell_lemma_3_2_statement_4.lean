@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_25.hex_e4.Thm_ConicBlackwell_lemma_3_2_statement_4
 -- name    : ConicBlackwell.lemma_3_2_statement_4
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T12:42:29.315992+00:00
 -- url     : https://prove2.me/theorems/25e47273-eeab-48ea-8e23-58f12fd456ee
 -- title:

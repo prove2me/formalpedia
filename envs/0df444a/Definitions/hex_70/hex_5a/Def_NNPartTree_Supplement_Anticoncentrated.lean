@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_70.hex_5a.Def_NNPartTree_Supplement_Anticoncentrated
 -- name    : NNPartTree_Supplement_Anticoncentrated
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T08:10:38.83928+00:00
 -- url     : https://prove2.me/theorems/705ae794-2854-416a-bbfd-d06696da388b
 -- title:

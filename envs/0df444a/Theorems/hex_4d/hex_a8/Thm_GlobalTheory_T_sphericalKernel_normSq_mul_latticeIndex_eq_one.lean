@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_a8.Thm_GlobalTheory_T_sphericalKernel_normSq_mul_latticeIndex_eq_one
 -- name    : GlobalTheory.T.sphericalKernel_normSq_mul_latticeIndex_eq_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T05:13:31.134579+00:00
 -- url     : https://prove2.me/theorems/4da87a8f-b1ab-5c6a-b9df-01648b3c0270

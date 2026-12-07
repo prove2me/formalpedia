@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_6e.hex_c0.Thm_ForecastAggLearn_eq_5
 -- name    : ForecastAggLearn.eq_5
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:26:47.809293+00:00
 -- url     : https://prove2.me/theorems/6ec01fce-bfd0-4b6b-b407-3ecb66abd373
 -- title:

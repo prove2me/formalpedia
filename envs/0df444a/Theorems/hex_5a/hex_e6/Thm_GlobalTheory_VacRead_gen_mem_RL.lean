@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_e6.Thm_GlobalTheory_VacRead_gen_mem_RL
 -- name    : GlobalTheory.VacRead.gen_mem_RL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T04:48:59.016243+00:00
 -- url     : https://prove2.me/theorems/5ae6f25c-2542-5ad4-945f-a1239cd5aeef

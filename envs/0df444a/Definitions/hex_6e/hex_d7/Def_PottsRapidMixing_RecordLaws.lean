@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_6e.hex_d7.Def_PottsRapidMixing_RecordLaws
 -- name    : PottsRapidMixing_RecordLaws
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:54:40.417628+00:00
 -- url     : https://prove2.me/theorems/6ed7ebc4-e537-438b-9958-be8f257c5b8f
 -- title:

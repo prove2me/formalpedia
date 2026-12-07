@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a8.hex_31.Def_TrustIPM_trsModel
 -- name    : TrustIPM_trsModel
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:16:09.683197+00:00
 -- url     : https://prove2.me/theorems/a831df69-83f1-4c1f-ab4b-7c3e00dbe026
 -- title:

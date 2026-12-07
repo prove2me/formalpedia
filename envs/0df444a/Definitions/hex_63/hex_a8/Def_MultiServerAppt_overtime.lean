@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_63.hex_a8.Def_MultiServerAppt_overtime
 -- name    : MultiServerAppt_overtime
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:00:34.102348+00:00
 -- url     : https://prove2.me/theorems/63a8e4de-605f-4691-9cb7-463d7afbc981
 -- title:

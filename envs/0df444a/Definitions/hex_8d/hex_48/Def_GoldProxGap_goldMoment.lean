@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_8d.hex_48.Def_GoldProxGap_goldMoment
 -- name    : GoldProxGap_goldMoment
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:21:48.2307+00:00
 -- url     : https://prove2.me/theorems/8d485d37-a3cd-4522-bf3b-4d4bf7455261
 -- title:

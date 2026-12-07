@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_65.hex_9e.Thm_FocusSetRB_theorem_5
 -- name    : FocusSetRB.theorem_5
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:20:26.374392+00:00
 -- url     : https://prove2.me/theorems/659e224c-a649-42fc-965b-9d75c6ea5040
 -- title:

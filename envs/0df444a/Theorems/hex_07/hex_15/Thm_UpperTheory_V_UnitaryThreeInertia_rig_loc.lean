@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_15.Thm_UpperTheory_V_UnitaryThreeInertia_rig_loc
 -- name    : UpperTheory.V.UnitaryThreeInertia.rig_loc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:43:35.642218+00:00
 -- url     : https://prove2.me/theorems/0715d088-3b36-5851-9c21-95c9838ba1d8

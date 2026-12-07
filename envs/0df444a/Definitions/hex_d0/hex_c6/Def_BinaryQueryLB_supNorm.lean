@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d0.hex_c6.Def_BinaryQueryLB_supNorm
 -- name    : BinaryQueryLB_supNorm
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:42:53.330895+00:00
 -- url     : https://prove2.me/theorems/d0c656db-a978-4063-a884-cf3acc04c6c6
 -- title:

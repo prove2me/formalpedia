@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_5a.Thm_GlobalTheory_T_eisenstein_div_closedDisc_of_topBasis
 -- name    : GlobalTheory.T.eisenstein_div_closedDisc_of_topBasis
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-05T23:06:31.380487+00:00
 -- url     : https://prove2.me/theorems/8c5aa467-bb51-59af-8eea-14617fd59099

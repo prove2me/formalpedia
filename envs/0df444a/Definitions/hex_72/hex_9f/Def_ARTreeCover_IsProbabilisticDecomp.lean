@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_72.hex_9f.Def_ARTreeCover_IsProbabilisticDecomp
 -- name    : ARTreeCover_IsProbabilisticDecomp
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T20:54:15.103279+00:00
 -- url     : https://prove2.me/theorems/729f7875-bb6e-478d-b1bb-9a6f32ecbce6
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_31.Thm_GlobalTheory_T_convolution_right_invariant_open
 -- name    : GlobalTheory.T.convolution_right_invariant_open
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:04:00.205021+00:00
 -- url     : https://prove2.me/theorems/a331c2cc-c88e-56fd-94e0-122e898c2a5b

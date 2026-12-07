@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d8.hex_c8.Def_RiskAverseConsistency_empiricalObjective
 -- name    : RiskAverseConsistency_empiricalObjective
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:22:57.215549+00:00
 -- url     : https://prove2.me/theorems/d8c85203-01f4-4902-b0f5-e277d625d942
 -- title:

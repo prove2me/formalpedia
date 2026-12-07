@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d4.hex_88.Def_EffRobustLearn_gradF
 -- name    : EffRobustLearn_gradF
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:38:31.335397+00:00
 -- url     : https://prove2.me/theorems/d488f147-3ced-450f-b91c-13acc57e6b47
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_35.hex_6a.Def_AutoQMem_Lindblad_LogicalQubit_inVX
 -- name    : AutoQMem_Lindblad_LogicalQubit_inVX
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:58:09.656216+00:00
 -- url     : https://prove2.me/theorems/356a5a93-0bd0-418e-874b-fb12202a3763
 -- title:

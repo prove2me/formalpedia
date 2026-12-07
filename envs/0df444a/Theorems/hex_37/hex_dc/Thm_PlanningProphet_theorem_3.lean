@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_37.hex_dc.Thm_PlanningProphet_theorem_3
 -- name    : PlanningProphet.theorem_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:12:45.57065+00:00
 -- url     : https://prove2.me/theorems/37dc5735-747a-4088-bacd-a92816d3faa2
 -- title:

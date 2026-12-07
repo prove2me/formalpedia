@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a0.hex_30.Def_EntangledPIR_honest
 -- name    : EntangledPIR_honest
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T11:12:30.924103+00:00
 -- url     : https://prove2.me/theorems/a0306b1a-06b5-40cf-89bb-7619381f9ad0
 -- title:

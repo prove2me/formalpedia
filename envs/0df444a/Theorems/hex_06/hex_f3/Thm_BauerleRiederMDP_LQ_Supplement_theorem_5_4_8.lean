@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_06.hex_f3.Thm_BauerleRiederMDP_LQ_Supplement_theorem_5_4_8
 -- name    : BauerleRiederMDP.LQ.Supplement.theorem_5_4_8
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-26T23:54:40.808918+00:00
 -- url     : https://prove2.me/theorems/06f3de90-df7c-5d40-a3dc-135b43bb69f7
 -- title:

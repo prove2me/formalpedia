@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_64.hex_9d.Thm_NKtLB_Supplement_theorem_82
 -- name    : NKtLB.Supplement.theorem_82
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T05:46:09.391696+00:00
 -- url     : https://prove2.me/theorems/649d467d-5eb1-4e5c-997a-24b59fcd3d5f
 -- title:

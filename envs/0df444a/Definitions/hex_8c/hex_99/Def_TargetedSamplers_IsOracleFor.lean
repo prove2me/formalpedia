@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_8c.hex_99.Def_TargetedSamplers_IsOracleFor
 -- name    : TargetedSamplers_IsOracleFor
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T04:04:02.380825+00:00
 -- url     : https://prove2.me/theorems/8c9972be-b150-43cd-b5dc-22d4939b9358
 -- title:

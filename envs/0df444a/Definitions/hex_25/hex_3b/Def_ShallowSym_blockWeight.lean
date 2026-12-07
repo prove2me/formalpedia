@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_25.hex_3b.Def_ShallowSym_blockWeight
 -- name    : ShallowSym_blockWeight
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:59:09.732206+00:00
 -- url     : https://prove2.me/theorems/253b5b5f-ad7c-4077-ae12-802cd67cb31e
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_41.hex_7f.Def_DynConnWC_Run
 -- name    : DynConnWC_Run
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:34:34.373204+00:00
 -- url     : https://prove2.me/theorems/417faed7-307d-4173-9f4e-874f6758eb5b
 -- title:

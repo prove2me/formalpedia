@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_5b.Thm_RoughSurfaceScattering_Gimp_upper_halfplane_rep
 -- name    : RoughSurfaceScattering.Gimp_upper_halfplane_rep
--- status  : Open
+-- status  : Proved
 -- author  : @もち
 -- created : 2026-12-04T04:29:41.274485+00:00
 -- url     : https://prove2.me/theorems/0b5b5d85-1662-5679-b045-636a179af47d

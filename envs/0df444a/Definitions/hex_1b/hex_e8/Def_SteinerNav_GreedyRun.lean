@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_1b.hex_e8.Def_SteinerNav_GreedyRun
 -- name    : SteinerNav_GreedyRun
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:46:48.784001+00:00
 -- url     : https://prove2.me/theorems/1be817df-49ed-4a22-be05-d24b04c9cbca
 -- title:

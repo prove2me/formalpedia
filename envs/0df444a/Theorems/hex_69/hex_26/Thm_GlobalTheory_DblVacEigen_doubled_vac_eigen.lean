@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_26.Thm_GlobalTheory_DblVacEigen_doubled_vac_eigen
 -- name    : GlobalTheory.DblVacEigen.doubled_vac_eigen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-05T22:35:22.663548+00:00
 -- url     : https://prove2.me/theorems/6926609b-1e00-53e0-a66a-245ae602fe4d

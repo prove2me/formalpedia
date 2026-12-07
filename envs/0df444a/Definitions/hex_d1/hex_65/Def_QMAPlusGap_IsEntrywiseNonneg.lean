@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d1.hex_65.Def_QMAPlusGap_IsEntrywiseNonneg
 -- name    : QMAPlusGap_IsEntrywiseNonneg
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T04:05:17.6045+00:00
 -- url     : https://prove2.me/theorems/d165a6c3-20e8-4170-9897-d8776a6074af
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_dc.hex_7f.Def_WildeQIT_EntBreaking_IsChoiKrausDecomposition
 -- name    : WildeQIT_EntBreaking_IsChoiKrausDecomposition
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T04:26:07.65386+00:00
 -- url     : https://prove2.me/theorems/dc7f3fa8-e62f-4c23-b621-6b22c8b0a772
 -- title:

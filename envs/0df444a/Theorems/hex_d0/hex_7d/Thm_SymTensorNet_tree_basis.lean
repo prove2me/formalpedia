@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_d0.hex_7d.Thm_SymTensorNet_tree_basis
 -- name    : SymTensorNet.tree_basis
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T17:21:23.051139+00:00
 -- url     : https://prove2.me/theorems/d07dd993-78cb-44f8-8f8a-bc27fd61df58
 -- title:

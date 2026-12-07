@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_fb.hex_4e.Thm_PureDPQR_proposition_23
 -- name    : PureDPQR.proposition_23
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T08:00:51.823885+00:00
 -- url     : https://prove2.me/theorems/fb4e156b-6089-485a-af89-30e80c3b210c
 -- title:

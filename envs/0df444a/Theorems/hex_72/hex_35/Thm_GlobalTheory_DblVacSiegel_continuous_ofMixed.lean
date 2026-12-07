@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_35.Thm_GlobalTheory_DblVacSiegel_continuous_ofMixed
 -- name    : GlobalTheory.DblVacSiegel.continuous_ofMixed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:29:57.66186+00:00
 -- url     : https://prove2.me/theorems/72354d33-187e-5860-80f8-40e3971e1391

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_c3.Thm_QAlgorithms_Papers_Independent_Intake100_P95_matrixUnitInversions
 -- name    : QAlgorithms.Papers.Independent.Intake100.P95.matrixUnitInversions
--- status  : Open
+-- status  : Proved
 -- author  : @Gohan
 -- created : 2026-10-30T15:55:29.420137+00:00
 -- url     : https://prove2.me/theorems/e2c34e10-506d-4228-b6a1-8cf5474a9cba

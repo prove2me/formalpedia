@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_f8.Thm_GlobalTheory_KBridgeConv_local_of_ofGAd_mem_stabK
 -- name    : GlobalTheory.KBridgeConv.local_of_ofGAd_mem_stabK
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T04:35:21.081485+00:00
 -- url     : https://prove2.me/theorems/77f8437d-48cc-54ce-9775-d8e135b66c91

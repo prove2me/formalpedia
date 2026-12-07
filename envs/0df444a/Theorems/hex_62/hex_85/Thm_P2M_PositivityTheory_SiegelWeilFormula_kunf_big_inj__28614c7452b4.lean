@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_85.Thm_P2M_PositivityTheory_SiegelWeilFormula_kunf_big_inj__28614c7452b4
 -- name    : P2M_PositivityTheory_SiegelWeilFormula_kunf_big_inj__28614c7452b4
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:28:28.917485+00:00
 -- url     : https://prove2.me/theorems/6285cb7e-70ff-5276-a308-650f1998f48f

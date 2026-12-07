@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_67.Thm_PositivityTheory_AdelicQuotientData_tableDegreeThreeBase_per_cmul
 -- name    : PositivityTheory.AdelicQuotientData.tableDegreeThreeBase.per_cmul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:30:51.190543+00:00
 -- url     : https://prove2.me/theorems/ac675e47-9ee1-5d3b-aae1-daeae96f923c

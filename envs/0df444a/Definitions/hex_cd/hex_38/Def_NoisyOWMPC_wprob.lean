@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_cd.hex_38.Def_NoisyOWMPC_wprob
 -- name    : NoisyOWMPC_wprob
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T07:39:22.352036+00:00
 -- url     : https://prove2.me/theorems/cd38176f-991d-4073-bd41-4a75dc9c08ae
 -- title:

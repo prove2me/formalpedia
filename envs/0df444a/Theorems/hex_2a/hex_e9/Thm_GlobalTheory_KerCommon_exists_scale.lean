@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_e9.Thm_GlobalTheory_KerCommon_exists_scale
 -- name    : GlobalTheory.KerCommon.exists_scale
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:40:51.554926+00:00
 -- url     : https://prove2.me/theorems/2ae9ac98-b53a-546b-a619-2fef0e97eb8e

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_bd.hex_1e.Def_CommodityCPC_Model
 -- name    : CommodityCPC_Model
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:50:51.623712+00:00
 -- url     : https://prove2.me/theorems/bd1ebcf8-9e76-40b8-86e2-259510d45fe7
 -- title:

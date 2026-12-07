@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_b6.hex_83.Thm_CovariateSAA_proposition_4
 -- name    : CovariateSAA.proposition_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:30:02.310156+00:00
 -- url     : https://prove2.me/theorems/b683ad4e-9c45-4b8c-a34d-8d7a4c1041e5
 -- title:

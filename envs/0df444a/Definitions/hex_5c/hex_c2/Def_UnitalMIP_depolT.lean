@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5c.hex_c2.Def_UnitalMIP_depolT
 -- name    : UnitalMIP_depolT
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T10:38:26.805106+00:00
 -- url     : https://prove2.me/theorems/5cc282e6-b9e9-4f14-85ec-baf8563053d6
 -- title:

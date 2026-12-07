@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_43.hex_64.Thm_WeightedCongestionBR_lemma_8
 -- name    : WeightedCongestionBR.lemma_8
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:19:19.011227+00:00
 -- url     : https://prove2.me/theorems/43645a7d-be05-4207-b6d2-4165d9658512
 -- title:

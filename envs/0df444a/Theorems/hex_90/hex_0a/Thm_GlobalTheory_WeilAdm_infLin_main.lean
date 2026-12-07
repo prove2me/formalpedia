@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_0a.Thm_GlobalTheory_WeilAdm_infLin_main
 -- name    : GlobalTheory.WeilAdm.infLin_main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-05T23:10:30.288586+00:00
 -- url     : https://prove2.me/theorems/900a872c-837d-57fb-ae42-882640d63d3e

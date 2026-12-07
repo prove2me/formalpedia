@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_09.Thm_GlobalTheory_TraceLift_exists_thF_eq_thetaKO
 -- name    : GlobalTheory.TraceLift.exists_thF_eq_thetaKO
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T03:30:01.233015+00:00
 -- url     : https://prove2.me/theorems/1309b0b6-83aa-5615-be8f-21428a5055b3

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_90.hex_13.Thm_PottsCIZeroFree_lemma_4_11
 -- name    : PottsCIZeroFree.lemma_4_11
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T20:29:20.000099+00:00
 -- url     : https://prove2.me/theorems/90139a9f-25a1-4f31-b391-e796ae419987
 -- title:

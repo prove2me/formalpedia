@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_61.hex_f8.Def_CallCountPOPBR_Supplement_sumset
 -- name    : CallCountPOPBR_Supplement_sumset
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-17T00:02:11.058563+00:00
 -- url     : https://prove2.me/theorems/61f8cb87-3351-4a76-9632-da60088d6138
 -- title:

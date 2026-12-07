@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ee.hex_1c.Def_TRSHolderKL_lam1
 -- name    : TRSHolderKL_lam1
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:49:46.043088+00:00
 -- url     : https://prove2.me/theorems/ee1c1425-9af9-4a87-8141-15b286b49adf
 -- title:

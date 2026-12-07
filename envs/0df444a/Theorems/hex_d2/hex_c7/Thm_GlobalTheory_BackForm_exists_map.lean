@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_c7.Thm_GlobalTheory_BackForm_exists_map
 -- name    : GlobalTheory.BackForm.exists_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-05T21:18:52.990225+00:00
 -- url     : https://prove2.me/theorems/d2c71654-c9a6-5322-bc4f-dfea71561cfc

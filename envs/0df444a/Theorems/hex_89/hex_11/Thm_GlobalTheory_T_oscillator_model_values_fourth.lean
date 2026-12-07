@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_11.Thm_GlobalTheory_T_oscillator_model_values_fourth
 -- name    : GlobalTheory.T.oscillator_model_values_fourth
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T03:30:42.831719+00:00
 -- url     : https://prove2.me/theorems/8911e440-f5c5-549d-87fd-4850f64dcb53

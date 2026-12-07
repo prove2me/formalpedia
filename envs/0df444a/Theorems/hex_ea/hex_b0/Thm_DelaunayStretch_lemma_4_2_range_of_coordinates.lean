@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ea.hex_b0.Thm_DelaunayStretch_lemma_4_2_range_of_coordinates
 -- name    : DelaunayStretch.lemma_4_2_range_of_coordinates
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T02:54:06.483334+00:00
 -- url     : https://prove2.me/theorems/eab0d976-a259-4ee9-a92b-15609bc8b764
 -- title:

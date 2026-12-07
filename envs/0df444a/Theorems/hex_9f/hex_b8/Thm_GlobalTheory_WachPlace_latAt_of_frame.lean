@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_b8.Thm_GlobalTheory_WachPlace_latAt_of_frame
 -- name    : GlobalTheory.WachPlace.latAt_of_frame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T23:23:15.224752+00:00
 -- url     : https://prove2.me/theorems/9fb8a402-b845-5129-91de-9e5387cb6505

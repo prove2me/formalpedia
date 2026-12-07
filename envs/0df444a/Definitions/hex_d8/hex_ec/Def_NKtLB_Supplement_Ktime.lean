@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d8.hex_ec.Def_NKtLB_Supplement_Ktime
 -- name    : NKtLB_Supplement_Ktime
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T05:17:17.358175+00:00
 -- url     : https://prove2.me/theorems/d8ecab7f-bb0b-4d16-9ffc-7af65c49b78a
 -- title:

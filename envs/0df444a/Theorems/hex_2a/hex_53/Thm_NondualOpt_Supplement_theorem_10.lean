@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_2a.hex_53.Thm_NondualOpt_Supplement_theorem_10
 -- name    : NondualOpt.Supplement.theorem_10
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T01:16:16.399842+00:00
 -- url     : https://prove2.me/theorems/2a53c06c-0cef-47e4-8994-d355768aec8c
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_26.hex_ef.Def_ParallelHAC_HACRun_phaseEnd
 -- name    : ParallelHAC_HACRun_phaseEnd
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T11:28:23.912671+00:00
 -- url     : https://prove2.me/theorems/26eff857-b933-4467-b70b-a968413f8d46
 -- title:

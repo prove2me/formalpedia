@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_64.hex_d4.Thm_QSampVerif_lemma_4_3
 -- name    : QSampVerif.lemma_4_3
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-11T08:28:49.943278+00:00
 -- url     : https://prove2.me/theorems/64d4edae-d31b-416d-baca-6aafe72515a7
 -- title:

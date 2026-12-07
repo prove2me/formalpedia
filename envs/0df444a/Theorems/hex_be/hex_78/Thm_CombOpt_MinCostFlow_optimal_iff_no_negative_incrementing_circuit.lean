@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_be.hex_78.Thm_CombOpt_MinCostFlow_optimal_iff_no_negative_incrementing_circuit
 -- name    : CombOpt.MinCostFlow.optimal_iff_no_negative_incrementing_circuit
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:03:45.55024+00:00
 -- url     : https://prove2.me/theorems/be78ddc8-aab6-484e-9bd1-0901375257a3
 -- title:

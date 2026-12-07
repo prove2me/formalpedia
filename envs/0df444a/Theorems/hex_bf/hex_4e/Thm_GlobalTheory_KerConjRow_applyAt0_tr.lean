@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_4e.Thm_GlobalTheory_KerConjRow_applyAt0_tr
 -- name    : GlobalTheory.KerConjRow.applyAt0_tr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:42:47.144412+00:00
 -- url     : https://prove2.me/theorems/bf4e548b-2a5b-5928-9c1b-f90b4119fa35

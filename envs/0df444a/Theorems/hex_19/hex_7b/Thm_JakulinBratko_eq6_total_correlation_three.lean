@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_19.hex_7b.Thm_JakulinBratko_eq6_total_correlation_three
 -- name    : JakulinBratko.eq6_total_correlation_three
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T16:03:17.070672+00:00
 -- url     : https://prove2.me/theorems/197bcc45-611c-4414-bbb4-3ceb12ccdd20
 -- title:

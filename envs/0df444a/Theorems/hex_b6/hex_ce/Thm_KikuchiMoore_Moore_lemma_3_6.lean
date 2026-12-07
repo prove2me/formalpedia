@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_ce.Thm_KikuchiMoore_Moore_lemma_3_6
 -- name    : KikuchiMoore.Moore.lemma_3_6
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-11-09T22:42:36.456891+00:00
 -- url     : https://prove2.me/theorems/b6cece87-7469-4364-9c77-cd78c7920dd5

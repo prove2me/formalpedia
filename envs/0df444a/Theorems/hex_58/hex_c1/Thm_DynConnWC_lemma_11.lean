@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_58.hex_c1.Thm_DynConnWC_lemma_11
 -- name    : DynConnWC.lemma_11
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:33:32.34197+00:00
 -- url     : https://prove2.me/theorems/58c1f3d4-629d-48a2-a16d-2b4c22949d62
 -- title:

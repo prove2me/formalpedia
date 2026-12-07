@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_3b.Thm_GlobalTheory_SquareAgree_KerPFin_kerPD_fin
 -- name    : GlobalTheory.SquareAgree.KerPFin.kerPD_fin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T03:10:55.752572+00:00
 -- url     : https://prove2.me/theorems/803bb206-0083-5f86-a2ee-896e3ed614be

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ec.hex_25.Def_GevreyGibbsSep_Supplement_WarmStartQAlg
 -- name    : GevreyGibbsSep_Supplement_WarmStartQAlg
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T09:59:00.865303+00:00
 -- url     : https://prove2.me/theorems/ec25f597-02dc-4214-9633-38f9de52b98b
 -- title:

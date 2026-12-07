@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_47.Thm_GlobalTheory_T_isIrreducible_of_anisotropic_form_highestWeight
 -- name    : GlobalTheory.T.isIrreducible_of_anisotropic_form_highestWeight
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:09:29.895981+00:00
 -- url     : https://prove2.me/theorems/6c47f23e-3ae4-583b-a34d-008217eab266

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_88.hex_16.Def_ProxGapTight_Phi
 -- name    : ProxGapTight_Phi
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T07:44:48.054267+00:00
 -- url     : https://prove2.me/theorems/8816d181-0284-4a15-88f8-7bad91ed68ea
 -- title:

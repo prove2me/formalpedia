@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_83.hex_ba.Def_Max3CutHard_WInst
 -- name    : Max3CutHard_WInst
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:43:40.853813+00:00
 -- url     : https://prove2.me/theorems/83ba914d-9517-495d-aa49-dc53c4898560
 -- title:

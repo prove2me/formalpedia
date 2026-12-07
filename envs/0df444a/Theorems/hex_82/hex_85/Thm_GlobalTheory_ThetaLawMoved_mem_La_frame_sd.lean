@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_85.Thm_GlobalTheory_ThetaLawMoved_mem_La_frame_sd
 -- name    : GlobalTheory.ThetaLawMoved.mem_La_frame_sd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-05T22:49:13.421526+00:00
 -- url     : https://prove2.me/theorems/82859e48-934a-5b9b-85d8-647ddcd6499f

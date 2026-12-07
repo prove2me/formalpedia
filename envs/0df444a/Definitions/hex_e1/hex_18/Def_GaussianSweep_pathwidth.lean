@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e1.hex_18.Def_GaussianSweep_pathwidth
 -- name    : GaussianSweep_pathwidth
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T07:53:47.817499+00:00
 -- url     : https://prove2.me/theorems/e118d835-d69f-4a47-960d-1c4af9de6033
 -- title:

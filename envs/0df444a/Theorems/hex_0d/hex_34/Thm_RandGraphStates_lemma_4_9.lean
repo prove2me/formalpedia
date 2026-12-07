@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_0d.hex_34.Thm_RandGraphStates_lemma_4_9
 -- name    : RandGraphStates.lemma_4_9
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T11:02:22.077202+00:00
 -- url     : https://prove2.me/theorems/0d341095-f334-4479-82c5-0ccf3b0829cd
 -- title:

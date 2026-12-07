@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_e8.hex_13.Thm_FoundationsRL_EluderUCB_sorted_width_le
 -- name    : FoundationsRL.EluderUCB.sorted_width_le
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:23:38.734556+00:00
 -- url     : https://prove2.me/theorems/e813be16-1316-4608-bc14-49620f56cef9
 -- title:

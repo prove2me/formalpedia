@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c8.hex_24.Thm_TreeCoverLB_proposition_5_9
 -- name    : TreeCoverLB.proposition_5_9
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:25:28.171642+00:00
 -- url     : https://prove2.me/theorems/c82471f9-b95b-407d-9c4a-e49f790a9ae1
 -- title:

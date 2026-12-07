@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_c0.Thm_GlobalTheory_T_semilinear_projective_module_compose
 -- name    : GlobalTheory.T.semilinear_projective_module_compose
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-05T21:13:26.61446+00:00
 -- url     : https://prove2.me/theorems/0cc01bbf-da53-53e5-b2e8-ff4b0e89d3c0

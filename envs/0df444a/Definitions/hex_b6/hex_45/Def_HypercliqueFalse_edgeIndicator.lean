@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b6.hex_45.Def_HypercliqueFalse_edgeIndicator
 -- name    : HypercliqueFalse_edgeIndicator
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T17:30:57.602753+00:00
 -- url     : https://prove2.me/theorems/b6451a56-2672-45f8-baf8-a4d98e7f1a04
 -- title:

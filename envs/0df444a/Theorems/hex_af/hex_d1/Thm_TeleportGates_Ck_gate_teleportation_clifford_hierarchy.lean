@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_af.hex_d1.Thm_TeleportGates_Ck_gate_teleportation_clifford_hierarchy
 -- name    : TeleportGates.Ck.gate_teleportation_clifford_hierarchy
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T03:16:34.710172+00:00
 -- url     : https://prove2.me/theorems/afd10757-b31b-43d3-9378-85b29e8c8eb1
 -- title:

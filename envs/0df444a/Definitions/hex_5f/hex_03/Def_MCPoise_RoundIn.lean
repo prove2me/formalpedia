@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5f.hex_03.Def_MCPoise_RoundIn
 -- name    : MCPoise_RoundIn
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:32:53.863209+00:00
 -- url     : https://prove2.me/theorems/5f032097-736d-4055-bd3b-5be6ae699d53
 -- title:

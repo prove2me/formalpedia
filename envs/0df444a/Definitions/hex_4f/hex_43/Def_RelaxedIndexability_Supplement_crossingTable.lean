@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4f.hex_43.Def_RelaxedIndexability_Supplement_crossingTable
 -- name    : RelaxedIndexability_Supplement_crossingTable
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-27T03:02:56.594398+00:00
 -- url     : https://prove2.me/theorems/4f4351af-8ace-5138-b511-ee1b6c065a28
 -- title:

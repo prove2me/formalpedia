@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ce.hex_c7.Def_FeedbackSwitching_holdingP
 -- name    : FeedbackSwitching_holdingP
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T00:39:28.864762+00:00
 -- url     : https://prove2.me/theorems/cec78131-1e9f-4cc3-8989-88ba7d07bf53
 -- title:

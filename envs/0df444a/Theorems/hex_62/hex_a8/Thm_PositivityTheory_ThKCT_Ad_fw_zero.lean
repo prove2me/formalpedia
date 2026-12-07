@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_a8.Thm_PositivityTheory_ThKCT_Ad_fw_zero
 -- name    : PositivityTheory.ThKCT.Ad.fw_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:36:25.974601+00:00
 -- url     : https://prove2.me/theorems/62a8e16e-8b54-5f45-a388-13291d338d34

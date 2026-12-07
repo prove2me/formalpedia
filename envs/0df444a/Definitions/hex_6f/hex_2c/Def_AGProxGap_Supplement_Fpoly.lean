@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_6f.hex_2c.Def_AGProxGap_Supplement_Fpoly
 -- name    : AGProxGap_Supplement_Fpoly
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T08:19:22.76492+00:00
 -- url     : https://prove2.me/theorems/6f2cea96-6ea2-42a1-b4e8-93164424e9c0
 -- title:

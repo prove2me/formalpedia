@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_cc.Thm_GlobalTheory_WeilAtPlace_nu_eq_one
 -- name    : GlobalTheory.WeilAtPlace.nu_eq_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:23:30.01449+00:00
 -- url     : https://prove2.me/theorems/20ccebec-87c2-524a-8724-efa565dbbba6

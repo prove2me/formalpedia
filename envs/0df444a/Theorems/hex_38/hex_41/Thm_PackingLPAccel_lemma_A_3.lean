@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_38.hex_41.Thm_PackingLPAccel_lemma_A_3
 -- name    : PackingLPAccel.lemma_A_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T05:42:14.756744+00:00
 -- url     : https://prove2.me/theorems/3841817b-34da-487d-85a4-40fb8412f298
 -- title:

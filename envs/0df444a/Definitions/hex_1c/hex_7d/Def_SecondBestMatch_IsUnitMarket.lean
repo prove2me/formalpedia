@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_1c.hex_7d.Def_SecondBestMatch_IsUnitMarket
 -- name    : SecondBestMatch_IsUnitMarket
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T17:15:46.716246+00:00
 -- url     : https://prove2.me/theorems/1c7d5d08-20b1-41e4-a3e6-cd186055f5f2
 -- title:

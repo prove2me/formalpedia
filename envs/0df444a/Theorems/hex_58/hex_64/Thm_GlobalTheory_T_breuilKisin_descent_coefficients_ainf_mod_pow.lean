@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_64.Thm_GlobalTheory_T_breuilKisin_descent_coefficients_ainf_mod_pow
 -- name    : GlobalTheory.T.breuilKisin_descent_coefficients_ainf_mod_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:04:47.298347+00:00
 -- url     : https://prove2.me/theorems/586465a9-0c11-5e71-9430-177edc8404a4

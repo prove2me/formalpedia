@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_64.Thm_UpperTheory_ConvolutionTheory_R2_C_pcMem
 -- name    : UpperTheory.ConvolutionTheory.R2.C.pcMem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T07:44:58.434195+00:00
 -- url     : https://prove2.me/theorems/b464b7b2-8061-58ba-b340-f0e09d83342e

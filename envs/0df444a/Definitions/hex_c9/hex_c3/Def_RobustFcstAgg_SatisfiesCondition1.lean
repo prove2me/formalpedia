@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c9.hex_c3.Def_RobustFcstAgg_SatisfiesCondition1
 -- name    : RobustFcstAgg_SatisfiesCondition1
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:49:59.660398+00:00
 -- url     : https://prove2.me/theorems/c9c38fda-447d-47fe-a000-93973690298b
 -- title:

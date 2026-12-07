@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_cf.hex_7a.Thm_LowTempGlauber_lemma_7
 -- name    : LowTempGlauber.lemma_7
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:28:07.049758+00:00
 -- url     : https://prove2.me/theorems/cf7a0223-95e5-4e14-b20a-4ba329e4e24e
 -- title:

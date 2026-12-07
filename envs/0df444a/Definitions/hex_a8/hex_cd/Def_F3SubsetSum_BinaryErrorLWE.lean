@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a8.hex_cd.Def_F3SubsetSum_BinaryErrorLWE
 -- name    : F3SubsetSum_BinaryErrorLWE
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:27:47.578819+00:00
 -- url     : https://prove2.me/theorems/a8cd82b0-297b-4f52-b4d3-2739c8cf71e1
 -- title:

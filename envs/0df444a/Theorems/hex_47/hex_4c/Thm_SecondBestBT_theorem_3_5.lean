@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_47.hex_4c.Thm_SecondBestBT_theorem_3_5
 -- name    : SecondBestBT.theorem_3_5
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:48:45.585137+00:00
 -- url     : https://prove2.me/theorems/474c082f-0466-4390-9af1-16df619a4c9c
 -- title:

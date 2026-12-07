@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_6b.hex_98.Def_MVBlossoms_IsBlossomBase
 -- name    : MVBlossoms_IsBlossomBase
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:44:47.039587+00:00
 -- url     : https://prove2.me/theorems/6b98ffce-bb1a-44ef-8949-2d7af7bc8554
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_4b.hex_7a.Thm_BayesClock_equation_2
 -- name    : BayesClock.equation_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:15:19.350863+00:00
 -- url     : https://prove2.me/theorems/4b7aa92c-61e4-4606-9efd-0e47a46a71b3
 -- title:

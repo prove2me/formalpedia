@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_1d.hex_3f.Def_PolygonPack_diag
 -- name    : PolygonPack_diag
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:52:24.653273+00:00
 -- url     : https://prove2.me/theorems/1d3f20db-1107-47b2-99fd-b297f151b763
 -- title:

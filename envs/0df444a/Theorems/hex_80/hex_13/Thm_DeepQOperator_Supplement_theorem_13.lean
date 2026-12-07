@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_80.hex_13.Thm_DeepQOperator_Supplement_theorem_13
 -- name    : DeepQOperator.Supplement.theorem_13
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T13:46:28.843048+00:00
 -- url     : https://prove2.me/theorems/80137376-a1c3-4980-9e62-3e82372dd061
 -- title:

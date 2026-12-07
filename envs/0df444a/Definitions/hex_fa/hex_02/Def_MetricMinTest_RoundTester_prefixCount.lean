@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_fa.hex_02.Def_MetricMinTest_RoundTester_prefixCount
 -- name    : MetricMinTest_RoundTester_prefixCount
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T03:05:42.019245+00:00
 -- url     : https://prove2.me/theorems/fa02931b-fe41-4280-ba3d-c18cc5261dc7
 -- title:

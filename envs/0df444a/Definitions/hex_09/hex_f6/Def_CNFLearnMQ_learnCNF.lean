@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_09.hex_f6.Def_CNFLearnMQ_learnCNF
 -- name    : CNFLearnMQ_learnCNF
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T23:15:37.795685+00:00
 -- url     : https://prove2.me/theorems/09f6ab6c-8d13-4b18-ad10-c87b08a50568
 -- title:

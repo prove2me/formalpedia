@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e1.hex_41.Def_PermInvCC_Supplement_xorLift
 -- name    : PermInvCC_Supplement_xorLift
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T06:55:58.373203+00:00
 -- url     : https://prove2.me/theorems/e1413bce-ec34-4cb7-b618-c87186ff4f9a
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_65.hex_43.Def_SDEConvexOpt_argminSet
 -- name    : SDEConvexOpt_argminSet
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:24:56.813597+00:00
 -- url     : https://prove2.me/theorems/65434110-88d0-48ef-aa6b-a34af8f15d27
 -- title:

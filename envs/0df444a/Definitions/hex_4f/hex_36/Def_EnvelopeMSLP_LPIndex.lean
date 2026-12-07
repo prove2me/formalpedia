@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4f.hex_36.Def_EnvelopeMSLP_LPIndex
 -- name    : EnvelopeMSLP_LPIndex
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:24:49.948047+00:00
 -- url     : https://prove2.me/theorems/4f3666e4-520d-4cdd-8789-732f37fde7cd
 -- title:

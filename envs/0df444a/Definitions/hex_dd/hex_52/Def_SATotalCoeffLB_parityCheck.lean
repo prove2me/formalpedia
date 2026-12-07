@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_dd.hex_52.Def_SATotalCoeffLB_parityCheck
 -- name    : SATotalCoeffLB_parityCheck
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T17:18:38.340989+00:00
 -- url     : https://prove2.me/theorems/dd5200b8-1970-4297-a51b-ec605624d815
 -- title:

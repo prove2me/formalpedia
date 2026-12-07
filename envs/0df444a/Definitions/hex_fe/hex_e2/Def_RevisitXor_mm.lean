@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_fe.hex_e2.Def_RevisitXor_mm
 -- name    : RevisitXor_mm
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T17:04:15.459619+00:00
 -- url     : https://prove2.me/theorems/fee256b9-9318-41f1-bf30-e515d639158e
 -- title:

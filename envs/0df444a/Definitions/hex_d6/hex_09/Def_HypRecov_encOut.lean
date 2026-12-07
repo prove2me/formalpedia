@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d6.hex_09.Def_HypRecov_encOut
 -- name    : HypRecov_encOut
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T16:38:01.686422+00:00
 -- url     : https://prove2.me/theorems/d60978bd-4893-48de-a323-30c9f9aa331c
 -- title:

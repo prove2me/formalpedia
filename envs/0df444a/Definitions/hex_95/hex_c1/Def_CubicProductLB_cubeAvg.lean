@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_95.hex_c1.Def_CubicProductLB_cubeAvg
 -- name    : CubicProductLB_cubeAvg
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:18:43.558206+00:00
 -- url     : https://prove2.me/theorems/95c17acd-dd07-4d69-b5a9-2d202cb16afb
 -- title:

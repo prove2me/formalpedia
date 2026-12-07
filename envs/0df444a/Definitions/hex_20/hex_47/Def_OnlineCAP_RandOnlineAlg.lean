@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_20.hex_47.Def_OnlineCAP_RandOnlineAlg
 -- name    : OnlineCAP_RandOnlineAlg
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T07:23:29.8872+00:00
 -- url     : https://prove2.me/theorems/204775fb-0eeb-4ed5-aec2-b38a24d31d3f
 -- title:

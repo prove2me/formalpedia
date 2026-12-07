@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_95.hex_0b.Def_KawasakiSOS_Threshold_IsAdjacentPair
 -- name    : KawasakiSOS_Threshold_IsAdjacentPair
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:59:28.150786+00:00
 -- url     : https://prove2.me/theorems/950bbf6c-8975-4e7b-97b5-af080bec5a34
 -- title:

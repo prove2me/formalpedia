@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_c2.Thm_GlobalTheory_T_finite_productOfLocalFunctionsUnitary_ne_zero
 -- name    : GlobalTheory.T.finite_productOfLocalFunctionsUnitary_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-05T19:09:14.179094+00:00
 -- url     : https://prove2.me/theorems/48c2158b-df77-5f0b-b7d0-0ae0b73ad3f0

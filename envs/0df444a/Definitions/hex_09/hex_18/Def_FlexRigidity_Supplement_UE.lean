@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_09.hex_18.Def_FlexRigidity_Supplement_UE
 -- name    : FlexRigidity_Supplement_UE
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T22:08:29.173194+00:00
 -- url     : https://prove2.me/theorems/09186eaa-b0c5-406f-948f-e7bc14ef78fd
 -- title:

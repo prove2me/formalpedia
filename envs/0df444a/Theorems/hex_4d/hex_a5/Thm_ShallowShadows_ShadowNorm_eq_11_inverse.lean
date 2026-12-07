@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_4d.hex_a5.Thm_ShallowShadows_ShadowNorm_eq_11_inverse
 -- name    : ShallowShadows.ShadowNorm.eq_11_inverse
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:36:09.444777+00:00
 -- url     : https://prove2.me/theorems/4da5e79d-d262-4a02-abce-700d985a13f3
 -- title:

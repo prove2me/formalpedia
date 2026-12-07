@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_cc.hex_cf.Def_ReplParity_err
 -- name    : ReplParity_err
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T11:36:47.757844+00:00
 -- url     : https://prove2.me/theorems/cccf0fe5-e876-44de-9e90-9db795f07542
 -- title:

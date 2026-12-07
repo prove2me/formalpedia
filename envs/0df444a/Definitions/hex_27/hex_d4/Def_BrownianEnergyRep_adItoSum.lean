@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_27.hex_d4.Def_BrownianEnergyRep_adItoSum
 -- name    : BrownianEnergyRep_adItoSum
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T07:02:39.576924+00:00
 -- url     : https://prove2.me/theorems/27d42781-ae3c-4d53-82bf-99f4f7ccae73
 -- title:

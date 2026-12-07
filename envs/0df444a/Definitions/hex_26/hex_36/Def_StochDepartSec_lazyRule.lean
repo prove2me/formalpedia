@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_26.hex_36.Def_StochDepartSec_lazyRule
 -- name    : StochDepartSec_lazyRule
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:00:34.87229+00:00
 -- url     : https://prove2.me/theorems/26362d9b-909b-4fa5-b495-97011cf89e89
 -- title:

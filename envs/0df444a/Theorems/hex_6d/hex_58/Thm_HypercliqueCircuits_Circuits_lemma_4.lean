@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_58.Thm_HypercliqueCircuits_Circuits_lemma_4
 -- name    : HypercliqueCircuits.Circuits.lemma_4
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-10T00:35:58.659833+00:00
 -- url     : https://prove2.me/theorems/6d58ae47-af65-4883-bbf3-eb115697ef26

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_1c.hex_bb.Def_ROLDescent_prefixFace
 -- name    : ROLDescent_prefixFace
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T21:44:01.56626+00:00
 -- url     : https://prove2.me/theorems/1cbb54f0-7f9c-4184-8229-c63da1aaada3
 -- title:

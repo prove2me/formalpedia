@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_da.Thm_GlobalTheory_ThK_FiniteLevelDerivatives_toGAd_mem_infPts
 -- name    : GlobalTheory.ThK.FiniteLevelDerivatives.toGAd_mem_infPts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T00:42:42.603355+00:00
 -- url     : https://prove2.me/theorems/1cdac5bc-3dd6-5d63-86ee-a048ffe029bf

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_b5.hex_14.Thm_UnionVolEst_Supplement_theorem_3
 -- name    : UnionVolEst.Supplement.theorem_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T00:09:24.682148+00:00
 -- url     : https://prove2.me/theorems/b5145e62-9b3b-4e70-b631-25d70c7dae26
 -- title:

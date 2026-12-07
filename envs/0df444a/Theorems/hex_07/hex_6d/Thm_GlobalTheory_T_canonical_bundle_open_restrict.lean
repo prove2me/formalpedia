@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_6d.Thm_GlobalTheory_T_canonical_bundle_open_restrict
 -- name    : GlobalTheory.T.canonical_bundle_open_restrict
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:04:43.561384+00:00
 -- url     : https://prove2.me/theorems/076d844a-7672-5abf-a9b2-5d8889d73bd4

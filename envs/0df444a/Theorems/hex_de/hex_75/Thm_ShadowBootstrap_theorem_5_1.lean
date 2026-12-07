@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_de.hex_75.Thm_ShadowBootstrap_theorem_5_1
 -- name    : ShadowBootstrap.theorem_5_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:27:08.557006+00:00
 -- url     : https://prove2.me/theorems/de75f5f6-a33b-43d0-b9cd-7668276ce961
 -- title:

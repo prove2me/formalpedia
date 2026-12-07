@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_19.hex_4a.Thm_ConstDepthUnitary_sampling_commutator_le
 -- name    : ConstDepthUnitary.sampling_commutator_le
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:47:52.041797+00:00
 -- url     : https://prove2.me/theorems/194af201-340f-4eb6-961a-47445f9518d6
 -- title:

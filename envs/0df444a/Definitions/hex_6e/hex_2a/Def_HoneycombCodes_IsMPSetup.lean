@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_6e.hex_2a.Def_HoneycombCodes_IsMPSetup
 -- name    : HoneycombCodes_IsMPSetup
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T22:26:39.296256+00:00
 -- url     : https://prove2.me/theorems/6e2a6b8e-e3d8-4490-a0fe-28d9831503d9
 -- title:

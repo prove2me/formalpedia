@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_9e.hex_bf.Thm_SpencerEight_Supplement_theorem_5_3
 -- name    : SpencerEight.Supplement.theorem_5_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T23:51:41.267792+00:00
 -- url     : https://prove2.me/theorems/9ebfd214-3486-4cb4-ad70-5f1fed9a46a6
 -- title:

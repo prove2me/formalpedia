@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_f2.hex_5b.Thm_ExactAmpDich_Supplement_theorem_C_1
 -- name    : ExactAmpDich.Supplement.theorem_C_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T09:24:46.304743+00:00
 -- url     : https://prove2.me/theorems/f25bbc4c-d064-4cf5-9373-0fbb43950474
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_0c.hex_83.Thm_GraphonCheeger_proposition_4_27
 -- name    : GraphonCheeger.proposition_4_27
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T05:00:40.113491+00:00
 -- url     : https://prove2.me/theorems/0c836cc9-999d-4c7d-a971-6dd8da6a786a
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_f9.Thm_GlobalTheory_T_adelicFourier_realises_weylElement
 -- name    : GlobalTheory.T.adelicFourier_realises_weylElement
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-05T23:11:03.2932+00:00
 -- url     : https://prove2.me/theorems/25f9db38-7e18-5253-8844-fb03abd2841f

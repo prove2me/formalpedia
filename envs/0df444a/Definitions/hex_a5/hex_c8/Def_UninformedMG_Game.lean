@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a5.hex_c8.Def_UninformedMG_Game
 -- name    : UninformedMG_Game
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:37:29.054104+00:00
 -- url     : https://prove2.me/theorems/a5c8f103-c9aa-4d80-83cf-886ba52c8c63
 -- title:

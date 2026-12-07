@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_68.Thm_GlobalTheory_SplitConj_mult_inclR
 -- name    : GlobalTheory.SplitConj.mult_inclR
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:01:39.167405+00:00
 -- url     : https://prove2.me/theorems/d268a62e-d541-599a-a10c-cdb09e6f58c6

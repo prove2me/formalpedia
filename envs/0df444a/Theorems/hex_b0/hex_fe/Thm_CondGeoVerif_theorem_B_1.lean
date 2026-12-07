@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_b0.hex_fe.Thm_CondGeoVerif_theorem_B_1
 -- name    : CondGeoVerif.theorem_B_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T07:40:52.279196+00:00
 -- url     : https://prove2.me/theorems/b0fecd04-b99e-4e1e-8a81-352f4c9dbe2f
 -- title:

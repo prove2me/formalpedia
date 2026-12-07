@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_b2.Thm_GlobalTheory_InductLagr_rel_of_vac
 -- name    : GlobalTheory.InductLagr.rel_of_vac
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-05T20:55:17.831793+00:00
 -- url     : https://prove2.me/theorems/ebb22290-352b-5a64-8937-e8461a9fbbb0

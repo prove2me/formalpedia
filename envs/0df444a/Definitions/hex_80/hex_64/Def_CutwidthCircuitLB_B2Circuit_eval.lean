@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_80.hex_64.Def_CutwidthCircuitLB_B2Circuit_eval
 -- name    : CutwidthCircuitLB_B2Circuit_eval
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T07:26:35.962855+00:00
 -- url     : https://prove2.me/theorems/80642582-e83a-427b-8892-c99aa388ffaf
 -- title:

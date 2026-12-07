@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b9.hex_7e.Def_DeltaSLearning_Params
 -- name    : DeltaSLearning_Params
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:05:41.026993+00:00
 -- url     : https://prove2.me/theorems/b97ed4fb-ad26-4fcf-a90f-e3265fecfb29
 -- title:

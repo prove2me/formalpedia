@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_10.hex_39.Def_MultiplayerNoCollision_phase1Estimate
 -- name    : MultiplayerNoCollision_phase1Estimate
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:23:03.609119+00:00
 -- url     : https://prove2.me/theorems/10391f98-9297-4086-850b-1a75de8c906d
 -- title:

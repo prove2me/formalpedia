@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b8.hex_7f.Def_KarpLiptonOM_PiP
 -- name    : KarpLiptonOM_PiP
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:40:39.688289+00:00
 -- url     : https://prove2.me/theorems/b87f78ae-3590-4e51-b562-18abecb5efc4
 -- title:

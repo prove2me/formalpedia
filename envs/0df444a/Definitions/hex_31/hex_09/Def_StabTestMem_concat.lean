@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_31.hex_09.Def_StabTestMem_concat
 -- name    : StabTestMem_concat
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T09:09:28.282003+00:00
 -- url     : https://prove2.me/theorems/31092069-9509-4381-bb9a-b93cd50bc443
 -- title:

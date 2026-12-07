@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_de.hex_fb.Thm_BeyondDS_Supplement_theorem_11
 -- name    : BeyondDS.Supplement.theorem_11
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-22T05:13:26.621845+00:00
 -- url     : https://prove2.me/theorems/defbcce0-0798-4a22-aff1-87a0d6fc9d28
 -- title:

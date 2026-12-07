@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_04.Thm_GlobalTheory_FockJetBound_hom_of_posW
 -- name    : GlobalTheory.FockJetBound.hom_of_posW
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:32:53.442889+00:00
 -- url     : https://prove2.me/theorems/b40408ed-bc3e-5b93-82b3-21652021b1a8

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_63.hex_c8.Def_NKtLB_Supplement_runV
 -- name    : NKtLB_Supplement_runV
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T05:21:50.005023+00:00
 -- url     : https://prove2.me/theorems/63c88554-7097-4f9a-9832-13367191a16e
 -- title:

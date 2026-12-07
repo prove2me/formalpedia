@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_64.hex_23.Def_RandPurIso_Completion_Supplement_hiddenPairMeasure
 -- name    : RandPurIso_Completion_Supplement_hiddenPairMeasure
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T05:49:57.044205+00:00
 -- url     : https://prove2.me/theorems/64236c53-592f-43f4-92c3-e98d3f173912
 -- title:

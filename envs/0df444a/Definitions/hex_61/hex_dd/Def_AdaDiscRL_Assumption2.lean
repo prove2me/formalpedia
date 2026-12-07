@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_61.hex_dd.Def_AdaDiscRL_Assumption2
 -- name    : AdaDiscRL_Assumption2
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:26:40.314026+00:00
 -- url     : https://prove2.me/theorems/61dd6879-65d1-46cd-893c-8390cd07453a
 -- title:

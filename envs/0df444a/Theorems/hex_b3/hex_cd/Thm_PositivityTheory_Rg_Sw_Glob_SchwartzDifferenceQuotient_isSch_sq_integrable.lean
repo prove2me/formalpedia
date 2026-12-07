@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_cd.Thm_PositivityTheory_Rg_Sw_Glob_SchwartzDifferenceQuotient_isSch_sq_integrable
 -- name    : PositivityTheory.Rg.Sw.Glob.SchwartzDifferenceQuotient.isSch_sq_integrable
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:44:08.114573+00:00
 -- url     : https://prove2.me/theorems/b3cdfd68-2109-5eaa-96c7-6dd6e94d0a43

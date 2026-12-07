@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_0c.Thm_GlobalTheory_descend_multilinear_mod
 -- name    : GlobalTheory.descend_multilinear_mod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:16:48.534571+00:00
 -- url     : https://prove2.me/theorems/590ce468-789e-56be-9ad1-7c5b867b8781

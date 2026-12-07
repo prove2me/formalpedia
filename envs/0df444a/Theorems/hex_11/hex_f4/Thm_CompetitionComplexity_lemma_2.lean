@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_11.hex_f4.Thm_CompetitionComplexity_lemma_2
 -- name    : CompetitionComplexity.lemma_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:28:59.326329+00:00
 -- url     : https://prove2.me/theorems/11f41a77-6857-4cc9-b312-32bb0e57f8b9
 -- title:

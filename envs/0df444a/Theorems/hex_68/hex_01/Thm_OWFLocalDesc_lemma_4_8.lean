@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_68.hex_01.Thm_OWFLocalDesc_lemma_4_8
 -- name    : OWFLocalDesc.lemma_4_8
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:47:41.007807+00:00
 -- url     : https://prove2.me/theorems/680184a3-6332-4411-82d2-93bd970c2576
 -- title:

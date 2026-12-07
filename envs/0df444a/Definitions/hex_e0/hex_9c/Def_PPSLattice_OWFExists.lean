@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e0.hex_9c.Def_PPSLattice_OWFExists
 -- name    : PPSLattice_OWFExists
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T22:32:31.591939+00:00
 -- url     : https://prove2.me/theorems/e09c2531-4477-477b-b6d5-cece90267d9d
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_da.hex_1d.Thm_SecondBestBT_lemma_5_3
 -- name    : SecondBestBT.lemma_5_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:45:34.319203+00:00
 -- url     : https://prove2.me/theorems/da1d59b4-c0da-4f63-8dfb-97450fe3b545
 -- title:

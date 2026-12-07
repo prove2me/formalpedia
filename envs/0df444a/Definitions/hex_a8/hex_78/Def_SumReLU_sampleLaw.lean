@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a8.hex_78.Def_SumReLU_sampleLaw
 -- name    : SumReLU_sampleLaw
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T08:26:32.862365+00:00
 -- url     : https://prove2.me/theorems/a8781301-3269-4b17-9540-be35df81fd0e
 -- title:

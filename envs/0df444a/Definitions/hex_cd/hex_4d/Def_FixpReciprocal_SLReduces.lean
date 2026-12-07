@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_cd.hex_4d.Def_FixpReciprocal_SLReduces
 -- name    : FixpReciprocal_SLReduces
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:47:13.330208+00:00
 -- url     : https://prove2.me/theorems/cd4df4f3-3ce4-4565-add8-ed85ff5a2540
 -- title:

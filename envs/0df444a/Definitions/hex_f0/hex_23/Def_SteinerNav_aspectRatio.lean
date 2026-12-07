@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f0.hex_23.Def_SteinerNav_aspectRatio
 -- name    : SteinerNav_aspectRatio
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:46:52.265198+00:00
 -- url     : https://prove2.me/theorems/f023f6de-6f77-4211-abc4-c4ebd4bb0a8e
 -- title:

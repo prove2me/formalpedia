@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_ce.Thm_GlobalTheory_T_exists_scale_normalised_localReading
 -- name    : GlobalTheory.T.exists_scale_normalised_localReading
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:04:44.083662+00:00
 -- url     : https://prove2.me/theorems/06ce92fc-dfbc-5887-8ec4-c01cf986f9d2

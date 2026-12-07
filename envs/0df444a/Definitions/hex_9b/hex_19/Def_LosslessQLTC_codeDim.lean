@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9b.hex_19.Def_LosslessQLTC_codeDim
 -- name    : LosslessQLTC_codeDim
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:11:32.883327+00:00
 -- url     : https://prove2.me/theorems/9b192309-1b74-44bf-bb6a-6bbcd9115774
 -- title:

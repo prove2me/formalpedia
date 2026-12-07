@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_8b.Thm_PositivityTheory_Rg_BcB_N3_Pee_expEmb
 -- name    : PositivityTheory.Rg.BcB.N3.Pee.expEmb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:32:47.841931+00:00
 -- url     : https://prove2.me/theorems/9d8bc25c-62c0-5779-bd28-8953dbfe166f

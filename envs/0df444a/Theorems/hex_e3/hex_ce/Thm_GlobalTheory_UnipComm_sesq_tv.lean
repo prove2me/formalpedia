@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_ce.Thm_GlobalTheory_UnipComm_sesq_tv
 -- name    : GlobalTheory.UnipComm.sesq_tv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T04:34:01.028485+00:00
 -- url     : https://prove2.me/theorems/e3ce3e64-b6cf-586b-b68a-ef5642f2254c

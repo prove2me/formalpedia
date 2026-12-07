@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_dd.hex_ea.Def_CombOpt_ShortestPath_Digraph_SatisfiesPotentialIneq
 -- name    : CombOpt_ShortestPath_Digraph_SatisfiesPotentialIneq
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:01:03.456457+00:00
 -- url     : https://prove2.me/theorems/ddeaa27b-e1bc-4670-b1da-7aa209a20850
 -- title:

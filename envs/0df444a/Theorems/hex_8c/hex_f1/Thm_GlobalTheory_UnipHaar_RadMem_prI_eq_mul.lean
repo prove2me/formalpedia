@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_f1.Thm_GlobalTheory_UnipHaar_RadMem_prI_eq_mul
 -- name    : GlobalTheory.UnipHaar.RadMem.prI_eq_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:20:08.10251+00:00
 -- url     : https://prove2.me/theorems/8cf1bdc2-3496-5a68-80cc-408b102c53cd

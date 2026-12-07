@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c1.hex_32.Def_TwoFoldOPI_Supplement_Admissible
 -- name    : TwoFoldOPI_Supplement_Admissible
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T13:51:54.829208+00:00
 -- url     : https://prove2.me/theorems/c1324c9d-d001-4991-9c13-16c179e02a61
 -- title:

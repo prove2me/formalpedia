@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_68.hex_32.Def_CombOpt_MinCut_CapGraph_uSum
 -- name    : CombOpt_MinCut_CapGraph_uSum
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:00:56.390991+00:00
 -- url     : https://prove2.me/theorems/6832c701-6dcc-43e8-8d4f-6da359fa6c40
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_10.Thm_GlobalTheory_T_heisenbergOperator_isotropic_translation_char_split
 -- name    : GlobalTheory.T.heisenbergOperator_isotropic_translation_char_split
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T03:22:30.970169+00:00
 -- url     : https://prove2.me/theorems/cd102df8-abf8-5ee7-afe9-ad2971b47ce3

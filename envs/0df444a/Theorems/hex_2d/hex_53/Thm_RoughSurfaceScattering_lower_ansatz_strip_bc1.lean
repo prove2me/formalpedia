@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_53.Thm_RoughSurfaceScattering_lower_ansatz_strip_bc1
 -- name    : RoughSurfaceScattering.lower_ansatz_strip_bc1
--- status  : Open
+-- status  : Proved
 -- author  : @もち
 -- created : 2026-12-03T16:42:33.867275+00:00
 -- url     : https://prove2.me/theorems/2d533e19-62d0-5ac6-9f0d-4d68a0f279c6

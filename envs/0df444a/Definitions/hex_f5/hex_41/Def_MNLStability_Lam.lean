@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f5.hex_41.Def_MNLStability_Lam
 -- name    : MNLStability_Lam
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T13:30:00.346619+00:00
 -- url     : https://prove2.me/theorems/f541b518-9caf-4c97-874b-038be8703687
 -- title:

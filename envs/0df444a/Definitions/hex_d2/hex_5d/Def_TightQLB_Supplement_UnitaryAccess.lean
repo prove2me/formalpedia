@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d2.hex_5d.Def_TightQLB_Supplement_UnitaryAccess
 -- name    : TightQLB_Supplement_UnitaryAccess
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T01:20:17.970672+00:00
 -- url     : https://prove2.me/theorems/d25dd981-2693-4148-b4fa-c9faf973a454
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_05.hex_60.Def_BetheKS_roundingAlg
 -- name    : BetheKS_roundingAlg
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:36:37.580042+00:00
 -- url     : https://prove2.me/theorems/0560bea3-c2d4-4e16-aa45-d9be8f1534cc
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_c9.Thm_PositivityTheory_AdelicQuotientData_TransformEmbeddingBlocks_colT_emb
 -- name    : PositivityTheory.AdelicQuotientData.TransformEmbeddingBlocks.colT_emb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:29:16.951867+00:00
 -- url     : https://prove2.me/theorems/21c90247-379c-5309-91a6-c5c11e64e91b

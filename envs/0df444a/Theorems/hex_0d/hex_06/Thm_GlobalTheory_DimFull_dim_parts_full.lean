@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_06.Thm_GlobalTheory_DimFull_dim_parts_full
 -- name    : GlobalTheory.DimFull.dim_parts_full
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:06:00.387029+00:00
 -- url     : https://prove2.me/theorems/0d06dad5-0b7a-54f5-904b-ead06b37f94b

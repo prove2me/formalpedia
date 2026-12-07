@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_07.hex_1d.Thm_SkewMatching_theorem_1
 -- name    : SkewMatching.theorem_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T11:09:33.825122+00:00
 -- url     : https://prove2.me/theorems/071d9bb2-b7e4-4b31-bf57-ba4be92c0174
 -- title:

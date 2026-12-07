@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_34.hex_80.Thm_ErasureQTanner_theorem_4
 -- name    : ErasureQTanner.theorem_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T17:03:21.063806+00:00
 -- url     : https://prove2.me/theorems/34808d60-a50c-48a5-8973-aa51179d3406
 -- title:

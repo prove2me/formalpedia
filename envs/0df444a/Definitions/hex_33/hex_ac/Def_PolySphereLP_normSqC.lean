@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_33.hex_ac.Def_PolySphereLP_normSqC
 -- name    : PolySphereLP_normSqC
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:56:15.141819+00:00
 -- url     : https://prove2.me/theorems/33acec57-5b90-4d67-82bc-fad2084925cc
 -- title:

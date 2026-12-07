@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_00.Thm_P2M_GlobalTheory_UnipHaar_RadMem_prY_mul___7e237d7cdf9e
 -- name    : P2M_GlobalTheory_UnipHaar_RadMem_prY_mul___7e237d7cdf9e
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:28:24.68598+00:00
 -- url     : https://prove2.me/theorems/0c00366a-621a-5dac-99fb-616a597d8264

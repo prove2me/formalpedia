@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_ae.Thm_GlobalTheory_IntegralChartCover_cover
 -- name    : GlobalTheory.IntegralChartCover.cover
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-05T18:59:10.529454+00:00
 -- url     : https://prove2.me/theorems/56aef952-5182-56db-8ea5-aab93582e7ac

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_2a.Thm_GlobalTheory_ThK_PlaneCo_Std_planeCoef_mul_planeMat
 -- name    : GlobalTheory.ThK.PlaneCo.Std.planeCoef_mul_planeMat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:15:04.961198+00:00
 -- url     : https://prove2.me/theorems/262a076d-4d4c-5743-8eed-9a2acfef479a

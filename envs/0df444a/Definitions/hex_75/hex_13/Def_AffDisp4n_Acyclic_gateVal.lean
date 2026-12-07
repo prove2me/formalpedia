@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_75.hex_13.Def_AffDisp4n_Acyclic_gateVal
 -- name    : AffDisp4n_Acyclic_gateVal
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T07:57:18.109936+00:00
 -- url     : https://prove2.me/theorems/751392bf-4d15-4758-91f5-4121014dcd95
 -- title:

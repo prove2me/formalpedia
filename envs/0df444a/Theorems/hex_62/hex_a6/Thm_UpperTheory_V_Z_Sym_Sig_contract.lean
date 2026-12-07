@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_a6.Thm_UpperTheory_V_Z_Sym_Sig_contract
 -- name    : UpperTheory.V.Z.Sym.Sig.contract
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-05T22:38:16.647265+00:00
 -- url     : https://prove2.me/theorems/62a6f58a-5fd1-5b87-a780-a3f18b742f5c

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_8f.hex_f6.Def_PhiSobBayes_PhiSobolev
 -- name    : PhiSobBayes_PhiSobolev
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T23:06:48.865136+00:00
 -- url     : https://prove2.me/theorems/8ff64e19-6f8c-4a72-8968-df4b43f1482a
 -- title:

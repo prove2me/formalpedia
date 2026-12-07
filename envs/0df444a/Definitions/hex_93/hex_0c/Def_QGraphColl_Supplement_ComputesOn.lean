@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_93.hex_0c.Def_QGraphColl_Supplement_ComputesOn
 -- name    : QGraphColl_Supplement_ComputesOn
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T03:31:52.230216+00:00
 -- url     : https://prove2.me/theorems/930c2e37-79e4-4895-b6de-8d02111301f7
 -- title:

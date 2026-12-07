@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_94.hex_3e.Def_BauerleRiederMDP_Indifference_Market_IsEMM
 -- name    : BauerleRiederMDP_Indifference_Market_IsEMM
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:27:56.769016+00:00
 -- url     : https://prove2.me/theorems/943e79bf-5f88-4426-acad-759b0173aa6c
 -- title:

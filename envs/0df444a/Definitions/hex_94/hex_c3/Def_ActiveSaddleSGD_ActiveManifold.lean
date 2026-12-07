@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_94.hex_c3.Def_ActiveSaddleSGD_ActiveManifold
 -- name    : ActiveSaddleSGD_ActiveManifold
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:10:03.746048+00:00
 -- url     : https://prove2.me/theorems/94c352c6-1f99-44cb-a0db-548b457cdaf8
 -- title:

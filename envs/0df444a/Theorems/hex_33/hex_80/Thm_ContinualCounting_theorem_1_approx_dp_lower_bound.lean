@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_33.hex_80.Thm_ContinualCounting_theorem_1_approx_dp_lower_bound
 -- name    : ContinualCounting.theorem_1_approx_dp_lower_bound
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:43:46.888603+00:00
 -- url     : https://prove2.me/theorems/3380898e-d188-4887-8762-4a7ee240ba53
 -- title:

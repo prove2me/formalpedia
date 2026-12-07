@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9b.hex_dd.Def_GoodQLTC_IsLocallyTestable
 -- name    : GoodQLTC_IsLocallyTestable
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T07:48:53.735063+00:00
 -- url     : https://prove2.me/theorems/9bdd2926-f2f7-4a42-a07a-cbf3235fffcd
 -- title:

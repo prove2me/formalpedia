@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_29.hex_94.Thm_PolygonPack_theorem_D_2
 -- name    : PolygonPack.theorem_D_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:55:33.055212+00:00
 -- url     : https://prove2.me/theorems/2994d9a7-4b54-4f58-96a2-6e51852e5240
 -- title:

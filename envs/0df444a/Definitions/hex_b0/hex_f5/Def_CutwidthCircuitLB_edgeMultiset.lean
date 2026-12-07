@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b0.hex_f5.Def_CutwidthCircuitLB_edgeMultiset
 -- name    : CutwidthCircuitLB_edgeMultiset
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T07:24:40.594363+00:00
 -- url     : https://prove2.me/theorems/b0f53c89-82ee-419f-84a5-121415ba2efb
 -- title:

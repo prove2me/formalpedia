@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ef.hex_60.Def_BauerleRiederMDP_AmericanPut_BinomialMarket_pathLaw
 -- name    : BauerleRiederMDP_AmericanPut_BinomialMarket_pathLaw
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:31:21.754804+00:00
 -- url     : https://prove2.me/theorems/ef60dedb-31dc-4c2c-9426-729cb8a6e22b
 -- title:

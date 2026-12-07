@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_8f.hex_8e.Thm_LocalSweepFT_theorem_6_3
 -- name    : LocalSweepFT.theorem_6_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-11T08:46:19.021818+00:00
 -- url     : https://prove2.me/theorems/8f8e0439-4021-4ba4-83e6-50c649888ff8
 -- title:

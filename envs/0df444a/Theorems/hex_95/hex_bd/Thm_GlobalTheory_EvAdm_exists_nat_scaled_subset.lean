@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_bd.Thm_GlobalTheory_EvAdm_exists_nat_scaled_subset
 -- name    : GlobalTheory.EvAdm.exists_nat_scaled_subset
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:32:37.537744+00:00
 -- url     : https://prove2.me/theorems/95bdbcc0-ecdc-5a36-82aa-f5b8cbf7ccd5

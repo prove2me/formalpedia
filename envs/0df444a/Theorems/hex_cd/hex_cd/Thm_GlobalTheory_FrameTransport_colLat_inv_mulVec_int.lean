@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_cd.Thm_GlobalTheory_FrameTransport_colLat_inv_mulVec_int
 -- name    : GlobalTheory.FrameTransport.colLat_inv_mulVec_int
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:39:01.460584+00:00
 -- url     : https://prove2.me/theorems/cdcdacc0-34ae-52d0-88af-c480c173afe9

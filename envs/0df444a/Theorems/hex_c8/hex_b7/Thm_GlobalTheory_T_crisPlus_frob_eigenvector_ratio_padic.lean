@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_b7.Thm_GlobalTheory_T_crisPlus_frob_eigenvector_ratio_padic
 -- name    : GlobalTheory.T.crisPlus_frob_eigenvector_ratio_padic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:04:02.163612+00:00
 -- url     : https://prove2.me/theorems/c8b7ca03-96c9-5619-9eee-8882f1058315

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_09.Thm_GlobalTheory_T_normalisedThetaFamily_normalised_all_places
 -- name    : GlobalTheory.T.normalisedThetaFamily_normalised_all_places
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T12:57:27.615079+00:00
 -- url     : https://prove2.me/theorems/0c09ab7a-068f-51f0-ab6f-b6f925ebe160

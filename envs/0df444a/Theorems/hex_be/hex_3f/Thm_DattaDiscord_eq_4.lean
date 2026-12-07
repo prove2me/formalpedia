@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_be.hex_3f.Thm_DattaDiscord_eq_4
 -- name    : DattaDiscord.eq_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T15:22:54.058534+00:00
 -- url     : https://prove2.me/theorems/be3f6f64-a4eb-429a-a971-973b8b5e4156
 -- title:

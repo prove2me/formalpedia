@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_56.Thm_GlobalTheory_T_thetaLiftChain_fockVector_levelLaws
 -- name    : GlobalTheory.T.thetaLiftChain_fockVector_levelLaws
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T04:13:42.686855+00:00
 -- url     : https://prove2.me/theorems/5956b905-c5c1-5804-88b3-78472ac69557

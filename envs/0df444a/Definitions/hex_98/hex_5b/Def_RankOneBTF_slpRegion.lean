@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_98.hex_5b.Def_RankOneBTF_slpRegion
 -- name    : RankOneBTF_slpRegion
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:23:51.996257+00:00
 -- url     : https://prove2.me/theorems/985bc84a-0fc7-43f6-a2f9-1409afeb6c7a
 -- title:

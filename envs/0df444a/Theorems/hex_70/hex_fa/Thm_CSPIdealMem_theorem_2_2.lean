@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_70.hex_fa.Thm_CSPIdealMem_theorem_2_2
 -- name    : CSPIdealMem.theorem_2_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T08:28:38.434421+00:00
 -- url     : https://prove2.me/theorems/70faa9b9-f20c-4999-a64a-03f3202c7209
 -- title:

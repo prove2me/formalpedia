@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_96.hex_43.Def_FRouting_margQA
 -- name    : FRouting_margQA
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T11:08:49.474562+00:00
 -- url     : https://prove2.me/theorems/9643218b-5666-4e08-862d-dca4777a31ec
 -- title:

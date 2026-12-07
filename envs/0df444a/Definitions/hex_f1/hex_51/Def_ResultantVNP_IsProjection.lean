@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f1.hex_51.Def_ResultantVNP_IsProjection
 -- name    : ResultantVNP_IsProjection
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T22:25:13.42536+00:00
 -- url     : https://prove2.me/theorems/f15106a1-abff-41c1-b85b-9abf75ee4efc
 -- title:

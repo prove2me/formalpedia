@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_71.hex_4f.Def_OneOfManyCC_Supplement_UniformProb
 -- name    : OneOfManyCC_Supplement_UniformProb
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T02:21:10.090954+00:00
 -- url     : https://prove2.me/theorems/714fe0fe-22c1-4bdf-996c-ed331d976fbf
 -- title:

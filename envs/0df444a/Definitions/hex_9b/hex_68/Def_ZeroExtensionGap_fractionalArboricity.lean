@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9b.hex_68.Def_ZeroExtensionGap_fractionalArboricity
 -- name    : ZeroExtensionGap_fractionalArboricity
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T11:01:15.132219+00:00
 -- url     : https://prove2.me/theorems/9b684f3e-8b88-450f-9e05-3c2c5ab25232
 -- title:

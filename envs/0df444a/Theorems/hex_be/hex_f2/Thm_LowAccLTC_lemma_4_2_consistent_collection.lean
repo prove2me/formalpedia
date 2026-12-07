@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_be.hex_f2.Thm_LowAccLTC_lemma_4_2_consistent_collection
 -- name    : LowAccLTC.lemma_4_2_consistent_collection
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:40:31.234049+00:00
 -- url     : https://prove2.me/theorems/bef21d9c-0a7a-4ba9-9a96-9df8f759226a
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e2.hex_7f.Def_BauerleRiederMDP_PDMDP_JumpModel_Vinf
 -- name    : BauerleRiederMDP_PDMDP_JumpModel_Vinf
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:31:53.501332+00:00
 -- url     : https://prove2.me/theorems/e27f5f18-41e1-4a9f-92bd-042ff62029a8
 -- title:

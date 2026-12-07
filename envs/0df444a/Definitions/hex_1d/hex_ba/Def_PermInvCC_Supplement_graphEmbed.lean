@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_1d.hex_ba.Def_PermInvCC_Supplement_graphEmbed
 -- name    : PermInvCC_Supplement_graphEmbed
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T06:56:40.837635+00:00
 -- url     : https://prove2.me/theorems/1dba38ef-153d-4de3-826f-32d12f3cc2b0
 -- title:

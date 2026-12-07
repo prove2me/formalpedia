@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_56.hex_3f.Def_SkipListConc_Supplement_OPTWB
 -- name    : SkipListConc_Supplement_OPTWB
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T07:56:53.955776+00:00
 -- url     : https://prove2.me/theorems/563f6e06-cb60-4056-9b4e-658f5caee4bb
 -- title:

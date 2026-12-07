@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_fe.hex_51.Thm_DirTeleMC_Supplement_theorem_1_4
 -- name    : DirTeleMC.Supplement.theorem_1_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T07:45:20.062743+00:00
 -- url     : https://prove2.me/theorems/fe5114ab-031a-47c2-9dc6-d15f7c5ce950
 -- title:

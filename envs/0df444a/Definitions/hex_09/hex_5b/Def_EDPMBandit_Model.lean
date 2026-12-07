@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_09.hex_5b.Def_EDPMBandit_Model
 -- name    : EDPMBandit_Model
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:00:33.369997+00:00
 -- url     : https://prove2.me/theorems/095b87e2-6a97-43eb-b450-c22534aa4a17
 -- title:

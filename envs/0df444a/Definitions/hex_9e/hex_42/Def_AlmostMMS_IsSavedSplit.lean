@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9e.hex_42.Def_AlmostMMS_IsSavedSplit
 -- name    : AlmostMMS_IsSavedSplit
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:48:36.169198+00:00
 -- url     : https://prove2.me/theorems/9e42aab5-75b8-4fc6-a8a9-34d876a0d2a7
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4b.hex_a4.Def_VDCyclePack_IsCycleSub
 -- name    : VDCyclePack_IsCycleSub
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T13:06:14.816179+00:00
 -- url     : https://prove2.me/theorems/4ba4f7bf-7e6c-422d-90de-fb0bc1343e6b
 -- title:

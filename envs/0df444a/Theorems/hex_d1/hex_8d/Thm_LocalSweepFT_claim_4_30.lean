@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_d1.hex_8d.Thm_LocalSweepFT_claim_4_30
 -- name    : LocalSweepFT.claim_4_30
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-11T08:42:59.723202+00:00
 -- url     : https://prove2.me/theorems/d18df6b3-95e0-4a79-9b7b-fa40179e0062
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4e.hex_de.Def_EntangledPIR_Field
 -- name    : EntangledPIR_Field
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T11:08:55.829198+00:00
 -- url     : https://prove2.me/theorems/4ede8584-ae75-41a9-8ea1-ce6d4a1190c3
 -- title:

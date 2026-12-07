@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_0c.Thm_GlobalTheory_T_exists_halfInvariantForm_isotropicAverage_ne_zero
 -- name    : GlobalTheory.T.exists_halfInvariantForm_isotropicAverage_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T06:19:52.394056+00:00
 -- url     : https://prove2.me/theorems/730c2051-716f-556f-8d44-290fc80ad6c9

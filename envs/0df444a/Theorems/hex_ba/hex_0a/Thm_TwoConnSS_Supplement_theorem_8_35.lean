@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ba.hex_0a.Thm_TwoConnSS_Supplement_theorem_8_35
 -- name    : TwoConnSS.Supplement.theorem_8_35
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T20:48:16.56736+00:00
 -- url     : https://prove2.me/theorems/ba0a913e-65a0-4840-8de3-e7be5b377af7
 -- title:

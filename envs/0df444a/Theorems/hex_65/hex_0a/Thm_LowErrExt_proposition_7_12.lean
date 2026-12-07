@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_65.hex_0a.Thm_LowErrExt_proposition_7_12
 -- name    : LowErrExt.proposition_7_12
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:54:14.044671+00:00
 -- url     : https://prove2.me/theorems/650aad02-8049-4bbc-a584-1c993d1b17fd
 -- title:

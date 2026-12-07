@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_51.hex_6c.Thm_ProdMixedTomo_Supplement_theorem_A_1
 -- name    : ProdMixedTomo.Supplement.theorem_A_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T22:32:42.010278+00:00
 -- url     : https://prove2.me/theorems/516ccb9d-5d81-4e8b-bd2b-bd7c82cc8ffd
 -- title:

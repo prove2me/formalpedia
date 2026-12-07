@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f6.hex_e6.Def_TRSHolderKL_S1
 -- name    : TRSHolderKL_S1
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:51:35.310035+00:00
 -- url     : https://prove2.me/theorems/f6e62d56-b5be-449c-87f1-627d1a046fa0
 -- title:

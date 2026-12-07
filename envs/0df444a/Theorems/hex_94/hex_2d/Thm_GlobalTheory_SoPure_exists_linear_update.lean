@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_2d.Thm_GlobalTheory_SoPure_exists_linear_update
 -- name    : GlobalTheory.SoPure.exists_linear_update
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:15:09.861872+00:00
 -- url     : https://prove2.me/theorems/942da470-c5f2-52a5-8b3b-837a87906cdf

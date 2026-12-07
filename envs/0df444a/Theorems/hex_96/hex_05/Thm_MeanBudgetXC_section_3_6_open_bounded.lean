@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_96.hex_05.Thm_MeanBudgetXC_section_3_6_open_bounded
 -- name    : MeanBudgetXC.section_3_6_open_bounded
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T05:42:30.376093+00:00
 -- url     : https://prove2.me/theorems/9605e339-5f06-4b88-8a18-494b981f2d27
 -- title:

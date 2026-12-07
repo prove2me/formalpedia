@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_53.hex_09.Def_CombOpt_TotalUnimodularity_IsFace
 -- name    : CombOpt_TotalUnimodularity_IsFace
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:04:16.664141+00:00
 -- url     : https://prove2.me/theorems/530941f8-2cee-4b0b-a557-0d0a5162f223
 -- title:

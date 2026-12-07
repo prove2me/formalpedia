@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_d2.hex_d8.Thm_ReusableMatching_lemma_5
 -- name    : ReusableMatching.lemma_5
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T05:34:49.169325+00:00
 -- url     : https://prove2.me/theorems/d2d80482-fc31-4b79-bb03-263744f78994
 -- title:

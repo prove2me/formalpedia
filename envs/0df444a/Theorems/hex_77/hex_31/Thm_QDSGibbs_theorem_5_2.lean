@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_77.hex_31.Thm_QDSGibbs_theorem_5_2
 -- name    : QDSGibbs.theorem_5_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:39:08.762649+00:00
 -- url     : https://prove2.me/theorems/77315626-a5ce-4350-95da-2b63b4fe36e9
 -- title:

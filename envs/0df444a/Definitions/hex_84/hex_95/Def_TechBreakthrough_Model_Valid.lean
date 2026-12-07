@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_84.hex_95.Def_TechBreakthrough_Model_Valid
 -- name    : TechBreakthrough_Model_Valid
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:35:53.618322+00:00
 -- url     : https://prove2.me/theorems/84954003-8167-4115-b1f3-188c6805b1b4
 -- title:

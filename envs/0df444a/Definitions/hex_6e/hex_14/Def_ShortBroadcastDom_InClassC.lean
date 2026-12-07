@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_6e.hex_14.Def_ShortBroadcastDom_InClassC
 -- name    : ShortBroadcastDom_InClassC
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T07:25:44.777759+00:00
 -- url     : https://prove2.me/theorems/6e149c3c-d88e-4603-acaa-7d4c31e2351e
 -- title:

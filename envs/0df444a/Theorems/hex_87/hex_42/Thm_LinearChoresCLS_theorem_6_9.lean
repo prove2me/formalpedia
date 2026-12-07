@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_87.hex_42.Thm_LinearChoresCLS_theorem_6_9
 -- name    : LinearChoresCLS.theorem_6_9
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T21:59:49.618686+00:00
 -- url     : https://prove2.me/theorems/8742d9c9-5a48-41ee-b722-e85ba756aa1f
 -- title:

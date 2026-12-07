@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_2a.hex_21.Thm_KallMayerSLP_RecourseBounds_moment_problem_solution
 -- name    : KallMayerSLP.RecourseBounds.moment_problem_solution
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:14:48.346017+00:00
 -- url     : https://prove2.me/theorems/2a21dd4d-177a-444d-b4e6-ad96ad76c76e
 -- title:

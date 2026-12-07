@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_db.hex_52.Thm_OneStepProx_corollary_2_2
 -- name    : OneStepProx.corollary_2_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:10:55.582984+00:00
 -- url     : https://prove2.me/theorems/db52201b-458b-4c6c-a3fe-79c54690f1c5
 -- title:

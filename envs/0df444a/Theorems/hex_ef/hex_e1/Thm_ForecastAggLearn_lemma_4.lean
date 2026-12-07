@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ef.hex_e1.Thm_ForecastAggLearn_lemma_4
 -- name    : ForecastAggLearn.lemma_4
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:25:39.074145+00:00
 -- url     : https://prove2.me/theorems/efe142b6-bebd-4b89-8e42-44eb7976710d
 -- title:

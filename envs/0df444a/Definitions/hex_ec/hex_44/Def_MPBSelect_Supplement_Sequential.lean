@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ec.hex_44.Def_MPBSelect_Supplement_Sequential
 -- name    : MPBSelect_Supplement_Sequential
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-27T02:47:17.471908+00:00
 -- url     : https://prove2.me/theorems/ec446222-e61d-5f47-bf0f-23e5c0beaaa2
 -- title:

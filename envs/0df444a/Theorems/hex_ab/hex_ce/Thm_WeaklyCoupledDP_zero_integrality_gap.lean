@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ab.hex_ce.Thm_WeaklyCoupledDP_zero_integrality_gap
 -- name    : WeaklyCoupledDP.zero_integrality_gap
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:14:43.88393+00:00
 -- url     : https://prove2.me/theorems/abce6935-7393-4dea-b25c-05fcaf8a3934
 -- title:

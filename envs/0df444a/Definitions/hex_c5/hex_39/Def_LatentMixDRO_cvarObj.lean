@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c5.hex_39.Def_LatentMixDRO_cvarObj
 -- name    : LatentMixDRO_cvarObj
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:23:41.415645+00:00
 -- url     : https://prove2.me/theorems/c5393ebc-0163-4512-b9c4-e04237d98661
 -- title:

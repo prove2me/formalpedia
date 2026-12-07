@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ca.hex_48.Def_PolyVoting_Model
 -- name    : PolyVoting_Model
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:49:15.682123+00:00
 -- url     : https://prove2.me/theorems/ca486dd9-4189-4d27-ae6a-520ec78f3b74
 -- title:

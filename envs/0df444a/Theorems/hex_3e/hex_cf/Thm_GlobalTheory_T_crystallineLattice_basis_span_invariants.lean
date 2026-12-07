@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_cf.Thm_GlobalTheory_T_crystallineLattice_basis_span_invariants
 -- name    : GlobalTheory.T.crystallineLattice_basis_span_invariants
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:03:46.688514+00:00
 -- url     : https://prove2.me/theorems/3ecfc8ad-c9b3-5f6e-9784-769ba8186bf8

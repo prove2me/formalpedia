@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_05.hex_e6.Def_GaussPart_Supplement_BoolFn
 -- name    : GaussPart_Supplement_BoolFn
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T05:00:28.475782+00:00
 -- url     : https://prove2.me/theorems/05e636d0-701f-4379-a8f3-6b66775a5113
 -- title:

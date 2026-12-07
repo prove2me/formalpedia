@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_63.hex_67.Thm_CapacityGames_profit_decomposition
 -- name    : CapacityGames.profit_decomposition
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:37:44.368027+00:00
 -- url     : https://prove2.me/theorems/63670eb1-2c69-42d9-a683-d36698f79bc1
 -- title:

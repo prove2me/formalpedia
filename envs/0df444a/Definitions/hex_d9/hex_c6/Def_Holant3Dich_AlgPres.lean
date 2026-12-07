@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d9.hex_c6.Def_Holant3Dich_AlgPres
 -- name    : Holant3Dich_AlgPres
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T04:49:04.499936+00:00
 -- url     : https://prove2.me/theorems/d9c63f46-079c-44f2-b641-b0eb80820d2e
 -- title:

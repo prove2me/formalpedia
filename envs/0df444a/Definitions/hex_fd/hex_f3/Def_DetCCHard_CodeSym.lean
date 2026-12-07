@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_fd.hex_f3.Def_DetCCHard_CodeSym
 -- name    : DetCCHard_CodeSym
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:35:31.306211+00:00
 -- url     : https://prove2.me/theorems/fdf301a3-cc7b-4ab0-9ba4-8fcc7096f987
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ff.hex_24.Def_RandomQueryXOR_hardDist
 -- name    : RandomQueryXOR_hardDist
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T05:57:44.254007+00:00
 -- url     : https://prove2.me/theorems/ff247ad1-2edd-4a86-b932-70d71f48200d
 -- title:

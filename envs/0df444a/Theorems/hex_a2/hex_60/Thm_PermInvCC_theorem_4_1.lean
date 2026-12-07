@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_a2.hex_60.Thm_PermInvCC_theorem_4_1
 -- name    : PermInvCC.theorem_4_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T20:26:15.594304+00:00
 -- url     : https://prove2.me/theorems/a2603fe1-61d7-452f-acb6-89118e0907ac
 -- title:

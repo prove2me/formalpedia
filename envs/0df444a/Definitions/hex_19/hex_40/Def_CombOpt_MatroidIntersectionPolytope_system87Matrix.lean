@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_19.hex_40.Def_CombOpt_MatroidIntersectionPolytope_system87Matrix
 -- name    : CombOpt_MatroidIntersectionPolytope_system87Matrix
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:39:56.057663+00:00
 -- url     : https://prove2.me/theorems/19400b6c-ec9b-4bea-adff-1b4ad1a0df0b
 -- title:

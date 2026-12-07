@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ce.hex_1d.Def_ReusableMatching_seedMeasure
 -- name    : ReusableMatching_seedMeasure
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T05:29:48.214715+00:00
 -- url     : https://prove2.me/theorems/ce1dd207-9e93-4a0d-abdd-6288e73ee974
 -- title:

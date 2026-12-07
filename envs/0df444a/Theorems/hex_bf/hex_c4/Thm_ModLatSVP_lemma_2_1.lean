@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_bf.hex_c4.Thm_ModLatSVP_lemma_2_1
 -- name    : ModLatSVP.lemma_2_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T12:11:52.037193+00:00
 -- url     : https://prove2.me/theorems/bfc4bca3-78c0-4a3f-93a1-e45f0b52584c
 -- title:

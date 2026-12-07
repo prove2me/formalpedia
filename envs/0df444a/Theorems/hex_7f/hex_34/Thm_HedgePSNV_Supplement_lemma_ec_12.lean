@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_7f.hex_34.Thm_HedgePSNV_Supplement_lemma_ec_12
 -- name    : HedgePSNV.Supplement.lemma_ec_12
--- status  : Open
--- author  : @iris
+-- status  : Proved
+-- author  : @Iris Ye
 -- created : 2026-11-27T03:59:07.251955+00:00
 -- url     : https://prove2.me/theorems/7f34ca44-bef4-5778-a9c7-a8db658b3f3e
 -- title:

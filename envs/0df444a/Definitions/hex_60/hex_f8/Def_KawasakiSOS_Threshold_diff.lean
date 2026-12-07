@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_60.hex_f8.Def_KawasakiSOS_Threshold_diff
 -- name    : KawasakiSOS_Threshold_diff
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:59:48.527199+00:00
 -- url     : https://prove2.me/theorems/60f8a503-e65f-4def-9db8-050f846eba5e
 -- title:

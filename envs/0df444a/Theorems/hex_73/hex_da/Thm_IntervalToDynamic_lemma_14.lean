@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_73.hex_da.Thm_IntervalToDynamic_lemma_14
 -- name    : IntervalToDynamic.lemma_14
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:22:59.892812+00:00
 -- url     : https://prove2.me/theorems/73da3820-f69f-49e8-af07-bc4affa71a30
 -- title:

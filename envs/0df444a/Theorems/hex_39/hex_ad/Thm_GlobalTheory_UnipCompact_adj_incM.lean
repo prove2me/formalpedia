@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_ad.Thm_GlobalTheory_UnipCompact_adj_incM
 -- name    : GlobalTheory.UnipCompact.adj_incM
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:25:46.878015+00:00
 -- url     : https://prove2.me/theorems/39adf00e-2e1f-51bd-b4cc-98f8a513d78e

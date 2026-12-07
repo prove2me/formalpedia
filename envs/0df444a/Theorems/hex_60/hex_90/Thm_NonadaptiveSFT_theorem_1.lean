@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_60.hex_90.Thm_NonadaptiveSFT_theorem_1
 -- name    : NonadaptiveSFT.theorem_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:23:48.136445+00:00
 -- url     : https://prove2.me/theorems/6090d75b-3312-44e6-aace-5487bb7c01c7
 -- title:

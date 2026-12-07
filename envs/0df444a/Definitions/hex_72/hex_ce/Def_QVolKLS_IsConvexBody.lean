@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_72.hex_ce.Def_QVolKLS_IsConvexBody
 -- name    : QVolKLS_IsConvexBody
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:36:41.7312+00:00
 -- url     : https://prove2.me/theorems/72ce503b-83ac-434f-b6a1-2cfcac52d3b7
 -- title:

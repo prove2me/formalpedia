@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f2.hex_f6.Def_ScalarMultiRisk_normKK
 -- name    : ScalarMultiRisk_normKK
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:17:24.490473+00:00
 -- url     : https://prove2.me/theorems/f2f6f164-fac8-4924-b8bd-23fcba102427
 -- title:

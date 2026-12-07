@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_2e.hex_23.Def_CompetingAgents_bestResponse
 -- name    : CompetingAgents_bestResponse
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:24:13.631207+00:00
 -- url     : https://prove2.me/theorems/2e23d8da-c804-408e-b7f5-625b2d6ecfe9
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7f.hex_5b.Def_KallMayerSLP_Bonferroni_lpObjectiveValues
 -- name    : KallMayerSLP_Bonferroni_lpObjectiveValues
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:13:48.768851+00:00
 -- url     : https://prove2.me/theorems/7f5b9e70-3489-40cf-97ae-8f9c7c5e5e7a
 -- title:

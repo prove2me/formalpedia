@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ac.hex_63.Thm_L22EigEst_claim_4_8
 -- name    : L22EigEst.claim_4_8
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T06:27:03.030952+00:00
 -- url     : https://prove2.me/theorems/ac635074-b570-4cc7-865c-7c5cae262faf
 -- title:

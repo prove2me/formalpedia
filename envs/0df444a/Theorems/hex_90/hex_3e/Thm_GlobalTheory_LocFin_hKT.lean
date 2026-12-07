@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_3e.Thm_GlobalTheory_LocFin_hKT
 -- name    : GlobalTheory.LocFin.hKT
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:49:04.067276+00:00
 -- url     : https://prove2.me/theorems/903eb7bf-8210-5dd6-b762-1bedf0c30749

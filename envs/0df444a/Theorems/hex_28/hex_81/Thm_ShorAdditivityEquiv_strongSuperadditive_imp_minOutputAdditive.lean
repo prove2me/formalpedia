@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_28.hex_81.Thm_ShorAdditivityEquiv_strongSuperadditive_imp_minOutputAdditive
 -- name    : ShorAdditivityEquiv.strongSuperadditive_imp_minOutputAdditive
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T15:30:43.01925+00:00
 -- url     : https://prove2.me/theorems/2881fbc6-5119-406d-b978-eb8be506edcc
 -- title:

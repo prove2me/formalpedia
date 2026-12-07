@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_e8.hex_b3.Thm_HMajConsensus_lemma_7_5_weak_cannot_be_strong
 -- name    : HMajConsensus.lemma_7_5_weak_cannot_be_strong
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:15:09.800884+00:00
 -- url     : https://prove2.me/theorems/e8b3b103-b5b2-47d4-9d53-48ff4cf3630f
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_79.hex_59.Def_DoublyEffIP_Supplement_IsSetSpaceUniform
 -- name    : DoublyEffIP_Supplement_IsSetSpaceUniform
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T01:30:50.425309+00:00
 -- url     : https://prove2.me/theorems/79591b2a-f19e-4814-af7f-cc1d6fdf3eba
 -- title:

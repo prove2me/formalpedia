@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_05.hex_49.Def_NewtonLCP_LPOracle
 -- name    : NewtonLCP_LPOracle
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:28:42.952283+00:00
 -- url     : https://prove2.me/theorems/0549e437-5933-4deb-80ef-5b11060e155b
 -- title:

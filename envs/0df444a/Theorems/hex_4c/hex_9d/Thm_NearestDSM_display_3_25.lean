@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_4c.hex_9d.Thm_NearestDSM_display_3_25
 -- name    : NearestDSM.display_3_25
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:21:31.248948+00:00
 -- url     : https://prove2.me/theorems/4c9d69a0-cc9b-43b3-b9e2-25332b1f06f2
 -- title:

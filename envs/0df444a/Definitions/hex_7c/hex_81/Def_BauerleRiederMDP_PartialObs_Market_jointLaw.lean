@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7c.hex_81.Def_BauerleRiederMDP_PartialObs_Market_jointLaw
 -- name    : BauerleRiederMDP_PartialObs_Market_jointLaw
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T07:01:22.100365+00:00
 -- url     : https://prove2.me/theorems/7c815460-8290-4ea8-bc36-e2d6d3764034
 -- title:

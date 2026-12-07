@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_97.hex_79.Def_HMajConsensus_Supplement_wPathLaw
 -- name    : HMajConsensus_Supplement_wPathLaw
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T03:44:25.98521+00:00
 -- url     : https://prove2.me/theorems/9779de12-e190-4671-ad7d-201eabf3dc52
 -- title:

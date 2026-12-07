@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_16.Thm_GlobalTheory_RealMeasOne_eq_of_measLevW
 -- name    : GlobalTheory.RealMeasOne.eq_of_measLevW
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:55:09.582371+00:00
 -- url     : https://prove2.me/theorems/d1163eb4-d017-55da-94cd-c40ce08e4add

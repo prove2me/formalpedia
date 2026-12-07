@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_70.Thm_P2M_GlobalTheory_LeviModulus_HCoord_hA_incV__5a1f8632f787
 -- name    : P2M_GlobalTheory_LeviModulus_HCoord_hA_incV__5a1f8632f787
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T00:34:11.791911+00:00
 -- url     : https://prove2.me/theorems/f770fe17-2f0e-5f6a-b5e2-2b9446fff729

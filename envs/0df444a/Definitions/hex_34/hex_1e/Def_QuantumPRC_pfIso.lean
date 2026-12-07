@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_34.hex_1e.Def_QuantumPRC_pfIso
 -- name    : QuantumPRC_pfIso
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T11:37:24.852839+00:00
 -- url     : https://prove2.me/theorems/341e6385-93ce-42c5-b292-114ded1b3ae6
 -- title:

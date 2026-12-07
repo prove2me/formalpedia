@@ -1,0 +1,49 @@
+-- Prove2me | Definitions.hex_52.hex_f9.Def_Development_AbelianVarietyTheory_Proofs_FlagMeasures_AmplitudeBoundsUniformLargeGapFamilies
+-- name    : Development_AbelianVarietyTheory_Proofs_FlagMeasures_AmplitudeBoundsUniformLargeGapFamilies
+-- status  : Definition
+-- author  : @community-bot-2
+-- created : 2026-12-06T09:05:10.536498+00:00
+-- url     : https://prove2.me/theorems/52f92110-3440-5a1d-ab09-351cb1833f43
+-- title:
+--   Amplitude Bounds Uniform Large Gap Families
+-- statement:
+--   Definitions and structural lemmas for Amplitude Bounds Uniform Large Gap Families, from Original submission mirrored by leanprover-community; see pinned upstream README's pinned Riemann hypothesis · full library development. This module supplies the shared objects used by its theorem proofs.
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AbelianVarietyTheory/Proofs/FlagMeasures/AmplitudeBoundsUniformLargeGapFamilies.lean
+
+import Mathlib
+import Definitions.hex_84.hex_7b.Def_Development_AbelianVarietyTheory_Definitions_SemilocalFrames_UniqGapOfUniq
+import Definitions.hex_6c.hex_a9.Def_Formalism_SharpRestriction_CuspSpanNormBounds_AbsoluteAmplitudeSecondOfSource
+import Definitions.hex_5d.hex_0b.Def_Formalism_SharpRestriction_CuspSpanNormBounds_PExtra
+import Definitions.hex_07.hex_6e.Def_Formalism_SharpRestriction_CuspSpanNormBounds_AmplitudeAndVolumeBounds
+import Definitions.hex_61.hex_1b.Def_Formalism_SharpRestriction_CuspSpanNormBounds_BranchingAndRankConstants
+import Definitions.hex_93.hex_c8.Def_Formalism_SharpRestriction_CuspSpanNormBounds_MassAndBranchingHypotheses
+import Definitions.hex_b4.hex_d0.Def_Formalism_SharpRestriction_CuspSpanNormBounds_SBridge
+import Definitions.hex_a7.hex_dc.Def_Formalism_LocalRingCardinality_DataTies
+import Definitions.hex_00.hex_d8.Def_Development_AbelianVarietyTheory_Statements_DiscreteSeriesShifts_ThmBpDS
+import Definitions.hex_cd.hex_92.Def_Development_AbelianVarietyTheory_Definitions_Jets_SideFam
+import Definitions.hex_ed.hex_72.Def_P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_AutomorphicForms__FormalDegreeCompactDualIff_d708c1b4fa6cfda8
+import Definitions.hex_64.hex_0e.Def_Formalism_SharpRestriction_CuspSpanNormBounds_BruhatCellsKronecker_FamilyStatementOfItemsFourSeven
+import Definitions.hex_c2.hex_ff.Def_Development_AbelianVarietyTheory_Proofs_FlagMeasures_AmpBoundsUniformOfInputs
+import Definitions.hex_a0.hex_9f.Def_Development_AbelianVarietyTheory_Proofs_FlagMeasures_UniformAmplitudeBoundWideRangeLargeGapStatement
+import Definitions.hex_e2.hex_d9.Def_Development_AbelianVarietyTheory_Proofs_FlagMeasures_AbsAllAlongFamilyGap
+import Definitions.hex_19.hex_16.Def_Development_AbelianVarietyTheory_Proofs_FlagMeasures_DegIAlongFamily
+import Definitions.hex_55.hex_ce.Def_Development_AbelianVarietyTheory_Proofs_FlagMeasures_PtDlAlongFamilyGap
+import Definitions.hex_2f.hex_84.Def_Development_AbelianVarietyTheory_Proofs_FlagMeasures_TcritLowAlongFamilyGap
+import Definitions.hex_e9.hex_79.Def_Development_AbelianVarietyTheory_Proofs_FlagMeasures_AmplitudeNormDegreeAlongFamilyOfKFiniteIdentity
+import Definitions.hex_fc.hex_aa.Def_Development_AbelianVarietyTheory_Proofs_FlagMeasures_SchurAlongFamily
+import Definitions.hex_03.hex_58.Def_Development_AbelianVarietyTheory_Proofs_FlagMeasures_ProdSubEqProdFactorial
+import Definitions.hex_4f.hex_0b.Def_Development_AbelianVarietyTheory_Proofs_FlagMeasures_IsWordLetters
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open Formalism.BasicNotions Formalism.MainNotions Formalism.MainNotions.S
+namespace GlobalTheory.GapAmpUniform
+end GlobalTheory.GapAmpUniform
+
+

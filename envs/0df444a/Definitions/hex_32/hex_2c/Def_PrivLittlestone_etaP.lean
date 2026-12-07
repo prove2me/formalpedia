@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_32.hex_2c.Def_PrivLittlestone_etaP
 -- name    : PrivLittlestone_etaP
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T03:31:23.568306+00:00
 -- url     : https://prove2.me/theorems/322c6a52-1854-488f-9c6e-60d78f2c4f41
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c9.hex_dd.Def_OWFLocalDesc_Certificate
 -- name    : OWFLocalDesc_Certificate
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:42:03.691851+00:00
 -- url     : https://prove2.me/theorems/c9dd822f-fc3a-4ffb-aaa9-2e1464ef95fa
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_9d.hex_8d.Thm_RennerKoenig_lemma_A_2
 -- name    : RennerKoenig.lemma_A_2
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:46:41.05332+00:00
 -- url     : https://prove2.me/theorems/9d8d4882-2982-4798-af8a-9a663a17a8ec
 -- title:

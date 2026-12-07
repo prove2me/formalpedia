@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9e.hex_94.Def_ShapleyNV_shapley
 -- name    : ShapleyNV_shapley
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:52:46.606798+00:00
 -- url     : https://prove2.me/theorems/9e94c7c3-1a86-4f6f-91b8-2d8473651962
 -- title:

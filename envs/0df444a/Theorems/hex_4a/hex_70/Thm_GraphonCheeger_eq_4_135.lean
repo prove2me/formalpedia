@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_4a.hex_70.Thm_GraphonCheeger_eq_4_135
 -- name    : GraphonCheeger.eq_4_135
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T04:56:20.695987+00:00
 -- url     : https://prove2.me/theorems/4a708e3b-68fa-41a0-bc07-bd100557630c
 -- title:

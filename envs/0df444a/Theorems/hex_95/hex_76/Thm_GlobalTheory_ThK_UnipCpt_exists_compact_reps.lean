@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_76.Thm_GlobalTheory_ThK_UnipCpt_exists_compact_reps
 -- name    : GlobalTheory.ThK.UnipCpt.exists_compact_reps
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:58:10.697524+00:00
 -- url     : https://prove2.me/theorems/95760bf0-d507-5274-8e6b-78eacb4c122b

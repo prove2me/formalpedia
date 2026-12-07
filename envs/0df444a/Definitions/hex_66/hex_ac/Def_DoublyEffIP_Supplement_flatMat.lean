@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_66.hex_ac.Def_DoublyEffIP_Supplement_flatMat
 -- name    : DoublyEffIP_Supplement_flatMat
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T01:34:33.173836+00:00
 -- url     : https://prove2.me/theorems/66ac3e2b-e918-4048-b600-18b9dbc2b006
 -- title:

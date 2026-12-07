@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_27.Thm_GlobalTheory_T_exists_complexStructure_gaussVacuum_fockEquations
 -- name    : GlobalTheory.T.exists_complexStructure_gaussVacuum_fockEquations
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T03:02:09.364652+00:00
 -- url     : https://prove2.me/theorems/10276faf-c583-51a1-aaa4-964f36c965bb

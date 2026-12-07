@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c9.hex_3a.Thm_CentralityGame_theorem_1
 -- name    : CentralityGame.theorem_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:15:45.064169+00:00
 -- url     : https://prove2.me/theorems/c93a8fef-7f3b-4c66-b64b-10f1fdeb3a40
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_95.hex_d3.Def_SeededShannon_SPH
 -- name    : SeededShannon_SPH
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T04:45:15.754418+00:00
 -- url     : https://prove2.me/theorems/95d3f949-207c-4ed2-8aa5-8a83f2479fbf
 -- title:

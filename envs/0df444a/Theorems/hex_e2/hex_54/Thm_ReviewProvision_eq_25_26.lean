@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_e2.hex_54.Thm_ReviewProvision_eq_25_26
 -- name    : ReviewProvision.eq_25_26
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:57:34.741084+00:00
 -- url     : https://prove2.me/theorems/e254d2ec-bdc6-4837-b714-e7f790904c58
 -- title:

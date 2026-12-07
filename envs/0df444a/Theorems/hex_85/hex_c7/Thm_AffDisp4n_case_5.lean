@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_85.hex_c7.Thm_AffDisp4n_case_5
 -- name    : AffDisp4n.case_5
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T08:04:17.309537+00:00
 -- url     : https://prove2.me/theorems/85c785c5-49cf-4f66-8fcc-a75a01688848
 -- title:

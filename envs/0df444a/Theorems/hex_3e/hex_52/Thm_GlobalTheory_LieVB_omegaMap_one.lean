@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_52.Thm_GlobalTheory_LieVB_omegaMap_one
 -- name    : GlobalTheory.LieVB.omegaMap_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:10:33.45818+00:00
 -- url     : https://prove2.me/theorems/3e521723-2496-528a-b1ac-cdcb322ff47d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_c1.Thm_GlobalTheory_CompHS_FunDer_primeSpectrum_field_eq
 -- name    : GlobalTheory.CompHS.FunDer.primeSpectrum_field_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:25:09.672487+00:00
 -- url     : https://prove2.me/theorems/b8c1f9b7-a39e-57c9-975f-88ce6b756941

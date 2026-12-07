@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a5.hex_8d.Def_IntADSat_Supplement_discGroup
 -- name    : IntADSat_Supplement_discGroup
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T08:49:36.109203+00:00
 -- url     : https://prove2.me/theorems/a58d8924-6a32-4a7c-8e71-cd50d657e377
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_9c.hex_4c.Thm_ErasureQTanner_theorem_16
 -- name    : ErasureQTanner.theorem_16
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T17:03:46.813907+00:00
 -- url     : https://prove2.me/theorems/9c4c1dac-91ca-4042-82b1-cfd969e4a0ca
 -- title:

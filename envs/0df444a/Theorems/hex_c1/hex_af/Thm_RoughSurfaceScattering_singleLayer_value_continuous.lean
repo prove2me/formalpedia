@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_af.Thm_RoughSurfaceScattering_singleLayer_value_continuous
 -- name    : RoughSurfaceScattering.singleLayer_value_continuous
--- status  : Open
+-- status  : Proved
 -- author  : @もち
 -- created : 2026-12-04T01:10:54.865148+00:00
 -- url     : https://prove2.me/theorems/c1af6d43-e948-5b29-98e6-a0240e854bb6

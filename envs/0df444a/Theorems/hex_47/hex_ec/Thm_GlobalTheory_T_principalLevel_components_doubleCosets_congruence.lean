@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_ec.Thm_GlobalTheory_T_principalLevel_components_doubleCosets_congruence
 -- name    : GlobalTheory.T.principalLevel_components_doubleCosets_congruence
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-05T21:16:45.314485+00:00
 -- url     : https://prove2.me/theorems/47ecd4e1-9745-5021-b31e-675610a22cce

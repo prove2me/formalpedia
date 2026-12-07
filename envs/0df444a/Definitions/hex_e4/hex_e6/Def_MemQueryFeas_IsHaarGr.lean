@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e4.hex_e6.Def_MemQueryFeas_IsHaarGr
 -- name    : MemQueryFeas_IsHaarGr
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:34:09.953357+00:00
 -- url     : https://prove2.me/theorems/e4e6e885-f33f-4887-bceb-2561b8f00acc
 -- title:

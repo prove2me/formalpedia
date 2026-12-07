@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_fe.Thm_GlobalTheory_TwInputs_EigAll_eq_zero_of_joint
 -- name    : GlobalTheory.TwInputs.EigAll.eq_zero_of_joint
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:26:32.07311+00:00
 -- url     : https://prove2.me/theorems/01febaab-bd0e-50a4-b8cc-0bbf36d131cc

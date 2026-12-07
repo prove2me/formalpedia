@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f6.hex_fa.Def_QNoiseStab_Supplement_CommitsCorrect
 -- name    : QNoiseStab_Supplement_CommitsCorrect
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T00:19:24.902328+00:00
 -- url     : https://prove2.me/theorems/f6fae763-595f-45c9-b4e4-11a9d8195780
 -- title:

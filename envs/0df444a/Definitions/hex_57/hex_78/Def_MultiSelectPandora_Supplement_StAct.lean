@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_57.hex_78.Def_MultiSelectPandora_Supplement_StAct
 -- name    : MultiSelectPandora_Supplement_StAct
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T00:28:12.750931+00:00
 -- url     : https://prove2.me/theorems/57789f48-7064-4c9d-81bb-a49be341c114
 -- title:

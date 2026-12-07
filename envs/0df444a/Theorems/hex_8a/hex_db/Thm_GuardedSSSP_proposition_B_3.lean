@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_8a.hex_db.Thm_GuardedSSSP_proposition_B_3
 -- name    : GuardedSSSP.proposition_B_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:49:46.652933+00:00
 -- url     : https://prove2.me/theorems/8adb0af5-a016-4598-aa89-228813de7535
 -- title:

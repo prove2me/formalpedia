@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_7b.Thm_GlobalTheory_GenTors_exists_torsMap_generic
 -- name    : GlobalTheory.GenTors.exists_torsMap_generic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:36:58.710742+00:00
 -- url     : https://prove2.me/theorems/017b8ec1-cc9a-594a-a866-47e6cb2976ce

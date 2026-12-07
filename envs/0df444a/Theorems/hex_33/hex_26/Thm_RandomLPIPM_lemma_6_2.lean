@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_33.hex_26.Thm_RandomLPIPM_lemma_6_2
 -- name    : RandomLPIPM.lemma_6_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T03:11:12.882199+00:00
 -- url     : https://prove2.me/theorems/33269a56-0b8e-49aa-bd37-273506fc8525
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_46.hex_b3.Def_BauerleRiederMDP_LQ_Supplement_PDIntegrabilityA
 -- name    : BauerleRiederMDP_LQ_Supplement_PDIntegrabilityA
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-26T23:21:52.002659+00:00
 -- url     : https://prove2.me/theorems/46b3e475-f7ab-535a-8fa1-60983da937a2
 -- title:

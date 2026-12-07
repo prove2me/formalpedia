@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_0a.hex_0c.Thm_MatchedUCLB_lemma_G_2
 -- name    : MatchedUCLB.lemma_G_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:30:12.597776+00:00
 -- url     : https://prove2.me/theorems/0a0cc1fc-85a9-46b4-a82a-9680f44f71b6
 -- title:

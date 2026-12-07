@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7d.hex_04.Def_ThinShellSampling_Supplement_restartLaw
 -- name    : ThinShellSampling_Supplement_restartLaw
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T07:36:20.37503+00:00
 -- url     : https://prove2.me/theorems/7d041adc-aeb7-49ec-a293-84fd615e2b2f
 -- title:

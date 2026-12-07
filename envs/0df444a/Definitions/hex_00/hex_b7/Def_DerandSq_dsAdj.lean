@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_00.hex_b7.Def_DerandSq_dsAdj
 -- name    : DerandSq_dsAdj
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T05:53:01.761619+00:00
 -- url     : https://prove2.me/theorems/00b7315a-14fb-4a18-9d30-b1e9a509a9f7
 -- title:

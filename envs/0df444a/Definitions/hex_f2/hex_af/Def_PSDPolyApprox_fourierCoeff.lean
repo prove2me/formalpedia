@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f2.hex_af.Def_PSDPolyApprox_fourierCoeff
 -- name    : PSDPolyApprox_fourierCoeff
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T07:50:48.751071+00:00
 -- url     : https://prove2.me/theorems/f2af7305-56ad-4e3c-ae74-e9abc96668bc
 -- title:

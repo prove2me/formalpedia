@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_e9.hex_de.Thm_StabTestMem_optimal_testing_bounds
 -- name    : StabTestMem.optimal_testing_bounds
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T09:13:11.342831+00:00
 -- url     : https://prove2.me/theorems/e9de9ce0-df14-49a5-b8a1-e1eaef705cf7
 -- title:

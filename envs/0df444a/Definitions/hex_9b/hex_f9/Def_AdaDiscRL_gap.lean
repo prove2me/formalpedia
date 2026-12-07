@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9b.hex_f9.Def_AdaDiscRL_gap
 -- name    : AdaDiscRL_gap
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:27:28.590377+00:00
 -- url     : https://prove2.me/theorems/9bf96025-645f-4942-b719-3ae1149ef38d
 -- title:

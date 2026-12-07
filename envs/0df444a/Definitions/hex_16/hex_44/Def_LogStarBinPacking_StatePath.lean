@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_16.hex_44.Def_LogStarBinPacking_StatePath
 -- name    : LogStarBinPacking_StatePath
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:29:22.965731+00:00
 -- url     : https://prove2.me/theorems/1644e44d-233d-48d1-9a98-e155e2f9121e
 -- title:

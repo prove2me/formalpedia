@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_d1.hex_f8.Thm_HyperCheeger_theorem_4_1
 -- name    : HyperCheeger.theorem_4_1
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:03:27.959124+00:00
 -- url     : https://prove2.me/theorems/d1f83f3a-16a8-467f-bd3d-280466ce05b7
 -- title:

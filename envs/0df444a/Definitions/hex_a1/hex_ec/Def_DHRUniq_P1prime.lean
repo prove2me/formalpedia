@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a1.hex_ec.Def_DHRUniq_P1prime
 -- name    : DHRUniq_P1prime
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:33:41.741332+00:00
 -- url     : https://prove2.me/theorems/a1ecc8ba-08bc-48b7-985e-a5e1a961306f
 -- title:

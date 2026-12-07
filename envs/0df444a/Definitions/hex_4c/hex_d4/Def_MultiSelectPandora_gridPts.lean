@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4c.hex_d4.Def_MultiSelectPandora_gridPts
 -- name    : MultiSelectPandora_gridPts
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:18:47.661242+00:00
 -- url     : https://prove2.me/theorems/4cd47d36-a55e-49ba-a419-c22a20f6d262
 -- title:

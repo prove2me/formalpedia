@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_26.hex_c9.Def_MultiServerAppt_SatState
 -- name    : MultiServerAppt_SatState
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T18:55:58.571802+00:00
 -- url     : https://prove2.me/theorems/26c90e0e-3abe-4f71-b2dc-f7124dd8725f
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_04.hex_74.Thm_NearOptOWF_lemma_3_6
 -- name    : NearOptOWF.lemma_3_6
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T23:50:36.60573+00:00
 -- url     : https://prove2.me/theorems/0474041f-57c4-4a33-b46b-228f49935af1
 -- title:

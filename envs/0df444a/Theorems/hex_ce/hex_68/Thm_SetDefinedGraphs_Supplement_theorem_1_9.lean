@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ce.hex_68.Thm_SetDefinedGraphs_Supplement_theorem_1_9
 -- name    : SetDefinedGraphs.Supplement.theorem_1_9
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T17:45:46.090227+00:00
 -- url     : https://prove2.me/theorems/ce6870d0-6d44-4dd5-9f13-bf21018d5872
 -- title:

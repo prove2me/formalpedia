@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_0b.Thm_GlobalTheory_DefLift_exists_lift_last
 -- name    : GlobalTheory.DefLift.exists_lift_last
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T03:50:47.892938+00:00
 -- url     : https://prove2.me/theorems/650b88c8-3b7c-5800-9b5c-69342dd3e421

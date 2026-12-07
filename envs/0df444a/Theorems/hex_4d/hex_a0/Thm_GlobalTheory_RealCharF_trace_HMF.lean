@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_a0.Thm_GlobalTheory_RealCharF_trace_HMF
 -- name    : GlobalTheory.RealCharF.trace_HMF
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:15:49.279724+00:00
 -- url     : https://prove2.me/theorems/4da06ca4-0954-5fc4-8374-7aa662a283c2

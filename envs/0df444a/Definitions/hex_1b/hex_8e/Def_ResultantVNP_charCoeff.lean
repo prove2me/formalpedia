@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_1b.hex_8e.Def_ResultantVNP_charCoeff
 -- name    : ResultantVNP_charCoeff
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T22:38:22.843678+00:00
 -- url     : https://prove2.me/theorems/1b8ebb83-d6e2-41a6-8ae0-b5e951048deb
 -- title:

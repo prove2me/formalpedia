@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_16.hex_16.Def_PairwiseRealize_Model
 -- name    : PairwiseRealize_Model
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:54:54.333712+00:00
 -- url     : https://prove2.me/theorems/1616a986-d3fa-46b9-9806-7beea48dd436
 -- title:

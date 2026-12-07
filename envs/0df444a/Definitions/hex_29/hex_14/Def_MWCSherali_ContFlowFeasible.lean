@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_29.hex_14.Def_MWCSherali_ContFlowFeasible
 -- name    : MWCSherali_ContFlowFeasible
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T12:09:07.71423+00:00
 -- url     : https://prove2.me/theorems/29148ac6-caa1-4537-a4bc-30bb12bc2270
 -- title:

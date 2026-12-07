@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_2f.hex_09.Def_MetricMatchingDistortion_matchingCost
 -- name    : MetricMatchingDistortion_matchingCost
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T17:15:40.766033+00:00
 -- url     : https://prove2.me/theorems/2f092ab1-8e0b-46f8-ac3e-b42029002c58
 -- title:

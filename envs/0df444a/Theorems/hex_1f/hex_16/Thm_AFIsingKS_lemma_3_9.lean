@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_1f.hex_16.Thm_AFIsingKS_lemma_3_9
 -- name    : AFIsingKS.lemma_3_9
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T10:16:11.661254+00:00
 -- url     : https://prove2.me/theorems/1f16b6e3-160a-45ac-a929-78978ad81deb
 -- title:

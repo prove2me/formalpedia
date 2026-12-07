@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9c.hex_b0.Def_AbelianCayleyHDX_linkWeight
 -- name    : AbelianCayleyHDX_linkWeight
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T22:25:48.671302+00:00
 -- url     : https://prove2.me/theorems/9cb0c547-aa83-4d29-9205-99d3ece1e345
 -- title:

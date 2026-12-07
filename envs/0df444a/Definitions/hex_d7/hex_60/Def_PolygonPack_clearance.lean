@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d7.hex_60.Def_PolygonPack_clearance
 -- name    : PolygonPack_clearance
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:52:48.892046+00:00
 -- url     : https://prove2.me/theorems/d7607882-12db-4ffd-85fb-ddda573732ed
 -- title:

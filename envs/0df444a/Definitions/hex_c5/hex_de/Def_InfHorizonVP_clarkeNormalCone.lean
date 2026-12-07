@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c5.hex_de.Def_InfHorizonVP_clarkeNormalCone
 -- name    : InfHorizonVP_clarkeNormalCone
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:17:52.830524+00:00
 -- url     : https://prove2.me/theorems/c5de720c-404e-4735-b4c4-b0eaa5f7eb30
 -- title:

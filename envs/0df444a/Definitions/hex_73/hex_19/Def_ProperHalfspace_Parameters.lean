@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_73.hex_19.Def_ProperHalfspace_Parameters
 -- name    : ProperHalfspace_Parameters
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T11:01:36.051707+00:00
 -- url     : https://prove2.me/theorems/731909f4-c297-4451-a85a-eb0ce96295bb
 -- title:

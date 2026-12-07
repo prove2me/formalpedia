@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_51.hex_81.Thm_TwoBoxMemory_theorem_2_2
 -- name    : TwoBoxMemory.theorem_2_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T11:36:52.925443+00:00
 -- url     : https://prove2.me/theorems/51818725-8f40-453c-964c-885acd1b1bc1
 -- title:

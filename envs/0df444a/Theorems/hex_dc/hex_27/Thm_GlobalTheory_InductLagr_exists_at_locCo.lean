@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dc.hex_27.Thm_GlobalTheory_InductLagr_exists_at_locCo
 -- name    : GlobalTheory.InductLagr.exists_at_locCo
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:40:45.337545+00:00
 -- url     : https://prove2.me/theorems/dc279c80-5387-51c0-a154-1a12b8381d08

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_18.hex_10.Def_UnitalMIP_Supplement_nnorm4
 -- name    : UnitalMIP_Supplement_nnorm4
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T04:15:32.07593+00:00
 -- url     : https://prove2.me/theorems/1810781f-87d7-4214-b25b-ba8d4a63b19d
 -- title:

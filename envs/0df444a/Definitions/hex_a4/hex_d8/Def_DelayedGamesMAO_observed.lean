@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a4.hex_d8.Def_DelayedGamesMAO_observed
 -- name    : DelayedGamesMAO_observed
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:23:40.819195+00:00
 -- url     : https://prove2.me/theorems/a4d87d86-9602-4ebb-8c21-963996ea07e4
 -- title:

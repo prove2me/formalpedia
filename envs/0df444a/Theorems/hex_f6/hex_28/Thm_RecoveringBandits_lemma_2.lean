@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_f6.hex_28.Thm_RecoveringBandits_lemma_2
 -- name    : RecoveringBandits.lemma_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T07:56:27.551997+00:00
 -- url     : https://prove2.me/theorems/f628849a-c392-4365-bb94-5a5434beb18a
 -- title:

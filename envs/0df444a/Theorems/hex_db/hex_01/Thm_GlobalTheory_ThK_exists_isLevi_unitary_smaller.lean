@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_01.Thm_GlobalTheory_ThK_exists_isLevi_unitary_smaller
 -- name    : GlobalTheory.ThK.exists_isLevi_unitary_smaller
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:46:09.920817+00:00
 -- url     : https://prove2.me/theorems/db019e2d-9a45-5ecd-8a6a-f7488a21764d

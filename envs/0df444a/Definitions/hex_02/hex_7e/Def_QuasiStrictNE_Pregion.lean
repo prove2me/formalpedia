@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_02.hex_7e.Def_QuasiStrictNE_Pregion
 -- name    : QuasiStrictNE_Pregion
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T13:07:07.581041+00:00
 -- url     : https://prove2.me/theorems/027e4afb-e9c5-4151-ab6e-67f68f79f996
 -- title:

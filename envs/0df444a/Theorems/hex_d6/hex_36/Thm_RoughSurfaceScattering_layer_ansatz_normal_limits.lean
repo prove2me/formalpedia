@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d6.hex_36.Thm_RoughSurfaceScattering_layer_ansatz_normal_limits
 -- name    : RoughSurfaceScattering.layer_ansatz_normal_limits
--- status  : Open
+-- status  : Proved
 -- author  : @もち
 -- created : 2026-12-03T14:22:28.318126+00:00
 -- url     : https://prove2.me/theorems/d6363525-3854-5ab3-9c21-604cc29fe27e

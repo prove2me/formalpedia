@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_57.hex_5d.Def_AvgCaseTI_epsGen
 -- name    : AvgCaseTI_epsGen
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:42:26.51839+00:00
 -- url     : https://prove2.me/theorems/575d5e42-e8d6-4a75-b0ae-92d797bada38
 -- title:

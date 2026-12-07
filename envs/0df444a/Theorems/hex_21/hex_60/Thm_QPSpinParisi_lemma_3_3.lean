@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_21.hex_60.Thm_QPSpinParisi_lemma_3_3
 -- name    : QPSpinParisi.lemma_3_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:09:35.266198+00:00
 -- url     : https://prove2.me/theorems/2160c14e-a727-45d5-9fac-7800218a58e7
 -- title:

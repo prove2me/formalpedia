@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_43.hex_7a.Def_HardcoreSlices_oneSidedSlice
 -- name    : HardcoreSlices_oneSidedSlice
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T06:38:48.966742+00:00
 -- url     : https://prove2.me/theorems/437ad59c-2f93-475f-a76a-ba9cf618e7a8
 -- title:

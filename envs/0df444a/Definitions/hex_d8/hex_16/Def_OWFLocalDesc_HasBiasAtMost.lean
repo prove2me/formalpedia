@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d8.hex_16.Def_OWFLocalDesc_HasBiasAtMost
 -- name    : OWFLocalDesc_HasBiasAtMost
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:42:24.946024+00:00
 -- url     : https://prove2.me/theorems/d81698de-1900-4bd1-8db7-7524880bd4fe
 -- title:

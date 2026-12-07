@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_66.hex_79.Def_KawasakiSOS_Threshold_partialSum
 -- name    : KawasakiSOS_Threshold_partialSum
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T21:00:56.702201+00:00
 -- url     : https://prove2.me/theorems/66790f8b-ae42-4fea-be59-4bcb93b7a3c0
 -- title:

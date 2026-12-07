@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d5.hex_00.Def_ConstDepthUnitary_ancEmbed
 -- name    : ConstDepthUnitary_ancEmbed
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:43:20.034046+00:00
 -- url     : https://prove2.me/theorems/d5003800-3e59-4a32-8e8a-78d585d34993
 -- title:

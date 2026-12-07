@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_cf.hex_16.Def_CondDRO_inducedSets
 -- name    : CondDRO_inducedSets
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:24:55.155017+00:00
 -- url     : https://prove2.me/theorems/cf1667c1-3be4-4352-9e4c-38a75b8c2712
 -- title:

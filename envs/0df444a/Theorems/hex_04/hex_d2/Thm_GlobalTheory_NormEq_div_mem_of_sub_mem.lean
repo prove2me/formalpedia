@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_d2.Thm_GlobalTheory_NormEq_div_mem_of_sub_mem
 -- name    : GlobalTheory.NormEq.div_mem_of_sub_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:50:53.328509+00:00
 -- url     : https://prove2.me/theorems/04d2a438-9659-5479-89c7-678fb50e32e1

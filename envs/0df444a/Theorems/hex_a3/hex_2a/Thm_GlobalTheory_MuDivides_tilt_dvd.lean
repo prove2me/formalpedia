@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_2a.Thm_GlobalTheory_MuDivides_tilt_dvd
 -- name    : GlobalTheory.MuDivides.tilt_dvd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:48:55.463853+00:00
 -- url     : https://prove2.me/theorems/a32ab7d8-d7b5-5893-8d01-40b48b6459c5

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ed.hex_9c.Def_OnlineCAP_crosses
 -- name    : OnlineCAP_crosses
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T07:23:33.340394+00:00
 -- url     : https://prove2.me/theorems/ed9cb721-3b64-48ae-88a9-0f6e49d70f80
 -- title:

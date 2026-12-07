@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4e.hex_de.Def_MaskingHardness_Supplement_IsMultiaccurate
 -- name    : MaskingHardness_Supplement_IsMultiaccurate
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T05:29:36.074009+00:00
 -- url     : https://prove2.me/theorems/4edeeb4d-b4fe-40fa-9b5b-8b8987e8610f
 -- title:

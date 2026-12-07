@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ca.hex_20.Thm_HypercliqueFalse_theorem_2_1
 -- name    : HypercliqueFalse.theorem_2_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T17:31:51.928228+00:00
 -- url     : https://prove2.me/theorems/ca20cadc-208e-4ce6-82d1-8e3f72aa4f63
 -- title:

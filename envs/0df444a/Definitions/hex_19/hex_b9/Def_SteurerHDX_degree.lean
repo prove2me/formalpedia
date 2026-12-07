@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_19.hex_b9.Def_SteurerHDX_degree
 -- name    : SteurerHDX_degree
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T11:30:29.816205+00:00
 -- url     : https://prove2.me/theorems/19b9aa42-7bab-45d5-b4ce-1fdaf3a9af8c
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_44.hex_7d.Def_ReusableMatching_PeriodicReranking
 -- name    : ReusableMatching_PeriodicReranking
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T05:31:24.246885+00:00
 -- url     : https://prove2.me/theorems/447d7dfb-caf1-4322-a5a6-6bd310e9db20
 -- title:

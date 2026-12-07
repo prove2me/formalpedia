@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_00.hex_86.Thm_L22EigEst_lemma_4_1
 -- name    : L22EigEst.lemma_4_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T06:22:11.489205+00:00
 -- url     : https://prove2.me/theorems/00863729-4f46-4dd9-9468-0972c9adeda1
 -- title:

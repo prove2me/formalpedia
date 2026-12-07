@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_d8.Thm_GlobalTheory_T_continuous_wittTowerRestriction_weilCharacter
 -- name    : GlobalTheory.T.continuous_wittTowerRestriction_weilCharacter
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:04:25.183379+00:00
 -- url     : https://prove2.me/theorems/94d8d55e-cb53-58f6-9e56-8c53f549452a

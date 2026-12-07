@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_fc.hex_ad.Def_KhintchineTwoRegime_Supplement_lowDegWeight
 -- name    : KhintchineTwoRegime_Supplement_lowDegWeight
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T04:24:49.840344+00:00
 -- url     : https://prove2.me/theorems/fcadc986-f916-4ec8-8927-c79d1ceec25e
 -- title:

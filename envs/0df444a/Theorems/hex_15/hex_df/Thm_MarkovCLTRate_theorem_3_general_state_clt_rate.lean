@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_15.hex_df.Thm_MarkovCLTRate_theorem_3_general_state_clt_rate
 -- name    : MarkovCLTRate.theorem_3_general_state_clt_rate
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:28:10.299587+00:00
 -- url     : https://prove2.me/theorems/15df7423-30e4-43d4-95ab-c8f9122182eb
 -- title:

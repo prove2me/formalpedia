@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_d7.hex_4d.Thm_ReplicableDecisions_Supplement_theorem_6_12
 -- name    : ReplicableDecisions.Supplement.theorem_6_12
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T02:11:36.446204+00:00
 -- url     : https://prove2.me/theorems/d74d1dd9-1daf-4979-b713-5839445b5d94
 -- title:

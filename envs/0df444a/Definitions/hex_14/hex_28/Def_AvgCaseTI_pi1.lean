@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_14.hex_28.Def_AvgCaseTI_pi1
 -- name    : AvgCaseTI_pi1
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:41:25.950903+00:00
 -- url     : https://prove2.me/theorems/14282e9f-713b-41df-ae4c-5de2bd822ca1
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c1.hex_33.Def_QFairEx_encVec
 -- name    : QFairEx_encVec
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:22:28.873945+00:00
 -- url     : https://prove2.me/theorems/c1333d37-0458-4cb3-aa44-e6968702d5fc
 -- title:

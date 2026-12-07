@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_d4.Thm_GlobalTheory_T_isotropic_plane_constant_term_level
 -- name    : GlobalTheory.T.isotropic_plane_constant_term_level
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T04:19:21.880122+00:00
 -- url     : https://prove2.me/theorems/36d46e74-1812-5ffd-943f-232e307e694d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_65.Thm_GlobalTheory_CuspDbl_removable_param
 -- name    : GlobalTheory.CuspDbl.removable_param
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:28:21.279077+00:00
 -- url     : https://prove2.me/theorems/4965428b-cd3c-5f6a-9a8b-b5c77b8093cf

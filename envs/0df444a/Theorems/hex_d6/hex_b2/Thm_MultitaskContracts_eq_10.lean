@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_d6.hex_b2.Thm_MultitaskContracts_eq_10
 -- name    : MultitaskContracts.eq_10
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T22:34:36.689074+00:00
 -- url     : https://prove2.me/theorems/d6b2c0a6-7a63-404a-b050-dd9bdf344f0a
 -- title:

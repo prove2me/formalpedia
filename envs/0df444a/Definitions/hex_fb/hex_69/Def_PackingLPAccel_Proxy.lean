@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_fb.hex_69.Def_PackingLPAccel_Proxy
 -- name    : PackingLPAccel_Proxy
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T05:42:43.328529+00:00
 -- url     : https://prove2.me/theorems/fb699614-2ba1-4a51-aa35-4a20f7506f32
 -- title:

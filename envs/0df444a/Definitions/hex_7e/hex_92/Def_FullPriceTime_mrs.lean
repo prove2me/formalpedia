@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7e.hex_92.Def_FullPriceTime_mrs
 -- name    : FullPriceTime_mrs
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:46:07.135405+00:00
 -- url     : https://prove2.me/theorems/7e925366-330a-4591-9910-4ec11ce8787d
 -- title:

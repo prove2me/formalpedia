@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_cf.Thm_GlobalTheory_ArchSch_trAE_mul_liftA
 -- name    : GlobalTheory.ArchSch.trAE_mul_liftA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:22:12.642906+00:00
 -- url     : https://prove2.me/theorems/cdcfcf67-1b6d-5106-ad88-8de873b72f72

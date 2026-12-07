@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4a.hex_62.Def_MemQueryFeas_Hmap
 -- name    : MemQueryFeas_Hmap
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:36:22.116795+00:00
 -- url     : https://prove2.me/theorems/4a62e526-041c-4cc6-8741-311fbf7b7ce9
 -- title:

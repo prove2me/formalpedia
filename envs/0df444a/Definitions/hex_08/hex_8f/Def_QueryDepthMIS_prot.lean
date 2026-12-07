@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_08.hex_8f.Def_QueryDepthMIS_prot
 -- name    : QueryDepthMIS_prot
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T22:39:16.042912+00:00
 -- url     : https://prove2.me/theorems/088f13f4-84b4-458b-984f-302a96290274
 -- title:

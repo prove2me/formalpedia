@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c0.hex_c8.Thm_TrDegJac_subclaim_4_8
 -- name    : TrDegJac.subclaim_4_8
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:36:45.694255+00:00
 -- url     : https://prove2.me/theorems/c0c84151-8985-4431-a871-4af69d2194c0
 -- title:

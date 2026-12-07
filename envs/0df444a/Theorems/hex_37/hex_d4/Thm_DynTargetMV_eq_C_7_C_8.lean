@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_37.hex_d4.Thm_DynTargetMV_eq_C_7_C_8
 -- name    : DynTargetMV.eq_C_7_C_8
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:41:51.330413+00:00
 -- url     : https://prove2.me/theorems/37d43376-83e2-4f7f-9781-bbe6c3adc65c
 -- title:

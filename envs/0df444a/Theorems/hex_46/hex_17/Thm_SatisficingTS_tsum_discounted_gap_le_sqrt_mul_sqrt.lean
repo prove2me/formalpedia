@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_46.hex_17.Thm_SatisficingTS_tsum_discounted_gap_le_sqrt_mul_sqrt
 -- name    : SatisficingTS.tsum_discounted_gap_le_sqrt_mul_sqrt
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:25:27.747348+00:00
 -- url     : https://prove2.me/theorems/46177a06-dca8-475d-b200-d1051dc3722b
 -- title:

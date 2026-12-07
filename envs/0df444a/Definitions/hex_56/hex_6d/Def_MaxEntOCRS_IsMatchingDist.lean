@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_56.hex_6d.Def_MaxEntOCRS_IsMatchingDist
 -- name    : MaxEntOCRS_IsMatchingDist
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:30:10.985961+00:00
 -- url     : https://prove2.me/theorems/566d14c2-8990-453a-9d06-6802908fcaf0
 -- title:

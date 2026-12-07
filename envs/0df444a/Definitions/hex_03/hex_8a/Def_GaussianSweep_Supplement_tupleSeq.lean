@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_03.hex_8a.Def_GaussianSweep_Supplement_tupleSeq
 -- name    : GaussianSweep_Supplement_tupleSeq
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T04:37:45.398496+00:00
 -- url     : https://prove2.me/theorems/038a0dea-90c8-4784-bf36-3a5678e0eda0
 -- title:

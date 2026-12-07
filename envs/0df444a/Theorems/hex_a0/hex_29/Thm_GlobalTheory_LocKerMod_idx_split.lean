@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_29.Thm_GlobalTheory_LocKerMod_idx_split
 -- name    : GlobalTheory.LocKerMod.idx_split
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T05:08:36.508184+00:00
 -- url     : https://prove2.me/theorems/a029a936-1533-51f1-83ff-c44824936d36

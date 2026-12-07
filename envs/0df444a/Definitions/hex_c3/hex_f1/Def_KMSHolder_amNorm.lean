@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c3.hex_f1.Def_KMSHolder_amNorm
 -- name    : KMSHolder_amNorm
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:41:50.181213+00:00
 -- url     : https://prove2.me/theorems/c3f1a7cd-e2df-4b90-b90f-740457203b19
 -- title:

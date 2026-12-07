@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_eb.hex_65.Def_HOTrap_Supplement_RandomFOAlg
 -- name    : HOTrap_Supplement_RandomFOAlg
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-17T04:28:40.483207+00:00
 -- url     : https://prove2.me/theorems/eb658509-f86c-46d1-be97-90bd8c4d2527
 -- title:

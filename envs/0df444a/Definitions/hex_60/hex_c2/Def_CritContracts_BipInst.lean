@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_60.hex_c2.Def_CritContracts_BipInst
 -- name    : CritContracts_BipInst
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T21:44:18.788679+00:00
 -- url     : https://prove2.me/theorems/60c2deaf-5001-41e6-b726-129ea8cf5529
 -- title:

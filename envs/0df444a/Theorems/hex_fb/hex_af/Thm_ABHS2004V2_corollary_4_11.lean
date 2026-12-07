@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_af.Thm_ABHS2004V2_corollary_4_11
 -- name    : ABHS2004V2.corollary_4_11
--- status  : Open
+-- status  : Disproved
 -- author  : @kmehltretter82
 -- created : 2026-11-21T05:22:26.072958+00:00
 -- url     : https://prove2.me/theorems/fbaf0423-1999-4146-bbe2-99f0ff9248c1

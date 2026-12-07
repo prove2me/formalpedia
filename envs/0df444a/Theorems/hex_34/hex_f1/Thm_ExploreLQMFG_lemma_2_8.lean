@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_34.hex_f1.Thm_ExploreLQMFG_lemma_2_8
 -- name    : ExploreLQMFG.lemma_2_8
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:13:49.681701+00:00
 -- url     : https://prove2.me/theorems/34f1e12a-5169-44f2-b946-f02ab784ef26
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_37.hex_8b.Def_KallMayerSLP_NormalCC_levelSet
 -- name    : KallMayerSLP_NormalCC_levelSet
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:10:56.183108+00:00
 -- url     : https://prove2.me/theorems/378b4bc6-814e-4d0c-9c37-84575aebfce1
 -- title:

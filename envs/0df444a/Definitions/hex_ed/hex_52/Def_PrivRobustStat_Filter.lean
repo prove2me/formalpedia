@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ed.hex_52.Def_PrivRobustStat_Filter
 -- name    : PrivRobustStat_Filter
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:49:06.021867+00:00
 -- url     : https://prove2.me/theorems/ed52d5a2-e961-41c0-9fd2-c1e59a54da6f
 -- title:

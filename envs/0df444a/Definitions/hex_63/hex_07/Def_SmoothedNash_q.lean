@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_63.hex_07.Def_SmoothedNash_q
 -- name    : SmoothedNash_q
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:49:07.068099+00:00
 -- url     : https://prove2.me/theorems/6307105a-6a16-4901-ab24-451db1ada1f5
 -- title:

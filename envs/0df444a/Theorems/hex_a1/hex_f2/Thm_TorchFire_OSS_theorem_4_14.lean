@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_a1.hex_f2.Thm_TorchFire_OSS_theorem_4_14
 -- name    : TorchFire.OSS.theorem_4_14
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-11T08:41:23.506031+00:00
 -- url     : https://prove2.me/theorems/a1f246be-23b4-4383-9858-89c525098e03
 -- title:

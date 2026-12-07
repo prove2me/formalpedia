@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_73.hex_f3.Thm_SkewMatching_lemma_23_pause_progress
 -- name    : SkewMatching.lemma_23_pause_progress
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T11:11:21.295798+00:00
 -- url     : https://prove2.me/theorems/73f32c1c-b25c-447f-b086-b3c2c0194ba2
 -- title:

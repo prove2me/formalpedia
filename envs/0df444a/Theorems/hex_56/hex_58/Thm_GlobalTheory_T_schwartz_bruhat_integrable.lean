@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_58.Thm_GlobalTheory_T_schwartz_bruhat_integrable
 -- name    : GlobalTheory.T.schwartz_bruhat_integrable
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T03:27:23.110672+00:00
 -- url     : https://prove2.me/theorems/5658a6f6-8957-5120-97eb-5f4d96d0dd78

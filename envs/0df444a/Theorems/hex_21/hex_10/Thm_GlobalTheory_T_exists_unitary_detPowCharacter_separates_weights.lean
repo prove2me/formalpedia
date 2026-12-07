@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_10.Thm_GlobalTheory_T_exists_unitary_detPowCharacter_separates_weights
 -- name    : GlobalTheory.T.exists_unitary_detPowCharacter_separates_weights
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:07:04.069963+00:00
 -- url     : https://prove2.me/theorems/21103dae-8b1d-5591-aba4-905b3fc19cef

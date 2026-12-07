@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_8c.hex_d8.Thm_HWMaskLeak_Supplement_theorem_1
 -- name    : HWMaskLeak.Supplement.theorem_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T01:01:01.17706+00:00
 -- url     : https://prove2.me/theorems/8cd8fbc5-00da-4d4b-a9da-b54ecbfc249b
 -- title:

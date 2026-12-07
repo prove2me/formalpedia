@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c9.hex_ab.Def_AvgCaseTI_Supplement_GoodFirst4
 -- name    : AvgCaseTI_Supplement_GoodFirst4
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T11:29:58.164904+00:00
 -- url     : https://prove2.me/theorems/c9abaaa6-76a4-41ce-812e-6aa296ab47c8
 -- title:

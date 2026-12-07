@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f5.hex_bb.Def_ALAVI_Params
 -- name    : ALAVI_Params
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:38:35.908886+00:00
 -- url     : https://prove2.me/theorems/f5bb2045-c4ae-48ff-9da7-784f2eb6b3fe
 -- title:

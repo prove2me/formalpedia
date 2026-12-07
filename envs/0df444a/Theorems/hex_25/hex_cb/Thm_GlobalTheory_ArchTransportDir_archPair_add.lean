@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_cb.Thm_GlobalTheory_ArchTransportDir_archPair_add
 -- name    : GlobalTheory.ArchTransportDir.archPair_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-05T23:30:07.918973+00:00
 -- url     : https://prove2.me/theorems/25cb85f2-3268-5c12-b21f-f0c35bd8399e

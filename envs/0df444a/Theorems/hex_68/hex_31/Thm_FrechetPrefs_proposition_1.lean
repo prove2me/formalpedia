@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_68.hex_31.Thm_FrechetPrefs_proposition_1
 -- name    : FrechetPrefs.proposition_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:03:56.510834+00:00
 -- url     : https://prove2.me/theorems/6831fcc5-64a4-4732-ae75-16faa05a5b37
 -- title:

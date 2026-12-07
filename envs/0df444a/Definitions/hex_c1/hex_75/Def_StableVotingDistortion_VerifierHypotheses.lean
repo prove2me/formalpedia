@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c1.hex_75.Def_StableVotingDistortion_VerifierHypotheses
 -- name    : StableVotingDistortion_VerifierHypotheses
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:01:30.724742+00:00
 -- url     : https://prove2.me/theorems/c1758b76-4f49-42a1-ba3a-b453a1262a5b
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7f.hex_e2.Def_DDNNFNeg_NNF_vars
 -- name    : DDNNFNeg_NNF_vars
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T07:20:19.67689+00:00
 -- url     : https://prove2.me/theorems/7fe27483-fa05-46d1-a4d4-5ce2b958d191
 -- title:

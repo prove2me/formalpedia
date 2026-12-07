@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_a4.Thm_GlobalTheory_SplitDblPar_shear_unitary
 -- name    : GlobalTheory.SplitDblPar.shear_unitary
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:05:05.452345+00:00
 -- url     : https://prove2.me/theorems/eca4ac4e-045d-53b7-895b-e97efbb0c4af

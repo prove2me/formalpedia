@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_32.Thm_GlobalTheory_T_proper_birational_closed_system
 -- name    : GlobalTheory.T.proper_birational_closed_system
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:08:25.988927+00:00
 -- url     : https://prove2.me/theorems/6932a491-6aef-5620-bf27-2269fd1c5096

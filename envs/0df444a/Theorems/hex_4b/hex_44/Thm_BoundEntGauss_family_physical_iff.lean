@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_4b.hex_44.Thm_BoundEntGauss_family_physical_iff
 -- name    : BoundEntGauss.family_physical_iff
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:49:59.342455+00:00
 -- url     : https://prove2.me/theorems/4b442ea0-c1e4-4edb-8d98-adcf6544ff93
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_1a.hex_9c.Def_ProactiveUpgrade_subproblems
 -- name    : ProactiveUpgrade_subproblems
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T07:51:31.087413+00:00
 -- url     : https://prove2.me/theorems/1a9c5d8b-3ef2-4200-9e1b-d211f1d0a589
 -- title:

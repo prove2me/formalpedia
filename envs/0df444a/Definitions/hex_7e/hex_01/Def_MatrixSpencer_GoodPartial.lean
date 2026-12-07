@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7e.hex_01.Def_MatrixSpencer_GoodPartial
 -- name    : MatrixSpencer_GoodPartial
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:44:03.170922+00:00
 -- url     : https://prove2.me/theorems/7e01cef4-ac53-492d-80a5-97c9172b67e5
 -- title:

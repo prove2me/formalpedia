@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_17.hex_e4.Def_OracleStateHSP_phiEps
 -- name    : OracleStateHSP_phiEps
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T11:32:12.656468+00:00
 -- url     : https://prove2.me/theorems/17e4dc27-68ee-4b3a-b9e9-fc392236094a
 -- title:

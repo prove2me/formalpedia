@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_bb.hex_4d.Def_SteinerAPX_Supplement_TimedNetworkScheme
 -- name    : SteinerAPX_Supplement_TimedNetworkScheme
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T00:12:16.49322+00:00
 -- url     : https://prove2.me/theorems/bb4d8c27-8c75-4fa9-b4d4-72c909d6ad1a
 -- title:

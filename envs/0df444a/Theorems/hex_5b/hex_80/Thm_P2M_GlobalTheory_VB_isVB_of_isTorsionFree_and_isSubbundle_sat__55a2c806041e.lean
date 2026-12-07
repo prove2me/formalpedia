@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_80.Thm_P2M_GlobalTheory_VB_isVB_of_isTorsionFree_and_isSubbundle_sat__55a2c806041e
 -- name    : P2M_GlobalTheory_VB_isVB_of_isTorsionFree_and_isSubbundle_sat__55a2c806041e
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-05T19:07:08.610713+00:00
 -- url     : https://prove2.me/theorems/5b80e782-2104-5d36-aad2-c5318a02e168

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_02.hex_41.Thm_UninformedMG_lemma_B_2
 -- name    : UninformedMG.lemma_B_2
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:43:59.442214+00:00
 -- url     : https://prove2.me/theorems/02417a1c-1720-430f-b6c1-6308a9c974b1
 -- title:

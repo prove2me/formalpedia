@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_60.hex_86.Def_TractableComposite_restrictJ
 -- name    : TractableComposite_restrictJ
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:49:47.54095+00:00
 -- url     : https://prove2.me/theorems/6086b49e-1d9f-473b-b809-6b0f0d8b22b2
 -- title:

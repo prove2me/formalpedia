@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ce.hex_d5.Def_CatalystQLB_Query_Supplement_catChannel
 -- name    : CatalystQLB_Query_Supplement_catChannel
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T21:57:05.270673+00:00
 -- url     : https://prove2.me/theorems/ced57e15-cfbe-4a2f-b1cb-3cf9f549c1d4
 -- title:

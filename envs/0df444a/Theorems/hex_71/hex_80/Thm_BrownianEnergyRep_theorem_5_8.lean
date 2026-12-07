@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_71.hex_80.Thm_BrownianEnergyRep_theorem_5_8
 -- name    : BrownianEnergyRep.theorem_5_8
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T07:06:23.489673+00:00
 -- url     : https://prove2.me/theorems/7180e2fc-c372-463e-b90d-675a6561f451
 -- title:

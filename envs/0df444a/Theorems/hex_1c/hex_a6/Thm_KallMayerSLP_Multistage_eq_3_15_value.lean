@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_1c.hex_a6.Thm_KallMayerSLP_Multistage_eq_3_15_value
 -- name    : KallMayerSLP.Multistage.eq_3_15_value
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:19:29.122956+00:00
 -- url     : https://prove2.me/theorems/1ca63e9e-46e8-4747-91d6-6c725ed8826b
 -- title:

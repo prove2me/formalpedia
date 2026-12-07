@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_98.hex_33.Def_InflMaxAdapt_arcValue
 -- name    : InflMaxAdapt_arcValue
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T16:34:58.424206+00:00
 -- url     : https://prove2.me/theorems/9833e881-f5bb-40c6-a49d-efb8876bf264
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ef.hex_21.Def_RennerKoenig_ideal
 -- name    : RennerKoenig_ideal
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:45:53.381038+00:00
 -- url     : https://prove2.me/theorems/ef219c5c-70b8-4ac9-9feb-e81a64ef1522
 -- title:

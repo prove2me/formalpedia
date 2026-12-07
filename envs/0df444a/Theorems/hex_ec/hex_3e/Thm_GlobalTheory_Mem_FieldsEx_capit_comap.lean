@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_3e.Thm_GlobalTheory_Mem_FieldsEx_capit_comap
 -- name    : GlobalTheory.Mem.FieldsEx.capit_comap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:45:44.445379+00:00
 -- url     : https://prove2.me/theorems/ec3e8017-40a6-5cb1-9380-657c0265f65c

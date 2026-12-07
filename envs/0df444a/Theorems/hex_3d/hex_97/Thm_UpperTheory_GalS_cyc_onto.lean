@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_97.Thm_UpperTheory_GalS_cyc_onto
 -- name    : UpperTheory.GalS.cyc_onto
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:37:22.220935+00:00
 -- url     : https://prove2.me/theorems/3d9700eb-157c-5137-8754-b6111e18ddcc

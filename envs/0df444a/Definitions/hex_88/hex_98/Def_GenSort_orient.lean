@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_88.hex_98.Def_GenSort_orient
 -- name    : GenSort_orient
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T03:26:40.821437+00:00
 -- url     : https://prove2.me/theorems/889807dc-5141-46ea-8e47-5735f64f6aeb
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_9d.hex_7b.Thm_ShortBroadcastDom_Supplement_theorem_B
 -- name    : ShortBroadcastDom.Supplement.theorem_B
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T23:43:26.266898+00:00
 -- url     : https://prove2.me/theorems/9d7b01a9-72a0-48dc-bb02-8148ec37a671
 -- title:

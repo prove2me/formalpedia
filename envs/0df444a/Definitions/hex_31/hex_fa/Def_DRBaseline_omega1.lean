@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_31.hex_fa.Def_DRBaseline_omega1
 -- name    : DRBaseline_omega1
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:40:31.556712+00:00
 -- url     : https://prove2.me/theorems/31fa7e8d-573d-44bf-87f5-af0d29af913d
 -- title:

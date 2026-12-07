@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_6f.hex_81.Def_CubeSampling_IsOrthonormalFamily
 -- name    : CubeSampling_IsOrthonormalFamily
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T12:16:11.735928+00:00
 -- url     : https://prove2.me/theorems/6f81934e-8cc8-489c-9c0d-0ddfd3d80602
 -- title:

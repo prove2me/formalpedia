@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ff.hex_51.Def_SurrogateOps_HessAccAt
 -- name    : SurrogateOps_HessAccAt
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T18:50:00.038307+00:00
 -- url     : https://prove2.me/theorems/ff515e45-ded6-4e3b-947b-be05175db823
 -- title:

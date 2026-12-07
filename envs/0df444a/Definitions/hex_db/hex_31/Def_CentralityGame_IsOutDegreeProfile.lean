@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_db.hex_31.Def_CentralityGame_IsOutDegreeProfile
 -- name    : CentralityGame_IsOutDegreeProfile
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:11:45.882552+00:00
 -- url     : https://prove2.me/theorems/db315b30-82a0-4018-804e-8b3b1c5782ae
 -- title:

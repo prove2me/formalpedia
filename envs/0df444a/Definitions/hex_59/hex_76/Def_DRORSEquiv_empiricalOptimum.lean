@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_59.hex_76.Def_DRORSEquiv_empiricalOptimum
 -- name    : DRORSEquiv_empiricalOptimum
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T13:35:26.307147+00:00
 -- url     : https://prove2.me/theorems/5976d489-211d-4b6e-a4bf-f8893427bca7
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_4f.hex_49.Thm_LCPlanarSteiner_harmonic_cover
 -- name    : LCPlanarSteiner.harmonic_cover
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T17:03:31.344779+00:00
 -- url     : https://prove2.me/theorems/4f49ebd9-cf9e-4661-99a7-ff1344666c73
 -- title:

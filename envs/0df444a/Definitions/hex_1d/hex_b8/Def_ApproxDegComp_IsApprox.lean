@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_1d.hex_b8.Def_ApproxDegComp_IsApprox
 -- name    : ApproxDegComp_IsApprox
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:31:44.78307+00:00
 -- url     : https://prove2.me/theorems/1db8f8da-9f62-464e-b1fc-61d15cbce926
 -- title:

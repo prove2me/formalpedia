@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9d.hex_bf.Def_EnvelopeMSLP_MSLP_mslpData
 -- name    : EnvelopeMSLP_MSLP_mslpData
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:27:17.769618+00:00
 -- url     : https://prove2.me/theorems/9dbfe187-8824-4f90-8044-a9db59ff9857
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_76.hex_e0.Def_PrivLittlestone_continualLearner
 -- name    : PrivLittlestone_continualLearner
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T03:42:17.870595+00:00
 -- url     : https://prove2.me/theorems/76e0860c-ce13-40a8-b839-74fe759db6c5
 -- title:

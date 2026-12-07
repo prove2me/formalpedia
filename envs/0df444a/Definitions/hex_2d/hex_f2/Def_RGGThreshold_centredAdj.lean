@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_2d.hex_f2.Def_RGGThreshold_centredAdj
 -- name    : RGGThreshold_centredAdj
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T17:58:13.740085+00:00
 -- url     : https://prove2.me/theorems/2df23e31-a05d-4f9a-9eed-d33ffda8836e
 -- title:

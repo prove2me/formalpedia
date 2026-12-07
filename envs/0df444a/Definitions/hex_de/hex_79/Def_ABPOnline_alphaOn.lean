@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_de.hex_79.Def_ABPOnline_alphaOn
 -- name    : ABPOnline_alphaOn
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:54:59.81436+00:00
 -- url     : https://prove2.me/theorems/de79509f-4adb-49d2-80d0-0b8999496a3b
 -- title:

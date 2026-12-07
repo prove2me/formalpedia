@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3c.hex_f0.Def_JRCurvedQFT_SharpTime_omegaSqCore
 -- name    : JRCurvedQFT_SharpTime_omegaSqCore
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T18:37:27.689126+00:00
 -- url     : https://prove2.me/theorems/3cf0eccd-429b-429d-8996-d06e0a2d8eae
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_2b.hex_d1.Def_RankRobustAssort_consistentSet
 -- name    : RankRobustAssort_consistentSet
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:26:04.888701+00:00
 -- url     : https://prove2.me/theorems/2bd1b01a-741f-4fd0-b7bb-03821517c6df
 -- title:

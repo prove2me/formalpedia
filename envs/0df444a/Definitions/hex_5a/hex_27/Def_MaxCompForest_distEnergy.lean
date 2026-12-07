@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5a.hex_27.Def_MaxCompForest_distEnergy
 -- name    : MaxCompForest_distEnergy
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T06:33:17.391196+00:00
 -- url     : https://prove2.me/theorems/5a2757d1-7377-4623-bb21-e90b9aa94946
 -- title:

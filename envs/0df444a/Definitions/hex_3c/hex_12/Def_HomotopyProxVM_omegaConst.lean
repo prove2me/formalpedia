@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3c.hex_12.Def_HomotopyProxVM_omegaConst
 -- name    : HomotopyProxVM_omegaConst
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:35:53.811725+00:00
 -- url     : https://prove2.me/theorems/3c124d4b-bac3-47e7-8c5e-dfea403a80d6
 -- title:

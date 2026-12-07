@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_56.Thm_GlobalTheory_SBTransl_exists_mulInt_invariant
 -- name    : GlobalTheory.SBTransl.exists_mulInt_invariant
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:58:51.874486+00:00
 -- url     : https://prove2.me/theorems/5656a20c-3650-5e70-9689-79e407c49be0

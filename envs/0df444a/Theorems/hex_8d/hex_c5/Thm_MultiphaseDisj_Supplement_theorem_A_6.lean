@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_8d.hex_c5.Thm_MultiphaseDisj_Supplement_theorem_A_6
 -- name    : MultiphaseDisj.Supplement.theorem_A_6
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T07:35:46.223134+00:00
 -- url     : https://prove2.me/theorems/8dc5084e-aab6-4a68-90a9-48a0e4a8d19c
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_94.hex_79.Def_WeldedPath_piIntertwiner
 -- name    : WeldedPath_piIntertwiner
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T06:14:04.755245+00:00
 -- url     : https://prove2.me/theorems/9479523b-96f9-4165-855c-e03c372bc3c6
 -- title:

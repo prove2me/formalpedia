@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_21.hex_f1.Def_LocalDOvS_SUS_susGo
 -- name    : LocalDOvS_SUS_susGo
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:27:32.056419+00:00
 -- url     : https://prove2.me/theorems/21f12424-914f-4d21-b6c8-40af9c9a4767
 -- title:

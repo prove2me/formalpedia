@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_fe.hex_af.Def_PrivLittlestone_gibbsProb
 -- name    : PrivLittlestone_gibbsProb
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T03:35:00.436784+00:00
 -- url     : https://prove2.me/theorems/feaf0014-0341-4568-970b-c1722be5f09f
 -- title:

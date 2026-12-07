@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_71.Thm_PositivityTheory_Rg_BcB_F_Eig_InertBorelEigenvalueBounds_exists_common_eigvec
 -- name    : PositivityTheory.Rg.BcB.F.Eig.InertBorelEigenvalueBounds.exists_common_eigvec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:32:43.115637+00:00
 -- url     : https://prove2.me/theorems/aa719ad4-568e-575a-a87a-a604571be440

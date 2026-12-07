@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_73.hex_3f.Def_KTUnitary_Synth_placeState
 -- name    : KTUnitary_Synth_placeState
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T03:29:57.264204+00:00
 -- url     : https://prove2.me/theorems/733fd5da-ee1e-4812-958a-5c80ab0d8e07
 -- title:

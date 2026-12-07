@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e9.hex_27.Def_GeomDRSub_field
 -- name    : GeomDRSub_field
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:14:39.040751+00:00
 -- url     : https://prove2.me/theorems/e9279324-9929-4adf-9ace-e422e1176f8e
 -- title:

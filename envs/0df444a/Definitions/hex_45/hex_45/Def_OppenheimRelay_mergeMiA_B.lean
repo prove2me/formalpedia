@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_45.hex_45.Def_OppenheimRelay_mergeMiA_B
 -- name    : OppenheimRelay_mergeMiA_B
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T15:27:29.997581+00:00
 -- url     : https://prove2.me/theorems/4545aed5-4a18-41f2-a6c3-9544c66ac83c
 -- title:

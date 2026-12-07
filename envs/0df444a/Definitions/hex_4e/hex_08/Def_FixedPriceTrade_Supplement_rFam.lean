@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4e.hex_08.Def_FixedPriceTrade_Supplement_rFam
 -- name    : FixedPriceTrade_Supplement_rFam
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T09:16:16.227063+00:00
 -- url     : https://prove2.me/theorems/4e08a3c5-3742-4dcd-bf55-4256ffc216a3
 -- title:

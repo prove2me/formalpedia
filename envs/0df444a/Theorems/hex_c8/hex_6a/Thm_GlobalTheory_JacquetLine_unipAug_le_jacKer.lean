@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_6a.Thm_GlobalTheory_JacquetLine_unipAug_le_jacKer
 -- name    : GlobalTheory.JacquetLine.unipAug_le_jacKer
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:10:22.059568+00:00
 -- url     : https://prove2.me/theorems/c86a559b-282c-5ca6-a46c-125beb4717f4

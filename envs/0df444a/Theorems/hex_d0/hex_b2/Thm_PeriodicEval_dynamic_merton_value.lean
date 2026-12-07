@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_d0.hex_b2.Thm_PeriodicEval_dynamic_merton_value
 -- name    : PeriodicEval.dynamic_merton_value
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:09:03.030572+00:00
 -- url     : https://prove2.me/theorems/d0b29234-6b2d-44e9-89ae-f2611177b744
 -- title:

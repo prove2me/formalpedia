@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4a.hex_fa.Def_IIDMatchHard_Cut
 -- name    : IIDMatchHard_Cut
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T08:04:17.890752+00:00
 -- url     : https://prove2.me/theorems/4afab5eb-5ef3-422b-b6b2-d297ee38d110
 -- title:

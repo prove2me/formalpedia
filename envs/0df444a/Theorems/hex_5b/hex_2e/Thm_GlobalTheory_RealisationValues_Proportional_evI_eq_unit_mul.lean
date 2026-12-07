@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_2e.Thm_GlobalTheory_RealisationValues_Proportional_evI_eq_unit_mul
 -- name    : GlobalTheory.RealisationValues.Proportional.evI_eq_unit_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:56:30.090477+00:00
 -- url     : https://prove2.me/theorems/5b2e2228-1cf6-51c6-89d2-46444c482e85

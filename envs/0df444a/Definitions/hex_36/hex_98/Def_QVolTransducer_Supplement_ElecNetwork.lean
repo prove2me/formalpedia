@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_36.hex_98.Def_QVolTransducer_Supplement_ElecNetwork
 -- name    : QVolTransducer_Supplement_ElecNetwork
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T02:33:05.590971+00:00
 -- url     : https://prove2.me/theorems/36980450-02cd-49cb-960a-ac8108faad15
 -- title:

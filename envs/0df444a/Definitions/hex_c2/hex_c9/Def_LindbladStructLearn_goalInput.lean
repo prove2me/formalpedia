@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c2.hex_c9.Def_LindbladStructLearn_goalInput
 -- name    : LindbladStructLearn_goalInput
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T21:53:17.004759+00:00
 -- url     : https://prove2.me/theorems/c2c9ec23-25eb-49d2-8bb6-a3d469878ba4
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_64.hex_78.Def_CompNonlocal_PolySize
 -- name    : CompNonlocal_PolySize
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:41:40.141118+00:00
 -- url     : https://prove2.me/theorems/64787738-b39f-49d1-b84a-8fca263efb92
 -- title:

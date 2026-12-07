@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ee.hex_31.Thm_MaxObjBandit_eq_85
 -- name    : MaxObjBandit.eq_85
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:34:32.383814+00:00
 -- url     : https://prove2.me/theorems/ee31b31a-22f0-46c1-b3df-f550fd30dc51
 -- title:

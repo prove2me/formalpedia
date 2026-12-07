@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_03.hex_f5.Def_RobustQSC_extA
 -- name    : RobustQSC_extA
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T20:47:40.000543+00:00
 -- url     : https://prove2.me/theorems/03f55a02-8afa-46c6-b971-faca52c0e99c
 -- title:

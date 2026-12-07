@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_f0.hex_83.Thm_ARTreeCover_Supplement_theorem_27
 -- name    : ARTreeCover.Supplement.theorem_27
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T04:11:10.504058+00:00
 -- url     : https://prove2.me/theorems/f08329a7-d67e-412f-a511-03a58ab7f7d7
 -- title:

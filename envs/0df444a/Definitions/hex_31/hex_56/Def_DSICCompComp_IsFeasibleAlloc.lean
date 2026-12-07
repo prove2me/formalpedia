@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_31.hex_56.Def_DSICCompComp_IsFeasibleAlloc
 -- name    : DSICCompComp_IsFeasibleAlloc
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T13:29:02.538645+00:00
 -- url     : https://prove2.me/theorems/3156a990-7a93-4d5d-9492-83268d44c2dd
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4a.hex_3a.Def_LoPopescuCC_Dilution_bilocal
 -- name    : LoPopescuCC_Dilution_bilocal
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:41:13.380878+00:00
 -- url     : https://prove2.me/theorems/4a3a23dc-2786-4829-9bd5-aa1ed5607499
 -- title:

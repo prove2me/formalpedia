@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_46.hex_e5.Def_GeoSemialgCSP_RegPR
 -- name    : GeoSemialgCSP_RegPR
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:49:52.742586+00:00
 -- url     : https://prove2.me/theorems/46e57e41-16d6-4d98-884c-0baa27e55f12
 -- title:

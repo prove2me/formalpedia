@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_7b.Thm_GlobalTheory_SkewLocDual_exists_smul_mem_of_integral
 -- name    : GlobalTheory.SkewLocDual.exists_smul_mem_of_integral
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:00:00.398899+00:00
 -- url     : https://prove2.me/theorems/f27b3dad-d1af-5e04-9ccf-34b828596058

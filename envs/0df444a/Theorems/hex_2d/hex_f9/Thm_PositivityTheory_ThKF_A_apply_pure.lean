@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_f9.Thm_PositivityTheory_ThKF_A_apply_pure
 -- name    : PositivityTheory.ThKF.A.apply_pure
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:33:54.164897+00:00
 -- url     : https://prove2.me/theorems/2df95008-af33-5fd1-94d3-1d3747426c7c

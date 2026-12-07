@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a8.hex_99.Def_PrivLittlestone_transcript
 -- name    : PrivLittlestone_transcript
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T03:24:32.263854+00:00
 -- url     : https://prove2.me/theorems/a899e6ce-aaee-4659-bdfa-c77291a68e25
 -- title:

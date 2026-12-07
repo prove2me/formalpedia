@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_de.Thm_GlobalTheory_UnitaryClasses_refSign_prod
 -- name    : GlobalTheory.UnitaryClasses.refSign_prod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:19:27.743704+00:00
 -- url     : https://prove2.me/theorems/6dde232f-9daf-5196-a272-55adddb00182

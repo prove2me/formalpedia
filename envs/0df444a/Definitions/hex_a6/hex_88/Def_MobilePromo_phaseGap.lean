@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a6.hex_88.Def_MobilePromo_phaseGap
 -- name    : MobilePromo_phaseGap
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:19:51.885682+00:00
 -- url     : https://prove2.me/theorems/a688b67f-e51f-4233-bae0-738ec10b1e93
 -- title:

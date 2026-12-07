@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_d6.Thm_UpperTheory_heckeChar_sign_fixed
 -- name    : UpperTheory.heckeChar_sign_fixed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-05T19:45:59.940887+00:00
 -- url     : https://prove2.me/theorems/ead62d2a-506b-58b6-ad27-f74ed7eaff20

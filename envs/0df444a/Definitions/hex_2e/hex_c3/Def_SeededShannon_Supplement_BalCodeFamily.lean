@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_2e.hex_c3.Def_SeededShannon_Supplement_BalCodeFamily
 -- name    : SeededShannon_Supplement_BalCodeFamily
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T03:36:35.322351+00:00
 -- url     : https://prove2.me/theorems/2ec3421f-1d2e-43c2-9d17-65329269d8f4
 -- title:

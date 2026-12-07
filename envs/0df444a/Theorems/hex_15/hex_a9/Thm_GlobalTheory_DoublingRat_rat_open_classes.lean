@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_a9.Thm_GlobalTheory_DoublingRat_rat_open_classes
 -- name    : GlobalTheory.DoublingRat.rat_open_classes
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:29:43.334741+00:00
 -- url     : https://prove2.me/theorems/15a9e5b1-1440-5856-a41c-ed49b58ebc89

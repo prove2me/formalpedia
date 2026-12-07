@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_8c.hex_48.Def_RiemSmoothSD_IsSmoothingFunction
 -- name    : RiemSmoothSD_IsSmoothingFunction
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:26:26.844988+00:00
 -- url     : https://prove2.me/theorems/8c48fdec-02ee-431a-b776-51f339f375a0
 -- title:

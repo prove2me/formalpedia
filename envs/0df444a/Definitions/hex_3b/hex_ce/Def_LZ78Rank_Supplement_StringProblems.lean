@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3b.hex_ce.Def_LZ78Rank_Supplement_StringProblems
 -- name    : LZ78Rank_Supplement_StringProblems
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T02:56:28.509086+00:00
 -- url     : https://prove2.me/theorems/3bce1fdf-93b1-42d9-9312-a1292be1bc09
 -- title:

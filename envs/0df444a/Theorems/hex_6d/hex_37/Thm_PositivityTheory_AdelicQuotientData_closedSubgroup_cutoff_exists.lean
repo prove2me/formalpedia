@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_37.Thm_PositivityTheory_AdelicQuotientData_closedSubgroup_cutoff_exists
 -- name    : PositivityTheory.AdelicQuotientData.closedSubgroup_cutoff_exists
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:28:13.084948+00:00
 -- url     : https://prove2.me/theorems/6d37b70c-2de0-574a-8946-c16efb3805b6

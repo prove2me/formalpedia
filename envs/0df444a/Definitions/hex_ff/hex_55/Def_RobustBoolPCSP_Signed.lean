@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ff.hex_55.Def_RobustBoolPCSP_Signed
 -- name    : RobustBoolPCSP_Signed
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:22:38.373164+00:00
 -- url     : https://prove2.me/theorems/ff55f54e-8282-4a53-9016-e5d82b911c18
 -- title:

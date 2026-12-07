@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_1a.hex_2e.Thm_SubmodPerfect_lemma_7_5_bipartition_even_sets
 -- name    : SubmodPerfect.lemma_7_5_bipartition_even_sets
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T07:52:11.76505+00:00
 -- url     : https://prove2.me/theorems/1a2ee180-6a6e-4ef6-b8ac-489a86a4aded
 -- title:

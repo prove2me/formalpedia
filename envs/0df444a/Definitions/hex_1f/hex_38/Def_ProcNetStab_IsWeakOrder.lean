@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_1f.hex_38.Def_ProcNetStab_IsWeakOrder
 -- name    : ProcNetStab_IsWeakOrder
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T12:42:06.46703+00:00
 -- url     : https://prove2.me/theorems/1f38375c-ef9f-4c49-ab33-64ab097327a2
 -- title:

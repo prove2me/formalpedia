@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_36.Thm_CompanionTheory_Rg_BcB_G3_ClsEqP_A_delta_theta
 -- name    : CompanionTheory.Rg.BcB.G3.ClsEqP.A_delta_theta
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-05T22:58:21.469179+00:00
 -- url     : https://prove2.me/theorems/7036a203-5bb4-5681-a817-086927a099be

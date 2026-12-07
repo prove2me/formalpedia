@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_c8.Thm_GlobalTheory_ChainEquiv_coef_shift
 -- name    : GlobalTheory.ChainEquiv.coef_shift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:29:37.846761+00:00
 -- url     : https://prove2.me/theorems/1ac8eb5d-a79f-536f-8810-e67e85c9d350

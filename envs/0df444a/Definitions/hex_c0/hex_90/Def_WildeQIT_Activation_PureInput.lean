@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c0.hex_90.Def_WildeQIT_Activation_PureInput
 -- name    : WildeQIT_Activation_PureInput
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T19:11:44.062674+00:00
 -- url     : https://prove2.me/theorems/c0908981-5f23-4e43-8ca0-242f66b95283
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_1c.Thm_GlobalTheory_CuspDec_mem_irrSum
 -- name    : GlobalTheory.CuspDec.mem_irrSum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:36:00.516585+00:00
 -- url     : https://prove2.me/theorems/8f1c7720-6fa1-51d8-a655-992872d3b233

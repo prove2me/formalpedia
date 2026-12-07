@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0a.hex_ec.Def_SparseDisc_IsCGood
 -- name    : SparseDisc_IsCGood
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:54:36.868606+00:00
 -- url     : https://prove2.me/theorems/0aecd100-e79e-494b-be96-d3dd893aada1
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_88.hex_e2.Def_MaxCompForest_PhysNode
 -- name    : MaxCompForest_PhysNode
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T06:33:45.248797+00:00
 -- url     : https://prove2.me/theorems/88e200cc-fd96-482f-aa82-0d8bb1c81a01
 -- title:

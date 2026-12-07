@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_c2.Thm_GlobalTheory_ThK_AdaptEv_VacuumBlock_phase
 -- name    : GlobalTheory.ThK.AdaptEv.VacuumBlock.phase
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T05:19:32.727813+00:00
 -- url     : https://prove2.me/theorems/f5c208e3-5037-5608-8f83-cd5e79f798b3

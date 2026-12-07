@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_dd.Thm_GlobalTheory_OneMapRef_Equivar_marked_congr
 -- name    : GlobalTheory.OneMapRef.Equivar.marked_congr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:55:32.042708+00:00
 -- url     : https://prove2.me/theorems/23dd2786-c341-5806-a19e-369c28489d90

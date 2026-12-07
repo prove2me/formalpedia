@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3b.hex_4d.Def_PfisterCEP_ampQuad
 -- name    : PfisterCEP_ampQuad
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T15:26:03.503465+00:00
 -- url     : https://prove2.me/theorems/3b4d0e09-1f5d-4bc1-8d56-1f48c410e78d
 -- title:

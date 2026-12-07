@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_04.hex_60.Thm_TreeMultiflow_theorem_2_1_polytime
 -- name    : TreeMultiflow.theorem_2_1_polytime
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T00:02:49.397427+00:00
 -- url     : https://prove2.me/theorems/0460e01e-8a7f-4ad9-a6ea-c01eaf1c7440
 -- title:

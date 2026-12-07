@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_34.hex_0c.Thm_RobustSPUA_proposition_5
 -- name    : RobustSPUA.proposition_5
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T12:44:05.213573+00:00
 -- url     : https://prove2.me/theorems/340ceb66-8fc8-428b-a2bb-ff7687d5125d
 -- title:

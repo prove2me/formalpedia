@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_13.Thm_GlobalTheory_TorusTranslate_finPart_realAd_smul
 -- name    : GlobalTheory.TorusTranslate.finPart_realAd_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:16:58.691318+00:00
 -- url     : https://prove2.me/theorems/82136e4a-135c-5ddc-89ac-10d1ddc99f38

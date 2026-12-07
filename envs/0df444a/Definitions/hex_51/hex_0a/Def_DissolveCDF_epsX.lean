@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_51.hex_0a.Def_DissolveCDF_epsX
 -- name    : DissolveCDF_epsX
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:34:15.55852+00:00
 -- url     : https://prove2.me/theorems/510af4b6-d41e-40d0-abe7-6a0ba8e54b7e
 -- title:

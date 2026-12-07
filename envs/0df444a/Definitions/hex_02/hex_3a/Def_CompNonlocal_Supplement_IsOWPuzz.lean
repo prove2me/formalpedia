@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_02.hex_3a.Def_CompNonlocal_Supplement_IsOWPuzz
 -- name    : CompNonlocal_Supplement_IsOWPuzz
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T06:05:20.843588+00:00
 -- url     : https://prove2.me/theorems/023a6e21-53a3-471e-9d7e-163dfb36e2bb
 -- title:

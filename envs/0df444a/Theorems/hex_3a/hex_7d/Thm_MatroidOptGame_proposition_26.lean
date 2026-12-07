@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_3a.hex_7d.Thm_MatroidOptGame_proposition_26
 -- name    : MatroidOptGame.proposition_26
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T12:51:56.790789+00:00
 -- url     : https://prove2.me/theorems/3a7ddcd4-8da9-4da0-a33c-acc7e6596ba8
 -- title:

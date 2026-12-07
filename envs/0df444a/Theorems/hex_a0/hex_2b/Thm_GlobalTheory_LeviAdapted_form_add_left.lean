@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_2b.Thm_GlobalTheory_LeviAdapted_form_add_left
 -- name    : GlobalTheory.LeviAdapted.form_add_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:47:45.953988+00:00
 -- url     : https://prove2.me/theorems/a02b9e2b-c8ac-5833-a7a0-92b09144f5da

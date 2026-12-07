@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ff.hex_89.Def_VecBalPoly_IsPrefixRun
 -- name    : VecBalPoly_IsPrefixRun
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T23:17:39.95254+00:00
 -- url     : https://prove2.me/theorems/ff89af5b-6929-4395-a94f-75c58562b042
 -- title:

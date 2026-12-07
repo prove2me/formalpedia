@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_cf.hex_c8.Thm_F3SubsetSum_theorem_1_3
 -- name    : F3SubsetSum.theorem_1_3
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:30:06.465302+00:00
 -- url     : https://prove2.me/theorems/cfc8a384-25d3-438f-9c7b-66ea55770650
 -- title:

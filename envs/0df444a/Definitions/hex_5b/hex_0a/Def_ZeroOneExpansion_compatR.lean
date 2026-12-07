@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5b.hex_0a.Def_ZeroOneExpansion_compatR
 -- name    : ZeroOneExpansion_compatR
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:22:06.809222+00:00
 -- url     : https://prove2.me/theorems/5b0a6649-4175-4bce-a4c2-4249baf17935
 -- title:

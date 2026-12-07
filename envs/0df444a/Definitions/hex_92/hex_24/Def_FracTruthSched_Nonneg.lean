@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_92.hex_24.Def_FracTruthSched_Nonneg
 -- name    : FracTruthSched_Nonneg
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:28:15.82712+00:00
 -- url     : https://prove2.me/theorems/92243990-c3b1-447a-9527-1a77f7379693
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_4a.Thm_GlobalTheory_StdUnn_LeftInvSect_siegelParabolicUnn_matrix_blockUpperTriangular
 -- name    : GlobalTheory.StdUnn.LeftInvSect.siegelParabolicUnn_matrix_blockUpperTriangular
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:46:03.887779+00:00
 -- url     : https://prove2.me/theorems/8c4ab4ba-3b15-597b-8301-6cb8e4c6a68d

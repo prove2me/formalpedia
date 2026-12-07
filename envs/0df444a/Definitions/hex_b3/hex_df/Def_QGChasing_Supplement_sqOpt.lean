@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b3.hex_df.Def_QGChasing_Supplement_sqOpt
 -- name    : QGChasing_Supplement_sqOpt
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T07:26:34.47407+00:00
 -- url     : https://prove2.me/theorems/b3df25dc-166e-4d38-8e01-44211ea5993a
 -- title:

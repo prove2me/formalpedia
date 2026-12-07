@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_32.hex_72.Def_IAFTRL_perpBasis
 -- name    : IAFTRL_perpBasis
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:44:39.458584+00:00
 -- url     : https://prove2.me/theorems/32720447-0e9d-41f4-a20c-27a8f6292374
 -- title:

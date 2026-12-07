@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_2f.hex_6e.Thm_RankingCertGap_lemma_6
 -- name    : RankingCertGap.lemma_6
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:54:11.565672+00:00
 -- url     : https://prove2.me/theorems/2f6ed2e5-09d7-465b-a76d-4ca77306f933
 -- title:

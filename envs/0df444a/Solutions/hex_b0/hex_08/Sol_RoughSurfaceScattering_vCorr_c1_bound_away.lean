@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for RoughSurfaceScattering.vCorr_c1_bound_away
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @もち
 -- created : 2026-12-03T23:17:27.250455+00:00
 -- url     : https://prove2.me/submissions/ef22e551-1c70-4b9b-b318-8cc204b3933a
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Mathlib
 import Definitions.hex_93.hex_e2.Def_RoughSurfaceScattering_Basic

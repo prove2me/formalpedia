@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c2.hex_83.Def_AKSZigZag_IsExpander
 -- name    : AKSZigZag_IsExpander
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T07:17:56.513196+00:00
 -- url     : https://prove2.me/theorems/c2838134-1132-4794-9442-bc9afb57f801
 -- title:

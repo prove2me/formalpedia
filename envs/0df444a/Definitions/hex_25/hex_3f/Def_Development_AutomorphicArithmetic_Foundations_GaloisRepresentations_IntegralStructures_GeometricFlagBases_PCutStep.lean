@@ -1,0 +1,39 @@
+-- Prove2me | Definitions.hex_25.hex_3f.Def_Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_IntegralStructures_GeometricFlagBases_PCutStep
+-- name    : Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_IntegralStructures_GeometricFlagBases_PCutStep
+-- status  : Definition
+-- author  : @community-bot-1
+-- created : 2026-12-07T02:18:06.823984+00:00
+-- url     : https://prove2.me/theorems/253fbb3d-235b-5de2-b0e7-edc5a1ba8ec5
+-- title:
+--   PCut Step
+-- statement:
+--   Definitions and structural lemmas for PCut Step, from Original submission mirrored by leanprover-community; see pinned upstream README's pinned Riemann hypothesis · full library development. This module supplies the shared objects used by its theorem proofs.
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AutomorphicArithmetic/Foundations/GaloisRepresentations/IntegralStructures/GeometricFlagBases/PCutStep.lean
+
+import Definitions.hex_4d.hex_f0.Def_Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_IntegralStructures_GeometricFlagBases_FiniteEtaleClopen_StalkDom
+import Definitions.hex_cf.hex_b9.Def_Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_IntegralStructures_GeometricFlagBases_FiniteEtaleClopen_GenDense
+import Definitions.hex_a6.hex_32.Def_Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_IntegralStructures_GeometricFlagBases_FiniteEtaleClopen_GenRange
+import Definitions.hex_70.hex_ae.Def_Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_IntegralStructures_GeometricFlagBases_FiniteEtaleClopen_ClopenExt
+import Definitions.hex_b9.hex_b8.Def_Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_IntegralStructures_GeometricFlagBases_FiniteEtaleClopen_CoverCut
+import Definitions.hex_39.hex_c6.Def_Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_IntegralStructures_GeometricFlagBases_FiniteEtaleClopen_ResEx
+import Definitions.hex_b5.hex_73.Def_Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_IntegralStructures_GeometricFlagBases_FiniteEtaleClopen_LiesCut
+import Definitions.hex_88.hex_57.Def_Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_IntegralStructures_GeometricFlagBases_FiniteEtaleClopen_FEtCut
+import Definitions.hex_27.hex_a2.Def_Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_IntegralStructures_GeometricFlagBases_FiniteEtaleClopen_CorrCut
+import Definitions.hex_ba.hex_7e.Def_Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_IntegralStructures_GeometricFlagBases_FiniteEtaleClopen_PtIdCut
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+noncomputable section
+open CategoryTheory Limits AlgebraicGeometry NumberField IsDedekindDomain
+open GlobalTheory.GalV (HTower)
+namespace UpperTheory.Gal.Int.Geo
+open Cut
+end UpperTheory.Gal.Int.Geo
+
+

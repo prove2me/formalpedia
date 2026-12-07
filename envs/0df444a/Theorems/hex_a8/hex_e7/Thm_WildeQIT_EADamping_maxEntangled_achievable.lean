@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_a8.hex_e7.Thm_WildeQIT_EADamping_maxEntangled_achievable
 -- name    : WildeQIT.EADamping.maxEntangled_achievable
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T18:39:54.318476+00:00
 -- url     : https://prove2.me/theorems/a8e7bf60-bf40-4e4e-89fc-aa6dbcd934ba
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_76.Thm_GlobalTheory_UnitaryToGl_isUF_inv
 -- name    : GlobalTheory.UnitaryToGl.isUF_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:19:55.855585+00:00
 -- url     : https://prove2.me/theorems/af76aeb4-7841-5c38-9287-9e9f6dbf149d

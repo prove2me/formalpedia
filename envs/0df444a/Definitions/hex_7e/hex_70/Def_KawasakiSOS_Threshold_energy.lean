@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7e.hex_70.Def_KawasakiSOS_Threshold_energy
 -- name    : KawasakiSOS_Threshold_energy
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:58:57.528202+00:00
 -- url     : https://prove2.me/theorems/7e705634-1366-4b5e-9ab2-e95a09d09ab9
 -- title:

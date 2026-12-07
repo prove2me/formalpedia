@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_19.hex_03.Thm_QaryCVP_corollary_4_11
 -- name    : QaryCVP.corollary_4_11
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T09:59:59.8822+00:00
 -- url     : https://prove2.me/theorems/1903f715-06db-45d9-b726-e5e17ed3f1ae
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_00.Thm_GlobalTheory_TorusPart_mono_gtTorus_unif_and_factor
 -- name    : GlobalTheory.TorusPart.mono_gtTorus_unif_and_factor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:15:08.239591+00:00
 -- url     : https://prove2.me/theorems/a50026a3-91d6-5181-89c5-9f41ffec1551

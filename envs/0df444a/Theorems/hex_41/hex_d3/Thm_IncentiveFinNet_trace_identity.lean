@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_41.hex_d3.Thm_IncentiveFinNet_trace_identity
 -- name    : IncentiveFinNet.trace_identity
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:18:18.321651+00:00
 -- url     : https://prove2.me/theorems/41d3c63a-0b96-4398-ac84-e0c0304b4949
 -- title:

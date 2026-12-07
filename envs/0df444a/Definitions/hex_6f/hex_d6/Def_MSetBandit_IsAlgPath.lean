@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_6f.hex_d6.Def_MSetBandit_IsAlgPath
 -- name    : MSetBandit_IsAlgPath
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T00:43:33.284363+00:00
 -- url     : https://prove2.me/theorems/6fd6e6de-f4e7-4d31-8499-fc1ed1130078
 -- title:

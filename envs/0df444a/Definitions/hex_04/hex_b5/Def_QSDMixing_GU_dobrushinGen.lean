@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_04.hex_b5.Def_QSDMixing_GU_dobrushinGen
 -- name    : QSDMixing_GU_dobrushinGen
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:53:58.428058+00:00
 -- url     : https://prove2.me/theorems/04b59e71-f511-4c49-98a8-4f973580e7fb
 -- title:

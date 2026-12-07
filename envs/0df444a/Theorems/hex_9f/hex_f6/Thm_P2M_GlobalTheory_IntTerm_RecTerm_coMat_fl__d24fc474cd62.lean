@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_f6.Thm_P2M_GlobalTheory_IntTerm_RecTerm_coMat_fl__d24fc474cd62
 -- name    : P2M_GlobalTheory_IntTerm_RecTerm_coMat_fl__d24fc474cd62
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T00:58:57.980133+00:00
 -- url     : https://prove2.me/theorems/9ff65742-f623-5f48-a1cc-7e18d935693d

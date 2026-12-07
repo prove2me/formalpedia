@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_33.hex_e3.Def_AllPhotonicRepeater_bellSuccess
 -- name    : AllPhotonicRepeater_bellSuccess
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T15:20:35.225991+00:00
 -- url     : https://prove2.me/theorems/33e347ec-4f4f-46fe-87b3-5066e07cc678
 -- title:

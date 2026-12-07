@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_8e.hex_f7.Thm_SingleInteraction_eq_35
 -- name    : SingleInteraction.eq_35
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T07:59:07.176659+00:00
 -- url     : https://prove2.me/theorems/8ef77321-4784-4eff-8080-20d80692d24f
 -- title:

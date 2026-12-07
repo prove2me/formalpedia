@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b9.hex_11.Def_ManipPotential_IsCommonJunction
 -- name    : ManipPotential_IsCommonJunction
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T21:47:11.28774+00:00
 -- url     : https://prove2.me/theorems/b911491e-d166-48ba-8302-4c7eb747cbaa
 -- title:

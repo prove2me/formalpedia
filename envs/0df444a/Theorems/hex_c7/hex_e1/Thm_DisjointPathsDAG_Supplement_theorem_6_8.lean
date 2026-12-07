@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c7.hex_e1.Thm_DisjointPathsDAG_Supplement_theorem_6_8
 -- name    : DisjointPathsDAG.Supplement.theorem_6_8
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T02:02:23.773832+00:00
 -- url     : https://prove2.me/theorems/c7e101b3-5319-46df-9f8e-30f85fb8c1d6
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_12.hex_d3.Def_UnitalMIP_pauliString
 -- name    : UnitalMIP_pauliString
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T10:38:30.979754+00:00
 -- url     : https://prove2.me/theorems/12d34446-6d5b-4a7f-b54a-6e8998bde199
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_6c.hex_15.Def_HomotopyProxVM_IsSmoothParam
 -- name    : HomotopyProxVM_IsSmoothParam
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:35:53.610198+00:00
 -- url     : https://prove2.me/theorems/6c154bf3-a1a2-4512-9603-c8a319500e86
 -- title:

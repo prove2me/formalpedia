@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c6.hex_6f.Thm_GeomDRSub_Supplement_theorem_7_4
 -- name    : GeomDRSub.Supplement.theorem_7_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T18:53:20.107972+00:00
 -- url     : https://prove2.me/theorems/c66f42a8-c60a-4338-9d0c-a816f49a2212
 -- title:

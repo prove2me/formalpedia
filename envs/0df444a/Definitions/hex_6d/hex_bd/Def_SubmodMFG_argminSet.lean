@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_6d.hex_bd.Def_SubmodMFG_argminSet
 -- name    : SubmodMFG_argminSet
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:15:26.250065+00:00
 -- url     : https://prove2.me/theorems/6dbdae23-e8e0-4214-b4c8-20eb3bef4cd6
 -- title:

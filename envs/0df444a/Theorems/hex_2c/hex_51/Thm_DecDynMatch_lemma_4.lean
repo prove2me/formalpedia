@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_2c.hex_51.Thm_DecDynMatch_lemma_4
 -- name    : DecDynMatch.lemma_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T10:00:34.559185+00:00
 -- url     : https://prove2.me/theorems/2c51c42f-5503-4146-b25b-daabdd168246
 -- title:

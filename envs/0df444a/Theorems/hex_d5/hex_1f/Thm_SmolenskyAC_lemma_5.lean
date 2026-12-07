@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_d5.hex_1f.Thm_SmolenskyAC_lemma_5
 -- name    : SmolenskyAC.lemma_5
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:46:33.647581+00:00
 -- url     : https://prove2.me/theorems/d51f2706-0483-4cfd-a998-c762ce7e2b20
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_19.Thm_GlobalTheory_CoefUniq_isIntegral_of_keeps
 -- name    : GlobalTheory.CoefUniq.isIntegral_of_keeps
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:03:26.551997+00:00
 -- url     : https://prove2.me/theorems/17192f0f-815f-5864-899b-dbf4c6769dde

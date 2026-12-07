@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9b.hex_49.Def_CutRankSched_Supplement_gTimeBound
 -- name    : CutRankSched_Supplement_gTimeBound
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T09:47:15.447353+00:00
 -- url     : https://prove2.me/theorems/9b496e17-3bce-4119-aa10-59e487e2c999
 -- title:

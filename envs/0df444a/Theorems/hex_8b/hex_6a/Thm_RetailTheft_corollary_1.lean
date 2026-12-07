@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_8b.hex_6a.Thm_RetailTheft_corollary_1
 -- name    : RetailTheft.corollary_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:13:15.303831+00:00
 -- url     : https://prove2.me/theorems/8b6a9065-5ed7-4b13-9ab4-98eee8924ad9
 -- title:

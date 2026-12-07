@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d8.hex_20.Def_DilatableEntropy_weight
 -- name    : DilatableEntropy_weight
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T07:52:43.90685+00:00
 -- url     : https://prove2.me/theorems/d8201409-19d5-4e5c-870c-f20705320a84
 -- title:

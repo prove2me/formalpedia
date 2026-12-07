@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b9.hex_01.Def_SteinerCutDominants_IsCutNode
 -- name    : SteinerCutDominants_IsCutNode
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:14:42.990129+00:00
 -- url     : https://prove2.me/theorems/b90149aa-c911-4c7a-8f4b-856851fa3d75
 -- title:

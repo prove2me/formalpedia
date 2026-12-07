@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_80.hex_5d.Def_Max3CutHard_RGraph
 -- name    : Max3CutHard_RGraph
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:42:45.152489+00:00
 -- url     : https://prove2.me/theorems/805d5042-a829-4836-b559-8e62eaceb490
 -- title:

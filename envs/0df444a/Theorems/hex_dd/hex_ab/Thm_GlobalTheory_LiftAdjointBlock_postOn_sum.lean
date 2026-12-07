@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_ab.Thm_GlobalTheory_LiftAdjointBlock_postOn_sum
 -- name    : GlobalTheory.LiftAdjointBlock.postOn_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:43:50.543571+00:00
 -- url     : https://prove2.me/theorems/ddab683e-89bf-5ddd-8c50-2eaba67a43ed

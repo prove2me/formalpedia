@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9e.hex_44.Def_GaussianSweep_Ceq
 -- name    : GaussianSweep_Ceq
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T07:53:07.28493+00:00
 -- url     : https://prove2.me/theorems/9e44e98c-3c17-4370-b282-bc38314a99a9
 -- title:

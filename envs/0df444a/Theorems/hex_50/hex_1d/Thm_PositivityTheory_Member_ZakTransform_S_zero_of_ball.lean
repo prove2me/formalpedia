@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_1d.Thm_PositivityTheory_Member_ZakTransform_S_zero_of_ball
 -- name    : PositivityTheory.Member.ZakTransform.S.zero_of_ball
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:31:21.045132+00:00
 -- url     : https://prove2.me/theorems/501d4113-bb0a-5874-b252-9762484f4b02

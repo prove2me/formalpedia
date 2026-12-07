@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_ee.Thm_GlobalTheory_DownLift_SplitGen_coord_tgt
 -- name    : GlobalTheory.DownLift.SplitGen.coord_tgt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:32:22.374326+00:00
 -- url     : https://prove2.me/theorems/e7ee48d5-d991-5c12-ad1b-2bfdac77dcb7

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_96.hex_f1.Def_FOMCMonDep_Supplement_NowhereDense
 -- name    : FOMCMonDep_Supplement_NowhereDense
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T04:17:43.352203+00:00
 -- url     : https://prove2.me/theorems/96f1ef1b-83f5-45a9-8a02-e8abe2d577db
 -- title:

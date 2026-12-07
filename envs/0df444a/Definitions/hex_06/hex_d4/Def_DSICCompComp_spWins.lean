@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_06.hex_d4.Def_DSICCompComp_spWins
 -- name    : DSICCompComp_spWins
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T13:29:19.7682+00:00
 -- url     : https://prove2.me/theorems/06d4189e-feda-47ed-8a7e-2d8e69b1621b
 -- title:

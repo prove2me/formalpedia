@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_5d.hex_d6.Thm_BeyondDS_lemma_8_1
 -- name    : BeyondDS.lemma_8_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:15:11.638284+00:00
 -- url     : https://prove2.me/theorems/5dd6f57d-6658-4efc-b102-cd3de542764a
 -- title:

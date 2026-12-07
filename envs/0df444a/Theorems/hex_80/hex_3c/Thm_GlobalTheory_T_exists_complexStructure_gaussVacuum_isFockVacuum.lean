@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_3c.Thm_GlobalTheory_T_exists_complexStructure_gaussVacuum_isFockVacuum
 -- name    : GlobalTheory.T.exists_complexStructure_gaussVacuum_isFockVacuum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T06:28:49.337742+00:00
 -- url     : https://prove2.me/theorems/803c9551-98ee-5316-aaf4-07c6f58e5e6f

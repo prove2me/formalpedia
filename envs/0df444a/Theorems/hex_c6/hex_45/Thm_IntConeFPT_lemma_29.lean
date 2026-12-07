@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c6.hex_45.Thm_IntConeFPT_lemma_29
 -- name    : IntConeFPT.lemma_29
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T00:43:29.487646+00:00
 -- url     : https://prove2.me/theorems/c6451ac6-e9ac-467a-bde5-b79b099aa597
 -- title:

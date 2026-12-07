@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5a.hex_90.Def_CombOpt_Circulation_MultiDigraph
 -- name    : CombOpt_Circulation_MultiDigraph
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:00:19.868495+00:00
 -- url     : https://prove2.me/theorems/5a906525-5004-4ae4-b285-3fa3b7074519
 -- title:

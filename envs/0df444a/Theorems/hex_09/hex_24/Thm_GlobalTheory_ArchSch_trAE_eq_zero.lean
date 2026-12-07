@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_24.Thm_GlobalTheory_ArchSch_trAE_eq_zero
 -- name    : GlobalTheory.ArchSch.trAE_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:21:26.542085+00:00
 -- url     : https://prove2.me/theorems/092488ea-1a76-5c15-9fbf-3ed574b68252

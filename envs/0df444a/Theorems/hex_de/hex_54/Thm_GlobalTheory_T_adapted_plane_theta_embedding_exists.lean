@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_54.Thm_GlobalTheory_T_adapted_plane_theta_embedding_exists
 -- name    : GlobalTheory.T.adapted_plane_theta_embedding_exists
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:02:22.114555+00:00
 -- url     : https://prove2.me/theorems/de540b13-d13e-5060-936b-96f2a9924dec

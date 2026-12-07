@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_7c.hex_ff.Thm_SmoothedNash_lemma_2_3
 -- name    : SmoothedNash.lemma_2_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:49:00.630335+00:00
 -- url     : https://prove2.me/theorems/7cff9f48-6e22-461e-b371-245d5df648ef
 -- title:

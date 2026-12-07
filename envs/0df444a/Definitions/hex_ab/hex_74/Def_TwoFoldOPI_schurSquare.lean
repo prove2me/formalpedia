@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ab.hex_74.Def_TwoFoldOPI_schurSquare
 -- name    : TwoFoldOPI_schurSquare
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:43:23.746616+00:00
 -- url     : https://prove2.me/theorems/ab74f8fd-b3a3-4d5a-869b-871620bf64b9
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_97.hex_74.Def_ScalarMultiRisk_condExpNonneg
 -- name    : ScalarMultiRisk_condExpNonneg
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:16:17.762749+00:00
 -- url     : https://prove2.me/theorems/97748976-b888-4b8a-99c5-d041706bac8a
 -- title:

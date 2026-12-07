@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_4d.Thm_GlobalTheory_ProjIdem_cA_incl
 -- name    : GlobalTheory.ProjIdem.cA_incl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:51:10.768694+00:00
 -- url     : https://prove2.me/theorems/764dded6-01c6-5360-b419-85a176d12eeb

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e9.hex_2a.Def_SilverRateLB_chainObjective
 -- name    : SilverRateLB_chainObjective
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:21:33.812867+00:00
 -- url     : https://prove2.me/theorems/e92ac3e3-f502-4ea8-8b68-33b8f1841793
 -- title:

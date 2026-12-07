@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_98.Thm_GroundTheory_Global_Modulus_rayClassArtinEquiv_primeClass
 -- name    : GroundTheory.Global.Modulus.rayClassArtinEquiv_primeClass
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T07:47:08.371226+00:00
 -- url     : https://prove2.me/theorems/b1985973-4505-50c5-a582-323edbb72f87

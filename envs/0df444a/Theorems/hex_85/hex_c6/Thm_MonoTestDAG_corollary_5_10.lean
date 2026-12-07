@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_85.hex_c6.Thm_MonoTestDAG_corollary_5_10
 -- name    : MonoTestDAG.corollary_5_10
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:10:30.025739+00:00
 -- url     : https://prove2.me/theorems/85c67836-278e-41a1-be89-91816ce6a30b
 -- title:

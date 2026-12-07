@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_58.Thm_GlobalTheory_T_normalisedAbsComplexPow_half_mem_subfield_of_sqrt_norm
 -- name    : GlobalTheory.T.normalisedAbsComplexPow_half_mem_subfield_of_sqrt_norm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:09:10.904541+00:00
 -- url     : https://prove2.me/theorems/56582eb6-d4c8-5dd4-a07b-9d77a2d9107b

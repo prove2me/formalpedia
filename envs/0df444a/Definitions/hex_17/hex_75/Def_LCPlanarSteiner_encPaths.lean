@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_17.hex_75.Def_LCPlanarSteiner_encPaths
 -- name    : LCPlanarSteiner_encPaths
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T17:02:44.020791+00:00
 -- url     : https://prove2.me/theorems/1775dcaf-0982-46ea-821e-5315279f9fbd
 -- title:

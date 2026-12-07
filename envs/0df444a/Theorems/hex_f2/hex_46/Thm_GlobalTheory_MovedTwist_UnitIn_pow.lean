@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_46.Thm_GlobalTheory_MovedTwist_UnitIn_pow
 -- name    : GlobalTheory.MovedTwist.UnitIn.pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:55:52.974647+00:00
 -- url     : https://prove2.me/theorems/f2468858-f6f8-5561-975f-f7227015a1b4

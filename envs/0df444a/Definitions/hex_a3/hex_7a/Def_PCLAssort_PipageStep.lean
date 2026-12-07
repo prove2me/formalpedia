@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a3.hex_7a.Def_PCLAssort_PipageStep
 -- name    : PCLAssort_PipageStep
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:18:20.012791+00:00
 -- url     : https://prove2.me/theorems/a37aca0e-6315-4267-9e3b-238286051d31
 -- title:

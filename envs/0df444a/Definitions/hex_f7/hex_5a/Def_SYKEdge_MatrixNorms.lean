@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f7.hex_5a.Def_SYKEdge_MatrixNorms
 -- name    : SYKEdge_MatrixNorms
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T13:04:57.246242+00:00
 -- url     : https://prove2.me/theorems/f75a5ac0-9c25-40f6-a05e-5f3c54dfddf7
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_56.hex_79.Def_TriFormQ_oracle
 -- name    : TriFormQ_oracle
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T21:46:22.091737+00:00
 -- url     : https://prove2.me/theorems/5679429b-727b-4f30-8917-ad636115bdb8
 -- title:

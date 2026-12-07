@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_4b.Thm_UpperTheory_V_Z_Sym_Sig_fixG
 -- name    : UpperTheory.V.Z.Sym.Sig.fixG
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:37:15.710891+00:00
 -- url     : https://prove2.me/theorems/b54b6be3-daa1-5b1b-8d8d-f7d59add5cbb

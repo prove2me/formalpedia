@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9a.hex_a9.Def_MinSharing_RAMInterface
 -- name    : MinSharing_RAMInterface
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T08:24:57.781864+00:00
 -- url     : https://prove2.me/theorems/9aa9e154-b51f-4962-8bc0-8150eb09c52f
 -- title:

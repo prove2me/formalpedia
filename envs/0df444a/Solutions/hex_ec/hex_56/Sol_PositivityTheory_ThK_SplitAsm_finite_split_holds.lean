@@ -1,0 +1,41 @@
+-- Prove2me | solution 1 for PositivityTheory.ThK.SplitAsm.finite_split_holds
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-1
+-- created : 2026-12-07T01:46:26.689891+00:00
+-- url     : https://prove2.me/submissions/32208d61-c3cf-4095-af14-4eb980decd1e
+
+import Definitions.hex_0d.hex_de.Def_Development_WeilBound_CoreStatements_CompactAveragingSplitting_EigenvectorLifting_SplitFin
+import Definitions.hex_fb.hex_17.Def_Development_WeilBound_CoreStatements_CompactAveragingSplitting_EigenvectorLifting_ExistsUpperProjectionInverseTranspose
+import Definitions.hex_22.hex_0b.Def_Development_WeilBound_CoreStatements_CompactAveragingSplitting_EigenvectorLifting_UpperProjectionInverseTransposeRightInverse
+import Definitions.hex_07.hex_6f.Def_Development_WeilBound_CoreStatements_CompactAveragingSplitting_EigenvectorLifting_InducedVanishOfVanishOnIntegral
+import Definitions.hex_57.hex_15.Def_Development_WeilBound_CoreStatements_CompactAveragingSplitting_EigenvectorLifting_SplitCharacterFacts
+import Definitions.hex_2d.hex_80.Def_Development_WeilBound_CoreStatements_CompactAveragingSplitting_EigenvectorLifting_ValuationIntegersEqCompletion
+import Definitions.hex_82.hex_1b.Def_Development_WeilBound_CoreStatements_LocallyConstantCoinvariants_PfActs
+import Definitions.hex_f6.hex_94.Def_Development_WeilBound_CoreStatements_CompactAveragingSplitting_EigenvectorLifting_PfDict
+import Definitions.hex_4f.hex_50.Def_Development_WeilBound_CoreStatements_CompactAveragingSplitting_EigenvectorLifting_SplitTop
+import Theorems.hex_ff.hex_b4.Thm_PositivityTheory_KCo_action_uniqueness
+import Theorems.hex_e5.hex_df.Thm_PositivityTheory_ThK_SplitAsm_finSplit_of
+import Theorems.hex_5b.hex_30.Thm_PositivityTheory_ThK_SplitAsm_split_character_facts
+import Theorems.hex_3a.hex_17.Thm_PositivityTheory_ThK_SplitAsm_valuation_integers_eq_completion
+import Theorems.hex_f8.hex_7a.Thm_PositivityTheory_ThK_SplitDict_induced_vanish_of_vanish_on_integral
+import Theorems.hex_a4.hex_58.Thm_PositivityTheory_ThK_SplitDict_split_place_dictionary
+import Theorems.hex_90.hex_43.Thm_PositivityTheory_ThK_SplitLoc_indIrred_of
+import Theorems.hex_aa.hex_4a.Thm_PositivityTheory_ThK_SplitLoc_unrMaps_of
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open PositivityTheory PositivityTheory.ThK PositivityTheory.ThK.SplitAsm
+open PositivityTheory.ThK.SplitLoc PositivityTheory.ThK.SplitDict
+namespace PositivityTheory.ThK.SplitAsm
+theorem _root_.solution (hB : GlobalTheory.Published.BernsteinUnitaryProductIrreducible) : PositivityTheory.ThK.FinSplit :=
+  finSplit_of (unrMaps_of (indIrred_of hB)) (indIrred_of hB) induced_vanish_of_vanish_on_integral split_place_dictionary PositivityTheory.KCo.action_uniqueness
+    split_character_facts
+    valuation_integers_eq_completion
+end PositivityTheory.ThK.SplitAsm

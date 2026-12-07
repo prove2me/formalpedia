@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_cb.hex_bd.Thm_ARTreeCover_lemma_13
 -- name    : ARTreeCover.lemma_13
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T20:56:38.060206+00:00
 -- url     : https://prove2.me/theorems/cbbd332d-a4d0-4187-9817-025d2734b34b
 -- title:

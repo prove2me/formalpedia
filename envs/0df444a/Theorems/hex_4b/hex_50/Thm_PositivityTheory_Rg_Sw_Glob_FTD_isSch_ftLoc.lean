@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_50.Thm_PositivityTheory_Rg_Sw_Glob_FTD_isSch_ftLoc
 -- name    : PositivityTheory.Rg.Sw.Glob.FTD.isSch_ftLoc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:33:27.366563+00:00
 -- url     : https://prove2.me/theorems/4b50e0a2-2cf0-5081-936e-23deb4793f7e

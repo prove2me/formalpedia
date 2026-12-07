@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f6.hex_83.Def_AdvMultiplayer_startRound
 -- name    : AdvMultiplayer_startRound
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:58:49.489269+00:00
 -- url     : https://prove2.me/theorems/f6836b94-3b76-44fa-a519-d42b84dd50a6
 -- title:

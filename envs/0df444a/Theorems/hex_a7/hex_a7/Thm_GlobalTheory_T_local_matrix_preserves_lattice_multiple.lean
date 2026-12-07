@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_a7.Thm_GlobalTheory_T_local_matrix_preserves_lattice_multiple
 -- name    : GlobalTheory.T.local_matrix_preserves_lattice_multiple
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T04:26:14.856841+00:00
 -- url     : https://prove2.me/theorems/a7a7bfca-88d6-5abd-a3c3-8ca9697bc1ee

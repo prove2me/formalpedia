@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_84.hex_ea.Def_MinVolEllipsoid_Supplement_polytope
 -- name    : MinVolEllipsoid_Supplement_polytope
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-26T22:29:45.864115+00:00
 -- url     : https://prove2.me/theorems/84ea02e2-6ce6-48be-abeb-1acb405a735f
 -- title:

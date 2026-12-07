@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3f.hex_ac.Def_MatroidOptGame_Supplement_rankPlay
 -- name    : MatroidOptGame_Supplement_rankPlay
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T06:54:46.64338+00:00
 -- url     : https://prove2.me/theorems/3facb496-7e4f-4972-b968-7e13c045ea48
 -- title:

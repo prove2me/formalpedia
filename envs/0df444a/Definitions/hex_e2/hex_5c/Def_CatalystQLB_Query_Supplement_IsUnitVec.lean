@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e2.hex_5c.Def_CatalystQLB_Query_Supplement_IsUnitVec
 -- name    : CatalystQLB_Query_Supplement_IsUnitVec
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T21:56:06.74213+00:00
 -- url     : https://prove2.me/theorems/e25c34c7-4d57-480f-9ab3-2baefc97a09e
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_85.hex_f8.Def_SteinerCutDominants_IsBlock
 -- name    : SteinerCutDominants_IsBlock
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:16:21.344715+00:00
 -- url     : https://prove2.me/theorems/85f890ba-f494-4b46-96b3-201e7c697207
 -- title:

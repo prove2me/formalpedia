@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_bb.hex_30.Thm_AdaptiveSparsify_lemma_C_3
 -- name    : AdaptiveSparsify.lemma_C_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T05:47:44.77425+00:00
 -- url     : https://prove2.me/theorems/bb308aef-4c28-451e-88e7-3b10911491a3
 -- title:

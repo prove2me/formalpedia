@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_8b.hex_d3.Def_QuarticGap_Supplement_matFun
 -- name    : QuarticGap_Supplement_matFun
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T01:52:13.487192+00:00
 -- url     : https://prove2.me/theorems/8bd35749-c226-422a-a03e-4a202c4f71d3
 -- title:

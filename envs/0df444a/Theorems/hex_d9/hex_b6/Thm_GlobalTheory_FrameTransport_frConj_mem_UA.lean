@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_b6.Thm_GlobalTheory_FrameTransport_frConj_mem_UA
 -- name    : GlobalTheory.FrameTransport.frConj_mem_UA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:37:06.458522+00:00
 -- url     : https://prove2.me/theorems/d9b6a66e-62bd-5743-8b9b-cac7158b1036

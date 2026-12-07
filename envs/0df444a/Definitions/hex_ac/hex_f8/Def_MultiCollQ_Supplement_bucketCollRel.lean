@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ac.hex_f8.Def_MultiCollQ_Supplement_bucketCollRel
 -- name    : MultiCollQ_Supplement_bucketCollRel
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T10:58:49.596379+00:00
 -- url     : https://prove2.me/theorems/acf8d1dd-5471-4460-895d-5024b3f8a497
 -- title:

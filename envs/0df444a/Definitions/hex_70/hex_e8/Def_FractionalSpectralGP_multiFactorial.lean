@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_70.hex_e8.Def_FractionalSpectralGP_multiFactorial
 -- name    : FractionalSpectralGP_multiFactorial
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:23:07.122728+00:00
 -- url     : https://prove2.me/theorems/70e80b23-b708-4381-baee-ca1dc9337932
 -- title:

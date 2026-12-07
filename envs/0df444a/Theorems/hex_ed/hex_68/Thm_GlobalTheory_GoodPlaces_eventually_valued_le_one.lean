@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_68.Thm_GlobalTheory_GoodPlaces_eventually_valued_le_one
 -- name    : GlobalTheory.GoodPlaces.eventually_valued_le_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:37:14.618162+00:00
 -- url     : https://prove2.me/theorems/ed68ba21-e62c-53ef-ba86-497b34cc9001

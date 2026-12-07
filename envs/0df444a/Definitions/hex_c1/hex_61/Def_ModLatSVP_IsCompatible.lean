@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c1.hex_61.Def_ModLatSVP_IsCompatible
 -- name    : ModLatSVP_IsCompatible
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T12:10:31.8153+00:00
 -- url     : https://prove2.me/theorems/c161b5e9-7f2a-4955-99cd-ee451cb8655e
 -- title:

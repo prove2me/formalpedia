@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_28.hex_9f.Def_CompDesignBFM_Mechanism
 -- name    : CompDesignBFM_Mechanism
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T06:32:30.968903+00:00
 -- url     : https://prove2.me/theorems/289f149a-0b0a-4de2-b40b-3500b0dbaec2
 -- title:

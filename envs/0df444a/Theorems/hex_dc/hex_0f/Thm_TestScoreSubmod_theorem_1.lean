@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_dc.hex_0f.Thm_TestScoreSubmod_theorem_1
 -- name    : TestScoreSubmod.theorem_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:49:08.611674+00:00
 -- url     : https://prove2.me/theorems/dc0f3dfd-0107-42bf-816e-5a0c6cfd91b7
 -- title:

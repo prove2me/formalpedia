@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_c7.Thm_GlobalTheory_DblHeis_heisOF_dblG_deltaT
 -- name    : GlobalTheory.DblHeis.heisOF_dblG_deltaT
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T04:10:40.872755+00:00
 -- url     : https://prove2.me/theorems/11c735ae-235f-5121-9365-8569ffe085ba

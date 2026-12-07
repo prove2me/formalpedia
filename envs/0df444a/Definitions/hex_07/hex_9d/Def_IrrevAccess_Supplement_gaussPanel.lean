@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_07.hex_9d.Def_IrrevAccess_Supplement_gaussPanel
 -- name    : IrrevAccess_Supplement_gaussPanel
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T03:56:21.253633+00:00
 -- url     : https://prove2.me/theorems/079dcc40-7e7f-4a09-90a0-4c9cef6c3af6
 -- title:

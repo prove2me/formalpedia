@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_10.Thm_GlobalTheory_WeilContF_continuous_realCo
 -- name    : GlobalTheory.WeilContF.continuous_realCo
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-05T23:12:16.122421+00:00
 -- url     : https://prove2.me/theorems/1210d8f3-ddfc-58e8-be30-0794b497d364

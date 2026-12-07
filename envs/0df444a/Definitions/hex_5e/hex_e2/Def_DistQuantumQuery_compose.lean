@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5e.hex_e2.Def_DistQuantumQuery_compose
 -- name    : DistQuantumQuery_compose
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:14:04.397412+00:00
 -- url     : https://prove2.me/theorems/5ee28a9d-217e-415f-a8b9-fb2597d37ec1
 -- title:

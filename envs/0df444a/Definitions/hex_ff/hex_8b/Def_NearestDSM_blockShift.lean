@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ff.hex_8b.Def_NearestDSM_blockShift
 -- name    : NearestDSM_blockShift
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:19:16.864893+00:00
 -- url     : https://prove2.me/theorems/ff8b352c-6e5a-4659-824a-9a520ddab055
 -- title:

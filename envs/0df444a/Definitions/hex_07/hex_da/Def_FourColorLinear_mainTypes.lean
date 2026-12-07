@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_07.hex_da.Def_FourColorLinear_mainTypes
 -- name    : FourColorLinear_mainTypes
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:54:47.451192+00:00
 -- url     : https://prove2.me/theorems/07daf264-51eb-4463-b621-362ad1274d1e
 -- title:

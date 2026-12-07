@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d8.hex_be.Def_ContractionLemma_Supplement_Reduction
 -- name    : ContractionLemma_Supplement_Reduction
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T04:17:56.8702+00:00
 -- url     : https://prove2.me/theorems/d8be314e-ca86-4cb9-9d95-7eedbc552ec8
 -- title:

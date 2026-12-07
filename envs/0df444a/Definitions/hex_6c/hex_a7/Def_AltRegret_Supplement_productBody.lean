@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_6c.hex_a7.Def_AltRegret_Supplement_productBody
 -- name    : AltRegret_Supplement_productBody
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-17T00:09:24.209643+00:00
 -- url     : https://prove2.me/theorems/6ca7181f-7487-4e5c-a3ba-0355b7729038
 -- title:

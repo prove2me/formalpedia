@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_0b.Thm_GlobalTheory_Mem_R3_Dat_thmB_resR
 -- name    : GlobalTheory.Mem.R3.Dat.thmB_resR
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:11:57.788719+00:00
 -- url     : https://prove2.me/theorems/140bc314-e77c-5f3e-8d0c-958724dd84af

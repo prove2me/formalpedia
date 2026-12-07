@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_76.hex_f4.Thm_MultiPurchaseMNL_evaluator_exact
 -- name    : MultiPurchaseMNL.evaluator_exact
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:13:57.354488+00:00
 -- url     : https://prove2.me/theorems/76f4e11b-58f6-4038-94f3-c68e8b361282
 -- title:

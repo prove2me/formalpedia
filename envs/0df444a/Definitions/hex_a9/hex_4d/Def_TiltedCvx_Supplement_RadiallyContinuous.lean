@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a9.hex_4d.Def_TiltedCvx_Supplement_RadiallyContinuous
 -- name    : TiltedCvx_Supplement_RadiallyContinuous
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T13:20:07.415516+00:00
 -- url     : https://prove2.me/theorems/a94d4a1d-d8af-452c-9b7b-5160b1077a31
 -- title:

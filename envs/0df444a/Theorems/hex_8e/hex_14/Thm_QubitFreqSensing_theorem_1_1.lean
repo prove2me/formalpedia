@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_8e.hex_14.Thm_QubitFreqSensing_theorem_1_1
 -- name    : QubitFreqSensing.theorem_1_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:25:07.683523+00:00
 -- url     : https://prove2.me/theorems/8e142a82-d63a-4e28-8c22-a74870fe00d6
 -- title:

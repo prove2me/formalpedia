@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_05.Thm_GlobalTheory_DiagNonvan_exists_lDiag_schr_ne
 -- name    : GlobalTheory.DiagNonvan.exists_lDiag_schr_ne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:31:56.183047+00:00
 -- url     : https://prove2.me/theorems/2c05f5a0-8ba1-5e7e-8922-14dbcfb2d323

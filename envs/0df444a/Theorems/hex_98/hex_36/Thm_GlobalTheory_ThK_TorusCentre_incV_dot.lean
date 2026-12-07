@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_36.Thm_GlobalTheory_ThK_TorusCentre_incV_dot
 -- name    : GlobalTheory.ThK.TorusCentre.incV_dot
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:14:54.139196+00:00
 -- url     : https://prove2.me/theorems/9836f965-7870-5e62-ad10-317fe7b5fca5

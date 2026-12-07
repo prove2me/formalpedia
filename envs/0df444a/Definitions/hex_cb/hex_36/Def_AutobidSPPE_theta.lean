@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_cb.hex_36.Def_AutobidSPPE_theta
 -- name    : AutobidSPPE_theta
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T17:59:50.753048+00:00
 -- url     : https://prove2.me/theorems/cb36bcf2-73ff-4e50-9dc3-644343d9b24a
 -- title:

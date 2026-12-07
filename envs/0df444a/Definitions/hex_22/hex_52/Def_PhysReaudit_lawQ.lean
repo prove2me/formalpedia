@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_22.hex_52.Def_PhysReaudit_lawQ
 -- name    : PhysReaudit_lawQ
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-12T06:45:48.258452+00:00
 -- url     : https://prove2.me/theorems/2252cce2-814d-4e76-a2fd-0a145a825783
 -- title:

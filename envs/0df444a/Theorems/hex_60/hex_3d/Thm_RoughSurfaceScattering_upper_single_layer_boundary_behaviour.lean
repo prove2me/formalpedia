@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_3d.Thm_RoughSurfaceScattering_upper_single_layer_boundary_behaviour
 -- name    : RoughSurfaceScattering.upper_single_layer_boundary_behaviour
--- status  : Open
+-- status  : Proved
 -- author  : @もち
 -- created : 2026-12-04T08:23:34.179089+00:00
 -- url     : https://prove2.me/theorems/603d6e97-246d-5c9b-af87-d2d6cfa796ac

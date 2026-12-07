@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_83.hex_38.Def_CombOpt_MatroidPolytope_IsBasisOf
 -- name    : CombOpt_MatroidPolytope_IsBasisOf
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:06:36.227911+00:00
 -- url     : https://prove2.me/theorems/833863a9-c766-41c6-add1-9924e8bdd550
 -- title:

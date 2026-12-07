@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_37.hex_53.Def_OmniMix_alg2Var
 -- name    : OmniMix_alg2Var
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:39:54.611113+00:00
 -- url     : https://prove2.me/theorems/3753ed6e-e206-4dd0-9dc3-cae08b9e18ec
 -- title:

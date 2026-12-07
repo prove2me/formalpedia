@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_9b.Thm_PositivityTheory_ThKW_LatA_sys
 -- name    : PositivityTheory.ThKW.LatA.sys
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:46:56.000503+00:00
 -- url     : https://prove2.me/theorems/ea9b8a1d-d698-5c41-b763-bc5e373fa6cf

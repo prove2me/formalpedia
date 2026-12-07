@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_15.hex_75.Def_AnytimeAdaVR_dSeq
 -- name    : AnytimeAdaVR_dSeq
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:26:49.727195+00:00
 -- url     : https://prove2.me/theorems/1575d544-fe85-42a3-928f-e409a5b44f56
 -- title:

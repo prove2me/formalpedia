@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ba.hex_6b.Def_QPVEntanglement_afterVerifier
 -- name    : QPVEntanglement_afterVerifier
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-11T08:32:20.707323+00:00
 -- url     : https://prove2.me/theorems/ba6babe1-d734-472c-9acf-325c13f40aa3
 -- title:

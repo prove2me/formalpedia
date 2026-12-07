@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_35.Thm_GlobalTheory_FinCharCut_exists_lev_subset
 -- name    : GlobalTheory.FinCharCut.exists_lev_subset
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:35:26.430052+00:00
 -- url     : https://prove2.me/theorems/c8358177-1e4c-5add-8c56-620a4970f0e8

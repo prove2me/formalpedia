@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_80.hex_ce.Def_DSICCompComp_optMinus
 -- name    : DSICCompComp_optMinus
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T13:30:39.883613+00:00
 -- url     : https://prove2.me/theorems/80ce748a-b47a-444a-bcf0-c98fcfb22154
 -- title:

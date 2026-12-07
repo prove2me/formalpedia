@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_6d.hex_fd.Def_MinrankTW_tableMap
 -- name    : MinrankTW_tableMap
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:32:11.732096+00:00
 -- url     : https://prove2.me/theorems/6dfda826-08f4-48c6-b9bf-d3a083f2d12d
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a0.hex_d4.Def_QVolTransducer_Supplement_UniCanonical
 -- name    : QVolTransducer_Supplement_UniCanonical
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T02:32:01.672252+00:00
 -- url     : https://prove2.me/theorems/a0d4fe7b-c546-4ada-9b81-e71e654b0dae
 -- title:

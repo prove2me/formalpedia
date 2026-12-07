@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d3.hex_6b.Def_HoneycombCodes_kappaFace
 -- name    : HoneycombCodes_kappaFace
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T22:27:34.225967+00:00
 -- url     : https://prove2.me/theorems/d36b722c-5543-44ce-a737-55c801b57e67
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_d8.Thm_GlobalTheory_PureTensor_pure_sum_tensor_eq_zero
 -- name    : GlobalTheory.PureTensor.pure_sum_tensor_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:12:28.363517+00:00
 -- url     : https://prove2.me/theorems/8ed8adca-d666-59fb-8df4-7ea2ee7c03de

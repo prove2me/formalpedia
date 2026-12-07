@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_8e.hex_98.Thm_EuclidKSteiner_lemma_4_1
 -- name    : EuclidKSteiner.lemma_4_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:17:32.741841+00:00
 -- url     : https://prove2.me/theorems/8e986e71-cff2-4e92-a90a-d9c62d593f2c
 -- title:

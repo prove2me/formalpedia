@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5b.hex_eb.Def_EulerSparsify_SparsifierWithin
 -- name    : EulerSparsify_SparsifierWithin
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:36:56.328006+00:00
 -- url     : https://prove2.me/theorems/5beb4bc9-b7ef-4416-a85b-de02687b32f0
 -- title:

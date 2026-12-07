@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_10.hex_d6.Thm_QSDMixing_GU_dobrushinGen_lt_one_iff
 -- name    : QSDMixing.GU.dobrushinGen_lt_one_iff
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:56:38.359932+00:00
 -- url     : https://prove2.me/theorems/10d6fb07-bc5a-4bdd-9946-ac5757c075a2
 -- title:

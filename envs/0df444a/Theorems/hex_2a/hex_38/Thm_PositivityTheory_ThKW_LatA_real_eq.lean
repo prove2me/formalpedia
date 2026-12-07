@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_38.Thm_PositivityTheory_ThKW_LatA_real_eq
 -- name    : PositivityTheory.ThKW.LatA.real_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:47:47.631037+00:00
 -- url     : https://prove2.me/theorems/2a386243-e960-5eb0-88ea-892a04c2e18b

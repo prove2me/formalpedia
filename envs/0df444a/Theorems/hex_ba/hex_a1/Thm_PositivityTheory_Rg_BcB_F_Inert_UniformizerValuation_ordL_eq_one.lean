@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_a1.Thm_PositivityTheory_Rg_BcB_F_Inert_UniformizerValuation_ordL_eq_one
 -- name    : PositivityTheory.Rg.BcB.F.Inert.UniformizerValuation.ordL_eq_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:32:03.620887+00:00
 -- url     : https://prove2.me/theorems/baa18a31-4042-5c55-a729-9b59e393ba27

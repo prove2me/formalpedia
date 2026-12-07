@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_80.hex_2e.Def_DraftPoA_Supplement_Model
 -- name    : DraftPoA_Supplement_Model
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-17T00:27:02.402348+00:00
 -- url     : https://prove2.me/theorems/802e4632-8d09-4929-b0b6-5d5480050533
 -- title:

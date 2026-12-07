@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_85.hex_d9.Def_KawasakiSOS_Threshold_IsAdmissibleStage
 -- name    : KawasakiSOS_Threshold_IsAdmissibleStage
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T21:03:36.413406+00:00
 -- url     : https://prove2.me/theorems/85d9c50f-4140-47db-bfc3-fc77ed9761b8
 -- title:

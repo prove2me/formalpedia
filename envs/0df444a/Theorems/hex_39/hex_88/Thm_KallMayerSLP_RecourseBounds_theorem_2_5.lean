@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_39.hex_88.Thm_KallMayerSLP_RecourseBounds_theorem_2_5
 -- name    : KallMayerSLP.RecourseBounds.theorem_2_5
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:13:02.703389+00:00
 -- url     : https://prove2.me/theorems/3988a4d6-e655-487f-95a4-ec22e3fecf51
 -- title:

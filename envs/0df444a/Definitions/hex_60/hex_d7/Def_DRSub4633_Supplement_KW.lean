@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_60.hex_d7.Def_DRSub4633_Supplement_KW
 -- name    : DRSub4633_Supplement_KW
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T18:31:15.888333+00:00
 -- url     : https://prove2.me/theorems/60d7551b-0263-47be-acba-50e11233d75c
 -- title:

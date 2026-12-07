@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_da.hex_f8.Thm_PetzMix_lemma_4_6
 -- name    : PetzMix.lemma_4_6
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-11T04:15:51.502871+00:00
 -- url     : https://prove2.me/theorems/daf811cb-fa1e-4a51-a0b8-26853f0974d7
 -- title:

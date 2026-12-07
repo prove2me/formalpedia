@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_44.hex_4b.Def_FamilyGenTest_risk
 -- name    : FamilyGenTest_risk
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:11:32.158991+00:00
 -- url     : https://prove2.me/theorems/444b7aea-e7f1-488d-93f9-89c56c5e810d
 -- title:

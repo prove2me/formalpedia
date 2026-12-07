@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a1.hex_4b.Def_GradSuffice_signedSum
 -- name    : GradSuffice_signedSum
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:19:18.714784+00:00
 -- url     : https://prove2.me/theorems/a14b7ebe-e258-4e06-a3cc-0ed73ce4caf6
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_96.Thm_PositivityTheory_ThKH_Evl_isEvAt_iff
 -- name    : PositivityTheory.ThKH.Evl.isEvAt_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:42:37.509491+00:00
 -- url     : https://prove2.me/theorems/0b96f662-3c4b-5153-8490-7f89820ce6d2

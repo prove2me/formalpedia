@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_2b.hex_62.Thm_CoRSuccGap_lemma_3_1
 -- name    : CoRSuccGap.lemma_3_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T21:48:18.895365+00:00
 -- url     : https://prove2.me/theorems/2b621bdf-7d5b-4288-9bc5-7237c20b836b
 -- title:

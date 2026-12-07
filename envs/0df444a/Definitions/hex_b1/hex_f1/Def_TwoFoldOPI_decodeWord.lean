@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b1.hex_f1.Def_TwoFoldOPI_decodeWord
 -- name    : TwoFoldOPI_decodeWord
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:44:54.432597+00:00
 -- url     : https://prove2.me/theorems/b1f17472-5238-4898-b638-3a024197d40e
 -- title:

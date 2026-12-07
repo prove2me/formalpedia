@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_b1.hex_88.Thm_SpatialSorting_Supplement_integration_high_temperature
 -- name    : SpatialSorting.Supplement.integration_high_temperature
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T13:37:46.226105+00:00
 -- url     : https://prove2.me/theorems/b18836de-02ab-45a7-9c65-87239ceec197
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_7e.Thm_UpperTheory_GalS_trace_sumRep
 -- name    : UpperTheory.GalS.trace_sumRep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:36:07.699615+00:00
 -- url     : https://prove2.me/theorems/4f7eea50-bd1e-55ad-b1e4-6adef07952c6

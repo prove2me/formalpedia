@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_74.hex_8c.Def_LawLocalComp_Afun
 -- name    : LawLocalComp_Afun
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T03:10:17.027511+00:00
 -- url     : https://prove2.me/theorems/748c31a8-b568-40d5-b14b-d54332213002
 -- title:

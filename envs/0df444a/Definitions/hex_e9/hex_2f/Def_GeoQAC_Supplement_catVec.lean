@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e9.hex_2f.Def_GeoQAC_Supplement_catVec
 -- name    : GeoQAC_Supplement_catVec
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T05:16:44.517078+00:00
 -- url     : https://prove2.me/theorems/e92fdb78-e1cc-411d-9231-5073cae11dfb
 -- title:

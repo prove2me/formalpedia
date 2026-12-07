@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_28.hex_78.Def_ReserveLB_coefC
 -- name    : ReserveLB_coefC
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:30:56.531217+00:00
 -- url     : https://prove2.me/theorems/287843d7-aeda-48d7-84ea-25100c7a37b2
 -- title:

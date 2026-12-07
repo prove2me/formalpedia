@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_16.hex_de.Thm_ConvexRMDP_decomposition_4_5
 -- name    : ConvexRMDP.decomposition_4_5
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:17:48.074596+00:00
 -- url     : https://prove2.me/theorems/16dede6a-5aa5-4295-9056-f9676535cb4a
 -- title:

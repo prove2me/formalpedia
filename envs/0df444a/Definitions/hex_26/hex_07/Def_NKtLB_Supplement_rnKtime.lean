@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_26.hex_07.Def_NKtLB_Supplement_rnKtime
 -- name    : NKtLB_Supplement_rnKtime
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T05:20:05.137199+00:00
 -- url     : https://prove2.me/theorems/2607eedc-2147-499a-8d66-7294ae674e45
 -- title:

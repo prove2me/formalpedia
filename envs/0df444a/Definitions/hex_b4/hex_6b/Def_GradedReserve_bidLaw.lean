@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b4.hex_6b.Def_GradedReserve_bidLaw
 -- name    : GradedReserve_bidLaw
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:29:39.534278+00:00
 -- url     : https://prove2.me/theorems/b46b48b4-01ca-4e93-8032-1413f9a897df
 -- title:

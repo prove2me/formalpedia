@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_4a.hex_68.Thm_LongShortSI_lemma_EC_3
 -- name    : LongShortSI.lemma_EC_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:26:44.942888+00:00
 -- url     : https://prove2.me/theorems/4a68b21b-7288-4b60-8143-d599d80e41af
 -- title:

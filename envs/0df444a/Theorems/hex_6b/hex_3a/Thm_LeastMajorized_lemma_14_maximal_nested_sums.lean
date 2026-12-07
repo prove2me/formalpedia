@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_6b.hex_3a.Thm_LeastMajorized_lemma_14_maximal_nested_sums
 -- name    : LeastMajorized.lemma_14_maximal_nested_sums
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:49:39.292001+00:00
 -- url     : https://prove2.me/theorems/6b3ac50e-64ca-484a-bb52-4893e7d135a4
 -- title:

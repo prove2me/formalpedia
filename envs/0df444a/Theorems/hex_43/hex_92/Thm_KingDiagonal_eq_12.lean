@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_43.hex_92.Thm_KingDiagonal_eq_12
 -- name    : KingDiagonal.eq_12
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T03:16:24.856495+00:00
 -- url     : https://prove2.me/theorems/4392e6da-2729-487b-a50c-456125b65467
 -- title:

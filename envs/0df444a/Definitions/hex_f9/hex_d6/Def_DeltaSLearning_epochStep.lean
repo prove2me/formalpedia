@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f9.hex_d6.Def_DeltaSLearning_epochStep
 -- name    : DeltaSLearning_epochStep
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:07:59.826051+00:00
 -- url     : https://prove2.me/theorems/f9d62a38-3b1b-487e-a812-64521b50c0b4
 -- title:

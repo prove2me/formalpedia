@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_23.hex_b4.Thm_FuchsThesis_Fidelity_eq_3_28
 -- name    : FuchsThesis.Fidelity.eq_3_28
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T15:56:06.191266+00:00
 -- url     : https://prove2.me/theorems/23b4570d-ba4a-4c83-a2ce-94e86e3c4561
 -- title:

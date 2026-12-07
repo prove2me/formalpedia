@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_e6.Thm_GlobalTheory_ThK_PlaneCo_VacSB_span_vecMulVec
 -- name    : GlobalTheory.ThK.PlaneCo.VacSB.span_vecMulVec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:13:22.671301+00:00
 -- url     : https://prove2.me/theorems/82e63566-78da-5d8e-8945-722dccdc6526

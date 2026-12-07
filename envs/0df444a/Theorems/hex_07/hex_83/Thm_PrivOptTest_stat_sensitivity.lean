@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_07.hex_83.Thm_PrivOptTest_stat_sensitivity
 -- name    : PrivOptTest.stat_sensitivity
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:57:52.46224+00:00
 -- url     : https://prove2.me/theorems/0783f967-e4c9-4de7-bd09-d73bbbac6cbc
 -- title:

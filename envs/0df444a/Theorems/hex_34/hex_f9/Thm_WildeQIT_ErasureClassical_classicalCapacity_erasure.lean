@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_34.hex_f9.Thm_WildeQIT_ErasureClassical_classicalCapacity_erasure
 -- name    : WildeQIT.ErasureClassical.classicalCapacity_erasure
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T18:38:27.197862+00:00
 -- url     : https://prove2.me/theorems/34f98856-bff1-4447-bb4c-56531fa2aedb
 -- title:

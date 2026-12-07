@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_53.hex_a2.Def_MetricTSPSublinear_Dominated
 -- name    : MetricTSPSublinear_Dominated
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T22:26:26.576926+00:00
 -- url     : https://prove2.me/theorems/53a2d396-3a05-4e31-9059-952b0c3ff94c
 -- title:

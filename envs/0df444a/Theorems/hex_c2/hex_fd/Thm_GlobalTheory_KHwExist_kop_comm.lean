@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_fd.Thm_GlobalTheory_KHwExist_kop_comm
 -- name    : GlobalTheory.KHwExist.kop_comm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:41:14.431052+00:00
 -- url     : https://prove2.me/theorems/c2fd4038-9219-57b6-aae3-85a9c7e6fa0b

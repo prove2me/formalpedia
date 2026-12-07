@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_da.hex_12.Thm_LEDPCount_lemma_3_2_beta_bound
 -- name    : LEDPCount.lemma_3_2_beta_bound
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T04:08:07.155224+00:00
 -- url     : https://prove2.me/theorems/da120958-973f-43c4-ac07-32047c53ff02
 -- title:

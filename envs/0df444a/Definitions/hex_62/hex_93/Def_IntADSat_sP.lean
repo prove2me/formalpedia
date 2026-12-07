@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_62.hex_93.Def_IntADSat_sP
 -- name    : IntADSat_sP
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T12:50:23.449594+00:00
 -- url     : https://prove2.me/theorems/62931bbb-f5cf-455a-8cc5-21b697988860
 -- title:

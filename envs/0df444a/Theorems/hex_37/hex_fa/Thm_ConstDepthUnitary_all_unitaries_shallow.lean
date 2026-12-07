@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_37.hex_fa.Thm_ConstDepthUnitary_all_unitaries_shallow
 -- name    : ConstDepthUnitary.all_unitaries_shallow
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:48:40.143513+00:00
 -- url     : https://prove2.me/theorems/37fa3846-f222-4ff4-9d92-0cbd28477f86
 -- title:

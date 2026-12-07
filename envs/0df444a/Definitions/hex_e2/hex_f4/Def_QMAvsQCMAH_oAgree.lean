@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e2.hex_f4.Def_QMAvsQCMAH_oAgree
 -- name    : QMAvsQCMAH_oAgree
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:18:10.217531+00:00
 -- url     : https://prove2.me/theorems/e2f40cf6-8d85-47c6-8e1e-252013bd1ae0
 -- title:

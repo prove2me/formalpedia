@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_dd.hex_f4.Thm_QaryCVP_lemma_4_1
 -- name    : QaryCVP.lemma_4_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T09:59:53.900837+00:00
 -- url     : https://prove2.me/theorems/ddf49b40-9bd8-4e15-bae8-3242de70ff37
 -- title:

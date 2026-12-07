@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_24.hex_ba.Def_AsymSpecConn_IsADecomposable
 -- name    : AsymSpecConn_IsADecomposable
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T06:39:40.55145+00:00
 -- url     : https://prove2.me/theorems/24bae18d-7c12-4044-b65f-2b803cd84921
 -- title:

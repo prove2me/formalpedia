@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_be.hex_c3.Def_AnchoredEP_Supplement_OracleOutput
 -- name    : AnchoredEP_Supplement_OracleOutput
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T07:10:58.12821+00:00
 -- url     : https://prove2.me/theorems/bec32d02-bbb2-4738-9aa4-925845351eef
 -- title:

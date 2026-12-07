@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_4f.hex_ae.Thm_PCLAssort_observation_1_g_antitone
 -- name    : PCLAssort.observation_1_g_antitone
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:22:05.666918+00:00
 -- url     : https://prove2.me/theorems/4faec6f9-b033-4f3d-b772-9bccb5f0067d
 -- title:

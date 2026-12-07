@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_75.hex_ea.Thm_TRSHolderKL_lemma_3_9
 -- name    : TRSHolderKL.lemma_3_9
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:53:46.587335+00:00
 -- url     : https://prove2.me/theorems/75eabdca-8640-47df-800e-c235999ec77e
 -- title:

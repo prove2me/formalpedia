@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_37.hex_98.Def_FreeReplExchange_util
 -- name    : FreeReplExchange_util
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T23:16:47.565634+00:00
 -- url     : https://prove2.me/theorems/3798a3f4-7b1f-4ee6-bff7-3b07fe9d9a37
 -- title:

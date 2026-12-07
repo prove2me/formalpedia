@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_d6.Thm_GlobalTheory_CompanionTheory_DiscriminantUnit_half_mem
 -- name    : GlobalTheory.CompanionTheory.DiscriminantUnit.half_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:05:55.41646+00:00
 -- url     : https://prove2.me/theorems/fdd6de0a-3457-5072-a86b-8b0cc5ad3842

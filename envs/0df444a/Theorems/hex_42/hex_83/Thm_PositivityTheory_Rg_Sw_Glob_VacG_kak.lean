@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_83.Thm_PositivityTheory_Rg_Sw_Glob_VacG_kak
 -- name    : PositivityTheory.Rg.Sw.Glob.VacG.kak
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T05:40:51.274743+00:00
 -- url     : https://prove2.me/theorems/4283de6e-fd12-5603-8d66-81a0efb0c75a

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a8.hex_99.Def_TangleStructTree_IsOrderFunction
 -- name    : TangleStructTree_IsOrderFunction
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:52:08.199212+00:00
 -- url     : https://prove2.me/theorems/a899e33c-c430-4d7a-ada7-ba7b26690e12
 -- title:

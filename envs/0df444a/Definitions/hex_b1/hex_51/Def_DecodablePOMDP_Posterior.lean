@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b1.hex_51.Def_DecodablePOMDP_Posterior
 -- name    : DecodablePOMDP_Posterior
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:26:52.585354+00:00
 -- url     : https://prove2.me/theorems/b151088e-5eac-416b-8fbc-0bc025d9f6f1
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_1d.Thm_GlobalTheory_T_isHilbertSchmidt_of_ae_pointwise_bounded_Lp_two
 -- name    : GlobalTheory.T.isHilbertSchmidt_of_ae_pointwise_bounded_Lp_two
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:08:42.84908+00:00
 -- url     : https://prove2.me/theorems/9d1d914e-9d66-5dbe-80f3-93704d105e8d

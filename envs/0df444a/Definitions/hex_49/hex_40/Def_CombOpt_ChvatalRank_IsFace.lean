@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_49.hex_40.Def_CombOpt_ChvatalRank_IsFace
 -- name    : CombOpt_ChvatalRank_IsFace
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:06:06.246839+00:00
 -- url     : https://prove2.me/theorems/4940adf5-84ee-4301-95bf-17040a0b16b7
 -- title:

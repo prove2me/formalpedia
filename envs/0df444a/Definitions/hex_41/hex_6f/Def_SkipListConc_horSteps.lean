@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_41.hex_6f.Def_SkipListConc_horSteps
 -- name    : SkipListConc_horSteps
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T12:50:46.840899+00:00
 -- url     : https://prove2.me/theorems/416f4949-14c1-450f-a9fe-87bd228daf42
 -- title:

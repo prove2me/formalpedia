@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_c4.Thm_GlobalTheory_ThK_SoKInf_so_stable
 -- name    : GlobalTheory.ThK.SoKInf.so_stable
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T07:15:28.582928+00:00
 -- url     : https://prove2.me/theorems/72c441c3-a4d4-5a68-a9ec-bcba3c23adfe

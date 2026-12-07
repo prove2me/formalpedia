@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ca.hex_a5.Def_OLPRegret_bellmanValue
 -- name    : OLPRegret_bellmanValue
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T14:03:39.154246+00:00
 -- url     : https://prove2.me/theorems/caa5022d-8a34-4700-b6be-c5299d067fce
 -- title:

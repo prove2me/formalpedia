@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_29.hex_d4.Thm_ResolvingPricing_eq_25
 -- name    : ResolvingPricing.eq_25
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:27:37.232667+00:00
 -- url     : https://prove2.me/theorems/29d4e38a-7487-42ee-9031-731c259a68b1
 -- title:

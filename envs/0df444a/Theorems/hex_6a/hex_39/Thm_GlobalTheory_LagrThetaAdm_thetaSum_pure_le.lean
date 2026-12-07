@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_39.Thm_GlobalTheory_LagrThetaAdm_thetaSum_pure_le
 -- name    : GlobalTheory.LagrThetaAdm.thetaSum_pure_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T06:24:20.496706+00:00
 -- url     : https://prove2.me/theorems/6a398e39-492c-5b7a-a531-31918876616b

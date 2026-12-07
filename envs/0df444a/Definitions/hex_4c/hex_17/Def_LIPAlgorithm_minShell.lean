@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4c.hex_17.Def_LIPAlgorithm_minShell
 -- name    : LIPAlgorithm_minShell
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T15:52:51.988913+00:00
 -- url     : https://prove2.me/theorems/4c172975-2fbf-4977-9c4c-a2a92680173c
 -- title:

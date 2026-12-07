@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_60.hex_d1.Def_OLPRegret_dualMin
 -- name    : OLPRegret_dualMin
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T14:03:27.170467+00:00
 -- url     : https://prove2.me/theorems/60d138c4-018b-4e2f-91c3-1718dafc3221
 -- title:

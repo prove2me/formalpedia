@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3c.hex_d9.Def_VertexSampleCSP_sigmaR
 -- name    : VertexSampleCSP_sigmaR
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T15:53:28.317197+00:00
 -- url     : https://prove2.me/theorems/3cd96c29-c11d-44ce-b3ac-7bbd3fe3544e
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_fb.hex_36.Thm_MultiphaseDisj_claim_4_4
 -- name    : MultiphaseDisj.claim_4_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:29:11.070872+00:00
 -- url     : https://prove2.me/theorems/fb36a5a4-31db-4857-9858-14ff66e0eb0f
 -- title:

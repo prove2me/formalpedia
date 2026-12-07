@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f1.hex_95.Def_FairReplay_Supplement_indepModel
 -- name    : FairReplay_Supplement_indepModel
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T13:44:37.6843+00:00
 -- url     : https://prove2.me/theorems/f1956076-72d0-4ee6-b44d-9876c6ee4134
 -- title:

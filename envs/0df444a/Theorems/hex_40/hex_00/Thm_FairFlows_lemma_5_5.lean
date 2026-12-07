@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_40.hex_00.Thm_FairFlows_lemma_5_5
 -- name    : FairFlows.lemma_5_5
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:17:29.163995+00:00
 -- url     : https://prove2.me/theorems/400070eb-3dd0-49d4-b4e3-84ccb7e322d8
 -- title:

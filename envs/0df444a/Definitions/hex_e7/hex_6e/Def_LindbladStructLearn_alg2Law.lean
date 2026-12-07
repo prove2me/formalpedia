@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e7.hex_6e.Def_LindbladStructLearn_alg2Law
 -- name    : LindbladStructLearn_alg2Law
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T22:07:58.239493+00:00
 -- url     : https://prove2.me/theorems/e76e5c6c-762f-4556-a16e-b822121c42d0
 -- title:

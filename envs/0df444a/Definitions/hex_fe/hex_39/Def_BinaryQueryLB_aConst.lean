@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_fe.hex_39.Def_BinaryQueryLB_aConst
 -- name    : BinaryQueryLB_aConst
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:42:59.959819+00:00
 -- url     : https://prove2.me/theorems/fe391f19-402e-4675-a83c-5dcd3e1d707d
 -- title:

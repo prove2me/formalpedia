@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_d3.Thm_PositivityTheory_AdelicQuotientData_TransformEmbeddingBlocks_dot_eqv
 -- name    : PositivityTheory.AdelicQuotientData.TransformEmbeddingBlocks.dot_eqv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:29:13.297949+00:00
 -- url     : https://prove2.me/theorems/3fd3f6b4-907d-5e9e-9995-6edc2b4bb248

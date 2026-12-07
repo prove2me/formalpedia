@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a4.hex_b5.Def_AbelianCayleyHDX_Delta
 -- name    : AbelianCayleyHDX_Delta
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T22:34:29.114205+00:00
 -- url     : https://prove2.me/theorems/a4b557a5-4f0d-43fc-863e-09c26f6206a7
 -- title:

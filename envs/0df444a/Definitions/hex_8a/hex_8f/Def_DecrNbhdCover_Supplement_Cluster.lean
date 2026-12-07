@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_8a.hex_8f.Def_DecrNbhdCover_Supplement_Cluster
 -- name    : DecrNbhdCover_Supplement_Cluster
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-22T04:27:08.610668+00:00
 -- url     : https://prove2.me/theorems/8a8f3744-8e1e-48ad-aa71-726444b3d2b6
 -- title:

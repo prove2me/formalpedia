@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_c1.Thm_GlobalTheory_IwEmb_eq_leviM
 -- name    : GlobalTheory.IwEmb.eq_leviM
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:43:06.706811+00:00
 -- url     : https://prove2.me/theorems/cfc18b0f-a56d-5c4d-8acc-be49208ff97b

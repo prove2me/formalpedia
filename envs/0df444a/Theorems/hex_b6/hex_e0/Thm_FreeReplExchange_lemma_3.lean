@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_b6.hex_e0.Thm_FreeReplExchange_lemma_3
 -- name    : FreeReplExchange.lemma_3
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T23:16:51.059395+00:00
 -- url     : https://prove2.me/theorems/b6e068b0-7e03-4389-af2e-6c5adb42043f
 -- title:

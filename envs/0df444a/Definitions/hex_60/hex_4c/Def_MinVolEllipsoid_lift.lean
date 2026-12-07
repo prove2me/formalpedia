@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_60.hex_4c.Def_MinVolEllipsoid_lift
 -- name    : MinVolEllipsoid_lift
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:43:40.854975+00:00
 -- url     : https://prove2.me/theorems/604ca505-ec95-4c6a-bf13-a34af7df27f0
 -- title:

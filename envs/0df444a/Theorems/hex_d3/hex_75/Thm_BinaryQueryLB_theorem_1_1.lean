@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_d3.hex_75.Thm_BinaryQueryLB_theorem_1_1
 -- name    : BinaryQueryLB.theorem_1_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:49:04.332301+00:00
 -- url     : https://prove2.me/theorems/d375959e-f981-4f8a-99f9-5befb9b87a8a
 -- title:

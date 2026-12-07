@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_e8.hex_83.Thm_WildeQIT_QMemory_eq_11_212
 -- name    : WildeQIT.QMemory.eq_11_212
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T17:58:29.900691+00:00
 -- url     : https://prove2.me/theorems/e88346e3-9bd6-43e8-97f3-b211e143ceb9
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9a.hex_34.Def_GraphNNSphere_pole
 -- name    : GraphNNSphere_pole
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T06:38:16.943292+00:00
 -- url     : https://prove2.me/theorems/9a34cc57-ab2f-415d-a83f-e7125ed43009
 -- title:

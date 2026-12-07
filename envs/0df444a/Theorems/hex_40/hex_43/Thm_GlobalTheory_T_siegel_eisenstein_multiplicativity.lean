@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_43.Thm_GlobalTheory_T_siegel_eisenstein_multiplicativity
 -- name    : GlobalTheory.T.siegel_eisenstein_multiplicativity
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:10:55.064741+00:00
 -- url     : https://prove2.me/theorems/404329cd-afbf-56d2-b961-fa593f47168f

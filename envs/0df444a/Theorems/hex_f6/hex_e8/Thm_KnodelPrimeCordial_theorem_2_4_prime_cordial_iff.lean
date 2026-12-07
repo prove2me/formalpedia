@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_f6.hex_e8.Thm_KnodelPrimeCordial_theorem_2_4_prime_cordial_iff
 -- name    : KnodelPrimeCordial.theorem_2_4_prime_cordial_iff
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-12T06:04:29.061197+00:00
 -- url     : https://prove2.me/theorems/f6e85d40-0cf5-4a0b-af67-a1e2ac103237
 -- title:

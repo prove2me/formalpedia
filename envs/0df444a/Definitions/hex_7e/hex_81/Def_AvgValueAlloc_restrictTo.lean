@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7e.hex_81.Def_AvgValueAlloc_restrictTo
 -- name    : AvgValueAlloc_restrictTo
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T11:37:10.53689+00:00
 -- url     : https://prove2.me/theorems/7e818643-4e3f-4e35-b581-82a46b584507
 -- title:

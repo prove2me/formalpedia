@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_80.hex_f1.Def_LinearZeroSumMG_omni
 -- name    : LinearZeroSumMG_omni
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:52:50.630572+00:00
 -- url     : https://prove2.me/theorems/80f19915-0dc1-4311-95cd-3b3ea84cb3dc
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0c.hex_18.Def_AbelianCayleyHDX_Supplement_faceMass
 -- name    : AbelianCayleyHDX_Supplement_faceMass
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T10:01:32.861019+00:00
 -- url     : https://prove2.me/theorems/0c187e36-331f-40b4-ba13-349082f2ae41
 -- title:

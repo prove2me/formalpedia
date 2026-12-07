@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_9a.Thm_GlobalTheory_CompanionTheory_Ar_Flat_RuleVal_isEigFrame_of_frPt
 -- name    : GlobalTheory.CompanionTheory.Ar.Flat.RuleVal.isEigFrame_of_frPt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T03:25:32.440199+00:00
 -- url     : https://prove2.me/theorems/259af719-1c9f-5789-a015-3c22a92c9556

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_33.hex_01.Thm_SkipListConc_Supplement_theorem_F
 -- name    : SkipListConc.Supplement.theorem_F
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T08:04:08.738727+00:00
 -- url     : https://prove2.me/theorems/330185f5-a4d5-427c-8c47-e04f001d5bf6
 -- title:

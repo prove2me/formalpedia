@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_b6.hex_fe.Thm_SecSampling_lemma_18
 -- name    : SecSampling.lemma_18
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T05:32:08.193314+00:00
 -- url     : https://prove2.me/theorems/b6fea860-7b1b-4a07-b821-c068e9d26d47
 -- title:

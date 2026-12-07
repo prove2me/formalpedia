@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_f2.hex_19.Thm_BimatrixStableSet_theorem_1
 -- name    : BimatrixStableSet.theorem_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:19:40.70443+00:00
 -- url     : https://prove2.me/theorems/f219346e-0d14-429f-ba8c-9272df32c4ff
 -- title:

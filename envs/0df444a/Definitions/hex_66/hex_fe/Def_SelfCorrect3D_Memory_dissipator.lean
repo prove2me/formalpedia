@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_66.hex_fe.Def_SelfCorrect3D_Memory_dissipator
 -- name    : SelfCorrect3D_Memory_dissipator
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:31:30.448602+00:00
 -- url     : https://prove2.me/theorems/66fe814f-5ede-4487-8545-9196440643f8
 -- title:

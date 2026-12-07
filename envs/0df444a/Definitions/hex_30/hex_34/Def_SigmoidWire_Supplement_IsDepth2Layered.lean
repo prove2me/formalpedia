@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_30.hex_34.Def_SigmoidWire_Supplement_IsDepth2Layered
 -- name    : SigmoidWire_Supplement_IsDepth2Layered
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T11:38:38.71636+00:00
 -- url     : https://prove2.me/theorems/3034d8e3-de5c-4f32-b14d-0e6b362af101
 -- title:

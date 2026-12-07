@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_fb.hex_6f.Def_SilverRateSC_repairChain
 -- name    : SilverRateSC_repairChain
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T03:46:53.599326+00:00
 -- url     : https://prove2.me/theorems/fb6ff138-e928-4cce-b711-a92362bacefc
 -- title:

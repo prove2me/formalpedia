@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_64.hex_f9.Def_TargetedSamplers_rejOracleClass
 -- name    : TargetedSamplers_rejOracleClass
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T04:04:09.719601+00:00
 -- url     : https://prove2.me/theorems/64f926a0-171d-4077-863b-7a739c2e9d98
 -- title:

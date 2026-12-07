@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_09.hex_48.Thm_TangleStructTree_corollary_3_5
 -- name    : TangleStructTree.corollary_3_5
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:55:34.011249+00:00
 -- url     : https://prove2.me/theorems/09484e7d-928c-4062-b1e4-23dc7c9074dc
 -- title:

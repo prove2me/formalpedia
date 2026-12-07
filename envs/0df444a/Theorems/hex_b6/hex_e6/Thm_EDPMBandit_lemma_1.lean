@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_b6.hex_e6.Thm_EDPMBandit_lemma_1
 -- name    : EDPMBandit.lemma_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:02:55.190153+00:00
 -- url     : https://prove2.me/theorems/b6e664f6-250e-470c-806a-64481d15e810
 -- title:

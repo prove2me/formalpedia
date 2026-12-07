@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ff.hex_03.Thm_NashStackelberg_eq_4a
 -- name    : NashStackelberg.eq_4a
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:18:05.442476+00:00
 -- url     : https://prove2.me/theorems/ff0306ac-434b-44c1-920f-82a286509924
 -- title:

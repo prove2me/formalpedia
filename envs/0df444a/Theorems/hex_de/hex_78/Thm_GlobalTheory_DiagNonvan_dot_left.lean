@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_78.Thm_GlobalTheory_DiagNonvan_dot_left
 -- name    : GlobalTheory.DiagNonvan.dot_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:32:09.30457+00:00
 -- url     : https://prove2.me/theorems/de784f93-76a6-5c57-9673-fad393128c92

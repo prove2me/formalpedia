@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e3.hex_69.Def_GradedReserve_vbar
 -- name    : GradedReserve_vbar
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:31:08.533194+00:00
 -- url     : https://prove2.me/theorems/e369df0c-14b4-43b0-b8b0-f3644bddad13
 -- title:

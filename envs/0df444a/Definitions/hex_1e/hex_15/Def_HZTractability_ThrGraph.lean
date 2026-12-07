@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_1e.hex_15.Def_HZTractability_ThrGraph
 -- name    : HZTractability_ThrGraph
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T04:07:11.630073+00:00
 -- url     : https://prove2.me/theorems/1e15721d-7d5b-41d3-98bf-129e46ab4d2a
 -- title:

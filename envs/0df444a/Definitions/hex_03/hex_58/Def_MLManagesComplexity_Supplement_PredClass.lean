@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_03.hex_58.Def_MLManagesComplexity_Supplement_PredClass
 -- name    : MLManagesComplexity_Supplement_PredClass
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T04:06:29.98585+00:00
 -- url     : https://prove2.me/theorems/0358cc0d-8c5a-426d-85be-f6491c5e3c43
 -- title:

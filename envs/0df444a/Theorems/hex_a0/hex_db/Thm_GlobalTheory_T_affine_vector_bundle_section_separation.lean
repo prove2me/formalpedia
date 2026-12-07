@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_db.Thm_GlobalTheory_T_affine_vector_bundle_section_separation
 -- name    : GlobalTheory.T.affine_vector_bundle_section_separation
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-05T19:04:11.406834+00:00
 -- url     : https://prove2.me/theorems/a0db51a2-ae2b-52de-a1ed-2e515db06c17

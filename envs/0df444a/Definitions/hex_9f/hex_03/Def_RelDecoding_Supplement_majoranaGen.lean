@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9f.hex_03.Def_RelDecoding_Supplement_majoranaGen
 -- name    : RelDecoding_Supplement_majoranaGen
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T14:12:30.987114+00:00
 -- url     : https://prove2.me/theorems/9f03c05b-0c6f-4426-a863-93a92c857f07
 -- title:

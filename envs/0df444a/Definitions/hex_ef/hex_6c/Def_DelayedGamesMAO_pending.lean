@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ef.hex_6c.Def_DelayedGamesMAO_pending
 -- name    : DelayedGamesMAO_pending
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:23:38.94836+00:00
 -- url     : https://prove2.me/theorems/ef6c472b-7337-4358-bd0f-8a12243220e0
 -- title:

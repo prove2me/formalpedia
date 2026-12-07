@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_60.Thm_GlobalTheory_LieInt_colSub_unitary_of_coinv
 -- name    : GlobalTheory.LieInt.colSub_unitary_of_coinv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:47:53.944325+00:00
 -- url     : https://prove2.me/theorems/d760e67d-17f6-5bf6-8e9b-779878fc96e7

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_81.hex_cf.Thm_OnlineBinCover_lemma_D_5
 -- name    : OnlineBinCover.lemma_D_5
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T20:54:50.568375+00:00
 -- url     : https://prove2.me/theorems/81cf1484-6a4f-4793-814e-21591b94d982
 -- title:

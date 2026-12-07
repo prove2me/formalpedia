@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_6d.hex_8b.Thm_KallMayerSLP_Recourse_lemma_2_3
 -- name    : KallMayerSLP.Recourse.lemma_2_3
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:11:54.664595+00:00
 -- url     : https://prove2.me/theorems/6d8bf07c-3b0b-4546-a3a7-e7d851b132a8
 -- title:

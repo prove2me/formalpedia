@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e4.hex_1c.Def_OMSRArbitrary_Releases
 -- name    : OMSRArbitrary_Releases
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:36:15.423197+00:00
 -- url     : https://prove2.me/theorems/e41c9710-b741-4704-a3c9-6ea5ae19d17b
 -- title:

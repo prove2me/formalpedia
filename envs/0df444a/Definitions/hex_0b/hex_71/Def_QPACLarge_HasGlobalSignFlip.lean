@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0b.hex_71.Def_QPACLarge_HasGlobalSignFlip
 -- name    : QPACLarge_HasGlobalSignFlip
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:05:09.793416+00:00
 -- url     : https://prove2.me/theorems/0b71acee-de77-4816-98a9-87b821410955
 -- title:

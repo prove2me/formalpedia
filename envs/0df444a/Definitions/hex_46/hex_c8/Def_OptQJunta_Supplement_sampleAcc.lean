@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_46.hex_c8.Def_OptQJunta_Supplement_sampleAcc
 -- name    : OptQJunta_Supplement_sampleAcc
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T00:11:51.451263+00:00
 -- url     : https://prove2.me/theorems/46c8585b-2748-4c3c-8fa6-d521cfcab16e
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_82.hex_6a.Thm_DimFreeShadow_corollary_5_7
 -- name    : DimFreeShadow.corollary_5_7
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:03:07.817137+00:00
 -- url     : https://prove2.me/theorems/826afffa-acc5-4590-b5c2-810cec603c6d
 -- title:

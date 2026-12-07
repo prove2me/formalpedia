@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_09.hex_4b.Def_PolyEulerFlow_IsCycleConstants
 -- name    : PolyEulerFlow_IsCycleConstants
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T07:21:25.397479+00:00
 -- url     : https://prove2.me/theorems/094b6a8d-f242-4b6d-9418-ff3ce0bd1641
 -- title:

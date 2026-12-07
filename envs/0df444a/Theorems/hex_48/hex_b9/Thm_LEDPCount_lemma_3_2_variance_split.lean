@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_48.hex_b9.Thm_LEDPCount_lemma_3_2_variance_split
 -- name    : LEDPCount.lemma_3_2_variance_split
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T04:07:56.087031+00:00
 -- url     : https://prove2.me/theorems/48b962d8-b8b8-45f7-9d93-b9484f944ede
 -- title:

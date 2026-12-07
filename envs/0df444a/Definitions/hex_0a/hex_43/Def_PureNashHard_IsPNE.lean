@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0a.hex_43.Def_PureNashHard_IsPNE
 -- name    : PureNashHard_IsPNE
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:37:58.244525+00:00
 -- url     : https://prove2.me/theorems/0a4363a0-81a1-4a8d-80df-e6422d4fd90b
 -- title:

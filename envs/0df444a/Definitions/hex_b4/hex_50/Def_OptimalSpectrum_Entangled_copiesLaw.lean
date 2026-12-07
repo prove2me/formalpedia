@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b4.hex_50.Def_OptimalSpectrum_Entangled_copiesLaw
 -- name    : OptimalSpectrum_Entangled_copiesLaw
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T07:18:23.400299+00:00
 -- url     : https://prove2.me/theorems/b4505979-1db4-46be-bb55-ca5728c563b1
 -- title:

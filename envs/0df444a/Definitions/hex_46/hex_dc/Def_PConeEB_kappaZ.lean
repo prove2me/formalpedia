@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_46.hex_dc.Def_PConeEB_kappaZ
 -- name    : PConeEB_kappaZ
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:32:49.796285+00:00
 -- url     : https://prove2.me/theorems/46dc836c-5f94-4b3a-a46b-093a970b49b2
 -- title:

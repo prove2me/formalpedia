@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_04.hex_74.Def_StabTestMem_cliffordGroup
 -- name    : StabTestMem_cliffordGroup
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T09:09:24.469262+00:00
 -- url     : https://prove2.me/theorems/04740b78-3682-4b72-b1c1-8c9d80adb705
 -- title:

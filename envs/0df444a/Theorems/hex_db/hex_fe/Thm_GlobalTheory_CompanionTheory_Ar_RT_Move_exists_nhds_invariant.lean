@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_fe.Thm_GlobalTheory_CompanionTheory_Ar_RT_Move_exists_nhds_invariant
 -- name    : GlobalTheory.CompanionTheory.Ar.RT.Move.exists_nhds_invariant
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:25:45.112479+00:00
 -- url     : https://prove2.me/theorems/dbfed788-f6d2-5523-8c39-52e66d3ded8b

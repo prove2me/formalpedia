@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_fa.hex_8f.Thm_DimFreeShadow_Supplement_theorem_3_1
 -- name    : DimFreeShadow.Supplement.theorem_3_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T07:01:11.565784+00:00
 -- url     : https://prove2.me/theorems/fa8f38c4-0501-4d99-98e0-4cc4b6351aaa
 -- title:

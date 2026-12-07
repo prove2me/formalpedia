@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_59.hex_51.Thm_ParriloTheta_eq_2_3
 -- name    : ParriloTheta.eq_2_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:28:59.931631+00:00
 -- url     : https://prove2.me/theorems/59511db7-65c9-4f10-8498-85cf5ccb6c60
 -- title:

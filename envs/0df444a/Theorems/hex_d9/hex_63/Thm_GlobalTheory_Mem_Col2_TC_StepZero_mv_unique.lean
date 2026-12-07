@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_63.Thm_GlobalTheory_Mem_Col2_TC_StepZero_mv_unique
 -- name    : GlobalTheory.Mem.Col2.TC.StepZero.mv_unique
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:44:13.043754+00:00
 -- url     : https://prove2.me/theorems/d96321cc-82ad-5a8a-93f1-d4a9c16f4988

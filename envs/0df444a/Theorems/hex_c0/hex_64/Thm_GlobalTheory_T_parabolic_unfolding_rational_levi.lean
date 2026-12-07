@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_64.Thm_GlobalTheory_T_parabolic_unfolding_rational_levi
 -- name    : GlobalTheory.T.parabolic_unfolding_rational_levi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T04:56:43.640485+00:00
 -- url     : https://prove2.me/theorems/c0646f27-13fd-57ed-96fb-5102511244fc

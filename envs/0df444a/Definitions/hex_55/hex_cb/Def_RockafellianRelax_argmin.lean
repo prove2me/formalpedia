@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_55.hex_cb.Def_RockafellianRelax_argmin
 -- name    : RockafellianRelax_argmin
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:36:22.287932+00:00
 -- url     : https://prove2.me/theorems/55cb2ebd-834e-4404-83c6-52cd0e37f4d7
 -- title:

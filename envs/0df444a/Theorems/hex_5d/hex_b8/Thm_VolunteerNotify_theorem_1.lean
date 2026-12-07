@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_5d.hex_b8.Thm_VolunteerNotify_theorem_1
 -- name    : VolunteerNotify.theorem_1
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T05:39:45.466968+00:00
 -- url     : https://prove2.me/theorems/5db84ded-85b3-468d-a5f1-269f968e3017
 -- title:

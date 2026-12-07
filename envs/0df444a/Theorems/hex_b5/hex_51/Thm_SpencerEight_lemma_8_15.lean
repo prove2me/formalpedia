@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_b5.hex_51.Thm_SpencerEight_lemma_8_15
 -- name    : SpencerEight.lemma_8_15
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T11:13:03.899365+00:00
 -- url     : https://prove2.me/theorems/b5513c81-edfa-41f1-9566-efe3b57eaa25
 -- title:

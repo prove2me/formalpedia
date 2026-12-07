@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5f.hex_88.Def_RankRobustAssort_Supplement_revPast
 -- name    : RankRobustAssort_Supplement_revPast
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-27T03:30:49.325895+00:00
 -- url     : https://prove2.me/theorems/5f88f96e-169e-50e5-9467-b7e3064f8cc9
 -- title:

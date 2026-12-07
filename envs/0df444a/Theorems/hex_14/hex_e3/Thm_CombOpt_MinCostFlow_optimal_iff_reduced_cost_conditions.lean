@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_14.hex_e3.Thm_CombOpt_MinCostFlow_optimal_iff_reduced_cost_conditions
 -- name    : CombOpt.MinCostFlow.optimal_iff_reduced_cost_conditions
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:03:32.413181+00:00
 -- url     : https://prove2.me/theorems/14e3c687-70c5-4f17-aaca-75ef2b7c6617
 -- title:

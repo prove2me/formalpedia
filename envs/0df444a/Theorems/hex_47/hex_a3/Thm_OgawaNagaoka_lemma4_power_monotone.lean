@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_47.hex_a3.Thm_OgawaNagaoka_lemma4_power_monotone
 -- name    : OgawaNagaoka.lemma4_power_monotone
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T15:23:23.711385+00:00
 -- url     : https://prove2.me/theorems/47a319a5-34fc-421b-b4fb-acb2406a79c3
 -- title:

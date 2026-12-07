@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_34.hex_a6.Def_ProphetBipartite_IsOrder
 -- name    : ProphetBipartite_IsOrder
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:49:17.160663+00:00
 -- url     : https://prove2.me/theorems/34a695f5-2bb3-40a9-89d1-25a3ef26588c
 -- title:

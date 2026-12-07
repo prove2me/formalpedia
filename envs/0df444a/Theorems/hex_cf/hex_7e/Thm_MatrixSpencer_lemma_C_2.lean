@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_cf.hex_7e.Thm_MatrixSpencer_lemma_C_2
 -- name    : MatrixSpencer.lemma_C_2
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:41:02.841418+00:00
 -- url     : https://prove2.me/theorems/cf7e34d2-1974-4f72-a677-36550b8a7ed2
 -- title:

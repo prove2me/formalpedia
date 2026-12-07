@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0c.hex_4c.Def_SparseDisc_Supplement_IsSevenException
 -- name    : SparseDisc_Supplement_IsSevenException
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-17T03:06:29.279489+00:00
 -- url     : https://prove2.me/theorems/0c4c3efd-6e9c-42b0-aede-3865c11f389f
 -- title:

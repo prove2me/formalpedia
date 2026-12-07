@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_92.hex_5e.Def_SpiderDiameter_Spider
 -- name    : SpiderDiameter_Spider
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:36:56.750538+00:00
 -- url     : https://prove2.me/theorems/925e3399-bdf2-4c08-beb4-700e798d84b2
 -- title:

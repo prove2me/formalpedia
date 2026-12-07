@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e2.hex_01.Def_DIObliviousTransfer_SelectorBound
 -- name    : DIObliviousTransfer_SelectorBound
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-11T09:04:22.631014+00:00
 -- url     : https://prove2.me/theorems/e2015828-a689-47a7-81de-d4a5e0fc0e88
 -- title:

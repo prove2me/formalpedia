@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9f.hex_34.Def_LocalDOvS_SUS_lookStep
 -- name    : LocalDOvS_SUS_lookStep
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:26:34.107985+00:00
 -- url     : https://prove2.me/theorems/9f34c814-3938-4c32-94ca-eb377fc7683b
 -- title:

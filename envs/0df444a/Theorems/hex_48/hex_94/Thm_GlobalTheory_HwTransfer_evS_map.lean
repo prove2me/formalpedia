@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_94.Thm_GlobalTheory_HwTransfer_evS_map
 -- name    : GlobalTheory.HwTransfer.evS_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:38:11.978228+00:00
 -- url     : https://prove2.me/theorems/48944832-bdeb-5728-bfd3-afa0071c5936

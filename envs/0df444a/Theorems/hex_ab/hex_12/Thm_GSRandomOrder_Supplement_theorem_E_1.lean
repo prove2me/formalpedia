@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ab.hex_12.Thm_GSRandomOrder_Supplement_theorem_E_1
 -- name    : GSRandomOrder.Supplement.theorem_E_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T08:12:46.047808+00:00
 -- url     : https://prove2.me/theorems/ab1225e3-aa42-44f1-bafd-60e66191feb5
 -- title:

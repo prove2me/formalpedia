@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_75.hex_8c.Def_FasterPrimeEnum_Supplement_Delta
 -- name    : FasterPrimeEnum_Supplement_Delta
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T05:49:15.000551+00:00
 -- url     : https://prove2.me/theorems/758c1bc6-849c-417c-a0bd-deebe7e778c1
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_bd.hex_cd.Thm_ShadowBootstrap_lemma_5_11
 -- name    : ShadowBootstrap.lemma_5_11
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:25:55.721806+00:00
 -- url     : https://prove2.me/theorems/bdcd33fc-5458-4095-ae3a-faca2e0d7388
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_63.Thm_GlobalTheory_BSP_ResTilt_red_l
 -- name    : GlobalTheory.BSP.ResTilt.red_l
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:22:01.540147+00:00
 -- url     : https://prove2.me/theorems/24638811-6964-56f8-9ddd-514be3b1126a

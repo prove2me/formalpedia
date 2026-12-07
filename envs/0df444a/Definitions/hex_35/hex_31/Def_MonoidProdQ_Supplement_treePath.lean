@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_35.hex_31.Def_MonoidProdQ_Supplement_treePath
 -- name    : MonoidProdQ_Supplement_treePath
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T11:12:00.126965+00:00
 -- url     : https://prove2.me/theorems/353104c1-037e-4b82-b6de-bf348101a5a8
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_7f.hex_88.Thm_RobustBoolPCSP_bgs25_theorem_1_4
 -- name    : RobustBoolPCSP.bgs25_theorem_1_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:25:32.468445+00:00
 -- url     : https://prove2.me/theorems/7f881ea3-0002-43cd-8012-68656ce7641c
 -- title:

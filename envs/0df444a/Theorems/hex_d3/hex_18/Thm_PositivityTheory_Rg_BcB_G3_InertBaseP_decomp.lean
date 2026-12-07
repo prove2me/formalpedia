@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_18.Thm_PositivityTheory_Rg_BcB_G3_InertBaseP_decomp
 -- name    : PositivityTheory.Rg.BcB.G3.InertBaseP.decomp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:32:39.85566+00:00
 -- url     : https://prove2.me/theorems/d318207e-d36e-5bd6-a5eb-e047dbd9c9e3

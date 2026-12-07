@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e8.hex_db.Def_WiretapFeedback_IsAchievableRate
 -- name    : WiretapFeedback_IsAchievableRate
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T16:02:31.536091+00:00
 -- url     : https://prove2.me/theorems/e8db57f6-0c74-475b-8bd3-4194da70605e
 -- title:

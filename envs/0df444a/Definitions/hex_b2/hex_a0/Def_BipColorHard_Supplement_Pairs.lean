@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b2.hex_a0.Def_BipColorHard_Supplement_Pairs
 -- name    : BipColorHard_Supplement_Pairs
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T04:43:52.046689+00:00
 -- url     : https://prove2.me/theorems/b2a09da1-6a12-49c2-9e54-935fd8957e74
 -- title:

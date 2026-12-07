@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f3.hex_ac.Def_RobustMultiStop_dualMax
 -- name    : RobustMultiStop_dualMax
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:30:55.986252+00:00
 -- url     : https://prove2.me/theorems/f3ac71d8-4cbf-4490-825b-d2ce3dba89ef
 -- title:

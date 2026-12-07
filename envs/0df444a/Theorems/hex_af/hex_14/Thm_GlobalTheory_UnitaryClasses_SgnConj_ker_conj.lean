@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_14.Thm_GlobalTheory_UnitaryClasses_SgnConj_ker_conj
 -- name    : GlobalTheory.UnitaryClasses.SgnConj.ker_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:20:10.690516+00:00
 -- url     : https://prove2.me/theorems/af146e1c-7e81-5b2e-97e0-af5ee844bdb2

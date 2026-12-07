@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_43.Thm_GlobalTheory_CompanionTheory_Shuffle2_isSubquotient_jac_drop
 -- name    : GlobalTheory.CompanionTheory.Shuffle2.isSubquotient_jac_drop
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:25:26.71997+00:00
 -- url     : https://prove2.me/theorems/5d43cc2a-8b9e-555b-b82d-6b23ee13dd67

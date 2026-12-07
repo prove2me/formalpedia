@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_bb.Thm_PositivityTheory_SiegelWeilFormula_Act_C6_parabolic_conj_weyl_crossing
 -- name    : PositivityTheory.SiegelWeilFormula.Act.C6.parabolic_conj_weyl_crossing
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T03:42:52.291086+00:00
 -- url     : https://prove2.me/theorems/f7bb08a4-2745-5439-b526-db709d30c1b5

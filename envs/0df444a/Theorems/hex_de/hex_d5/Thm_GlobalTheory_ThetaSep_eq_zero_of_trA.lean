@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_d5.Thm_GlobalTheory_ThetaSep_eq_zero_of_trA
 -- name    : GlobalTheory.ThetaSep.eq_zero_of_trA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:16:15.08258+00:00
 -- url     : https://prove2.me/theorems/ded5f5b8-176d-53f0-a600-6ff2da2c116a

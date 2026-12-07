@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_9e.Thm_GlobalTheory_DblEval_ConjLoc_conj_pure
 -- name    : GlobalTheory.DblEval.ConjLoc.conj_pure
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:29:42.410046+00:00
 -- url     : https://prove2.me/theorems/7a9e32b7-8e1b-58b5-af48-79742640ca4a

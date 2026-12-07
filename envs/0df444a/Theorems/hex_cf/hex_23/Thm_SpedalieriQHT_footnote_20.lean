@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_cf.hex_23.Thm_SpedalieriQHT_footnote_20
 -- name    : SpedalieriQHT.footnote_20
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:49:37.515866+00:00
 -- url     : https://prove2.me/theorems/cf231a45-7581-4f5d-8080-ffe0c870bb9f
 -- title:

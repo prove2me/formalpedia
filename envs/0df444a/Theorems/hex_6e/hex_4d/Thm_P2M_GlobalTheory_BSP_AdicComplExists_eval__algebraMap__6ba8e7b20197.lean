@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_4d.Thm_P2M_GlobalTheory_BSP_AdicComplExists_eval__algebraMap__6ba8e7b20197
 -- name    : P2M_GlobalTheory_BSP_AdicComplExists_eval__algebraMap__6ba8e7b20197
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:26:14.480581+00:00
 -- url     : https://prove2.me/theorems/6e4dd52f-ec06-56e3-a429-02493a942be0

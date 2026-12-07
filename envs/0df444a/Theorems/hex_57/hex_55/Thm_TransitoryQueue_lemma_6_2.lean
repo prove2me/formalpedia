@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_57.hex_55.Thm_TransitoryQueue_lemma_6_2
 -- name    : TransitoryQueue.lemma_6_2
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:01:25.186137+00:00
 -- url     : https://prove2.me/theorems/575538cc-ed66-42c6-bce6-8fa93f22ad0e
 -- title:

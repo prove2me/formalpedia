@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_8b.hex_fa.Def_BiasVarianceMinimax_riskRatio
 -- name    : BiasVarianceMinimax_riskRatio
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:31:46.175252+00:00
 -- url     : https://prove2.me/theorems/8bfa9985-3b09-4e56-adbd-72cc961c5c39
 -- title:

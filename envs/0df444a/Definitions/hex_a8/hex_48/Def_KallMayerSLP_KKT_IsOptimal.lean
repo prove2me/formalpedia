@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a8.hex_48.Def_KallMayerSLP_KKT_IsOptimal
 -- name    : KallMayerSLP_KKT_IsOptimal
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:09:25.606982+00:00
 -- url     : https://prove2.me/theorems/a8484352-564e-47ea-9b53-eed7b3840564
 -- title:

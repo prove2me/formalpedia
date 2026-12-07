@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3b.hex_85.Def_LindbladStructLearn_alg1Sample
 -- name    : LindbladStructLearn_alg1Sample
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T21:56:50.256143+00:00
 -- url     : https://prove2.me/theorems/3b85b3ac-5bff-4a13-b7d6-8cec37f130d3
 -- title:

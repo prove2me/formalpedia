@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c9.hex_29.Thm_GnpColoring_theorem_5_3
 -- name    : GnpColoring.theorem_5_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:35:14.298234+00:00
 -- url     : https://prove2.me/theorems/c92936ef-9315-4e6b-ad29-43d6c83a021e
 -- title:

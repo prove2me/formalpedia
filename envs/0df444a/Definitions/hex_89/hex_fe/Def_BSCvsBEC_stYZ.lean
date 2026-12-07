@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_89.hex_fe.Def_BSCvsBEC_stYZ
 -- name    : BSCvsBEC_stYZ
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T08:34:30.060252+00:00
 -- url     : https://prove2.me/theorems/89fe9bcf-4a17-4db8-a8bd-a06a9926652a
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c0.hex_25.Def_RandomRateMSQ_IsModel
 -- name    : RandomRateMSQ_IsModel
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T08:26:32.099145+00:00
 -- url     : https://prove2.me/theorems/c0257240-8e68-436c-a129-a17baff7b33c
 -- title:

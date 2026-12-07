@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_91.hex_76.Thm_WagerFairDiv_theorem_3
 -- name    : WagerFairDiv.theorem_3
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:15:49.711081+00:00
 -- url     : https://prove2.me/theorems/91762e0f-03a0-43f8-b07b-290c8278d5c2
 -- title:

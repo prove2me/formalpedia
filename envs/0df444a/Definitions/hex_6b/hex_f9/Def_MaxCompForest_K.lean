@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_6b.hex_f9.Def_MaxCompForest_K
 -- name    : MaxCompForest_K
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T06:34:30.475468+00:00
 -- url     : https://prove2.me/theorems/6bf94fa4-41de-478d-a077-b4430bdd19be
 -- title:

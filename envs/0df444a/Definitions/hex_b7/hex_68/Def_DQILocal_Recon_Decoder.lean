@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b7.hex_68.Def_DQILocal_Recon_Decoder
 -- name    : DQILocal_Recon_Decoder
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T04:06:16.761841+00:00
 -- url     : https://prove2.me/theorems/b768b4b5-4a64-41e6-acec-92b6367e7b29
 -- title:

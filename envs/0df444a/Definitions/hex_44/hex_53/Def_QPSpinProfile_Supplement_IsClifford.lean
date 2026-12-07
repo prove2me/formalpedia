@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_44.hex_53.Def_QPSpinProfile_Supplement_IsClifford
 -- name    : QPSpinProfile_Supplement_IsClifford
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T19:31:41.66606+00:00
 -- url     : https://prove2.me/theorems/4453c22f-065f-486c-aaf0-7254a673466c
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_b9.hex_8f.Thm_PCLAssort_lemma_6_ip_equivalence
 -- name    : PCLAssort.lemma_6_ip_equivalence
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:22:01.649272+00:00
 -- url     : https://prove2.me/theorems/b98fcea3-6c41-4e47-bb55-fe4d25d8ed74
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_2a.hex_33.Thm_DynSort_Supplement_theorem_39
 -- name    : DynSort.Supplement.theorem_39
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T23:42:11.720313+00:00
 -- url     : https://prove2.me/theorems/2a335b08-d937-497e-aa85-6497b7fb9990
 -- title:

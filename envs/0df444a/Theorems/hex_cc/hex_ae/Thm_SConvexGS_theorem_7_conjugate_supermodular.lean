@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_cc.hex_ae.Thm_SConvexGS_theorem_7_conjugate_supermodular
 -- name    : SConvexGS.theorem_7_conjugate_supermodular
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T13:29:02.915814+00:00
 -- url     : https://prove2.me/theorems/ccae30a7-cce4-43ff-a8c0-8c4c54ca417e
 -- title:

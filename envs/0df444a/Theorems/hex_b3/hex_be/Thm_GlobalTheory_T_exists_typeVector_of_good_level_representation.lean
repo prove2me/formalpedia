@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_be.Thm_GlobalTheory_T_exists_typeVector_of_good_level_representation
 -- name    : GlobalTheory.T.exists_typeVector_of_good_level_representation
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T07:24:37.693109+00:00
 -- url     : https://prove2.me/theorems/b3be94be-1a6a-5af2-8ebf-9b7f9a7de912

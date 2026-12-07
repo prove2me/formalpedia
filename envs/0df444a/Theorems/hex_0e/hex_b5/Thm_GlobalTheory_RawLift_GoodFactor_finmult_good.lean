@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_b5.Thm_GlobalTheory_RawLift_GoodFactor_finmult_good
 -- name    : GlobalTheory.RawLift.GoodFactor.finmult_good
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T05:00:16.97506+00:00
 -- url     : https://prove2.me/theorems/0eb5fbd4-3b41-5cab-be71-242b4ce30468

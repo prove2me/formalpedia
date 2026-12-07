@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a6.hex_41.Def_TriFormQ_weight
 -- name    : TriFormQ_weight
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T21:46:56.957603+00:00
 -- url     : https://prove2.me/theorems/a641f72a-e645-49cd-8454-0079be982bfb
 -- title:

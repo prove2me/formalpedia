@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5c.hex_4e.Def_ConstrSOSP_gridColour
 -- name    : ConstrSOSP_gridColour
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T21:03:05.184513+00:00
 -- url     : https://prove2.me/theorems/5c4ece75-46fd-4cd5-8ef8-7a35593cb479
 -- title:

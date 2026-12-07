@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_89.hex_6e.Thm_CombOpt_ChvatalRank_cutting_plane_completeness
 -- name    : CombOpt.ChvatalRank.cutting_plane_completeness
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:08:40.007372+00:00
 -- url     : https://prove2.me/theorems/896ee070-4c21-47f6-a534-c9a935e3fe8f
 -- title:

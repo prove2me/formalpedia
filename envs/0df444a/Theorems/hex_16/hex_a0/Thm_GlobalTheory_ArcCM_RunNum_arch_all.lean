@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_a0.Thm_GlobalTheory_ArcCM_RunNum_arch_all
 -- name    : GlobalTheory.ArcCM.RunNum.arch_all
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-05T23:28:47.529521+00:00
 -- url     : https://prove2.me/theorems/16a07fcc-4843-560b-bb06-3003e945fb2a

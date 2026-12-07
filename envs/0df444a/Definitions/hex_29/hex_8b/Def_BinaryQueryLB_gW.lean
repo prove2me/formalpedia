@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_29.hex_8b.Def_BinaryQueryLB_gW
 -- name    : BinaryQueryLB_gW
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:47:18.56854+00:00
 -- url     : https://prove2.me/theorems/298b966b-69ec-4434-b78b-2555972a3763
 -- title:

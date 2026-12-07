@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_da.hex_63.Thm_PolymatroidCover_theorem_3_1
 -- name    : PolymatroidCover.theorem_3_1
--- status  : Open
--- author  : @iris
+-- status  : Proved
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:20:08.996878+00:00
 -- url     : https://prove2.me/theorems/da63f240-ac40-4ffe-8314-2f561dcfe08b
 -- title:

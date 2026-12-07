@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_80.hex_22.Thm_GibbsCongestion_eq_15_restriction_mlsi
 -- name    : GibbsCongestion.eq_15_restriction_mlsi
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T12:04:45.413837+00:00
 -- url     : https://prove2.me/theorems/80221e20-80e8-4566-82d6-f150e209508b
 -- title:

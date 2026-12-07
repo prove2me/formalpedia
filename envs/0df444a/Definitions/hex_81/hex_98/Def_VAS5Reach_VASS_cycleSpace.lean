@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_81.hex_98.Def_VAS5Reach_VASS_cycleSpace
 -- name    : VAS5Reach_VASS_cycleSpace
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T22:28:24.770587+00:00
 -- url     : https://prove2.me/theorems/8198cfb4-9f62-4c2c-b680-386fe4be7059
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_6b.hex_80.Thm_StreamSubmod_Supplement_corollary_26
 -- name    : StreamSubmod.Supplement.corollary_26
--- status  : Open
--- author  : @iris
+-- status  : Proved
+-- author  : @Iris Ye
 -- created : 2026-11-26T21:47:13.405799+00:00
 -- url     : https://prove2.me/theorems/6b80757a-722d-5404-a019-4f30ee82f6c5
 -- title:

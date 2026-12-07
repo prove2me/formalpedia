@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ca.hex_dc.Thm_PolySampIso_lemma_2
 -- name    : PolySampIso.lemma_2
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:28:07.60829+00:00
 -- url     : https://prove2.me/theorems/cadc760d-7ff3-400a-bb0e-85fdb978c00e
 -- title:

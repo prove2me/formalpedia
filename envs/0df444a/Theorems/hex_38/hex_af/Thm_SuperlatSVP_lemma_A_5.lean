@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_38.hex_af.Thm_SuperlatSVP_lemma_A_5
 -- name    : SuperlatSVP.lemma_A_5
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T21:45:19.517174+00:00
 -- url     : https://prove2.me/theorems/38af9062-a610-4e5f-998b-f5b107498a45
 -- title:

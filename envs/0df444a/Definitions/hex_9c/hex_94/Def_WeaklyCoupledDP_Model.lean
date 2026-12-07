@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9c.hex_94.Def_WeaklyCoupledDP_Model
 -- name    : WeaklyCoupledDP_Model
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:12:13.021387+00:00
 -- url     : https://prove2.me/theorems/9c94e054-da55-47e1-ac5d-b53c6b4799aa
 -- title:

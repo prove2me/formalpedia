@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_fb.hex_b5.Def_RandOrderCSP_poiLaw
 -- name    : RandOrderCSP_poiLaw
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:07:14.880246+00:00
 -- url     : https://prove2.me/theorems/fbb50bc8-95da-4a14-9352-92486642cc56
 -- title:

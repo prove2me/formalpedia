@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_58.Thm_GlobalTheory_ThK_PlaneVac_eq_glue_of
 -- name    : GlobalTheory.ThK.PlaneVac.eq_glue_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:12:16.876292+00:00
 -- url     : https://prove2.me/theorems/e1580339-9ac7-5103-a160-c6663d054f6e

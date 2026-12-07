@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_f6.hex_6a.Thm_PlantedIQP_Supplement_theorem_53
 -- name    : PlantedIQP.Supplement.theorem_53
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T01:05:37.826355+00:00
 -- url     : https://prove2.me/theorems/f66ae8a7-b3a2-46c5-9414-b8d353b87477
 -- title:

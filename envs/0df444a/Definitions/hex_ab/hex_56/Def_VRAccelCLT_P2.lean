@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ab.hex_56.Def_VRAccelCLT_P2
 -- name    : VRAccelCLT_P2
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:21:11.234987+00:00
 -- url     : https://prove2.me/theorems/ab56b60f-e39e-495c-928d-d3ece04ffb1b
 -- title:

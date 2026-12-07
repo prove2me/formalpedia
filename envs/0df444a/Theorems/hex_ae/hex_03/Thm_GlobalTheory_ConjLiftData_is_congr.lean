@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_03.Thm_GlobalTheory_ConjLiftData_is_congr
 -- name    : GlobalTheory.ConjLiftData.is_congr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:29:35.388477+00:00
 -- url     : https://prove2.me/theorems/ae03b4d0-7372-504c-b947-1b3acc7b7d16

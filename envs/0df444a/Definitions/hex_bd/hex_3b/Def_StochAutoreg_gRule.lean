@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_bd.hex_3b.Def_StochAutoreg_gRule
 -- name    : StochAutoreg_gRule
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:14:43.671561+00:00
 -- url     : https://prove2.me/theorems/bd3be95d-8c7d-4542-bef5-84029e5ffe32
 -- title:

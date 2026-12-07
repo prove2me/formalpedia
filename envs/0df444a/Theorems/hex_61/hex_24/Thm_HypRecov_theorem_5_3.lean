@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_61.hex_24.Thm_HypRecov_theorem_5_3
 -- name    : HypRecov.theorem_5_3
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T16:38:54.821801+00:00
 -- url     : https://prove2.me/theorems/61241703-a3cf-49e5-8193-0cb566665a51
 -- title:

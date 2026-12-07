@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5e.hex_f9.Def_SepCostShare_Protocol
 -- name    : SepCostShare_Protocol
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:24:46.761893+00:00
 -- url     : https://prove2.me/theorems/5ef9e6c9-f2cb-4bbf-b03b-31c9725db93b
 -- title:

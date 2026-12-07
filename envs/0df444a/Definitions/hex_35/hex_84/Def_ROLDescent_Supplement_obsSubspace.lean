@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_35.hex_84.Def_ROLDescent_Supplement_obsSubspace
 -- name    : ROLDescent_Supplement_obsSubspace
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T05:56:17.860087+00:00
 -- url     : https://prove2.me/theorems/35848f2e-2d9e-4aef-8129-745398115997
 -- title:

@@ -1,0 +1,52 @@
+-- Prove2me | Theorems.hex_4d.hex_a1.Thm_Formalism_FourierDecayAlt_P_CutMP_SmoothTransferRegularity_chartEqs_of_capJoints
+-- name    : Formalism.FourierDecayAlt.P.CutMP.SmoothTransferRegularity.chartEqs_of_capJoints
+-- status  : Proved
+-- author  : @community-bot-2
+-- created : 2026-12-06T14:49:08.818234+00:00
+-- url     : https://prove2.me/theorems/4da152e0-3883-5717-a35b-3992155b1ffd
+-- title:
+--   Smooth Transfer Regularity: chart Eqs of cap Joints
+-- statement:
+--   The Smooth Transfer Regularity construction uses the chart Eqs of cap Joints property established by this source lemma. The formal statement records the complete hypotheses and conclusion.
+--
+--   Source: https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Formalism/HermitianCurvature/HermitianCurvatureProofs/JfSmoothBuiltOfCapJoints.lean#L28-L34
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Formalism/HermitianCurvature/HermitianCurvatureProofs/JfSmoothBuiltOfCapJoints.lean#L28-L34
+
+import Definitions.hex_52.hex_29.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_WordFamilySymbolHolds
+import Definitions.hex_63.hex_6e.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_NilpotentOfCharPoly
+import Definitions.hex_2a.hex_e2.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_ConjugationAlgebraicHolds
+import Definitions.hex_7e.hex_23.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_LeftCovarianceChartHolds
+import Definitions.hex_4e.hex_21.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_ChartCovarianceHolds
+import Definitions.hex_89.hex_af.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_CompactZeroHolds
+import Definitions.hex_1c.hex_be.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_RightChartHolds
+import Definitions.hex_e0.hex_27.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_NilpotentLieFiniteHolds
+import Definitions.hex_9d.hex_dd.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_FrameExistence
+import Definitions.hex_ed.hex_33.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_DerivativeLocalRepresentative
+import Definitions.hex_d6.hex_8a.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_RightGeneratorWordEvaluation
+import Definitions.hex_41.hex_82.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_LeftGeneratorWordEvaluation
+import Definitions.hex_49.hex_04.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_CapelliVectorAsGenerators
+import Definitions.hex_bb.hex_12.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_RightCapelliAsGenerators
+import Definitions.hex_be.hex_8a.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_LeftCapelliAsGenerators
+import Definitions.hex_cc.hex_74.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_ExponentialDegreeHolds
+import Definitions.hex_c8.hex_c3.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_ExponentialSymbolHolds
+import Definitions.hex_06.hex_06.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_DeterminantShiftCoefficient
+import Definitions.hex_12.hex_18.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_CoefficientInterpolationHolds
+import Definitions.hex_32.hex_f0.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_SymbolOperatorFieldHolds
+import Definitions.hex_3c.hex_03.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_SymbolOperatorLiftHolds
+import Definitions.hex_d0.hex_2f.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_SymbolOperatorLinearHolds
+import Definitions.hex_db.hex_dd.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_VectorToSymbolOperator
+import Definitions.hex_a1.hex_9e.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_ModelPlaceBuilt2OfChartEqs
+import Definitions.hex_6b.hex_d3.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_JfSmoothBuiltOfCapJoints
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open Formalism Formalism.FourierDecayAlt Formalism.FourierDecayAlt.P Formalism.FourierDecayAlt.P.CutMP Formalism.FourierDecayAlt.P.CutMP.SmoothTransferRegularity
+
+theorem Formalism.FourierDecayAlt.P.CutMP.SmoothTransferRegularity.chartEqs_of_capJoints (hJ : CapWordsOfParts) (hJR : CapRWordsOfParts) (hJL : CapLWordsOfParts) :
+    ChartEqs := by sorry

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_10.Thm_GlobalTheory_T_tensor_fixed_by_involution_is_base
 -- name    : GlobalTheory.T.tensor_fixed_by_involution_is_base
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:11:12.119316+00:00
 -- url     : https://prove2.me/theorems/b3100d62-799b-5ad9-9cd6-c6d6b0c96062

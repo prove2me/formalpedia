@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_f7.hex_85.Thm_JinMaoSubsetSum_lemma_9_3_shell_volume
 -- name    : JinMaoSubsetSum.lemma_9_3_shell_volume
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T10:39:10.680042+00:00
 -- url     : https://prove2.me/theorems/f785f90a-61ec-4cc1-9de9-7c026b756906
 -- title:

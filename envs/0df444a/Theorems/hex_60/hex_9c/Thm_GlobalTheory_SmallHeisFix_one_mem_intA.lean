@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_9c.Thm_GlobalTheory_SmallHeisFix_one_mem_intA
 -- name    : GlobalTheory.SmallHeisFix.one_mem_intA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:53:44.897955+00:00
 -- url     : https://prove2.me/theorems/609c74f4-f37f-56be-93e1-f91a49dcd141

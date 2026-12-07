@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b4.hex_86.Def_NonlinearPriority_piBar
 -- name    : NonlinearPriority_piBar
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:22:01.181163+00:00
 -- url     : https://prove2.me/theorems/b486499c-e301-46ee-9b7c-da7684170383
 -- title:

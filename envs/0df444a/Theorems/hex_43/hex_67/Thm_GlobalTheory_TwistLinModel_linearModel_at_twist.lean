@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_67.Thm_GlobalTheory_TwistLinModel_linearModel_at_twist
 -- name    : GlobalTheory.TwistLinModel.linearModel_at_twist
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T04:39:03.463316+00:00
 -- url     : https://prove2.me/theorems/4367695d-ff0e-5d17-a3bc-96a9785f4af4

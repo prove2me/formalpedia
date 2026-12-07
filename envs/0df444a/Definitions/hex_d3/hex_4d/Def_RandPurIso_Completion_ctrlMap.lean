@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d3.hex_4d.Def_RandPurIso_Completion_ctrlMap
 -- name    : RandPurIso_Completion_ctrlMap
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:26:15.154744+00:00
 -- url     : https://prove2.me/theorems/d34d8de6-9aff-463e-860e-dc75bbb89b5d
 -- title:

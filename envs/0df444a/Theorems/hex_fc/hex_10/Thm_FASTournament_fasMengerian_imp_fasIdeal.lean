@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_fc.hex_10.Thm_FASTournament_fasMengerian_imp_fasIdeal
 -- name    : FASTournament.fasMengerian_imp_fasIdeal
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:34:57.243577+00:00
 -- url     : https://prove2.me/theorems/fc109e2c-1398-4656-a9eb-6959c2d5a757
 -- title:

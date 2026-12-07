@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_58.hex_a6.Def_OWFLocalDesc_Supplement_estFail
 -- name    : OWFLocalDesc_Supplement_estFail
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T12:42:19.143208+00:00
 -- url     : https://prove2.me/theorems/58a60328-73af-4309-87be-9bb7c3c45197
 -- title:

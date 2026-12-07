@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7f.hex_fa.Def_SingleInteraction_Supplement_Linalg
 -- name    : SingleInteraction_Supplement_Linalg
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T06:00:40.593311+00:00
 -- url     : https://prove2.me/theorems/7ffa5c62-d6a3-4ed1-a943-b8f220b58420
 -- title:

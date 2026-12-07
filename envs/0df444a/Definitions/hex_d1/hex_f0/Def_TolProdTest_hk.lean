@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d1.hex_f0.Def_TolProdTest_hk
 -- name    : TolProdTest_hk
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T03:25:46.284654+00:00
 -- url     : https://prove2.me/theorems/d1f0fd0c-5431-4bc1-b9f1-eb1a27165868
 -- title:

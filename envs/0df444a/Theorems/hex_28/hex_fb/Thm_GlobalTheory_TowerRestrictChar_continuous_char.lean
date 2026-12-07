@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_fb.Thm_GlobalTheory_TowerRestrictChar_continuous_char
 -- name    : GlobalTheory.TowerRestrictChar.continuous_char
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:20:50.611822+00:00
 -- url     : https://prove2.me/theorems/28fb2a4e-0b28-54a2-aae9-80d2abea3f76

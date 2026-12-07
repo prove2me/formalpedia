@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_b2.hex_18.Thm_LowDimMeanEst_theorem_6
 -- name    : LowDimMeanEst.theorem_6
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T04:59:51.923191+00:00
 -- url     : https://prove2.me/theorems/b218a14b-a704-4357-b5ba-4b7d92baa959
 -- title:

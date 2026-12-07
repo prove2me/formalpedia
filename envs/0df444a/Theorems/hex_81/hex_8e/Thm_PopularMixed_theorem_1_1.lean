@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_81.hex_8e.Thm_PopularMixed_theorem_1_1
 -- name    : PopularMixed.theorem_1_1
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T18:54:19.318807+00:00
 -- url     : https://prove2.me/theorems/818ee25c-c712-48a6-a878-bf268e9acdc0
 -- title:

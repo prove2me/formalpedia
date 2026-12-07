@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_30.hex_e7.Def_TorchFire_OSS_Theta
 -- name    : TorchFire_OSS_Theta
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-11T08:35:15.378518+00:00
 -- url     : https://prove2.me/theorems/30e766fa-38b5-427f-ad74-7fb1c3d11859
 -- title:

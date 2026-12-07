@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_8f.Thm_GlobalTheory_T_adelicSchwartz_fixed_by_small_heisenberg_lattice
 -- name    : GlobalTheory.T.adelicSchwartz_fixed_by_small_heisenberg_lattice
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T05:51:07.170827+00:00
 -- url     : https://prove2.me/theorems/fe8f1d8b-a9ac-50ac-82bb-1af81defe8d1

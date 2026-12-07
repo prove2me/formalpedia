@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_7b.Thm_GlobalTheory_T_marking_conjugate_component_adelic
 -- name    : GlobalTheory.T.marking_conjugate_component_adelic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T05:47:11.332701+00:00
 -- url     : https://prove2.me/theorems/c67b82b1-a01e-55d4-ace1-f1491dddb476

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_cc.Thm_GlobalTheory_MtRead_read_cell
 -- name    : GlobalTheory.MtRead.read_cell
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:48:10.493118+00:00
 -- url     : https://prove2.me/theorems/82cc20b1-b444-5581-bb4b-750380f2ac1a

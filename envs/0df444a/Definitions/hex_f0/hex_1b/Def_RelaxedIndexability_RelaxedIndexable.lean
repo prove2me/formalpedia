@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f0.hex_1b.Def_RelaxedIndexability_RelaxedIndexable
 -- name    : RelaxedIndexability_RelaxedIndexable
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:20:53.033329+00:00
 -- url     : https://prove2.me/theorems/f01b3105-f9c5-4aea-89cf-bd2793936236
 -- title:

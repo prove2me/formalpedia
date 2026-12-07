@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_0b.Thm_GlobalTheory_T_existsUnique_pureTensor_restrictedFamily
 -- name    : GlobalTheory.T.existsUnique_pureTensor_restrictedFamily
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T03:53:44.623368+00:00
 -- url     : https://prove2.me/theorems/f70b8e85-188c-5dfa-a9bb-e42175e4c1a9

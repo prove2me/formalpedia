@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_3f.Thm_PositivityTheory_AdelicQuotientData_cubicPeriodConstant_step
 -- name    : PositivityTheory.AdelicQuotientData.cubicPeriodConstant.step
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:31:01.156461+00:00
 -- url     : https://prove2.me/theorems/8e3fdd4f-a404-5d1f-bd65-ab5fcdd516f0

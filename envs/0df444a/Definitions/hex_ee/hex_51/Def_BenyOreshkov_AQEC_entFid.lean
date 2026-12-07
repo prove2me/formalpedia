@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ee.hex_51.Def_BenyOreshkov_AQEC_entFid
 -- name    : BenyOreshkov_AQEC_entFid
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T15:21:22.999043+00:00
 -- url     : https://prove2.me/theorems/ee510c19-13e1-4545-ab1c-f179a1ca1dcb
 -- title:

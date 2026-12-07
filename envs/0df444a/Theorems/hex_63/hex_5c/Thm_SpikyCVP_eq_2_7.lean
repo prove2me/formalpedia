@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_63.hex_5c.Thm_SpikyCVP_eq_2_7
 -- name    : SpikyCVP.eq_2_7
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T04:43:59.880158+00:00
 -- url     : https://prove2.me/theorems/635c8837-edb1-4676-b7a1-c29930958a2d
 -- title:

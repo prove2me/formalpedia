@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_0e.hex_7e.Thm_CFLOutliers_warm_start_bound
 -- name    : CFLOutliers.warm_start_bound
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:34:57.686497+00:00
 -- url     : https://prove2.me/theorems/0e7e0bbc-1045-4648-a148-4c77292de5e4
 -- title:

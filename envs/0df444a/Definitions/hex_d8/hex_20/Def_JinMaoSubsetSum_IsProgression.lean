@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d8.hex_20.Def_JinMaoSubsetSum_IsProgression
 -- name    : JinMaoSubsetSum_IsProgression
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T10:39:09.734343+00:00
 -- url     : https://prove2.me/theorems/d820a4e2-f08e-456a-a031-450741164b36
 -- title:

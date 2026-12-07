@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4c.hex_a8.Def_PCNonBool_pigeonSplit
 -- name    : PCNonBool_pigeonSplit
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T11:29:20.078245+00:00
 -- url     : https://prove2.me/theorems/4ca8d937-c936-4957-aa47-7eebec9b2a87
 -- title:

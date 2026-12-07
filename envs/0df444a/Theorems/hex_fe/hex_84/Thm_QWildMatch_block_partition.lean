@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_fe.hex_84.Thm_QWildMatch_block_partition
 -- name    : QWildMatch.block_partition
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T10:16:13.556067+00:00
 -- url     : https://prove2.me/theorems/fe849ae4-d8a6-494b-bfc3-5569c63615e5
 -- title:

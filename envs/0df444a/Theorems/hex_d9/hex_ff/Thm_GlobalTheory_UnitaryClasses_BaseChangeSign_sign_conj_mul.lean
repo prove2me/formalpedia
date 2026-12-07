@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_ff.Thm_GlobalTheory_UnitaryClasses_BaseChangeSign_sign_conj_mul
 -- name    : GlobalTheory.UnitaryClasses.BaseChangeSign.sign_conj_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:20:59.545779+00:00
 -- url     : https://prove2.me/theorems/d9ffcd2e-0786-5465-a176-16c5933cacf9

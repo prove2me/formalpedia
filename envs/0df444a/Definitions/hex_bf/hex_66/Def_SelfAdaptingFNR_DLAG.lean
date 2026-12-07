@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_bf.hex_66.Def_SelfAdaptingFNR_DLAG
 -- name    : SelfAdaptingFNR_DLAG
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T05:37:46.065782+00:00
 -- url     : https://prove2.me/theorems/bf66ae0b-8713-443f-9d96-900d14289771
 -- title:

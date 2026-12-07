@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_48.hex_a6.Def_MantriCVQ_QProver
 -- name    : MantriCVQ_QProver
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T11:10:56.233196+00:00
 -- url     : https://prove2.me/theorems/48a6778d-9d46-4fd9-8d4b-e56474c1688e
 -- title:

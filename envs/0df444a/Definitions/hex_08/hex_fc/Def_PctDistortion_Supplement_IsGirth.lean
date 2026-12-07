@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_08.hex_fc.Def_PctDistortion_Supplement_IsGirth
 -- name    : PctDistortion_Supplement_IsGirth
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T07:27:27.830459+00:00
 -- url     : https://prove2.me/theorems/08fc0c1e-125a-46d7-b3cd-87c20d74b262
 -- title:

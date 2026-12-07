@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_02.hex_38.Def_DiagLinesLDT_Strategy
 -- name    : DiagLinesLDT_Strategy
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:51:03.938767+00:00
 -- url     : https://prove2.me/theorems/02387091-36ad-4609-85ef-3762c4f5d36b
 -- title:

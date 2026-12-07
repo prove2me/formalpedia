@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_9a.Thm_GlobalTheory_T_existsUnique_archimedeanMatrix_adeleExtension_of_components
 -- name    : GlobalTheory.T.existsUnique_archimedeanMatrix_adeleExtension_of_components
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:24:17.129481+00:00
 -- url     : https://prove2.me/theorems/6e9a8e18-4bb9-56d6-9c25-834cd89d5b64

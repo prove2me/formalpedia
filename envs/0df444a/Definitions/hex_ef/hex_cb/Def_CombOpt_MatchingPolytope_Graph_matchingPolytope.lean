@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ef.hex_cb.Def_CombOpt_MatchingPolytope_Graph_matchingPolytope
 -- name    : CombOpt_MatchingPolytope_Graph_matchingPolytope
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:06:23.135961+00:00
 -- url     : https://prove2.me/theorems/efcbd6a7-ac1f-4d8c-8f9a-4fce2d1fa292
 -- title:

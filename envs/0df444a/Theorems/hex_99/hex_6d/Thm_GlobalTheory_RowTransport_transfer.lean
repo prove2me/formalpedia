@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_6d.Thm_GlobalTheory_RowTransport_transfer
 -- name    : GlobalTheory.RowTransport.transfer
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:58:51.15456+00:00
 -- url     : https://prove2.me/theorems/996d047b-7f35-51bf-b492-8153cd117328

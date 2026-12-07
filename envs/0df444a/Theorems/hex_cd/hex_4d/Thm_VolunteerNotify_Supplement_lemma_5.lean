@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_cd.hex_4d.Thm_VolunteerNotify_Supplement_lemma_5
 -- name    : VolunteerNotify.Supplement.lemma_5
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-26T22:25:52.274381+00:00
 -- url     : https://prove2.me/theorems/cd4df836-ee20-5925-8a5a-1034ada10bc5
 -- title:

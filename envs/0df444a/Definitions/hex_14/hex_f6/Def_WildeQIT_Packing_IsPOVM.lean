@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_14.hex_f6.Def_WildeQIT_Packing_IsPOVM
 -- name    : WildeQIT_Packing_IsPOVM
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T17:56:04.24865+00:00
 -- url     : https://prove2.me/theorems/14f60833-3eb4-4f12-8842-230b31c247da
 -- title:

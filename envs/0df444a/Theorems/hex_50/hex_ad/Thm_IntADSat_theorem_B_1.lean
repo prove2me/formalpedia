@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_50.hex_ad.Thm_IntADSat_theorem_B_1
 -- name    : IntADSat.theorem_B_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T12:53:28.392195+00:00
 -- url     : https://prove2.me/theorems/50ad5810-1479-4577-9569-172132d53d75
 -- title:

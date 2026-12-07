@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_27.hex_e3.Def_HybridXorLift_psi
 -- name    : HybridXorLift_psi
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T12:16:44.411684+00:00
 -- url     : https://prove2.me/theorems/27e3835d-e047-4c34-aa13-c03b07ce8b76
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c6.hex_f8.Def_StochMatchPoly_load
 -- name    : StochMatchPoly_load
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T07:14:05.853955+00:00
 -- url     : https://prove2.me/theorems/c6f8c603-fb86-42c7-841a-56ef3d33604a
 -- title:

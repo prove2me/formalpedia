@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4e.hex_fa.Def_FlexRigidity_IsVanishing
 -- name    : FlexRigidity_IsVanishing
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:14:57.56007+00:00
 -- url     : https://prove2.me/theorems/4efa95fd-12da-426f-ad90-ff77a93ae0c0
 -- title:

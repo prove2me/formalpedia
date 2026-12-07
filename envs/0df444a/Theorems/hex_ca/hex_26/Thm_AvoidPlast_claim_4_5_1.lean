@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ca.hex_26.Thm_AvoidPlast_claim_4_5_1
 -- name    : AvoidPlast.claim_4_5_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T06:38:23.741589+00:00
 -- url     : https://prove2.me/theorems/ca266533-dc60-4b1f-8b41-29ba9ac076be
 -- title:

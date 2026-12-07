@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_71.Thm_GlobalTheory_LeviHC_adj_frame_blockTri
 -- name    : GlobalTheory.LeviHC.adj_frame_blockTri
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T03:37:44.715371+00:00
 -- url     : https://prove2.me/theorems/227191e8-97e0-5119-a76d-d9b746a9bd1d

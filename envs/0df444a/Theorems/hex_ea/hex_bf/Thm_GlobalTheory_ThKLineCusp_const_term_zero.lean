@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_bf.Thm_GlobalTheory_ThKLineCusp_const_term_zero
 -- name    : GlobalTheory.ThKLineCusp.const_term_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:24:43.289303+00:00
 -- url     : https://prove2.me/theorems/eabf7fc4-3687-5ebf-a90f-473b47c907bd

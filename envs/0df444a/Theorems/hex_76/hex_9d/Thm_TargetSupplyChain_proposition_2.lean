@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_76.hex_9d.Thm_TargetSupplyChain_proposition_2
 -- name    : TargetSupplyChain.proposition_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T20:22:40.859992+00:00
 -- url     : https://prove2.me/theorems/769d4c18-8fef-4d23-b6b8-90b1be6f721f
 -- title:

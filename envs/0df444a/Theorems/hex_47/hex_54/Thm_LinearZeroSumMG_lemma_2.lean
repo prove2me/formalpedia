@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_47.hex_54.Thm_LinearZeroSumMG_lemma_2
 -- name    : LinearZeroSumMG.lemma_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:55:06.877423+00:00
 -- url     : https://prove2.me/theorems/47541177-9272-4a66-ac1f-b92bb2e0a200
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_02.hex_9e.Def_ModFormPIR_Supplement_Lattice
 -- name    : ModFormPIR_Supplement_Lattice
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T06:47:05.083628+00:00
 -- url     : https://prove2.me/theorems/029ef097-f92e-4ff1-8b32-8b8783ca00df
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ea.hex_8b.Def_BeatingGV42_divOf
 -- name    : BeatingGV42_divOf
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:31:57.537747+00:00
 -- url     : https://prove2.me/theorems/ea8bb8cb-c24a-4966-bae3-d421ebecb3c1
 -- title:

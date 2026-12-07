@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_36.hex_56.Def_ProperHalfspace_AffineERM
 -- name    : ProperHalfspace_AffineERM
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T11:02:44.945708+00:00
 -- url     : https://prove2.me/theorems/36560714-ac71-4b1f-b14b-0f7403e3429d
 -- title:

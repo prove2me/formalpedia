@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_91.hex_c4.Def_DRORSEquiv_tauBar
 -- name    : DRORSEquiv_tauBar
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T13:35:25.373513+00:00
 -- url     : https://prove2.me/theorems/91c4de42-8c34-40f5-88f4-3529336f7efc
 -- title:

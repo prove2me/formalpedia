@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5a.hex_cf.Def_RandomRateMSQ_Scaled
 -- name    : RandomRateMSQ_Scaled
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T08:26:38.681534+00:00
 -- url     : https://prove2.me/theorems/5acf2dbb-317f-4fff-8a61-5991eb4651e9
 -- title:

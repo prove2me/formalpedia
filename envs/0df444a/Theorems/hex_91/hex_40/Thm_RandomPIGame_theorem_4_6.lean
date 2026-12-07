@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_91.hex_40.Thm_RandomPIGame_theorem_4_6
 -- name    : RandomPIGame.theorem_4_6
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T20:27:07.850857+00:00
 -- url     : https://prove2.me/theorems/9140485b-23a7-4de2-ba43-4ccff4083fc4
 -- title:

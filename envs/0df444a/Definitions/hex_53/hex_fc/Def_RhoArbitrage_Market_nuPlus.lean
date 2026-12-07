@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_53.hex_fc.Def_RhoArbitrage_Market_nuPlus
 -- name    : RhoArbitrage_Market_nuPlus
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T04:26:39.793963+00:00
 -- url     : https://prove2.me/theorems/53fc9669-8647-4913-9fc8-3709c1f183df
 -- title:

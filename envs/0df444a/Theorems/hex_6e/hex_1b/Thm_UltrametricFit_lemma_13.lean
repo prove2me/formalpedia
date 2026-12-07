@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_6e.hex_1b.Thm_UltrametricFit_lemma_13
 -- name    : UltrametricFit.lemma_13
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:46:41.252361+00:00
 -- url     : https://prove2.me/theorems/6e1b3c8d-6bc5-4053-98b7-d68b933c9479
 -- title:

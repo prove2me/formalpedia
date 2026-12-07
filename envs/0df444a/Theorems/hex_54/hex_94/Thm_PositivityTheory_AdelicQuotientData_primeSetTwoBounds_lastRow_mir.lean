@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_94.Thm_PositivityTheory_AdelicQuotientData_primeSetTwoBounds_lastRow_mir
 -- name    : PositivityTheory.AdelicQuotientData.primeSetTwoBounds.lastRow_mir
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:39:51.207887+00:00
 -- url     : https://prove2.me/theorems/54946e17-a29c-56e5-af6d-ae326c5020c1

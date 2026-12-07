@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_96.hex_b5.Thm_WindowedMatching_expected_reward_eq
 -- name    : WindowedMatching.expected_reward_eq
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:26:48.257884+00:00
 -- url     : https://prove2.me/theorems/96b5abff-17af-4644-839b-5579e05e1d41
 -- title:

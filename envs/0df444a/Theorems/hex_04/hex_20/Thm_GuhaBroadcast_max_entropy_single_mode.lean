@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_04.hex_20.Thm_GuhaBroadcast_max_entropy_single_mode
 -- name    : GuhaBroadcast.max_entropy_single_mode
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T15:23:28.93478+00:00
 -- url     : https://prove2.me/theorems/0420f17e-8b08-4a82-9df0-1ad5f7782e8d
 -- title:

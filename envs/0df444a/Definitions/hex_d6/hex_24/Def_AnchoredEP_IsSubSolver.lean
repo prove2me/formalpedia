@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d6.hex_24.Def_AnchoredEP_IsSubSolver
 -- name    : AnchoredEP_IsSubSolver
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:36:33.038555+00:00
 -- url     : https://prove2.me/theorems/d6242356-a604-47c7-beb0-708a614893e6
 -- title:

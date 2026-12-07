@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_bc.hex_0e.Def_EnvelopeMSLP_detPoly
 -- name    : EnvelopeMSLP_detPoly
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:26:31.012882+00:00
 -- url     : https://prove2.me/theorems/bc0e34f3-6cb7-454c-8f7e-695f507445a9
 -- title:

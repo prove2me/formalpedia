@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_41.Thm_GlobalTheory_SliceSB_slice_mem
 -- name    : GlobalTheory.SliceSB.slice_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:03:08.410464+00:00
 -- url     : https://prove2.me/theorems/9841bc37-f5ec-5e7b-9420-a6247cf325a4

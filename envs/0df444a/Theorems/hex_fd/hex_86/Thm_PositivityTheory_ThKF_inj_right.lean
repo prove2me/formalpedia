@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_86.Thm_PositivityTheory_ThKF_inj_right
 -- name    : PositivityTheory.ThKF.inj_right
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:37:35.333585+00:00
 -- url     : https://prove2.me/theorems/fd8609ac-a733-5898-bec6-abf87153805f

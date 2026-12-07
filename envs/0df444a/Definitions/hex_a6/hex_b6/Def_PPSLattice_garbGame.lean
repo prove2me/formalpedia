@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a6.hex_b6.Def_PPSLattice_garbGame
 -- name    : PPSLattice_garbGame
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T22:35:05.379128+00:00
 -- url     : https://prove2.me/theorems/a6b65e7f-477f-476e-8bb2-8ae186c54c62
 -- title:

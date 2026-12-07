@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_7e.hex_ad.Thm_UnknownBudgetAdwords_lemma_1
 -- name    : UnknownBudgetAdwords.lemma_1
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:20:11.466558+00:00
 -- url     : https://prove2.me/theorems/7ead524a-8f8f-4c59-b196-b03905fbd1a7
 -- title:

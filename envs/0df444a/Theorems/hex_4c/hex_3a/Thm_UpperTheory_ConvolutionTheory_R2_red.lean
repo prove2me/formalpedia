@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_3a.Thm_UpperTheory_ConvolutionTheory_R2_red
 -- name    : UpperTheory.ConvolutionTheory.R2.red
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T03:17:49.972092+00:00
 -- url     : https://prove2.me/theorems/4c3aa991-3801-5e22-bc9b-61e68534ce68

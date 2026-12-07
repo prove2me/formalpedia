@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_4c.hex_ca.Thm_AsymSpecConn_lemma_2_9
 -- name    : AsymSpecConn.lemma_2_9
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T06:40:37.193722+00:00
 -- url     : https://prove2.me/theorems/4cca299b-44ef-4c67-bbf9-8b4f21c27431
 -- title:

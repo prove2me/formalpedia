@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_c9.Thm_GlobalTheory_MinorFrame_RowIrr_rowSub_lowScal_zero_of_mem_inv
 -- name    : GlobalTheory.MinorFrame.RowIrr.rowSub_lowScal_zero_of_mem_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:49:15.996743+00:00
 -- url     : https://prove2.me/theorems/88c9456d-df7f-5ece-8430-b848b29ec6ac

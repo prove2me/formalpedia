@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_48.Thm_GlobalTheory_UnipCompact_mat_eq_zero_of_mulVec
 -- name    : GlobalTheory.UnipCompact.mat_eq_zero_of_mulVec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:26:51.017481+00:00
 -- url     : https://prove2.me/theorems/734897da-1026-5416-ac79-48a365cf2522

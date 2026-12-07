@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_53.hex_f4.Def_QuantumNoise_chi
 -- name    : QuantumNoise_chi
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T04:25:52.61743+00:00
 -- url     : https://prove2.me/theorems/53f491b9-4081-43b4-bc02-115001f48cf6
 -- title:

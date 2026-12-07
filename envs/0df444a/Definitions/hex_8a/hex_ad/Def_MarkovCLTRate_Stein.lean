@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_8a.hex_ad.Def_MarkovCLTRate_Stein
 -- name    : MarkovCLTRate_Stein
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:25:25.830826+00:00
 -- url     : https://prove2.me/theorems/8aad6083-9fa4-45f3-ac1b-bd0067e83dae
 -- title:

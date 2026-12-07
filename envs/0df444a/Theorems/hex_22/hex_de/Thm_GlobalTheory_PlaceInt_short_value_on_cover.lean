@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_de.Thm_GlobalTheory_PlaceInt_short_value_on_cover
 -- name    : GlobalTheory.PlaceInt.short_value_on_cover
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:58:16.931548+00:00
 -- url     : https://prove2.me/theorems/22de1ff9-1cc0-5483-a8bc-c295f81131ff

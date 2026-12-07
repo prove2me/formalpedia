@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ea.hex_0f.Def_GhostPenalty_IsDSMRun
 -- name    : GhostPenalty_IsDSMRun
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:38:10.199189+00:00
 -- url     : https://prove2.me/theorems/ea0fe7b2-fae3-44fa-8533-9e8b2ee79455
 -- title:

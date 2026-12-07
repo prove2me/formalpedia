@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_e0.hex_c0.Thm_BorderD4_Supplement_theorem_4_16
 -- name    : BorderD4.Supplement.theorem_4_16
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T03:02:42.21701+00:00
 -- url     : https://prove2.me/theorems/e0c05750-7d32-4092-a488-cdda0b275e31
 -- title:

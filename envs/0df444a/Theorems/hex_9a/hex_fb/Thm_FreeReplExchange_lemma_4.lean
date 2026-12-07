@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_9a.hex_fb.Thm_FreeReplExchange_lemma_4
 -- name    : FreeReplExchange.lemma_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T23:18:35.00435+00:00
 -- url     : https://prove2.me/theorems/9afb974c-b896-4b12-a98b-a454f1a27332
 -- title:

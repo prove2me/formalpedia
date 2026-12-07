@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_8a.hex_42.Def_MarketplaceScalability_Params_J
 -- name    : MarketplaceScalability_Params_J
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:46:58.853834+00:00
 -- url     : https://prove2.me/theorems/8a42f2c1-a1ca-482f-b979-2b7d7a9c4036
 -- title:

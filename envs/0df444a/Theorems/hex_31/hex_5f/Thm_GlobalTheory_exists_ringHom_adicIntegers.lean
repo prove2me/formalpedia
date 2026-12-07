@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_5f.Thm_GlobalTheory_exists_ringHom_adicIntegers
 -- name    : GlobalTheory.exists_ringHom_adicIntegers
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:23:36.650345+00:00
 -- url     : https://prove2.me/theorems/315ff4ba-1f04-50f7-9bf3-017870d97b40

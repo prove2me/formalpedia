@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_ee.Thm_PositivityTheory_AdelicQuotientData_RhoSigmaFinite_int_rho
 -- name    : PositivityTheory.AdelicQuotientData.RhoSigmaFinite.int_rho
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:31:16.384116+00:00
 -- url     : https://prove2.me/theorems/8fee8486-dc6d-53da-8ff2-eb2008fe4fe7

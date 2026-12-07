@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_d4.hex_55.Thm_ShendeQSD_Synthesis_cnot_count_qsd
 -- name    : ShendeQSD.Synthesis.cnot_count_qsd
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T17:19:46.469778+00:00
 -- url     : https://prove2.me/theorems/d45501d3-48ce-474d-a070-bb050a2dd1fe
 -- title:

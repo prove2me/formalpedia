@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_78.Thm_GlobalTheory_CoverSec_ruleUp_mem
 -- name    : GlobalTheory.CoverSec.ruleUp_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:07:48.734828+00:00
 -- url     : https://prove2.me/theorems/1e781d9e-cd49-5d06-be39-ec3ddd4ad429

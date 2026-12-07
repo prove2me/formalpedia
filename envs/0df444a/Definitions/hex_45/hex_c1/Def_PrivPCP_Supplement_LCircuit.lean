@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_45.hex_c1.Def_PrivPCP_Supplement_LCircuit
 -- name    : PrivPCP_Supplement_LCircuit
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T23:52:34.202303+00:00
 -- url     : https://prove2.me/theorems/45c1af32-a035-4608-8a1b-4f86b1f6ab15
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_49.hex_f2.Thm_JinMaoSubsetSum_lemma_3_5_deep_points
 -- name    : JinMaoSubsetSum.lemma_3_5_deep_points
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T10:40:11.883735+00:00
 -- url     : https://prove2.me/theorems/49f2363c-30ba-4aa5-8969-2f5b4d138f64
 -- title:

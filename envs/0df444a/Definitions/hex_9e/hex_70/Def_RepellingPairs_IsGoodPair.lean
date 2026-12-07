@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9e.hex_70.Def_RepellingPairs_IsGoodPair
 -- name    : RepellingPairs_IsGoodPair
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T11:03:07.416111+00:00
 -- url     : https://prove2.me/theorems/9e70ebfa-106e-4737-99ec-2f34c5824c3c
 -- title:

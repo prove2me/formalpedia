@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7c.hex_d5.Def_MultiSelectPandora_resv
 -- name    : MultiSelectPandora_resv
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:02:45.294554+00:00
 -- url     : https://prove2.me/theorems/7cd55596-8398-4760-a1d5-4220628e4df4
 -- title:

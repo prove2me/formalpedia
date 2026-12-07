@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_15.hex_58.Def_GuoZhaoADRC_extState
 -- name    : GuoZhaoADRC_extState
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:39:40.090589+00:00
 -- url     : https://prove2.me/theorems/1558b06e-aae2-4d2f-8571-360a945e00f0
 -- title:

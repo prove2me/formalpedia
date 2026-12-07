@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_68.hex_e2.Def_CubeSampling_NparOLS
 -- name    : CubeSampling_NparOLS
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T12:20:31.049701+00:00
 -- url     : https://prove2.me/theorems/68e2e847-1f4b-4cc7-b4ad-87a40f4d8432
 -- title:

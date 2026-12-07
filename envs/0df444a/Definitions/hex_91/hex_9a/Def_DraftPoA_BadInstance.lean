@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_91.hex_9a.Def_DraftPoA_BadInstance
 -- name    : DraftPoA_BadInstance
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T11:38:16.291212+00:00
 -- url     : https://prove2.me/theorems/919a60fe-5ef3-4a78-8fe0-72ab417313fd
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_58.hex_84.Def_WildeQIT_QErasure_quantumCapacity
 -- name    : WildeQIT_QErasure_quantumCapacity
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T18:39:39.139784+00:00
 -- url     : https://prove2.me/theorems/5884f968-c69c-4b2e-8048-d3e1058c19cb
 -- title:

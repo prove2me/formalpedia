@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_fa.hex_52.Thm_LinearZeroSumMG_lemma_12
 -- name    : LinearZeroSumMG.lemma_12
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:51:20.666425+00:00
 -- url     : https://prove2.me/theorems/fa528c38-015a-403d-a285-7dd275910659
 -- title:

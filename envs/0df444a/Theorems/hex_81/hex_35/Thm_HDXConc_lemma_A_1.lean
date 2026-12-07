@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_81.hex_35.Thm_HDXConc_lemma_A_1
 -- name    : HDXConc.lemma_A_1
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T15:58:06.202066+00:00
 -- url     : https://prove2.me/theorems/81350866-9c32-4101-a276-c0dc10ea5cd1
 -- title:

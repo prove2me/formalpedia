@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ef.hex_85.Def_FairDiffusionLimit_DCP
 -- name    : FairDiffusionLimit_DCP
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:28:02.235678+00:00
 -- url     : https://prove2.me/theorems/ef857f4e-329a-40cc-baa8-c1fcf9311be9
 -- title:

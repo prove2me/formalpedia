@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_a3.Thm_SchrodingerLinePhase_GlobalTheory_CompanionTheory_SchrLine_continuous_arch
 -- name    : SchrodingerLinePhase.GlobalTheory.CompanionTheory.SchrLine.continuous_arch
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:36:43.224968+00:00
 -- url     : https://prove2.me/theorems/eda31657-11ab-51f9-9199-d89966196222

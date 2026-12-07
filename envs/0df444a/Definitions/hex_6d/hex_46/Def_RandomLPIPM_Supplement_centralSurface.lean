@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_6d.hex_46.Def_RandomLPIPM_Supplement_centralSurface
 -- name    : RandomLPIPM_Supplement_centralSurface
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T08:49:39.804203+00:00
 -- url     : https://prove2.me/theorems/6d46f3a6-2e7d-49df-9a6a-62f31bf50596
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_04.Thm_GlobalTheory_KernelSpan_exists_integral
 -- name    : GlobalTheory.KernelSpan.exists_integral
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T03:35:20.565716+00:00
 -- url     : https://prove2.me/theorems/5b04c2af-8534-553c-ae1e-c24ad5a6df93

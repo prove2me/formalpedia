@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_61.hex_b2.Thm_GreedNorm_prune_configuration_set
 -- name    : GreedNorm.prune_configuration_set
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T21:46:14.933146+00:00
 -- url     : https://prove2.me/theorems/61b25f91-0565-4f06-ad71-541da9b24f05
 -- title:

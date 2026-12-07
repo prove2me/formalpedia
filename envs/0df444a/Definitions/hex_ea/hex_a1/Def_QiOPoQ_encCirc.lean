@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ea.hex_a1.Def_QiOPoQ_encCirc
 -- name    : QiOPoQ_encCirc
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:01:14.040202+00:00
 -- url     : https://prove2.me/theorems/eaa1b591-0f7b-43fb-8cf6-fd2cfc113a55
 -- title:

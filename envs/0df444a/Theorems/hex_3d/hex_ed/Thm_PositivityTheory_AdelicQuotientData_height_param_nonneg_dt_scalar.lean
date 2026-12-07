@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_ed.Thm_PositivityTheory_AdelicQuotientData_height_param_nonneg_dt_scalar
 -- name    : PositivityTheory.AdelicQuotientData.height_param_nonneg.dt_scalar
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:31:47.706759+00:00
 -- url     : https://prove2.me/theorems/3deda131-1d8f-58b9-895a-e8dcd44d7b10

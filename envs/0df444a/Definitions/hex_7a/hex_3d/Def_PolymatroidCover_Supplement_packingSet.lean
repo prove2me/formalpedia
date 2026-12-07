@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7a.hex_3d.Def_PolymatroidCover_Supplement_packingSet
 -- name    : PolymatroidCover_Supplement_packingSet
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T00:50:45.081808+00:00
 -- url     : https://prove2.me/theorems/7a3da773-7f53-4570-a143-3c0d6125697b
 -- title:

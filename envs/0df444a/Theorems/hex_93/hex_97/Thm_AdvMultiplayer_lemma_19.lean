@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_93.hex_97.Thm_AdvMultiplayer_lemma_19
 -- name    : AdvMultiplayer.lemma_19
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T21:15:44.646602+00:00
 -- url     : https://prove2.me/theorems/9397483b-ca89-44ec-8952-028f19ba1ad8
 -- title:

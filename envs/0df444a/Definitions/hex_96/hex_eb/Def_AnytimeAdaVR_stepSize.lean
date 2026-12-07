@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_96.hex_eb.Def_AnytimeAdaVR_stepSize
 -- name    : AnytimeAdaVR_stepSize
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:27:31.606873+00:00
 -- url     : https://prove2.me/theorems/96ebcf78-dfbe-4388-afcb-8668e227499b
 -- title:

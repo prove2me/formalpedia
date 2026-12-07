@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3d.hex_56.Def_OWFLocalDesc_gmin
 -- name    : OWFLocalDesc_gmin
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:46:10.930125+00:00
 -- url     : https://prove2.me/theorems/3d5673b8-55f3-4701-970f-97c31b44a639
 -- title:

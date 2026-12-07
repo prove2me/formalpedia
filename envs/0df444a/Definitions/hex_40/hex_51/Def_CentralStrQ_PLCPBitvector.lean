@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_40.hex_51.Def_CentralStrQ_PLCPBitvector
 -- name    : CentralStrQ_PLCPBitvector
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T17:21:34.076704+00:00
 -- url     : https://prove2.me/theorems/40511d6d-536e-4358-9812-a031031c58fd
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_99.hex_98.Def_SteurerHDX_link
 -- name    : SteurerHDX_link
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T11:29:45.908897+00:00
 -- url     : https://prove2.me/theorems/99989726-bf29-40b7-b591-99353a61bdfd
 -- title:

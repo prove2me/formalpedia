@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_e5.hex_ae.Thm_PolySampIso_proposition_8
 -- name    : PolySampIso.proposition_8
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:30:18.321367+00:00
 -- url     : https://prove2.me/theorems/e5ae487c-3627-48ce-b12e-568a763a428a
 -- title:

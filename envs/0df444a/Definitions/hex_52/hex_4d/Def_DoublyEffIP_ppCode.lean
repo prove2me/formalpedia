@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_52.hex_4d.Def_DoublyEffIP_ppCode
 -- name    : DoublyEffIP_ppCode
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T17:16:46.948646+00:00
 -- url     : https://prove2.me/theorems/524d74a1-b62a-4ab5-beb8-08dd49b6db93
 -- title:

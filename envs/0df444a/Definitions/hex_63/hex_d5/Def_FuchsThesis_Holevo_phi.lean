@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_63.hex_d5.Def_FuchsThesis_Holevo_phi
 -- name    : FuchsThesis_Holevo_phi
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T15:55:28.112334+00:00
 -- url     : https://prove2.me/theorems/63d55f2e-c9dd-4934-917b-4ab4ce0e184f
 -- title:

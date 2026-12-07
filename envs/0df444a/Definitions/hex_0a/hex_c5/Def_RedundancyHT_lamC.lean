@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0a.hex_c5.Def_RedundancyHT_lamC
 -- name    : RedundancyHT_lamC
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:26:37.957557+00:00
 -- url     : https://prove2.me/theorems/0ac5f76a-d64c-4706-b690-4362d8a3e325
 -- title:

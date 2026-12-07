@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_a2.hex_54.Thm_DepthOneQExp_eq_2_51_2_52
 -- name    : DepthOneQExp.eq_2_51_2_52
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T02:53:52.76762+00:00
 -- url     : https://prove2.me/theorems/a254f3aa-951a-4113-a9f1-0ec9e2316eea
 -- title:

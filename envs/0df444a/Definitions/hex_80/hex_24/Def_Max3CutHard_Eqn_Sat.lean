@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_80.hex_24.Def_Max3CutHard_Eqn_Sat
 -- name    : Max3CutHard_Eqn_Sat
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:43:21.584322+00:00
 -- url     : https://prove2.me/theorems/80248ba1-49a1-4599-8f75-5ac437ac76da
 -- title:

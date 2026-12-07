@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f8.hex_2a.Def_EnvelopeMSLP_lpValue
 -- name    : EnvelopeMSLP_lpValue
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:24:49.610312+00:00
 -- url     : https://prove2.me/theorems/f82a31d4-77fc-49ba-8c5b-f4fb1ee26444
 -- title:

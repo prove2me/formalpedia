@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_b2.hex_d7.Thm_GenSwitchHT_lemma_2
 -- name    : GenSwitchHT.lemma_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:20:42.175419+00:00
 -- url     : https://prove2.me/theorems/b2d7268f-9038-4e4c-bf27-e5eea985741c
 -- title:

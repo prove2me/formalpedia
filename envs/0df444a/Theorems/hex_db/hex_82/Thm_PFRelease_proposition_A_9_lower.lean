@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_db.hex_82.Thm_PFRelease_proposition_A_9_lower
 -- name    : PFRelease.proposition_A_9_lower
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:44:03.634635+00:00
 -- url     : https://prove2.me/theorems/db824d27-8c6a-47c1-b5ee-b08140217f24
 -- title:

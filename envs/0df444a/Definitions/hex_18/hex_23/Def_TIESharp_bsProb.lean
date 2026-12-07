@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_18.hex_23.Def_TIESharp_bsProb
 -- name    : TIESharp_bsProb
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:37:00.660192+00:00
 -- url     : https://prove2.me/theorems/18230410-441e-4673-b7ea-4473a35f1ecf
 -- title:

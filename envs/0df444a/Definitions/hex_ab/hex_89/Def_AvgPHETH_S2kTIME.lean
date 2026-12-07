@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ab.hex_89.Def_AvgPHETH_S2kTIME
 -- name    : AvgPHETH_S2kTIME
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:29:34.366531+00:00
 -- url     : https://prove2.me/theorems/ab890e03-9406-4352-b819-1b13f5f45366
 -- title:

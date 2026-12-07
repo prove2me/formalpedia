@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_03.hex_c2.Thm_MatrixLewis_Supplement_theorem_A_1
 -- name    : MatrixLewis.Supplement.theorem_A_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T08:09:36.363511+00:00
 -- url     : https://prove2.me/theorems/03c24516-a72c-458b-9100-aba1e08bb867
 -- title:

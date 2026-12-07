@@ -9023,15 +9023,15 @@
 {"parent": "LinSSWorst.Supplement.theorem_6_2", "child": "LinSSWorst_Supplement_RealizesQuad", "via": ["statement"]}
 {"parent": "LinSSWorst.Supplement.theorem_7_1", "child": "LinSSWorst_Realizes", "via": ["statement"]}
 {"parent": "LinSSWorst.Supplement.theorem_7_1", "child": "LinSSWorst_Supplement_MSP", "via": ["statement"]}
-{"parent": "LinSSWorst.definition_A_5", "child": "LinSSWorst_Realizes", "via": ["statement"]}
-{"parent": "LinSSWorst.definition_A_5", "child": "LinSSWorst_additiveMap", "via": ["statement"]}
+{"parent": "LinSSWorst.definition_A_5", "child": "LinSSWorst_Realizes", "via": ["solution", "statement"]}
+{"parent": "LinSSWorst.definition_A_5", "child": "LinSSWorst_additiveMap", "via": ["solution", "statement"]}
 {"parent": "LinSSWorst.theorem_1_1", "child": "LinSSWorst_Realizes", "via": ["statement"]}
-{"parent": "LinSSWorst.theorem_3_2", "child": "LinSSWorst_Realizes", "via": ["statement"]}
-{"parent": "LinSSWorst.theorem_3_2", "child": "LinSSWorst_construction31", "via": ["statement"]}
-{"parent": "LinSSWorst.theorem_3_2_correctness", "child": "LinSSWorst_Realizes", "via": ["statement"]}
-{"parent": "LinSSWorst.theorem_3_2_correctness", "child": "LinSSWorst_construction31", "via": ["statement"]}
-{"parent": "LinSSWorst.theorem_3_2_privacy", "child": "LinSSWorst_Realizes", "via": ["statement"]}
-{"parent": "LinSSWorst.theorem_3_2_privacy", "child": "LinSSWorst_construction31", "via": ["statement"]}
+{"parent": "LinSSWorst.theorem_3_2", "child": "LinSSWorst_Realizes", "via": ["solution", "statement"]}
+{"parent": "LinSSWorst.theorem_3_2", "child": "LinSSWorst_construction31", "via": ["solution", "statement"]}
+{"parent": "LinSSWorst.theorem_3_2_correctness", "child": "LinSSWorst_Realizes", "via": ["solution", "statement"]}
+{"parent": "LinSSWorst.theorem_3_2_correctness", "child": "LinSSWorst_construction31", "via": ["solution", "statement"]}
+{"parent": "LinSSWorst.theorem_3_2_privacy", "child": "LinSSWorst_Realizes", "via": ["solution", "statement"]}
+{"parent": "LinSSWorst.theorem_3_2_privacy", "child": "LinSSWorst_construction31", "via": ["solution", "statement"]}
 {"parent": "LinSSWorst_Supplement_IsMidslice", "child": "LinSSWorst_Supplement_IsUpslice", "via": ["statement"]}
 {"parent": "LinSSWorst_Supplement_IsUpslice", "child": "LinSSWorst_Realizes", "via": ["statement"]}
 {"parent": "LinSSWorst_Supplement_Qexp", "child": "WildeQIT_binaryEntropy", "via": ["statement"]}
@@ -17009,8 +17009,8 @@
 {"parent": "LinfContractionFP.eq_4", "child": "LinfContractionFP_thinPoint", "via": ["statement"]}
 {"parent": "LinfContractionFP.eq_6", "child": "LinfContractionFP_Lbl", "via": ["solution", "statement"]}
 {"parent": "LinfContractionFP.eq_9", "child": "LinfContractionFP_potentials", "via": ["solution", "statement"]}
-{"parent": "LinfContractionFP.lemma_1", "child": "LinfContractionFP_IsContraction", "via": ["statement"]}
-{"parent": "LinfContractionFP.lemma_1", "child": "LinfContractionFP_clipExt", "via": ["statement"]}
+{"parent": "LinfContractionFP.lemma_1", "child": "LinfContractionFP_IsContraction", "via": ["solution", "statement"]}
+{"parent": "LinfContractionFP.lemma_1", "child": "LinfContractionFP_clipExt", "via": ["solution", "statement"]}
 {"parent": "LinfContractionFP.lemma_2", "child": "LinfContractionFP_IsAccurateLabeling", "via": ["statement"]}
 {"parent": "LinfContractionFP.lemma_2", "child": "LinfContractionFP_IsApproxFixed", "via": ["statement"]}
 {"parent": "LinfContractionFP.lemma_2", "child": "LinfContractionFP_IsContraction", "via": ["statement"]}
@@ -17021,11 +17021,11 @@
 {"parent": "LinfContractionFP.lemma_4", "child": "LinfContractionFP_Contract1", "via": ["statement"]}
 {"parent": "LinfContractionFP.lemma_4", "child": "LinfContractionFP_boostRound", "via": ["statement"]}
 {"parent": "LinfContractionFP.lemma_5", "child": "LinfContractionFP_amplify", "via": ["statement"]}
-{"parent": "LinfContractionFP.section_3_clipped_extension", "child": "LinfContractionFP_IsContraction", "via": ["statement"]}
-{"parent": "LinfContractionFP.section_3_clipped_extension", "child": "LinfContractionFP_clipExt", "via": ["statement"]}
-{"parent": "LinfContractionFP.section_4_bisection", "child": "LinfContractionFP_IsContraction", "via": ["statement"]}
-{"parent": "LinfContractionFP.section_4_bisection", "child": "LinfContractionFP_IsNearFixed", "via": ["statement"]}
-{"parent": "LinfContractionFP.section_4_bisection", "child": "LinfContractionFP_bisect", "via": ["statement"]}
+{"parent": "LinfContractionFP.section_3_clipped_extension", "child": "LinfContractionFP_IsContraction", "via": ["solution", "statement"]}
+{"parent": "LinfContractionFP.section_3_clipped_extension", "child": "LinfContractionFP_clipExt", "via": ["solution", "statement"]}
+{"parent": "LinfContractionFP.section_4_bisection", "child": "LinfContractionFP_IsContraction", "via": ["solution", "statement"]}
+{"parent": "LinfContractionFP.section_4_bisection", "child": "LinfContractionFP_IsNearFixed", "via": ["solution", "statement"]}
+{"parent": "LinfContractionFP.section_4_bisection", "child": "LinfContractionFP_bisect", "via": ["solution", "statement"]}
 {"parent": "LinfContractionFP.section_4_solve_loop", "child": "LinfContractionFP_IsAccurateLabeling", "via": ["statement"]}
 {"parent": "LinfContractionFP.section_4_solve_loop", "child": "LinfContractionFP_IsContraction", "via": ["statement"]}
 {"parent": "LinfContractionFP.section_4_solve_loop", "child": "LinfContractionFP_IsNearFixed", "via": ["statement"]}
@@ -24795,10 +24795,10 @@
 {"parent": "LocalSweepFT.claim_4_28", "child": "LocalSweepFT_Chain", "via": ["statement"]}
 {"parent": "LocalSweepFT.claim_4_28", "child": "LocalSweepFT_IsSweepRule", "via": ["statement"]}
 {"parent": "LocalSweepFT.claim_4_28", "child": "LocalSweepFT_sizeT", "via": ["statement"]}
-{"parent": "LocalSweepFT.claim_4_30", "child": "LocalSweepFT_Chain", "via": ["statement"]}
-{"parent": "LocalSweepFT.claim_4_30", "child": "LocalSweepFT_encMat", "via": ["statement"]}
-{"parent": "LocalSweepFT.claim_4_30", "child": "LocalSweepFT_liftOn", "via": ["statement"]}
-{"parent": "LocalSweepFT.claim_4_30", "child": "LocalSweepFT_xLog", "via": ["statement"]}
+{"parent": "LocalSweepFT.claim_4_30", "child": "LocalSweepFT_Chain", "via": ["solution", "statement"]}
+{"parent": "LocalSweepFT.claim_4_30", "child": "LocalSweepFT_encMat", "via": ["solution", "statement"]}
+{"parent": "LocalSweepFT.claim_4_30", "child": "LocalSweepFT_liftOn", "via": ["solution", "statement"]}
+{"parent": "LocalSweepFT.claim_4_30", "child": "LocalSweepFT_xLog", "via": ["solution", "statement"]}
 {"parent": "LocalSweepFT.claim_4_33", "child": "LocalSweepFT_Chain", "via": ["statement"]}
 {"parent": "LocalSweepFT.claim_4_33", "child": "LocalSweepFT_encMat", "via": ["statement"]}
 {"parent": "LocalSweepFT.claim_4_33", "child": "LocalSweepFT_liftOn", "via": ["statement"]}
@@ -24809,7 +24809,7 @@
 {"parent": "LocalSweepFT.claim_4_7", "child": "LocalSweepFT_IsSweepRule", "via": ["statement"]}
 {"parent": "LocalSweepFT.claim_5_10", "child": "LocalSweepFT_BarrierProp", "via": ["statement"]}
 {"parent": "LocalSweepFT.claim_5_22", "child": "LocalSweepFT_SpaceTimeGraph", "via": ["solution", "statement"]}
-{"parent": "LocalSweepFT.claim_5_24", "child": "LocalSweepFT_SpaceTimeGraph", "via": ["statement"]}
+{"parent": "LocalSweepFT.claim_5_24", "child": "LocalSweepFT_SpaceTimeGraph", "via": ["solution", "statement"]}
 {"parent": "LocalSweepFT.claim_5_26", "child": "LocalSweepFT_SpaceTimeGraph", "via": ["statement"]}
 {"parent": "LocalSweepFT.claim_5_5", "child": "LocalSweepFT_Chain", "via": ["statement"]}
 {"parent": "LocalSweepFT.claim_5_5", "child": "LocalSweepFT_sizeT", "via": ["statement"]}
@@ -24895,8 +24895,8 @@
 {"parent": "LockingAccInfo.eq7_binary_entropy_bound", "child": "LockingAccInfo_lockEnsemble", "via": ["statement"]}
 {"parent": "LockingAccInfo.eq7_binary_entropy_bound", "child": "LockingAccInfo_outcomeEntropy", "via": ["statement"]}
 {"parent": "LockingAccInfo.eq7_binary_entropy_bound", "child": "QMaxCutSDP_Rounding_Pauli", "via": ["statement"]}
-{"parent": "LockingAccInfo.eq8_cauchy_schwarz", "child": "QAlgorithms_Defs_Information", "via": ["statement"]}
-{"parent": "LockingAccInfo.eq8_cauchy_schwarz", "child": "QMaxCutSDP_Rounding_Pauli", "via": ["statement"]}
+{"parent": "LockingAccInfo.eq8_cauchy_schwarz", "child": "QAlgorithms_Defs_Information", "via": ["solution", "statement"]}
+{"parent": "LockingAccInfo.eq8_cauchy_schwarz", "child": "QMaxCutSDP_Rounding_Pauli", "via": ["solution", "statement"]}
 {"parent": "LockingAccInfo.iacc_with_Y_eq_entropy", "child": "LockingAccInfo_lockEnsemble", "via": ["statement"]}
 {"parent": "LockingAccInfo.iacc_with_Y_eq_entropy", "child": "LockingAccInfo_withRegister", "via": ["statement"]}
 {"parent": "LockingAccInfo.key_locking", "child": "LockingAccInfo_keyEnsemble", "via": ["statement"]}
@@ -26866,15 +26866,15 @@
 {"parent": "LosslessCond_domain", "child": "LosslessCond_PartialProtocol", "via": ["statement"]}
 {"parent": "LosslessCond_domainFamily", "child": "LosslessCond_domain", "via": ["statement"]}
 {"parent": "LosslessQLTC.claim_3_6", "child": "LosslessQLTC_Paths", "via": ["statement"]}
-{"parent": "LosslessQLTC.corollary_3_4", "child": "LosslessQLTC_Paths", "via": ["statement"]}
+{"parent": "LosslessQLTC.corollary_3_4", "child": "LosslessQLTC_Paths", "via": ["solution", "statement"]}
 {"parent": "LosslessQLTC.corollary_4_5", "child": "LosslessQLTC_Heavy", "via": ["statement"]}
 {"parent": "LosslessQLTC.corollary_4_9", "child": "LosslessQLTC_Heavy", "via": ["statement"]}
 {"parent": "LosslessQLTC.corollary_4_9", "child": "LosslessQLTC_IsLossless", "via": ["statement"]}
-{"parent": "LosslessQLTC.eq_2_2", "child": "LosslessQLTC_normC", "via": ["statement"]}
-{"parent": "LosslessQLTC.lemma_2_10", "child": "LosslessQLTC_Level", "via": ["statement"]}
-{"parent": "LosslessQLTC.lemma_2_12", "child": "LosslessQLTC_rev", "via": ["statement"]}
-{"parent": "LosslessQLTC.lemma_2_19", "child": "LosslessQLTC_Bigraph", "via": ["statement"]}
-{"parent": "LosslessQLTC.lemma_3_3", "child": "LosslessQLTC_Paths", "via": ["statement"]}
+{"parent": "LosslessQLTC.eq_2_2", "child": "LosslessQLTC_normC", "via": ["solution", "statement"]}
+{"parent": "LosslessQLTC.lemma_2_10", "child": "LosslessQLTC_Level", "via": ["solution", "statement"]}
+{"parent": "LosslessQLTC.lemma_2_12", "child": "LosslessQLTC_rev", "via": ["solution", "statement"]}
+{"parent": "LosslessQLTC.lemma_2_19", "child": "LosslessQLTC_Bigraph", "via": ["solution", "statement"]}
+{"parent": "LosslessQLTC.lemma_3_3", "child": "LosslessQLTC_Paths", "via": ["solution", "statement"]}
 {"parent": "LosslessQLTC.lemma_3_7", "child": "LosslessQLTC_Paths", "via": ["statement"]}
 {"parent": "LosslessQLTC.lemma_4_3", "child": "LosslessQLTC_Heavy", "via": ["statement"]}
 {"parent": "LosslessQLTC.lemma_4_6", "child": "LosslessQLTC_Heavy", "via": ["statement"]}
@@ -27439,11 +27439,11 @@
 {"parent": "LowDepthPRF.corollary_4_7", "child": "LowDepthPRF_TaperingGGM", "via": ["statement"]}
 {"parent": "LowDepthPRF.lemma_3_10", "child": "LowDepthPRF_Pseudorandom", "via": ["statement"]}
 {"parent": "LowDepthPRF.lemma_3_11", "child": "LowDepthPRF_Pseudorandom", "via": ["statement"]}
-{"parent": "LowDepthPRF.lemma_3_12", "child": "LowDepthPRF_Pseudorandom", "via": ["statement"]}
-{"parent": "LowDepthPRF.lemma_3_21", "child": "LowDepthPRF_AlmostRandom", "via": ["statement"]}
+{"parent": "LowDepthPRF.lemma_3_12", "child": "LowDepthPRF_Pseudorandom", "via": ["solution", "statement"]}
+{"parent": "LowDepthPRF.lemma_3_21", "child": "LowDepthPRF_AlmostRandom", "via": ["solution", "statement"]}
 {"parent": "LowDepthPRF.lemma_3_22", "child": "LowDepthPRF_AlmostRandom", "via": ["statement"]}
 {"parent": "LowDepthPRF.lemma_3_3", "child": "LowDepthPRF_Game", "via": ["solution", "statement"]}
-{"parent": "LowDepthPRF.lemma_3_7", "child": "LowDepthPRF_Pseudorandom", "via": ["statement"]}
+{"parent": "LowDepthPRF.lemma_3_7", "child": "LowDepthPRF_Pseudorandom", "via": ["solution", "statement"]}
 {"parent": "LowDepthPRF.lemma_4_10", "child": "LowDepthPRF_HybridFamily", "via": ["statement"]}
 {"parent": "LowDepthPRF.lemma_4_2", "child": "LowDepthPRF_TaperingGGM", "via": ["statement"]}
 {"parent": "LowDepthPRF.lemma_4_5", "child": "LowDepthPRF_AffineHash", "via": ["statement"]}
@@ -30567,8 +30567,8 @@
 {"parent": "MCPoise.lemma_2_11", "child": "MCPoise_RoundIn", "via": ["statement"]}
 {"parent": "MCPoise.lemma_2_11", "child": "MCPoise_maxDeg", "via": ["statement"]}
 {"parent": "MCPoise.lemma_2_12", "child": "MCPoise_IsPathIn", "via": ["statement"]}
-{"parent": "MCPoise.lemma_2_2", "child": "MCPoise_JunctionLPFeasible", "via": ["statement"]}
-{"parent": "MCPoise.lemma_2_2", "child": "MCPoise_auxGraph", "via": ["statement"]}
+{"parent": "MCPoise.lemma_2_2", "child": "MCPoise_JunctionLPFeasible", "via": ["solution", "statement"]}
+{"parent": "MCPoise.lemma_2_2", "child": "MCPoise_auxGraph", "via": ["solution", "statement"]}
 {"parent": "MCPoise.lemma_2_3", "child": "MCPoise_AssignRun", "via": ["statement"]}
 {"parent": "MCPoise.lemma_2_3", "child": "MCPoise_IsGroupFlow", "via": ["statement"]}
 {"parent": "MCPoise.lemma_2_3", "child": "MCPoise_JunctionLPFeasible", "via": ["statement"]}

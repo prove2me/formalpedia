@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a0.hex_77.Def_MemQueryFeas_IsOrthProj
 -- name    : MemQueryFeas_IsOrthProj
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:34:14.136933+00:00
 -- url     : https://prove2.me/theorems/a0777628-4dfd-42dd-965b-3f6da4c64cdf
 -- title:

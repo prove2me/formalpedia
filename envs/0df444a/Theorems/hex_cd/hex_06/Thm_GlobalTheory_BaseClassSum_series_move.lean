@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_06.Thm_GlobalTheory_BaseClassSum_series_move
 -- name    : GlobalTheory.BaseClassSum.series_move
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T06:14:24.052071+00:00
 -- url     : https://prove2.me/theorems/cd06b388-dd18-5696-bcba-076d116526f9

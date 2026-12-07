@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_57.hex_dc.Thm_FirstOrderFG_picard_residual
 -- name    : FirstOrderFG.picard_residual
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:49:48.214327+00:00
 -- url     : https://prove2.me/theorems/57dc49cb-ce5c-4cc4-9b48-5afe17300ea5
 -- title:

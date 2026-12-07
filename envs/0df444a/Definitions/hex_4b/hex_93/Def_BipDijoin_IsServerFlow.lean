@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4b.hex_93.Def_BipDijoin_IsServerFlow
 -- name    : BipDijoin_IsServerFlow
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T21:46:24.570838+00:00
 -- url     : https://prove2.me/theorems/4b93c7d9-d733-40f4-b48d-0de3c183abf6
 -- title:

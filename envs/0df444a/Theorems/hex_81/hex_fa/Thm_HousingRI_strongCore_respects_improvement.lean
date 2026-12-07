@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_81.hex_fa.Thm_HousingRI_strongCore_respects_improvement
 -- name    : HousingRI.strongCore_respects_improvement
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:12:28.721992+00:00
 -- url     : https://prove2.me/theorems/81fae4cf-1a7f-42c1-93ed-ee898490a97c
 -- title:

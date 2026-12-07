@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_be.hex_45.Def_IrrevAccess_Supplement_coverValue
 -- name    : IrrevAccess_Supplement_coverValue
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T03:56:05.623228+00:00
 -- url     : https://prove2.me/theorems/be453abf-d9d6-4e90-9c2d-b06da95c7d09
 -- title:

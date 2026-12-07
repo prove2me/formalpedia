@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5f.hex_9a.Def_BenignDegen_Algorithms
 -- name    : BenignDegen_Algorithms
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:54:49.740194+00:00
 -- url     : https://prove2.me/theorems/5f9a94cd-082b-406f-a5ca-ab3ce9201264
 -- title:

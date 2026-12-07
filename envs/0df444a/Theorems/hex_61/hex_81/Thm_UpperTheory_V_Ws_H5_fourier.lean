@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_81.Thm_UpperTheory_V_Ws_H5_fourier
 -- name    : UpperTheory.V.Ws.H5.fourier
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:38:30.273939+00:00
 -- url     : https://prove2.me/theorems/61816cca-4ec8-5b30-9151-91aebfc87956

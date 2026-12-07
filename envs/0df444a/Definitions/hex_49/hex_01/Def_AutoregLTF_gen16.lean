@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_49.hex_01.Def_AutoregLTF_gen16
 -- name    : AutoregLTF_gen16
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:54:18.120799+00:00
 -- url     : https://prove2.me/theorems/4901f33f-ce6f-4703-8653-869e05d82480
 -- title:

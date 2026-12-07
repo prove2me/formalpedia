@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_8e.Thm_GlobalTheory_EisCT_unipotent_radical_compact_cover
 -- name    : GlobalTheory.EisCT.unipotent_radical_compact_cover
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T04:56:40.852389+00:00
 -- url     : https://prove2.me/theorems/1b8e610b-11fc-534e-8965-80518b535f77

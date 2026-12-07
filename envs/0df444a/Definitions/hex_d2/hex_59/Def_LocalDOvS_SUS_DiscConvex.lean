@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d2.hex_59.Def_LocalDOvS_SUS_DiscConvex
 -- name    : LocalDOvS_SUS_DiscConvex
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:24:04.501642+00:00
 -- url     : https://prove2.me/theorems/d2595927-f4d4-4bbf-b63f-b2861a563d80
 -- title:

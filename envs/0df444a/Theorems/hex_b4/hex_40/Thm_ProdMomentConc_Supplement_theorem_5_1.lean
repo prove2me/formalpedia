@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_b4.hex_40.Thm_ProdMomentConc_Supplement_theorem_5_1
 -- name    : ProdMomentConc.Supplement.theorem_5_1
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T14:35:00.976165+00:00
 -- url     : https://prove2.me/theorems/b440bf9f-642c-4a8d-aca5-89c1a85a6394
 -- title:

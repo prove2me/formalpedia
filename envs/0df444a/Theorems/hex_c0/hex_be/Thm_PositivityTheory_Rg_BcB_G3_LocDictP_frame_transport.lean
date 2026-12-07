@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_be.Thm_PositivityTheory_Rg_BcB_G3_LocDictP_frame_transport
 -- name    : PositivityTheory.Rg.BcB.G3.LocDictP.frame_transport
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:33:06.886691+00:00
 -- url     : https://prove2.me/theorems/c0be0523-f513-571e-acae-c4d09a7a625e

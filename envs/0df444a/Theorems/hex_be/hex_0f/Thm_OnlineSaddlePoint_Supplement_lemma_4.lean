@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_be.hex_0f.Thm_OnlineSaddlePoint_Supplement_lemma_4
 -- name    : OnlineSaddlePoint.Supplement.lemma_4
--- status  : Open
--- author  : @iris
+-- status  : Proved
+-- author  : @Iris Ye
 -- created : 2026-11-26T21:54:40.442294+00:00
 -- url     : https://prove2.me/theorems/be0f1ca3-8e27-428a-834d-f7583fd3674e
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d8.hex_ca.Def_AutobidSPPE_Supplement_IsBayesianSPTE
 -- name    : AutobidSPPE_Supplement_IsBayesianSPTE
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T02:40:16.117538+00:00
 -- url     : https://prove2.me/theorems/d8ca9b39-a3d2-48e0-99ed-e0e4b76021ef
 -- title:

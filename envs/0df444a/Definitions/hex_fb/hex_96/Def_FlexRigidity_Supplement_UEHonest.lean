@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_fb.hex_96.Def_FlexRigidity_Supplement_UEHonest
 -- name    : FlexRigidity_Supplement_UEHonest
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T22:09:27.533202+00:00
 -- url     : https://prove2.me/theorems/fb9658de-4f1d-4aac-94d3-c58ddac61fa8
 -- title:

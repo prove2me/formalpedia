@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_6d.hex_6e.Def_SpectrumLB_prpState
 -- name    : SpectrumLB_prpState
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:39:15.977828+00:00
 -- url     : https://prove2.me/theorems/6d6e9739-929e-4788-b5bf-776eca5a291e
 -- title:

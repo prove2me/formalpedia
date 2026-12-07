@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a4.hex_8f.Def_SecSampling_Supplement_ROSp
 -- name    : SecSampling_Supplement_ROSp
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-26T21:58:48.004465+00:00
 -- url     : https://prove2.me/theorems/a48f9f29-c5c8-4f4f-a20e-e95125789be9
 -- title:

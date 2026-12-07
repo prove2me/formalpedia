@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e7.hex_55.Def_CompDesignBFM_IsGood
 -- name    : CompDesignBFM_IsGood
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T06:34:58.464182+00:00
 -- url     : https://prove2.me/theorems/e755e23a-f070-4fb0-b014-4f6909c8f1a6
 -- title:

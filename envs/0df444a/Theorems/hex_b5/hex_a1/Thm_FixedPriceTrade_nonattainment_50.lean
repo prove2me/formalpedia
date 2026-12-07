@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_b5.hex_a1.Thm_FixedPriceTrade_nonattainment_50
 -- name    : FixedPriceTrade.nonattainment_50
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:42:02.401298+00:00
 -- url     : https://prove2.me/theorems/b5a1f164-6d15-4391-9460-61df1faf2f8b
 -- title:

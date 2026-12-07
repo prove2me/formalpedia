@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_15.hex_7b.Def_NoisyOWMPC_KeyedFamily
 -- name    : NoisyOWMPC_KeyedFamily
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T07:50:44.691191+00:00
 -- url     : https://prove2.me/theorems/157b71a4-26a8-4733-b193-e19f516fa58c
 -- title:

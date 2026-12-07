@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_2c.Thm_GlobalTheory_DivPtFourier_mem_divPts
 -- name    : GlobalTheory.DivPtFourier.mem_divPts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:30:27.380578+00:00
 -- url     : https://prove2.me/theorems/d92c9fdc-54da-5d64-a656-a01b84f48a75

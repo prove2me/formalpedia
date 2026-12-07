@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_33.hex_88.Def_RobustCtxPricing_Supplement_UnknownC
 -- name    : RobustCtxPricing_Supplement_UnknownC
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T02:03:59.237133+00:00
 -- url     : https://prove2.me/theorems/3388e2fb-a6df-4a55-8c43-4eb0af5d96da
 -- title:

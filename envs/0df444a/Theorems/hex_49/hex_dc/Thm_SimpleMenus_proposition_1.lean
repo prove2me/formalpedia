@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_49.hex_dc.Thm_SimpleMenus_proposition_1
 -- name    : SimpleMenus.proposition_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T13:39:06.19644+00:00
 -- url     : https://prove2.me/theorems/49dc9262-9dd5-4f05-9e7d-c5e980a4ecd9
 -- title:

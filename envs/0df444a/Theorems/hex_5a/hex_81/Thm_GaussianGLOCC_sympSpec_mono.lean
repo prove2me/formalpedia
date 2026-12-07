@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_5a.hex_81.Thm_GaussianGLOCC_sympSpec_mono
 -- name    : GaussianGLOCC.sympSpec_mono
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T15:24:51.558531+00:00
 -- url     : https://prove2.me/theorems/5a81d7bb-1a40-42ab-90c9-cf88cf5716b4
 -- title:

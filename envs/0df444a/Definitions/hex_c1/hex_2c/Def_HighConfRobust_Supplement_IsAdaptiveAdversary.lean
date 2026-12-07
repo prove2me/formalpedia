@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c1.hex_2c.Def_HighConfRobust_Supplement_IsAdaptiveAdversary
 -- name    : HighConfRobust_Supplement_IsAdaptiveAdversary
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T10:42:22.700593+00:00
 -- url     : https://prove2.me/theorems/c12c63d0-ca11-49d1-a40a-4e23556e8ab2
 -- title:

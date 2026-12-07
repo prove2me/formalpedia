@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_aa.hex_5f.Def_ProofCryptoSynergy_SubexpRandNIWIExists
 -- name    : ProofCryptoSynergy_SubexpRandNIWIExists
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T11:06:32.687287+00:00
 -- url     : https://prove2.me/theorems/aa5f726e-6397-4ab6-b950-5601417dc7cd
 -- title:

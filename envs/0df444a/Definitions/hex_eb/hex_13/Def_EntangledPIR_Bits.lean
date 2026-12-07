@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_eb.hex_13.Def_EntangledPIR_Bits
 -- name    : EntangledPIR_Bits
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T11:07:56.527007+00:00
 -- url     : https://prove2.me/theorems/eb134be1-74df-4e8f-b1c6-a2ab0e615d24
 -- title:

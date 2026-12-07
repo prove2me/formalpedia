@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_44.hex_64.Thm_MCPoise_theorem_C_1
 -- name    : MCPoise.theorem_C_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:36:30.375073+00:00
 -- url     : https://prove2.me/theorems/4464ace7-7bd4-4c78-acfb-d0156b2715a2
 -- title:

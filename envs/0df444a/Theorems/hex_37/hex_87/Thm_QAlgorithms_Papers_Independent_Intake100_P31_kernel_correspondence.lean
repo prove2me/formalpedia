@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_87.Thm_QAlgorithms_Papers_Independent_Intake100_P31_kernel_correspondence
 -- name    : QAlgorithms.Papers.Independent.Intake100.P31.kernel_correspondence
--- status  : Open
+-- status  : Proved
 -- author  : @Gohan
 -- created : 2026-10-30T17:42:19.344134+00:00
 -- url     : https://prove2.me/theorems/37870544-89c2-47dc-b24b-adc0ec0a6760

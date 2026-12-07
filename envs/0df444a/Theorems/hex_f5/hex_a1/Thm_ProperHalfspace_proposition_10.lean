@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_f5.hex_a1.Thm_ProperHalfspace_proposition_10
 -- name    : ProperHalfspace.proposition_10
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T11:03:44.382581+00:00
 -- url     : https://prove2.me/theorems/f5a18b82-11ac-4eb5-a72e-54675793495e
 -- title:

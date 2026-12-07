@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e1.hex_69.Def_BauerleRiederMDP_TransactionCosts_Market_statePath
 -- name    : BauerleRiederMDP_TransactionCosts_Market_statePath
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:26:13.832598+00:00
 -- url     : https://prove2.me/theorems/e1693096-27b9-4819-a6c8-24552a6acc95
 -- title:

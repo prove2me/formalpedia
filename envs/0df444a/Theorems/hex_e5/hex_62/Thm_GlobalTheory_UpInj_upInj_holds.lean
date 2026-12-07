@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_62.Thm_GlobalTheory_UpInj_upInj_holds
 -- name    : GlobalTheory.UpInj.upInj_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:27:49.41781+00:00
 -- url     : https://prove2.me/theorems/e5620dc0-d8a0-5649-8657-aea28a4faf81

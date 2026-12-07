@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_c6.Thm_GlobalTheory_T_realLowestKType_of_extremalVectorCase
 -- name    : GlobalTheory.T.realLowestKType_of_extremalVectorCase
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:10:43.37349+00:00
 -- url     : https://prove2.me/theorems/6fc63382-edd7-52d9-85db-a63a1bfc2658

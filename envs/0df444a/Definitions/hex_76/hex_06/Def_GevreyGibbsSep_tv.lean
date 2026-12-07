@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_76.hex_06.Def_GevreyGibbsSep_tv
 -- name    : GevreyGibbsSep_tv
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T16:35:39.880348+00:00
 -- url     : https://prove2.me/theorems/7606c7be-a3e7-422c-b87e-674709e12400
 -- title:

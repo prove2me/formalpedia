@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_8b.Thm_P2M_GlobalTheory_WittIso_exists_rational_to_x__7a2982888cc5
 -- name    : P2M_GlobalTheory_WittIso_exists_rational_to_x__7a2982888cc5
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:28:11.549108+00:00
 -- url     : https://prove2.me/theorems/708be6e4-c7c0-5f57-a16b-fbba53136430

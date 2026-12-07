@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_1d.hex_6e.Def_GroupIsoPoly_Supplement_classicalGroup
 -- name    : GroupIsoPoly_Supplement_classicalGroup
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T13:25:51.37621+00:00
 -- url     : https://prove2.me/theorems/1d6e6749-930a-40ce-b83f-2fbe67849fe7
 -- title:

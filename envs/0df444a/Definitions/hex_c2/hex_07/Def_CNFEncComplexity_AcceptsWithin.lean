@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c2.hex_07.Def_CNFEncComplexity_AcceptsWithin
 -- name    : CNFEncComplexity_AcceptsWithin
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:31:07.74243+00:00
 -- url     : https://prove2.me/theorems/c2070bc5-2786-4cbd-a24e-95197d40a7ab
 -- title:

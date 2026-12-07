@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_00.hex_55.Thm_CoRSuccGap_proposition_3_3
 -- name    : CoRSuccGap.proposition_3_3
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T21:49:20.554604+00:00
 -- url     : https://prove2.me/theorems/005520b4-6b4b-43aa-87ca-1fb58f103d7d
 -- title:

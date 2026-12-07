@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c5.hex_91.Def_AvoidPlast_lg
 -- name    : AvoidPlast_lg
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T06:37:02.35843+00:00
 -- url     : https://prove2.me/theorems/c591b281-6fe9-4099-b8d9-ced67c837a32
 -- title:

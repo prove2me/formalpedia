@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_55.hex_e8.Def_SplayDynOpt_Supplement_splitCost
 -- name    : SplayDynOpt_Supplement_splitCost
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T04:08:58.32565+00:00
 -- url     : https://prove2.me/theorems/55e80712-35c7-42af-9d5c-8dfaa67af912
 -- title:

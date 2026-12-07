@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f0.hex_eb.Def_NoisyOWMPC_ChannelTest
 -- name    : NoisyOWMPC_ChannelTest
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T07:49:44.242208+00:00
 -- url     : https://prove2.me/theorems/f0eb2984-b90b-4c2c-b03a-2ba05a1e4a13
 -- title:

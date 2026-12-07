@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_15.Thm_GlobalTheory_BSP_exists_gal_of_teichmuller_congr
 -- name    : GlobalTheory.BSP.exists_gal_of_teichmuller_congr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:21:03.882279+00:00
 -- url     : https://prove2.me/theorems/481529ed-f003-522c-b837-1f952bc56495

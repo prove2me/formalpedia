@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_94.hex_b1.Thm_ModFormPIR_Supplement_theorem_11_9
 -- name    : ModFormPIR.Supplement.theorem_11_9
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T06:49:58.362452+00:00
 -- url     : https://prove2.me/theorems/94b180b4-3c62-4284-bdfd-fee609e3b30f
 -- title:

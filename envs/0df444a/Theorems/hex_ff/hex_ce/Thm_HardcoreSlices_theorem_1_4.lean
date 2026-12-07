@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ff.hex_ce.Thm_HardcoreSlices_theorem_1_4
 -- name    : HardcoreSlices.theorem_1_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T06:37:51.51205+00:00
 -- url     : https://prove2.me/theorems/ffce083c-1bca-41ea-9951-700e3ed724e6
 -- title:

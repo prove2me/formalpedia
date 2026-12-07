@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9e.hex_e3.Def_MultiStageAlloc_Decomposition
 -- name    : MultiStageAlloc_Decomposition
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T05:31:41.980215+00:00
 -- url     : https://prove2.me/theorems/9ee38cd0-3d16-4f8b-aa92-dc3b10f09d0b
 -- title:

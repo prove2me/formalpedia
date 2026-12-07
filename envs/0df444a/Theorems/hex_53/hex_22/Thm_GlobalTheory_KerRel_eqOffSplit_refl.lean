@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_22.Thm_GlobalTheory_KerRel_eqOffSplit_refl
 -- name    : GlobalTheory.KerRel.eqOffSplit_refl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:41:11.738611+00:00
 -- url     : https://prove2.me/theorems/5322d4bd-dffd-53b8-b2af-8a2dd5a852b3

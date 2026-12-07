@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_7b.hex_18.Thm_OnlineWass_one_step_dual
 -- name    : OnlineWass.one_step_dual
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:18:14.4907+00:00
 -- url     : https://prove2.me/theorems/7b180a9e-c76c-44d5-8a04-bf57d5d443b9
 -- title:

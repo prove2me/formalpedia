@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_13.hex_f5.Thm_GyoriLovasz_lemma_3_1
 -- name    : GyoriLovasz.lemma_3_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:52:19.305193+00:00
 -- url     : https://prove2.me/theorems/13f596bd-d29f-4a8b-a53b-727a0692868a
 -- title:

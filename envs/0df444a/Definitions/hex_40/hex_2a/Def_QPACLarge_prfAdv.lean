@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_40.hex_2a.Def_QPACLarge_prfAdv
 -- name    : QPACLarge_prfAdv
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:06:51.41473+00:00
 -- url     : https://prove2.me/theorems/402ab45f-ee76-4e38-8e53-20faef2ae7b7
 -- title:

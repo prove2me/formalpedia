@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_37.hex_81.Thm_GraphNNSphere_eq_5_6_radii
 -- name    : GraphNNSphere.eq_5_6_radii
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T06:43:51.785837+00:00
 -- url     : https://prove2.me/theorems/378181ae-4f8e-4b49-90ed-a96b8813a8da
 -- title:

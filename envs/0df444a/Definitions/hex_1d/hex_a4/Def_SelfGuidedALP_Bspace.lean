@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_1d.hex_a4.Def_SelfGuidedALP_Bspace
 -- name    : SelfGuidedALP_Bspace
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:24:37.744979+00:00
 -- url     : https://prove2.me/theorems/1da4f484-0d37-464c-b59a-ac285e91062f
 -- title:

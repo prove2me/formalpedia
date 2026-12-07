@@ -10593,7 +10593,7 @@
 {"parent": "ThreeSum.TernaryParameters.log_three_bounds", "child": "Submission_ThreeSum_TernaryParameters", "via": ["solution", "statement"]}
 {"parent": "ThreeSum.TernaryParameters.log_two_pos", "child": "Submission_ThreeSum_BinomialEntropy", "via": ["solution", "statement"]}
 {"parent": "ThreeSum.TernaryParameters.log_two_pos", "child": "Submission_ThreeSum_TernaryParameters", "via": ["solution", "statement"]}
-{"parent": "ThreeSum.TernaryParameters.log_two_pos", "child": "ThreeSum.Parameters.log_two_pos", "via": ["statement"]}
+{"parent": "ThreeSum.TernaryParameters.log_two_pos", "child": "ThreeSum.Parameters.log_two_pos", "via": ["solution", "statement"]}
 {"parent": "ThreeSum.TernaryParameters.log_y_bounds", "child": "Submission_ThreeSum_BinomialEntropy", "via": ["solution", "statement"]}
 {"parent": "ThreeSum.TernaryParameters.log_y_bounds", "child": "Submission_ThreeSum_TernaryParameters", "via": ["solution", "statement"]}
 {"parent": "ThreeSum.TernaryParameters.log_z_bounds", "child": "Submission_ThreeSum_BinomialEntropy", "via": ["solution", "statement"]}

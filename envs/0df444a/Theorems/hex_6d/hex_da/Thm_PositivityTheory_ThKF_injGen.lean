@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_da.Thm_PositivityTheory_ThKF_injGen
 -- name    : PositivityTheory.ThKF.injGen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:36:22.341072+00:00
 -- url     : https://prove2.me/theorems/6dda64a2-fbb9-540b-9230-49197a08b0cd

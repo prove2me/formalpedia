@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_63.hex_c9.Def_LeastMajorized_IsLeastABMajorized
 -- name    : LeastMajorized_IsLeastABMajorized
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:48:33.416083+00:00
 -- url     : https://prove2.me/theorems/63c951c9-96b7-44ed-93ee-a636ba2052c6
 -- title:

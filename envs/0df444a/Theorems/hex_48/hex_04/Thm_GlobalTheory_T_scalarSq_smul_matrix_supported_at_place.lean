@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_04.Thm_GlobalTheory_T_scalarSq_smul_matrix_supported_at_place
 -- name    : GlobalTheory.T.scalarSq_smul_matrix_supported_at_place
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T06:41:06.234734+00:00
 -- url     : https://prove2.me/theorems/4804cb20-7223-5eda-a25b-3698dfe5ffd2

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_92.hex_2d.Def_GL2QFT_Supplement_RepTheory
 -- name    : GL2QFT_Supplement_RepTheory
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T01:34:53.875+00:00
 -- url     : https://prove2.me/theorems/922d4bfa-8a08-4c8e-9f8a-71704c568bc8
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_98.hex_22.Thm_QCopyMono_path_expectation
 -- name    : QCopyMono.path_expectation
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:46:06.786197+00:00
 -- url     : https://prove2.me/theorems/9822891f-a97c-4508-91dd-245c7823ff07
 -- title:

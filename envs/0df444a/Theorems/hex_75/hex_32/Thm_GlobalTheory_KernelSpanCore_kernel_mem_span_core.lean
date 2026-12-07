@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_32.Thm_GlobalTheory_KernelSpanCore_kernel_mem_span_core
 -- name    : GlobalTheory.KernelSpanCore.kernel_mem_span_core
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T06:16:31.269496+00:00
 -- url     : https://prove2.me/theorems/753260a7-e0dc-586f-9190-d4d1033b397b

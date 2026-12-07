@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_58.hex_00.Def_RouzeFranca_LearnGibbs_W1Le
 -- name    : RouzeFranca_LearnGibbs_W1Le
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:46:54.243447+00:00
 -- url     : https://prove2.me/theorems/58000ae4-a3c0-4482-b892-e78bea08a981
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_13.hex_ff.Def_PlatformCournot_poa
 -- name    : PlatformCournot_poa
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:26:38.759074+00:00
 -- url     : https://prove2.me/theorems/13ffe0b8-9b0e-486c-bbd1-35cabab46f6a
 -- title:

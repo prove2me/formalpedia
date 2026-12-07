@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_f2.Thm_PositivityTheory_ThKF0_omega_eq
 -- name    : PositivityTheory.ThKF0.omega_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T03:00:01.873539+00:00
 -- url     : https://prove2.me/theorems/c7f21ab8-4c22-58b9-9528-c889548b6ae0

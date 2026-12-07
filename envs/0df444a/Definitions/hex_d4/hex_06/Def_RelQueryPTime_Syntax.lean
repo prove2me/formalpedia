@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d4.hex_06.Def_RelQueryPTime_Syntax
 -- name    : RelQueryPTime_Syntax
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:39:06.918537+00:00
 -- url     : https://prove2.me/theorems/d40637c3-e107-4cc1-825e-77f7e36d4593
 -- title:

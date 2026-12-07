@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_fc.hex_5a.Def_FeedbackSwitching_Supplement_comparisonProbing
 -- name    : FeedbackSwitching_Supplement_comparisonProbing
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T01:20:10.0795+00:00
 -- url     : https://prove2.me/theorems/fc5ad20c-b3d2-4eef-87d0-7f2c7ff04eaf
 -- title:

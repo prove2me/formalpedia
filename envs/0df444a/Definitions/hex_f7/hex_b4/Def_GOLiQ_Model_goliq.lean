@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f7.hex_b4.Def_GOLiQ_Model_goliq
 -- name    : GOLiQ_Model_goliq
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:52:08.335389+00:00
 -- url     : https://prove2.me/theorems/f7b4b9d1-4f34-4920-b230-e7c19d7fcafc
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_79.Thm_GlobalTheory_T_localZetaSums_absolutely_convergent_uniform
 -- name    : GlobalTheory.T.localZetaSums_absolutely_convergent_uniform
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T06:33:28.095944+00:00
 -- url     : https://prove2.me/theorems/6f7969f2-64ad-5ca8-8157-93c633579cd5

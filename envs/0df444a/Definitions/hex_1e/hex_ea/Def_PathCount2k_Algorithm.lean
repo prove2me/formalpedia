@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_1e.hex_ea.Def_PathCount2k_Algorithm
 -- name    : PathCount2k_Algorithm
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:45:21.237285+00:00
 -- url     : https://prove2.me/theorems/1eeaa042-4623-4679-90ab-dfd4f3836f62
 -- title:

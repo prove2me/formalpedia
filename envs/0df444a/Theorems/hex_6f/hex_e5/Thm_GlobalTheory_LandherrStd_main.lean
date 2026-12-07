@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_e5.Thm_GlobalTheory_LandherrStd_main
 -- name    : GlobalTheory.LandherrStd.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T00:43:56.407373+00:00
 -- url     : https://prove2.me/theorems/6fe5d279-54e2-51e4-848c-6752e90e33fd

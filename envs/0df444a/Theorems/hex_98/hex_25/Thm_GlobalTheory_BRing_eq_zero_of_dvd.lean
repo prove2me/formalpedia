@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_25.Thm_GlobalTheory_BRing_eq_zero_of_dvd
 -- name    : GlobalTheory.BRing.eq_zero_of_dvd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-05T22:56:46.988231+00:00
 -- url     : https://prove2.me/theorems/98258d91-74f2-548b-9a81-5c2e78b4523a

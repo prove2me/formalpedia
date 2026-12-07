@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f2.hex_35.Def_HedgePSNV_Supplement_PayoffAssumptions
 -- name    : HedgePSNV_Supplement_PayoffAssumptions
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-27T03:52:19.370115+00:00
 -- url     : https://prove2.me/theorems/f2357a45-f31c-45de-9f03-6e3af99b766f
 -- title:

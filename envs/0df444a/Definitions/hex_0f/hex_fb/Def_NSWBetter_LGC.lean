@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0f.hex_fb.Def_NSWBetter_LGC
 -- name    : NSWBetter_LGC
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T07:00:30.6992+00:00
 -- url     : https://prove2.me/theorems/0ffb30e0-df83-4d52-8aaa-5d24e615dd6e
 -- title:

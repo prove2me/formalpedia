@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_85.hex_ed.Thm_SmallLossGraph_theorem_3_6
 -- name    : SmallLossGraph.theorem_3_6
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T07:55:24.505104+00:00
 -- url     : https://prove2.me/theorems/85ed5290-d6fc-424a-bc01-6290744676f5
 -- title:

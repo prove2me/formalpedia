@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_de.hex_07.Thm_ImpuritySim_corollary_4_8
 -- name    : ImpuritySim.corollary_4_8
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-11T08:36:12.691683+00:00
 -- url     : https://prove2.me/theorems/de07ffff-69a4-407b-9791-dfa1d6df685b
 -- title:

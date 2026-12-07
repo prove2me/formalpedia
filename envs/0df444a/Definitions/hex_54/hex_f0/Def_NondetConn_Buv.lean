@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_54.hex_f0.Def_NondetConn_Buv
 -- name    : NondetConn_Buv
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T06:23:49.337191+00:00
 -- url     : https://prove2.me/theorems/54f00353-28ab-400f-95aa-00bb72e99897
 -- title:

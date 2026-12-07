@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_2e.hex_77.Def_OnlineBinCover_Supplement_OrderOblivious
 -- name    : OnlineBinCover_Supplement_OrderOblivious
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T23:35:23.102667+00:00
 -- url     : https://prove2.me/theorems/2e77c1c2-3b91-47b5-9c29-44676d8448d0
 -- title:

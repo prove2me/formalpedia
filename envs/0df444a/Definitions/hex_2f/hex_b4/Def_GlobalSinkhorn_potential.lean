@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_2f.hex_b4.Def_GlobalSinkhorn_potential
 -- name    : GlobalSinkhorn_potential
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T04:22:05.83159+00:00
 -- url     : https://prove2.me/theorems/2fb4ec77-9043-445d-9489-802a675a2bbd
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_50.hex_24.Def_ProperHalfspace_Regularity
 -- name    : ProperHalfspace_Regularity
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T11:00:52.687908+00:00
 -- url     : https://prove2.me/theorems/5024207a-4e90-4d20-9f50-dc4377762f07
 -- title:

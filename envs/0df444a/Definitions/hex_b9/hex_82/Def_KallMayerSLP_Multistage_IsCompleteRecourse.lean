@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b9.hex_82.Def_KallMayerSLP_Multistage_IsCompleteRecourse
 -- name    : KallMayerSLP_Multistage_IsCompleteRecourse
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:12:59.609699+00:00
 -- url     : https://prove2.me/theorems/b9824d7a-dd76-47ad-b7ab-2020fe124d10
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_82.Thm_GlobalTheory_HTW_RecS_jointCD_of_large
 -- name    : GlobalTheory.HTW.RecS.jointCD_of_large
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-05T18:55:45.344091+00:00
 -- url     : https://prove2.me/theorems/288213ad-6cd2-5187-b8d9-2bd0f414b6a9

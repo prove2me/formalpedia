@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_b7.hex_9d.Thm_WagerFairDiv_theorem_3_bbOnSupport_of_pareto
 -- name    : WagerFairDiv.theorem_3_bbOnSupport_of_pareto
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:15:57.207997+00:00
 -- url     : https://prove2.me/theorems/b79d06b2-6878-4060-aaa6-23840daa212f
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_0d.Thm_BatchStabilizer_Learning_lemma_5_8
 -- name    : BatchStabilizer.Learning.lemma_5_8
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-11T04:36:27.891212+00:00
 -- url     : https://prove2.me/theorems/db0d7910-3cc4-4979-9143-8c4e9403190a

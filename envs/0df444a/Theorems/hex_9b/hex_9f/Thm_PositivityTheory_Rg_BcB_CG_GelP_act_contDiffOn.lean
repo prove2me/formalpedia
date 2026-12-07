@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_9f.Thm_PositivityTheory_Rg_BcB_CG_GelP_act_contDiffOn
 -- name    : PositivityTheory.Rg.BcB.CG.GelP.act_contDiffOn
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:52:33.648092+00:00
 -- url     : https://prove2.me/theorems/9b9f1f40-b21b-5541-ae90-1ee2b7faea6f

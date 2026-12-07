@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_df.hex_52.Thm_CopylessCRA_c3_imp_c2
 -- name    : CopylessCRA.c3_imp_c2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:46:38.166759+00:00
 -- url     : https://prove2.me/theorems/df5252b1-0422-497a-b0e3-86fe471e348c
 -- title:

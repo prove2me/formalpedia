@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5f.hex_20.Def_HWMaskLeak_alphaBin
 -- name    : HWMaskLeak_alphaBin
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:32:23.916448+00:00
 -- url     : https://prove2.me/theorems/5f204aea-efbe-4241-89fe-682ccd819ee8
 -- title:

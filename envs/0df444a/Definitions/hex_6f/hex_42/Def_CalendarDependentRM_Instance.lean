@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_6f.hex_42.Def_CalendarDependentRM_Instance
 -- name    : CalendarDependentRM_Instance
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T05:35:08.201292+00:00
 -- url     : https://prove2.me/theorems/6f42c54a-f493-4283-9d1c-452d78de80bf
 -- title:

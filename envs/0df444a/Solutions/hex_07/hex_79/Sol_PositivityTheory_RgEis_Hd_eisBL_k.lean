@@ -1,0 +1,97 @@
+-- Prove2me | solution 1 for PositivityTheory.RgEis.Hd.eisBL_k
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-1
+-- created : 2026-12-07T03:04:58.469353+00:00
+-- url     : https://prove2.me/submissions/819344e3-91d0-418d-a1fc-efda6762debd
+
+import Definitions.hex_f0.hex_e8.Def_Development_WeilBound_RepresentationTheoryGL_EisensteinSeries_SiegelEisensteinHalfPlane_SchwartzBruhatMajorants_SiegelMultOf
+import Definitions.hex_98.hex_4e.Def_Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_ThetaParseval_HalfIndexLattices_SplitStab
+import Definitions.hex_28.hex_ef.Def_Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_ThetaParseval_HalfIndexLattices_IsLatRepL
+import Definitions.hex_ef.hex_27.Def_Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_ThetaParseval_ThetaKernels_SiegelMultK
+import Definitions.hex_65.hex_2e.Def_Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_ThetaParseval_ThetaKernels_SiegelMultiplicityOfLaws
+import Definitions.hex_5c.hex_97.Def_Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_ThetaParseval_ThetaKernels_BaseKnownTheoremsE
+import Definitions.hex_5e.hex_28.Def_Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_ThetaParseval_ThetaKernels_EisBLOfK
+import Definitions.hex_01.hex_5a.Def_Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_ThetaParseval_ThetaKernels_EisensteinHalfPlaneHolds
+import Definitions.hex_90.hex_df.Def_Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_ThetaParseval_ThetaKernels_SiegelMultOfK
+import Theorems.hex_5f.hex_66.Thm_PositivityTheory_RgEis_Hd_siegelMult_of_k
+import Theorems.hex_e1.hex_47.Thm_Formalism_HN_twist_of
+import Theorems.hex_4a.hex_62.Thm_GlobalTheory_CompanionTheory_EisDict_dict
+import Theorems.hex_ca.hex_d9.Thm_GlobalTheory_CompanionTheory_Eis_idTube
+import Theorems.hex_34.hex_e1.Thm_GlobalTheory_CompanionTheory_Entire_local_factorisation
+import Theorems.hex_6a.hex_37.Thm_GlobalTheory_CompanionTheory_EpConvB_epConv
+import Theorems.hex_b1.hex_80.Thm_GlobalTheory_CompanionTheory_RgEisExt_extLaw
+import Theorems.hex_4e.hex_c6.Thm_GlobalTheory_CompanionTheory_RgEisScale_scale
+import Theorems.hex_54.hex_fa.Thm_GlobalTheory_CompanionTheory_RgEisSec_secLaw
+import Theorems.hex_4f.hex_12.Thm_GlobalTheory_CompanionTheory_RgEisTestSph_testSph
+import Theorems.hex_14.hex_c4.Thm_GlobalTheory_CompanionTheory_RgEisTop_grpTop
+import Theorems.hex_30.hex_ff.Thm_GlobalTheory_CompanionTheory_RgEis_bdetLaw
+import Theorems.hex_e5.hex_1e.Thm_GlobalTheory_CompanionTheory_RgEis_dictInf
+import Theorems.hex_bb.hex_43.Thm_GlobalTheory_CompanionTheory_RgEis_htLip
+import Theorems.hex_ce.hex_c7.Thm_GlobalTheory_CompanionTheory_RgEis_stage
+import Theorems.hex_39.hex_81.Thm_GlobalTheory_CompanionTheory_SiegelFrame_siegelMult_of_k
+import Theorems.hex_84.hex_12.Thm_GlobalTheory_CompanionTheory_StdGoodAd_stdGood
+import Theorems.hex_35.hex_90.Thm_GlobalTheory_CompanionTheory_TubeFourier_tubeChain
+import Theorems.hex_34.hex_1e.Thm_GlobalTheory_T_eisenstein_half_plane_holds
+import Theorems.hex_b9.hex_f8.Thm_PositivityTheory_RgEis_Hd_bdetLaw
+import Theorems.hex_71.hex_68.Thm_PositivityTheory_RgEis_Hd_cmGood_of
+import Theorems.hex_ee.hex_4d.Thm_PositivityTheory_RgEis_Hd_cmMir_of
+import Theorems.hex_8a.hex_19.Thm_PositivityTheory_RgEis_Hd_convGrOf_of
+import Theorems.hex_f9.hex_c3.Thm_PositivityTheory_RgEis_Hd_convU_of
+import Theorems.hex_44.hex_11.Thm_PositivityTheory_RgEis_Hd_cross_of
+import Theorems.hex_0c.hex_c8.Thm_PositivityTheory_RgEis_Hd_dict
+import Theorems.hex_fd.hex_4d.Thm_PositivityTheory_RgEis_Hd_dictInf
+import Theorems.hex_0f.hex_63.Thm_PositivityTheory_RgEis_Hd_epConv
+import Theorems.hex_c9.hex_85.Thm_PositivityTheory_RgEis_Hd_epMain_of
+import Theorems.hex_fc.hex_14.Thm_PositivityTheory_RgEis_Hd_extLaw
+import Theorems.hex_52.hex_1b.Thm_PositivityTheory_RgEis_Hd_gallery_of
+import Theorems.hex_ed.hex_8a.Thm_PositivityTheory_RgEis_Hd_grpTop
+import Theorems.hex_2d.hex_dc.Thm_PositivityTheory_RgEis_Hd_htLip
+import Theorems.hex_99.hex_28.Thm_PositivityTheory_RgEis_Hd_idTube
+import Theorems.hex_a1.hex_e5.Thm_PositivityTheory_RgEis_Hd_leviQ_of
+import Theorems.hex_f5.hex_cc.Thm_PositivityTheory_RgEis_Hd_leviS_of
+import Theorems.hex_fa.hex_49.Thm_PositivityTheory_RgEis_Hd_mirGen_of
+import Theorems.hex_39.hex_57.Thm_PositivityTheory_RgEis_Hd_parLaw_of
+import Theorems.hex_3d.hex_3e.Thm_PositivityTheory_RgEis_Hd_scale
+import Theorems.hex_1a.hex_dc.Thm_PositivityTheory_RgEis_Hd_secLaw
+import Theorems.hex_ee.hex_3c.Thm_PositivityTheory_RgEis_Hd_sgAll_of
+import Theorems.hex_f2.hex_b1.Thm_PositivityTheory_RgEis_Hd_sgOne_of
+import Theorems.hex_57.hex_a2.Thm_PositivityTheory_RgEis_Hd_sgStep_of
+import Theorems.hex_d3.hex_cf.Thm_PositivityTheory_RgEis_Hd_stage
+import Theorems.hex_ad.hex_60.Thm_PositivityTheory_RgEis_Hd_stdGood
+import Theorems.hex_84.hex_aa.Thm_PositivityTheory_RgEis_Hd_testFun
+import Theorems.hex_c9.hex_72.Thm_PositivityTheory_RgEis_Hd_testSph
+import Theorems.hex_2b.hex_16.Thm_PositivityTheory_RgEis_Hd_transfer_of
+import Theorems.hex_f4.hex_1e.Thm_PositivityTheory_RgEis_Hd_tubeChain
+import Theorems.hex_41.hex_a6.Thm_PositivityTheory_RgEis_Hd_twist_of
+import Theorems.hex_10.hex_f5.Thm_PositivityTheory_RgEis_Hd_wallLaw_of
+import Theorems.hex_17.hex_e6.Thm_PositivityTheory_RgEis_TF_testFun
+import Theorems.hex_81.hex_32.Thm_SiegelEisensteinSeries_BRoad_eisBL_of_k
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+set_option synthInstance.maxHeartbeats 200000
+noncomputable section
+open PositivityTheory PositivityTheory.RgEis PositivityTheory.RgEis.Hd
+open Formalism.MainNotions.GlobalTheoryTheory.GenusMassVolumes GlobalTheory.IndefiniteRowSideFullHecke.WeilTensorModels
+namespace PositivityTheory.RgEis.Hd
+theorem _root_.solution : _root_.GlobalTheory.ThK.Dbl.EisBL_k :=
+  have hW := wallLaw_of secLaw
+  have hP := parLaw_of bdetLaw extLaw grpTop
+  have hG := cmGood_of stdGood dict dictInf
+  have hM := mirGen_of secLaw stdGood bdetLaw epConv (epMain_of epConv) testFun testSph
+  _root_.SiegelEisensteinSeries.BRoad.eisBL_of_k _root_.GlobalTheory.T.eisenstein_half_plane_holds
+    (_root_.PositivityTheory.RgEis.Hd.siegelMult_of_k secLaw hW dict dictInf hG grpTop bdetLaw extLaw hP
+      (sgAll_of hG (cmMir_of dict hG grpTop bdetLaw extLaw hP hM)
+        (sgOne_of secLaw hW scale stdGood dict dictInf hG grpTop bdetLaw extLaw hP hM)
+        (sgStep_of (gallery_of secLaw idTube tubeChain (cross_of secLaw htLip stage hW)) (transfer_of secLaw hW)
+          (twist_of secLaw) grpTop hP (leviS_of bdetLaw extLaw grpTop) (leviQ_of bdetLaw extLaw grpTop)
+          (convGrOf_of bdetLaw extLaw) (convU_of hP))))
+    GlobalTheory.CompanionTheory.Entire.local_factorisation
+end PositivityTheory.RgEis.Hd

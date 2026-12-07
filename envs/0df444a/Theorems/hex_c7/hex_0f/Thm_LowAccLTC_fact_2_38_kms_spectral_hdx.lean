@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c7.hex_0f.Thm_LowAccLTC_fact_2_38_kms_spectral_hdx
 -- name    : LowAccLTC.fact_2_38_kms_spectral_hdx
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:38:30.223423+00:00
 -- url     : https://prove2.me/theorems/c70fe109-48b9-4841-b275-00ab0a54499a
 -- title:

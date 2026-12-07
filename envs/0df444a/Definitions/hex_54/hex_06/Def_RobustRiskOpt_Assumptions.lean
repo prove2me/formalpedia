@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_54.hex_06.Def_RobustRiskOpt_Assumptions
 -- name    : RobustRiskOpt_Assumptions
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:41:59.328135+00:00
 -- url     : https://prove2.me/theorems/5406bc05-d649-423e-8d5e-3203a312e7c3
 -- title:

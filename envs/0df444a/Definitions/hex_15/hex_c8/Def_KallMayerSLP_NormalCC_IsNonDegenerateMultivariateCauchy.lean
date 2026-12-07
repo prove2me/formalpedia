@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_15.hex_c8.Def_KallMayerSLP_NormalCC_IsNonDegenerateMultivariateCauchy
 -- name    : KallMayerSLP_NormalCC_IsNonDegenerateMultivariateCauchy
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:11:37.37199+00:00
 -- url     : https://prove2.me/theorems/15c8426a-e903-4e33-9c6a-f21656e98e73
 -- title:

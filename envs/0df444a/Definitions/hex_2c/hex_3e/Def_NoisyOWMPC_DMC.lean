@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_2c.hex_3e.Def_NoisyOWMPC_DMC
 -- name    : NoisyOWMPC_DMC
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T07:40:56.270459+00:00
 -- url     : https://prove2.me/theorems/2c3e1efe-ba73-4dc8-99a5-f44237db044b
 -- title:

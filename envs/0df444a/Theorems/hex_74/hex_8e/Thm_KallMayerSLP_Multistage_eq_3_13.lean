@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_74.hex_8e.Thm_KallMayerSLP_Multistage_eq_3_13
 -- name    : KallMayerSLP.Multistage.eq_3_13
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:19:00.670439+00:00
 -- url     : https://prove2.me/theorems/748e4432-9172-453a-854a-5cbfdc8e40f0
 -- title:

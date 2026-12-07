@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_87.Thm_GlobalTheory_T_boundary_potential_section_atlas
 -- name    : GlobalTheory.T.boundary_potential_section_atlas
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:03:25.24924+00:00
 -- url     : https://prove2.me/theorems/d787af47-a082-5e0a-8bf1-d08091d4bd1e

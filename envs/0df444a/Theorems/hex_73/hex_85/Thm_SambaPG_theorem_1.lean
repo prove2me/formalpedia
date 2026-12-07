@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_73.hex_85.Thm_SambaPG_theorem_1
 -- name    : SambaPG.theorem_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:40:41.525719+00:00
 -- url     : https://prove2.me/theorems/73851197-5850-42e4-9e3c-2985e59b3ee5
 -- title:

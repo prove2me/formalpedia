@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_ef.Thm_GlobalTheory_ConjSch_conj_mem_schA
 -- name    : GlobalTheory.ConjSch.conj_mem_schA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T00:35:32.283054+00:00
 -- url     : https://prove2.me/theorems/d2ef523d-a442-5ee2-aa6f-b45d21f1c071

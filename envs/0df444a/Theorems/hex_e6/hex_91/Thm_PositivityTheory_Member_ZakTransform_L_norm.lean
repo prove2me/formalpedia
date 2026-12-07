@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_91.Thm_PositivityTheory_Member_ZakTransform_L_norm
 -- name    : PositivityTheory.Member.ZakTransform.L_norm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:31:33.133874+00:00
 -- url     : https://prove2.me/theorems/e69145f2-5cda-5db0-88cc-3b5544a6c4f7

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_f2.hex_35.Thm_MinSumFPT_isometry_display
 -- name    : MinSumFPT.isometry_display
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T17:17:04.802419+00:00
 -- url     : https://prove2.me/theorems/f2351571-fe3c-44a8-b026-3487b9bf33e3
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5d.hex_09.Def_MissionAbort_IsLifetimeLaw
 -- name    : MissionAbort_IsLifetimeLaw
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:47:51.744394+00:00
 -- url     : https://prove2.me/theorems/5d09b4f8-800f-4db6-989b-602f14419624
 -- title:

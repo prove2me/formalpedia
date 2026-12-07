@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_33.hex_19.Thm_EnvelopeMSLP_lemma_1
 -- name    : EnvelopeMSLP.lemma_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:26:49.128062+00:00
 -- url     : https://prove2.me/theorems/3319bbe4-f834-427a-ad79-ab6af5762d0c
 -- title:

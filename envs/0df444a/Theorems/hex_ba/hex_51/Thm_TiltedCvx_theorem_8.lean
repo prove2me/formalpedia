@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ba.hex_51.Thm_TiltedCvx_theorem_8
 -- name    : TiltedCvx.theorem_8
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:42:18.986233+00:00
 -- url     : https://prove2.me/theorems/ba511d06-c8c8-413e-9620-8e58346d791b
 -- title:

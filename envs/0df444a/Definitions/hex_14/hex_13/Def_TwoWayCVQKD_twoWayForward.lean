@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_14.hex_13.Def_TwoWayCVQKD_twoWayForward
 -- name    : TwoWayCVQKD_twoWayForward
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:44:47.050206+00:00
 -- url     : https://prove2.me/theorems/1413ee9b-82ea-4cee-a071-c5ccf5b55b3a
 -- title:

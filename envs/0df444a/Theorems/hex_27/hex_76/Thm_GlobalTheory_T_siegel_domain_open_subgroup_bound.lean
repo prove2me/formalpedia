@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_76.Thm_GlobalTheory_T_siegel_domain_open_subgroup_bound
 -- name    : GlobalTheory.T.siegel_domain_open_subgroup_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:12:36.207673+00:00
 -- url     : https://prove2.me/theorems/2776f62e-f879-57c9-a0ec-3899d6b9b8dd

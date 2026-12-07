@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_de.Thm_PositivityTheory_AdelicQuotientData_HeightBoundSetup_Setup_add_band
 -- name    : PositivityTheory.AdelicQuotientData.HeightBoundSetup.Setup.add_band
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:25:40.22829+00:00
 -- url     : https://prove2.me/theorems/41de972f-80b2-5e16-90b0-d5659acd8133

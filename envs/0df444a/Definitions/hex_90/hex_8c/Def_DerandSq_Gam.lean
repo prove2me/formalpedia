@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_90.hex_8c.Def_DerandSq_Gam
 -- name    : DerandSq_Gam
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T05:53:15.003701+00:00
 -- url     : https://prove2.me/theorems/908c0753-be72-492e-92b2-3680e56b50a3
 -- title:

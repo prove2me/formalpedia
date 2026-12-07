@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_e1.hex_6f.Thm_ApproxNashSet_theorem_3_2
 -- name    : ApproxNashSet.theorem_3_2
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:18:18.752014+00:00
 -- url     : https://prove2.me/theorems/e16fbd96-646d-4265-acb6-a4d3e9c0d0d1
 -- title:

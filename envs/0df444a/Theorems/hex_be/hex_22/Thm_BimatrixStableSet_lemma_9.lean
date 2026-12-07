@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_be.hex_22.Thm_BimatrixStableSet_lemma_9
 -- name    : BimatrixStableSet.lemma_9
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:19:51.519999+00:00
 -- url     : https://prove2.me/theorems/be2270bd-0936-4bf8-969d-5f0479b7268a
 -- title:

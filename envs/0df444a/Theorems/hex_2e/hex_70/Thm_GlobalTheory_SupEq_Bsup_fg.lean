@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_70.Thm_GlobalTheory_SupEq_Bsup_fg
 -- name    : GlobalTheory.SupEq.Bsup_fg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:02:19.781353+00:00
 -- url     : https://prove2.me/theorems/2e702838-66ab-5b0d-a5b9-3d5ba22b2eb6

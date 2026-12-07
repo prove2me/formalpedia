@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9a.hex_a3.Def_KallMayerSLP_ValueOfInfo_firstStageSet
 -- name    : KallMayerSLP_ValueOfInfo_firstStageSet
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:13:15.701764+00:00
 -- url     : https://prove2.me/theorems/9aa3e0ae-0d9f-47d3-b58f-02c6a24828a2
 -- title:

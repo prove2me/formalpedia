@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_b9.hex_59.Thm_CovariateSAA_lemma_2_heteroscedastic
 -- name    : CovariateSAA.lemma_2_heteroscedastic
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:29:01.102997+00:00
 -- url     : https://prove2.me/theorems/b9595a1a-5e59-4e1e-ab1a-18bb089b4131
 -- title:

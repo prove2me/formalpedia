@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_75.Thm_GlobalTheory_T_exists_core_compatible_adelicData_characters
 -- name    : GlobalTheory.T.exists_core_compatible_adelicData_characters
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:06:45.894965+00:00
 -- url     : https://prove2.me/theorems/6a750318-c38c-5025-bbc1-8d058144c1a3

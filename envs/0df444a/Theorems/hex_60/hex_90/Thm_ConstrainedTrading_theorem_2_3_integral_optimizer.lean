@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_60.hex_90.Thm_ConstrainedTrading_theorem_2_3_integral_optimizer
 -- name    : ConstrainedTrading.theorem_2_3_integral_optimizer
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:21:03.071533+00:00
 -- url     : https://prove2.me/theorems/609030fa-a7be-493c-bf13-3b199e89f272
 -- title:

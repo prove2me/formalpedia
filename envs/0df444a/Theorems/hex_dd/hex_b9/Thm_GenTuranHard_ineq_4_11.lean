@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_dd.hex_b9.Thm_GenTuranHard_ineq_4_11
 -- name    : GenTuranHard.ineq_4_11
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:34:30.718212+00:00
 -- url     : https://prove2.me/theorems/ddb9419f-7779-4b3f-b68f-36146c1008c5
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3a.hex_00.Def_DynTargetMV_spike
 -- name    : DynTargetMV_spike
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:38:30.821982+00:00
 -- url     : https://prove2.me/theorems/3a007ef4-d5d2-4b9a-860e-08303e2fd683
 -- title:

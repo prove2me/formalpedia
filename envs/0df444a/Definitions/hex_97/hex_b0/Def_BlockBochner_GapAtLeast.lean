@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_97.hex_b0.Def_BlockBochner_GapAtLeast
 -- name    : BlockBochner_GapAtLeast
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:35:25.70784+00:00
 -- url     : https://prove2.me/theorems/97b033aa-cb0d-4522-95ba-1950b9a751dc
 -- title:

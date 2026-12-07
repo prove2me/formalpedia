@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_a1.hex_a7.Thm_ContractionLemma_Supplement_theorem_10_exact_classical_simulation
 -- name    : ContractionLemma.Supplement.theorem_10_exact_classical_simulation
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T04:26:29.294861+00:00
 -- url     : https://prove2.me/theorems/a1a79efc-053a-4f95-acf7-a132c4294c84
 -- title:

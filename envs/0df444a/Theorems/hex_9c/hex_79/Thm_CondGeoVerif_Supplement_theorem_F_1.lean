@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_9c.hex_79.Thm_CondGeoVerif_Supplement_theorem_F_1
 -- name    : CondGeoVerif.Supplement.theorem_F_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T02:17:22.206373+00:00
 -- url     : https://prove2.me/theorems/9c790d5e-b500-49d7-923f-5f646eec3f0e
 -- title:

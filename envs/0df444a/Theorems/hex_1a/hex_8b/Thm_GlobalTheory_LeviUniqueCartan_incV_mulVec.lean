@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_8b.Thm_GlobalTheory_LeviUniqueCartan_incV_mulVec
 -- name    : GlobalTheory.LeviUniqueCartan.incV_mulVec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:12:17.473485+00:00
 -- url     : https://prove2.me/theorems/1a8b1db2-7ac3-519b-89d0-319e06c7e95a

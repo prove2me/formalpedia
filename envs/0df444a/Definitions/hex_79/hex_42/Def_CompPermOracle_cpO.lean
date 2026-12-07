@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_79.hex_42.Def_CompPermOracle_cpO
 -- name    : CompPermOracle_cpO
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T20:50:52.687076+00:00
 -- url     : https://prove2.me/theorems/79427f23-8bfb-463f-9b9f-61891e6f7021
 -- title:

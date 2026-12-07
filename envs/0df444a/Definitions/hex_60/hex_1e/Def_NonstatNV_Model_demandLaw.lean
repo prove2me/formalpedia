@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_60.hex_1e.Def_NonstatNV_Model_demandLaw
 -- name    : NonstatNV_Model_demandLaw
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T14:02:47.879022+00:00
 -- url     : https://prove2.me/theorems/601e129c-0745-43ee-9c36-7093c7859cea
 -- title:

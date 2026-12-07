@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_00.hex_3b.Def_JinMaoSubsetSum_zonotope
 -- name    : JinMaoSubsetSum_zonotope
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T10:38:10.557327+00:00
 -- url     : https://prove2.me/theorems/003b9dde-de7f-4e6a-85f1-17df2b4c3705
 -- title:

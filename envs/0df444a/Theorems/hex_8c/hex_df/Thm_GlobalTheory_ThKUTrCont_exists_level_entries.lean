@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_df.Thm_GlobalTheory_ThKUTrCont_exists_level_entries
 -- name    : GlobalTheory.ThKUTrCont.exists_level_entries
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T03:17:41.050001+00:00
 -- url     : https://prove2.me/theorems/8cdfa055-fba0-5dc6-80f5-ba6a2c4f4b6f

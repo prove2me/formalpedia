@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_91.hex_5e.Thm_AggCG_Supplement_theorem_G_5
 -- name    : AggCG.Supplement.theorem_G_5
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T23:32:31.933245+00:00
 -- url     : https://prove2.me/theorems/915e6d59-b955-406d-a329-4770d117a954
 -- title:

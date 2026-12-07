@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_26.hex_5d.Def_RandomRateMSQ_StandingData
 -- name    : RandomRateMSQ_StandingData
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T08:24:31.089434+00:00
 -- url     : https://prove2.me/theorems/265dfa88-9aba-45a1-8a61-7d821e8d5a63
 -- title:

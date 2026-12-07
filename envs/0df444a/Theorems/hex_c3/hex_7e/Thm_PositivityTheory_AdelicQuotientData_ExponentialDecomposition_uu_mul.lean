@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_7e.Thm_PositivityTheory_AdelicQuotientData_ExponentialDecomposition_uu_mul
 -- name    : PositivityTheory.AdelicQuotientData.ExponentialDecomposition.uu_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:23:54.721313+00:00
 -- url     : https://prove2.me/theorems/c37ee1b3-cdd3-5069-b13b-09ed4402c137

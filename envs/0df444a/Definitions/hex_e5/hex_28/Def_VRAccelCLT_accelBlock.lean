@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e5.hex_28.Def_VRAccelCLT_accelBlock
 -- name    : VRAccelCLT_accelBlock
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:20:11.665919+00:00
 -- url     : https://prove2.me/theorems/e5284f97-380d-4993-bd59-88409d85e1aa
 -- title:

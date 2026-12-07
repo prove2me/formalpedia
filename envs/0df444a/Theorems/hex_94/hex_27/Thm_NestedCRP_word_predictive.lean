@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_94.hex_27.Thm_NestedCRP_word_predictive
 -- name    : NestedCRP.word_predictive
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:29:52.879978+00:00
 -- url     : https://prove2.me/theorems/94273ee3-3622-49e3-873b-24937b5fcdf9
 -- title:

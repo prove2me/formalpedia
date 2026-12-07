@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4d.hex_0c.Def_MWMSLagrange_Vlam
 -- name    : MWMSLagrange_Vlam
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:06:00.158301+00:00
 -- url     : https://prove2.me/theorems/4d0c1bb9-de2d-49f5-a404-06e9d1ab05de
 -- title:

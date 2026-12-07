@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_d0.Thm_GlobalTheory_MtRead_read_abstract
 -- name    : GlobalTheory.MtRead.read_abstract
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:48:10.597796+00:00
 -- url     : https://prove2.me/theorems/5bd0d769-d13e-544d-82e6-7570916b5f9e

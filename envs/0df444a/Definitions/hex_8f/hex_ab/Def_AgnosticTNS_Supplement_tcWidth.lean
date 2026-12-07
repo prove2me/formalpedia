@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_8f.hex_ab.Def_AgnosticTNS_Supplement_tcWidth
 -- name    : AgnosticTNS_Supplement_tcWidth
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T01:37:57.533211+00:00
 -- url     : https://prove2.me/theorems/8fabab95-0161-4406-b3bb-6a527770ec7e
 -- title:

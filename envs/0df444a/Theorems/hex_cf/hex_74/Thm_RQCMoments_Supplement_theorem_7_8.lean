@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_cf.hex_74.Thm_RQCMoments_Supplement_theorem_7_8
 -- name    : RQCMoments.Supplement.theorem_7_8
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T07:56:41.795401+00:00
 -- url     : https://prove2.me/theorems/cf7442fe-29de-40c5-9340-6b9154e48fc5
 -- title:

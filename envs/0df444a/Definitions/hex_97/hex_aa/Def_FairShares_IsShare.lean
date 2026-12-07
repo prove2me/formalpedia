@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_97.hex_aa.Def_FairShares_IsShare
 -- name    : FairShares_IsShare
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:12:20.839886+00:00
 -- url     : https://prove2.me/theorems/97aacc32-f3c8-4407-a360-6e86abbae41a
 -- title:

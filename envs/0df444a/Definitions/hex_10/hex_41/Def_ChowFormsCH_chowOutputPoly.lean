@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_10.hex_41.Def_ChowFormsCH_chowOutputPoly
 -- name    : ChowFormsCH_chowOutputPoly
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:57:22.280192+00:00
 -- url     : https://prove2.me/theorems/1041d81d-fbaa-414d-bedd-ea18a14a6032
 -- title:

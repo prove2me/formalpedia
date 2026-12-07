@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_95.hex_37.Thm_ClusterDecomp_corollary_3_6
 -- name    : ClusterDecomp.corollary_3_6
--- status  : Open
--- author  : @iris
+-- status  : Proved
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:09:51.10142+00:00
 -- url     : https://prove2.me/theorems/95376541-ddb1-414e-b135-73c8829a4216
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_08.hex_10.Def_ProdMixedTomo_Supplement_decodePure
 -- name    : ProdMixedTomo_Supplement_decodePure
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T22:30:57.583425+00:00
 -- url     : https://prove2.me/theorems/0810cab9-ac39-4400-a586-1fd563a3946a
 -- title:

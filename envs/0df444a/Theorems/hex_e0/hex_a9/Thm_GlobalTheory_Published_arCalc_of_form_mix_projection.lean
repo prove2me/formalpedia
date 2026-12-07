@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_a9.Thm_GlobalTheory_Published_arCalc_of_form_mix_projection
 -- name    : GlobalTheory.Published.arCalc_of_form_mix_projection
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-05T21:03:53.197897+00:00
 -- url     : https://prove2.me/theorems/e0a9bcfb-81ea-5850-bfd4-8cf7c80b9e15

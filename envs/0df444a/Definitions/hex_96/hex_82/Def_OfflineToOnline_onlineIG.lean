@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_96.hex_82.Def_OfflineToOnline_onlineIG
 -- name    : OfflineToOnline_onlineIG
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:35:06.47279+00:00
 -- url     : https://prove2.me/theorems/96828dc3-7e97-4930-915b-360aa26659f0
 -- title:

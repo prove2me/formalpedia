@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_6a.hex_40.Def_KTUnitary_Synth_ctrlMat
 -- name    : KTUnitary_Synth_ctrlMat
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T03:28:19.058211+00:00
 -- url     : https://prove2.me/theorems/6a4069d1-85e1-4167-8c0a-986328232271
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_d5.Thm_GlobalTheory_T_exists_archimedean_phaseSpace_coordinates_placeSignatures
 -- name    : GlobalTheory.T.exists_archimedean_phaseSpace_coordinates_placeSignatures
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T04:28:19.34971+00:00
 -- url     : https://prove2.me/theorems/1dd5af7d-313b-57ad-aa07-201d3480d341

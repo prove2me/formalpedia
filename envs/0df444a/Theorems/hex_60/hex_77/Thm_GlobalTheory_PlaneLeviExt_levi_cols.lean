@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_77.Thm_GlobalTheory_PlaneLeviExt_levi_cols
 -- name    : GlobalTheory.PlaneLeviExt.levi_cols
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:50:11.521584+00:00
 -- url     : https://prove2.me/theorems/6077dea5-d778-5226-a2b3-e58a8f940b11

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_6e.hex_ab.Def_CutRankSched_Supplement_Girr
 -- name    : CutRankSched_Supplement_Girr
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T09:49:14.553135+00:00
 -- url     : https://prove2.me/theorems/6eabe925-7893-46c7-97fd-61306b2e7e1d
 -- title:

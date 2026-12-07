@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_f0.Thm_GlobalTheory_geoAct_of_eqAt
 -- name    : GlobalTheory.geoAct_of_eqAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:22:48.409628+00:00
 -- url     : https://prove2.me/theorems/14f04ed0-3040-5e11-8c43-242097d1e88e

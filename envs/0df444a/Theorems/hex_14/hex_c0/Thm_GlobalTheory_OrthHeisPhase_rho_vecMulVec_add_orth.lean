@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_c0.Thm_GlobalTheory_OrthHeisPhase_rho_vecMulVec_add_orth
 -- name    : GlobalTheory.OrthHeisPhase.rho_vecMulVec_add_orth
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:52:47.00845+00:00
 -- url     : https://prove2.me/theorems/14c0a37e-2965-53ba-91b2-81d310bdcb33

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_22.hex_a0.Def_IntroDelayAMDP_Supplement_alg4Process
 -- name    : IntroDelayAMDP_Supplement_alg4Process
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T07:41:54.028376+00:00
 -- url     : https://prove2.me/theorems/22a01f93-9cef-4bd1-835f-fab90e619005
 -- title:

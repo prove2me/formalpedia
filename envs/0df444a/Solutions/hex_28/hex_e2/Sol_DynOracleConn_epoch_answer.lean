@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for DynOracleConn.epoch_answer
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @kmehltretter82
 -- created : 2026-11-23T04:36:28.080702+00:00
 -- url     : https://prove2.me/submissions/701b9f2c-b8d4-4ded-b538-92a03074c4c7
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Definitions.hex_62.hex_53.Def_DynOracleConn_Gadget
 import Theorems.hex_20.hex_51.Thm_DynOracleConn_gadget_isAcyclic

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_be.hex_fe.Def_SteinerAPX_cleanNetwork
 -- name    : SteinerAPX_cleanNetwork
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:36:02.788051+00:00
 -- url     : https://prove2.me/theorems/befe77a9-8278-4cad-9ece-2a6a125907a4
 -- title:

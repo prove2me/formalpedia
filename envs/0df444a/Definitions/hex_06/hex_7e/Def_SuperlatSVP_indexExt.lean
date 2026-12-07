@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_06.hex_7e.Def_SuperlatSVP_indexExt
 -- name    : SuperlatSVP_indexExt
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T21:45:03.034615+00:00
 -- url     : https://prove2.me/theorems/067ea12d-f755-4cbc-9e43-dc194208163f
 -- title:

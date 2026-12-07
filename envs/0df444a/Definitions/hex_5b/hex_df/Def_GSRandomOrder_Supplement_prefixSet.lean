@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5b.hex_df.Def_GSRandomOrder_Supplement_prefixSet
 -- name    : GSRandomOrder_Supplement_prefixSet
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T08:08:14.28165+00:00
 -- url     : https://prove2.me/theorems/5bdf5eee-92a5-4760-9b1d-893732fce863
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_4f.Thm_GlobalTheory_SplitConjPar_symmetricScalarBlockMatrix_map
 -- name    : GlobalTheory.SplitConjPar.symmetricScalarBlockMatrix_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:00:11.409872+00:00
 -- url     : https://prove2.me/theorems/f54f2d56-ba3a-516b-9265-b5c01bde0976

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_d8.Thm_GlobalTheory_InertLagParam_eq_map_lift
 -- name    : GlobalTheory.InertLagParam.eq_map_lift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:44:00.411771+00:00
 -- url     : https://prove2.me/theorems/ffd829bd-d668-5721-8119-a1200f359b96

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_d9.Thm_GlobalTheory_LatVacUniq_vacuum_unique
 -- name    : GlobalTheory.LatVacUniq.vacuum_unique
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:44:59.284576+00:00
 -- url     : https://prove2.me/theorems/abd95b80-38ee-5038-9593-bf5687f8ce7c

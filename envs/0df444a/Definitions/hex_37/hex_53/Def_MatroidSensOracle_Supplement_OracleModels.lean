@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_37.hex_53.Def_MatroidSensOracle_Supplement_OracleModels
 -- name    : MatroidSensOracle_Supplement_OracleModels
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T03:05:48.184798+00:00
 -- url     : https://prove2.me/theorems/3753931b-d03d-4317-a1aa-44c0da20dcc2
 -- title:

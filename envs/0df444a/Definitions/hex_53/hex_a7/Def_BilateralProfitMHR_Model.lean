@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_53.hex_a7.Def_BilateralProfitMHR_Model
 -- name    : BilateralProfitMHR_Model
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-13T19:18:26.44395+00:00
 -- url     : https://prove2.me/theorems/53a7aa44-6918-4414-9144-8b7776a99169
 -- title:

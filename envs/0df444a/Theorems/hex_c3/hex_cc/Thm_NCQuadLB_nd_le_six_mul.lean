@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c3.hex_cc.Thm_NCQuadLB_nd_le_six_mul
 -- name    : NCQuadLB.nd_le_six_mul
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T20:27:28.640016+00:00
 -- url     : https://prove2.me/theorems/c3cc3423-683f-4c5b-b3ca-6d6ff17e60a6
 -- title:

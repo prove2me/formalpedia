@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_78.hex_db.Thm_F3SubsetSum_corollary_4_18
 -- name    : F3SubsetSum.corollary_4_18
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:31:00.078835+00:00
 -- url     : https://prove2.me/theorems/78db0d16-a0c3-40b6-82cf-5e3a06e3e10e
 -- title:

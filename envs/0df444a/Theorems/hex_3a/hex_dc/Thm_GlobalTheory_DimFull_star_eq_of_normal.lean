@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_dc.Thm_GlobalTheory_DimFull_star_eq_of_normal
 -- name    : GlobalTheory.DimFull.star_eq_of_normal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:05:30.583224+00:00
 -- url     : https://prove2.me/theorems/3adce366-8761-525a-8e35-0cdf7926f9ed

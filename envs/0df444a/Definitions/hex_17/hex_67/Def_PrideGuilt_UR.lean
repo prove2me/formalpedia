@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_17.hex_67.Def_PrideGuilt_UR
 -- name    : PrideGuilt_UR
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T18:54:41.459065+00:00
 -- url     : https://prove2.me/theorems/1767f7a0-7369-4cdb-9344-8eeb2284c0bf
 -- title:

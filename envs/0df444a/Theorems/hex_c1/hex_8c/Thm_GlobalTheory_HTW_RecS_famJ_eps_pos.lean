@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_8c.Thm_GlobalTheory_HTW_RecS_famJ_eps_pos
 -- name    : GlobalTheory.HTW.RecS.famJ_eps_pos
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:37:30.211289+00:00
 -- url     : https://prove2.me/theorems/c18c60e9-33e3-5fb7-990b-c45feef9ed08

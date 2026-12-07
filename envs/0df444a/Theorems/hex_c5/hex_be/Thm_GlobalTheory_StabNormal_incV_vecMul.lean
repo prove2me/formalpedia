@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_be.Thm_GlobalTheory_StabNormal_incV_vecMul
 -- name    : GlobalTheory.StabNormal.incV_vecMul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:15:12.274494+00:00
 -- url     : https://prove2.me/theorems/c5beb5f3-75ca-5347-83f8-ac9564dcf5e0

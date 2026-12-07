@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_0f.Thm_GlobalTheory_CompanionTheory_LevelU_levelEx
 -- name    : GlobalTheory.CompanionTheory.LevelU.levelEx
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-05T20:15:25.089082+00:00
 -- url     : https://prove2.me/theorems/580fb98b-839f-53d4-beaf-517f6cf81921

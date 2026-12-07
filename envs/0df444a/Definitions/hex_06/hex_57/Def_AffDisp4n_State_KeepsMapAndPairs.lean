@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_06.hex_57.Def_AffDisp4n_State_KeepsMapAndPairs
 -- name    : AffDisp4n_State_KeepsMapAndPairs
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T07:59:19.342192+00:00
 -- url     : https://prove2.me/theorems/0657dcde-1ede-4488-ae55-d585c08008b9
 -- title:

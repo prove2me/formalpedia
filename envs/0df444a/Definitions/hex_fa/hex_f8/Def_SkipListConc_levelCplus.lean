@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_fa.hex_f8.Def_SkipListConc_levelCplus
 -- name    : SkipListConc_levelCplus
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T12:53:30.489769+00:00
 -- url     : https://prove2.me/theorems/faf8a2b1-7d65-427c-9685-d56642002a5d
 -- title:

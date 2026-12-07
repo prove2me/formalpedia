@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_a4.Thm_GlobalTheory_HL_MovedTermLoc_chg_scaled
 -- name    : GlobalTheory.HL.MovedTermLoc.chg_scaled
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:42:14.590964+00:00
 -- url     : https://prove2.me/theorems/13a469e3-50cb-5c1d-b129-d14035f26aa8

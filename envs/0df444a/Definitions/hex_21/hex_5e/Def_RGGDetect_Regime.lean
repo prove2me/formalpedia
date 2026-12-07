@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_21.hex_5e.Def_RGGDetect_Regime
 -- name    : RGGDetect_Regime
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:36:37.996428+00:00
 -- url     : https://prove2.me/theorems/215e2263-532f-43b9-b806-8dc255cf383a
 -- title:

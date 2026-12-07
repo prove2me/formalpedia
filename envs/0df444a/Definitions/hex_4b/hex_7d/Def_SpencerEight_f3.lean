@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4b.hex_7d.Def_SpencerEight_f3
 -- name    : SpencerEight_f3
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T11:10:15.901703+00:00
 -- url     : https://prove2.me/theorems/4b7d2832-809b-424c-9cc2-79b2b678d5a6
 -- title:

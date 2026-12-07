@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ba.hex_1e.Def_ReplParity_IsReplicable
 -- name    : ReplParity_IsReplicable
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T11:37:39.456635+00:00
 -- url     : https://prove2.me/theorems/ba1eea1c-a084-4f19-ba3f-e7d5598964fb
 -- title:

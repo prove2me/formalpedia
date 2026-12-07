@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_cf.hex_c9.Thm_QVolKLS_section_6_1_dimension_one
 -- name    : QVolKLS.section_6_1_dimension_one
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:40:04.424194+00:00
 -- url     : https://prove2.me/theorems/cfc906df-06bf-40cb-b819-f409f28d41c3
 -- title:

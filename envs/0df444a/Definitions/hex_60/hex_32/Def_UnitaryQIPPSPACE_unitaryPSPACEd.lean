@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_60.hex_32.Def_UnitaryQIPPSPACE_unitaryPSPACEd
 -- name    : UnitaryQIPPSPACE_unitaryPSPACEd
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:33:54.142987+00:00
 -- url     : https://prove2.me/theorems/6032bba4-e482-4e84-b42c-c57b4127fe18
 -- title:

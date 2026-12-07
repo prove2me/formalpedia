@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_27.hex_cb.Def_ParallelHAC_clusterValue
 -- name    : ParallelHAC_clusterValue
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T11:26:36.913808+00:00
 -- url     : https://prove2.me/theorems/27cb0c33-16ec-4cb6-9cfc-48ba51e5a57f
 -- title:

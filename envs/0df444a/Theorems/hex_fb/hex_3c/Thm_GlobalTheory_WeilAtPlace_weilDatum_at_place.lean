@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_3c.Thm_GlobalTheory_WeilAtPlace_weilDatum_at_place
 -- name    : GlobalTheory.WeilAtPlace.weilDatum_at_place
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:22:13.107478+00:00
 -- url     : https://prove2.me/theorems/fb3cc11a-ca7b-5b96-9695-d3e4351bc281

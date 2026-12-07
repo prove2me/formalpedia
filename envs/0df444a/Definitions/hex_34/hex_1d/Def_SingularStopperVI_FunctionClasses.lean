@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_34.hex_1d.Def_SingularStopperVI_FunctionClasses
 -- name    : SingularStopperVI_FunctionClasses
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:36:13.147994+00:00
 -- url     : https://prove2.me/theorems/341dff32-1874-4a6f-9490-eb9c44b872bd
 -- title:

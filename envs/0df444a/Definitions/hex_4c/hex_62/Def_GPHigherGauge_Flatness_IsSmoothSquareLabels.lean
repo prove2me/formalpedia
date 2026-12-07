@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4c.hex_62.Def_GPHigherGauge_Flatness_IsSmoothSquareLabels
 -- name    : GPHigherGauge_Flatness_IsSmoothSquareLabels
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T17:55:42.347924+00:00
 -- url     : https://prove2.me/theorems/4c6292c0-fcc3-41ec-9361-ea27731adfe3
 -- title:

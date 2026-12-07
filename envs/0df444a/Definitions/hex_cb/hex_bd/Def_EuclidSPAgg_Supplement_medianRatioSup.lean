@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_cb.hex_bd.Def_EuclidSPAgg_Supplement_medianRatioSup
 -- name    : EuclidSPAgg_Supplement_medianRatioSup
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T06:44:43.096109+00:00
 -- url     : https://prove2.me/theorems/cbbd7d03-461e-44d7-b4e7-228aa5e4ce4e
 -- title:

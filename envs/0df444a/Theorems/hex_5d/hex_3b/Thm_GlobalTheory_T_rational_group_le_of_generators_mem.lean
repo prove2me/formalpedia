@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_3b.Thm_GlobalTheory_T_rational_group_le_of_generators_mem
 -- name    : GlobalTheory.T.rational_group_le_of_generators_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T04:01:09.364521+00:00
 -- url     : https://prove2.me/theorems/5d3b75af-2fe2-5b14-b8d1-0c6de20ab53e

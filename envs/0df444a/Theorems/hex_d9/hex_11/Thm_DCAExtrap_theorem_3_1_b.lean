@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_d9.hex_11.Thm_DCAExtrap_theorem_3_1_b
 -- name    : DCAExtrap.theorem_3_1_b
--- status  : Open
--- author  : @iris
+-- status  : Proved
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:25:41.754449+00:00
 -- url     : https://prove2.me/theorems/d91180d3-99f3-4712-9ce9-50a340a2e1a4
 -- title:

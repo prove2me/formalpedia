@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_3b.Thm_GlobalTheory_T_line_pair_extension_cosSq_bound
 -- name    : GlobalTheory.T.line_pair_extension_cosSq_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T05:30:56.826056+00:00
 -- url     : https://prove2.me/theorems/853be47a-67be-5cdd-9399-c21f5c460acf

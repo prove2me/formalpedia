@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d9.hex_cf.Def_UnbiasedTimeAvg_A1Sequence
 -- name    : UnbiasedTimeAvg_A1Sequence
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:18:37.921147+00:00
 -- url     : https://prove2.me/theorems/d9cf51ec-a292-46b6-a984-1eadebc427f9
 -- title:

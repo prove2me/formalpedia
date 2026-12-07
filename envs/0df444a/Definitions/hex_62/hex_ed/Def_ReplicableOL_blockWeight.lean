@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_62.hex_ed.Def_ReplicableOL_blockWeight
 -- name    : ReplicableOL_blockWeight
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T05:45:14.139049+00:00
 -- url     : https://prove2.me/theorems/62ed02ad-6a48-44ae-9513-dd05681d00dd
 -- title:

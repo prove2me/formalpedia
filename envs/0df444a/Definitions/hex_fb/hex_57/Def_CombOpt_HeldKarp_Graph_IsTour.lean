@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_fb.hex_57.Def_CombOpt_HeldKarp_Graph_IsTour
 -- name    : CombOpt_HeldKarp_Graph_IsTour
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:09:31.078826+00:00
 -- url     : https://prove2.me/theorems/fb57f0da-9b60-4208-a225-a2d41219e9fe
 -- title:

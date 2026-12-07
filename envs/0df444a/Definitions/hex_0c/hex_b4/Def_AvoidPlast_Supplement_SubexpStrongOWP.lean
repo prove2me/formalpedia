@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0c.hex_b4.Def_AvoidPlast_Supplement_SubexpStrongOWP
 -- name    : AvoidPlast_Supplement_SubexpStrongOWP
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T09:10:53.61277+00:00
 -- url     : https://prove2.me/theorems/0cb45bc4-a618-4a75-bdbf-e4067143d9f5
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e0.hex_50.Def_EnvelopeMSLP_IsTameData
 -- name    : EnvelopeMSLP_IsTameData
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:24:52.727803+00:00
 -- url     : https://prove2.me/theorems/e0501bc3-e786-4e54-86fa-c6af52696acc
 -- title:

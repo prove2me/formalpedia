@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_75.hex_4d.Def_CutRankSched_frontier
 -- name    : CutRankSched_frontier
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T13:33:44.936589+00:00
 -- url     : https://prove2.me/theorems/754dad4a-af27-44a6-a6e8-316d893cf4f5
 -- title:

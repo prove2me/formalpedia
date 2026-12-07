@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_a3.hex_e8.Thm_FirstOrderFG_Supplement_theorem_3_2
 -- name    : FirstOrderFG.Supplement.theorem_3_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-17T04:01:48.401727+00:00
 -- url     : https://prove2.me/theorems/a3e84b7f-aa35-48b3-a451-d774309b9a79
 -- title:

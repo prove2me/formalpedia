@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_86.Thm_PositivityTheory_FTA_ZFC_incM_mul
 -- name    : PositivityTheory.FTA.ZFC.incM_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:20:56.409224+00:00
 -- url     : https://prove2.me/theorems/ee86f197-341e-5c86-9b83-0aa47247414e

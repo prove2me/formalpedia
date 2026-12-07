@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_4c.Thm_UpperTheory_ConvolutionTheory_R2_M_kkCpt
 -- name    : UpperTheory.ConvolutionTheory.R2.M.kkCpt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:51:19.746069+00:00
 -- url     : https://prove2.me/theorems/704c2595-7879-5e6f-b76d-2d545613c490

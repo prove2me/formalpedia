@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0d.hex_4e.Def_LockingAccInfo_keyEnsemble
 -- name    : LockingAccInfo_keyEnsemble
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:41:56.704999+00:00
 -- url     : https://prove2.me/theorems/0d4e14e4-fd2f-4202-ab94-2b6cf2b170ca
 -- title:

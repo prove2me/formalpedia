@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_90.Thm_GlobalTheory_MixXChar_exists_isDblOf
 -- name    : GlobalTheory.MixXChar.exists_isDblOf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:47:41.029504+00:00
 -- url     : https://prove2.me/theorems/c39054ee-0658-5e31-9263-54d304a411ee

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_a0.Thm_UpperTheory_ConvolutionTheory_R2_C_nLevel
 -- name    : UpperTheory.ConvolutionTheory.R2.C.nLevel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:35:59.74911+00:00
 -- url     : https://prove2.me/theorems/f2a0462f-30a9-56bd-bbf2-15cec14289db

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ac.hex_af.Def_SkipListConc_Supplement_chargeBench
 -- name    : SkipListConc_Supplement_chargeBench
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T07:47:29.787456+00:00
 -- url     : https://prove2.me/theorems/acaff4c8-ce0b-4a2d-b1b8-e1a88d93ad0c
 -- title:

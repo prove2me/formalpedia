@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_6d.hex_bd.Thm_DQIShattered_Supplement_theorem_4_3
 -- name    : DQIShattered.Supplement.theorem_4_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-17T04:35:21.699639+00:00
 -- url     : https://prove2.me/theorems/6dbdd5ad-e52d-415c-8aad-a9a84517f5df
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_44.hex_71.Thm_CompetingSellers_observation_2_2
 -- name    : CompetingSellers.observation_2_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T03:08:57.659548+00:00
 -- url     : https://prove2.me/theorems/44715060-76bb-44c1-a524-eb2d597b28cb
 -- title:

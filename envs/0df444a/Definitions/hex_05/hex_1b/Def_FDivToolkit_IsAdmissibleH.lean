@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_05.hex_1b.Def_FDivToolkit_IsAdmissibleH
 -- name    : FDivToolkit_IsAdmissibleH
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:21:12.087633+00:00
 -- url     : https://prove2.me/theorems/051b291f-1190-443b-b1d2-206298effcc3
 -- title:

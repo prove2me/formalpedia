@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_a3.Thm_GlobalTheory_MaxCptConj_isMaxCpt_conj
 -- name    : GlobalTheory.MaxCptConj.isMaxCpt_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T03:21:15.922153+00:00
 -- url     : https://prove2.me/theorems/08a3b36b-2912-5556-a20b-b1d8baec3f7a

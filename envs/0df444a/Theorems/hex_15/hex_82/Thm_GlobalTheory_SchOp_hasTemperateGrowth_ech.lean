@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_82.Thm_GlobalTheory_SchOp_hasTemperateGrowth_ech
 -- name    : GlobalTheory.SchOp.hasTemperateGrowth_ech
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:14:56.798752+00:00
 -- url     : https://prove2.me/theorems/158273a0-05be-58db-b73d-5db7fa8aef5d

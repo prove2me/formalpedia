@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_f8.hex_98.Thm_MinCostMaj_proposition_5_4
 -- name    : MinCostMaj.proposition_5_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T06:21:20.566969+00:00
 -- url     : https://prove2.me/theorems/f898512e-7794-49bd-8803-6ecceae56398
 -- title:

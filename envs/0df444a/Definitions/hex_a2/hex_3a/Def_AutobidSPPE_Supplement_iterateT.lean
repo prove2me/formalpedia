@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a2.hex_3a.Def_AutobidSPPE_Supplement_iterateT
 -- name    : AutobidSPPE_Supplement_iterateT
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T02:42:14.373729+00:00
 -- url     : https://prove2.me/theorems/a23a5283-3440-4252-b0df-d63569722d5b
 -- title:

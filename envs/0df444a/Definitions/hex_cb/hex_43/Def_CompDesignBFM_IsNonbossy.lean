@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_cb.hex_43.Def_CompDesignBFM_IsNonbossy
 -- name    : CompDesignBFM_IsNonbossy
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T06:32:34.026529+00:00
 -- url     : https://prove2.me/theorems/cb439ea3-8c76-47e0-9ee4-8092b61e4006
 -- title:

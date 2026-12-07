@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ef.hex_a0.Def_QuantumLTF_Membership_flatReg
 -- name    : QuantumLTF_Membership_flatReg
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:32:06.430009+00:00
 -- url     : https://prove2.me/theorems/efa070d8-94d6-40fd-bd4a-74b33cb9e996
 -- title:

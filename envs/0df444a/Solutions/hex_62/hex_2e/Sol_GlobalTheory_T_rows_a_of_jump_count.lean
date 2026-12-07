@@ -1,0 +1,84 @@
+-- Prove2me | solution 1 for GlobalTheory.T.rows_a_of_jump_count
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-1
+-- created : 2026-12-07T01:29:14.616623+00:00
+-- url     : https://prove2.me/submissions/dd49b5cf-ab78-43b2-865f-760b2f3736bc
+
+import Mathlib
+import Definitions.hex_16.hex_6f.Def_Development_AbelianVarietyTheory_Proofs_SatakeParameters_RowsAOfJumpCount
+import Definitions.hex_30.hex_10.Def_Development_AbelianVarietyTheory_Definitions_GaloisGeometry_ThetaMod
+import Definitions.hex_aa.hex_46.Def_Development_AbelianVarietyTheory_Definitions_GaloisGeometry_GoodIdempotentFixesOfOnlySeriesOfLabelActs
+import Definitions.hex_aa.hex_e0.Def_Development_AbelianVarietyTheory_Proofs_SatakeParameters_RowsAOfJumpCountStatement
+import Theorems.hex_9f.hex_0b.Thm_CrisExtensionUnit_Bridge_CrisLoc_CrisExtensionUnitLemmas_main
+import Theorems.hex_6c.hex_75.Thm_CrisExtension_Bridge_CrisLoc_CrisExtensionLemmas_main
+import Theorems.hex_76.hex_ae.Thm_Formalism_BranchingDeterminantCap_OrthogonalSumAlt_main
+import Theorems.hex_18.hex_d0.Thm_Formalism_CyclotomicNorms_PermutationFixedPoints_main
+import Theorems.hex_36.hex_78.Thm_Formalism_DivisionValues_ReductionFirst_main
+import Theorems.hex_36.hex_1c.Thm_Formalism_GaloisIrreducibility_BorderedIndexCases_main
+import Theorems.hex_16.hex_5c.Thm_Formalism_MainNotions_LatticeVariant_Pack_main
+import Theorems.hex_a5.hex_03.Thm_GlobalTheory_AbelianSumIdentityFirst_main
+import Theorems.hex_62.hex_d7.Thm_GlobalTheory_ArtinSchreierWitt_main
+import Theorems.hex_a4.hex_ad.Thm_GlobalTheory_ConjGal_main
+import Theorems.hex_fe.hex_90.Thm_GlobalTheory_CuspRep_CuspSub_HasCentral_apply
+import Theorems.hex_11.hex_1a.Thm_GlobalTheory_DiscEval_main
+import Theorems.hex_6a.hex_31.Thm_GlobalTheory_DoubleCosetIndicatorSum_main
+import Theorems.hex_5a.hex_5e.Thm_GlobalTheory_EigConcrete_main
+import Theorems.hex_f8.hex_bb.Thm_GlobalTheory_EmbExt_main
+import Theorems.hex_f7.hex_fd.Thm_GlobalTheory_GalClose_main
+import Theorems.hex_4b.hex_bf.Thm_GlobalTheory_GoodCuspPoint_main
+import Theorems.hex_a5.hex_96.Thm_GlobalTheory_HeckeComp_main
+import Theorems.hex_43.hex_2e.Thm_GlobalTheory_IntegerShiftSingle_main
+import Theorems.hex_02.hex_8f.Thm_GlobalTheory_IntegralMultiples_main
+import Theorems.hex_ff.hex_f6.Thm_GlobalTheory_IsolatedTheoremThree_main
+import Theorems.hex_a7.hex_06.Thm_GlobalTheory_IterationConvergence_main
+import Theorems.hex_ea.hex_5e.Thm_GlobalTheory_LatticeBoundedAction_main
+import Theorems.hex_eb.hex_10.Thm_GlobalTheory_LocalData_isLocalField
+import Theorems.hex_cf.hex_f9.Thm_GlobalTheory_LocalNormBound_main
+import Theorems.hex_a9.hex_f1.Thm_GlobalTheory_LocalNormNegOne_main
+import Theorems.hex_18.hex_aa.Thm_GlobalTheory_MatrixEntryBound_main
+import Theorems.hex_03.hex_2c.Thm_GlobalTheory_MemLoc_SecUniq_main
+import Theorems.hex_5f.hex_fd.Thm_GlobalTheory_MiscellaneousLemmas_main
+import Theorems.hex_57.hex_17.Thm_GlobalTheory_NatMulMemUnitaryExistence_main
+import Theorems.hex_e3.hex_c1.Thm_GlobalTheory_NatMulMem_main
+import Theorems.hex_bf.hex_3d.Thm_GlobalTheory_NormPowSubOne_main
+import Theorems.hex_dc.hex_b0.Thm_GlobalTheory_OrbitGrowth_main
+import Theorems.hex_b7.hex_88.Thm_GlobalTheory_PadicComplexHost_main
+import Theorems.hex_4f.hex_d7.Thm_GlobalTheory_PolynomialCoeffEq_main
+import Theorems.hex_23.hex_0a.Thm_GlobalTheory_PolynomialNormBound_main
+import Theorems.hex_6e.hex_fc.Thm_GlobalTheory_PowerTwoNormLowerBound_main
+import Theorems.hex_c3.hex_b5.Thm_GlobalTheory_ProductLeftMaps_main
+import Theorems.hex_f1.hex_b5.Thm_GlobalTheory_ProofStatement_main
+import Theorems.hex_db.hex_eb.Thm_GlobalTheory_Pst_NoLogTheta_main
+import Theorems.hex_8a.hex_d7.Thm_GlobalTheory_RootsOfUnityInjectiveInertiaEigenvalues_main
+import Theorems.hex_58.hex_94.Thm_GlobalTheory_RowLaws_main
+import Theorems.hex_4a.hex_71.Thm_GlobalTheory_RowTieLP_main
+import Theorems.hex_5a.hex_45.Thm_GlobalTheory_RowsAClose_main
+import Theorems.hex_75.hex_f6.Thm_GlobalTheory_SimpStatement_main
+import Theorems.hex_24.hex_34.Thm_GlobalTheory_SmoothForms_SecondKind_main
+import Theorems.hex_6d.hex_df.Thm_GlobalTheory_SpanQuotientTensor_main
+import Theorems.hex_c0.hex_2a.Thm_GlobalTheory_SumRepAdd_main
+import Theorems.hex_6f.hex_63.Thm_GlobalTheory_TempGal_main
+import Theorems.hex_70.hex_8e.Thm_GlobalTheory_TieGalAssembly_main
+import Theorems.hex_93.hex_30.Thm_GlobalTheory_TieLabAt_main
+import Theorems.hex_b1.hex_96.Thm_GlobalTheory_UnRep_StdInhab_main
+import Theorems.hex_50.hex_8c.Thm_MulPowEq_Bridge_CrisLoc_MulPowEqLemmas_main
+import Theorems.hex_55.hex_a3.Thm_P2M_GlobalTheory_ExistsNatMulIsIntegral__main_38cfb947c5e1
+import Theorems.hex_67.hex_26.Thm_PowMulEqZero_Bridge_CrisLoc_PowMulEqZeroLemmas_main
+import Theorems.hex_cb.hex_30.Thm_UpperTheory_Reformulated_B_SelectionLemmas_main
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open Formalism.BasicNotions Formalism.MainNotions Formalism.MainNotions.N Formalism.ConjugateSelfDual ReciprocityTheory.Gal ReciprocityTheory.Aut Formalism.AUTREP Formalism.L2 Formalism.L2.Host Formalism.L2.NT NumberField IsDedekindDomain Polynomial GlobalTheory.HeightCounting GlobalTheory.RowTie GlobalTheory.SplitRead GlobalTheory.NPin
+attribute [local instance] GlobalTheory.LocalData.complRel GlobalTheory.LocalData.isLocalField
+set_option maxHeartbeats 1000000
+namespace _root_.GlobalTheory.T
+theorem _root_.solution : GlobalTheory.NRows.Hypotheses₂ → ∀ (hL : GlobalTheory.Published.LocalLanglandsGL) (D : D7) (P : Pin hL D), JumpsCard D.nd D.naut → GlobalTheory.NRows.RowsA D := by
+  first | exact @GlobalTheory.RowsAClose.main | exact GlobalTheory.RowsAClose.main | (intros; apply GlobalTheory.RowsAClose.main <;> assumption)
+end _root_.GlobalTheory.T

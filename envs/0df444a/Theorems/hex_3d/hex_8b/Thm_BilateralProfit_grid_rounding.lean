@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_3d.hex_8b.Thm_BilateralProfit_grid_rounding
 -- name    : BilateralProfit.grid_rounding
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:22:06.830265+00:00
 -- url     : https://prove2.me/theorems/3d8b6814-0bd4-4ec2-95d5-c5b8d48a6753
 -- title:

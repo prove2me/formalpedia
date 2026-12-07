@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_1d.hex_cc.Thm_QubitFreqSensing_Supplement_theorem_8_1
 -- name    : QubitFreqSensing.Supplement.theorem_8_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T03:59:51.981409+00:00
 -- url     : https://prove2.me/theorems/1dccb839-c57a-4ee1-a16a-24d62c0162db
 -- title:

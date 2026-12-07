@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_64.hex_64.Def_BorderDiffEq_eps
 -- name    : BorderDiffEq_eps
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T22:25:17.514319+00:00
 -- url     : https://prove2.me/theorems/646474bd-a51b-4435-9bb7-8642ae5d0060
 -- title:

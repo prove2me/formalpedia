@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ea.hex_8c.Def_NondetConn_shortcut
 -- name    : NondetConn_shortcut
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T06:20:19.243167+00:00
 -- url     : https://prove2.me/theorems/ea8cac17-7d09-4589-afeb-52f3c8364fe1
 -- title:

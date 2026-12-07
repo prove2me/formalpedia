@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_4d.hex_57.Thm_NoisyOWMPC_Supplement_theorem_6_2
 -- name    : NoisyOWMPC.Supplement.theorem_6_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T08:05:50.187385+00:00
 -- url     : https://prove2.me/theorems/4d57fc24-9ce7-4ed7-a7be-78738f261b2b
 -- title:

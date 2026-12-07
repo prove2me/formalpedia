@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_80.hex_16.Def_PolySphereLP_witness
 -- name    : PolySphereLP_witness
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T17:00:48.154106+00:00
 -- url     : https://prove2.me/theorems/8016897c-ae4d-441b-8d0d-ddc41d0faed1
 -- title:

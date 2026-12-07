@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_08.hex_27.Def_GyoriLovasz_Supplement_IsWLabelPartition
 -- name    : GyoriLovasz_Supplement_IsWLabelPartition
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T07:11:24.722932+00:00
 -- url     : https://prove2.me/theorems/0827df01-6b8d-46e8-8f10-163a01eb9193
 -- title:

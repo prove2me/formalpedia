@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_d5.Thm_GlobalTheory_GLZetaBound_norm_inv_one_sub_sub_one_le
 -- name    : GlobalTheory.GLZetaBound.norm_inv_one_sub_sub_one_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:35:04.213399+00:00
 -- url     : https://prove2.me/theorems/b3d5b812-45ea-5d7e-86f5-8d7fc99520b6

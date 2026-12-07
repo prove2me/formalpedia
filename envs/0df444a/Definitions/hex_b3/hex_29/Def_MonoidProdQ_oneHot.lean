@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b3.hex_29.Def_MonoidProdQ_oneHot
 -- name    : MonoidProdQ_oneHot
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T04:41:55.64716+00:00
 -- url     : https://prove2.me/theorems/b329c8ad-de35-48c4-b05b-badac1bbf48d
 -- title:

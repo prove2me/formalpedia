@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_37.hex_ca.Thm_QThermalClassical_Supplement_theorem_36
 -- name    : QThermalClassical.Supplement.theorem_36
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T03:43:32.807193+00:00
 -- url     : https://prove2.me/theorems/37caaf96-2ba9-460e-a96c-2e9b49688973
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_24.hex_56.Def_DeltaSLearning_IsDemandProcess
 -- name    : DeltaSLearning_IsDemandProcess
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:05:43.305986+00:00
 -- url     : https://prove2.me/theorems/2456662d-5a0d-459c-becb-47966bc5194b
 -- title:

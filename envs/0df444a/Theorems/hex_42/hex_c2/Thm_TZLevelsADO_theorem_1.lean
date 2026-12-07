@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_42.hex_c2.Thm_TZLevelsADO_theorem_1
 -- name    : TZLevelsADO.theorem_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T12:50:17.496338+00:00
 -- url     : https://prove2.me/theorems/42c2820f-1c76-4d2b-9834-29ec14ef9fd4
 -- title:

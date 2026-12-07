@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_91.hex_ca.Thm_MonoTestDAG_Supplement_theorem_4_8
 -- name    : MonoTestDAG.Supplement.theorem_4_8
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-17T02:49:18.448204+00:00
 -- url     : https://prove2.me/theorems/91cac528-f1e7-4b3b-84e0-d07dade526c5
 -- title:

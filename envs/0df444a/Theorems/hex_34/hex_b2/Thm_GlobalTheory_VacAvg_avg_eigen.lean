@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_b2.Thm_GlobalTheory_VacAvg_avg_eigen
 -- name    : GlobalTheory.VacAvg.avg_eigen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:26:58.05161+00:00
 -- url     : https://prove2.me/theorems/34b2f487-1135-5b09-ba75-f2dd0b993675

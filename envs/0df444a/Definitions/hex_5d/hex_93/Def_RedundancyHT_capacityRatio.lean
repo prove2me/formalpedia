@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5d.hex_93.Def_RedundancyHT_capacityRatio
 -- name    : RedundancyHT_capacityRatio
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:25:55.769376+00:00
 -- url     : https://prove2.me/theorems/5d93f7ba-a4d6-49a0-939a-d42c4ef8ae3f
 -- title:

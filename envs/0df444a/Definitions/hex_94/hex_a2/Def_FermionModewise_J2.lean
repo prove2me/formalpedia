@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_94.hex_a2.Def_FermionModewise_J2
 -- name    : FermionModewise_J2
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:31:24.408377+00:00
 -- url     : https://prove2.me/theorems/94a2a362-457e-46f4-a6d0-7e08718ce95d
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_2c.hex_e3.Def_LindbladShallow_Instance
 -- name    : LindbladShallow_Instance
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-11T04:17:18.255196+00:00
 -- url     : https://prove2.me/theorems/2ce3e658-eba8-4e5e-a22e-cc6cffc98751
 -- title:

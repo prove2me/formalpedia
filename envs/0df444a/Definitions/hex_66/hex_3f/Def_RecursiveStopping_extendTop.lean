@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_66.hex_3f.Def_RecursiveStopping_extendTop
 -- name    : RecursiveStopping_extendTop
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:40:23.134995+00:00
 -- url     : https://prove2.me/theorems/663f986f-5dfd-4c29-87db-f0a68c9b19ae
 -- title:

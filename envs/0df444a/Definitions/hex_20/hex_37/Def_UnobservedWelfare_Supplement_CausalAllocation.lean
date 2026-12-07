@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_20.hex_37.Def_UnobservedWelfare_Supplement_CausalAllocation
 -- name    : UnobservedWelfare_Supplement_CausalAllocation
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T02:19:07.385754+00:00
 -- url     : https://prove2.me/theorems/2037e489-de38-413e-a9d0-c2d52f41b0b5
 -- title:

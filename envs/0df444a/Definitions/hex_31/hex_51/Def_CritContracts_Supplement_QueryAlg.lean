@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_31.hex_51.Def_CritContracts_Supplement_QueryAlg
 -- name    : CritContracts_Supplement_QueryAlg
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T05:55:57.224598+00:00
 -- url     : https://prove2.me/theorems/3151dc96-cf03-4837-adf4-4f12be0d723b
 -- title:

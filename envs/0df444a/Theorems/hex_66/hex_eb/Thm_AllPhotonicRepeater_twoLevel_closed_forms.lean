@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_66.hex_eb.Thm_AllPhotonicRepeater_twoLevel_closed_forms
 -- name    : AllPhotonicRepeater.twoLevel_closed_forms
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T15:22:11.173987+00:00
 -- url     : https://prove2.me/theorems/66eb882a-9fdd-4084-93db-0a061534048d
 -- title:

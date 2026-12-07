@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_1c.hex_0d.Def_LDPSelect_Supplement_Matching
 -- name    : LDPSelect_Supplement_Matching
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T04:01:16.756704+00:00
 -- url     : https://prove2.me/theorems/1c0d5d10-23a8-4448-a55f-d3f7fb5c2ae9
 -- title:

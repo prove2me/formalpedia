@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_31.hex_3a.Def_JRCurvedQFT_Symmetries_IsQuantization
 -- name    : JRCurvedQFT_Symmetries_IsQuantization
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T07:01:19.913467+00:00
 -- url     : https://prove2.me/theorems/313ae30a-407d-47b4-bc34-d23aa6c342e4
 -- title:

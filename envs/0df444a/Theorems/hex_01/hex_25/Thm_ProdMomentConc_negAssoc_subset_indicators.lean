@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_01.hex_25.Thm_ProdMomentConc_negAssoc_subset_indicators
 -- name    : ProdMomentConc.negAssoc_subset_indicators
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T09:13:26.672204+00:00
 -- url     : https://prove2.me/theorems/01258a8a-e9b3-40e1-984e-1a9dbf0dc18a
 -- title:

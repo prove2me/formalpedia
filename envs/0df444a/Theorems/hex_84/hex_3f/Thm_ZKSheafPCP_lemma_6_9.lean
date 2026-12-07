@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_84.hex_3f.Thm_ZKSheafPCP_lemma_6_9
 -- name    : ZKSheafPCP.lemma_6_9
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:12:48.93728+00:00
 -- url     : https://prove2.me/theorems/843fe8c5-2a07-4be2-a2c6-a2099ab89795
 -- title:

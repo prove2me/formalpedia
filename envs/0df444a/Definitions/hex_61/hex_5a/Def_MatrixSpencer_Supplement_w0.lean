@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_61.hex_5a.Def_MatrixSpencer_Supplement_w0
 -- name    : MatrixSpencer_Supplement_w0
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T19:29:36.358973+00:00
 -- url     : https://prove2.me/theorems/615aa3d7-fd52-4af8-adc1-f996ed7395f7
 -- title:

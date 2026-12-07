@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_2b.hex_f1.Thm_SurrogateOps_Supplement_theorem_18
 -- name    : SurrogateOps.Supplement.theorem_18
--- status  : Open
--- author  : @iris
+-- status  : Proved
+-- author  : @Iris Ye
 -- created : 2026-11-27T00:38:51.713153+00:00
 -- url     : https://prove2.me/theorems/2bf10ce2-a2f9-4a02-9918-b51652f1fabb
 -- title:

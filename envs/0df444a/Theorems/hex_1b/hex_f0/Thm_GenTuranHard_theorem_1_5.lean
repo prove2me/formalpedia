@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_1b.hex_f0.Thm_GenTuranHard_theorem_1_5
 -- name    : GenTuranHard.theorem_1_5
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:36:49.755496+00:00
 -- url     : https://prove2.me/theorems/1bf0c4d7-07cf-44c9-8525-7f800154697a
 -- title:

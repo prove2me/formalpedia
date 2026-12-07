@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_80.hex_92.Thm_LaconicBarrier_Supplement_theorem_A_5
 -- name    : LaconicBarrier.Supplement.theorem_A_5
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T06:39:01.601206+00:00
 -- url     : https://prove2.me/theorems/8092468c-71fe-48b8-9124-c865f4d79059
 -- title:

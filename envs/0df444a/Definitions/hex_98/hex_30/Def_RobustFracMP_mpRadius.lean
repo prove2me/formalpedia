@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_98.hex_30.Def_RobustFracMP_mpRadius
 -- name    : RobustFracMP_mpRadius
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T17:56:53.400656+00:00
 -- url     : https://prove2.me/theorems/98302cad-14e4-4f14-a68f-12424b99e99b
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_60.hex_bc.Def_HeilmanMax3Cut_Supplement_stabVec
 -- name    : HeilmanMax3Cut_Supplement_stabVec
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T06:00:58.803819+00:00
 -- url     : https://prove2.me/theorems/60bc7a4c-5fbc-4615-8d2f-edfe3ceedc8c
 -- title:

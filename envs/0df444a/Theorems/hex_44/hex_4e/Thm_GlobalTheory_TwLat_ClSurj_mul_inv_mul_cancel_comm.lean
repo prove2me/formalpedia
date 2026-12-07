@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_4e.Thm_GlobalTheory_TwLat_ClSurj_mul_inv_mul_cancel_comm
 -- name    : GlobalTheory.TwLat.ClSurj.mul_inv_mul_cancel_comm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:24:59.106746+00:00
 -- url     : https://prove2.me/theorems/444edf8a-092e-5208-b6c7-b55eb04b5f8d

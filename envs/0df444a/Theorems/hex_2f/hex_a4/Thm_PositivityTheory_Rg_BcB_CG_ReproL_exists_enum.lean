@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_a4.Thm_PositivityTheory_Rg_BcB_CG_ReproL_exists_enum
 -- name    : PositivityTheory.Rg.BcB.CG.ReproL.exists_enum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:29:58.451909+00:00
 -- url     : https://prove2.me/theorems/2fa40c1d-d6f8-5379-bb05-5f939b2380e2

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_42.hex_3d.Thm_CompInvestBayes_lemma_EC_6
 -- name    : CompInvestBayes.lemma_EC_6
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:08:16.925915+00:00
 -- url     : https://prove2.me/theorems/423d9a49-ae85-4126-a310-8362bf623c20
 -- title:

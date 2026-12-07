@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4f.hex_dc.Def_GaussDiffSVP_coolB
 -- name    : GaussDiffSVP_coolB
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:57:59.737128+00:00
 -- url     : https://prove2.me/theorems/4fdce9fb-ebfc-4b79-8485-d28a6972cdd7
 -- title:

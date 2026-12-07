@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_fc.hex_96.Def_QAdvFew_PoQOracle_unpad
 -- name    : QAdvFew_PoQOracle_unpad
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:48:07.739862+00:00
 -- url     : https://prove2.me/theorems/fc96d5e6-e4ed-4640-a5ea-92bb63de481f
 -- title:

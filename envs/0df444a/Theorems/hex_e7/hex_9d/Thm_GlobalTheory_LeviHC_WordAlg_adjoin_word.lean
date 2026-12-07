@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_9d.Thm_GlobalTheory_LeviHC_WordAlg_adjoin_word
 -- name    : GlobalTheory.LeviHC.WordAlg.adjoin_word
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T03:36:06.401129+00:00
 -- url     : https://prove2.me/theorems/e79dd727-f9d5-541d-b632-2830acffd358

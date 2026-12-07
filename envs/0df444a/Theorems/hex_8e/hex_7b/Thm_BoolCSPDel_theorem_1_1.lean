@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_8e.hex_7b.Thm_BoolCSPDel_theorem_1_1
 -- name    : BoolCSPDel.theorem_1_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T15:56:26.928297+00:00
 -- url     : https://prove2.me/theorems/8e7b12a4-3004-4a09-b59f-f4f3345a6b2f
 -- title:

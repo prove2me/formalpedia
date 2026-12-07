@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_21.hex_7a.Def_RepellingPairs_Supplement_cutBound
 -- name    : RepellingPairs_Supplement_cutBound
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T01:57:50.488773+00:00
 -- url     : https://prove2.me/theorems/217afde0-22bc-44bc-a49f-4b59ffa69417
 -- title:

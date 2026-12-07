@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_ad.Thm_GlobalTheory_CoefLatIso_coefLatFn_ringEquiv
 -- name    : GlobalTheory.CoefLatIso.coefLatFn_ringEquiv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:02:55.657587+00:00
 -- url     : https://prove2.me/theorems/c9adfb87-7add-5993-930b-84a3c087e36a

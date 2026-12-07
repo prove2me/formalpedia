@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_60.hex_8b.Def_NSWBetter_tailSum
 -- name    : NSWBetter_tailSum
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:50:12.703879+00:00
 -- url     : https://prove2.me/theorems/608b129d-89b6-42e2-a244-0e7c39f41e9a
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e2.hex_45.Def_AvoidPlast_Supplement_InSPACE
 -- name    : AvoidPlast_Supplement_InSPACE
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T08:47:50.092884+00:00
 -- url     : https://prove2.me/theorems/e2451f35-1049-48dc-b273-b670490e4120
 -- title:

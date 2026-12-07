@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f6.hex_38.Def_GaussianSweep_paddedLabel
 -- name    : GaussianSweep_paddedLabel
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T07:56:56.255899+00:00
 -- url     : https://prove2.me/theorems/f63846b7-6d0d-4111-a8cf-823a489d45d8
 -- title:

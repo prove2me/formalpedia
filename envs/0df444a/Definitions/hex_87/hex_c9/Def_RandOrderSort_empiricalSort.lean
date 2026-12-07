@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_87.hex_c9.Def_RandOrderSort_empiricalSort
 -- name    : RandOrderSort_empiricalSort
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:04:21.123504+00:00
 -- url     : https://prove2.me/theorems/87c9b1c4-9612-45ae-9b17-77b46bb985d8
 -- title:

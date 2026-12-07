@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_4b.Thm_GlobalTheory_HoweLocal_NormLift_adele_ext
 -- name    : GlobalTheory.HoweLocal.NormLift.adele_ext
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:10:24.069995+00:00
 -- url     : https://prove2.me/theorems/6d4b1e81-4e52-5575-aef4-111ff05cf7b8

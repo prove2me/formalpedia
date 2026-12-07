@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_94.Thm_PositivityTheory_AdelicQuotientData_PKEq1_sq_wt_le
 -- name    : PositivityTheory.AdelicQuotientData.PKEq1.sq_wt_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:29:41.600213+00:00
 -- url     : https://prove2.me/theorems/6794678e-8f21-5091-abb1-f1a54fbfc409

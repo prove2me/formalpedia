@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_4c.hex_f4.Thm_PersuasionNetworks_theorem_1
 -- name    : PersuasionNetworks.theorem_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:30:44.414016+00:00
 -- url     : https://prove2.me/theorems/4cf45b0e-1324-4900-8a7d-5eaf55bca6cf
 -- title:

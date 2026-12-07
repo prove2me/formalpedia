@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ad.hex_13.Thm_GraphNNSphere_boundary_rates
 -- name    : GraphNNSphere.boundary_rates
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T06:38:25.48642+00:00
 -- url     : https://prove2.me/theorems/ad133fcb-c225-460f-ac68-f41e184c0e17
 -- title:

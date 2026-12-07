@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7c.hex_31.Def_IntADSat_Supplement_IsCaterpillar
 -- name    : IntADSat_Supplement_IsCaterpillar
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T08:52:19.311139+00:00
 -- url     : https://prove2.me/theorems/7c31eb41-c1e4-4ff8-ad11-e16a038580a3
 -- title:

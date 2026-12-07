@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_12.hex_a2.Thm_GoldProxGap_Supplement_theorem_4_7
 -- name    : GoldProxGap.Supplement.theorem_4_7
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T03:47:12.408616+00:00
 -- url     : https://prove2.me/theorems/12a2a8c5-b652-469f-b3e0-401a27cea70b
 -- title:

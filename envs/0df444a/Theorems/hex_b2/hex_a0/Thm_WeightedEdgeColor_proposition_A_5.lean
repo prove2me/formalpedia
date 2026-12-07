@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_b2.hex_a0.Thm_WeightedEdgeColor_proposition_A_5
 -- name    : WeightedEdgeColor.proposition_A_5
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T02:45:28.132217+00:00
 -- url     : https://prove2.me/theorems/b2a068c5-316b-43c5-b5b5-9e1c84fd4766
 -- title:

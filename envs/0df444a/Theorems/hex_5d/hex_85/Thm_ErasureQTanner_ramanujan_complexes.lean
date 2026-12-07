@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_5d.hex_85.Thm_ErasureQTanner_ramanujan_complexes
 -- name    : ErasureQTanner.ramanujan_complexes
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:07:50.042491+00:00
 -- url     : https://prove2.me/theorems/5d8511ee-11af-4d01-bf8c-b6872d8c7198
 -- title:

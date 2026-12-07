@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c7.hex_f3.Thm_EffRobustLearn_lemma_3_6
 -- name    : EffRobustLearn.lemma_3_6
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:37:45.973908+00:00
 -- url     : https://prove2.me/theorems/c7f35362-c89e-415f-b4f2-b5b2340a500e
 -- title:

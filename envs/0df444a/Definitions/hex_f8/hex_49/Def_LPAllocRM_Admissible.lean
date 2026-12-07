@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f8.hex_49.Def_LPAllocRM_Admissible
 -- name    : LPAllocRM_Admissible
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T18:07:44.782982+00:00
 -- url     : https://prove2.me/theorems/f8493482-3308-4912-9072-34d4946dc9a9
 -- title:

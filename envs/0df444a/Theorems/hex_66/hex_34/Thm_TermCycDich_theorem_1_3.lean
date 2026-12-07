@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_66.hex_34.Thm_TermCycDich_theorem_1_3
 -- name    : TermCycDich.theorem_1_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T21:46:29.416146+00:00
 -- url     : https://prove2.me/theorems/66342ceb-fb70-45db-949e-f782ef97a24c
 -- title:

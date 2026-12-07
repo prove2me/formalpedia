@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_da.hex_ff.Def_DoublyEffIP_Supplement_evalCircuit
 -- name    : DoublyEffIP_Supplement_evalCircuit
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T01:25:40.752204+00:00
 -- url     : https://prove2.me/theorems/daffd112-d77b-496e-a35e-fd984d354670
 -- title:

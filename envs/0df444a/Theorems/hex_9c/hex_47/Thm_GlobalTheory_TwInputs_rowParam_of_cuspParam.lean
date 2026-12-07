@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_47.Thm_GlobalTheory_TwInputs_rowParam_of_cuspParam
 -- name    : GlobalTheory.TwInputs.rowParam_of_cuspParam
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:26:55.831057+00:00
 -- url     : https://prove2.me/theorems/9c47966c-bc7d-5a5d-9e5f-a8bd432ceab2

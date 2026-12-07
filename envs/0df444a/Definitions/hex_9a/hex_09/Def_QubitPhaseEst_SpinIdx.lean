@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9a.hex_09.Def_QubitPhaseEst_SpinIdx
 -- name    : QubitPhaseEst_SpinIdx
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T17:17:40.005737+00:00
 -- url     : https://prove2.me/theorems/9a093d19-1b5f-449c-970f-cbdcace0ef4d
 -- title:

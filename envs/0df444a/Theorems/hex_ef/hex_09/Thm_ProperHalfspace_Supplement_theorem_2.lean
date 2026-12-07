@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ef.hex_09.Thm_ProperHalfspace_Supplement_theorem_2
 -- name    : ProperHalfspace.Supplement.theorem_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T03:50:51.910208+00:00
 -- url     : https://prove2.me/theorems/ef09f382-6c1e-4908-b0ba-3e83de3c8903
 -- title:

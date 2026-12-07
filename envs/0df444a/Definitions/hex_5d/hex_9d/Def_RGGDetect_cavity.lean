@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5d.hex_9d.Def_RGGDetect_cavity
 -- name    : RGGDetect_cavity
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:38:49.250201+00:00
 -- url     : https://prove2.me/theorems/5d9de0d3-3588-44bc-a301-130a6d8e92fd
 -- title:

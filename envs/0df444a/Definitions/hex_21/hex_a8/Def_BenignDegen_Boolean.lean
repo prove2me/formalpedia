@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_21.hex_a8.Def_BenignDegen_Boolean
 -- name    : BenignDegen_Boolean
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:55:57.674322+00:00
 -- url     : https://prove2.me/theorems/21a84fd0-f8ec-49e4-8cc0-475231fc39c7
 -- title:

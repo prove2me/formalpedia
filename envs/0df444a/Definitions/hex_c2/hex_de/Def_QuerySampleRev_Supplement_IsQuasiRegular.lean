@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c2.hex_de.Def_QuerySampleRev_Supplement_IsQuasiRegular
 -- name    : QuerySampleRev_Supplement_IsQuasiRegular
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T07:16:31.881682+00:00
 -- url     : https://prove2.me/theorems/c2de14ec-b9c6-4f55-8401-f0dca892c8f0
 -- title:

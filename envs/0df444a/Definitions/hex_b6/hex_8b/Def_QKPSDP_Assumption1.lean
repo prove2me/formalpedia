@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b6.hex_8b.Def_QKPSDP_Assumption1
 -- name    : QKPSDP_Assumption1
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:47:46.497017+00:00
 -- url     : https://prove2.me/theorems/b68bd89c-1a35-4599-8ea1-ab4411421157
 -- title:

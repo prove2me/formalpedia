@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_2f.hex_2a.Def_FairTeamContracts_rev
 -- name    : FairTeamContracts_rev
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:29:52.02099+00:00
 -- url     : https://prove2.me/theorems/2f2aa60f-15a3-44ab-8732-f36247a2f875
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_0b.hex_c7.Thm_ContractionLemma_theorem_A_2_contraction_lemma_mod
 -- name    : ContractionLemma.theorem_A_2_contraction_lemma_mod
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T20:59:13.632205+00:00
 -- url     : https://prove2.me/theorems/0bc7f146-a0ba-4391-91fc-fe109aea2d75
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_98.hex_db.Thm_RandPurIso_Completion_theorem_3_14
 -- name    : RandPurIso.Completion.theorem_3_14
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:32:46.920734+00:00
 -- url     : https://prove2.me/theorems/98db5e4d-b67d-4d33-b3fc-6458b24199e1
 -- title:

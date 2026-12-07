@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_5a.hex_7e.Thm_KMSHolder_lemma_4_1_eq19
 -- name    : KMSHolder.lemma_4_1_eq19
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:42:55.645496+00:00
 -- url     : https://prove2.me/theorems/5a7eb86a-0c87-47bf-8e54-0f7dc8d7231d
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_40.hex_76.Thm_FewExperts_sec4_2_subscription_count
 -- name    : FewExperts.sec4_2_subscription_count
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:55:41.257117+00:00
 -- url     : https://prove2.me/theorems/4076b0c5-84aa-4bb1-905d-1d943f2f3b81
 -- title:

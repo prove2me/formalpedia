@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3f.hex_49.Def_VDCyclePack_nbhd
 -- name    : VDCyclePack_nbhd
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T13:06:12.155064+00:00
 -- url     : https://prove2.me/theorems/3f490081-775d-40ff-a154-afe21621daa3
 -- title:

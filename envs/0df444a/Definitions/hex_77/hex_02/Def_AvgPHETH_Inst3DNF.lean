@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_77.hex_02.Def_AvgPHETH_Inst3DNF
 -- name    : AvgPHETH_Inst3DNF
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:25:02.062275+00:00
 -- url     : https://prove2.me/theorems/770221c6-c5bd-48eb-8de6-6bae72b9edb4
 -- title:

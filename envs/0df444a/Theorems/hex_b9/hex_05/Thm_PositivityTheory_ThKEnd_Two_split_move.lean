@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_05.Thm_PositivityTheory_ThKEnd_Two_split_move
 -- name    : PositivityTheory.ThKEnd.Two.split_move
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:33:09.666717+00:00
 -- url     : https://prove2.me/theorems/b90593f9-014f-52c2-aa3c-7f014e8a9bf1

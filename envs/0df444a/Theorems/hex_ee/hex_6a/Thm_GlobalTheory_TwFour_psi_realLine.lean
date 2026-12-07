@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_6a.Thm_GlobalTheory_TwFour_psi_realLine
 -- name    : GlobalTheory.TwFour.psi_realLine
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-05T23:09:19.545566+00:00
 -- url     : https://prove2.me/theorems/ee6a1d88-d5b6-5e88-b0d7-6872f31ae7e7

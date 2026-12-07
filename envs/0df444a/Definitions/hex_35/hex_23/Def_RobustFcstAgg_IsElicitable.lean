@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_35.hex_23.Def_RobustFcstAgg_IsElicitable
 -- name    : RobustFcstAgg_IsElicitable
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:48:59.748811+00:00
 -- url     : https://prove2.me/theorems/35237811-d9a7-4ac5-bb97-335dc0852340
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_98.hex_c8.Def_ForestBackdoorFPT_core2Set
 -- name    : ForestBackdoorFPT_core2Set
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:29:35.343029+00:00
 -- url     : https://prove2.me/theorems/98c8e212-e79e-4265-899d-438105accd8d
 -- title:

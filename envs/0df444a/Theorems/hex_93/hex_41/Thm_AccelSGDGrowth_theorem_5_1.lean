@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_93.hex_41.Thm_AccelSGDGrowth_theorem_5_1
 -- name    : AccelSGDGrowth.theorem_5_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:33:34.875137+00:00
 -- url     : https://prove2.me/theorems/93418c67-6ed9-4c4e-93ff-d0e0b1b2d16c
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_cc.hex_67.Def_DoublingMST_edgesNear
 -- name    : DoublingMST_edgesNear
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:28:04.813205+00:00
 -- url     : https://prove2.me/theorems/cc6741a4-3265-4ce3-b379-43d243322526
 -- title:

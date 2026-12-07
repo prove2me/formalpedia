@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_59.Thm_GlobalTheory_RawLift_Eu_innerNe_main
 -- name    : GlobalTheory.RawLift.Eu.innerNe_main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:53:27.307134+00:00
 -- url     : https://prove2.me/theorems/1959627b-1e89-5285-88d5-f3f1e914622e

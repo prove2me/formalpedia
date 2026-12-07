@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_28.hex_03.Thm_ConstrainedTrading_lemma_2_2_linSet_mnat
 -- name    : ConstrainedTrading.lemma_2_2_linSet_mnat
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:21:48.98062+00:00
 -- url     : https://prove2.me/theorems/28037094-3db7-4fa9-9d9b-7abd4a74205e
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_75.hex_86.Def_KTUnitary_Synth_queries
 -- name    : KTUnitary_Synth_queries
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T03:24:05.417266+00:00
 -- url     : https://prove2.me/theorems/7586b0e3-ad87-4ef3-8bad-781eb783a5c4
 -- title:

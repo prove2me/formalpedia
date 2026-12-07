@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_7a.Thm_GlobalTheory_ArchDecay_SchAStab_mem_schA_mM
 -- name    : GlobalTheory.ArchDecay.SchAStab.mem_schA_mM
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:02:04.486462+00:00
 -- url     : https://prove2.me/theorems/537af79a-d97e-5bcf-b977-973b4301271d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_ea.Thm_GlobalTheory_DoubledPlaneEmb_dblT_mul_dblS
 -- name    : GlobalTheory.DoubledPlaneEmb.dblT_mul_dblS
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:05:28.561462+00:00
 -- url     : https://prove2.me/theorems/89eabf3d-f24e-51b9-a384-ec63b381b7af

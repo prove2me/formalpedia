@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_cc.hex_4b.Thm_QubitTracking_fact_4_5
 -- name    : QubitTracking.fact_4_5
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-11T08:29:29.307813+00:00
 -- url     : https://prove2.me/theorems/cc4bc867-93c9-43c4-bb2d-d35f7f7de6a7
 -- title:

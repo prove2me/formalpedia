@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_60.hex_40.Def_CircTrichotomy_Supplement_membershipProblem
 -- name    : CircTrichotomy_Supplement_membershipProblem
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T05:13:29.819148+00:00
 -- url     : https://prove2.me/theorems/604056f7-237f-415b-983b-6a0d7ab5b0a0
 -- title:

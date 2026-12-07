@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_a7.Thm_GlobalTheory_TrClassTerm_integrable_descend_of_stdDom
 -- name    : GlobalTheory.TrClassTerm.integrable_descend_of_stdDom
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:16:31.629829+00:00
 -- url     : https://prove2.me/theorems/57a74746-0e4b-5726-82e0-ca8c29efc2c4

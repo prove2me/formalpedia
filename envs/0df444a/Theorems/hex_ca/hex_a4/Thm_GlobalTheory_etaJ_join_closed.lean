@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_a4.Thm_GlobalTheory_etaJ_join_closed
 -- name    : GlobalTheory.etaJ_join_closed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:24:16.565276+00:00
 -- url     : https://prove2.me/theorems/caa41021-4a20-5328-887f-c82685a76bfc

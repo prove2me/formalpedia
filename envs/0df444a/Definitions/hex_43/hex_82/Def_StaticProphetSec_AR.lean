@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_43.hex_82.Def_StaticProphetSec_AR
 -- name    : StaticProphetSec_AR
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:08:58.136984+00:00
 -- url     : https://prove2.me/theorems/43823f0c-cfc9-4820-9447-babe6c4e13fd
 -- title:

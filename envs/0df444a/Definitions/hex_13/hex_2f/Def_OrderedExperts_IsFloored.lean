@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_13.hex_2f.Def_OrderedExperts_IsFloored
 -- name    : OrderedExperts_IsFloored
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:32:40.427276+00:00
 -- url     : https://prove2.me/theorems/132f9e06-3444-45ef-a944-36d90fefc7a9
 -- title:

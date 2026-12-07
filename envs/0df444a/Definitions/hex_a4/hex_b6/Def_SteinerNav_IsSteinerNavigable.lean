@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a4.hex_b6.Def_SteinerNav_IsSteinerNavigable
 -- name    : SteinerNav_IsSteinerNavigable
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:46:47.615111+00:00
 -- url     : https://prove2.me/theorems/a4b6911d-1674-496b-a67d-dcaa2485ab56
 -- title:

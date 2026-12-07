@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_ca.Thm_UpperTheory_GalS_nc_of_label
 -- name    : UpperTheory.GalS.nc_of_label
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:18:44.301355+00:00
 -- url     : https://prove2.me/theorems/75ca2538-d983-5c09-9c04-ecd20becab65

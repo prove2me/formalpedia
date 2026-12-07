@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d7.hex_bf.Def_MinCostMaj_MCInst
 -- name    : MinCostMaj_MCInst
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T06:15:30.041934+00:00
 -- url     : https://prove2.me/theorems/d7bf6f01-3e3a-4c72-8ed4-91a95783d1fc
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_51.Thm_PositivityTheory_AdelicQuotientData_ShellSummation_min_le_bnd
 -- name    : PositivityTheory.AdelicQuotientData.ShellSummation.min_le_bnd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:31:40.817487+00:00
 -- url     : https://prove2.me/theorems/1451218d-dad6-5ffc-8b03-71cc21b86897

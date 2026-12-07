@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_47.hex_05.Def_MultiSelectPandora_Levels
 -- name    : MultiSelectPandora_Levels
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:22:18.11299+00:00
 -- url     : https://prove2.me/theorems/47053471-e2b9-4cae-95ab-26192cdca0fa
 -- title:

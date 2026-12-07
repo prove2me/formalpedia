@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_66.hex_5f.Def_TensorAHPE_epsSubdiff
 -- name    : TensorAHPE_epsSubdiff
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:25:21.321915+00:00
 -- url     : https://prove2.me/theorems/665f0bc4-dade-4acc-b327-70fc0cad4ffc
 -- title:

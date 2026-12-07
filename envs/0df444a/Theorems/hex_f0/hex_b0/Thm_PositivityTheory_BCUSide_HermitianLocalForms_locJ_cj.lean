@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_b0.Thm_PositivityTheory_BCUSide_HermitianLocalForms_locJ_cj
 -- name    : PositivityTheory.BCUSide.HermitianLocalForms.locJ_cj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-05T21:05:57.075136+00:00
 -- url     : https://prove2.me/theorems/f0b0eb2e-31c8-5397-9dd2-8194bd005d3d

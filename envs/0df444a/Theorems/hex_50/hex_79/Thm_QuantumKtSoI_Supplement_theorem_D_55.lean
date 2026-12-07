@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_50.hex_79.Thm_QuantumKtSoI_Supplement_theorem_D_55
 -- name    : QuantumKtSoI.Supplement.theorem_D_55
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-22T04:57:26.479294+00:00
 -- url     : https://prove2.me/theorems/507999ff-ccb0-46ac-8b87-08463f41007c
 -- title:

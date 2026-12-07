@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ae.hex_0e.Def_Max3CutHard_WInst_balance
 -- name    : Max3CutHard_WInst_balance
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:45:00.655626+00:00
 -- url     : https://prove2.me/theorems/ae0e3927-de72-4092-b824-0b7b005b94c4
 -- title:

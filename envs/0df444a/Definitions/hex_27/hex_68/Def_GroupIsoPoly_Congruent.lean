@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_27.hex_68.Def_GroupIsoPoly_Congruent
 -- name    : GroupIsoPoly_Congruent
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T02:52:11.642929+00:00
 -- url     : https://prove2.me/theorems/2768956d-4b51-4fa0-b327-791a8f3ba1ea
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a7.hex_b5.Def_TermCycDich_Supplement_Input
 -- name    : TermCycDich_Supplement_Input
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T00:49:17.976418+00:00
 -- url     : https://prove2.me/theorems/a7b5285b-62dc-4da3-b69f-32aa630dcdb5
 -- title:

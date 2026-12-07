@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_69.hex_c2.Def_FewInnerTSP_Packing
 -- name    : FewInnerTSP_Packing
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T03:28:14.212687+00:00
 -- url     : https://prove2.me/theorems/69c26814-3131-49fe-a461-698a68d3cdc0
 -- title:

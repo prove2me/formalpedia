@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ec.hex_8d.Thm_RiskBargaining_split_admissible_z
 -- name    : RiskBargaining.split_admissible_z
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T20:30:43.985847+00:00
 -- url     : https://prove2.me/theorems/ec8d72e6-6627-462e-b373-06a4952d7f92
 -- title:

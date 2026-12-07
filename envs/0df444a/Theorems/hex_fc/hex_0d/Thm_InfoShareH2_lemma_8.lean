@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_fc.hex_0d.Thm_InfoShareH2_lemma_8
 -- name    : InfoShareH2.lemma_8
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:28:44.149275+00:00
 -- url     : https://prove2.me/theorems/fc0d5848-a0eb-463c-8eda-7ff3922d8d15
 -- title:

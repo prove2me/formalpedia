@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_3b.hex_4f.Thm_AlmostMMS_corollary_4_1
 -- name    : AlmostMMS.corollary_4_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:50:42.975694+00:00
 -- url     : https://prove2.me/theorems/3b4f3f22-6c45-46b9-b39c-7b4280cfd644
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_35.hex_37.Thm_MaxEntOCRS_theorem_2
 -- name    : MaxEntOCRS.theorem_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:35:12.562149+00:00
 -- url     : https://prove2.me/theorems/35378270-1a41-4fd1-b441-5b4788d7fae6
 -- title:

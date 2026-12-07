@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_26.hex_5f.Thm_ImplicitParityWL_theorem_1_3_colored
 -- name    : ImplicitParityWL.theorem_1_3_colored
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:19:08.532678+00:00
 -- url     : https://prove2.me/theorems/265f8546-a7de-41cc-8c5d-c1933fbc3029
 -- title:

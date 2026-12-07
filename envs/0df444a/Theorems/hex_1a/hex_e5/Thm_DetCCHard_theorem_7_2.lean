@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_1a.hex_e5.Thm_DetCCHard_theorem_7_2
 -- name    : DetCCHard.theorem_7_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:38:29.991454+00:00
 -- url     : https://prove2.me/theorems/1ae56e21-ce39-49e0-adf5-485e10a95cbf
 -- title:

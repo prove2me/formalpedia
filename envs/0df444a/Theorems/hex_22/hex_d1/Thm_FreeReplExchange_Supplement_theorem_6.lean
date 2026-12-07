@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_22.hex_d1.Thm_FreeReplExchange_Supplement_theorem_6
 -- name    : FreeReplExchange.Supplement.theorem_6
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-17T02:37:43.931746+00:00
 -- url     : https://prove2.me/theorems/22d1ecec-eef2-48d5-9b4c-4400391dc397
 -- title:

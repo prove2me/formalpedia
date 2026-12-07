@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_87.hex_a5.Thm_DecDepSO_corollary_A_3
 -- name    : DecDepSO.corollary_A_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:16:32.464101+00:00
 -- url     : https://prove2.me/theorems/87a5f194-a80d-4e57-8988-0b6311b58717
 -- title:

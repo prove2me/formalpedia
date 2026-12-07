@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_52.hex_aa.Def_RandomOrderCRS_FractionalMatching
 -- name    : RandomOrderCRS_FractionalMatching
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:20:26.334133+00:00
 -- url     : https://prove2.me/theorems/52aaf7da-759e-4f2a-b71e-a4266e6bac70
 -- title:

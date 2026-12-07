@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_2a.hex_3a.Def_GaussianGLOCC_PhaseSpace
 -- name    : GaussianGLOCC_PhaseSpace
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T15:22:50.617381+00:00
 -- url     : https://prove2.me/theorems/2a3ae2a3-826d-4e42-a011-0dd13e5e7073
 -- title:

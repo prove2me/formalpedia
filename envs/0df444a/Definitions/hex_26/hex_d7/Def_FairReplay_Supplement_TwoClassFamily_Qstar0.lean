@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_26.hex_d7.Def_FairReplay_Supplement_TwoClassFamily_Qstar0
 -- name    : FairReplay_Supplement_TwoClassFamily_Qstar0
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T13:49:40.182204+00:00
 -- url     : https://prove2.me/theorems/26d7cebd-a9ed-4321-bb3e-ae618a38cb64
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_61.hex_5b.Thm_DeepQOperator_Supplement_theorem_24
 -- name    : DeepQOperator.Supplement.theorem_24
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T13:48:40.621536+00:00
 -- url     : https://prove2.me/theorems/615b7767-40f9-4126-9eb6-62cd01905213
 -- title:

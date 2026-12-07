@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c5.hex_88.Def_AutoQMem_Lindblad_CSSCode
 -- name    : AutoQMem_Lindblad_CSSCode
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:54:21.00621+00:00
 -- url     : https://prove2.me/theorems/c588ae9a-6dbe-4dbe-8b19-c33889f276fc
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_2f.hex_e8.Def_PlantedIQP_restrictCover
 -- name    : PlantedIQP_restrictCover
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T07:19:29.789291+00:00
 -- url     : https://prove2.me/theorems/2fe8ce70-838b-4755-9bd1-e59a603e506e
 -- title:

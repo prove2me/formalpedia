@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_8a.Thm_GlobalTheory_UnipHaar_RadMem_prX_mulVec_x_of_isAdapted
 -- name    : GlobalTheory.UnipHaar.RadMem.prX_mulVec_x_of_isAdapted
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:19:16.405908+00:00
 -- url     : https://prove2.me/theorems/8e8a5276-d0c3-5ebb-841b-c8a581573fef

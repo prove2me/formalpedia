@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_64.hex_18.Def_GaussDiffSVP_buildIdealLaw
 -- name    : GaussDiffSVP_buildIdealLaw
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T22:03:15.824198+00:00
 -- url     : https://prove2.me/theorems/64183d95-976e-48eb-a751-cfd542bfc65a
 -- title:

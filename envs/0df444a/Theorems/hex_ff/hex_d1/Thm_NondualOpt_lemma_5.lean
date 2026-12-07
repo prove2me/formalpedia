@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ff.hex_d1.Thm_NondualOpt_lemma_5
 -- name    : NondualOpt.lemma_5
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T00:00:06.944215+00:00
 -- url     : https://prove2.me/theorems/ffd17791-700c-452a-a742-aab09d3d97a1
 -- title:

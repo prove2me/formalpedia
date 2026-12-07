@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_8d.hex_fd.Thm_ReservationPolicy_proposition_6
 -- name    : ReservationPolicy.proposition_6
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T20:27:45.682001+00:00
 -- url     : https://prove2.me/theorems/8dfd3bf1-eced-4c7d-84b4-84eca8aa6df1
 -- title:

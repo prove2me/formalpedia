@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_15.hex_50.Def_MetricMSO_cbl
 -- name    : MetricMSO_cbl
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:41:18.309106+00:00
 -- url     : https://prove2.me/theorems/1550dff3-dc9a-45ee-b754-8821d9da7a33
 -- title:

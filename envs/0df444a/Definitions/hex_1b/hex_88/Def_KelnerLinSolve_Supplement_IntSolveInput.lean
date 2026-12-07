@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_1b.hex_88.Def_KelnerLinSolve_Supplement_IntSolveInput
 -- name    : KelnerLinSolve_Supplement_IntSolveInput
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T07:34:38.029653+00:00
 -- url     : https://prove2.me/theorems/1b88a3a8-e6f0-4f82-88cd-23aed7b375b9
 -- title:

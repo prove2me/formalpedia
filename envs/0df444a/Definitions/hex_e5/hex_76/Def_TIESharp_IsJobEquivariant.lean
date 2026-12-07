@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e5.hex_76.Def_TIESharp_IsJobEquivariant
 -- name    : TIESharp_IsJobEquivariant
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:37:19.310482+00:00
 -- url     : https://prove2.me/theorems/e576d130-3906-4f60-8f3e-79aab55602be
 -- title:

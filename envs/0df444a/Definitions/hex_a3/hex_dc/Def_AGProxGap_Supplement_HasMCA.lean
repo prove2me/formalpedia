@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a3.hex_dc.Def_AGProxGap_Supplement_HasMCA
 -- name    : AGProxGap_Supplement_HasMCA
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T08:15:23.741207+00:00
 -- url     : https://prove2.me/theorems/a3dc004c-a75d-4141-8e2d-b9da57d106cc
 -- title:

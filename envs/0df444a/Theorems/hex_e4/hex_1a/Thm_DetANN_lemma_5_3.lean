@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_e4.hex_1a.Thm_DetANN_lemma_5_3
 -- name    : DetANN.lemma_5_3
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:26:23.998851+00:00
 -- url     : https://prove2.me/theorems/e41a33b0-44cc-4b4c-b0cd-cb71fdd0d24f
 -- title:

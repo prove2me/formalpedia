@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_b7.Thm_GlobalTheory_T_boundedIntegersStableSubgroup_eq_doubleOrthogonal
 -- name    : GlobalTheory.T.boundedIntegersStableSubgroup_eq_doubleOrthogonal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:03:56.509143+00:00
 -- url     : https://prove2.me/theorems/62b7d362-6492-5817-a567-54c49ac9cd1c

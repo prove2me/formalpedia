@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_cb.hex_24.Def_SybilClinch_AdmissibleAMM_phiInv
 -- name    : SybilClinch_AdmissibleAMM_phiInv
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:37:55.538907+00:00
 -- url     : https://prove2.me/theorems/cb2493bf-734c-4270-87fa-3e041f84f406
 -- title:

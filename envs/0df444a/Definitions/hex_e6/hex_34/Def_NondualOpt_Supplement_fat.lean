@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e6.hex_34.Def_NondualOpt_Supplement_fat
 -- name    : NondualOpt_Supplement_fat
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T01:11:56.967755+00:00
 -- url     : https://prove2.me/theorems/e634a167-9201-47cb-8947-b382c1a239ff
 -- title:

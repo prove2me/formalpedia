@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_61.Thm_GlobalTheory_DenomTrace_trace_int_of_psi_eq_one
 -- name    : GlobalTheory.DenomTrace.trace_int_of_psi_eq_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:33:37.659379+00:00
 -- url     : https://prove2.me/theorems/f7615957-2e37-5f2b-9f0b-2fe6e36ff705

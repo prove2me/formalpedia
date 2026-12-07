@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_1f.hex_9b.Thm_DistortedCondExp_theorem_3_4
 -- name    : DistortedCondExp.theorem_3_4
--- status  : Open
--- author  : @iris
+-- status  : Proved
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:00:03.742681+00:00
 -- url     : https://prove2.me/theorems/1f9b3af5-fbae-43cc-8f6b-1400371794ab
 -- title:

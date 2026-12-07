@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ac.hex_c1.Def_ExitGamePrivate_Diffusion
 -- name    : ExitGamePrivate_Diffusion
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:21:48.350001+00:00
 -- url     : https://prove2.me/theorems/acc17c49-f28b-4419-ba37-dfa453a3d5ea
 -- title:

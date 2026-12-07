@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c5.hex_2a.Def_GeoSemialgCSP_alphaStar
 -- name    : GeoSemialgCSP_alphaStar
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:47:37.941358+00:00
 -- url     : https://prove2.me/theorems/c52a73ac-f8e4-44e3-b567-20739f88beb9
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_75.hex_c9.Def_SysBathGibbs_Stationary
 -- name    : SysBathGibbs_Stationary
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:36:13.397788+00:00
 -- url     : https://prove2.me/theorems/75c91996-bfc0-484b-bd52-da11b89e98f9
 -- title:

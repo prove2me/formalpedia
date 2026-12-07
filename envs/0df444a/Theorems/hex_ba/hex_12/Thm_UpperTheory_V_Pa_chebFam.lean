@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_12.Thm_UpperTheory_V_Pa_chebFam
 -- name    : UpperTheory.V.Pa.chebFam
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:35:42.433704+00:00
 -- url     : https://prove2.me/theorems/ba120d5b-d3f3-5c8a-8aa7-436e06c4e68d

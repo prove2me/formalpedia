@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_bc.hex_52.Thm_L22EigEst_lemma_4_15
 -- name    : L22EigEst.lemma_4_15
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T06:21:04.164107+00:00
 -- url     : https://prove2.me/theorems/bc529ea1-6cae-4152-a3de-daaf0604ffc1
 -- title:

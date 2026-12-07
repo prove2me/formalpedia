@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_55.hex_30.Def_ReusableMatching_period
 -- name    : ReusableMatching_period
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T05:30:39.280429+00:00
 -- url     : https://prove2.me/theorems/55302703-4683-4558-8a9e-45dad6d9abcc
 -- title:

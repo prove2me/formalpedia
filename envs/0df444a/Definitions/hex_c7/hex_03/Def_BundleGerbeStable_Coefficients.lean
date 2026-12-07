@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c7.hex_03.Def_BundleGerbeStable_Coefficients
 -- name    : BundleGerbeStable_Coefficients
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:46:20.431906+00:00
 -- url     : https://prove2.me/theorems/c703051f-294d-495c-b4a8-f0421cb48add
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_0e.Thm_GlobalTheory_ConjScalar_LiftPart_diag_ne_zero
 -- name    : GlobalTheory.ConjScalar.LiftPart.diag_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:28:42.076+00:00
 -- url     : https://prove2.me/theorems/270efc37-2861-5139-981a-a21f0f728d44

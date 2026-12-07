@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_25.hex_7d.Def_RLCDiscrepancy_IsMonotone
 -- name    : RLCDiscrepancy_IsMonotone
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:54:16.985293+00:00
 -- url     : https://prove2.me/theorems/257d7e3a-4af8-46c6-ad72-88d9d78e37ca
 -- title:

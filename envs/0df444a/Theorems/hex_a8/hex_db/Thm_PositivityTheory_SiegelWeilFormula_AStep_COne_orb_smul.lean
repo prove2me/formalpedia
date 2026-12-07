@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_db.Thm_PositivityTheory_SiegelWeilFormula_AStep_COne_orb_smul
 -- name    : PositivityTheory.SiegelWeilFormula.AStep.COne.orb_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:33:09.01788+00:00
 -- url     : https://prove2.me/theorems/a8db2121-9602-542a-8103-c8a40928ec26

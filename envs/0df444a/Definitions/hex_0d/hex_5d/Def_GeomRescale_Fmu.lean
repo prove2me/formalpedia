@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0d.hex_5d.Def_GeomRescale_Fmu
 -- name    : GeomRescale_Fmu
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:15:44.935334+00:00
 -- url     : https://prove2.me/theorems/0d5d46c4-57e8-4868-837f-145bc0dc9e0b
 -- title:

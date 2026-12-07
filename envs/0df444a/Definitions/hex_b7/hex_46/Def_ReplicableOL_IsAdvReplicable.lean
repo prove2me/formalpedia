@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b7.hex_46.Def_ReplicableOL_IsAdvReplicable
 -- name    : ReplicableOL_IsAdvReplicable
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T05:47:53.666494+00:00
 -- url     : https://prove2.me/theorems/b7469329-69ea-4bb5-8973-e27f04dc06f0
 -- title:

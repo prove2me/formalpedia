@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_00.hex_a1.Def_MatrixLeeSidford_phi
 -- name    : MatrixLeeSidford_phi
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:33:41.514497+00:00
 -- url     : https://prove2.me/theorems/00a1ec95-5022-4f9b-b13c-8ad8df35075f
 -- title:

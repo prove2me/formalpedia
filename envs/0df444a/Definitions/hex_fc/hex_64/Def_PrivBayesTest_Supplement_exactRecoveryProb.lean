@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_fc.hex_64.Def_PrivBayesTest_Supplement_exactRecoveryProb
 -- name    : PrivBayesTest_Supplement_exactRecoveryProb
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T08:10:42.852853+00:00
 -- url     : https://prove2.me/theorems/fc64fab0-80ac-49db-b86d-10718b9c95d6
 -- title:

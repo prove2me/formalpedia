@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_07.hex_c4.Def_OWFLocalDesc_HasUniformPoints
 -- name    : OWFLocalDesc_HasUniformPoints
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:43:27.775436+00:00
 -- url     : https://prove2.me/theorems/07c4e386-96b6-4bef-a0d7-a30437daa5a9
 -- title:

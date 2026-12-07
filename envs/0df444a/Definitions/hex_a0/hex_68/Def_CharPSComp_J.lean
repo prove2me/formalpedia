@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a0.hex_68.Def_CharPSComp_J
 -- name    : CharPSComp_J
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T13:07:18.119899+00:00
 -- url     : https://prove2.me/theorems/a06826db-ef0a-4677-808a-f72bcce435a1
 -- title:

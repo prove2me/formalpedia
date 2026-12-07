@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_db.hex_93.Def_DimFreeShadow_labelEntropy
 -- name    : DimFreeShadow_labelEntropy
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:02:37.98603+00:00
 -- url     : https://prove2.me/theorems/db93503f-698e-4fec-ab38-880fba040d31
 -- title:

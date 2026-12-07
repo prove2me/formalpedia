@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a0.hex_a2.Def_GlobalSinkhorn_Supplement_IsDense
 -- name    : GlobalSinkhorn_Supplement_IsDense
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T05:55:33.354573+00:00
 -- url     : https://prove2.me/theorems/a0a24d0c-6b06-40b1-a578-a02cf8c7c5c9
 -- title:

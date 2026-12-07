@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3d.hex_b2.Def_QMCBeyondHK_Supplement_starDisc
 -- name    : QMCBeyondHK_Supplement_starDisc
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T04:15:03.232824+00:00
 -- url     : https://prove2.me/theorems/3db2b67f-e7da-4d95-9a58-9a80049eecdd
 -- title:

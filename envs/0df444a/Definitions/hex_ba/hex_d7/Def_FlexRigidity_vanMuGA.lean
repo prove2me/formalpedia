@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ba.hex_d7.Def_FlexRigidity_vanMuGA
 -- name    : FlexRigidity_vanMuGA
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:20:16.757201+00:00
 -- url     : https://prove2.me/theorems/bad7dc5f-b84e-4344-83cf-43a8774450d9
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_52.Thm_GlobalTheory_XTermFinParts_exists_factorial
 -- name    : GlobalTheory.XTermFinParts.exists_factorial
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:47:58.807576+00:00
 -- url     : https://prove2.me/theorems/ab52bbfe-e202-5897-a60f-0cb7b7ab05bb

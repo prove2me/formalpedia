@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_87.hex_02.Def_RLCDiscrepancy_capacity
 -- name    : RLCDiscrepancy_capacity
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:52:13.825887+00:00
 -- url     : https://prove2.me/theorems/87024bc6-009d-4aba-80aa-d5a96b61ceee
 -- title:

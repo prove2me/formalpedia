@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_6e.hex_0d.Def_NondetConn_Supplement_decidesGraphProperty
 -- name    : NondetConn_Supplement_decidesGraphProperty
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-17T04:10:01.383825+00:00
 -- url     : https://prove2.me/theorems/6e0d9928-612b-4d40-a5b9-7bb83047972a
 -- title:

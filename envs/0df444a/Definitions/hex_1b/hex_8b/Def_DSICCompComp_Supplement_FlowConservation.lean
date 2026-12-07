@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_1b.hex_8b.Def_DSICCompComp_Supplement_FlowConservation
 -- name    : DSICCompComp_Supplement_FlowConservation
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T14:28:15.425032+00:00
 -- url     : https://prove2.me/theorems/1b8b1a8f-bbd5-41b4-a7d4-77296a218885
 -- title:

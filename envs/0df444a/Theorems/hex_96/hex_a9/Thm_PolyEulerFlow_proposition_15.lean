@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_96.hex_a9.Thm_PolyEulerFlow_proposition_15
 -- name    : PolyEulerFlow.proposition_15
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T07:22:56.297545+00:00
 -- url     : https://prove2.me/theorems/96a91e43-93b5-46e9-92d5-a746c4caae21
 -- title:

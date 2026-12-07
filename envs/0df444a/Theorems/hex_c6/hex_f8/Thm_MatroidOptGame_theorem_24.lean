@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c6.hex_f8.Thm_MatroidOptGame_theorem_24
 -- name    : MatroidOptGame.theorem_24
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T12:51:13.1247+00:00
 -- url     : https://prove2.me/theorems/c6f8aa6b-f206-4c93-ba94-88eabffa3631
 -- title:

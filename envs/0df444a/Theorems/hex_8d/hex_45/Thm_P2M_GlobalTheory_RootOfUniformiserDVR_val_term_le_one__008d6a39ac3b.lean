@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_45.Thm_P2M_GlobalTheory_RootOfUniformiserDVR_val_term_le_one__008d6a39ac3b
 -- name    : P2M_GlobalTheory_RootOfUniformiserDVR_val_term_le_one__008d6a39ac3b
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:34:03.602543+00:00
 -- url     : https://prove2.me/theorems/8d452140-378e-5b0f-af52-2b646f1b5ff9

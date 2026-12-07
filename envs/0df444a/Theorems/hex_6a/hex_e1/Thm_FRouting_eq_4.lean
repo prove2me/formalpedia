@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_6a.hex_e1.Thm_FRouting_eq_4
 -- name    : FRouting.eq_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T11:09:37.800693+00:00
 -- url     : https://prove2.me/theorems/6ae1caee-628f-4574-b266-932b418d0368
 -- title:

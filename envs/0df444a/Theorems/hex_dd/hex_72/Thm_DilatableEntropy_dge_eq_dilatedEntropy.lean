@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_dd.hex_72.Thm_DilatableEntropy_dge_eq_dilatedEntropy
 -- name    : DilatableEntropy.dge_eq_dilatedEntropy
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T07:55:14.806936+00:00
 -- url     : https://prove2.me/theorems/dd72b2e1-d8e1-45bd-930e-3a5074fc43e4
 -- title:

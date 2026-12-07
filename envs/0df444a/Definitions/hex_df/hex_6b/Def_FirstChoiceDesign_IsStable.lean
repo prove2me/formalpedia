@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_df.hex_6b.Def_FirstChoiceDesign_IsStable
 -- name    : FirstChoiceDesign_IsStable
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:25:50.423212+00:00
 -- url     : https://prove2.me/theorems/df6bb3f4-7f61-4338-85ac-260dbc01b4d4
 -- title:

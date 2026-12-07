@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f5.hex_4c.Def_MinSumFPT_labCprime
 -- name    : MinSumFPT_labCprime
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T17:19:56.949366+00:00
 -- url     : https://prove2.me/theorems/f54cef32-6080-4a10-ade8-7b2e4c57f852
 -- title:

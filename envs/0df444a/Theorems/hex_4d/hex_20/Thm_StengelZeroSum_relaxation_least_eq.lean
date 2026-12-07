@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_4d.hex_20.Thm_StengelZeroSum_relaxation_least_eq
 -- name    : StengelZeroSum.relaxation_least_eq
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:05:10.53399+00:00
 -- url     : https://prove2.me/theorems/4d20a424-7bff-4b64-bc05-2286171e2bcd
 -- title:

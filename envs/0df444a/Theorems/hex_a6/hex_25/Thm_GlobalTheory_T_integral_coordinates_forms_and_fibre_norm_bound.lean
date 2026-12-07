@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a6.hex_25.Thm_GlobalTheory_T_integral_coordinates_forms_and_fibre_norm_bound
 -- name    : GlobalTheory.T.integral_coordinates_forms_and_fibre_norm_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:09:21.395406+00:00
 -- url     : https://prove2.me/theorems/a625fde4-7b6f-572b-9551-f83c7f1875cd

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_d0.hex_6f.Thm_ExpConMinimax_lemma_4
 -- name    : ExpConMinimax.lemma_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:53:26.208981+00:00
 -- url     : https://prove2.me/theorems/d06f5b5b-7a18-4cad-b8d0-a9508a5e0269
 -- title:

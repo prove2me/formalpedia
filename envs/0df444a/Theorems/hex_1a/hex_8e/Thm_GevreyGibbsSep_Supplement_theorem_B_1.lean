@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_1a.hex_8e.Thm_GevreyGibbsSep_Supplement_theorem_B_1
 -- name    : GevreyGibbsSep.Supplement.theorem_B_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T10:03:04.598894+00:00
 -- url     : https://prove2.me/theorems/1a8e1d98-0260-4039-a505-0ed62d5d99b6
 -- title:

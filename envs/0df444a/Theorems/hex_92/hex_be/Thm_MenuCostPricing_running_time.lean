@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_92.hex_be.Thm_MenuCostPricing_running_time
 -- name    : MenuCostPricing.running_time
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:38:17.431585+00:00
 -- url     : https://prove2.me/theorems/92bea8f3-8961-40f7-96ae-703ecfb03b9e
 -- title:

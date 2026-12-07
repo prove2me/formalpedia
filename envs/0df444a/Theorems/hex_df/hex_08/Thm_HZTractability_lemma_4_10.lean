@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_df.hex_08.Thm_HZTractability_lemma_4_10
 -- name    : HZTractability.lemma_4_10
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T04:16:32.829201+00:00
 -- url     : https://prove2.me/theorems/df087dc4-4af3-4490-a2a9-36be6c18069b
 -- title:

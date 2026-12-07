@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5d.hex_7b.Def_GaussMixHH_Supplement_RecoveryLayout
 -- name    : GaussMixHH_Supplement_RecoveryLayout
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T03:35:58.804091+00:00
 -- url     : https://prove2.me/theorems/5d7b5b0b-9879-44e0-91c4-092b2ce04e02
 -- title:

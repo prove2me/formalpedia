@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_cb.hex_04.Thm_SteinerNav_observation_4_3
 -- name    : SteinerNav.observation_4_3
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:46:57.04668+00:00
 -- url     : https://prove2.me/theorems/cb049626-5e79-4de0-9be6-f4c065b51bf1
 -- title:

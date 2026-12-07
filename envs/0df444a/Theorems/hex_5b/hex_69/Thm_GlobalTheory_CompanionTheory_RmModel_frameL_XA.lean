@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_69.Thm_GlobalTheory_CompanionTheory_RmModel_frameL_XA
 -- name    : GlobalTheory.CompanionTheory.RmModel.frameL_XA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T05:10:35.742592+00:00
 -- url     : https://prove2.me/theorems/5b69daa5-ae52-5659-bbbd-64dec3fd2dfd

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_6d.Thm_GlobalTheory_T_scaled_coset_indicator_schwartz
 -- name    : GlobalTheory.T.scaled_coset_indicator_schwartz
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T03:50:31.153585+00:00
 -- url     : https://prove2.me/theorems/a16d566e-7bec-546d-9e55-63a2e9f8f4a0

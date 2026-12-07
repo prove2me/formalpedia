@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_97.hex_3c.Def_RobustToDynamics_polyhedron
 -- name    : RobustToDynamics_polyhedron
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:36:15.069932+00:00
 -- url     : https://prove2.me/theorems/973cf0cf-15d3-4d8b-84de-df9e2ba31e2d
 -- title:

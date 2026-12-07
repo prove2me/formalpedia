@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_e1.hex_f1.Thm_WassChanceCvx_proposition_1_cvar_reformulation
 -- name    : WassChanceCvx.proposition_1_cvar_reformulation
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T08:26:57.411191+00:00
 -- url     : https://prove2.me/theorems/e1f1399b-4cc7-4b6c-a02f-1afbff970966
 -- title:

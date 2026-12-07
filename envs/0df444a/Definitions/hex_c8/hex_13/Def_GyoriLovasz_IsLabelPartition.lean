@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c8.hex_13.Def_GyoriLovasz_IsLabelPartition
 -- name    : GyoriLovasz_IsLabelPartition
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:51:38.84517+00:00
 -- url     : https://prove2.me/theorems/c813ab38-ff4c-4661-a8df-28c6c014f415
 -- title:

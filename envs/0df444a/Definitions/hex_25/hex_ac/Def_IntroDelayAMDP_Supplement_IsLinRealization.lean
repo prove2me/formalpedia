@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_25.hex_ac.Def_IntroDelayAMDP_Supplement_IsLinRealization
 -- name    : IntroDelayAMDP_Supplement_IsLinRealization
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T07:54:07.177287+00:00
 -- url     : https://prove2.me/theorems/25ac76f1-ed28-405b-a83c-cb2f5dfcc43d
 -- title:

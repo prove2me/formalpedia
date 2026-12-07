@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_41.hex_54.Def_CtrlVolMFG_IsC1
 -- name    : CtrlVolMFG_IsC1
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:19:26.17316+00:00
 -- url     : https://prove2.me/theorems/4154a945-e0e3-44ea-ad8d-4cb1e0c2f351
 -- title:

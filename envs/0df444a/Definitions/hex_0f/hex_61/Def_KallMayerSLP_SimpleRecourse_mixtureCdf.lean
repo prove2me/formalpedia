@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0f.hex_61.Def_KallMayerSLP_SimpleRecourse_mixtureCdf
 -- name    : KallMayerSLP_SimpleRecourse_mixtureCdf
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:13:09.817192+00:00
 -- url     : https://prove2.me/theorems/0f614b57-e825-4e1e-88a7-b07b6b339cb8
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_85.Thm_GlobalTheory_EisUnfold_term_mk
 -- name    : GlobalTheory.EisUnfold.term_mk
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T03:35:47.900226+00:00
 -- url     : https://prove2.me/theorems/4385409c-e8bd-5405-810f-224f7ae9db80

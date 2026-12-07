@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_0d.hex_d4.Thm_FoundationsRL_LinUCB_lemma_10
 -- name    : FoundationsRL.LinUCB.lemma_10
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:23:18.213466+00:00
 -- url     : https://prove2.me/theorems/0dd443c6-f0dc-43d2-b75f-54f6135799b4
 -- title:

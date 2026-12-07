@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_85.hex_9f.Def_PrivBayesTest_saddleObj
 -- name    : PrivBayesTest_saddleObj
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T07:23:54.031577+00:00
 -- url     : https://prove2.me/theorems/859f353d-a931-49d2-9a65-c26a6ec2fcd0
 -- title:

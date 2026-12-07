@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_7b.Thm_GlobalTheory_FlipRun_exists_append
 -- name    : GlobalTheory.FlipRun.exists_append
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:37:05.36821+00:00
 -- url     : https://prove2.me/theorems/297bd4b4-e89e-57d7-bbef-6b330b0dad4a

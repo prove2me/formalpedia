@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_89.Thm_PositivityTheory_SiegelWeilFormula_Act_C6_I_blk_mul
 -- name    : PositivityTheory.SiegelWeilFormula.Act.C6.I.blk_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T03:19:26.98059+00:00
 -- url     : https://prove2.me/theorems/0d89ce25-5cf7-5dda-909d-106d3fb0a045

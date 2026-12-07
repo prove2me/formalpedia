@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_20.hex_25.Def_ConvexRMDP_RMDP_tOp
 -- name    : ConvexRMDP_RMDP_tOp
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:16:28.152242+00:00
 -- url     : https://prove2.me/theorems/2025c5a3-c53e-4222-aaa6-1c4d1c3b1073
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_df.hex_b9.Def_CodeSW_gibbs
 -- name    : CodeSW_gibbs
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:24:43.021716+00:00
 -- url     : https://prove2.me/theorems/dfb9188c-1c6b-4a4f-841c-7e3104a5d895
 -- title:

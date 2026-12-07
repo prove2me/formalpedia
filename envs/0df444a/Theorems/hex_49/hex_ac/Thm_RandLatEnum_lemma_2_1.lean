@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_49.hex_ac.Thm_RandLatEnum_lemma_2_1
 -- name    : RandLatEnum.lemma_2_1
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T23:15:32.552942+00:00
 -- url     : https://prove2.me/theorems/49acf70f-56c6-40eb-95a6-c164d5fa0889
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_d4.hex_b1.Thm_FrechetPrefs_exists_quantile_solution
 -- name    : FrechetPrefs.exists_quantile_solution
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:04:10.501465+00:00
 -- url     : https://prove2.me/theorems/d4b12134-1b34-4d06-b671-c3671c3da782
 -- title:

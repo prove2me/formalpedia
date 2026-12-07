@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_01.hex_a7.Def_NondualOpt_IsUnifConvexOn
 -- name    : NondualOpt_IsUnifConvexOn
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T23:57:44.292207+00:00
 -- url     : https://prove2.me/theorems/01a794d3-2fbb-4079-837e-f9e93cf1863a
 -- title:

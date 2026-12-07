@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_2b.hex_47.Thm_DynOracleConn_claim_3_1
 -- name    : DynOracleConn.claim_3_1
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T20:51:50.162587+00:00
 -- url     : https://prove2.me/theorems/2b472db5-df47-4309-9d25-9633acd9a521
 -- title:

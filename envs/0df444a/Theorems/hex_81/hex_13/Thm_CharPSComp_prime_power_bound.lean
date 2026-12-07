@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_81.hex_13.Thm_CharPSComp_prime_power_bound
 -- name    : CharPSComp.prime_power_bound
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T13:09:02.01522+00:00
 -- url     : https://prove2.me/theorems/8113be65-3e7a-4d04-87cc-79df8d65ec76
 -- title:

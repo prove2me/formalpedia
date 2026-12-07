@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_fb.Thm_P2M_GlobalTheory_BRing_____ba249d2a7f7f
 -- name    : P2M_GlobalTheory_BRing_____ba249d2a7f7f
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:27:32.312366+00:00
 -- url     : https://prove2.me/theorems/8bfb86fa-c794-51ae-bfc6-1d8e92935a1d

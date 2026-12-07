@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_1f.hex_db.Thm_MFCLiquidation_candidate_admissible
 -- name    : MFCLiquidation.candidate_admissible
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:26:36.511467+00:00
 -- url     : https://prove2.me/theorems/1fdb4e65-6e2a-4f3a-934a-f05cb9f4a1c1
 -- title:

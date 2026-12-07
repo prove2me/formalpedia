@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_be.hex_3d.Thm_MaxEntSampling_lemma_3
 -- name    : MaxEntSampling.lemma_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T18:59:38.875473+00:00
 -- url     : https://prove2.me/theorems/be3d7a27-c7ff-4e3c-b5aa-a7befef1d822
 -- title:

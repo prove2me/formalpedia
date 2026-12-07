@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_d5.hex_69.Thm_IndefPOMFG_eq_44
 -- name    : IndefPOMFG.eq_44
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:15:33.419972+00:00
 -- url     : https://prove2.me/theorems/d569f20e-8b83-442b-8c2f-a949a7842f20
 -- title:

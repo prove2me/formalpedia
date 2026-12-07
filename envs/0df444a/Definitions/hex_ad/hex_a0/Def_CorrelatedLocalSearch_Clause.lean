@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ad.hex_a0.Def_CorrelatedLocalSearch_Clause
 -- name    : CorrelatedLocalSearch_Clause
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T11:37:37.85144+00:00
 -- url     : https://prove2.me/theorems/ada0f017-072b-4e5a-a9cd-b8b5ed9971f5
 -- title:

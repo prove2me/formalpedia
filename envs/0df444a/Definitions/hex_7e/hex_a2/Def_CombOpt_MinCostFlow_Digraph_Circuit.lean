@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7e.hex_a2.Def_CombOpt_MinCostFlow_Digraph_Circuit
 -- name    : CombOpt_MinCostFlow_Digraph_Circuit
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:01:04.626081+00:00
 -- url     : https://prove2.me/theorems/7ea2a39c-3820-43a2-aa39-1deb7097d807
 -- title:

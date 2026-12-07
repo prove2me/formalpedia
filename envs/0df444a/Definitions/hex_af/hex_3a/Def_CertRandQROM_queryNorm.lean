@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_af.hex_3a.Def_CertRandQROM_queryNorm
 -- name    : CertRandQROM_queryNorm
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:31:51.288719+00:00
 -- url     : https://prove2.me/theorems/af3a798f-e479-4e44-b06c-8499b5f08e74
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_cc.hex_c1.Thm_SparseHistComm_Supplement_theorem_6
 -- name    : SparseHistComm.Supplement.theorem_6
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-17T02:46:17.066101+00:00
 -- url     : https://prove2.me/theorems/ccc152b6-fcef-4a9f-b55b-fe75c8aaa26f
 -- title:

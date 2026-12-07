@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_81.Thm_GlobalTheory_InertHomIdx_idx_latF_map_rhoF_eq_qV_pow
 -- name    : GlobalTheory.InertHomIdx.idx_latF_map_rhoF_eq_qV_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:43:18.956855+00:00
 -- url     : https://prove2.me/theorems/12812ddb-a074-50c0-96f7-92c565ac5423

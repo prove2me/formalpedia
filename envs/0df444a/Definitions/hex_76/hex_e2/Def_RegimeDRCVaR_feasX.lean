@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_76.hex_e2.Def_RegimeDRCVaR_feasX
 -- name    : RegimeDRCVaR_feasX
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:22:37.463686+00:00
 -- url     : https://prove2.me/theorems/76e27ddc-d352-4dfb-bb0a-ce9e14643fba
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_ef.Thm_GlobalTheory_TowerSurj_sand_B
 -- name    : GlobalTheory.TowerSurj.sand_B
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:23:20.932355+00:00
 -- url     : https://prove2.me/theorems/69ef7f51-0346-54f1-9db9-8e9a076fc7be

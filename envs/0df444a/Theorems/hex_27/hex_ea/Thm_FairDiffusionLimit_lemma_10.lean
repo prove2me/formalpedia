@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_27.hex_ea.Thm_FairDiffusionLimit_lemma_10
 -- name    : FairDiffusionLimit.lemma_10
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:29:26.089957+00:00
 -- url     : https://prove2.me/theorems/27eaf176-2ac6-4e52-b6b6-d245c7d5d883
 -- title:

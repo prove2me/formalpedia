@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a3.hex_c9.Def_ThreshRankBIS_SatisfiesEq7
 -- name    : ThreshRankBIS_SatisfiesEq7
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T06:04:31.50673+00:00
 -- url     : https://prove2.me/theorems/a3c99eac-4663-4e8d-90a0-6e8a1c73d62c
 -- title:

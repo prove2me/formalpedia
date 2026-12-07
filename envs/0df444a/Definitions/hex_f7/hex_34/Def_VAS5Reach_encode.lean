@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f7.hex_34.Def_VAS5Reach_encode
 -- name    : VAS5Reach_encode
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T22:27:24.026776+00:00
 -- url     : https://prove2.me/theorems/f734bde0-5158-4b55-a8de-7921c266a17d
 -- title:

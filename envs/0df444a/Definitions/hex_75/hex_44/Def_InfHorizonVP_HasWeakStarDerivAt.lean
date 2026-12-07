@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_75.hex_44.Def_InfHorizonVP_HasWeakStarDerivAt
 -- name    : InfHorizonVP_HasWeakStarDerivAt
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:16:57.191821+00:00
 -- url     : https://prove2.me/theorems/75443e16-322b-4278-8f58-7b82c73ae87f
 -- title:

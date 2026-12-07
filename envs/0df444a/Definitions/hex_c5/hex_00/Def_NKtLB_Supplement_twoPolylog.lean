@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c5.hex_00.Def_NKtLB_Supplement_twoPolylog
 -- name    : NKtLB_Supplement_twoPolylog
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T05:26:18.614999+00:00
 -- url     : https://prove2.me/theorems/c50022be-531b-40bf-8e1e-7567f8b8d80e
 -- title:

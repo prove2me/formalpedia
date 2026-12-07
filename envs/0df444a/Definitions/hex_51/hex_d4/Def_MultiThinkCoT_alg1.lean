@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_51.hex_d4.Def_MultiThinkCoT_alg1
 -- name    : MultiThinkCoT_alg1
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-12T06:44:08.474177+00:00
 -- url     : https://prove2.me/theorems/51d438a8-d38d-4e64-8289-570a52d13e54
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_dd.Thm_GlobalTheory_ThK_Dbl_Herm_exists_form
 -- name    : GlobalTheory.ThK.Dbl.Herm.exists_form
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:17:09.182638+00:00
 -- url     : https://prove2.me/theorems/fddd397e-eab3-53cc-aef9-49a8709b4935

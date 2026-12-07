@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_5a.Thm_GlobalTheory_LocalPure_ip_heis_sum
 -- name    : GlobalTheory.LocalPure.ip_heis_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:44:01.749942+00:00
 -- url     : https://prove2.me/theorems/375a1258-f241-5e44-aaba-13aea4284db2

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e5.hex_54.Def_SelfCorrect3D_Memory_CSSCode_syndProjX
 -- name    : SelfCorrect3D_Memory_CSSCode_syndProjX
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:34:03.9368+00:00
 -- url     : https://prove2.me/theorems/e5547141-ce82-4646-8f6e-7c5b8de91c12
 -- title:

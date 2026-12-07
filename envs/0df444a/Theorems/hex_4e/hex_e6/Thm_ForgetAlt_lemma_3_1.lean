@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_4e.hex_e6.Thm_ForgetAlt_lemma_3_1
 -- name    : ForgetAlt.lemma_3_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T17:25:23.513619+00:00
 -- url     : https://prove2.me/theorems/4ee6b2c5-dead-4767-8642-547904a5f797
 -- title:

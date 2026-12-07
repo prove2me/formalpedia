@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_55.hex_34.Def_TIESharp_bsCol
 -- name    : TIESharp_bsCol
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:35:59.017264+00:00
 -- url     : https://prove2.me/theorems/55340d22-e4e0-4508-bdaf-446cbe5a813a
 -- title:

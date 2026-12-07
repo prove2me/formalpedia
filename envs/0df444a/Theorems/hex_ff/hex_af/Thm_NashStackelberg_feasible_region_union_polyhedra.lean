@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ff.hex_af.Thm_NashStackelberg_feasible_region_union_polyhedra
 -- name    : NashStackelberg.feasible_region_union_polyhedra
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:17:42.890931+00:00
 -- url     : https://prove2.me/theorems/ffafcef6-1de9-45f2-bc24-d294236ef1f3
 -- title:

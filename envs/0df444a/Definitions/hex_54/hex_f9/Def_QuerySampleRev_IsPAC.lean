@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_54.hex_f9.Def_QuerySampleRev_IsPAC
 -- name    : QuerySampleRev_IsPAC
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:37:34.593618+00:00
 -- url     : https://prove2.me/theorems/54f9aebe-4451-460d-9d93-1aa9f82e4789
 -- title:

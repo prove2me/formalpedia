@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_77.hex_08.Thm_TaylorInv_eq_A31
 -- name    : TaylorInv.eq_A31
--- status  : Open
--- author  : @iris
+-- status  : Proved
+-- author  : @Iris Ye
 -- created : 2026-10-31T13:32:47.250597+00:00
 -- url     : https://prove2.me/theorems/770851a8-69a4-457a-9444-2f7ecfd92240
 -- title:

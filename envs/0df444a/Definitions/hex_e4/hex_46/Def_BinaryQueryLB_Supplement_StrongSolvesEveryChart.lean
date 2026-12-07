@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e4.hex_46.Def_BinaryQueryLB_Supplement_StrongSolvesEveryChart
 -- name    : BinaryQueryLB_Supplement_StrongSolvesEveryChart
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T14:52:32.976205+00:00
 -- url     : https://prove2.me/theorems/e446bfcf-610e-473e-9882-5ee45bf4c8c7
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_75.hex_03.Def_LZ78Rank_Trie
 -- name    : LZ78Rank_Trie
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T02:46:05.418142+00:00
 -- url     : https://prove2.me/theorems/75030cfa-8c8b-43bc-b613-b169e99610dd
 -- title:

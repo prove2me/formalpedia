@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_b7.Thm_GlobalTheory_T_unitaryPair_partner_inverse_transpose
 -- name    : GlobalTheory.T.unitaryPair_partner_inverse_transpose
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T00:47:20.238119+00:00
 -- url     : https://prove2.me/theorems/bfb760e0-41b7-59ee-b370-0ee909cea4dd

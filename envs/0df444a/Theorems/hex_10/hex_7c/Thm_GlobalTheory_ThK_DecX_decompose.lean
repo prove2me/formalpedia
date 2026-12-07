@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_7c.Thm_GlobalTheory_ThK_DecX_decompose
 -- name    : GlobalTheory.ThK.DecX.decompose
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T04:50:55.413949+00:00
 -- url     : https://prove2.me/theorems/107c06de-fef5-539a-a46e-baaf36e3d0a8

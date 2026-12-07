@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a4.hex_72.Def_CombOpt_Circulation_IsIntegralBound
 -- name    : CombOpt_Circulation_IsIntegralBound
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:00:23.116715+00:00
 -- url     : https://prove2.me/theorems/a472e09e-514b-417e-8f5a-d41b87358928
 -- title:

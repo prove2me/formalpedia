@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f0.hex_c2.Def_RobustBoolPCSP_Supplement_AllDifferent
 -- name    : RobustBoolPCSP_Supplement_AllDifferent
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T01:22:45.62837+00:00
 -- url     : https://prove2.me/theorems/f0c26e27-88e7-493a-9deb-fa8d84b0ab23
 -- title:

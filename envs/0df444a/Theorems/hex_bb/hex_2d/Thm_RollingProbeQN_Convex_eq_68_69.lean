@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_bb.hex_2d.Thm_RollingProbeQN_Convex_eq_68_69
 -- name    : RollingProbeQN.Convex.eq_68_69
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:30:34.561204+00:00
 -- url     : https://prove2.me/theorems/bb2d8506-fbe1-45c2-a228-58abe83ea48f
 -- title:

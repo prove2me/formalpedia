@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_f8.hex_12.Thm_SpatialSorting_counting_witnesses
 -- name    : SpatialSorting.counting_witnesses
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:53:21.922729+00:00
 -- url     : https://prove2.me/theorems/f8126c0b-4956-4fbd-be55-e0c785689554
 -- title:

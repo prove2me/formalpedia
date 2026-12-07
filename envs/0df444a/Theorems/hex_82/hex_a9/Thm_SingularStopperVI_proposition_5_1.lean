@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_82.hex_a9.Thm_SingularStopperVI_proposition_5_1
 -- name    : SingularStopperVI.proposition_5_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:39:55.816025+00:00
 -- url     : https://prove2.me/theorems/82a99c70-cd3a-4bf4-93d4-558c8622f19e
 -- title:

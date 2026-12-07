@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_be.hex_65.Def_StochCoordProx_alignedCount
 -- name    : StochCoordProx_alignedCount
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:32:21.639614+00:00
 -- url     : https://prove2.me/theorems/be652991-b89b-4220-8030-6f368f660412
 -- title:

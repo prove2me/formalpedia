@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_6f.hex_b2.Thm_RandOrderCSP_theorem_1_1
 -- name    : RandOrderCSP.theorem_1_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:10:33.423512+00:00
 -- url     : https://prove2.me/theorems/6fb22fef-9cca-49c2-8163-ab2a9ef5be92
 -- title:

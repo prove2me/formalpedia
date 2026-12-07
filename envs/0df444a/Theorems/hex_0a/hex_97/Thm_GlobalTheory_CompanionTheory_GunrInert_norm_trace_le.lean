@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0a.hex_97.Thm_GlobalTheory_CompanionTheory_GunrInert_norm_trace_le
 -- name    : GlobalTheory.CompanionTheory.GunrInert.norm_trace_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:24:18.591475+00:00
 -- url     : https://prove2.me/theorems/0a975b18-246a-5ad4-a9e3-19f2d3d25649

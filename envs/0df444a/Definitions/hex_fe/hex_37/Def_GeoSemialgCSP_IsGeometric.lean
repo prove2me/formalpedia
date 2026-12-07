@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_fe.hex_37.Def_GeoSemialgCSP_IsGeometric
 -- name    : GeoSemialgCSP_IsGeometric
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:47:42.916494+00:00
 -- url     : https://prove2.me/theorems/fe37f605-ecd7-4a10-9c7b-040292668f20
 -- title:

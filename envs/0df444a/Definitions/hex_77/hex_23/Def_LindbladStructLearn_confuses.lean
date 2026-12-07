@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_77.hex_23.Def_LindbladStructLearn_confuses
 -- name    : LindbladStructLearn_confuses
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T21:49:01.868969+00:00
 -- url     : https://prove2.me/theorems/77236579-ea3e-4b89-8245-6614a530e034
 -- title:

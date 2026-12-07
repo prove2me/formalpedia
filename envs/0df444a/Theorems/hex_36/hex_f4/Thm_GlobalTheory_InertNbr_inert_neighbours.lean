@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_f4.Thm_GlobalTheory_InertNbr_inert_neighbours
 -- name    : GlobalTheory.InertNbr.inert_neighbours
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T14:34:41.5244+00:00
 -- url     : https://prove2.me/theorems/36f446e1-de0a-571a-a0e2-87e25d5628f1

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4d.hex_f5.Def_SeqExpDiffusion_pairForm
 -- name    : SeqExpDiffusion_pairForm
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:10:58.442037+00:00
 -- url     : https://prove2.me/theorems/4df5ee18-854d-4cfc-92fa-701734ef611b
 -- title:

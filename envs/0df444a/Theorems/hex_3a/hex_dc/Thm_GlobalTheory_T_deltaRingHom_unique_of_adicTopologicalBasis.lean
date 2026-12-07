@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_dc.Thm_GlobalTheory_T_deltaRingHom_unique_of_adicTopologicalBasis
 -- name    : GlobalTheory.T.deltaRingHom_unique_of_adicTopologicalBasis
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:03:44.662655+00:00
 -- url     : https://prove2.me/theorems/3adc346f-fd80-5351-9f8b-3c68d1f12dd6

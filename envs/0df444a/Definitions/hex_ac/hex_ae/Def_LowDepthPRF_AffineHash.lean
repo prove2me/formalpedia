@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ac.hex_ae.Def_LowDepthPRF_AffineHash
 -- name    : LowDepthPRF_AffineHash
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:39:22.920481+00:00
 -- url     : https://prove2.me/theorems/acae605c-1831-4a9a-802d-6bd82b181029
 -- title:

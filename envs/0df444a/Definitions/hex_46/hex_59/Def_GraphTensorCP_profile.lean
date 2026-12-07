@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_46.hex_59.Def_GraphTensorCP_profile
 -- name    : GraphTensorCP_profile
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T17:05:48.752919+00:00
 -- url     : https://prove2.me/theorems/46597168-4e98-4d1f-9c94-f1bc0883f247
 -- title:

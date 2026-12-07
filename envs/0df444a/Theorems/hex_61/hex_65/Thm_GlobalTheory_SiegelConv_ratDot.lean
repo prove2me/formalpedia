@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_65.Thm_GlobalTheory_SiegelConv_ratDot
 -- name    : GlobalTheory.SiegelConv.ratDot
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:58:10.434479+00:00
 -- url     : https://prove2.me/theorems/61653a0a-b175-55d9-9d02-27c9239db06a

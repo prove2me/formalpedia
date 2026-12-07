@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e8.hex_d5.Def_MCPoise_Supplement_latency
 -- name    : MCPoise_Supplement_latency
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T08:14:19.447863+00:00
 -- url     : https://prove2.me/theorems/e8d5496c-6d69-4366-ad3f-690846e992e0
 -- title:

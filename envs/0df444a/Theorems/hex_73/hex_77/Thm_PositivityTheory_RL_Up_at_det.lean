@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_77.Thm_PositivityTheory_RL_Up_at_det
 -- name    : PositivityTheory.RL.Up.at_det
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T03:18:48.81497+00:00
 -- url     : https://prove2.me/theorems/7377409a-ff83-585e-9dfd-0a183c207d47

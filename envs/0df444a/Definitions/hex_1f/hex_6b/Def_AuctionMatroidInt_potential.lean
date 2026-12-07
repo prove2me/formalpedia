@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_1f.hex_6b.Def_AuctionMatroidInt_potential
 -- name    : AuctionMatroidInt_potential
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:27:12.233605+00:00
 -- url     : https://prove2.me/theorems/1f6b3a94-b78f-41c7-b611-953242490a4b
 -- title:

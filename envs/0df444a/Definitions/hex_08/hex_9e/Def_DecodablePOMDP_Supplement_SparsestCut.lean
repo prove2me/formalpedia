@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_08.hex_9e.Def_DecodablePOMDP_Supplement_SparsestCut
 -- name    : DecodablePOMDP_Supplement_SparsestCut
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T03:44:54.555207+00:00
 -- url     : https://prove2.me/theorems/089e96e8-7502-462d-bddf-77eed8c46655
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f3.hex_ce.Def_BauerleRiederMDP_RegimeSwitching_pathMeasure
 -- name    : BauerleRiederMDP_RegimeSwitching_pathMeasure
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:24:55.996075+00:00
 -- url     : https://prove2.me/theorems/f3ce08e2-93ad-45eb-ba60-642468401e08
 -- title:

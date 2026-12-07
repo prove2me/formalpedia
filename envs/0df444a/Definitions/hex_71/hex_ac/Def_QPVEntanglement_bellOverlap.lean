@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_71.hex_ac.Def_QPVEntanglement_bellOverlap
 -- name    : QPVEntanglement_bellOverlap
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-11T08:27:20.237723+00:00
 -- url     : https://prove2.me/theorems/71ac5bcc-b97f-4cb3-bd9e-a28b2c3e689b
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_d5.Thm_GlobalTheory_BigDat_GraphHeis_sb_trans
 -- name    : GlobalTheory.BigDat.GraphHeis.sb_trans
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-05T19:58:05.504923+00:00
 -- url     : https://prove2.me/theorems/a4d5ac04-10b7-5422-8862-787ca0d845b1

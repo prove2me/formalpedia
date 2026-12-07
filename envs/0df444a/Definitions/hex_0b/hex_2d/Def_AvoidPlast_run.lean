@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0b.hex_2d.Def_AvoidPlast_run
 -- name    : AvoidPlast_run
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T06:42:24.439149+00:00
 -- url     : https://prove2.me/theorems/0b2d12a0-fd27-4e01-a6e7-0b0f25d0549d
 -- title:

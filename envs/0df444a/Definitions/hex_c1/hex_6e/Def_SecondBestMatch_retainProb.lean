@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c1.hex_6e.Def_SecondBestMatch_retainProb
 -- name    : SecondBestMatch_retainProb
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T17:18:08.31606+00:00
 -- url     : https://prove2.me/theorems/c16e5fbe-a673-4f60-b4aa-38894f4f9903
 -- title:

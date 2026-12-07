@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_0d.hex_ef.Thm_CharPSComp_lemma_4
 -- name    : CharPSComp.lemma_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T13:10:40.106305+00:00
 -- url     : https://prove2.me/theorems/0def8a66-0b6c-444f-90ef-43a8f1027226
 -- title:

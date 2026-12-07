@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_1a.hex_28.Def_KarpLiptonOM_OracleTM_init
 -- name    : KarpLiptonOM_OracleTM_init
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:40:22.64683+00:00
 -- url     : https://prove2.me/theorems/1a289ae7-ff3f-4a21-8043-372bc6ecf6e8
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_1e.hex_05.Def_DoublingMST_ball
 -- name    : DoublingMST_ball
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:24:13.521809+00:00
 -- url     : https://prove2.me/theorems/1e05eef2-409e-4261-8257-bd1955e8978b
 -- title:

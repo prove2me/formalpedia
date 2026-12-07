@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_3d.hex_74.Thm_SpectralFeedback_Supplement_theorem_G_2_flat_active_band
 -- name    : SpectralFeedback.Supplement.theorem_G_2_flat_active_band
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T14:00:58.749052+00:00
 -- url     : https://prove2.me/theorems/3d74ac9b-5f26-418b-9f21-2adf35e9b259
 -- title:

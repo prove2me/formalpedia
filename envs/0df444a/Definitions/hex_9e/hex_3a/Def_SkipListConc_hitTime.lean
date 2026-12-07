@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9e.hex_3a.Def_SkipListConc_hitTime
 -- name    : SkipListConc_hitTime
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T12:50:48.8786+00:00
 -- url     : https://prove2.me/theorems/9e3aa1a2-3273-45d7-be80-1ddb7826d301
 -- title:

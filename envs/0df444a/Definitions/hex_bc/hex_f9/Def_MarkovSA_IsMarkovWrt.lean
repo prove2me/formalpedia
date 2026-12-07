@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_bc.hex_f9.Def_MarkovSA_IsMarkovWrt
 -- name    : MarkovSA_IsMarkovWrt
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:49:11.970473+00:00
 -- url     : https://prove2.me/theorems/bcf98a32-5302-4c83-865b-a36961431c80
 -- title:

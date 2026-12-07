@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_29.hex_2e.Def_BauerleRiederMDP_LQ_Supplement_TWMarket_V
 -- name    : BauerleRiederMDP_LQ_Supplement_TWMarket_V
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-26T23:37:09.433109+00:00
 -- url     : https://prove2.me/theorems/292e4f2d-2439-5801-a5e4-7ab56e89c788
 -- title:

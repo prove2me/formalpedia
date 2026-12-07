@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_25.Thm_GlobalTheory_T_dualExponential_image_contains_lattice
 -- name    : GlobalTheory.T.dualExponential_image_contains_lattice
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:03:22.89943+00:00
 -- url     : https://prove2.me/theorems/f925b4a9-eeaa-5a6a-b529-469872168ecc

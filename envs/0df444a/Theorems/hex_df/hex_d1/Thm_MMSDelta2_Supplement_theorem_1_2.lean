@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_df.hex_d1.Thm_MMSDelta2_Supplement_theorem_1_2
 -- name    : MMSDelta2.Supplement.theorem_1_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T07:08:09.540972+00:00
 -- url     : https://prove2.me/theorems/dfd14979-6856-4c56-bf6d-e9a6c09a4a22
 -- title:

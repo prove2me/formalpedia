@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_8f.hex_fd.Def_DerandSq_IsVertexTransitive
 -- name    : DerandSq_IsVertexTransitive
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T05:52:59.174838+00:00
 -- url     : https://prove2.me/theorems/8ffd7f64-abb5-4afd-b26f-edbcdad10a8e
 -- title:

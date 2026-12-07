@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_5e.hex_8b.Thm_FlowLatRound_proposition_3_7
 -- name    : FlowLatRound.proposition_3_7
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T09:58:48.105198+00:00
 -- url     : https://prove2.me/theorems/5e8b6bf9-8239-459a-9a4b-70e4eb20f2b7
 -- title:

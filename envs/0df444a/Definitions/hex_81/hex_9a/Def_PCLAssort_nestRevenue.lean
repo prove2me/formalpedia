@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_81.hex_9a.Def_PCLAssort_nestRevenue
 -- name    : PCLAssort_nestRevenue
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:19:49.494907+00:00
 -- url     : https://prove2.me/theorems/819ad2f0-66c6-4408-ac22-2ad788cec91b
 -- title:

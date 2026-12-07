@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_e0.Thm_PositivityTheory_ThKEst_polar_int
 -- name    : PositivityTheory.ThKEst.polar_int
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:36:18.421093+00:00
 -- url     : https://prove2.me/theorems/4ee05d35-4879-56c4-86ac-f595c1444200

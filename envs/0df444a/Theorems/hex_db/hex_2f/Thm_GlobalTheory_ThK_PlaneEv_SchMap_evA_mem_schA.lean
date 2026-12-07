@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_2f.Thm_GlobalTheory_ThK_PlaneEv_SchMap_evA_mem_schA
 -- name    : GlobalTheory.ThK.PlaneEv.SchMap.evA_mem_schA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:12:33.436758+00:00
 -- url     : https://prove2.me/theorems/db2f9194-037a-57a7-804a-0546591cff43

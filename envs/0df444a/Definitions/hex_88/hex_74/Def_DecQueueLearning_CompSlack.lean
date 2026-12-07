@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_88.hex_74.Def_DecQueueLearning_CompSlack
 -- name    : DecQueueLearning_CompSlack
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T14:40:18.831328+00:00
 -- url     : https://prove2.me/theorems/8874a20c-a334-4308-9c46-078719a97bf0
 -- title:

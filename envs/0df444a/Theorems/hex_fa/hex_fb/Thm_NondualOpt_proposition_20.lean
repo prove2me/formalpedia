@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_fa.hex_fb.Thm_NondualOpt_proposition_20
 -- name    : NondualOpt.proposition_20
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T00:00:56.686076+00:00
 -- url     : https://prove2.me/theorems/fafb0107-6670-4aec-bc74-d8d73d0b0350
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3a.hex_fc.Def_QLocalCert_runLengths
 -- name    : QLocalCert_runLengths
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:39:12.688286+00:00
 -- url     : https://prove2.me/theorems/3afc1c17-06a3-4846-a5e2-7250db5f75a0
 -- title:

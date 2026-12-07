@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_8f.hex_5d.Thm_RankingCertGap_Supplement_theorem_5
 -- name    : RankingCertGap.Supplement.theorem_5
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-17T01:58:13.138556+00:00
 -- url     : https://prove2.me/theorems/8f5d7fe2-868c-4389-a0d2-894cb6b1110b
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_82.hex_2f.Def_AnytimeAdaVR_coefA
 -- name    : AnytimeAdaVR_coefA
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:29:00.083843+00:00
 -- url     : https://prove2.me/theorems/822f7291-d732-4df3-8e9c-bd14b22c04af
 -- title:

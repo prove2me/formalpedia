@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4c.hex_da.Def_GroupIsoPoly_Supplement_factorMat
 -- name    : GroupIsoPoly_Supplement_factorMat
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T13:27:15.810979+00:00
 -- url     : https://prove2.me/theorems/4cda466e-cc5b-4612-843e-783ba9f491d6
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5b.hex_f9.Def_QAdvFew_PoQOracle_Supplement_IsPSPACEComplete
 -- name    : QAdvFew_PoQOracle_Supplement_IsPSPACEComplete
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T05:15:13.3838+00:00
 -- url     : https://prove2.me/theorems/5bf9724a-72a8-4217-9e81-292a3b2f4761
 -- title:

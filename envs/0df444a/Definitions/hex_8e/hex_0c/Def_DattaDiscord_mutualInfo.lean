@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_8e.hex_0c.Def_DattaDiscord_mutualInfo
 -- name    : DattaDiscord_mutualInfo
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T15:20:55.098194+00:00
 -- url     : https://prove2.me/theorems/8e0c8142-7043-4249-b394-776512f042a4
 -- title:

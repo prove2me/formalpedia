@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_0b.hex_3f.Thm_PolygonPack_lemma_B_1
 -- name    : PolygonPack.lemma_B_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:58:57.359814+00:00
 -- url     : https://prove2.me/theorems/0b3fadd6-9d92-4532-959f-827975a344af
 -- title:

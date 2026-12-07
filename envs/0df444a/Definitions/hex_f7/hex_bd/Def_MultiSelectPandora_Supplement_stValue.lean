@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f7.hex_bd.Def_MultiSelectPandora_Supplement_stValue
 -- name    : MultiSelectPandora_Supplement_stValue
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T00:29:18.328348+00:00
 -- url     : https://prove2.me/theorems/f7bd249b-3fc1-4d09-9bd7-a5792ab8a4df
 -- title:

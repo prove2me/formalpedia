@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_dd.hex_af.Def_CircTrichotomy_approxK
 -- name    : CircTrichotomy_approxK
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:58:59.970203+00:00
 -- url     : https://prove2.me/theorems/ddafc23c-af3d-48b4-865e-cedb4ab9a013
 -- title:

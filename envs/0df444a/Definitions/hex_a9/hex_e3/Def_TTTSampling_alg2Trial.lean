@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a9.hex_e3.Def_TTTSampling_alg2Trial
 -- name    : TTTSampling_alg2Trial
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:38:06.486476+00:00
 -- url     : https://prove2.me/theorems/a9e3a4fa-083d-4b7c-aa53-250ad86d53e9
 -- title:

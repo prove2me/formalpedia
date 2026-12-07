@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_31.Thm_GlobalTheory_RankChart_Extend_exists_box_of_mul_mem
 -- name    : GlobalTheory.RankChart.Extend.exists_box_of_mul_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:55:17.522471+00:00
 -- url     : https://prove2.me/theorems/98313147-97e8-5591-8524-901b2c40df6d

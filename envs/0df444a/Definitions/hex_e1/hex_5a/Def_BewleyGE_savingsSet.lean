@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e1.hex_5a.Def_BewleyGE_savingsSet
 -- name    : BewleyGE_savingsSet
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:30:28.713434+00:00
 -- url     : https://prove2.me/theorems/e15a3c62-bd2d-4ebf-a95a-27c9b27e990b
 -- title:

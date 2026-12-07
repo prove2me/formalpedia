@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b8.hex_b3.Def_LindbladStructLearn_pauliProd
 -- name    : LindbladStructLearn_pauliProd
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T21:52:35.883999+00:00
 -- url     : https://prove2.me/theorems/b8b3b60b-c30d-438b-b7f9-49305ba680c8
 -- title:

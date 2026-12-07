@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_b7.Thm_GlobalTheory_TwV_Xc_sum_alt_sign_pos
 -- name    : GlobalTheory.TwV.Xc.sum_alt_sign_pos
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-05T19:11:50.063786+00:00
 -- url     : https://prove2.me/theorems/d8b73598-8e9e-5675-98bd-d2b9bfddebbc

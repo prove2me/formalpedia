@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_f1.hex_af.Thm_SurrogateOps_Supplement_lemma_29
 -- name    : SurrogateOps.Supplement.lemma_29
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-27T00:42:21.949075+00:00
 -- url     : https://prove2.me/theorems/f1afae17-8101-4ff0-8191-dc80690cb016
 -- title:

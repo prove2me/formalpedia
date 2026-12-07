@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b6.hex_81.Def_MarkdownReadjust_fluidValue
 -- name    : MarkdownReadjust_fluidValue
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:13:40.164051+00:00
 -- url     : https://prove2.me/theorems/b681f9fe-69f8-48d1-950d-a2777c8c50e4
 -- title:

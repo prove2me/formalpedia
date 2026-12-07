@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5a.hex_29.Def_BauerleRiederMDP_Indifference_Market_toOnePeriod
 -- name    : BauerleRiederMDP_Indifference_Market_toOnePeriod
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:28:06.640701+00:00
 -- url     : https://prove2.me/theorems/5a29ba26-cbfd-4f44-9886-55f90df30e6e
 -- title:

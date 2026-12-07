@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_15.Thm_GlobalTheory_WtClass_eq_zero_of_LU
 -- name    : GlobalTheory.WtClass.eq_zero_of_LU
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:23:44.194749+00:00
 -- url     : https://prove2.me/theorems/211540af-48a7-5e00-ad4f-18d6b25a8d37

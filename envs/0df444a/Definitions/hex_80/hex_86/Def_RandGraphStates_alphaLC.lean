@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_80.hex_86.Def_RandGraphStates_alphaLC
 -- name    : RandGraphStates_alphaLC
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T11:00:35.657037+00:00
 -- url     : https://prove2.me/theorems/8086bdf4-ee7f-48ec-ae90-5fff4f979c0f
 -- title:

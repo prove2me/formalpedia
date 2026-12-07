@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d0.hex_d8.Def_MWMSLagrange_relaxedCost
 -- name    : MWMSLagrange_relaxedCost
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:04:31.215987+00:00
 -- url     : https://prove2.me/theorems/d0d82235-ebe3-4879-99ac-8047583f141e
 -- title:

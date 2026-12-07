@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_0f.Thm_GlobalTheory_DownLift_GenFinite_Inert_CommAt_vac
 -- name    : GlobalTheory.DownLift.GenFinite.Inert.CommAt.vac
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:32:00.978277+00:00
 -- url     : https://prove2.me/theorems/bc0fcaa2-4a0f-5165-a6a4-a35752bb5ae7

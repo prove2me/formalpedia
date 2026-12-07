@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_27.Thm_GlobalTheory_UnipCompact_incV_dot
 -- name    : GlobalTheory.UnipCompact.incV_dot
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:28:41.90776+00:00
 -- url     : https://prove2.me/theorems/2a27a536-6a44-51ec-8d8d-d2476d14a1a7

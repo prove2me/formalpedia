@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_d0.Thm_GlobalTheory_T_typePlaces_mem_placesOver_generators
 -- name    : GlobalTheory.T.typePlaces_mem_placesOver_generators
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:10:53.459179+00:00
 -- url     : https://prove2.me/theorems/6dd0608a-755e-53a9-bae7-c743bc8e566c

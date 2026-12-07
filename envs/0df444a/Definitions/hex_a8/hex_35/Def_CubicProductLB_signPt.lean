@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a8.hex_35.Def_CubicProductLB_signPt
 -- name    : CubicProductLB_signPt
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:12:52.972421+00:00
 -- url     : https://prove2.me/theorems/a835db24-a0b2-4159-8366-9d4a7278cdf1
 -- title:

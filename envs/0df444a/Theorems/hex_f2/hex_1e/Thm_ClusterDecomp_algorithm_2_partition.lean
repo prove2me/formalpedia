@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_f2.hex_1e.Thm_ClusterDecomp_algorithm_2_partition
 -- name    : ClusterDecomp.algorithm_2_partition
--- status  : Open
--- author  : @iris
+-- status  : Proved
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:09:17.564745+00:00
 -- url     : https://prove2.me/theorems/f21e7b4b-94ef-402c-b99c-655b03bab0d3
 -- title:

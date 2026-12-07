@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_10.Thm_GlobalTheory_T_exists_compatible_level_maps
 -- name    : GlobalTheory.T.exists_compatible_level_maps
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T06:52:14.574844+00:00
 -- url     : https://prove2.me/theorems/9610e4e7-4391-55cb-8176-46f7c3528d27

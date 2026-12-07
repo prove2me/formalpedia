@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_02.hex_bb.Def_SparseHistComm_Admissible
 -- name    : SparseHistComm_Admissible
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:36:47.100899+00:00
 -- url     : https://prove2.me/theorems/02bbec83-c459-4b80-b5c5-603a4db20119
 -- title:

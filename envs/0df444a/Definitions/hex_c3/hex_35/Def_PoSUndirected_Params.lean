@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c3.hex_35.Def_PoSUndirected_Params
 -- name    : PoSUndirected_Params
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T07:56:52.864917+00:00
 -- url     : https://prove2.me/theorems/c335c5b6-f1a3-4763-92c5-6107f6e0196d
 -- title:

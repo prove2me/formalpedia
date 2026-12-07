@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_53.hex_5c.Thm_SimpleMechMRF_display_3
 -- name    : SimpleMechMRF.display_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:15:07.341607+00:00
 -- url     : https://prove2.me/theorems/535cc495-b7e9-4c9f-a375-659e6a092cdb
 -- title:

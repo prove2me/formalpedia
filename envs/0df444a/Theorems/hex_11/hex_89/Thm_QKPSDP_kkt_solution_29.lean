@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_11.hex_89.Thm_QKPSDP_kkt_solution_29
 -- name    : QKPSDP.kkt_solution_29
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:51:06.051588+00:00
 -- url     : https://prove2.me/theorems/1189de1e-d06c-417b-8947-e47a91784399
 -- title:

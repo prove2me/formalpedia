@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ce.hex_2c.Thm_TreeCoverLB_lemma_4_4
 -- name    : TreeCoverLB.lemma_4_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:24:43.027186+00:00
 -- url     : https://prove2.me/theorems/ce2c528f-acca-4cc0-a6fc-ad2603265b33
 -- title:

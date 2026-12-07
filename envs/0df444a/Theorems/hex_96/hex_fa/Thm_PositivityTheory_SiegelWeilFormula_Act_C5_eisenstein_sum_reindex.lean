@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_fa.Thm_PositivityTheory_SiegelWeilFormula_Act_C5_eisenstein_sum_reindex
 -- name    : PositivityTheory.SiegelWeilFormula.Act.C5.eisenstein_sum_reindex
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T06:45:28.065676+00:00
 -- url     : https://prove2.me/theorems/96fa8f3e-b05e-5d8a-aa5c-d4012c3867c0

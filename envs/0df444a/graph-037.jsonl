@@ -6316,7 +6316,7 @@
 {"parent": "QEC.Coding.BDL26LogicalQubitPreservation.indexedLogicalEquiv_mk", "child": "QEC.Coding.BDL26LogicalQubitPreservation.logicalEquiv_mk", "via": ["solution"]}
 {"parent": "QEC.Coding.BDL26LogicalQubitPreservation.indexedLogicalEquiv_mk", "child": "QEC_Coding_FiniteAlternatingConstruction_CSSHamiltonian_LogicalDimension", "via": ["solution", "statement"]}
 {"parent": "QEC.Coding.BDL26LogicalQubitPreservation.indexedLogicalEquiv_mk", "child": "QEC_Coding_FiniteAlternatingConstruction_LogicalQubitPreservation", "via": ["solution", "statement"]}
-{"parent": "QEC.Coding.BDL26LogicalQubitPreservation.indexed_left_inverse", "child": "QEC.Coding.BDL26FiniteCohomology.indexed_left_inverse", "via": ["statement"]}
+{"parent": "QEC.Coding.BDL26LogicalQubitPreservation.indexed_left_inverse", "child": "QEC.Coding.BDL26FiniteCohomology.indexed_left_inverse", "via": ["solution", "statement"]}
 {"parent": "QEC.Coding.BDL26LogicalQubitPreservation.indexed_left_inverse", "child": "QEC.Locality.NoEdgeBetween.symm", "via": ["solution", "statement"]}
 {"parent": "QEC.Coding.BDL26LogicalQubitPreservation.indexed_left_inverse", "child": "QEC_Coding_FiniteAlternatingConstruction_CSSHamiltonian_LogicalDimension", "via": ["solution", "statement"]}
 {"parent": "QEC.Coding.BDL26LogicalQubitPreservation.indexed_left_inverse", "child": "QEC_Coding_FiniteAlternatingConstruction_LogicalQubitPreservation", "via": ["solution", "statement"]}

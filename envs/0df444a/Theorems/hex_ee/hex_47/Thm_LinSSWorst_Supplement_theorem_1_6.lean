@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ee.hex_47.Thm_LinSSWorst_Supplement_theorem_1_6
 -- name    : LinSSWorst.Supplement.theorem_1_6
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T12:47:49.816225+00:00
 -- url     : https://prove2.me/theorems/ee47459b-d4b9-4663-8e14-ccd709c55d80
 -- title:

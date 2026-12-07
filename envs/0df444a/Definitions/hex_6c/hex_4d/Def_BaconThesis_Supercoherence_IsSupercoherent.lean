@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_6c.hex_4d.Def_BaconThesis_Supercoherence_IsSupercoherent
 -- name    : BaconThesis_Supercoherence_IsSupercoherent
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T17:18:36.741775+00:00
 -- url     : https://prove2.me/theorems/6c4dcb07-da2b-49d9-9c11-f0154b7ade5b
 -- title:

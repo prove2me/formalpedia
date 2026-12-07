@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_3c.Thm_GlobalTheory_T_exists_finset_away_lift_descent
 -- name    : GlobalTheory.T.exists_finset_away_lift_descent
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:05:09.457081+00:00
 -- url     : https://prove2.me/theorems/eb3cc837-f00b-57b3-a28f-11c4ff6bd8ff

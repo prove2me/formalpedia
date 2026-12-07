@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_60.Thm_GlobalTheory_BRing_mu_sq_dvd
 -- name    : GlobalTheory.BRing.mu_sq_dvd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-05T22:58:14.361554+00:00
 -- url     : https://prove2.me/theorems/d1601101-9c31-5d49-8bda-ba53c4d5c93f

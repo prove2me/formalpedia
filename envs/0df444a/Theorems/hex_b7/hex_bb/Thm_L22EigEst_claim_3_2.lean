@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_b7.hex_bb.Thm_L22EigEst_claim_3_2
 -- name    : L22EigEst.claim_3_2
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T06:23:16.535301+00:00
 -- url     : https://prove2.me/theorems/b7bb6a1d-d0cf-4406-9672-f0d51eaf7348
 -- title:

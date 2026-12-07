@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_fb.hex_9c.Def_TransitoryQueue_queue
 -- name    : TransitoryQueue_queue
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:03:30.901897+00:00
 -- url     : https://prove2.me/theorems/fb9ce272-1ae3-44fb-bef8-9994766e9f5d
 -- title:

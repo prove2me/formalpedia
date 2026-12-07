@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_26.hex_f1.Thm_QGraphColl_lemma_2_4
 -- name    : QGraphColl.lemma_2_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T12:10:41.484335+00:00
 -- url     : https://prove2.me/theorems/26f19190-eea8-4bd1-a218-bd2058a0e136
 -- title:

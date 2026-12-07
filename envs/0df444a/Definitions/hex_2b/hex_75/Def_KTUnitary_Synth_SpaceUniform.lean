@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_2b.hex_75.Def_KTUnitary_Synth_SpaceUniform
 -- name    : KTUnitary_Synth_SpaceUniform
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T03:27:56.81066+00:00
 -- url     : https://prove2.me/theorems/2b75a090-2861-4aec-98b5-186c344b1db5
 -- title:

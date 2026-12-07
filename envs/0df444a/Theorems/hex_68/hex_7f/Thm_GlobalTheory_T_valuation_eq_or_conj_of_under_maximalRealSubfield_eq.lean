@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_7f.Thm_GlobalTheory_T_valuation_eq_or_conj_of_under_maximalRealSubfield_eq
 -- name    : GlobalTheory.T.valuation_eq_or_conj_of_under_maximalRealSubfield_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:13:55.332438+00:00
 -- url     : https://prove2.me/theorems/687fcd58-7bd4-5545-954b-eb9cf6998e0c

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_e6.hex_bf.Thm_PConeEB_theorem_4_1
 -- name    : PConeEB.theorem_4_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:34:47.341814+00:00
 -- url     : https://prove2.me/theorems/e6bfae95-edd5-4e39-9788-26876591b465
 -- title:

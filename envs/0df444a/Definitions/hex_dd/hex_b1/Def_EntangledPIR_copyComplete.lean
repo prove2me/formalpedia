@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_dd.hex_b1.Def_EntangledPIR_copyComplete
 -- name    : EntangledPIR_copyComplete
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T11:09:36.468103+00:00
 -- url     : https://prove2.me/theorems/ddb1220d-1790-4f13-b5d7-b447d07db21b
 -- title:

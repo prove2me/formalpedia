@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_8b.hex_86.Def_VDCyclePack_encMCycles
 -- name    : VDCyclePack_encMCycles
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T13:09:24.419136+00:00
 -- url     : https://prove2.me/theorems/8b86b1c3-5e19-4d0d-8c20-70e5b9e8619d
 -- title:

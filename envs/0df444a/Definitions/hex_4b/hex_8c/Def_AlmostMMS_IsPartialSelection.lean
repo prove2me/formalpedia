@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4b.hex_8c.Def_AlmostMMS_IsPartialSelection
 -- name    : AlmostMMS_IsPartialSelection
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:49:25.273046+00:00
 -- url     : https://prove2.me/theorems/4b8c7705-01b3-425b-9b92-1cf21bc7b85d
 -- title:

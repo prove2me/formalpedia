@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_85.hex_3f.Def_CombOpt_HeldKarp_Graph
 -- name    : CombOpt_HeldKarp_Graph
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:05:52.792815+00:00
 -- url     : https://prove2.me/theorems/853f57c6-3023-45f6-9b68-31fe002441fd
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_43.Thm_PositivityTheory_ThKR_PMod_rho_scaled_basis_vector
 -- name    : PositivityTheory.ThKR.PMod.rho_scaled_basis_vector
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:37:48.778005+00:00
 -- url     : https://prove2.me/theorems/cf43410d-8007-5ca0-b3ab-be8901809dcc

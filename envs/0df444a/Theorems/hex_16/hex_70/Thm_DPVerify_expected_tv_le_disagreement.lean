@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_16.hex_70.Thm_DPVerify_expected_tv_le_disagreement
 -- name    : DPVerify.expected_tv_le_disagreement
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T07:54:15.860175+00:00
 -- url     : https://prove2.me/theorems/1670657e-f736-4f68-ac70-127dcf3cc813
 -- title:

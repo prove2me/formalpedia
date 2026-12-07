@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_22.hex_c5.Def_MethodFulfillment_usage
 -- name    : MethodFulfillment_usage
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:10:49.830001+00:00
 -- url     : https://prove2.me/theorems/22c565af-c49d-4636-a8ef-8f3d010ac53a
 -- title:

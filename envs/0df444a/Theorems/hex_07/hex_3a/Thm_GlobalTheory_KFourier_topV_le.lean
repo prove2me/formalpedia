@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_3a.Thm_GlobalTheory_KFourier_topV_le
 -- name    : GlobalTheory.KFourier.topV_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:40:57.29875+00:00
 -- url     : https://prove2.me/theorems/073afc8e-11db-5c58-8447-531b91221cbb

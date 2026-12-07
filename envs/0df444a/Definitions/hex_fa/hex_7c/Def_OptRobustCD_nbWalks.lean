@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_fa.hex_7c.Def_OptRobustCD_nbWalks
 -- name    : OptRobustCD_nbWalks
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T23:50:38.636209+00:00
 -- url     : https://prove2.me/theorems/fa7c8188-f269-45a6-9283-8d965554c221
 -- title:

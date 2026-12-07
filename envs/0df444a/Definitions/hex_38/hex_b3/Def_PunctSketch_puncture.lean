@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_38.hex_b3.Def_PunctSketch_puncture
 -- name    : PunctSketch_puncture
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:43:36.404696+00:00
 -- url     : https://prove2.me/theorems/38b367b8-9bb7-49ba-adc2-37f2577b9a86
 -- title:

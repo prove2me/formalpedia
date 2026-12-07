@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_8e.hex_e1.Def_SpectrumLB_Supplement_haarAvg
 -- name    : SpectrumLB_Supplement_haarAvg
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T03:58:51.062206+00:00
 -- url     : https://prove2.me/theorems/8ee142d6-c431-4259-90da-2ee3a27dd650
 -- title:

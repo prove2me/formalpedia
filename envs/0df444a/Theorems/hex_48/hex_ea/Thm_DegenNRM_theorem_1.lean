@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_48.hex_ea.Thm_DegenNRM_theorem_1
 -- name    : DegenNRM.theorem_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T05:37:33.999123+00:00
 -- url     : https://prove2.me/theorems/48ea4211-da2a-4bd7-bba8-a76c5f08436b
 -- title:

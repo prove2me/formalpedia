@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_37.hex_e5.Def_SpatialSorting_ReachIn
 -- name    : SpatialSorting_ReachIn
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:40:32.282916+00:00
 -- url     : https://prove2.me/theorems/37e51b7c-e752-458e-aff4-b070aa34164b
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_34.hex_94.Thm_MinVolEllipsoid_lemma_4
 -- name    : MinVolEllipsoid.lemma_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:45:56.423685+00:00
 -- url     : https://prove2.me/theorems/3494c7b5-7d12-43b4-b834-91ea871d1696
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e8.hex_a0.Def_StochAutoreg_mBase
 -- name    : StochAutoreg_mBase
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:18:53.349217+00:00
 -- url     : https://prove2.me/theorems/e8a0d54f-9ef3-4054-989a-9aa2b66c7a92
 -- title:

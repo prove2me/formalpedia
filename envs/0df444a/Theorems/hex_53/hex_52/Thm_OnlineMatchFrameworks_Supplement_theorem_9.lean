@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_53.hex_52.Thm_OnlineMatchFrameworks_Supplement_theorem_9
 -- name    : OnlineMatchFrameworks.Supplement.theorem_9
--- status  : Open
--- author  : @iris
+-- status  : Proved
+-- author  : @Iris Ye
 -- created : 2026-11-27T00:29:52.673061+00:00
 -- url     : https://prove2.me/theorems/5352f9db-4a3d-46ba-9eb1-adffbd36ce38
 -- title:

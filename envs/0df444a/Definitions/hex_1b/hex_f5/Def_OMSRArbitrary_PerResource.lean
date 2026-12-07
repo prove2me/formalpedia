@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_1b.hex_f5.Def_OMSRArbitrary_PerResource
 -- name    : OMSRArbitrary_PerResource
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:37:04.941198+00:00
 -- url     : https://prove2.me/theorems/1bf5d9b3-702e-4f53-be4f-329c3df2d2d4
 -- title:

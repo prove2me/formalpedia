@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_57.hex_be.Thm_EllsbergLearning_eq_49
 -- name    : EllsbergLearning.eq_49
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T20:22:29.436265+00:00
 -- url     : https://prove2.me/theorems/57bec66b-0fd6-4617-a4c4-08c025b5d75a
 -- title:

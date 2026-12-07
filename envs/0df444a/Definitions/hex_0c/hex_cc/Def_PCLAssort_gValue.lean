@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0c.hex_cc.Def_PCLAssort_gValue
 -- name    : PCLAssort_gValue
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:20:52.378664+00:00
 -- url     : https://prove2.me/theorems/0ccc11de-bc70-4339-a054-8752e0b9e074
 -- title:

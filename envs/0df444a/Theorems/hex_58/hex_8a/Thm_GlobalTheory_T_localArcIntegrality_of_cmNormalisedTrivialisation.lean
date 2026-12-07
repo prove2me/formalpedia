@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_8a.Thm_GlobalTheory_T_localArcIntegrality_of_cmNormalisedTrivialisation
 -- name    : GlobalTheory.T.localArcIntegrality_of_cmNormalisedTrivialisation
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-05T19:10:30.40614+00:00
 -- url     : https://prove2.me/theorems/588a20ab-a2a3-520d-8a3d-66bf46f2d457

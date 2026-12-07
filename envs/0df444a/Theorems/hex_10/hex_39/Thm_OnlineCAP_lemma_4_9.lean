@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_10.hex_39.Thm_OnlineCAP_lemma_4_9
 -- name    : OnlineCAP.lemma_4_9
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T07:30:08.493894+00:00
 -- url     : https://prove2.me/theorems/1039e451-768f-40cb-985b-702e27c4bd8a
 -- title:

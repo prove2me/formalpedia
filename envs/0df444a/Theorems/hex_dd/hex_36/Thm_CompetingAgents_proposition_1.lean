@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_dd.hex_36.Thm_CompetingAgents_proposition_1
 -- name    : CompetingAgents.proposition_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:25:06.827406+00:00
 -- url     : https://prove2.me/theorems/dd367038-634b-4fc0-922a-290ca2d9950e
 -- title:

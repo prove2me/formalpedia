@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a6.hex_2c.Def_HardcoreSlices_hcLaw
 -- name    : HardcoreSlices_hcLaw
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T06:36:06.612838+00:00
 -- url     : https://prove2.me/theorems/a62c0631-ebb7-4110-8e82-583004a94fcf
 -- title:

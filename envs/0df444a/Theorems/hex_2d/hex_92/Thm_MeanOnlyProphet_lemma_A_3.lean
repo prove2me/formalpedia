@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_2d.hex_92.Thm_MeanOnlyProphet_lemma_A_3
 -- name    : MeanOnlyProphet.lemma_A_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T03:26:24.918218+00:00
 -- url     : https://prove2.me/theorems/2d92d9c9-cb3a-41dd-ac44-bd4cf5c0c07d
 -- title:

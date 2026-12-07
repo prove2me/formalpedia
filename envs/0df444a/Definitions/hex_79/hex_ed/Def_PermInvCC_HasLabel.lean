@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_79.hex_ed.Def_PermInvCC_HasLabel
 -- name    : PermInvCC_HasLabel
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T20:23:57.003278+00:00
 -- url     : https://prove2.me/theorems/79ed5d4b-9748-47bb-85b2-c816011e9952
 -- title:

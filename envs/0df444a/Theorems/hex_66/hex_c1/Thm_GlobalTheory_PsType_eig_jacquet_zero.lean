@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_c1.Thm_GlobalTheory_PsType_eig_jacquet_zero
 -- name    : GlobalTheory.PsType.eig_jacquet_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-05T20:46:18.646173+00:00
 -- url     : https://prove2.me/theorems/66c19b20-2565-564c-be48-c4b8ea9dda88

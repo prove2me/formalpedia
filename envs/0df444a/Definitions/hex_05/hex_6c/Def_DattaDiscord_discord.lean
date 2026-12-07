@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_05.hex_6c.Def_DattaDiscord_discord
 -- name    : DattaDiscord_discord
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T15:27:06.425985+00:00
 -- url     : https://prove2.me/theorems/056cc73b-7e61-4ed7-9cb5-775cc6654da4
 -- title:

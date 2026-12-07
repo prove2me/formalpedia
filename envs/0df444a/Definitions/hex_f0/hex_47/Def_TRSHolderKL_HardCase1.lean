@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f0.hex_47.Def_TRSHolderKL_HardCase1
 -- name    : TRSHolderKL_HardCase1
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:51:51.468135+00:00
 -- url     : https://prove2.me/theorems/f047e24f-fdf2-4a31-a31b-29888da4a9b9
 -- title:

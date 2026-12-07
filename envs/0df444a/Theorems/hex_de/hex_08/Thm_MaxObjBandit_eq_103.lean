@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_de.hex_08.Thm_MaxObjBandit_eq_103
 -- name    : MaxObjBandit.eq_103
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:34:48.829047+00:00
 -- url     : https://prove2.me/theorems/de084014-7995-482b-b69f-8358a06ad49b
 -- title:

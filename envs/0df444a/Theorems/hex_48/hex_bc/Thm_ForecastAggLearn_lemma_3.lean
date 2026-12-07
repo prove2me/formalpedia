@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_48.hex_bc.Thm_ForecastAggLearn_lemma_3
 -- name    : ForecastAggLearn.lemma_3
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:25:42.853196+00:00
 -- url     : https://prove2.me/theorems/48bc6541-9adb-4e57-9646-b7ddf4e6eced
 -- title:

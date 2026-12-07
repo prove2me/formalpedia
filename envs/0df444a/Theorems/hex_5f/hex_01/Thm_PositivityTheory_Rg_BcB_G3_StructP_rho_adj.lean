@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_01.Thm_PositivityTheory_Rg_BcB_G3_StructP_rho_adj
 -- name    : PositivityTheory.Rg.BcB.G3.StructP.rho_adj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:32:33.145706+00:00
 -- url     : https://prove2.me/theorems/5f01483d-447f-5837-a812-3782fb42f9bc

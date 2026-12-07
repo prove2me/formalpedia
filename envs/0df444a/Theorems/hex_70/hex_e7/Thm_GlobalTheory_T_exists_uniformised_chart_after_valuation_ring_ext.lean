@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_e7.Thm_GlobalTheory_T_exists_uniformised_chart_after_valuation_ring_ext
 -- name    : GlobalTheory.T.exists_uniformised_chart_after_valuation_ring_ext
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-05T19:09:17.761938+00:00
 -- url     : https://prove2.me/theorems/70e7086d-03d3-589c-9d7a-008e3b267d02

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_a6.Thm_GlobalTheory_T_norm_rightConvolution_le_adelic_height_pow
 -- name    : GlobalTheory.T.norm_rightConvolution_le_adelic_height_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:09:10.206102+00:00
 -- url     : https://prove2.me/theorems/dea61ae5-3d8d-5006-aaf3-2bdfaf6b16ac

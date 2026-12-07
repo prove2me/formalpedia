@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_31.hex_5d.Thm_TaylorInv_eq_A19
 -- name    : TaylorInv.eq_A19
--- status  : Open
--- author  : @iris
+-- status  : Proved
+-- author  : @Iris Ye
 -- created : 2026-10-31T13:32:40.505781+00:00
 -- url     : https://prove2.me/theorems/315deea4-3487-4983-af8f-fbb7132587ed
 -- title:

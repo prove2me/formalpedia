@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_74.Thm_GlobalTheory_LeviIdeleHom_map_comp_mulVec
 -- name    : GlobalTheory.LeviIdeleHom.map_comp_mulVec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:10:02.587152+00:00
 -- url     : https://prove2.me/theorems/7a747e5f-75e4-5a5d-8779-b1c21e743533

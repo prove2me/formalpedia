@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_30.hex_86.Def_InfHorizonVP_IsWeakStarScalarlyMeasurable
 -- name    : InfHorizonVP_IsWeakStarScalarlyMeasurable
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:16:55.083154+00:00
 -- url     : https://prove2.me/theorems/30865f17-9bdb-49af-ab2d-827831770b9e
 -- title:

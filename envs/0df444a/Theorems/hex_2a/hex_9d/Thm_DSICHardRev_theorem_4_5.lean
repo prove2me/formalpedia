@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_2a.hex_9d.Thm_DSICHardRev_theorem_4_5
 -- name    : DSICHardRev.theorem_4_5
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T11:37:00.657206+00:00
 -- url     : https://prove2.me/theorems/2a9d954e-0a5e-408b-bdc3-5d9c31bb2c1b
 -- title:

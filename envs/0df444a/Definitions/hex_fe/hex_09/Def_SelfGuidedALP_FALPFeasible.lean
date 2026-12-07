@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_fe.hex_09.Def_SelfGuidedALP_FALPFeasible
 -- name    : SelfGuidedALP_FALPFeasible
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:23:36.240033+00:00
 -- url     : https://prove2.me/theorems/fe0905ef-eea4-43a9-835c-aeaf9e9e88ed
 -- title:

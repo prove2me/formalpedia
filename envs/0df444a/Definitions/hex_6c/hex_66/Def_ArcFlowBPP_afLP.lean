@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_6c.hex_66.Def_ArcFlowBPP_afLP
 -- name    : ArcFlowBPP_afLP
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T18:08:00.828078+00:00
 -- url     : https://prove2.me/theorems/6c66e2cb-c9dc-4862-86ba-54894dbcc054
 -- title:

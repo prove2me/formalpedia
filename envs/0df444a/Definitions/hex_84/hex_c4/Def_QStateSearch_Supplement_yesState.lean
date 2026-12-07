@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_84.hex_c4.Def_QStateSearch_Supplement_yesState
 -- name    : QStateSearch_Supplement_yesState
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T00:22:50.192212+00:00
 -- url     : https://prove2.me/theorems/84c4d03b-cfa5-4da6-aeb9-c72fdea2a5de
 -- title:

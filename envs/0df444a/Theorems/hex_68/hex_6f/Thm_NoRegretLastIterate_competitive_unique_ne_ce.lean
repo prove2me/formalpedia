@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_68.hex_6f.Thm_NoRegretLastIterate_competitive_unique_ne_ce
 -- name    : NoRegretLastIterate.competitive_unique_ne_ce
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T13:32:18.995308+00:00
 -- url     : https://prove2.me/theorems/686fc37b-2783-4d25-9c89-05db0159db1a
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_94.Thm_GlobalTheory_T_exists_unimodular_gram_inverse_inertPlace
 -- name    : GlobalTheory.T.exists_unimodular_gram_inverse_inertPlace
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-05T19:10:07.022598+00:00
 -- url     : https://prove2.me/theorems/e094fc78-da97-516c-a16c-2f009734fa76

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_01.hex_f5.Def_RennerKoenig_rankOp
 -- name    : RennerKoenig_rankOp
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:44:00.172446+00:00
 -- url     : https://prove2.me/theorems/01f5739b-0d85-4781-b4ac-ef45c768d985
 -- title:

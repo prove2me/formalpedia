@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ac.hex_c9.Thm_MethodFulfillment_mu_bounds
 -- name    : MethodFulfillment.mu_bounds
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:13:01.381264+00:00
 -- url     : https://prove2.me/theorems/acc902a5-344f-4302-8c85-74449092ab81
 -- title:

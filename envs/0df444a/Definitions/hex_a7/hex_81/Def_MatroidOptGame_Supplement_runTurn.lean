@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a7.hex_81.Def_MatroidOptGame_Supplement_runTurn
 -- name    : MatroidOptGame_Supplement_runTurn
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T06:52:25.634606+00:00
 -- url     : https://prove2.me/theorems/a7819a04-f9f7-4270-bc64-7dd7c0739f1d
 -- title:

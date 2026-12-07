@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_4c.hex_19.Thm_CVStabilizer_finrank_quotient
 -- name    : CVStabilizer.finrank_quotient
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T15:21:07.513469+00:00
 -- url     : https://prove2.me/theorems/4c19dd1e-2baf-48d2-b7d5-999f8b5e84cf
 -- title:

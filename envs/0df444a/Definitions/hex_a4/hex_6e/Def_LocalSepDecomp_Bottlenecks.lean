@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a4.hex_6e.Def_LocalSepDecomp_Bottlenecks
 -- name    : LocalSepDecomp_Bottlenecks
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:41:34.627632+00:00
 -- url     : https://prove2.me/theorems/a46eaa27-5dcd-4369-b9e3-4741bb9fce72
 -- title:

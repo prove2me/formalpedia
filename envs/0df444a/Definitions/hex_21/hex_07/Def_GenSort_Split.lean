@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_21.hex_07.Def_GenSort_Split
 -- name    : GenSort_Split
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T03:28:14.297744+00:00
 -- url     : https://prove2.me/theorems/210735f4-b201-4e07-8709-fc003933adcc
 -- title:

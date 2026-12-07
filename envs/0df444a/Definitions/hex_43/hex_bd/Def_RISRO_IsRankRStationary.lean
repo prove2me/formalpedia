@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_43.hex_bd.Def_RISRO_IsRankRStationary
 -- name    : RISRO_IsRankRStationary
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T10:31:58.564227+00:00
 -- url     : https://prove2.me/theorems/43bd80a3-919d-4a6b-ba9c-baab53fa74aa
 -- title:

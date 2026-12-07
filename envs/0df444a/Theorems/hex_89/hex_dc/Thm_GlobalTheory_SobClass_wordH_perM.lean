@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_dc.Thm_GlobalTheory_SobClass_wordH_perM
 -- name    : GlobalTheory.SobClass.wordH_perM
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:03:40.341815+00:00
 -- url     : https://prove2.me/theorems/89dc05ef-4d28-5b1a-9d5d-af079354d714

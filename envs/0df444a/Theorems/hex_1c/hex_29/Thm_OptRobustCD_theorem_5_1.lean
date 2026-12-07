@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_1c.hex_29.Thm_OptRobustCD_theorem_5_1
 -- name    : OptRobustCD.theorem_5_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T23:51:55.656006+00:00
 -- url     : https://prove2.me/theorems/1c29f724-8a13-414f-9130-dfebae639716
 -- title:

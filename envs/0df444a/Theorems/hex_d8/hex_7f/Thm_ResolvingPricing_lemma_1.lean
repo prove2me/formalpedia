@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_d8.hex_7f.Thm_ResolvingPricing_lemma_1
 -- name    : ResolvingPricing.lemma_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:27:28.58394+00:00
 -- url     : https://prove2.me/theorems/d87f6241-0f5e-4a93-ae82-265ed00289f8
 -- title:

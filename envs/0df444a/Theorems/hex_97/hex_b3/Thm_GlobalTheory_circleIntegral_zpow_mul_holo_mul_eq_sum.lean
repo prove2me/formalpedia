@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_b3.Thm_GlobalTheory_circleIntegral_zpow_mul_holo_mul_eq_sum
 -- name    : GlobalTheory.circleIntegral_zpow_mul_holo_mul_eq_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:22:59.019945+00:00
 -- url     : https://prove2.me/theorems/97b300e5-d213-55e7-9383-171b3a9180c4

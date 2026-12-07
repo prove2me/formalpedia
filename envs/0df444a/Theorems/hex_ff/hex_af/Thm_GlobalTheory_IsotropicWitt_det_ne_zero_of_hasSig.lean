@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_af.Thm_GlobalTheory_IsotropicWitt_det_ne_zero_of_hasSig
 -- name    : GlobalTheory.IsotropicWitt.det_ne_zero_of_hasSig
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:40:37.006875+00:00
 -- url     : https://prove2.me/theorems/ffaf4bc8-30b6-50c7-b5c7-fc575df5bb01

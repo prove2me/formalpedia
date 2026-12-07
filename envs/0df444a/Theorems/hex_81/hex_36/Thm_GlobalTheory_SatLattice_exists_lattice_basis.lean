@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_36.Thm_GlobalTheory_SatLattice_exists_lattice_basis
 -- name    : GlobalTheory.SatLattice.exists_lattice_basis
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T04:11:58.413225+00:00
 -- url     : https://prove2.me/theorems/81366ee5-a503-5988-811f-6b1d926292cb

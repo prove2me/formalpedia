@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_bb.hex_a6.Thm_PolygonPack_theorem_1_1
 -- name    : PolygonPack.theorem_1_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:57:54.097784+00:00
 -- url     : https://prove2.me/theorems/bba66477-c703-4fb7-b905-6356c7b3b41a
 -- title:

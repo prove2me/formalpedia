@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_92.hex_2f.Thm_PacketFlowConv_lemma_2
 -- name    : PacketFlowConv.lemma_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:27:49.808499+00:00
 -- url     : https://prove2.me/theorems/922f018b-48a2-414b-ad05-860b906d4f41
 -- title:

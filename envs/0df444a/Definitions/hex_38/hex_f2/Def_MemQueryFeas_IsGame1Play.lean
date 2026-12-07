@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_38.hex_f2.Def_MemQueryFeas_IsGame1Play
 -- name    : MemQueryFeas_IsGame1Play
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:39:21.978765+00:00
 -- url     : https://prove2.me/theorems/38f2bf2b-e951-40d8-9258-6fe61b6e28d6
 -- title:

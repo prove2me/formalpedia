@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_a2.Thm_PositivityTheory_AdelicQuotientData_SeparatedThetaSum_isOpen_fInt
 -- name    : PositivityTheory.AdelicQuotientData.SeparatedThetaSum.isOpen_fInt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:31:28.745499+00:00
 -- url     : https://prove2.me/theorems/d2a27b1e-136c-5f63-940c-f959ed429c43

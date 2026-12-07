@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b1.hex_36.Def_KarpLiptonOM_OracleTM_Cfg
 -- name    : KarpLiptonOM_OracleTM_Cfg
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:39:26.462989+00:00
 -- url     : https://prove2.me/theorems/b1363030-7e7a-48a4-b677-a5faada41b02
 -- title:

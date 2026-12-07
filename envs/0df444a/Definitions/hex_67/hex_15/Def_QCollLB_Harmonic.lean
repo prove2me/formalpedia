@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_67.hex_15.Def_QCollLB_Harmonic
 -- name    : QCollLB_Harmonic
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T09:12:45.17759+00:00
 -- url     : https://prove2.me/theorems/6715bfc1-0e62-4d02-930a-a82a6f42e715
 -- title:

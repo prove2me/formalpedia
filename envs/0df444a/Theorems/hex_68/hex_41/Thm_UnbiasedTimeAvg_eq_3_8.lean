@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_68.hex_41.Thm_UnbiasedTimeAvg_eq_3_8
 -- name    : UnbiasedTimeAvg.eq_3_8
--- status  : Open
--- author  : @iris
+-- status  : Proved
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:20:19.041005+00:00
 -- url     : https://prove2.me/theorems/6841c9b3-e39e-44f4-929c-369c10a893c8
 -- title:

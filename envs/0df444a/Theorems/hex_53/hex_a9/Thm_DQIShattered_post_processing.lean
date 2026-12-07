@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_53.hex_a9.Thm_DQIShattered_post_processing
 -- name    : DQIShattered.post_processing
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T20:30:26.12104+00:00
 -- url     : https://prove2.me/theorems/53a9aff5-3d7c-4c39-a456-6165a95e3d93
 -- title:

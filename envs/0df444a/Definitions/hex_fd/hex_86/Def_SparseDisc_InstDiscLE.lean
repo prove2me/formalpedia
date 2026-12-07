@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_fd.hex_86.Def_SparseDisc_InstDiscLE
 -- name    : SparseDisc_InstDiscLE
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:52:26.706934+00:00
 -- url     : https://prove2.me/theorems/fd86ccd3-03f4-4acf-8067-181b2307be4d
 -- title:

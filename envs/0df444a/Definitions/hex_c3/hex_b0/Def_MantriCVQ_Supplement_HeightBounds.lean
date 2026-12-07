@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c3.hex_b0.Def_MantriCVQ_Supplement_HeightBounds
 -- name    : MantriCVQ_Supplement_HeightBounds
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T09:02:23.805345+00:00
 -- url     : https://prove2.me/theorems/c3b0693d-2e48-4e66-bccf-cb3032a7001c
 -- title:

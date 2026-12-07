@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7d.hex_ce.Def_CutwidthCircuitLB_B2Circuit_IsRead
 -- name    : CutwidthCircuitLB_B2Circuit_IsRead
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T07:25:20.850305+00:00
 -- url     : https://prove2.me/theorems/7dce544f-2256-4806-b543-48bf742a1855
 -- title:

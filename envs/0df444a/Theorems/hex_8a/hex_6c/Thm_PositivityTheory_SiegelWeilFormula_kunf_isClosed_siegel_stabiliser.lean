@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_6c.Thm_PositivityTheory_SiegelWeilFormula_kunf_isClosed_siegel_stabiliser
 -- name    : PositivityTheory.SiegelWeilFormula.kunf.isClosed_siegel_stabiliser
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:34:28.874908+00:00
 -- url     : https://prove2.me/theorems/8a6c016c-ea8c-5101-b244-5ff50a25019c

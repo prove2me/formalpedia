@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_00.hex_eb.Thm_PolyVoting_conditional_law_given_total
 -- name    : PolyVoting.conditional_law_given_total
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:50:21.657789+00:00
 -- url     : https://prove2.me/theorems/00eb05f7-84ea-4d72-ac4b-efa293578004
 -- title:

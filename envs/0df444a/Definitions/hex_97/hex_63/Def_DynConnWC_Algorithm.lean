@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_97.hex_63.Def_DynConnWC_Algorithm
 -- name    : DynConnWC_Algorithm
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:35:55.183442+00:00
 -- url     : https://prove2.me/theorems/97632c48-3c8f-470c-967f-e5bd50b8436f
 -- title:

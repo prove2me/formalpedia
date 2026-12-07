@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_22.hex_bd.Thm_AbelianCayleyHDX_binomial_bounds
 -- name    : AbelianCayleyHDX.binomial_bounds
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T22:34:25.531428+00:00
 -- url     : https://prove2.me/theorems/22bd13b6-17db-4b6c-ac42-cf13fdbf1fdf
 -- title:

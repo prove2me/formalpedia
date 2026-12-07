@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_32.hex_19.Thm_DynSetCover_lemma_6_3
 -- name    : DynSetCover.lemma_6_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:47:06.299331+00:00
 -- url     : https://prove2.me/theorems/32193662-fa05-4723-9d9b-b7f22ed6191a
 -- title:

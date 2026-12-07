@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_74.Thm_GlobalTheory_ThK_LeviPartCpt_levi_part_mem
 -- name    : GlobalTheory.ThK.LeviPartCpt.levi_part_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T04:39:53.591858+00:00
 -- url     : https://prove2.me/theorems/2c74cf94-9938-5ae1-92f5-bbb366a31f6e

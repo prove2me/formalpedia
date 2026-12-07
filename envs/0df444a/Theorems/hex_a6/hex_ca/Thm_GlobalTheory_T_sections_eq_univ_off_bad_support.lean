@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a6.hex_ca.Thm_GlobalTheory_T_sections_eq_univ_off_bad_support
 -- name    : GlobalTheory.T.sections_eq_univ_off_bad_support
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:08:55.638483+00:00
 -- url     : https://prove2.me/theorems/a6ca4915-e13b-5b49-9f97-c7900eac1939

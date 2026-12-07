@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_26.Thm_RoughSurfaceScattering_upper_layer_potential_regularity
 -- name    : RoughSurfaceScattering.upper_layer_potential_regularity
--- status  : Open
+-- status  : Proved
 -- author  : @もち
 -- created : 2026-12-04T03:20:12.501706+00:00
 -- url     : https://prove2.me/theorems/68260329-9fa0-55f9-9e8d-c254ea32748d

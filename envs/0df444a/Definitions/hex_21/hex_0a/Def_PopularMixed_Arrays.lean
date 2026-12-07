@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_21.hex_0a.Def_PopularMixed_Arrays
 -- name    : PopularMixed_Arrays
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T18:55:31.583642+00:00
 -- url     : https://prove2.me/theorems/210a08d2-60be-4176-a93e-a37d69c83a06
 -- title:

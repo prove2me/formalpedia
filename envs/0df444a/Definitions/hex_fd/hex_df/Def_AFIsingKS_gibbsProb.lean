@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_fd.hex_df.Def_AFIsingKS_gibbsProb
 -- name    : AFIsingKS_gibbsProb
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T10:16:18.202014+00:00
 -- url     : https://prove2.me/theorems/fddf34a4-7b98-4d0c-879b-2fc31bb102e0
 -- title:

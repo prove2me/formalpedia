@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_47.Thm_GlobalTheory_CompHS_FunDer_der_shift
 -- name    : GlobalTheory.CompHS.FunDer.der_shift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:24:27.499846+00:00
 -- url     : https://prove2.me/theorems/6647a378-cd40-5798-9fee-9f7f81db9e2e

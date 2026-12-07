@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_28.hex_30.Def_UnitaryQIPPSPACE_Supplement_IsEFIPair
 -- name    : UnitaryQIPPSPACE_Supplement_IsEFIPair
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T06:45:49.32835+00:00
 -- url     : https://prove2.me/theorems/2830f9ca-3930-43b0-8adf-50f0e967479b
 -- title:

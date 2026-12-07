@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_7b.hex_47.Thm_MetricMinTest_Supplement_theorem_D_2
 -- name    : MetricMinTest.Supplement.theorem_D_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T02:48:20.409205+00:00
 -- url     : https://prove2.me/theorems/7b47b3f7-c169-4fc5-bfaa-54b5c22760b2
 -- title:

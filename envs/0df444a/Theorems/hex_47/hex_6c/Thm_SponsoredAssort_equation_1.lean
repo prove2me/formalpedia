@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_47.hex_6c.Thm_SponsoredAssort_equation_1
 -- name    : SponsoredAssort.equation_1
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:53:10.237019+00:00
 -- url     : https://prove2.me/theorems/476ced57-f020-4ef4-ab5f-3eeaa9b51914
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_58.hex_8e.Def_AvgValueAlloc_prefixFeasible
 -- name    : AvgValueAlloc_prefixFeasible
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T11:37:00.961016+00:00
 -- url     : https://prove2.me/theorems/588e20c4-abac-4d03-b078-75d119a1c8ab
 -- title:

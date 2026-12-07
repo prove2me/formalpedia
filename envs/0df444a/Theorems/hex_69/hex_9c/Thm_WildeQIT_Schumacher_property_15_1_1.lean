@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_69.hex_9c.Thm_WildeQIT_Schumacher_property_15_1_1
 -- name    : WildeQIT.Schumacher.property_15_1_1
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T18:36:45.995889+00:00
 -- url     : https://prove2.me/theorems/699c5e37-2b24-4a3f-95b0-db541d2dd969
 -- title:

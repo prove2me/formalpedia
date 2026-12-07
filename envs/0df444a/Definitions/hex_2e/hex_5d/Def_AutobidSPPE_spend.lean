@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_2e.hex_5d.Def_AutobidSPPE_spend
 -- name    : AutobidSPPE_spend
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T17:59:52.885863+00:00
 -- url     : https://prove2.me/theorems/2e5d0297-52ae-43c1-b648-9a12b3be8114
 -- title:

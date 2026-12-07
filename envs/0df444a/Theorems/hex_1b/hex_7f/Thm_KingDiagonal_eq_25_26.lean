@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_1b.hex_7f.Thm_KingDiagonal_eq_25_26
 -- name    : KingDiagonal.eq_25_26
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T03:15:12.878622+00:00
 -- url     : https://prove2.me/theorems/1b7f8f54-8f79-4566-8885-48d8a053da09
 -- title:

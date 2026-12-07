@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_86.Thm_GlobalTheory_CompHS_isGenericPoint_of_lift
 -- name    : GlobalTheory.CompHS.isGenericPoint_of_lift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-05T22:43:49.439488+00:00
 -- url     : https://prove2.me/theorems/e186b686-7fc4-5eb2-9653-d480ab8a606d

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_1f.hex_08.Def_DiagLinesLDT_Gamma
 -- name    : DiagLinesLDT_Gamma
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:49:59.97086+00:00
 -- url     : https://prove2.me/theorems/1f08ddb7-8ca3-42ad-8eb1-1a3c6b59eee1
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_5a.Thm_GlobalTheory_GoodFactor_central_idem_term
 -- name    : GlobalTheory.GoodFactor.central_idem_term
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:36:01.752437+00:00
 -- url     : https://prove2.me/theorems/0e5ad2ff-6b96-50d7-8aef-552dbb89adc0

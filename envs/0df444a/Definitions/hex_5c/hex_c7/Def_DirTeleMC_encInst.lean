@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5c.hex_c7.Def_DirTeleMC_encInst
 -- name    : DirTeleMC_encInst
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T11:30:20.654195+00:00
 -- url     : https://prove2.me/theorems/5cc7e458-8077-4e89-beea-dd55a7bd0759
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f1.hex_88.Def_WildeQIT_EADamping_idTensorApply
 -- name    : WildeQIT_EADamping_idTensorApply
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T18:36:52.159816+00:00
 -- url     : https://prove2.me/theorems/f1883dd0-8a7b-4d75-ade2-f4310fb84ec8
 -- title:

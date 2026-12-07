@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7f.hex_7d.Def_AutoregLTF_Supplement_logisticGen
 -- name    : AutoregLTF_Supplement_logisticGen
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T03:55:41.73178+00:00
 -- url     : https://prove2.me/theorems/7f7dbfc3-5573-4c30-833c-5dff4779112e
 -- title:

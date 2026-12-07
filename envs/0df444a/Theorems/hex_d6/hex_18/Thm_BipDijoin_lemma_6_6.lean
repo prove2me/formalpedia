@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_d6.hex_18.Thm_BipDijoin_lemma_6_6
 -- name    : BipDijoin.lemma_6_6
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T21:47:23.647076+00:00
 -- url     : https://prove2.me/theorems/d6180cf7-f519-4d9c-baa6-ed04b034323d
 -- title:

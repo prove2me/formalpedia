@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_d0.hex_d5.Thm_WildeQIT_Compression_theorem_14_4_1_converse
 -- name    : WildeQIT.Compression.theorem_14_4_1_converse
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T17:20:30.56298+00:00
 -- url     : https://prove2.me/theorems/d0d5f13f-840a-4b78-8088-628d01ff3608
 -- title:

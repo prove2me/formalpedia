@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_71.hex_8c.Def_GibbsCongestion_dirichletForm
 -- name    : GibbsCongestion_dirichletForm
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T12:00:23.642988+00:00
 -- url     : https://prove2.me/theorems/718c596d-202c-43dd-9798-46b49c8314b5
 -- title:

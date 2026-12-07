@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a1.hex_8d.Def_DRSub4633_aPath
 -- name    : DRSub4633_aPath
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T23:57:36.006714+00:00
 -- url     : https://prove2.me/theorems/a18d3977-eae8-4750-94e4-691a1f9730fc
 -- title:

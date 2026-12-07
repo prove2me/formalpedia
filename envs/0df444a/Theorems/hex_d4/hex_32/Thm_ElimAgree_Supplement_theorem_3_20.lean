@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_d4.hex_32.Thm_ElimAgree_Supplement_theorem_3_20
 -- name    : ElimAgree.Supplement.theorem_3_20
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T04:37:34.783911+00:00
 -- url     : https://prove2.me/theorems/d432ead1-12dc-4921-b038-4f4248f2afaf
 -- title:

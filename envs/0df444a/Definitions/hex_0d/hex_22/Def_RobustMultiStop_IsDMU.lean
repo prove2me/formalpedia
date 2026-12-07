@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0d.hex_22.Def_RobustMultiStop_IsDMU
 -- name    : RobustMultiStop_IsDMU
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:29:26.402745+00:00
 -- url     : https://prove2.me/theorems/0d229f24-2999-4795-b666-108ec343ec5d
 -- title:

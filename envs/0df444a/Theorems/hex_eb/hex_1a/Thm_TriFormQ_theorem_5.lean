@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_eb.hex_1a.Thm_TriFormQ_theorem_5
 -- name    : TriFormQ.theorem_5
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T21:47:43.510445+00:00
 -- url     : https://prove2.me/theorems/eb1a3337-1638-4e49-bb14-c54aa4c75e92
 -- title:

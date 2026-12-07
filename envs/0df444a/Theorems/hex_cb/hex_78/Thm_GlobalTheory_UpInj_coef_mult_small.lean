@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_78.Thm_GlobalTheory_UpInj_coef_mult_small
 -- name    : GlobalTheory.UpInj.coef_mult_small
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:27:57.02955+00:00
 -- url     : https://prove2.me/theorems/cb78b06b-176f-5c7a-b13e-60bbab86ec87

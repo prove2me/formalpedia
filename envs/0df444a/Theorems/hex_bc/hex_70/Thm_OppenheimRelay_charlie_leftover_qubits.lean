@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_bc.hex_70.Thm_OppenheimRelay_charlie_leftover_qubits
 -- name    : OppenheimRelay.charlie_leftover_qubits
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T15:28:49.673869+00:00
 -- url     : https://prove2.me/theorems/bc704420-9263-46b2-a2a6-9ce0df9be618
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_93.hex_1e.Def_HierADA_run
 -- name    : HierADA_run
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T18:02:46.349064+00:00
 -- url     : https://prove2.me/theorems/931eb3c4-88ec-4ec9-9ec6-87d416cdd2f8
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_8f.Thm_P2M_GlobalTheory_T_higherCohomology_bound_twist_neg_of_regular_section__8bb7fbfc3100
 -- name    : P2M_GlobalTheory_T_higherCohomology_bound_twist_neg_of_regular_section__8bb7fbfc3100
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:34:32.665557+00:00
 -- url     : https://prove2.me/theorems/fd8fee7e-f4a0-52bb-aa69-de09f78f6ddc

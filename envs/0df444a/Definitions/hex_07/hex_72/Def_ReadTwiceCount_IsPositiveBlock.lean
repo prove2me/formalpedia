@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_07.hex_72.Def_ReadTwiceCount_IsPositiveBlock
 -- name    : ReadTwiceCount_IsPositiveBlock
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:41:41.687214+00:00
 -- url     : https://prove2.me/theorems/07727b7b-d11a-45e3-a829-578bc1060b90
 -- title:

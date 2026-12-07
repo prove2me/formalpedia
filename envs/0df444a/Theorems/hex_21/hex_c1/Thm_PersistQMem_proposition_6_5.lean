@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_21.hex_c1.Thm_PersistQMem_proposition_6_5
 -- name    : PersistQMem.proposition_6_5
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T08:50:55.054061+00:00
 -- url     : https://prove2.me/theorems/21c15c5a-b218-46bd-8add-5c07d963469c
 -- title:

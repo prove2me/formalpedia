@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_67.hex_10.Thm_EntangledPIR_theorem_3_1_i
 -- name    : EntangledPIR.theorem_3_1_i
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T11:11:55.235209+00:00
 -- url     : https://prove2.me/theorems/6710f127-8920-4f0d-9d85-944c4ffb61b0
 -- title:

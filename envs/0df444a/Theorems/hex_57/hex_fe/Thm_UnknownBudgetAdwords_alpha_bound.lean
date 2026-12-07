@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_57.hex_fe.Thm_UnknownBudgetAdwords_alpha_bound
 -- name    : UnknownBudgetAdwords.alpha_bound
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:23:30.348447+00:00
 -- url     : https://prove2.me/theorems/57fe3971-100d-4045-97e0-582780b58d0c
 -- title:

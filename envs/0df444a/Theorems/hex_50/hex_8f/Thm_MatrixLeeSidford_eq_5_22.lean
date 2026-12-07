@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_50.hex_8f.Thm_MatrixLeeSidford_eq_5_22
 -- name    : MatrixLeeSidford.eq_5_22
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:36:33.159562+00:00
 -- url     : https://prove2.me/theorems/508fcef8-ed01-4aed-b263-114f71190de4
 -- title:

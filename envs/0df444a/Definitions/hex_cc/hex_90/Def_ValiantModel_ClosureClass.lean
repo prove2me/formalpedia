@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_cc.hex_90.Def_ValiantModel_ClosureClass
 -- name    : ValiantModel_ClosureClass
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T06:36:14.161772+00:00
 -- url     : https://prove2.me/theorems/cc90de1f-c7cb-472b-99a2-475497a881e5
 -- title:

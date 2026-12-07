@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b6.hex_13.Def_CatalystQLB_Query_decisionAdvantage
 -- name    : CatalystQLB_Query_decisionAdvantage
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T20:22:07.438031+00:00
 -- url     : https://prove2.me/theorems/b61362fb-a1c3-4f6c-bf9a-ea2413b0acc3
 -- title:

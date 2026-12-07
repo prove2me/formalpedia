@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_84.hex_86.Def_HypercliqueFalse_TData
 -- name    : HypercliqueFalse_TData
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T17:30:00.255505+00:00
 -- url     : https://prove2.me/theorems/8486d617-dc45-43b2-8835-8fb0245ba325
 -- title:

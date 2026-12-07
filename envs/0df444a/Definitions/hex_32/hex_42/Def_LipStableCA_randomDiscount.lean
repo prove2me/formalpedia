@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_32.hex_42.Def_LipStableCA_randomDiscount
 -- name    : LipStableCA_randomDiscount
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T20:49:19.564883+00:00
 -- url     : https://prove2.me/theorems/324296ba-8217-4cb3-b21b-a40a1b07f3ba
 -- title:

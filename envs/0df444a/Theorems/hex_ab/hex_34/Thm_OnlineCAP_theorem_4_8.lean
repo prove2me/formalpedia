@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ab.hex_34.Thm_OnlineCAP_theorem_4_8
 -- name    : OnlineCAP.theorem_4_8
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T07:24:32.403955+00:00
 -- url     : https://prove2.me/theorems/ab3400c6-e07c-47a2-aea5-2f6a226193cc
 -- title:

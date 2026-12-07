@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0c.hex_08.Def_TwoFoldOPI_Supplement_QTree
 -- name    : TwoFoldOPI_Supplement_QTree
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T13:57:15.670922+00:00
 -- url     : https://prove2.me/theorems/0c08965b-c032-4d83-9942-cea4265c95a4
 -- title:

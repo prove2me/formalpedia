@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_04.hex_77.Def_SpatialSorting_contourSet
 -- name    : SpatialSorting_contourSet
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:44:40.180422+00:00
 -- url     : https://prove2.me/theorems/04770097-e995-4266-a753-d26f491a3d55
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ae.hex_c0.Def_LiftSAParity_lift
 -- name    : LiftSAParity_lift
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T13:07:27.95054+00:00
 -- url     : https://prove2.me/theorems/aec046eb-0553-4867-bd00-bf752eef3ebb
 -- title:

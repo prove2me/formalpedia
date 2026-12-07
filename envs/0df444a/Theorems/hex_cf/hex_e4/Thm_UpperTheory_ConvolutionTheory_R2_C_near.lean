@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_e4.Thm_UpperTheory_ConvolutionTheory_R2_C_near
 -- name    : UpperTheory.ConvolutionTheory.R2.C.near
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:34:28.852471+00:00
 -- url     : https://prove2.me/theorems/cfe43388-cf5b-5884-852f-8fa80d83c269

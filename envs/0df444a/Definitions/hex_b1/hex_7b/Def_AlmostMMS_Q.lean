@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b1.hex_7b.Def_AlmostMMS_Q
 -- name    : AlmostMMS_Q
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:47:42.41622+00:00
 -- url     : https://prove2.me/theorems/b17b8223-7d47-44a2-8249-e99095b94ab2
 -- title:

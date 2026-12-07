@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d9.hex_98.Def_PrivOptTest_Trie
 -- name    : PrivOptTest_Trie
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:56:54.748518+00:00
 -- url     : https://prove2.me/theorems/d998f7be-7263-45fc-b309-70aab49479b0
 -- title:

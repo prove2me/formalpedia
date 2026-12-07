@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_bd.hex_56.Thm_KallMayerSLP_Multistage_proposition_3_1
 -- name    : KallMayerSLP.Multistage.proposition_3_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:20:54.478613+00:00
 -- url     : https://prove2.me/theorems/bd56571b-6c07-4a19-9a77-7066720a58a4
 -- title:

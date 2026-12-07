@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f8.hex_0c.Thm_GlobalTheory_WtClass_continuous_ptOf
 -- name    : GlobalTheory.WtClass.continuous_ptOf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:23:42.724482+00:00
 -- url     : https://prove2.me/theorems/f80cf62f-0654-5c41-bc4e-d36264083b9e

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_77.hex_da.Thm_PolygonPack_lemma_C_5
 -- name    : PolygonPack.lemma_C_5
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:58:30.027359+00:00
 -- url     : https://prove2.me/theorems/77da7022-13e6-4a88-b8c4-9cc8953e932d
 -- title:

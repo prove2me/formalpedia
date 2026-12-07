@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e1.hex_f1.Def_ScholtesStab_MPCC_a01neg
 -- name    : ScholtesStab_MPCC_a01neg
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:22:16.992474+00:00
 -- url     : https://prove2.me/theorems/e1f10e59-91d6-4803-b9bb-35dbbbd5519e
 -- title:

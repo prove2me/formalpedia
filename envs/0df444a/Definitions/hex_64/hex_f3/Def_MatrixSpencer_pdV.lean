@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_64.hex_f3.Def_MatrixSpencer_pdV
 -- name    : MatrixSpencer_pdV
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:41:16.75623+00:00
 -- url     : https://prove2.me/theorems/64f3465d-5cbd-4264-9f85-8e303593cf4c
 -- title:

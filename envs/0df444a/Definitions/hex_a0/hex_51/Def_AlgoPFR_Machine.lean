@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a0.hex_51.Def_AlgoPFR_Machine
 -- name    : AlgoPFR_Machine
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:41:48.938997+00:00
 -- url     : https://prove2.me/theorems/a051e6ef-9f26-4aef-9a0a-0e4c54e3a947
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_5c.hex_17.Thm_CondBasedProd_optimal_selection_attains
 -- name    : CondBasedProd.optimal_selection_attains
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T05:33:08.380096+00:00
 -- url     : https://prove2.me/theorems/5c1712a7-67f3-4906-b2db-7e57cd16de32
 -- title:

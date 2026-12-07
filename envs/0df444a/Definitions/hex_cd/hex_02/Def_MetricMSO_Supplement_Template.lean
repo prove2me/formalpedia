@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_cd.hex_02.Def_MetricMSO_Supplement_Template
 -- name    : MetricMSO_Supplement_Template
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T01:55:03.147211+00:00
 -- url     : https://prove2.me/theorems/cd02429e-275a-4e31-a6cb-d4d6354b51f4
 -- title:

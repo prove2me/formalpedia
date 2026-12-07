@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b2.hex_15.Thm_GlobalTheory_LogDR_logAt_top_eq_canonical
 -- name    : GlobalTheory.LogDR.logAt_top_eq_canonical
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:42:45.008096+00:00
 -- url     : https://prove2.me/theorems/b2156dbd-7c2c-5918-8468-f30f50b2be6e

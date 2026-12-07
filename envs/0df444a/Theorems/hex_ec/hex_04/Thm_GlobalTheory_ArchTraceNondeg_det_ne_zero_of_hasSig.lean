@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_04.Thm_GlobalTheory_ArchTraceNondeg_det_ne_zero_of_hasSig
 -- name    : GlobalTheory.ArchTraceNondeg.det_ne_zero_of_hasSig
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:45:12.728494+00:00
 -- url     : https://prove2.me/theorems/ec04f4c3-436e-5628-8a80-04fdb14a8c02

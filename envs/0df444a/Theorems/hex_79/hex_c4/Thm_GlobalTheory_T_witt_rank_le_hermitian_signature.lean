@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_c4.Thm_GlobalTheory_T_witt_rank_le_hermitian_signature
 -- name    : GlobalTheory.T.witt_rank_le_hermitian_signature
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T00:58:27.87821+00:00
 -- url     : https://prove2.me/theorems/79c4c6e6-4e21-5c5c-8f5e-1963c33689bd

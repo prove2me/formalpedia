@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_40.hex_bc.Thm_ElimAgree_lemma_3_5
 -- name    : ElimAgree.lemma_3_5
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T07:15:48.288265+00:00
 -- url     : https://prove2.me/theorems/40bc85d4-0f3b-41bb-9fd7-72cc554f367c
 -- title:

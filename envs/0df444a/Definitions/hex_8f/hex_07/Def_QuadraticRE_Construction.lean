@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_8f.hex_07.Def_QuadraticRE_Construction
 -- name    : QuadraticRE_Construction
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T05:12:54.383093+00:00
 -- url     : https://prove2.me/theorems/8f072f31-408b-480e-a80a-16c974242b6f
 -- title:

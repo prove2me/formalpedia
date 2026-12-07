@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a9.hex_29.Def_QuantumKtSoI_Machine
 -- name    : QuantumKtSoI_Machine
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-11T08:32:52.988204+00:00
 -- url     : https://prove2.me/theorems/a9295d0d-db29-4905-9410-f8d932a4976a
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_26.hex_42.Def_RandPurIso_Completion_Supplement_chanQubit
 -- name    : RandPurIso_Completion_Supplement_chanQubit
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T05:51:36.36114+00:00
 -- url     : https://prove2.me/theorems/26420b9b-51d9-409e-ad8c-80531406a498
 -- title:

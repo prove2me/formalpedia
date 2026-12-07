@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_43.hex_5f.Thm_SubmodPerfect_lemma_5_2_minimal_attachment_triangle
 -- name    : SubmodPerfect.lemma_5_2_minimal_attachment_triangle
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T07:50:44.114467+00:00
 -- url     : https://prove2.me/theorems/435fbfc8-20d8-4bd7-bd9f-4c3d29852fc7
 -- title:

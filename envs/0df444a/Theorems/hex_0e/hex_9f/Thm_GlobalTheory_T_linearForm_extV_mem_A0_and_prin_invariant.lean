@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_9f.Thm_GlobalTheory_T_linearForm_extV_mem_A0_and_prin_invariant
 -- name    : GlobalTheory.T.linearForm_extV_mem_A0_and_prin_invariant
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T06:41:10.851725+00:00
 -- url     : https://prove2.me/theorems/0e9fdc0a-fcd3-5fcc-9bd2-8aab4d43dd97

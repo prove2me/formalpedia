@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_43.hex_24.Thm_FoundationsRL_DECLowerExamples_gaussian_bandit_dec_ge_game
 -- name    : FoundationsRL.DECLowerExamples.gaussian_bandit_dec_ge_game
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:22:09.062+00:00
 -- url     : https://prove2.me/theorems/4324267f-3c2c-4fdc-891a-c9582ae455ff
 -- title:

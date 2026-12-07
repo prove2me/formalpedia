@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5d.hex_a2.Def_NAMatchEst_Supplement_DistinctCostLE
 -- name    : NAMatchEst_Supplement_DistinctCostLE
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T07:35:52.366662+00:00
 -- url     : https://prove2.me/theorems/5da2475f-48ed-49e1-86ed-b41532cf5f16
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_76.Thm_GlobalTheory_MixedLagr_ratCoord_linear_injective
 -- name    : GlobalTheory.MixedLagr.ratCoord_linear_injective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:53:35.160486+00:00
 -- url     : https://prove2.me/theorems/947692e0-34f0-58dd-a7f4-9d2a8f7f8127

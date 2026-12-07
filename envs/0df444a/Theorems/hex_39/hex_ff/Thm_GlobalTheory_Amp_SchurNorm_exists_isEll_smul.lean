@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_ff.Thm_GlobalTheory_Amp_SchurNorm_exists_isEll_smul
 -- name    : GlobalTheory.Amp.SchurNorm.exists_isEll_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-05T23:28:52.636708+00:00
 -- url     : https://prove2.me/theorems/39ffb759-44dc-5b3b-9736-ed2de73edea3

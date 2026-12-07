@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_98.Thm_GlobalTheory_T_isIntegral_of_preserves_fullLattice
 -- name    : GlobalTheory.T.isIntegral_of_preserves_fullLattice
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:07:37.353477+00:00
 -- url     : https://prove2.me/theorems/4498a208-418a-5a4d-8b46-28e2cbf66d84

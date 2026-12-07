@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_2f.hex_36.Def_UCalibDirichlet_bregCov
 -- name    : UCalibDirichlet_bregCov
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:24:09.941503+00:00
 -- url     : https://prove2.me/theorems/2f36c211-54cd-4d41-a004-92739850b8f9
 -- title:

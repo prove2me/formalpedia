@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ef.hex_a4.Def_AvgWorstGap_InSigmaPO
 -- name    : AvgWorstGap_InSigmaPO
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T04:45:57.972338+00:00
 -- url     : https://prove2.me/theorems/efa482ca-54cd-4af3-82ce-1a3a69db5e3d
 -- title:

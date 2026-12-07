@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_18.hex_57.Thm_QuadPTFLearn_lemma_4_3
 -- name    : QuadPTFLearn.lemma_4_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T03:27:00.783275+00:00
 -- url     : https://prove2.me/theorems/1857567f-c4d9-4415-a2cf-bf1e60bdc618
 -- title:

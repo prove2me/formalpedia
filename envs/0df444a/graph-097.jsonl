@@ -5387,7 +5387,7 @@
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp06_k0147", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp05_k3475", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp05_k2838", "child": "GoldbachSieve", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.PDivGroup.TorsionTower.act_apply", "child": "GlobalTheory.DeRham.act_apply", "via": ["statement"]}
+{"parent": "GlobalTheory.PDivGroup.TorsionTower.act_apply", "child": "GlobalTheory.DeRham.act_apply", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.PDivGroup.TorsionTower.act_apply", "child": "Development_AbelianVarietyTheory_Proofs_HomogeneousIdeals_LeftEqIffLieVecSmul", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.PDivGroup.TorsionTower.act_apply", "child": "GlobalTheory.IsBicharacter.map", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.PDivGroup.TorsionTower.act_apply", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_ToBaseChangePtsBijective", "via": ["solution", "statement"]}

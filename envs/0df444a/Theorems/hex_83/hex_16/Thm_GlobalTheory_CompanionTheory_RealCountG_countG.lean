@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_16.Thm_GlobalTheory_CompanionTheory_RealCountG_countG
 -- name    : GlobalTheory.CompanionTheory.RealCountG.countG
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T05:31:21.730512+00:00
 -- url     : https://prove2.me/theorems/8316b404-4fd5-5331-bb47-943948c6e484

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_64.hex_ab.Thm_DQIShattered_usd_decoder
 -- name    : DQIShattered.usd_decoder
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T20:29:12.442569+00:00
 -- url     : https://prove2.me/theorems/64ab83e8-e8ac-4369-b9f0-ec988af9000c
 -- title:

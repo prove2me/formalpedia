@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c9.hex_27.Def_VDCyclePack_TR
 -- name    : VDCyclePack_TR
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T13:06:15.515202+00:00
 -- url     : https://prove2.me/theorems/c9278385-3d00-4733-bef8-b2b8ce806fb3
 -- title:

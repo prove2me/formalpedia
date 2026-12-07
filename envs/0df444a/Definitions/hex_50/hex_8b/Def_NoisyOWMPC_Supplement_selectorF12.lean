@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_50.hex_8b.Def_NoisyOWMPC_Supplement_selectorF12
 -- name    : NoisyOWMPC_Supplement_selectorF12
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T08:04:16.377203+00:00
 -- url     : https://prove2.me/theorems/508b58af-e297-40a5-8ba1-bfd9101eb405
 -- title:

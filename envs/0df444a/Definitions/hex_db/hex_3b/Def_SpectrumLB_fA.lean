@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_db.hex_3b.Def_SpectrumLB_fA
 -- name    : SpectrumLB_fA
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:36:27.574203+00:00
 -- url     : https://prove2.me/theorems/db3beaa8-f61f-40ca-a231-9b5d8be57c9e
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_f6.hex_30.Thm_ArbSlowFP_proposition_5_1
 -- name    : ArbSlowFP.proposition_5_1
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T20:51:43.193196+00:00
 -- url     : https://prove2.me/theorems/f6302d29-cdcd-4798-94f4-1d314bd4771d
 -- title:

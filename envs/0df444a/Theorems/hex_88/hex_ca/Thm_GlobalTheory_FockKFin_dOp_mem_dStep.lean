@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_ca.Thm_GlobalTheory_FockKFin_dOp_mem_dStep
 -- name    : GlobalTheory.FockKFin.dOp_mem_dStep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:37:55.432936+00:00
 -- url     : https://prove2.me/theorems/88cad0aa-1f77-5c2d-b01c-36746f9e653a

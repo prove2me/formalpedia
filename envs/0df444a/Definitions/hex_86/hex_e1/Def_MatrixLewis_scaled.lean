@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_86.hex_e1.Def_MatrixLewis_scaled
 -- name    : MatrixLewis_scaled
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T03:06:19.475416+00:00
 -- url     : https://prove2.me/theorems/86e15dad-050c-48e7-b7e9-fa18ba634ddc
 -- title:

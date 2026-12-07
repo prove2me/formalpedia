@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_5f.hex_ec.Thm_AccelNewtonDinkelbach_lookahead_failure_past_deltaStar
 -- name    : AccelNewtonDinkelbach.lookahead_failure_past_deltaStar
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:16:45.873526+00:00
 -- url     : https://prove2.me/theorems/5fec8cb9-6a58-404a-8715-83e034c04bfd
 -- title:

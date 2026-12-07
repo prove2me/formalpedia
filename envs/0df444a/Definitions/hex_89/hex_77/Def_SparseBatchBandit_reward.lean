@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_89.hex_77.Def_SparseBatchBandit_reward
 -- name    : SparseBatchBandit_reward
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:23:01.600049+00:00
 -- url     : https://prove2.me/theorems/897754e5-3f0b-43cc-809d-2799076fe577
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_fe.hex_cb.Thm_ContractionLemma_Supplement_theorem_7_hamiltonicity
 -- name    : ContractionLemma.Supplement.theorem_7_hamiltonicity
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T04:24:58.643234+00:00
 -- url     : https://prove2.me/theorems/fecb12fe-0c83-47ea-92c4-b7f8b02ad67e
 -- title:

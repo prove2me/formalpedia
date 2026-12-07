@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7f.hex_09.Def_AvgPHETH_acceptsAt
 -- name    : AvgPHETH_acceptsAt
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:27:02.138632+00:00
 -- url     : https://prove2.me/theorems/7f091e60-1104-4260-87d9-e74ddfc1324b
 -- title:

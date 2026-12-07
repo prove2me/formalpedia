@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_e9.Thm_GlobalTheory_PMon_exI_main
 -- name    : GlobalTheory.PMon.exI_main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:54:48.244412+00:00
 -- url     : https://prove2.me/theorems/43e92b98-5227-5a43-8af8-6d1cec30edc9

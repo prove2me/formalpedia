@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7e.hex_ac.Thm_GlobalTheory_ArchUniq_SchrLip_norm_iteratedFDeriv_cexp_affine
 -- name    : GlobalTheory.ArchUniq.SchrLip.norm_iteratedFDeriv_cexp_affine
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:22:47.787311+00:00
 -- url     : https://prove2.me/theorems/7eac0537-782a-55fc-878b-59560af4bd05

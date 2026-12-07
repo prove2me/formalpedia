@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0c.hex_5a.Def_MarketplaceScalability_Model
 -- name    : MarketplaceScalability_Model
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:49:34.793814+00:00
 -- url     : https://prove2.me/theorems/0c5a1d83-2883-408d-a9d8-242c63dfa49e
 -- title:

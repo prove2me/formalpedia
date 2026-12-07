@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_39.Thm_GlobalTheory_T_exists_orthogonal_family_residue_zeros
 -- name    : GlobalTheory.T.exists_orthogonal_family_residue_zeros
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:03:53.477793+00:00
 -- url     : https://prove2.me/theorems/5239ef49-79b9-5371-8afe-dd96c5f6dcf5

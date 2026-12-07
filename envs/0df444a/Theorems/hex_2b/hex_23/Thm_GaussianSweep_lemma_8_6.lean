@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_2b.hex_23.Thm_GaussianSweep_lemma_8_6
 -- name    : GaussianSweep.lemma_8_6
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T07:54:49.787723+00:00
 -- url     : https://prove2.me/theorems/2b235f43-f080-4f53-9c28-de3d3db291d8
 -- title:

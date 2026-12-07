@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_de.hex_f2.Def_QuarticGap_sqRespond
 -- name    : QuarticGap_sqRespond
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:42:39.059354+00:00
 -- url     : https://prove2.me/theorems/def2b0e9-1099-4f26-a935-cf595dfbf590
 -- title:

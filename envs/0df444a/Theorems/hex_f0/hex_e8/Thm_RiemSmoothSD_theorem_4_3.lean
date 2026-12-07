@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_f0.hex_e8.Thm_RiemSmoothSD_theorem_4_3
 -- name    : RiemSmoothSD.theorem_4_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:28:13.649944+00:00
 -- url     : https://prove2.me/theorems/f0e830d5-2b3e-4d88-b03e-c6d5247db4d6
 -- title:

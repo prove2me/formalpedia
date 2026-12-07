@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_58.Thm_GlobalTheory_CompanionTheory_Gunr_TraceDual_trace_mem
 -- name    : GlobalTheory.CompanionTheory.Gunr.TraceDual.trace_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:28:06.588375+00:00
 -- url     : https://prove2.me/theorems/2d58ca01-b4f3-50ba-8460-92982f12efe5

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_de.hex_6d.Thm_DRBatchBandit_cover_FPiD
 -- name    : DRBatchBandit.cover_FPiD
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:25:19.661787+00:00
 -- url     : https://prove2.me/theorems/de6d674a-b546-49cf-b877-286d47fba00a
 -- title:

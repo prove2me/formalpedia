@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_7c.Thm_GlobalTheory_DownLift_SplitGen_suppIn_of_drop
 -- name    : GlobalTheory.DownLift.SplitGen.suppIn_of_drop
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:09:14.388405+00:00
 -- url     : https://prove2.me/theorems/107c3a9a-eea2-586b-ad21-4ba4ef64bd25

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_11.hex_c7.Thm_FuchsThesis_Daroczy_eq_2_124
 -- name    : FuchsThesis.Daroczy.eq_2_124
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T15:22:25.137825+00:00
 -- url     : https://prove2.me/theorems/11c71b1d-664d-4a6d-8ca9-f91a3ac6cea8
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_6a.hex_de.Thm_StructBandit_proposition_4
 -- name    : StructBandit.proposition_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T13:35:15.842379+00:00
 -- url     : https://prove2.me/theorems/6ade5cdd-0c31-4759-9c3a-377cebc25c68
 -- title:

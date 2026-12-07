@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d6.hex_49.Def_TradeAgentNV_winProb
 -- name    : TradeAgentNV_winProb
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T10:29:32.130399+00:00
 -- url     : https://prove2.me/theorems/d649f0c1-5dd4-4f54-af47-294c43881796
 -- title:

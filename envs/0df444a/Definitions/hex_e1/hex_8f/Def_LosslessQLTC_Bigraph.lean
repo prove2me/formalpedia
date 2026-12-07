@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e1.hex_8f.Def_LosslessQLTC_Bigraph
 -- name    : LosslessQLTC_Bigraph
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:08:06.34794+00:00
 -- url     : https://prove2.me/theorems/e18fe5ca-edb6-4b08-8d77-1e641ee78bc8
 -- title:

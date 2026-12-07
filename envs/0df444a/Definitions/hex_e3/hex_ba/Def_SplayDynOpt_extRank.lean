@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e3.hex_ba.Def_SplayDynOpt_extRank
 -- name    : SplayDynOpt_extRank
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T15:56:41.506602+00:00
 -- url     : https://prove2.me/theorems/e3ba62d8-26ef-4da7-8f1f-999b5998e6dc
 -- title:

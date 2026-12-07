@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_fa.hex_d7.Def_LearnManip_GclosedReal
 -- name    : LearnManip_GclosedReal
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:01:15.364986+00:00
 -- url     : https://prove2.me/theorems/fad778c4-98ab-4458-82ed-baafd9867464
 -- title:

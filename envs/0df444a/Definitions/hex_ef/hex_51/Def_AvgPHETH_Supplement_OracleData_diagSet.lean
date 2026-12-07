@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ef.hex_51.Def_AvgPHETH_Supplement_OracleData_diagSet
 -- name    : AvgPHETH_Supplement_OracleData_diagSet
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-22T04:48:12.638333+00:00
 -- url     : https://prove2.me/theorems/ef5161df-b1ec-4d80-9958-95b354713a23
 -- title:

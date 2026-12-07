@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_25.Thm_GlobalTheory_CompanionTheory_NormCongr_mem_norms_of_congr_equiv
 -- name    : GlobalTheory.CompanionTheory.NormCongr.mem_norms_of_congr_equiv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-05T22:29:33.962933+00:00
 -- url     : https://prove2.me/theorems/3a25b537-e591-5389-9592-d161fb0ee36f

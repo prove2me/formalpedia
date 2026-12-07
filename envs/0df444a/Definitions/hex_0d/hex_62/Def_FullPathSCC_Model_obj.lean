@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0d.hex_62.Def_FullPathSCC_Model_obj
 -- name    : FullPathSCC_Model_obj
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:22:28.1001+00:00
 -- url     : https://prove2.me/theorems/0d6255c0-fe49-447c-b429-71c80d193de4
 -- title:

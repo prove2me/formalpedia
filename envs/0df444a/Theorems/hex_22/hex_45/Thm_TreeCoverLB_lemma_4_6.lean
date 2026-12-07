@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_22.hex_45.Thm_TreeCoverLB_lemma_4_6
 -- name    : TreeCoverLB.lemma_4_6
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:24:59.799544+00:00
 -- url     : https://prove2.me/theorems/22455269-af56-47f6-905d-43f53734fa84
 -- title:

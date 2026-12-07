@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_d0.Thm_GlobalTheory_T_majorant_stabilizer_iwasawa_line
 -- name    : GlobalTheory.T.majorant_stabilizer_iwasawa_line
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T04:32:13.909956+00:00
 -- url     : https://prove2.me/theorems/d0d0f4a5-edad-5142-b4e4-352ddf387c50

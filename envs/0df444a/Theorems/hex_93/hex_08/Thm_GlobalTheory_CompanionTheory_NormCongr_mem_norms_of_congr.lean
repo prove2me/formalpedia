@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_08.Thm_GlobalTheory_CompanionTheory_NormCongr_mem_norms_of_congr
 -- name    : GlobalTheory.CompanionTheory.NormCongr.mem_norms_of_congr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-05T22:29:51.25372+00:00
 -- url     : https://prove2.me/theorems/9308d5ad-1aec-5d73-b162-d513bd97bbe1

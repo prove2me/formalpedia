@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_47.hex_cf.Thm_CircTrichotomy_fact_A_5
 -- name    : CircTrichotomy.fact_A_5
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T22:00:26.655521+00:00
 -- url     : https://prove2.me/theorems/47cf9c45-1b62-4c47-b23d-a36a6f3e342b
 -- title:

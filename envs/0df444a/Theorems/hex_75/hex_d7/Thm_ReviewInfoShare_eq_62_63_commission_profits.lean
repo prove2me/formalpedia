@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_75.hex_d7.Thm_ReviewInfoShare_eq_62_63_commission_profits
 -- name    : ReviewInfoShare.eq_62_63_commission_profits
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T05:40:39.511056+00:00
 -- url     : https://prove2.me/theorems/75d79a55-9cb3-4eb3-ae79-c790e027c377
 -- title:

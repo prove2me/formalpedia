@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ca.hex_a8.Def_CondBasedProd_Policy
 -- name    : CondBasedProd_Policy
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T05:30:52.181321+00:00
 -- url     : https://prove2.me/theorems/caa8f12d-4e47-4885-9361-6b52e8685c28
 -- title:

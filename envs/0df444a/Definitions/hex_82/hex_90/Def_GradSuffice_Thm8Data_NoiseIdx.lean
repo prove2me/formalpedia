@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_82.hex_90.Def_GradSuffice_Thm8Data_NoiseIdx
 -- name    : GradSuffice_Thm8Data_NoiseIdx
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:20:32.803701+00:00
 -- url     : https://prove2.me/theorems/82904825-a8ed-4c77-bf46-9404a45d5e1f
 -- title:

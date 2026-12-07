@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_94.hex_1d.Def_LightTailBandit_IsSERun
 -- name    : LightTailBandit_IsSERun
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:24:05.473551+00:00
 -- url     : https://prove2.me/theorems/941dd6ea-6dcf-43c2-b3bb-fca16d41aeb5
 -- title:

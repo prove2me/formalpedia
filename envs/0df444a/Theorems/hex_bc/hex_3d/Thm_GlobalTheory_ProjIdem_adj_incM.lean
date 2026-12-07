@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_3d.Thm_GlobalTheory_ProjIdem_adj_incM
 -- name    : GlobalTheory.ProjIdem.adj_incM
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:50:44.485186+00:00
 -- url     : https://prove2.me/theorems/bc3d5518-95e3-5785-9415-8c9a22332996

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c4.hex_4e.Def_AGProxGap_Supplement_GSTower
 -- name    : AGProxGap_Supplement_GSTower
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T08:15:53.481909+00:00
 -- url     : https://prove2.me/theorems/c44efa4d-4de7-47fa-8376-919585d2dc17
 -- title:

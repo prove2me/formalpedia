@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_87.hex_83.Def_FowlerLSQC_Steane_bitString
 -- name    : FowlerLSQC_Steane_bitString
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:36:09.664119+00:00
 -- url     : https://prove2.me/theorems/87835490-753c-4007-944e-f5da67001bd6
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_eb.hex_e3.Def_SybilClinch_demandX
 -- name    : SybilClinch_demandX
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:42:01.330537+00:00
 -- url     : https://prove2.me/theorems/ebe352b1-fe88-43f3-bcc3-96be064ab5b9
 -- title:

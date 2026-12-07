@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2b.hex_df.Thm_GlobalTheory_CoordinateEmbeddingMaps_norm_le_one_of_mem
 -- name    : GlobalTheory.CoordinateEmbeddingMaps.norm_le_one_of_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:33:28.357175+00:00
 -- url     : https://prove2.me/theorems/2bdfd7e8-555e-5a9a-b398-d61bd3464a0d

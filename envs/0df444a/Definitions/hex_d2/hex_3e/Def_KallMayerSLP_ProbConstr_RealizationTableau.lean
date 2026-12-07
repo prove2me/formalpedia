@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d2.hex_3e.Def_KallMayerSLP_ProbConstr_RealizationTableau
 -- name    : KallMayerSLP_ProbConstr_RealizationTableau
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:09:24.617716+00:00
 -- url     : https://prove2.me/theorems/d23eefb6-2ca8-4f61-8970-0de47c41eb17
 -- title:

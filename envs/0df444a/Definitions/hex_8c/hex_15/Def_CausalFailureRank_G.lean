@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_8c.hex_15.Def_CausalFailureRank_G
 -- name    : CausalFailureRank_G
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T11:14:13.37939+00:00
 -- url     : https://prove2.me/theorems/8c159184-66c5-40fa-8e66-f4bdbe5d4b6e
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ac.hex_70.Def_EllipsoidFitting_perturbR
 -- name    : EllipsoidFitting_perturbR
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:42:10.61885+00:00
 -- url     : https://prove2.me/theorems/ac707fc9-c964-4c56-a754-fac42e5e52cb
 -- title:

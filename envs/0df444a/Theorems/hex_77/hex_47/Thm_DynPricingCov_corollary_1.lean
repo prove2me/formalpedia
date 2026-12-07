@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_77.hex_47.Thm_DynPricingCov_corollary_1
 -- name    : DynPricingCov.corollary_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T14:04:29.561965+00:00
 -- url     : https://prove2.me/theorems/7747ea27-96e8-4e75-b8a2-167f9912897f
 -- title:

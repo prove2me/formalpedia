@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_b9.hex_f9.Thm_AggCG_Supplement_theorem_N_3
 -- name    : AggCG.Supplement.theorem_N_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T23:37:39.333876+00:00
 -- url     : https://prove2.me/theorems/b9f9f039-135f-496f-9186-32b773d8724a
 -- title:

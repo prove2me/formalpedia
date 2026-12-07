@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_bd.hex_04.Thm_MaskedLinx_corollary_3_7_finite_optimal_scaling
 -- name    : MaskedLinx.corollary_3_7_finite_optimal_scaling
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:42:04.497813+00:00
 -- url     : https://prove2.me/theorems/bd045205-8146-4c19-b4fa-a3fa657a1950
 -- title:

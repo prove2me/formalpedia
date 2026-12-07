@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_64.hex_5a.Def_LIPAlgorithm_Supplement_budgetQ
 -- name    : LIPAlgorithm_Supplement_budgetQ
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T18:54:09.15708+00:00
 -- url     : https://prove2.me/theorems/645a295d-3852-41b1-8250-eb974cdee79e
 -- title:

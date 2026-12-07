@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_a8.Thm_GlobalTheory_ThK_Dbl_polRank
 -- name    : GlobalTheory.ThK.Dbl.polRank
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T04:39:32.860113+00:00
 -- url     : https://prove2.me/theorems/1ba8fd20-994f-5917-82fa-8c94cb18301b

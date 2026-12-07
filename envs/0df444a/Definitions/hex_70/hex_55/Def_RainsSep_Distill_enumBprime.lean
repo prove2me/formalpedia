@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_70.hex_55.Def_RainsSep_Distill_enumBprime
 -- name    : RainsSep_Distill_enumBprime
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T15:58:07.846885+00:00
 -- url     : https://prove2.me/theorems/70554c30-180b-4919-8f59-7990b8e5ec85
 -- title:

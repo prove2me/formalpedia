@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_d2.Thm_PositivityTheory_Rg_BcB_CG_mult_exists_lg
 -- name    : PositivityTheory.Rg.BcB.CG.mult_exists_lg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:00:17.167575+00:00
 -- url     : https://prove2.me/theorems/57d2ee5b-1111-540a-96a2-315785cb8a31

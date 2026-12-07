@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_ca.Thm_P2M_GlobalTheory_T_exists_hasNonzeroSec_pow_of_ample_sub_ample__7ec0a70b0165
 -- name    : P2M_GlobalTheory_T_exists_hasNonzeroSec_pow_of_ample_sub_ample__7ec0a70b0165
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:26:09.50955+00:00
 -- url     : https://prove2.me/theorems/2ecaaf88-b44e-56f4-a630-cac31a4bb6e8

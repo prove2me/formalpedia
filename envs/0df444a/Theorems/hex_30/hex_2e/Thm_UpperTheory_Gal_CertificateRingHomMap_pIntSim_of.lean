@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_2e.Thm_UpperTheory_Gal_CertificateRingHomMap_pIntSim_of
 -- name    : UpperTheory.Gal.CertificateRingHomMap.pIntSim_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:46:21.614341+00:00
 -- url     : https://prove2.me/theorems/302e883d-e68b-5ce3-8a71-661d5dd46320

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_6f.Thm_GlobalTheory_Mem_LiftFin_Compat_add
 -- name    : GlobalTheory.Mem.LiftFin.Compat.add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-05T22:41:25.986384+00:00
 -- url     : https://prove2.me/theorems/bf6fc86c-dd9b-53e2-bfb9-f0655c2a4ef6

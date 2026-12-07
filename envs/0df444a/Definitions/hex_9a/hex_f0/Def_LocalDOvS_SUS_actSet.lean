@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9a.hex_f0.Def_LocalDOvS_SUS_actSet
 -- name    : LocalDOvS_SUS_actSet
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:24:47.77698+00:00
 -- url     : https://prove2.me/theorems/9af0e1a9-6de6-495d-9584-363095e140cd
 -- title:

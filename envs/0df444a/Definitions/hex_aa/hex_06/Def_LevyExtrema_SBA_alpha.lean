@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_aa.hex_06.Def_LevyExtrema_SBA_alpha
 -- name    : LevyExtrema_SBA_alpha
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:42:44.256068+00:00
 -- url     : https://prove2.me/theorems/aa0665e9-25b2-4d27-92c1-1a4aae1bb2e3
 -- title:

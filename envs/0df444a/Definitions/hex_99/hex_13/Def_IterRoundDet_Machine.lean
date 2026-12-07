@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_99.hex_13.Def_IterRoundDet_Machine
 -- name    : IterRoundDet_Machine
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T15:52:45.64261+00:00
 -- url     : https://prove2.me/theorems/99131a9d-0b9f-4b12-88f0-e75d63f8d317
 -- title:

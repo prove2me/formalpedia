@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_34.hex_d8.Def_WHMultiplicativity_maxOutputNorm
 -- name    : WHMultiplicativity_maxOutputNorm
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T15:24:31.227527+00:00
 -- url     : https://prove2.me/theorems/34d8945a-bf77-44e0-b79a-148b1e1e6335
 -- title:

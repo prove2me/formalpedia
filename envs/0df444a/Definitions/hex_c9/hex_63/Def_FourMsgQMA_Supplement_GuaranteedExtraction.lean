@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c9.hex_63.Def_FourMsgQMA_Supplement_GuaranteedExtraction
 -- name    : FourMsgQMA_Supplement_GuaranteedExtraction
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T05:21:30.372207+00:00
 -- url     : https://prove2.me/theorems/c96326e2-6868-4628-a721-d0d46951df34
 -- title:

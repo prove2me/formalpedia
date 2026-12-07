@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a8.hex_98.Def_PerfCorrMSQ_NaturalFiltration
 -- name    : PerfCorrMSQ_NaturalFiltration
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:37:48.980522+00:00
 -- url     : https://prove2.me/theorems/a8984908-7cf8-442c-b693-76252cae79d9
 -- title:

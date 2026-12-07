@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_03.hex_be.Def_SpatialSorting_D
 -- name    : SpatialSorting_D
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:39:33.737258+00:00
 -- url     : https://prove2.me/theorems/03be4127-5e49-4e6e-9224-abbd8dcef1d3
 -- title:

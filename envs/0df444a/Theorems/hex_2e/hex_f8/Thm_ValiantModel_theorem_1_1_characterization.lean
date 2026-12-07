@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_2e.hex_f8.Thm_ValiantModel_theorem_1_1_characterization
 -- name    : ValiantModel.theorem_1_1_characterization
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T06:39:33.197138+00:00
 -- url     : https://prove2.me/theorems/2ef8075c-a139-4bb6-96d6-16d1e9466998
 -- title:

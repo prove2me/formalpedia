@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_68.hex_1d.Def_LindbladStructLearn_IsLindbladParams
 -- name    : LindbladStructLearn_IsLindbladParams
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T21:47:08.495777+00:00
 -- url     : https://prove2.me/theorems/681dd978-ef8a-4492-8440-23648cb76223
 -- title:

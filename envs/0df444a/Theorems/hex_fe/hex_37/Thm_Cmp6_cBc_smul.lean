@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_37.Thm_Cmp6_cBc_smul
 -- name    : Cmp6.cBc_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T04:39:04.322343+00:00
 -- url     : https://prove2.me/theorems/fe3722da-5670-5c58-8d92-cee3fdfeeb24

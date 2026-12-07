@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_b3.hex_33.Thm_GibbsCongestion_relaxed_logit_mixing
 -- name    : GibbsCongestion.relaxed_logit_mixing
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T12:04:35.990014+00:00
 -- url     : https://prove2.me/theorems/b3338bb9-1c93-463f-9002-fecab0178047
 -- title:

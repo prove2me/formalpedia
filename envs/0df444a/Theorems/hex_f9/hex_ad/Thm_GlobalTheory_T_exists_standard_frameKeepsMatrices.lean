@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_ad.Thm_GlobalTheory_T_exists_standard_frameKeepsMatrices
 -- name    : GlobalTheory.T.exists_standard_frameKeepsMatrices
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T06:58:42.501655+00:00
 -- url     : https://prove2.me/theorems/f9ada3fa-491a-5b09-8d9f-edfcfb313a5f

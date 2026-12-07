@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_b3.Thm_GlobalTheory_T_ladicCharacter_restrict_cmField_eq_cyclotomicPow
 -- name    : GlobalTheory.T.ladicCharacter_restrict_cmField_eq_cyclotomicPow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-05T19:10:55.439061+00:00
 -- url     : https://prove2.me/theorems/18b3ab62-81c7-5996-9e5c-a6d75cf36d4f

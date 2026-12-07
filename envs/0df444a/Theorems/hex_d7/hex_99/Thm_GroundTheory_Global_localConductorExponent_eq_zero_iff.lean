@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_99.Thm_GroundTheory_Global_localConductorExponent_eq_zero_iff
 -- name    : GroundTheory.Global.localConductorExponent_eq_zero_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T07:47:41.47536+00:00
 -- url     : https://prove2.me/theorems/d79974dd-7fdd-5880-ab50-47363073467c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_31.Thm_GlobalTheory_RationalFrame_frame_linearIndependent
 -- name    : GlobalTheory.RationalFrame.frame_linearIndependent
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:52:58.227375+00:00
 -- url     : https://prove2.me/theorems/8b31254a-0b21-59f5-877f-a53af815f3b3

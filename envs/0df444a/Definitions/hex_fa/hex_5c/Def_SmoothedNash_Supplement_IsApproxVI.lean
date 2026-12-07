@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_fa.hex_5c.Def_SmoothedNash_Supplement_IsApproxVI
 -- name    : SmoothedNash_Supplement_IsApproxVI
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T22:57:40.950202+00:00
 -- url     : https://prove2.me/theorems/fa5c2b69-4743-4d3a-bab7-e8b29281d524
 -- title:

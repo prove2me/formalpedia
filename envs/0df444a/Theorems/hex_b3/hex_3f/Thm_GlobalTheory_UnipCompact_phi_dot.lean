@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_3f.Thm_GlobalTheory_UnipCompact_phi_dot
 -- name    : GlobalTheory.UnipCompact.phi_dot
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:22:46.467942+00:00
 -- url     : https://prove2.me/theorems/b33f8abb-1a59-5bb7-8d64-6140c4b93374

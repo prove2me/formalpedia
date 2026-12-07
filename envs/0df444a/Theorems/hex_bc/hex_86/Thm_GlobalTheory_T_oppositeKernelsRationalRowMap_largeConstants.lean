@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_86.Thm_GlobalTheory_T_oppositeKernelsRationalRowMap_largeConstants
 -- name    : GlobalTheory.T.oppositeKernelsRationalRowMap_largeConstants
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:22:04.993539+00:00
 -- url     : https://prove2.me/theorems/bc86db15-00da-5dbf-ab06-63f731166d9d

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5a.hex_9b.Def_AcceptSubcube_Supplement_CompleteSigned
 -- name    : AcceptSubcube_Supplement_CompleteSigned
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T01:48:39.486693+00:00
 -- url     : https://prove2.me/theorems/5a9b32d4-459c-4fdb-af03-06df473761fe
 -- title:

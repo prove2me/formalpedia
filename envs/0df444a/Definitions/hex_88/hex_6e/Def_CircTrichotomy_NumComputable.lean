@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_88.hex_6e.Def_CircTrichotomy_NumComputable
 -- name    : CircTrichotomy_NumComputable
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:58:46.79031+00:00
 -- url     : https://prove2.me/theorems/886e9a0a-9c31-43b2-a6f8-9776cb0e44f5
 -- title:

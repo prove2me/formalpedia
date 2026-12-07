@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e5.hex_f2.Def_StreamSubmod_optVal
 -- name    : StreamSubmod_optVal
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:25:13.178762+00:00
 -- url     : https://prove2.me/theorems/e5f221f1-0272-44ba-9cc1-a5b8874fb5fe
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_38.hex_f0.Thm_BddExp3SUM_eq_8_to_10
 -- name    : BddExp3SUM.eq_8_to_10
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:59:59.789641+00:00
 -- url     : https://prove2.me/theorems/38f08d3d-cb27-4762-a795-4e6152c5f16a
 -- title:

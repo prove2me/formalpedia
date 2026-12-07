@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_d0.hex_e8.Thm_DecDepSO_lemma_7_1
 -- name    : DecDepSO.lemma_7_1
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:16:45.632106+00:00
 -- url     : https://prove2.me/theorems/d0e84b1a-2183-4820-af81-11110a0c380e
 -- title:

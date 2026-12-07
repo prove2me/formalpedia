@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_58.Thm_GlobalTheory_CuspIntertwiner_exists_of_isMultMap
 -- name    : GlobalTheory.CuspIntertwiner.exists_of_isMultMap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T03:56:40.690498+00:00
 -- url     : https://prove2.me/theorems/9258c847-419e-5d81-bd8f-6253b30b7803

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_74.hex_e0.Def_IncrementalER_scCond
 -- name    : IncrementalER_scCond
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T17:06:40.367202+00:00
 -- url     : https://prove2.me/theorems/74e0cbbf-30ed-4d4c-8074-d731e51c90c6
 -- title:

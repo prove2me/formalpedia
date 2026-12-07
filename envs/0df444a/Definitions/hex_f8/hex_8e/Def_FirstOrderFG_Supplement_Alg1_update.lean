@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f8.hex_8e.Def_FirstOrderFG_Supplement_Alg1_update
 -- name    : FirstOrderFG_Supplement_Alg1_update
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-17T03:38:41.681508+00:00
 -- url     : https://prove2.me/theorems/f88ea566-a026-4d76-bb1c-bfcb2d3b0403
 -- title:

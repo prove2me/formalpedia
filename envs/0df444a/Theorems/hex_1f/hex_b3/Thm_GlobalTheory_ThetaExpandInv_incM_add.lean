@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_b3.Thm_GlobalTheory_ThetaExpandInv_incM_add
 -- name    : GlobalTheory.ThetaExpandInv.incM_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:17:07.298579+00:00
 -- url     : https://prove2.me/theorems/1fb39c35-6def-5647-a678-748e9f3695e5

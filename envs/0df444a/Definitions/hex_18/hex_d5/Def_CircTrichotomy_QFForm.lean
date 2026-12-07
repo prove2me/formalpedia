@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_18.hex_d5.Def_CircTrichotomy_QFForm
 -- name    : CircTrichotomy_QFForm
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:58:07.773205+00:00
 -- url     : https://prove2.me/theorems/18d5132f-c586-45bf-bb2d-ad8d808eb57d
 -- title:

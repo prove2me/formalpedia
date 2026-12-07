@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_b1.Thm_P2M_GlobalTheory_T_inertia_conj_mem_smul__f411dae78c6f
 -- name    : P2M_GlobalTheory_T_inertia_conj_mem_smul__f411dae78c6f
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:36:08.840604+00:00
 -- url     : https://prove2.me/theorems/42b13cf0-309b-53ff-b7d5-5cc0e20948ff

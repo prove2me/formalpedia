@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_4a.hex_9c.Thm_TensorAHPE_bound_after_3_18
 -- name    : TensorAHPE.bound_after_3_18
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:28:21.779317+00:00
 -- url     : https://prove2.me/theorems/4a9c5ab0-d220-4add-838d-a313bf732ed2
 -- title:

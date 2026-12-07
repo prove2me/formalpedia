@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5e.hex_48.Def_WassChanceCvx_unsafeDist
 -- name    : WassChanceCvx_unsafeDist
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T08:25:42.717348+00:00
 -- url     : https://prove2.me/theorems/5e4813e6-bb49-491d-9b56-121e3349cb28
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_84.hex_44.Thm_OptQJunta_lemma_3_28
 -- name    : OptQJunta.lemma_3_28
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T20:20:32.729992+00:00
 -- url     : https://prove2.me/theorems/8444d7e9-29db-4604-9d1e-216edf35b5de
 -- title:

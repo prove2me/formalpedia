@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_09.Thm_PositivityTheory_Rg_Sw_Glob_GaussH_chN_mul_gZf
 -- name    : PositivityTheory.Rg.Sw.Glob.GaussH.chN_mul_gZf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:32:32.077638+00:00
 -- url     : https://prove2.me/theorems/0e093b3e-9f10-5cfb-8f15-186c22dfe4ac

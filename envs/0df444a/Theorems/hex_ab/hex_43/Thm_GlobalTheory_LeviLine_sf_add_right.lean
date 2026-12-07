@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_43.Thm_GlobalTheory_LeviLine_sf_add_right
 -- name    : GlobalTheory.LeviLine.sf_add_right
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:42:45.697795+00:00
 -- url     : https://prove2.me/theorems/ab432de6-1248-5b81-a7b3-852fa75a6e1b

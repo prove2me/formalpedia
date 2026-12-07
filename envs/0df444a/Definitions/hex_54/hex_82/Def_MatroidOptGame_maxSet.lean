@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_54.hex_82.Def_MatroidOptGame_maxSet
 -- name    : MatroidOptGame_maxSet
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T12:49:46.940439+00:00
 -- url     : https://prove2.me/theorems/54822b96-c942-41cb-8ab0-ebced2180cd6
 -- title:

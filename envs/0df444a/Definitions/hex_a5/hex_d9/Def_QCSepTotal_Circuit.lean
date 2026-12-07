@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a5.hex_d9.Def_QCSepTotal_Circuit
 -- name    : QCSepTotal_Circuit
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T08:29:29.912439+00:00
 -- url     : https://prove2.me/theorems/a5d96054-1d5e-4250-8be9-1b75c12a23f2
 -- title:

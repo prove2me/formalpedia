@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_8c.hex_f1.Thm_GraphonCheeger_Supplement_theorem_3_14
 -- name    : GraphonCheeger.Supplement.theorem_3_14
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T08:26:44.012971+00:00
 -- url     : https://prove2.me/theorems/8cf1f00c-0441-44ad-8169-457961842c07
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_9b.Thm_PositivityTheory_Rg_BcB_CG_GelP_mult_left_equivariant
 -- name    : PositivityTheory.Rg.BcB.CG.GelP.mult_left_equivariant
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:51:21.530943+00:00
 -- url     : https://prove2.me/theorems/5e9b39c9-e6e9-52f0-a93a-573b01b22834

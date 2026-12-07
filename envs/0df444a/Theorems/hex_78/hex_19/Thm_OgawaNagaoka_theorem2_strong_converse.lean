@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_78.hex_19.Thm_OgawaNagaoka_theorem2_strong_converse
 -- name    : OgawaNagaoka.theorem2_strong_converse
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T15:24:19.877983+00:00
 -- url     : https://prove2.me/theorems/7819092a-82dc-41f5-af0b-d72bbcfbf056
 -- title:

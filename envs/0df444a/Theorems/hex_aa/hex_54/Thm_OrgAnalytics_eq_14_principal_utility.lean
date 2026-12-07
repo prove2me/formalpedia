@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_aa.hex_54.Thm_OrgAnalytics_eq_14_principal_utility
 -- name    : OrgAnalytics.eq_14_principal_utility
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:09:29.213+00:00
 -- url     : https://prove2.me/theorems/aa540e1e-f59b-4688-9155-c05368b05e0f
 -- title:

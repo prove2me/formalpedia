@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_36.hex_2c.Def_FourMsgQMA_Supplement_CircuitPolicyArg
 -- name    : FourMsgQMA_Supplement_CircuitPolicyArg
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T05:27:01.134077+00:00
 -- url     : https://prove2.me/theorems/362c595b-4692-400a-8db8-e7edb97f383d
 -- title:

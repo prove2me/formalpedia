@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_fb.hex_e1.Def_GuhaBroadcast_charlieCodeword
 -- name    : GuhaBroadcast_charlieCodeword
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T15:24:41.20577+00:00
 -- url     : https://prove2.me/theorems/fbe1ffaf-b456-49c6-a211-e81b0fec203a
 -- title:

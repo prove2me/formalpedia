@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_49.hex_fd.Def_OnlineDiscUniv_Ralpha
 -- name    : OnlineDiscUniv_Ralpha
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T23:14:11.24944+00:00
 -- url     : https://prove2.me/theorems/49fd3104-c444-4027-81a1-eb99732548f5
 -- title:

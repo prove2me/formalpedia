@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e3.hex_8c.Def_ReplParity_Supplement_genEncoding
 -- name    : ReplParity_Supplement_genEncoding
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T14:56:34.419017+00:00
 -- url     : https://prove2.me/theorems/e38c2dbe-6bef-4d0f-881c-6d31f78da4dc
 -- title:

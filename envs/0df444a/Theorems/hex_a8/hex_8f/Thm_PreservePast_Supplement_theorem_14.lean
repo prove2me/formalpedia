@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_a8.hex_8f.Thm_PreservePast_Supplement_theorem_14
 -- name    : PreservePast.Supplement.theorem_14
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-22T04:38:31.315048+00:00
 -- url     : https://prove2.me/theorems/a88f7e6b-83df-451a-9370-f73bed7f75b2
 -- title:

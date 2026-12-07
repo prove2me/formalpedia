@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_3d.Thm_GlobalTheory_T_conj_mem_principalCongruenceSubgroup_iff
 -- name    : GlobalTheory.T.conj_mem_principalCongruenceSubgroup_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:03:52.666792+00:00
 -- url     : https://prove2.me/theorems/dd3d90b4-03ec-56a9-b879-2fadd86aff71

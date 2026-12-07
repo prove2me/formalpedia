@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_25.hex_ce.Thm_GradSuffice_theorem_8
 -- name    : GradSuffice.theorem_8
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:22:07.239014+00:00
 -- url     : https://prove2.me/theorems/25ce9228-99ab-41be-a231-d9d44c76f60b
 -- title:

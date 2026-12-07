@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d1.hex_bd.Def_RankRobustAssort_Mset
 -- name    : RankRobustAssort_Mset
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:25:52.520083+00:00
 -- url     : https://prove2.me/theorems/d1bd78a7-065d-495d-aa42-29a06df00682
 -- title:

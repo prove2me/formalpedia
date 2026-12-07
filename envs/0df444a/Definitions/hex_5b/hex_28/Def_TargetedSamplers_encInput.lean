@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5b.hex_28.Def_TargetedSamplers_encInput
 -- name    : TargetedSamplers_encInput
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T04:03:54.78142+00:00
 -- url     : https://prove2.me/theorems/5b28b4f2-2bd4-4de5-bc57-5a9ac0d9e7cc
 -- title:

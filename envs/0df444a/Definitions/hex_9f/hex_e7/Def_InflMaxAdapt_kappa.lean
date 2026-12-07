@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9f.hex_e7.Def_InflMaxAdapt_kappa
 -- name    : InflMaxAdapt_kappa
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T16:34:16.129299+00:00
 -- url     : https://prove2.me/theorems/9fe75605-4ec6-4da9-9b2c-d5efe821ebe8
 -- title:

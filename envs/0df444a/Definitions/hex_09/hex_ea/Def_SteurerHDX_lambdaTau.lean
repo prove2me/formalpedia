@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_09.hex_ea.Def_SteurerHDX_lambdaTau
 -- name    : SteurerHDX_lambdaTau
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T11:33:08.833648+00:00
 -- url     : https://prove2.me/theorems/09eaab7e-053b-4bb4-95ea-62a5664ec8ef
 -- title:

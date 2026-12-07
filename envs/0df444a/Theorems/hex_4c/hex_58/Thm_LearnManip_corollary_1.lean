@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_4c.hex_58.Thm_LearnManip_corollary_1
 -- name    : LearnManip.corollary_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T18:58:50.542835+00:00
 -- url     : https://prove2.me/theorems/4c58ffb2-413a-46c2-ad42-62a8ceb39eea
 -- title:

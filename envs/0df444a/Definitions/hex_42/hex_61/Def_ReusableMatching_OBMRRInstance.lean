@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_42.hex_61.Def_ReusableMatching_OBMRRInstance
 -- name    : ReusableMatching_OBMRRInstance
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T05:29:46.75988+00:00
 -- url     : https://prove2.me/theorems/42617c26-7b1f-4a9d-b2d1-f8abce58fef2
 -- title:

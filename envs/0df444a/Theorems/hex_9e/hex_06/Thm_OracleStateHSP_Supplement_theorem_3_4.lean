@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_9e.hex_06.Thm_OracleStateHSP_Supplement_theorem_3_4
 -- name    : OracleStateHSP.Supplement.theorem_3_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T09:13:11.902297+00:00
 -- url     : https://prove2.me/theorems/9e065d40-1947-4be2-9438-b511a48e7ab8
 -- title:

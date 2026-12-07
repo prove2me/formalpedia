@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d5.hex_ca.Def_QuantumKtSoI_Supplement_bud
 -- name    : QuantumKtSoI_Supplement_bud
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-22T04:29:34.690977+00:00
 -- url     : https://prove2.me/theorems/d5ca82c1-21c3-485e-b548-b3016fa25b7d
 -- title:

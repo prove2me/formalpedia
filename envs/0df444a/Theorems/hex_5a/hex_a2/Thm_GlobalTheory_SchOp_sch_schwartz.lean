@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_a2.Thm_GlobalTheory_SchOp_sch_schwartz
 -- name    : GlobalTheory.SchOp.sch_schwartz
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:14:36.366241+00:00
 -- url     : https://prove2.me/theorems/5aa29f42-f99c-50eb-ba0a-7a42593be15d

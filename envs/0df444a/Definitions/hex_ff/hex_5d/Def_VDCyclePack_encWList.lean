@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ff.hex_5d.Def_VDCyclePack_encWList
 -- name    : VDCyclePack_encWList
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T13:08:01.116833+00:00
 -- url     : https://prove2.me/theorems/ff5d2dd5-c0c2-4b67-a5f9-d8a608419efe
 -- title:

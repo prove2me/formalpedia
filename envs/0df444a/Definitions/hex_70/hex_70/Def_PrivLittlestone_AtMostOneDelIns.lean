@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_70.hex_70.Def_PrivLittlestone_AtMostOneDelIns
 -- name    : PrivLittlestone_AtMostOneDelIns
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T03:23:00.460018+00:00
 -- url     : https://prove2.me/theorems/70707f87-72fd-4ce2-88d5-02f81557cd18
 -- title:

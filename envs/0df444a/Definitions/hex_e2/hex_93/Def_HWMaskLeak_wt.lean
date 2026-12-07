@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e2.hex_93.Def_HWMaskLeak_wt
 -- name    : HWMaskLeak_wt
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:29:33.591837+00:00
 -- url     : https://prove2.me/theorems/e293e199-53b0-43b2-ae0e-027fcdc96f97
 -- title:

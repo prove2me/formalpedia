@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_fd.hex_0e.Thm_AggStatePG_segment_argmax
 -- name    : AggStatePG.segment_argmax
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T12:44:43.758979+00:00
 -- url     : https://prove2.me/theorems/fd0e007e-9787-4c36-836a-0c0d060f968d
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_2d.hex_85.Thm_MFCLearn_lemma_2_1
 -- name    : MFCLearn.lemma_2_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:45:06.207048+00:00
 -- url     : https://prove2.me/theorems/2d855f9a-75f2-4dae-bcf9-ce8af2263f1f
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_d1.Thm_GlobalTheory_cocycle_of_st_coboundary
 -- name    : GlobalTheory.cocycle_of_st_coboundary
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:23:42.100582+00:00
 -- url     : https://prove2.me/theorems/31d18d2c-a4e2-56b6-9ce3-dbdcadf3e5d8

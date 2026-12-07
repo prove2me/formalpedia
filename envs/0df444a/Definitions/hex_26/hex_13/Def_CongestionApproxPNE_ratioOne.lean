@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_26.hex_13.Def_CongestionApproxPNE_ratioOne
 -- name    : CongestionApproxPNE_ratioOne
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:15:40.814019+00:00
 -- url     : https://prove2.me/theorems/2613046b-7d00-4294-b0a3-8db2aa590915
 -- title:

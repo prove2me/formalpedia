@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_70.hex_4e.Def_PlanarDFVSKernel_dist
 -- name    : PlanarDFVSKernel_dist
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:35:02.581234+00:00
 -- url     : https://prove2.me/theorems/704eee5f-a25e-475a-89a6-53892fc73cf2
 -- title:

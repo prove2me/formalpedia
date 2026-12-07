@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_6d.hex_1a.Def_SybilClinch_Run_preExit
 -- name    : SybilClinch_Run_preExit
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:40:23.646322+00:00
 -- url     : https://prove2.me/theorems/6d1a5725-b58b-4a8b-aee1-a9cb4604a05b
 -- title:

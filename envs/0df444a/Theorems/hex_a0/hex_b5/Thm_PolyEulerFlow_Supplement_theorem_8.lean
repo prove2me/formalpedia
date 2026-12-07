@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_a0.hex_b5.Thm_PolyEulerFlow_Supplement_theorem_8
 -- name    : PolyEulerFlow.Supplement.theorem_8
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T01:07:28.316994+00:00
 -- url     : https://prove2.me/theorems/a0b5776a-a9a7-4e65-bbf0-f3ff5b21cdf5
 -- title:

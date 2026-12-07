@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_43.hex_24.Thm_OptimalSignalEnsembles_donald_identity
 -- name    : OptimalSignalEnsembles.donald_identity
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T03:18:41.688745+00:00
 -- url     : https://prove2.me/theorems/43241c7e-81ed-4e66-8e9a-0ddc71271277
 -- title:

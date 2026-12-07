@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c3.hex_17.Def_AvgValueAlloc_kappa
 -- name    : AvgValueAlloc_kappa
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T11:36:22.411385+00:00
 -- url     : https://prove2.me/theorems/c31788ef-7b1f-407a-b864-52c47a36cefd
 -- title:

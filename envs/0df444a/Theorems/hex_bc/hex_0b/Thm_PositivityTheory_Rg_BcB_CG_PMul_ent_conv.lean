@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_0b.Thm_PositivityTheory_Rg_BcB_CG_PMul_ent_conv
 -- name    : PositivityTheory.Rg.BcB.CG.PMul.ent_conv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:47:21.387009+00:00
 -- url     : https://prove2.me/theorems/bc0b6979-74aa-55b4-a0ca-2d63b5432eea

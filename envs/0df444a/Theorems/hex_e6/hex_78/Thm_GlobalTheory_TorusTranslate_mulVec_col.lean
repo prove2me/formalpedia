@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_78.Thm_GlobalTheory_TorusTranslate_mulVec_col
 -- name    : GlobalTheory.TorusTranslate.mulVec_col
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:17:11.801648+00:00
 -- url     : https://prove2.me/theorems/e678f2ec-2e3e-5f08-8f62-a70e12b6446d

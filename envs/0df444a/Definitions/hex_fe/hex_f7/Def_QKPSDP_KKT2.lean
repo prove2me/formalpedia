@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_fe.hex_f7.Def_QKPSDP_KKT2
 -- name    : QKPSDP_KKT2
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:50:08.492118+00:00
 -- url     : https://prove2.me/theorems/fef7e595-9f89-45cb-8d6f-29e1369de168
 -- title:

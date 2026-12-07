@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_20.hex_b9.Thm_BlockLewisIPM_theorem_54
 -- name    : BlockLewisIPM.theorem_54
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T05:49:36.282196+00:00
 -- url     : https://prove2.me/theorems/20b98e7b-318f-4d7f-b002-d739121f9ba5
 -- title:

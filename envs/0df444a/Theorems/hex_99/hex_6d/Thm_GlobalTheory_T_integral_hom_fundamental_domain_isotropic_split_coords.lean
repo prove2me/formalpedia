@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_6d.Thm_GlobalTheory_T_integral_hom_fundamental_domain_isotropic_split_coords
 -- name    : GlobalTheory.T.integral_hom_fundamental_domain_isotropic_split_coords
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:08:25.894572+00:00
 -- url     : https://prove2.me/theorems/996d6890-4b27-5f9e-aa99-29be43d2f049

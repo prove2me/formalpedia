@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_88.Thm_GlobalTheory_RepSmooth_foldr_apply
 -- name    : GlobalTheory.RepSmooth.foldr_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:55:01.930977+00:00
 -- url     : https://prove2.me/theorems/d5885f41-eee3-5fe1-9a04-a868b83699d9

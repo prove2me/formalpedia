@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_ab.Thm_GlobalTheory_T_isSemistable_latticeInMatrixAlgebraLayer
 -- name    : GlobalTheory.T.isSemistable_latticeInMatrixAlgebraLayer
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T05:24:01.879716+00:00
 -- url     : https://prove2.me/theorems/99abefeb-a573-5231-85b5-d7251334cf2c

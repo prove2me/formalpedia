@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3e.hex_36.Def_GevreyGibbsSep_finiteGibbsState
 -- name    : GevreyGibbsSep_finiteGibbsState
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T16:34:50.658353+00:00
 -- url     : https://prove2.me/theorems/3e3640d6-5333-4893-91a7-7588b37185c9
 -- title:

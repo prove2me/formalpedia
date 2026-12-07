@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_40.hex_2c.Thm_RSCapacity_lemma_5_1
 -- name    : RSCapacity.lemma_5_1
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T11:28:43.06321+00:00
 -- url     : https://prove2.me/theorems/402c466b-7d09-40b7-a619-76a62cd8cf19
 -- title:

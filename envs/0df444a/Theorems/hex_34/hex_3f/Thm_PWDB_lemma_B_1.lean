@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_34.hex_3f.Thm_PWDB_lemma_B_1
 -- name    : PWDB.lemma_B_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T13:38:48.249159+00:00
 -- url     : https://prove2.me/theorems/343f81fa-5092-4bfe-92e7-9c5ea55458eb
 -- title:

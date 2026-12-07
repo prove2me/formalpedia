@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_64.hex_c3.Def_ContractionLemma_Supplement_LocalMachine
 -- name    : ContractionLemma_Supplement_LocalMachine
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T04:18:37.168714+00:00
 -- url     : https://prove2.me/theorems/64c34374-eb04-4e97-a365-eb527a4a1d33
 -- title:

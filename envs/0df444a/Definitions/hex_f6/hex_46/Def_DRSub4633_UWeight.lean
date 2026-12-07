@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f6.hex_46.Def_DRSub4633_UWeight
 -- name    : DRSub4633_UWeight
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T00:06:07.915199+00:00
 -- url     : https://prove2.me/theorems/f646497d-f9c1-48f5-bf5e-830c988923d9
 -- title:

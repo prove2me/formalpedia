@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f2.hex_cc.Def_AgnosticTNS_encCfg
 -- name    : AgnosticTNS_encCfg
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T16:34:53.783916+00:00
 -- url     : https://prove2.me/theorems/f2cc1f2f-9dad-4788-89a9-577689bb8f2a
 -- title:

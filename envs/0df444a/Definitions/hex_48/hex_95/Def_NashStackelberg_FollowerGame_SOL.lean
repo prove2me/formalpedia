@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_48.hex_95.Def_NashStackelberg_FollowerGame_SOL
 -- name    : NashStackelberg_FollowerGame_SOL
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:14:46.498934+00:00
 -- url     : https://prove2.me/theorems/4895785f-c819-4a2b-9873-0140a5eba580
 -- title:

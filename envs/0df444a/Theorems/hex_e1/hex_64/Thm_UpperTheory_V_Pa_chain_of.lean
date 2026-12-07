@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_64.Thm_UpperTheory_V_Pa_chain_of
 -- name    : UpperTheory.V.Pa.chain_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:35:16.705898+00:00
 -- url     : https://prove2.me/theorems/e164db02-9e68-5e9e-b0a1-c3a91caedf19

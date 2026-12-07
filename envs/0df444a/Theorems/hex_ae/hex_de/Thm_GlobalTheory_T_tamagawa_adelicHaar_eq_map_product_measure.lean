@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_de.Thm_GlobalTheory_T_tamagawa_adelicHaar_eq_map_product_measure
 -- name    : GlobalTheory.T.tamagawa_adelicHaar_eq_map_product_measure
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:11:33.070375+00:00
 -- url     : https://prove2.me/theorems/aedee3ed-5b18-5702-9625-80fed74f61d2

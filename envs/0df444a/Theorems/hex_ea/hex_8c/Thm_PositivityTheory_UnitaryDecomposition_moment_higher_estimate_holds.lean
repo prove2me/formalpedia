@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_8c.Thm_PositivityTheory_UnitaryDecomposition_moment_higher_estimate_holds
 -- name    : PositivityTheory.UnitaryDecomposition.moment_higher_estimate_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:36:32.924668+00:00
 -- url     : https://prove2.me/theorems/ea8ca151-095a-54c5-ac3a-aaaa5f50396a

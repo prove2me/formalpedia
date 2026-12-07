@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_89.hex_45.Def_SkipListConc_Supplement_treeAncestors
 -- name    : SkipListConc_Supplement_treeAncestors
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T07:57:51.149148+00:00
 -- url     : https://prove2.me/theorems/8945d5e0-79bb-43d2-89a5-ac188c77a69e
 -- title:

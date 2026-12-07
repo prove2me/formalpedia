@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_24.hex_ef.Thm_PrivLittlestone_lemma_A_1
 -- name    : PrivLittlestone.lemma_A_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T03:35:39.387055+00:00
 -- url     : https://prove2.me/theorems/24ef1276-9712-4802-bc6e-02c2dd4899ed
 -- title:

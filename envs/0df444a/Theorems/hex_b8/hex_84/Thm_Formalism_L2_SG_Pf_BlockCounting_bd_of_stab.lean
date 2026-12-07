@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_84.Thm_Formalism_L2_SG_Pf_BlockCounting_bd_of_stab
 -- name    : Formalism.L2.SG.Pf.BlockCounting.bd_of_stab
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:01:59.225597+00:00
 -- url     : https://prove2.me/theorems/b88401d2-292f-5624-818c-9648b0e5b2fc

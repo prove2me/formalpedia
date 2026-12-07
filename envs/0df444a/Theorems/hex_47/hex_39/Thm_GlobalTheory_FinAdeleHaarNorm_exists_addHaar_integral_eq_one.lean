@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_39.Thm_GlobalTheory_FinAdeleHaarNorm_exists_addHaar_integral_eq_one
 -- name    : GlobalTheory.FinAdeleHaarNorm.exists_addHaar_integral_eq_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:31:50.074088+00:00
 -- url     : https://prove2.me/theorems/47399f6b-3e1f-5182-ab7c-bad8304df412

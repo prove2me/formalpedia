@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_31.Thm_P2M_GlobalTheory_LogPair_resG_resG__51fc180c0b19
 -- name    : P2M_GlobalTheory_LogPair_resG_resG__51fc180c0b19
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:26:23.28159+00:00
 -- url     : https://prove2.me/theorems/723144ca-b3c8-5bba-90fb-878cc1a54bd8

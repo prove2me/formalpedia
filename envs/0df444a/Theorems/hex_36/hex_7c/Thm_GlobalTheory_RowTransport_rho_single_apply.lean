@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_7c.Thm_GlobalTheory_RowTransport_rho_single_apply
 -- name    : GlobalTheory.RowTransport.rho_single_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-05T23:06:32.389925+00:00
 -- url     : https://prove2.me/theorems/367c5dd7-6447-5203-8647-e559469bd743

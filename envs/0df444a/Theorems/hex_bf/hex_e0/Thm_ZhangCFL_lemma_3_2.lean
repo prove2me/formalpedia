@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_bf.hex_e0.Thm_ZhangCFL_lemma_3_2
 -- name    : ZhangCFL.lemma_3_2
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:50:01.951767+00:00
 -- url     : https://prove2.me/theorems/bfe0ae53-d3f1-4651-ac1a-85ee31add1da
 -- title:

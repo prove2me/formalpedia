@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_05.hex_14.Def_MultiwayCut_Instance
 -- name    : MultiwayCut_Instance
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:14:14.580977+00:00
 -- url     : https://prove2.me/theorems/0514f32d-7f27-4ce3-a713-ef2800c47ee0
 -- title:

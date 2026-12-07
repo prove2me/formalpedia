@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_e1.hex_71.Thm_SteinerCutDominants_theorem_2
 -- name    : SteinerCutDominants.theorem_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:19:31.432453+00:00
 -- url     : https://prove2.me/theorems/e17192fa-8cd9-4aa6-8675-5a6cfc5c0cbc
 -- title:

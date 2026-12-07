@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_4b.hex_fe.Thm_AbelianCayleyHDX_theorem_1_2
 -- name    : AbelianCayleyHDX.theorem_1_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T22:35:08.398585+00:00
 -- url     : https://prove2.me/theorems/4bfea42c-ec09-485b-b9b7-5a3756f6e234
 -- title:

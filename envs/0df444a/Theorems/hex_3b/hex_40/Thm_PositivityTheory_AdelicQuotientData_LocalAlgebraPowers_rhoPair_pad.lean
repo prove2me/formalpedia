@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_40.Thm_PositivityTheory_AdelicQuotientData_LocalAlgebraPowers_rhoPair_pad
 -- name    : PositivityTheory.AdelicQuotientData.LocalAlgebraPowers.rhoPair_pad
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:36:33.130483+00:00
 -- url     : https://prove2.me/theorems/3b40bd85-ff87-5ecc-8020-5b1f3799e18c

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0e.hex_ef.Def_ParetoNCSched_gammaR
 -- name    : ParetoNCSched_gammaR
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T03:08:32.205518+00:00
 -- url     : https://prove2.me/theorems/0eefa7c9-1887-4e81-af73-62327045748c
 -- title:

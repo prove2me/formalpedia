@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_8a.hex_44.Thm_AvgCostLP_primal_solvable_weak_duality
 -- name    : AvgCostLP.primal_solvable_weak_duality
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:31:28.243573+00:00
 -- url     : https://prove2.me/theorems/8a449aa3-2c2c-49eb-bd10-02b1ded16583
 -- title:

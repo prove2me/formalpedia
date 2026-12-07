@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_b1.hex_72.Thm_KAQROM_eq_7
 -- name    : KAQROM.eq_7
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:37:54.305943+00:00
 -- url     : https://prove2.me/theorems/b1722c58-aec8-4ffc-a032-770cbcc3893f
 -- title:

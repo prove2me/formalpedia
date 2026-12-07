@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ef.hex_e4.Def_QMultiMean_Supplement_lpNorm
 -- name    : QMultiMean_Supplement_lpNorm
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T04:13:05.284299+00:00
 -- url     : https://prove2.me/theorems/efe47369-9a1b-4c26-9597-4e38e57ada32
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_39.hex_3d.Def_CNFEncComplexity_encNbrIn
 -- name    : CNFEncComplexity_encNbrIn
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:32:17.582209+00:00
 -- url     : https://prove2.me/theorems/393df326-e3eb-446f-a2a8-92951601ae35
 -- title:

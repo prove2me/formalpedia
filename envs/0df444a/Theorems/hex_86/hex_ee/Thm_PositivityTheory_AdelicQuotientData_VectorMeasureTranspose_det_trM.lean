@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_ee.Thm_PositivityTheory_AdelicQuotientData_VectorMeasureTranspose_det_trM
 -- name    : PositivityTheory.AdelicQuotientData.VectorMeasureTranspose.det_trM
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:32:27.633476+00:00
 -- url     : https://prove2.me/theorems/86ee65f1-7bb6-5fa9-8ae6-f71197f1b5fd

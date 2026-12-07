@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_66.hex_9c.Thm_BddExp3SUM_section_2_embedding
 -- name    : BddExp3SUM.section_2_embedding
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:58:45.415029+00:00
 -- url     : https://prove2.me/theorems/669c2bc4-9724-4eaf-839a-9ed9618a8f10
 -- title:

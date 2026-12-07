@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ff.hex_1d.Def_AvgPHETH_AvgPDist
 -- name    : AvgPHETH_AvgPDist
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:29:45.806553+00:00
 -- url     : https://prove2.me/theorems/ff1d3d9e-f68d-4917-b4f3-51b9e5d8e1fa
 -- title:

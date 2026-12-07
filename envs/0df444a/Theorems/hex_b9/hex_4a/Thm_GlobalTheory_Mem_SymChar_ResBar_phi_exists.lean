@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_4a.Thm_GlobalTheory_Mem_SymChar_ResBar_phi_exists
 -- name    : GlobalTheory.Mem.SymChar.ResBar.phi_exists
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:45:47.297278+00:00
 -- url     : https://prove2.me/theorems/b94a8324-e249-5557-8ff9-b98f5cde9596

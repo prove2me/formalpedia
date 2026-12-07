@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ab.hex_84.Thm_MatroidEquitability_Supplement_theorem_18
 -- name    : MatroidEquitability.Supplement.theorem_18
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T00:27:12.333447+00:00
 -- url     : https://prove2.me/theorems/ab84eb13-50a0-4d09-a7a4-4d444dff3a3f
 -- title:

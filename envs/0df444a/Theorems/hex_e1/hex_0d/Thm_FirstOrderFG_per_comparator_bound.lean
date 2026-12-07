@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_e1.hex_0d.Thm_FirstOrderFG_per_comparator_bound
 -- name    : FirstOrderFG.per_comparator_bound
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:03:33.85821+00:00
 -- url     : https://prove2.me/theorems/e10d355e-1862-4db3-92e8-006029e7944c
 -- title:

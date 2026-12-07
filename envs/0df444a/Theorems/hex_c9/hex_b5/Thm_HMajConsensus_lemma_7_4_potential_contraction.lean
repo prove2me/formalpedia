@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c9.hex_b5.Thm_HMajConsensus_lemma_7_4_potential_contraction
 -- name    : HMajConsensus.lemma_7_4_potential_contraction
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:16:15.005633+00:00
 -- url     : https://prove2.me/theorems/c9b5264d-00e0-45bb-9b03-5a77dfa0f022
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_1c.hex_43.Def_PhysReaudit_run
 -- name    : PhysReaudit_run
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-12T06:44:04.071612+00:00
 -- url     : https://prove2.me/theorems/1c436f9a-26f0-4176-aeae-fd00e410450d
 -- title:

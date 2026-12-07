@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_19.Thm_GlobalTheory_TorusPart_Cochar_pull_of_iso
 -- name    : GlobalTheory.TorusPart.Cochar.pull_of_iso
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:44:36.209464+00:00
 -- url     : https://prove2.me/theorems/23191d94-06ff-5ed4-a7fc-52d399135e4c

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_d1.hex_59.Thm_PandoraComb_proposition_4_3
 -- name    : PandoraComb.proposition_4_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:11:36.217977+00:00
 -- url     : https://prove2.me/theorems/d1598fbc-b413-4016-829f-e020d4ab7c43
 -- title:

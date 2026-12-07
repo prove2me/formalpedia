@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_3c.hex_78.Thm_KTCenter_lemma_4_2_props
 -- name    : KTCenter.lemma_4_2_props
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T11:28:23.559366+00:00
 -- url     : https://prove2.me/theorems/3c781545-34fc-42d0-b264-ce6c2ce44d71
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_e1.hex_1b.Thm_LosslessQLTC_lemma_4_3
 -- name    : LosslessQLTC.lemma_4_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:21:32.867146+00:00
 -- url     : https://prove2.me/theorems/e11b7ccf-e75c-4caa-9332-03484ba84332
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_2a.hex_62.Def_KashUpgrade_initialGamma
 -- name    : KashUpgrade_initialGamma
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:19:44.289451+00:00
 -- url     : https://prove2.me/theorems/2a624383-d20b-4f17-a377-a6e1d7cec438
 -- title:

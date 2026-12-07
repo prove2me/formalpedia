@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_42.hex_b6.Thm_StaticProphetSec_bernoulli_bound
 -- name    : StaticProphetSec.bernoulli_bound
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:10:30.170977+00:00
 -- url     : https://prove2.me/theorems/42b64282-e6e2-4896-b8e0-2880c3ab77cf
 -- title:

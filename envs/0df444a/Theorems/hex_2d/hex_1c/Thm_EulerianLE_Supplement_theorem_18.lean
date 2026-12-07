@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_2d.hex_1c.Thm_EulerianLE_Supplement_theorem_18
 -- name    : EulerianLE.Supplement.theorem_18
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T06:18:47.743316+00:00
 -- url     : https://prove2.me/theorems/2d1cb5c4-c622-4b5d-b67e-4f56ee074982
 -- title:

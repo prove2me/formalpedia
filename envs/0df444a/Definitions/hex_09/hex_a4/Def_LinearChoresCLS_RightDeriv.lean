@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_09.hex_a4.Def_LinearChoresCLS_RightDeriv
 -- name    : LinearChoresCLS_RightDeriv
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T21:45:53.451716+00:00
 -- url     : https://prove2.me/theorems/09a48562-a802-444d-9777-87c80424253a
 -- title:

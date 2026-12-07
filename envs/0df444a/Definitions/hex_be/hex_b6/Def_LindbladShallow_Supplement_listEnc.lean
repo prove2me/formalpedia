@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_be.hex_b6.Def_LindbladShallow_Supplement_listEnc
 -- name    : LindbladShallow_Supplement_listEnc
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T14:19:41.89321+00:00
 -- url     : https://prove2.me/theorems/beb68139-a076-4dae-b2ee-f5e86ddff985
 -- title:

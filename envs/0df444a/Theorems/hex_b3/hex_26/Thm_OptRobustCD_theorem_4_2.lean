@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_b3.hex_26.Thm_OptRobustCD_theorem_4_2
 -- name    : OptRobustCD.theorem_4_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T00:27:50.968615+00:00
 -- url     : https://prove2.me/theorems/b32697cc-d8a0-4a14-ba66-98224e6cb6fe
 -- title:

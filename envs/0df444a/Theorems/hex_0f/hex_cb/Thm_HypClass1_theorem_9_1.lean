@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_0f.hex_cb.Thm_HypClass1_theorem_9_1
 -- name    : HypClass1.theorem_9_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T07:29:04.741558+00:00
 -- url     : https://prove2.me/theorems/0fcbef56-992d-4094-a398-8298d0af8f6e
 -- title:

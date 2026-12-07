@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_17.hex_2d.Def_RoundOptVSS_Supplement_Cost
 -- name    : RoundOptVSS_Supplement_Cost
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T12:10:22.233348+00:00
 -- url     : https://prove2.me/theorems/172d7336-a1b4-4770-b51d-e332880d92b2
 -- title:

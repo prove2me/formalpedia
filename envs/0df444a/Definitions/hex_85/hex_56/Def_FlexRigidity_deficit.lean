@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_85.hex_56.Def_FlexRigidity_deficit
 -- name    : FlexRigidity_deficit
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:22:45.2168+00:00
 -- url     : https://prove2.me/theorems/85564df7-782b-4973-bd3a-44dc7bbf38ce
 -- title:

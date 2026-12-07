@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_bb.hex_68.Def_OmniThreshold_acceptedCount
 -- name    : OmniThreshold_acceptedCount
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T05:34:01.611734+00:00
 -- url     : https://prove2.me/theorems/bb685325-411b-452d-9d59-dd067ec92f7d
 -- title:

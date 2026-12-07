@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c0.hex_db.Def_MaxMinFracSched_LastJobCritical
 -- name    : MaxMinFracSched_LastJobCritical
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:22:04.556204+00:00
 -- url     : https://prove2.me/theorems/c0db4996-05aa-4d23-8daf-f573493885a1
 -- title:

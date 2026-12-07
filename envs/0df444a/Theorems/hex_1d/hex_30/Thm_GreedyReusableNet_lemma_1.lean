@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_1d.hex_30.Thm_GreedyReusableNet_lemma_1
 -- name    : GreedyReusableNet.lemma_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T13:38:14.966866+00:00
 -- url     : https://prove2.me/theorems/1d30c6b1-7f3e-4f9a-801d-958b11afdf05
 -- title:

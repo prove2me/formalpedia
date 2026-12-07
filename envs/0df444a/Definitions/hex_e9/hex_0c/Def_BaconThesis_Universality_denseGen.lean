@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e9.hex_0c.Def_BaconThesis_Universality_denseGen
 -- name    : BaconThesis_Universality_denseGen
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T15:58:05.844371+00:00
 -- url     : https://prove2.me/theorems/e90c5fe7-ed92-4202-9e2b-9f1ad2aa62b7
 -- title:

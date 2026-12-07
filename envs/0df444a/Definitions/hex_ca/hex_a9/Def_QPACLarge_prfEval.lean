@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ca.hex_a9.Def_QPACLarge_prfEval
 -- name    : QPACLarge_prfEval
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:05:22.832746+00:00
 -- url     : https://prove2.me/theorems/caa913f6-1b10-404a-a590-5d6d7850b324
 -- title:

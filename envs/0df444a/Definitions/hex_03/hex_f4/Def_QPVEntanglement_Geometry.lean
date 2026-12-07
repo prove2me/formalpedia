@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_03.hex_f4.Def_QPVEntanglement_Geometry
 -- name    : QPVEntanglement_Geometry
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-11T08:26:40.089553+00:00
 -- url     : https://prove2.me/theorems/03f42b60-831c-47d2-a484-f54e8cd41ba5
 -- title:

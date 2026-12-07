@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7d.hex_c8.Def_KallMayerSLP_Multistage_ex31Density
 -- name    : KallMayerSLP_Multistage_ex31Density
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:13:03.348181+00:00
 -- url     : https://prove2.me/theorems/7dc8cb72-7a8b-459d-ae69-8d104f87c3a1
 -- title:

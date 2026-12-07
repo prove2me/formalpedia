@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c3.hex_0a.Def_UnivAccel_phaseMu
 -- name    : UnivAccel_phaseMu
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:18:09.739337+00:00
 -- url     : https://prove2.me/theorems/c30abe13-0467-4687-ba93-dca2a4357334
 -- title:

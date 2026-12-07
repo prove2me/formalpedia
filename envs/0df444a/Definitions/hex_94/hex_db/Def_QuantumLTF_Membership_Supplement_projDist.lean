@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_94.hex_db.Def_QuantumLTF_Membership_Supplement_projDist
 -- name    : QuantumLTF_Membership_Supplement_projDist
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T10:38:47.203481+00:00
 -- url     : https://prove2.me/theorems/94db9613-71ea-4867-9351-096e0d64a326
 -- title:

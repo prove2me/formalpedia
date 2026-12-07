@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ee.hex_7a.Def_SecondBestBT_constP
 -- name    : SecondBestBT_constP
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:44:11.773684+00:00
 -- url     : https://prove2.me/theorems/ee7a7509-57a2-4daf-b91e-389eaadb2270
 -- title:

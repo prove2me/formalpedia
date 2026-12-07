@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_b8.hex_03.Thm_LowErrExt_theorem_6_19
 -- name    : LowErrExt.theorem_6_19
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:54:28.99539+00:00
 -- url     : https://prove2.me/theorems/b803a95b-ab54-455a-832b-de71105936f1
 -- title:

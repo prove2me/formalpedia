@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_70.hex_13.Thm_WeightedEdgeColor_theorem_1_1_simple_graphs
 -- name    : WeightedEdgeColor.theorem_1_1_simple_graphs
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T02:50:39.705198+00:00
 -- url     : https://prove2.me/theorems/7013e03c-8e6f-4b94-8478-5f4474aabf92
 -- title:

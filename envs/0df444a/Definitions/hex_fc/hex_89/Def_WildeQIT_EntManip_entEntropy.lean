@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_fc.hex_89.Def_WildeQIT_EntManip_entEntropy
 -- name    : WildeQIT_EntManip_entEntropy
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T18:36:30.685322+00:00
 -- url     : https://prove2.me/theorems/fc89ec95-0cb3-4aea-97b7-1f14ad0e362f
 -- title:

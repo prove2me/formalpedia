@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_46.hex_88.Def_GreedyReusableNet_goodSet
 -- name    : GreedyReusableNet_goodSet
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T13:35:38.379325+00:00
 -- url     : https://prove2.me/theorems/4688c2b3-6ea7-4d8e-80d5-74d0df6fda45
 -- title:

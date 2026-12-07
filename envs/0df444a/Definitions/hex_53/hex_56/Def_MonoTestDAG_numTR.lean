@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_53.hex_56.Def_MonoTestDAG_numTR
 -- name    : MonoTestDAG_numTR
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:08:26.332274+00:00
 -- url     : https://prove2.me/theorems/5356ac53-d376-4275-9985-49ab27fe07b1
 -- title:

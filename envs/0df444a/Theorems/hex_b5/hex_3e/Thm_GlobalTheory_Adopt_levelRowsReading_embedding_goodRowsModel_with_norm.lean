@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_3e.Thm_GlobalTheory_Adopt_levelRowsReading_embedding_goodRowsModel_with_norm
 -- name    : GlobalTheory.Adopt.levelRowsReading_embedding_goodRowsModel_with_norm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T07:12:24.651185+00:00
 -- url     : https://prove2.me/theorems/b53e547d-7509-504c-a20d-d1552379d8a9

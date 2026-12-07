@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_df.hex_e8.Def_RankOneBTF_groundTruth
 -- name    : RankOneBTF_groundTruth
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:22:18.210379+00:00
 -- url     : https://prove2.me/theorems/dfe871e8-b2fa-4201-a3cd-9f6317d5506e
 -- title:

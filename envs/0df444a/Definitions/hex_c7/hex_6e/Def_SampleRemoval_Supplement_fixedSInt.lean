@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c7.hex_6e.Def_SampleRemoval_Supplement_fixedSInt
 -- name    : SampleRemoval_Supplement_fixedSInt
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-17T02:16:21.459881+00:00
 -- url     : https://prove2.me/theorems/c76e0f5e-4640-40ba-b357-7acdab2423bb
 -- title:

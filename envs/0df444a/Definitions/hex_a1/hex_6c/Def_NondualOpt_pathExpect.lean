@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a1.hex_6c.Def_NondualOpt_pathExpect
 -- name    : NondualOpt_pathExpect
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T23:59:41.399507+00:00
 -- url     : https://prove2.me/theorems/a16cbc9a-3de6-4440-8739-a65662366240
 -- title:

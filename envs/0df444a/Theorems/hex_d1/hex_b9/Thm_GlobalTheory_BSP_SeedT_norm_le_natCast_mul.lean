@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_b9.Thm_GlobalTheory_BSP_SeedT_norm_le_natCast_mul
 -- name    : GlobalTheory.BSP.SeedT.norm_le_natCast_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-05T21:18:31.591496+00:00
 -- url     : https://prove2.me/theorems/d1b932cb-276b-5c58-b2cd-ac82aa55f5ad

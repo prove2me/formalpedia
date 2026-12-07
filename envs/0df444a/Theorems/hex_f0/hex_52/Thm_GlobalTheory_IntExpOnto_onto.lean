@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_52.Thm_GlobalTheory_IntExpOnto_onto
 -- name    : GlobalTheory.IntExpOnto.onto
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:45:54.906562+00:00
 -- url     : https://prove2.me/theorems/f05288db-8c25-5ae2-9e5c-ea406643e243

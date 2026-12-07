@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_93.Thm_GlobalTheory_BSP_LSq_l_not_mem_sq
 -- name    : GlobalTheory.BSP.LSq.l_not_mem_sq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-05T23:27:00.826069+00:00
 -- url     : https://prove2.me/theorems/f093256e-f36e-5b23-b7f0-604c9b349cd1

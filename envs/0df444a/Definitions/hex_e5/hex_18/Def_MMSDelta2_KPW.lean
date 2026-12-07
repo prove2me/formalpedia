@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e5.hex_18.Def_MMSDelta2_KPW
 -- name    : MMSDelta2_KPW
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:56:58.960517+00:00
 -- url     : https://prove2.me/theorems/e518f452-e3fe-462b-aaa7-a7800b8996b3
 -- title:

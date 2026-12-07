@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_bc.hex_1f.Def_MarkovEntanglementExact_HasExactValueDecomposition
 -- name    : MarkovEntanglementExact_HasExactValueDecomposition
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T20:20:31.901538+00:00
 -- url     : https://prove2.me/theorems/bc1fabcd-dc9f-4e8a-9512-ca7fd17d1106
 -- title:

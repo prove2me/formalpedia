@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_00.hex_82.Thm_CtxSearchTSR_Supplement_theorem_3_2_bayesian_bilateral_trade
 -- name    : CtxSearchTSR.Supplement.theorem_3_2_bayesian_bilateral_trade
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T04:23:43.982213+00:00
 -- url     : https://prove2.me/theorems/0082dde0-b174-4959-8efe-81693bea638e
 -- title:

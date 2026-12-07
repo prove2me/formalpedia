@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_31.hex_54.Thm_MinCostMaj_lemma_termination
 -- name    : MinCostMaj.lemma_termination
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T06:12:57.704202+00:00
 -- url     : https://prove2.me/theorems/315443a2-d594-40a0-9a9a-250156bbc58a
 -- title:

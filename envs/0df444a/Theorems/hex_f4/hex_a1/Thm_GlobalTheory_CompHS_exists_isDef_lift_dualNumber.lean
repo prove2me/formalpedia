@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_a1.Thm_GlobalTheory_CompHS_exists_isDef_lift_dualNumber
 -- name    : GlobalTheory.CompHS.exists_isDef_lift_dualNumber
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:24:26.628763+00:00
 -- url     : https://prove2.me/theorems/f4a1bf53-5664-52d9-ad8c-bfe55a065cd4

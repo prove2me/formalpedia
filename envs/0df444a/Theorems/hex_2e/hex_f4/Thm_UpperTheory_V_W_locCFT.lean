@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_f4.Thm_UpperTheory_V_W_locCFT
 -- name    : UpperTheory.V.W.locCFT
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:22:26.424734+00:00
 -- url     : https://prove2.me/theorems/2ef4876b-d33a-5849-85e8-4ca0d1e17f51

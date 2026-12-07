@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5c.hex_ab.Def_ImplicitParityWL_BlockPerm
 -- name    : ImplicitParityWL_BlockPerm
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:10:37.273939+00:00
 -- url     : https://prove2.me/theorems/5cab6106-2ae0-4e7a-8f0c-01d469d7558b
 -- title:

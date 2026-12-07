@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_fc.hex_9b.Thm_ReplicableOL_lemma_4_3
 -- name    : ReplicableOL.lemma_4_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T05:51:42.352096+00:00
 -- url     : https://prove2.me/theorems/fc9b642c-accf-4a76-b93c-cac535f3f6ae
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_fb.hex_6c.Thm_GeomDRSub_lemma_4_1
 -- name    : GeomDRSub.lemma_4_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:16:03.71024+00:00
 -- url     : https://prove2.me/theorems/fb6c88b3-6728-47d9-8386-fd0b994e0583
 -- title:

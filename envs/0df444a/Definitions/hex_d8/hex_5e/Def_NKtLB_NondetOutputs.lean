@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d8.hex_5e.Def_NKtLB_NondetOutputs
 -- name    : NKtLB_NondetOutputs
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T05:59:50.423089+00:00
 -- url     : https://prove2.me/theorems/d85e0bf8-424a-4890-a6e0-1a663b81b8ee
 -- title:

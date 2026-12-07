@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_e0.hex_31.Thm_ResAllocGaps_lemma_EC_4
 -- name    : ResAllocGaps.lemma_EC_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T05:31:08.676205+00:00
 -- url     : https://prove2.me/theorems/e0313414-9d8e-4c48-9f07-2b206214d199
 -- title:

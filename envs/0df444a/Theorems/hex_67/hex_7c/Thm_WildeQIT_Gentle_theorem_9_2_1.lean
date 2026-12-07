@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_67.hex_7c.Thm_WildeQIT_Gentle_theorem_9_2_1
 -- name    : WildeQIT.Gentle.theorem_9_2_1
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T17:56:33.919741+00:00
 -- url     : https://prove2.me/theorems/677c292e-ae3c-4479-84db-a9345ba85b5c
 -- title:

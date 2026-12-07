@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3e.hex_92.Def_PrivLittlestone_majority
 -- name    : PrivLittlestone_majority
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T03:28:43.377189+00:00
 -- url     : https://prove2.me/theorems/3e9294c9-ffa0-4e26-a4b2-15bc3f893bc3
 -- title:

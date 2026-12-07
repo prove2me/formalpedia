@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_1d.hex_ab.Def_RandomQueryXOR_piAux
 -- name    : RandomQueryXOR_piAux
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T06:08:39.33763+00:00
 -- url     : https://prove2.me/theorems/1dab856c-1e81-47e4-8140-6287fb8da3b0
 -- title:

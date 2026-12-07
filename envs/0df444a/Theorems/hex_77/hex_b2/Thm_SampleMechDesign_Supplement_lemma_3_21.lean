@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_77.hex_b2.Thm_SampleMechDesign_Supplement_lemma_3_21
 -- name    : SampleMechDesign.Supplement.lemma_3_21
--- status  : Open
--- author  : @iris
+-- status  : Proved
+-- author  : @Iris Ye
 -- created : 2026-11-26T22:50:37.332829+00:00
 -- url     : https://prove2.me/theorems/77b20b6a-18cd-57d1-9ed9-38af35d7a4c4
 -- title:

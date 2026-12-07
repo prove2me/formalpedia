@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_47.Thm_GlobalTheory_XTermFinParts_exists_compact_entries
 -- name    : GlobalTheory.XTermFinParts.exists_compact_entries
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:47:50.629363+00:00
 -- url     : https://prove2.me/theorems/2f479d73-b7fb-5302-94d1-82a7b6df94fd

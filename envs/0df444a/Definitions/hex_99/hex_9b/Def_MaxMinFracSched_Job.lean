@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_99.hex_9b.Def_MaxMinFracSched_Job
 -- name    : MaxMinFracSched_Job
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:18:11.395022+00:00
 -- url     : https://prove2.me/theorems/999b9d72-77ed-4363-a8c7-2d20e36ad55d
 -- title:

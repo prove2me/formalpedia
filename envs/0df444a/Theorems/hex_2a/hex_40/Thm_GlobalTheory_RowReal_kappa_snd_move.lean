@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_40.Thm_GlobalTheory_RowReal_kappa_snd_move
 -- name    : GlobalTheory.RowReal.kappa_snd_move
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T07:41:33.365854+00:00
 -- url     : https://prove2.me/theorems/2a40982f-65e3-5b36-918e-0f63f3acbaa3

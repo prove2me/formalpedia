@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_f6.Thm_GlobalTheory_LoopVol_actSgn_conj_ofRoots
 -- name    : GlobalTheory.LoopVol.actSgn_conj_ofRoots
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:09:39.412979+00:00
 -- url     : https://prove2.me/theorems/fbf6d098-6445-5c0c-805c-29b745eb5ed5

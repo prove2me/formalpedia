@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_f8.Thm_GlobalTheory_Eis_ContModel_eisCont_right
 -- name    : GlobalTheory.Eis.ContModel.eisCont_right
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:31:26.295509+00:00
 -- url     : https://prove2.me/theorems/03f8e632-25a9-5bf9-8c69-d71408f1c1f9

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_75.Thm_GlobalTheory_DiagThetaRatF_det_ne_zero_of_unit
 -- name    : GlobalTheory.DiagThetaRatF.det_ne_zero_of_unit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:06:21.563253+00:00
 -- url     : https://prove2.me/theorems/3f7580de-c949-58a3-8c99-e5c4e1b39943

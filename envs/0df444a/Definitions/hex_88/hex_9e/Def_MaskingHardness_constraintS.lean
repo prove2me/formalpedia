@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_88.hex_9e.Def_MaskingHardness_constraintS
 -- name    : MaskingHardness_constraintS
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T02:45:45.158783+00:00
 -- url     : https://prove2.me/theorems/889e4186-5535-4db9-9ac5-0b5843ddabf0
 -- title:

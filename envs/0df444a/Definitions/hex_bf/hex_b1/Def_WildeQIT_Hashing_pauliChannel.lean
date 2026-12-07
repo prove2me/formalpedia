@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_bf.hex_b1.Def_WildeQIT_Hashing_pauliChannel
 -- name    : WildeQIT_Hashing_pauliChannel
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T17:21:39.909751+00:00
 -- url     : https://prove2.me/theorems/bfb19031-f4cb-4924-8248-235707a2c0d9
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_42.hex_c0.Def_ParetoNCSched_Supplement_rtSeqMode
 -- name    : ParetoNCSched_Supplement_rtSeqMode
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T00:35:45.278625+00:00
 -- url     : https://prove2.me/theorems/42c03c34-fde0-412c-aa72-5b7002cfbe5a
 -- title:

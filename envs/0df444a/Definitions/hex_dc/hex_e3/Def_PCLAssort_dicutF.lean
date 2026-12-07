@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_dc.hex_e3.Def_PCLAssort_dicutF
 -- name    : PCLAssort_dicutF
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:17:09.878999+00:00
 -- url     : https://prove2.me/theorems/dce32954-b934-41cf-9f06-8a2a42fa9d33
 -- title:

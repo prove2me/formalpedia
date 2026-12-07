@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_79.hex_2f.Thm_OptimalSpectrum_Entangled_moment_observables
 -- name    : OptimalSpectrum.Entangled.moment_observables
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T07:23:21.827337+00:00
 -- url     : https://prove2.me/theorems/792fe7ff-edb3-4b56-a2cf-9ac3a212826f
 -- title:

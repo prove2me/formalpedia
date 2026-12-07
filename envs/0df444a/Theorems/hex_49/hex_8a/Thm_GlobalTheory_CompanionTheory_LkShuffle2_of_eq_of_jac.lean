@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_8a.Thm_GlobalTheory_CompanionTheory_LkShuffle2_of_eq_of_jac
 -- name    : GlobalTheory.CompanionTheory.LkShuffle2.of_eq_of_jac
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:26:16.871073+00:00
 -- url     : https://prove2.me/theorems/498a4999-d44b-5a3f-b484-9973d7667637

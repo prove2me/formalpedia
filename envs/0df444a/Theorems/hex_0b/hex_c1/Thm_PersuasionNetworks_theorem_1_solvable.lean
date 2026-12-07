@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_0b.hex_c1.Thm_PersuasionNetworks_theorem_1_solvable
 -- name    : PersuasionNetworks.theorem_1_solvable
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:30:34.844663+00:00
 -- url     : https://prove2.me/theorems/0bc1e0e8-dcc6-43f6-8df5-e325d4abf7e7
 -- title:

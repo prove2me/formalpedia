@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_75.Thm_GlobalTheory_CoverDescSpan_IsOrthFr_mem_dom
 -- name    : GlobalTheory.CoverDescSpan.IsOrthFr.mem_dom
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T03:16:10.988481+00:00
 -- url     : https://prove2.me/theorems/6775905e-51a8-5322-9991-8dee0be1ac29

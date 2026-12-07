@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_a7.Thm_GlobalTheory_FinZeta_UnitaryBound_one_add_pow_sub_one_le
 -- name    : GlobalTheory.FinZeta.UnitaryBound.one_add_pow_sub_one_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:35:41.879596+00:00
 -- url     : https://prove2.me/theorems/0da777ee-0381-5ff5-a036-1b886cecd4ea

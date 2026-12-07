@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f9.hex_eb.Def_EntangledPIR_clientStep
 -- name    : EntangledPIR_clientStep
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T11:11:17.800026+00:00
 -- url     : https://prove2.me/theorems/f9ebcff4-d9b9-4fd6-9670-ea4679ba213c
 -- title:

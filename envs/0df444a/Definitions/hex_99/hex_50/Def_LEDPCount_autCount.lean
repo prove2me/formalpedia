@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_99.hex_50.Def_LEDPCount_autCount
 -- name    : LEDPCount_autCount
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T04:05:30.139835+00:00
 -- url     : https://prove2.me/theorems/99500598-1976-4ccc-931e-b160b2466d5e
 -- title:

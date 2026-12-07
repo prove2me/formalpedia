@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9a.hex_14.Def_LawLocalComp_Supplement_ScaledForward
 -- name    : LawLocalComp_Supplement_ScaledForward
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T14:05:19.342034+00:00
 -- url     : https://prove2.me/theorems/9a1479d6-5018-4e80-9739-380228ca4ebd
 -- title:

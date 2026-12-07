@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_57.hex_d8.Thm_SNPTreedepth_observation_15
 -- name    : SNPTreedepth.observation_15
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:27:02.486595+00:00
 -- url     : https://prove2.me/theorems/57d8ea1f-0de8-4f7b-97c5-1e6b1a2dbd1d
 -- title:

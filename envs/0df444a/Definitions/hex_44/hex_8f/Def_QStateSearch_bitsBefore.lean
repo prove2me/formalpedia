@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_44.hex_8f.Def_QStateSearch_bitsBefore
 -- name    : QStateSearch_bitsBefore
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T17:17:31.604366+00:00
 -- url     : https://prove2.me/theorems/448f8eed-0579-48dd-ac11-9e001d11f4cf
 -- title:

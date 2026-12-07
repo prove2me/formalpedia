@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_63.Thm_GlobalTheory_T_weakApproximation_unitaryLattices_splitPrime
 -- name    : GlobalTheory.T.weakApproximation_unitaryLattices_splitPrime
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:24:47.002403+00:00
 -- url     : https://prove2.me/theorems/97632f0c-0318-5fc7-a40d-b11abdb69530

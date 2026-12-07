@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_84.hex_e1.Thm_ErasureQTanner_lemma_9
 -- name    : ErasureQTanner.lemma_9
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:07:14.007863+00:00
 -- url     : https://prove2.me/theorems/84e11c07-1dd1-4408-adf5-46d901f19c50
 -- title:

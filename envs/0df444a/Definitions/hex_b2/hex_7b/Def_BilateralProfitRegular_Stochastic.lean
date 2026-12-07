@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b2.hex_7b.Def_BilateralProfitRegular_Stochastic
 -- name    : BilateralProfitRegular_Stochastic
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-13T19:18:33.4517+00:00
 -- url     : https://prove2.me/theorems/b27b0a21-f81b-4bf1-8fee-e18d5a3f5531
 -- title:

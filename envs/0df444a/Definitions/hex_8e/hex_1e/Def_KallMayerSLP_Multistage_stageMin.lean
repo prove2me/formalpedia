@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_8e.hex_1e.Def_KallMayerSLP_Multistage_stageMin
 -- name    : KallMayerSLP_Multistage_stageMin
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:14:52.898988+00:00
 -- url     : https://prove2.me/theorems/8e1eba3b-0828-408f-934a-ee0e725a3bbc
 -- title:

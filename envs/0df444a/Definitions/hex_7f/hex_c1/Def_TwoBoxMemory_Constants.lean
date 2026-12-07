@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7f.hex_c1.Def_TwoBoxMemory_Constants
 -- name    : TwoBoxMemory_Constants
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T11:34:38.451007+00:00
 -- url     : https://prove2.me/theorems/7fc1bd73-ed91-4f5e-a360-8dc21f6f8007
 -- title:

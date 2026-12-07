@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_df.Thm_PositivityTheory_Rg_BcB_F_Eig_InertBorelEigenvalueBounds_diag_comm
 -- name    : PositivityTheory.Rg.BcB.F.Eig.InertBorelEigenvalueBounds.diag_comm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:33:54.299846+00:00
 -- url     : https://prove2.me/theorems/20df4588-fd21-5421-906f-a0557669b6ae

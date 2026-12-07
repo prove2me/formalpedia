@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e5.hex_a4.Def_SeqExpDiffusion_NonDominated
 -- name    : SeqExpDiffusion_NonDominated
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:09:38.851277+00:00
 -- url     : https://prove2.me/theorems/e5a488a0-d7f0-418d-a7cd-154b1b8def32
 -- title:

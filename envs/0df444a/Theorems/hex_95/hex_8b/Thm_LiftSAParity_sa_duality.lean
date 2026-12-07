@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_95.hex_8b.Thm_LiftSAParity_sa_duality
 -- name    : LiftSAParity.sa_duality
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T13:10:34.018327+00:00
 -- url     : https://prove2.me/theorems/958b34c5-7f17-42f0-8c0e-b71baae3832b
 -- title:

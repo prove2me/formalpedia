@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_39.Thm_GlobalTheory_RangeOfPowerFixed_main
 -- name    : GlobalTheory.RangeOfPowerFixed.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-05T22:48:11.653978+00:00
 -- url     : https://prove2.me/theorems/59393085-7f4c-5376-b76d-614a7f3e54b8

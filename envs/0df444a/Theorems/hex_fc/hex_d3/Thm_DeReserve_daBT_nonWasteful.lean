@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_fc.hex_d3.Thm_DeReserve_daBT_nonWasteful
 -- name    : DeReserve.daBT_nonWasteful
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T20:20:51.945908+00:00
 -- url     : https://prove2.me/theorems/fcd3654a-18d3-4cb8-926d-8e690981919b
 -- title:

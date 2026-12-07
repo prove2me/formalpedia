@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_48.Thm_GlobalTheory_SchrCyclic_exists_cond
 -- name    : GlobalTheory.SchrCyclic.exists_cond
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:55:37.286515+00:00
 -- url     : https://prove2.me/theorems/c9486df7-b481-5892-be18-eba2446daee7

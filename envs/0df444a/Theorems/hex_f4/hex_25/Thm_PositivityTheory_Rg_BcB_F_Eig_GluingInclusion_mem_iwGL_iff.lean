@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_25.Thm_PositivityTheory_Rg_BcB_F_Eig_GluingInclusion_mem_iwGL_iff
 -- name    : PositivityTheory.Rg.BcB.F.Eig.GluingInclusion.mem_iwGL_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:43:51.988533+00:00
 -- url     : https://prove2.me/theorems/f425145a-3d28-5215-b092-aae60b51d127

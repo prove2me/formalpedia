@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_cd.hex_f0.Def_CommitFrontRun_BCommit
 -- name    : CommitFrontRun_BCommit
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:38:27.595465+00:00
 -- url     : https://prove2.me/theorems/cdf064aa-499b-4bca-a923-4f2ab9a3849c
 -- title:

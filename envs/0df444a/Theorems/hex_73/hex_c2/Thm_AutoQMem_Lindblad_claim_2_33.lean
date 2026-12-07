@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_73.hex_c2.Thm_AutoQMem_Lindblad_claim_2_33
 -- name    : AutoQMem.Lindblad.claim_2_33
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:58:39.809208+00:00
 -- url     : https://prove2.me/theorems/73c239ce-1ddf-4ce0-a733-a4ad2f892c2d
 -- title:

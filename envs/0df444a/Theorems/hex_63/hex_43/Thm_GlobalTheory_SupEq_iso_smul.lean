@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_43.Thm_GlobalTheory_SupEq_iso_smul
 -- name    : GlobalTheory.SupEq.iso_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:05:33.046415+00:00
 -- url     : https://prove2.me/theorems/6343ef6d-2d59-50ca-a692-e462494c3fb8

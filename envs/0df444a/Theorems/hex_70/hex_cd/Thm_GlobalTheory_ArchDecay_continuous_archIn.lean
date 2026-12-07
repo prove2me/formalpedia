@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_cd.Thm_GlobalTheory_ArchDecay_continuous_archIn
 -- name    : GlobalTheory.ArchDecay.continuous_archIn
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:02:58.311+00:00
 -- url     : https://prove2.me/theorems/70cd4803-7d9a-53a6-98a4-6e1576704b6e

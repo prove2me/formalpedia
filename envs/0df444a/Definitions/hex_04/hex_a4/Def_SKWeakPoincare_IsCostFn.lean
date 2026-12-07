@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_04.hex_a4.Def_SKWeakPoincare_IsCostFn
 -- name    : SKWeakPoincare_IsCostFn
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T00:39:09.041441+00:00
 -- url     : https://prove2.me/theorems/04a4004e-ff46-42c4-a043-ecc1a5529de2
 -- title:

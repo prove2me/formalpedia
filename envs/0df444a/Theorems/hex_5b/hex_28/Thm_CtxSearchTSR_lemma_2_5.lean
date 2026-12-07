@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_5b.hex_28.Thm_CtxSearchTSR_lemma_2_5
 -- name    : CtxSearchTSR.lemma_2_5
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:35:09.76057+00:00
 -- url     : https://prove2.me/theorems/5b28671f-8d8d-4607-9e8e-12eb83ebd5c0
 -- title:

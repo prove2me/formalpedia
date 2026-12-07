@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_ad.Thm_Family155M3_Portable_exists_rigid_transversal3_iff_box
 -- name    : Family155M3.Portable.exists_rigid_transversal3_iff_box
--- status  : Open
+-- status  : Proved
 -- author  : @queelius
 -- created : 2026-12-05T10:29:07.952293+00:00
 -- url     : https://prove2.me/theorems/f5adc464-3564-5752-96a7-e848638f5ea4

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_87.hex_bc.Def_PertComp_odot
 -- name    : PertComp_odot
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:13:21.023383+00:00
 -- url     : https://prove2.me/theorems/87bc54e2-9848-47a9-b325-ad76954f0df6
 -- title:

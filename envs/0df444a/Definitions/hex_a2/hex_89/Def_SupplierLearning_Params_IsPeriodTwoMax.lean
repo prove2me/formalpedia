@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a2.hex_89.Def_SupplierLearning_Params_IsPeriodTwoMax
 -- name    : SupplierLearning_Params_IsPeriodTwoMax
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:48:33.625534+00:00
 -- url     : https://prove2.me/theorems/a289961d-e2ab-46ab-a373-63ec36e6e3ff
 -- title:

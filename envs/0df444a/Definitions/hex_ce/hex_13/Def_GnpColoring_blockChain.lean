@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ce.hex_13.Def_GnpColoring_blockChain
 -- name    : GnpColoring_blockChain
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:32:32.557901+00:00
 -- url     : https://prove2.me/theorems/ce13a741-e60b-4ca6-a86e-68dce86b6358
 -- title:

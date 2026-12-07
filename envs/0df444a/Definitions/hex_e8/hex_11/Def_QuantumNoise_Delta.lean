@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e8.hex_11.Def_QuantumNoise_Delta
 -- name    : QuantumNoise_Delta
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T04:24:28.575368+00:00
 -- url     : https://prove2.me/theorems/e81136b6-5d7e-4252-b6a8-ca2281eee082
 -- title:

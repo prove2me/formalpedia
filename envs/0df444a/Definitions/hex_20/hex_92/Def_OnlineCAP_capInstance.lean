@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_20.hex_92.Def_OnlineCAP_capInstance
 -- name    : OnlineCAP_capInstance
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T07:26:57.246415+00:00
 -- url     : https://prove2.me/theorems/209236cc-01b3-43d3-af5d-f8f2f9450e0a
 -- title:

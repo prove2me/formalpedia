@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_55.hex_c2.Thm_LowRankIndicator_support_Q_le
 -- name    : LowRankIndicator.support_Q_le
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:18:49.195993+00:00
 -- url     : https://prove2.me/theorems/55c2f021-98f2-4104-bb83-fbcc6e45e64e
 -- title:

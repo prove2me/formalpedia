@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_60.hex_09.Def_GraphonLabelGame_Relaxed
 -- name    : GraphonLabelGame_Relaxed
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:23:46.110902+00:00
 -- url     : https://prove2.me/theorems/6009d254-bfeb-4fa6-ae57-9849bd111742
 -- title:

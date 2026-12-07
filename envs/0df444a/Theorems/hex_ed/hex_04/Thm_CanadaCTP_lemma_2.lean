@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ed.hex_04.Thm_CanadaCTP_lemma_2
 -- name    : CanadaCTP.lemma_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:19:37.576775+00:00
 -- url     : https://prove2.me/theorems/ed045726-fc05-4961-9b67-1e8d41120a6a
 -- title:

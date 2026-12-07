@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_d0.hex_16.Thm_SilverRateSC_lemma_3_1
 -- name    : SilverRateSC.lemma_3_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T03:47:12.845193+00:00
 -- url     : https://prove2.me/theorems/d016566d-4ac4-401c-97cb-64a31205424d
 -- title:

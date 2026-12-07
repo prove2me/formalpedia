@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_43.hex_90.Def_UnitalMIP_canonicalState
 -- name    : UnitalMIP_canonicalState
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T10:39:33.444803+00:00
 -- url     : https://prove2.me/theorems/4390c2e6-9ef5-4095-b0f7-c19b5e5e9de9
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_d0.Thm_GlobalTheory_TwInputs_Move_CopyTw_oEquiv_heq
 -- name    : GlobalTheory.TwInputs.Move.CopyTw.oEquiv_heq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:44:10.466488+00:00
 -- url     : https://prove2.me/theorems/77d08032-2118-5ffe-ad4d-9139ff582f12

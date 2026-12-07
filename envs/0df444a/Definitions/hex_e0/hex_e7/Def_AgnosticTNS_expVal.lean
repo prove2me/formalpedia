@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e0.hex_e7.Def_AgnosticTNS_expVal
 -- name    : AgnosticTNS_expVal
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T16:33:09.437357+00:00
 -- url     : https://prove2.me/theorems/e0e7d7d1-91a8-4a3f-adfb-e272f450ef04
 -- title:

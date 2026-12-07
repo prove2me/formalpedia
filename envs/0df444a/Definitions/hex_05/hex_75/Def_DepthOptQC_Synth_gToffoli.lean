@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_05.hex_75.Def_DepthOptQC_Synth_gToffoli
 -- name    : DepthOptQC_Synth_gToffoli
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-11T04:12:58.513347+00:00
 -- url     : https://prove2.me/theorems/05750b19-33b2-4200-9db2-9b2bb3ca7875
 -- title:

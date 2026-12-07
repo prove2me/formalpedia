@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_eb.hex_e7.Def_MaxMinFracSched_Supplement_batches
 -- name    : MaxMinFracSched_Supplement_batches
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T19:19:42.741628+00:00
 -- url     : https://prove2.me/theorems/ebe74b52-83ba-4115-a8fa-a696427eae36
 -- title:

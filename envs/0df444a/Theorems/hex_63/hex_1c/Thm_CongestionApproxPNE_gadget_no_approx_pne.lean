@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_63.hex_1c.Thm_CongestionApproxPNE_gadget_no_approx_pne
 -- name    : CongestionApproxPNE.gadget_no_approx_pne
--- status  : Open
--- author  : @iris
+-- status  : Proved
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:18:05.300084+00:00
 -- url     : https://prove2.me/theorems/631cdcb3-5f15-48b5-9eff-af1fe229f46e
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f3.hex_9d.Def_OrderedExperts_Supplement_IsBVLoss
 -- name    : OrderedExperts_Supplement_IsBVLoss
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-18T06:43:18.080931+00:00
 -- url     : https://prove2.me/theorems/f39d8bcf-d581-4288-be69-df4c2be8e168
 -- title:

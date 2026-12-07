@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_06.hex_73.Def_IntervalToDynamic_greedyEnd
 -- name    : IntervalToDynamic_greedyEnd
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:21:10.970506+00:00
 -- url     : https://prove2.me/theorems/06735f53-ac42-45cf-bbfd-9afe2cc8e4fe
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_54.hex_60.Def_QStateSearch_overlap
 -- name    : QStateSearch_overlap
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T17:16:18.971729+00:00
 -- url     : https://prove2.me/theorems/5460cd88-decc-423c-9793-5696fee90494
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f2.hex_dc.Def_BorderD4_SigmaPiPsi
 -- name    : BorderD4_SigmaPiPsi
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:00:18.790332+00:00
 -- url     : https://prove2.me/theorems/f2dc1ec1-28af-4b23-9083-80875c4d88d7
 -- title:

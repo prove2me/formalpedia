@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_86.hex_7a.Thm_LearnVsOpt_vertexSel_valid
 -- name    : LearnVsOpt.vertexSel_valid
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T11:04:55.201198+00:00
 -- url     : https://prove2.me/theorems/867a338c-29fd-48bd-a1b5-282273f3a2db
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_9b.hex_6c.Thm_SYKEdge_proposition_4_8
 -- name    : SYKEdge.proposition_4_8
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T13:07:32.226934+00:00
 -- url     : https://prove2.me/theorems/9b6c8e2c-42b2-434b-ab25-dad9e8ab3d7f
 -- title:

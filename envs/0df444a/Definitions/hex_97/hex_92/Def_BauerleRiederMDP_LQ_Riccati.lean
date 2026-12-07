@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_97.hex_92.Def_BauerleRiederMDP_LQ_Riccati
 -- name    : BauerleRiederMDP_LQ_Riccati
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:24:22.020143+00:00
 -- url     : https://prove2.me/theorems/9792d8ce-cc12-48c6-8172-24fc90aa2493
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_bc.hex_15.Def_TightClock_Supplement_DisjointSeed
 -- name    : TightClock_Supplement_DisjointSeed
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T18:11:46.307266+00:00
 -- url     : https://prove2.me/theorems/bc1538a5-3707-435e-8aa0-b2f624da5f71
 -- title:

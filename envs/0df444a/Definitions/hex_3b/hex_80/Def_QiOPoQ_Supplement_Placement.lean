@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3b.hex_80.Def_QiOPoQ_Supplement_Placement
 -- name    : QiOPoQ_Supplement_Placement
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T05:01:31.673546+00:00
 -- url     : https://prove2.me/theorems/3b80589b-1cd9-4ddc-be65-036640511b34
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ec.hex_90.Thm_StengelZeroSum_basic_solution_entry_bound
 -- name    : StengelZeroSum.basic_solution_entry_bound
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:03:39.09883+00:00
 -- url     : https://prove2.me/theorems/ec905757-753b-4d7a-9a35-8a55cee17448
 -- title:

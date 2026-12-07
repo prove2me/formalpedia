@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_57.Thm_GlobalTheory_SeriesTie_linearIndependent_rows_map
 -- name    : GlobalTheory.SeriesTie.linearIndependent_rows_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:57:43.011025+00:00
 -- url     : https://prove2.me/theorems/b8575242-e32d-57e9-9445-e84e6286d271

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5a.hex_f0.Def_BoundEntGauss_IsPPTCovariance
 -- name    : BoundEntGauss_IsPPTCovariance
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:49:37.474942+00:00
 -- url     : https://prove2.me/theorems/5af0e780-59ce-4773-9fa5-0df1db6c6fb8
 -- title:

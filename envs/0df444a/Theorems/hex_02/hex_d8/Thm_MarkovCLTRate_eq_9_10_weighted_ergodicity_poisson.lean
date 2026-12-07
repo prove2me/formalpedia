@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_02.hex_d8.Thm_MarkovCLTRate_eq_9_10_weighted_ergodicity_poisson
 -- name    : MarkovCLTRate.eq_9_10_weighted_ergodicity_poisson
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:28:08.989982+00:00
 -- url     : https://prove2.me/theorems/02d85268-4e1c-45b6-bc3e-d61af951388d
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_b7.hex_cd.Thm_RotationLadder_Protocol_arbitrary_rotation_protocol
 -- name    : RotationLadder.Protocol.arbitrary_rotation_protocol
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:40:07.468695+00:00
 -- url     : https://prove2.me/theorems/b7cd3fb5-7887-405c-8187-b166c536d6dd
 -- title:

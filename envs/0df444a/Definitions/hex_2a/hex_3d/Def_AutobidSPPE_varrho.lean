@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_2a.hex_3d.Def_AutobidSPPE_varrho
 -- name    : AutobidSPPE_varrho
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T17:57:51.258207+00:00
 -- url     : https://prove2.me/theorems/2a3da88c-a6f5-4e26-a609-1eca9a41762f
 -- title:

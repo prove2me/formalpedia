@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_fb.hex_bc.Def_AC02Frege_approximants
 -- name    : AC02Frege_approximants
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:50:21.816412+00:00
 -- url     : https://prove2.me/theorems/fbbca9bd-01ee-47a2-8fbc-2179f47c6798
 -- title:

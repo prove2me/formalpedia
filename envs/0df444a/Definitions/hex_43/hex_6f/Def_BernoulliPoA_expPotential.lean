@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_43.hex_6f.Def_BernoulliPoA_expPotential
 -- name    : BernoulliPoA_expPotential
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T12:43:06.817221+00:00
 -- url     : https://prove2.me/theorems/436fdb98-41a1-42a5-a314-31019520c582
 -- title:

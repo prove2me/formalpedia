@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_cd.Thm_GlobalTheory_T_transgressionTopCoeff_holomorphic_frame_change
 -- name    : GlobalTheory.T.transgressionTopCoeff_holomorphic_frame_change
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:10:15.186357+00:00
 -- url     : https://prove2.me/theorems/24cd5312-e196-59f5-ae0a-f6d5e1c6f4a4

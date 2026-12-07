@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_54.hex_9c.Thm_RankOneSK_claim_3_3
 -- name    : RankOneSK.claim_3_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:30:47.582282+00:00
 -- url     : https://prove2.me/theorems/549c037c-866b-4fda-b15e-50f9c1a9f26d
 -- title:

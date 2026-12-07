@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_2b.hex_39.Thm_FOMCMonDep_theorem_4_3
 -- name    : FOMCMonDep.theorem_4_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:26:36.142746+00:00
 -- url     : https://prove2.me/theorems/2b391f07-cd91-4d1e-b5d8-cabcc7d1a1b7
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_19.hex_d1.Def_RobustFcstAgg_Rest
 -- name    : RobustFcstAgg_Rest
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:43:08.52755+00:00
 -- url     : https://prove2.me/theorems/19d14710-23a6-44ff-8b77-5db4249a38e1
 -- title:

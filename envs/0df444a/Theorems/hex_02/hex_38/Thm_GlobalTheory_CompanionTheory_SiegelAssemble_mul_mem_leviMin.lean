@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_38.Thm_GlobalTheory_CompanionTheory_SiegelAssemble_mul_mem_leviMin
 -- name    : GlobalTheory.CompanionTheory.SiegelAssemble.mul_mem_leviMin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:26:45.538662+00:00
 -- url     : https://prove2.me/theorems/023889a5-3aa6-56ef-8ef8-769ac3484499

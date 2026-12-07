@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_12.hex_0f.Thm_GraphonLabelGame_tightness_p34
 -- name    : GraphonLabelGame.tightness_p34
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:23:25.804992+00:00
 -- url     : https://prove2.me/theorems/120ff8a7-54ce-4205-96d4-daa6208e814b
 -- title:

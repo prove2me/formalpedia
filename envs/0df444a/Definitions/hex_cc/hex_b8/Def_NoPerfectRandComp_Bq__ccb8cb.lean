@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_cc.hex_b8.Def_NoPerfectRandComp_Bq__ccb8cb
 -- name    : NoPerfectRandComp_Bq
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:44:32.189525+00:00
 -- url     : https://prove2.me/theorems/ccb8cb1e-8e04-42c7-bd66-73e03881c5a4
 -- title:

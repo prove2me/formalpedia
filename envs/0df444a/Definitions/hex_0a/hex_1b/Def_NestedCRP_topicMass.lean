@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0a.hex_1b.Def_NestedCRP_topicMass
 -- name    : NestedCRP_topicMass
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:28:46.427092+00:00
 -- url     : https://prove2.me/theorems/0a1b2ad6-9512-4409-af14-beca90aa2759
 -- title:

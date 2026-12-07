@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_88.hex_0c.Def_Chi2QEC_Supplement_weylError
 -- name    : Chi2QEC_Supplement_weylError
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-27T03:06:41.26323+00:00
 -- url     : https://prove2.me/theorems/880c6e53-7303-509b-aa4b-a1f16577c2fd
 -- title:

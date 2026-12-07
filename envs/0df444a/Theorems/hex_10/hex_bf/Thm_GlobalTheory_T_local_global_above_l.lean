@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_bf.Thm_GlobalTheory_T_local_global_above_l
 -- name    : GlobalTheory.T.local_global_above_l
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:09:05.010483+00:00
 -- url     : https://prove2.me/theorems/10bf2a3c-e82f-5700-a0e2-317886216074

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_a3.Thm_GlobalTheory_UnipCompact_adj_apply
 -- name    : GlobalTheory.UnipCompact.adj_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:25:33.584397+00:00
 -- url     : https://prove2.me/theorems/f2a3367d-f8db-5e6b-a30e-85a44717e6b6

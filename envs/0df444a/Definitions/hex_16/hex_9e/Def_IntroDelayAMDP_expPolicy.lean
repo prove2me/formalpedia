@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_16.hex_9e.Def_IntroDelayAMDP_expPolicy
 -- name    : IntroDelayAMDP_expPolicy
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T05:43:21.754199+00:00
 -- url     : https://prove2.me/theorems/169edd13-ffe2-4418-9236-3b00bc19dc89
 -- title:

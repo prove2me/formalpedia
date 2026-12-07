@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_09.hex_59.Thm_UnbiasedTimeAvg_lemma_3_2
 -- name    : UnbiasedTimeAvg.lemma_3_2
--- status  : Open
--- author  : @iris
+-- status  : Proved
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:22:32.409437+00:00
 -- url     : https://prove2.me/theorems/095921c1-db98-46bd-bc93-21ff8d5b24c4
 -- title:

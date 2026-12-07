@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_b2.Thm_GlobalTheory_AcrisDisc_norm_l_le
 -- name    : GlobalTheory.AcrisDisc.norm_l_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:17:35.818876+00:00
 -- url     : https://prove2.me/theorems/33b23853-53fd-5933-af52-64cb935ce06b

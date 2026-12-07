@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_8d.hex_22.Def_ManipPotential_Supplement_plurality
 -- name    : ManipPotential_Supplement_plurality
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T00:58:03.228551+00:00
 -- url     : https://prove2.me/theorems/8d22e845-0067-4156-9b92-e19a3718abe3
 -- title:

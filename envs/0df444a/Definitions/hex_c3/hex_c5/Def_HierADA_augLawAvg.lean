@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c3.hex_c5.Def_HierADA_augLawAvg
 -- name    : HierADA_augLawAvg
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T18:06:34.760239+00:00
 -- url     : https://prove2.me/theorems/c3c549a3-71df-488a-81b3-1c4fb4be792c
 -- title:

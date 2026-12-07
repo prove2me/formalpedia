@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d3.hex_e5.Def_AnytimeAdaVR_SMKind
 -- name    : AnytimeAdaVR_SMKind
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:26:46.159904+00:00
 -- url     : https://prove2.me/theorems/d3e513bd-c645-4bd4-ada6-d2ded92ce42e
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_b2.hex_13.Thm_InvRiskAlloc_proposition_7
 -- name    : InvRiskAlloc.proposition_7
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:19:17.229091+00:00
 -- url     : https://prove2.me/theorems/b213d59c-3efe-4d52-a517-6ea2bacf47b6
 -- title:

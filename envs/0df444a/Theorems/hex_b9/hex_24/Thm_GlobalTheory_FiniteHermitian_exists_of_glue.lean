@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_24.Thm_GlobalTheory_FiniteHermitian_exists_of_glue
 -- name    : GlobalTheory.FiniteHermitian.exists_of_glue
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:32:52.496182+00:00
 -- url     : https://prove2.me/theorems/b9243012-d366-5ef7-a17c-659ad6f7a52a

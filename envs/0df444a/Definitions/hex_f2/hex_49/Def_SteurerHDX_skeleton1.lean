@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f2.hex_49.Def_SteurerHDX_skeleton1
 -- name    : SteurerHDX_skeleton1
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T11:30:36.852916+00:00
 -- url     : https://prove2.me/theorems/f2492a21-26d3-41dd-9bf3-531ea16303e3
 -- title:

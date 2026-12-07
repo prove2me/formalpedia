@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c3.hex_81.Def_PeriodicEval_Admissible
 -- name    : PeriodicEval_Admissible
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:07:11.18133+00:00
 -- url     : https://prove2.me/theorems/c3816fbc-7fd6-4aa6-9ccb-99cf33b83c86
 -- title:

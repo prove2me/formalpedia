@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_58.hex_79.Def_MarketMakerAds_buysMM
 -- name    : MarketMakerAds_buysMM
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:33:21.224389+00:00
 -- url     : https://prove2.me/theorems/58790de4-2678-4adc-a319-dff206a44017
 -- title:

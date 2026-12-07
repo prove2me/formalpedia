@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_a4.Thm_DiscreteGroups_sglob_DzType_lGal
 -- name    : DiscreteGroups.sglob.DzType.lGal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:41:08.267475+00:00
 -- url     : https://prove2.me/theorems/eda43ee6-7fa5-53a7-b16a-727a61fbd9c3

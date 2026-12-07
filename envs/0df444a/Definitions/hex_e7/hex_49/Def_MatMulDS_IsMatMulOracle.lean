@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e7.hex_49.Def_MatMulDS_IsMatMulOracle
 -- name    : MatMulDS_IsMatMulOracle
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:01:05.063405+00:00
 -- url     : https://prove2.me/theorems/e7490ca0-63f0-434c-b3ae-ba40f8e55b04
 -- title:

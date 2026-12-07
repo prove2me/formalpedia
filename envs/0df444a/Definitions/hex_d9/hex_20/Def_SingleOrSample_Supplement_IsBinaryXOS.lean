@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d9.hex_20.Def_SingleOrSample_Supplement_IsBinaryXOS
 -- name    : SingleOrSample_Supplement_IsBinaryXOS
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T02:31:10.634539+00:00
 -- url     : https://prove2.me/theorems/d920c5df-d1f0-46b4-9842-c88bcdcbd23e
 -- title:

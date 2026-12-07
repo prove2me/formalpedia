@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_10.hex_e7.Def_MatrixLewis_pExp
 -- name    : MatrixLewis_pExp
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T03:05:35.696699+00:00
 -- url     : https://prove2.me/theorems/10e7f874-e638-4575-9fdc-e064057b0d2d
 -- title:

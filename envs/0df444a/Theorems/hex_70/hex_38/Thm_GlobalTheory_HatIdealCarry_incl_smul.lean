@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_38.Thm_GlobalTheory_HatIdealCarry_incl_smul
 -- name    : GlobalTheory.HatIdealCarry.incl_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:10:20.714128+00:00
 -- url     : https://prove2.me/theorems/703828fd-a4d6-5001-8492-ecebb3790a9c

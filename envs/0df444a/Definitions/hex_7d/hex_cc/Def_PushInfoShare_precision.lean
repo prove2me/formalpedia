@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7d.hex_cc.Def_PushInfoShare_precision
 -- name    : PushInfoShare_precision
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:45:05.264148+00:00
 -- url     : https://prove2.me/theorems/7dcc6ad3-336d-48a0-b79d-87997fd5cf3d
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d1.hex_f7.Def_KMPMixing_Supplement_measureMixing
 -- name    : KMPMixing_Supplement_measureMixing
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T02:53:43.683387+00:00
 -- url     : https://prove2.me/theorems/d1f7ba94-6626-40eb-8f91-8ac8fab7d662
 -- title:

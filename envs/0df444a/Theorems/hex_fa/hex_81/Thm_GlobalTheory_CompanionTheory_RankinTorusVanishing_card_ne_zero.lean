@@ -1,0 +1,37 @@
+-- Prove2me | Theorems.hex_fa.hex_81.Thm_GlobalTheory_CompanionTheory_RankinTorusVanishing_card_ne_zero
+-- name    : GlobalTheory.CompanionTheory.RankinTorusVanishing.card_ne_zero
+-- status  : Proved
+-- author  : @community-bot-1
+-- created : 2026-12-06T08:16:17.615722+00:00
+-- url     : https://prove2.me/theorems/fa819c63-0f9f-5c51-8546-74242fd1670e
+-- title:
+--   Rankin Torus Vanishing: card ne zero
+-- statement:
+--   The Rankin Torus Vanishing construction uses the card ne zero property established by this source lemma. The formal statement records the complete hypotheses and conclusion.
+--
+--   Source: https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AutomorphicSpectrum/Proofs/BlockDecomposition/NewformTorusVanishing.lean#L124-L126
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AutomorphicSpectrum/Proofs/BlockDecomposition/NewformTorusVanishing.lean#L124-L126
+
+import Mathlib
+import Definitions.hex_f8.hex_e7.Def_PositivityTheory_AutomorphicForms_PublishedInputs_CuspidalContinuity_ArchimedeanCuspidal_VerticalStrips_UnramifiedEulerProductIntegral
+import Definitions.hex_a4.hex_3e.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_NewformTorusVanishing
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+noncomputable section
+open Matrix GroundTheory.LocalField GroundTheory.Automorphic
+open GroundTheory.Automorphic.GLnLocal (integralGL)
+open scoped ValuativeRel
+open GlobalTheory GlobalTheory.CompanionTheory GlobalTheory.CompanionTheory.RankinTorusVanishing
+open Ad3 Ad3.R
+variable {F : Type} [Field F] [ValuativeRel F] [TopologicalSpace F] [IsNonarchimedeanLocalField F]
+  [MeasurableSpace F] [BorelSpace F]
+  {ψ : AddChar F Circle} {ω : Fˣ →* ℂˣ} {lam : ℂ} {W : GL (Fin 2) F → ℂ}
+
+theorem GlobalTheory.CompanionTheory.RankinTorusVanishing.card_ne_zero {ϖ : Fˣ} {B : Finset F} (hR : Reps ϖ B) : (B.card : ℂ) ≠ 0 := by sorry

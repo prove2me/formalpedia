@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_0b.hex_fc.Thm_RockafellianRelax_tilt_epiConverges
 -- name    : RockafellianRelax.tilt_epiConverges
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:36:00.001544+00:00
 -- url     : https://prove2.me/theorems/0bfc070f-25a4-4224-ad3f-c8a2146ead98
 -- title:

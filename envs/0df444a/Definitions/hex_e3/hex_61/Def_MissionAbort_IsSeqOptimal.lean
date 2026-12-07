@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e3.hex_61.Def_MissionAbort_IsSeqOptimal
 -- name    : MissionAbort_IsSeqOptimal
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:52:36.070636+00:00
 -- url     : https://prove2.me/theorems/e3613544-57ee-4784-b7e0-bb11fc68a409
 -- title:

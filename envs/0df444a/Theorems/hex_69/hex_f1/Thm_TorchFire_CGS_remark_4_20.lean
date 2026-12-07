@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_69.hex_f1.Thm_TorchFire_CGS_remark_4_20
 -- name    : TorchFire.CGS.remark_4_20
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-11T08:39:47.458042+00:00
 -- url     : https://prove2.me/theorems/69f1852f-bc69-47c6-82fc-ac95ee3a1876
 -- title:

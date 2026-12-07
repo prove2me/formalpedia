@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_30.Thm_GlobalTheory_WeilTwistExists_exists_isWeil
 -- name    : GlobalTheory.WeilTwistExists.exists_isWeil
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:24:47.608206+00:00
 -- url     : https://prove2.me/theorems/ec305994-72e5-5dd8-bc02-a794c81dea13

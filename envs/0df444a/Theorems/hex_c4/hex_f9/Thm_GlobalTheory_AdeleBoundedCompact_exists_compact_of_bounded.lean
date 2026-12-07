@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_f9.Thm_GlobalTheory_AdeleBoundedCompact_exists_compact_of_bounded
 -- name    : GlobalTheory.AdeleBoundedCompact.exists_compact_of_bounded
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:03:09.699963+00:00
 -- url     : https://prove2.me/theorems/c4f9e4e9-f2dd-51e7-86b0-5a2d5c9e7f80

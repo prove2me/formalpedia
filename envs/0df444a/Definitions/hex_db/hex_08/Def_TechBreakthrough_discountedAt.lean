@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_db.hex_08.Def_TechBreakthrough_discountedAt
 -- name    : TechBreakthrough_discountedAt
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:31:47.603047+00:00
 -- url     : https://prove2.me/theorems/db089896-ff6a-475b-8335-84d349cd7871
 -- title:

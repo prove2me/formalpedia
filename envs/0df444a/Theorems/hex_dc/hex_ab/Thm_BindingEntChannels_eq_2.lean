@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_dc.hex_ab.Thm_BindingEntChannels_eq_2
 -- name    : BindingEntChannels.eq_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:40:04.585576+00:00
 -- url     : https://prove2.me/theorems/dcabcdfc-db34-4b18-809f-6aacc6df5071
 -- title:

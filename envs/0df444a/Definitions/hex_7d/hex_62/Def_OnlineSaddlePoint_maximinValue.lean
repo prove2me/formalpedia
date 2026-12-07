@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7d.hex_62.Def_OnlineSaddlePoint_maximinValue
 -- name    : OnlineSaddlePoint_maximinValue
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:12:17.603448+00:00
 -- url     : https://prove2.me/theorems/7d62b6d1-511f-46ba-9172-92607a156255
 -- title:

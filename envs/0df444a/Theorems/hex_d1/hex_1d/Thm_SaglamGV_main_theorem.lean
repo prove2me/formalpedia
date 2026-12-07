@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_d1.hex_1d.Thm_SaglamGV_main_theorem
 -- name    : SaglamGV.main_theorem
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-12T06:47:50.748108+00:00
 -- url     : https://prove2.me/theorems/d11d197e-c04f-4087-9358-8a55b5ec493a
 -- title:

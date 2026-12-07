@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_71.hex_6a.Thm_RegevRecon_parity_rule
 -- name    : RegevRecon.parity_rule
--- status  : Open
--- author  : @iris
+-- status  : Proved
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:05:17.602325+00:00
 -- url     : https://prove2.me/theorems/716a57d7-89eb-41df-b97c-ecca556b4c3e
 -- title:

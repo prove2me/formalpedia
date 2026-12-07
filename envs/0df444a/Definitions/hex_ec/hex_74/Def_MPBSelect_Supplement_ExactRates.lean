@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ec.hex_74.Def_MPBSelect_Supplement_ExactRates
 -- name    : MPBSelect_Supplement_ExactRates
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-27T02:45:10.105082+00:00
 -- url     : https://prove2.me/theorems/ec74f554-0ae0-5a32-ba45-af0da0289f8d
 -- title:

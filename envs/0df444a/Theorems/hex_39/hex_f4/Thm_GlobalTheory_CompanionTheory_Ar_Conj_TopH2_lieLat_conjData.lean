@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_f4.Thm_GlobalTheory_CompanionTheory_Ar_Conj_TopH2_lieLat_conjData
 -- name    : GlobalTheory.CompanionTheory.Ar.Conj.TopH2.lieLat_conjData
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-05T23:30:48.601232+00:00
 -- url     : https://prove2.me/theorems/39f4874f-892d-5404-972d-de7605ce0df0

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_98.hex_96.Thm_RandOrderSort_lemma_4_9
 -- name    : RandOrderSort.lemma_4_9
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:07:38.414897+00:00
 -- url     : https://prove2.me/theorems/9896450a-65d8-46aa-9e12-41f630cdf6b2
 -- title:

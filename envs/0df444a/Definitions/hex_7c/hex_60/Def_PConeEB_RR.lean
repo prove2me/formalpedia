@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7c.hex_60.Def_PConeEB_RR
 -- name    : PConeEB_RR
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:31:52.485406+00:00
 -- url     : https://prove2.me/theorems/7c6063cc-0a96-422a-afd6-60103fdbd13a
 -- title:

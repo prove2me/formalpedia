@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a3.hex_2d.Def_TermCycDich_OutcomeCorrect
 -- name    : TermCycDich_OutcomeCorrect
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T21:46:58.12352+00:00
 -- url     : https://prove2.me/theorems/a32d33ca-18db-49fd-ba6e-8fe8e62733d7
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_67.hex_70.Def_FourMsgQMA_Supplement_Arg6
 -- name    : FourMsgQMA_Supplement_Arg6
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T05:24:05.20955+00:00
 -- url     : https://prove2.me/theorems/677062f2-6e34-4dd5-9002-32282c187a37
 -- title:

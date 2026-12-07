@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_b3.Thm_GlobalTheory_CayleyBlock_TopRename_mem_range_of_graph
 -- name    : GlobalTheory.CayleyBlock.TopRename.mem_range_of_graph
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-05T18:52:31.721035+00:00
 -- url     : https://prove2.me/theorems/5ab3da8e-fe0b-5d07-b4bb-ccc93ddccc0e

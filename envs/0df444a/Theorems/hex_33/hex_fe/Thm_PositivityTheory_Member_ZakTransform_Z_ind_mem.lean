@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_fe.Thm_PositivityTheory_Member_ZakTransform_Z_ind_mem
 -- name    : PositivityTheory.Member.ZakTransform.Z.ind_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:19:31.582912+00:00
 -- url     : https://prove2.me/theorems/33fe096a-a474-52cb-a856-ebec8a43244a

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b0.hex_a0.Def_KallMayerSLP_RecourseBounds_vertexProb
 -- name    : KallMayerSLP_RecourseBounds_vertexProb
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:11:54.231972+00:00
 -- url     : https://prove2.me/theorems/b0a0fb94-3245-4149-aac8-575cae4ebc86
 -- title:

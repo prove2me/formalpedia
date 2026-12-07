@@ -1,0 +1,31 @@
+-- Prove2me | solution 2 for GlobalTheory.UnitaryHighestWeight.Jm_allPos
+-- status  : ACCEPTED   (prove)
+-- author  : @もち
+-- created : 2026-12-07T09:52:59.597427+00:00
+-- url     : https://prove2.me/submissions/60a0f03a-908f-4466-ac26-4bb44ce0dd52
+
+import Mathlib
+import Definitions.hex_cd.hex_92.Def_Development_AbelianVarietyTheory_Definitions_Jets_SideFam
+import Definitions.hex_09.hex_f7.Def_Development_AbelianVarietyTheory_Definitions_Jets_SumIoPr
+import Definitions.hex_02.hex_1c.Def_Development_AbelianVarietyTheory_Proofs_JetHarmonics_ExistsDerivedActionFiniteDimUnitaryRepStatement
+import Definitions.hex_a6.hex_00.Def_Development_AbelianVarietyTheory_Proofs_JetHarmonics_WeightCompactDominanceOfMemHighestWeightSpanStatement
+import Definitions.hex_20.hex_d0.Def_Formalism_RealPlaceAnalysis_RealPlaceTaylor_IsCompactInvariantCompactSpan
+import Definitions.hex_fa.hex_a2.Def_Formalism_RealPlaceAnalysis_RealPlaceTaylor_CompactExponentialSurjective
+import Definitions.hex_78.hex_da.Def_Development_AbelianVarietyTheory_Proofs_JetHarmonics_ExistsHighestWeightIrreducibleUnitaryRepU
+import Theorems.hex_23.hex_59.Thm_GlobalTheory_UnitaryDerived_Jm_allPos
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open BranchingSupport Formalism.FourierDecayAlt Formalism.FourierDecayAlt.ThreeDimData Matrix MeasureTheory Finset
+open scoped InnerProductSpace ENNReal
+noncomputable section
+open GlobalTheory GlobalTheory.UnitaryHighestWeight
+open PI.UpqRep
+theorem solution (k : ℕ) : Jm (allPos k) = 1 := by 
+  first | rfl | exact Iff.rfl | (ext; simp) | simp | simp_all | tauto | ring | omega | positivity

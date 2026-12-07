@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_18.hex_85.Def_ApproxVI_IsUSC
 -- name    : ApproxVI_IsUSC
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:13:32.632017+00:00
 -- url     : https://prove2.me/theorems/1885a92e-56af-4d99-bef0-6f448c7284b1
 -- title:

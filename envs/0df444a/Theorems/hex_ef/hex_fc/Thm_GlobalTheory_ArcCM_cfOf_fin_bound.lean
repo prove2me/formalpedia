@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_fc.Thm_GlobalTheory_ArcCM_cfOf_fin_bound
 -- name    : GlobalTheory.ArcCM.cfOf_fin_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-05T20:15:29.488182+00:00
 -- url     : https://prove2.me/theorems/effc00b6-ae44-5ba6-97d9-17edda789e8c

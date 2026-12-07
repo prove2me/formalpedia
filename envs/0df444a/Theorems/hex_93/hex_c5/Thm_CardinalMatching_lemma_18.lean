@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_93.hex_c5.Thm_CardinalMatching_lemma_18
 -- name    : CardinalMatching.lemma_18
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:29:44.592815+00:00
 -- url     : https://prove2.me/theorems/93c531cd-b00f-4a72-a671-bf6bd3b9bed8
 -- title:

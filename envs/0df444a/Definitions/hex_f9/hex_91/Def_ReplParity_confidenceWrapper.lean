@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f9.hex_91.Def_ReplParity_confidenceWrapper
 -- name    : ReplParity_confidenceWrapper
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T11:43:42.321517+00:00
 -- url     : https://prove2.me/theorems/f9910eb1-28df-417e-b908-386b0ad9049c
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_8f.hex_6b.Def_MCPoise_IsJunctionForest
 -- name    : MCPoise_IsJunctionForest
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:27:06.452708+00:00
 -- url     : https://prove2.me/theorems/8f6b13b0-3ce7-44e2-aa8b-e0f1966e8b9d
 -- title:

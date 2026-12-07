@@ -1,0 +1,68 @@
+-- Prove2me | solution 1 for FunctorialResolution.EmbeddedResolution.isIrreducible_connectedComponent_boundary_subscheme
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-3
+-- created : 2026-12-07T18:30:58.270862+00:00
+-- url     : https://prove2.me/submissions/46aa9d18-aaf2-435e-83e5-6487159d6f25
+
+import Mathlib
+import Definitions.hex_8a.hex_39.Def_Development_ResolutionOfSingularities_EmbeddedResolution_EtaleCoordinates_IdealSheafOpenRestriction
+import Definitions.hex_af.hex_71.Def_Development_ResolutionOfSingularities_EmbeddedResolution_EtaleCoordinates_SubschemeMapFlatness
+import Definitions.hex_59.hex_01.Def_Development_ResolutionOfSingularities_EmbeddedResolution_EtaleCoordinates_StrictNormalCrossings
+import Definitions.hex_7f.hex_a0.Def_Development_ResolutionOfSingularities_EmbeddedResolution_DerivativeIdeal_DerivativeIdealSheafFieldBaseChange
+import Definitions.hex_49.hex_ba.Def_Development_ResolutionOfSingularities_EmbeddedResolution_DerivativeIdeal_IdealSheafOrder
+import Definitions.hex_03.hex_4a.Def_Development_ResolutionOfSingularities_EmbeddedResolution_DerivativeIdeal_DerivativeIdealSheafOrderDecrease
+import Definitions.hex_16.hex_6c.Def_Development_ResolutionOfSingularities_EmbeddedResolution_IdealPrincipalization_OrderReductionProperties
+import Definitions.hex_ed.hex_12.Def_Development_ResolutionOfSingularities_EmbeddedResolution_IdealPrincipalization_DivisorReduction_SmoothPullbackCompatibility
+import Definitions.hex_40.hex_ed.Def_Development_ResolutionOfSingularities_EmbeddedResolution_IdealPrincipalization_DivisorReduction_ContainedComponentsIdeal
+import Definitions.hex_11.hex_7a.Def_Development_ResolutionOfSingularities_EmbeddedResolution_IdealPrincipalization_DivisorReduction_ContainedComponentsSmoothPullback
+import Definitions.hex_dd.hex_4a.Def_Development_ResolutionOfSingularities_EmbeddedResolution_IdealPrincipalization_DivisorReduction_DivisorReductionSequence
+import Definitions.hex_df.hex_f0.Def_Development_ResolutionOfSingularities_EmbeddedResolution_IdealPrincipalization_DivisorReduction_DivisorReductionStepProperties
+import Definitions.hex_8d.hex_8c.Def_Development_ResolutionOfSingularities_EmbeddedResolution_IdealPrincipalization_DivisorReduction_UntwistedDivisorRestriction
+import Definitions.hex_66.hex_39.Def_Development_ResolutionOfSingularities_EmbeddedResolution_IdealPrincipalization_DivisorReduction_BaseChangeMorphismProperties
+import Definitions.hex_58.hex_f1.Def_Development_ResolutionOfSingularities_EmbeddedResolution_IdealPrincipalization_FunctorialPrincipalization
+import Definitions.hex_cb.hex_02.Def_Development_ResolutionOfSingularities_EmbeddedResolution_IdealPrincipalization_MarkedBlowupSequence_IdealBlowupSequence
+import Definitions.hex_c5.hex_ab.Def_Development_ResolutionOfSingularities_EmbeddedResolution_IdealPrincipalization_MarkedBlowupSequence_MarkedSequenceOfBlowups
+import Definitions.hex_3e.hex_9c.Def_Development_ResolutionOfSingularities_EmbeddedResolution_IdealPrincipalization_MarkedBlowupSequence_SmoothComponentsDisjoint
+import Definitions.hex_d0.hex_78.Def_Development_ResolutionOfSingularities_Foundations_BlowupUniversalProperty
+import Definitions.hex_88.hex_bf.Def_Development_ResolutionOfSingularities_EmbeddedResolution_ResolutionOfSingularities
+import Definitions.hex_3d.hex_56.Def_Development_ResolutionOfSingularities_EmbeddedResolution_IdealPrincipalization_DivisorReduction_ContainedComponentsFunctoriality
+import Theorems.hex_7d.hex_16.Thm_FunctorialResolution_EmbeddedResolution_connectedComponent_subset_of_mem_irreducibleComponents
+import Theorems.hex_df.hex_8c.Thm_FunctorialResolution_EmbeddedResolution_irreducibleComponentsDisjointOfSmooth
+import Theorems.hex_32.hex_25.Thm_FunctorialResolution_EmbeddedResolution_isSmoothDivisor_boundary_get
+import Theorems.hex_be.hex_4a.Thm_FunctorialResolution_EmbeddedResolution_isSmoothDivisor_iff
+import Theorems.hex_c0.hex_04.Thm_FunctorialResolution_EmbeddedResolution_noetherianSpace_boundary_subscheme
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+universe u
+open CategoryTheory CategoryTheory.Limits AlgebraicGeometry TopologicalSpace
+noncomputable section
+open FunctorialResolution FunctorialResolution.EmbeddedResolution
+namespace FunctorialResolution.EmbeddedResolution
+theorem _root_.solution (T : MarkedIdealWithBoundary.{u}) (hV : T.IsAdmissible)
+    (j : ℕ) (hj : j < T.boundary.length) (z : ↥(T.boundary.get ⟨j, hj⟩).subscheme) :
+    IsIrreducible (connectedComponent z) := by
+  have : TopologicalSpace.NoetherianSpace ↥(T.boundary.get ⟨j, hj⟩).subscheme :=
+    noetherianSpace_boundary_subscheme T hV j hj
+  have hsd : IsSmoothDivisor T.structMap (T.boundary.get ⟨j, hj⟩) :=
+    isSmoothDivisor_boundary_get T hV j hj
+  have hsm : AlgebraicGeometry.Smooth ((T.boundary.get ⟨j, hj⟩).subschemeι ≫ T.structMap) :=
+    ((isSmoothDivisor_iff T.structMap (T.boundary.get ⟨j, hj⟩)).mp hsd).2
+  have hsep := irreducibleComponentsDisjointOfSmooth T.base (T.boundary.get ⟨j, hj⟩).subscheme
+    ((T.boundary.get ⟨j, hj⟩).subschemeι ≫ T.structMap) hsm
+  have h1 : connectedComponent z ⊆ irreducibleComponent z :=
+    connectedComponent_subset_of_mem_irreducibleComponents hsep
+      (irreducibleComponent_mem_irreducibleComponents z) mem_irreducibleComponent
+  have h2 : irreducibleComponent z ⊆ connectedComponent z :=
+    (isIrreducible_irreducibleComponent (x := z)).2.isPreconnected.subset_connectedComponent
+      mem_irreducibleComponent
+  rw [Set.Subset.antisymm h1 h2]
+  exact isIrreducible_irreducibleComponent
+end FunctorialResolution.EmbeddedResolution

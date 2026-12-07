@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_3f.Thm_GlobalTheory_PlaceAbove_nnnorm_lt_one
 -- name    : GlobalTheory.PlaceAbove.nnnorm_lt_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:50:38.440839+00:00
 -- url     : https://prove2.me/theorems/083f8496-f925-5a76-b22f-366819569135

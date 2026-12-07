@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_ae.Thm_GlobalTheory_WittIso_map_mem_UA
 -- name    : GlobalTheory.WittIso.map_mem_UA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:21:27.359147+00:00
 -- url     : https://prove2.me/theorems/e9ae4f40-924d-5ced-aa3c-2b50bcbc4ecc

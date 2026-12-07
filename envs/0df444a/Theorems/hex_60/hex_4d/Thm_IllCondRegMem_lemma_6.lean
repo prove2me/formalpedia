@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_60.hex_4d.Thm_IllCondRegMem_lemma_6
 -- name    : IllCondRegMem.lemma_6
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T09:55:36.152507+00:00
 -- url     : https://prove2.me/theorems/604d289d-6929-4948-9bf0-76b324a893dc
 -- title:

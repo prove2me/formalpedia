@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e6.hex_7b.Def_FlexRigidity_withAnc
 -- name    : FlexRigidity_withAnc
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:20:49.861545+00:00
 -- url     : https://prove2.me/theorems/e67becde-5a87-49f3-a3e6-60e8fe443cc7
 -- title:

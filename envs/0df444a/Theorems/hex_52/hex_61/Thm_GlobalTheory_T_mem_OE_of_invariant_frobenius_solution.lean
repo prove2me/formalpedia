@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_61.Thm_GlobalTheory_T_mem_OE_of_invariant_frobenius_solution
 -- name    : GlobalTheory.T.mem_OE_of_invariant_frobenius_solution
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T04:18:00.679003+00:00
 -- url     : https://prove2.me/theorems/5261494b-7afb-5544-8bf5-97289f41df15

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_a5.Thm_GlobalTheory_TSetDenom_int_of_double_coset
 -- name    : GlobalTheory.TSetDenom.int_of_double_coset
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:23:45.958074+00:00
 -- url     : https://prove2.me/theorems/37a5649a-b141-5cbd-b19b-ff9fc2669d26

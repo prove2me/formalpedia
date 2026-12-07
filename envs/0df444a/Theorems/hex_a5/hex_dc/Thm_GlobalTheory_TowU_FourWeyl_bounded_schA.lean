@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_dc.Thm_GlobalTheory_TowU_FourWeyl_bounded_schA
 -- name    : GlobalTheory.TowU.FourWeyl.bounded_schA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:17:24.204198+00:00
 -- url     : https://prove2.me/theorems/a5dc21ba-a512-57af-ba48-3eade5592121

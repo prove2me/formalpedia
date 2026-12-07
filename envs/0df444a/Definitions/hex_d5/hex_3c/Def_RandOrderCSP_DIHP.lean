@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d5.hex_3c.Def_RandOrderCSP_DIHP
 -- name    : RandOrderCSP_DIHP
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:10:52.541451+00:00
 -- url     : https://prove2.me/theorems/d53c584c-9ae8-4df8-a0bf-9e91ced53828
 -- title:

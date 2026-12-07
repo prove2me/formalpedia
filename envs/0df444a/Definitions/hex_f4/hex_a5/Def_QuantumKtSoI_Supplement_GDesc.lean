@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f4.hex_a5.Def_QuantumKtSoI_Supplement_GDesc
 -- name    : QuantumKtSoI_Supplement_GDesc
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-22T04:37:18.365547+00:00
 -- url     : https://prove2.me/theorems/f4a58628-3106-45ec-b58a-8bf2f7da3d0e
 -- title:

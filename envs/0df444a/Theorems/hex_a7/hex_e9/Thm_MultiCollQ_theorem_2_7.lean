@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_a7.hex_e9.Thm_MultiCollQ_theorem_2_7
 -- name    : MultiCollQ.theorem_2_7
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T23:16:29.375257+00:00
 -- url     : https://prove2.me/theorems/a7e9367c-e24c-483a-972a-bfdf73e9c0ad
 -- title:

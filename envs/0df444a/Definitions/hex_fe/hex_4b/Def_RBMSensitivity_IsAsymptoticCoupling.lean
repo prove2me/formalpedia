@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_fe.hex_4b.Def_RBMSensitivity_IsAsymptoticCoupling
 -- name    : RBMSensitivity_IsAsymptoticCoupling
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:29:36.418668+00:00
 -- url     : https://prove2.me/theorems/fe4b3cb1-82a6-4d9c-8d16-09bf92c2a9a9
 -- title:

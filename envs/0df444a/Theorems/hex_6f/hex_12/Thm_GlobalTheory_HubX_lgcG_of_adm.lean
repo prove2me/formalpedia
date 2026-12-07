@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_12.Thm_GlobalTheory_HubX_lgcG_of_adm
 -- name    : GlobalTheory.HubX.lgcG_of_adm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:37:13.909015+00:00
 -- url     : https://prove2.me/theorems/6f1248ab-df39-55cd-b776-3e97ca4200cc

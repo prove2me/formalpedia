@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_db.hex_0e.Def_SpacePropTest_Fourier
 -- name    : SpacePropTest_Fourier
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T09:55:36.134474+00:00
 -- url     : https://prove2.me/theorems/db0edd80-bede-4dbc-b994-d4d46cfd876f
 -- title:

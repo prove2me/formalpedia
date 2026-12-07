@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5e.hex_35.Def_RandPurIso_Completion_opNorm
 -- name    : RandPurIso_Completion_opNorm
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:26:15.145701+00:00
 -- url     : https://prove2.me/theorems/5e3560bd-b897-462b-82ad-19287095f158
 -- title:

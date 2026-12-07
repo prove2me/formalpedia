@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_ae.Thm_GlobalTheory_SeriesTie_evK_eq_sum
 -- name    : GlobalTheory.SeriesTie.evK_eq_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:57:59.011894+00:00
 -- url     : https://prove2.me/theorems/17ae9401-420f-5bfc-a1f1-9d864903a134

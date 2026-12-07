@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_64.hex_df.Def_AvgCaseTI_UniqueSimpleEig
 -- name    : AvgCaseTI_UniqueSimpleEig
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:42:25.285779+00:00
 -- url     : https://prove2.me/theorems/64dfd331-b29d-46ee-87b0-b6de1a6552bc
 -- title:

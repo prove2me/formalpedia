@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_91.Thm_GlobalTheory_LeviPlaneSection_conjM_map
 -- name    : GlobalTheory.LeviPlaneSection.conjM_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:42:34.947774+00:00
 -- url     : https://prove2.me/theorems/d491d1ef-d1e8-5080-9594-5153e74ca4a1

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_82.hex_e3.Def_LawLocalComp_IsMonotoneNorm
 -- name    : LawLocalComp_IsMonotoneNorm
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T03:09:53.895662+00:00
 -- url     : https://prove2.me/theorems/82e39c53-6242-4fa4-a717-e1d9f3f808ff
 -- title:

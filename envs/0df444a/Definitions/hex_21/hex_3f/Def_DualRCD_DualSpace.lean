@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_21.hex_3f.Def_DualRCD_DualSpace
 -- name    : DualRCD_DualSpace
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:44:29.908954+00:00
 -- url     : https://prove2.me/theorems/213f9905-8016-4a15-8126-6dae5dbaee6a
 -- title:

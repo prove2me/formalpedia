@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3a.hex_b0.Def_MonoidProdQ_Supplement_extEquiv
 -- name    : MonoidProdQ_Supplement_extEquiv
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T11:08:41.182461+00:00
 -- url     : https://prove2.me/theorems/3ab018d6-ae9a-474f-80f8-e0af617bd6dd
 -- title:

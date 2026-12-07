@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_73.hex_70.Thm_RobustCtxPricing_Supplement_theorem_5_4
 -- name    : RobustCtxPricing.Supplement.theorem_5_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T02:05:39.717499+00:00
 -- url     : https://prove2.me/theorems/73707e58-c8ee-4d03-a463-86596ad628c6
 -- title:

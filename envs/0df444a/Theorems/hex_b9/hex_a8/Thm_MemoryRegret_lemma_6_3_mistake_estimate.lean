@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_b9.hex_a8.Thm_MemoryRegret_lemma_6_3_mistake_estimate
 -- name    : MemoryRegret.lemma_6_3_mistake_estimate
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T05:42:06.866395+00:00
 -- url     : https://prove2.me/theorems/b9a86a1f-6e5a-4bea-b111-6c034883c200
 -- title:

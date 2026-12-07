@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_5c.Thm_DiscountedDP_Stationary_theorem6b_p_optimal_stationary
 -- name    : DiscountedDP.Stationary.theorem6b_p_optimal_stationary
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-05T01:39:44.727687+00:00
 -- url     : https://prove2.me/theorems/415c7adc-290c-4dfb-b72f-dfe2fd674023

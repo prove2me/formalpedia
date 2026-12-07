@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_a6.hex_43.Thm_PWDB_eq_20_22
 -- name    : PWDB.eq_20_22
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T13:39:15.897595+00:00
 -- url     : https://prove2.me/theorems/a643b43d-f863-4447-9245-8e704415357f
 -- title:

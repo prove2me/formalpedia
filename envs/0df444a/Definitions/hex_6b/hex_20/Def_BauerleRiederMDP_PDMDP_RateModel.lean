@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_6b.hex_20.Def_BauerleRiederMDP_PDMDP_RateModel
 -- name    : BauerleRiederMDP_PDMDP_RateModel
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:29:22.234198+00:00
 -- url     : https://prove2.me/theorems/6b20e499-7aac-44f5-a7d7-80e3c83eb65c
 -- title:

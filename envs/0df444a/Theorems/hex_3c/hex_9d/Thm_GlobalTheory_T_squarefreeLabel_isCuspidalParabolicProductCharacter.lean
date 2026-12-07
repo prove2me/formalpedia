@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_9d.Thm_GlobalTheory_T_squarefreeLabel_isCuspidalParabolicProductCharacter
 -- name    : GlobalTheory.T.squarefreeLabel_isCuspidalParabolicProductCharacter
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:10:35.14148+00:00
 -- url     : https://prove2.me/theorems/3c9df139-93a7-5443-8791-b6f72a26ef68

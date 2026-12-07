@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_dd.Thm_GlobalTheory_T_isIntegral_of_integral_matrix_charpoly_root
 -- name    : GlobalTheory.T.isIntegral_of_integral_matrix_charpoly_root
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:07:56.880885+00:00
 -- url     : https://prove2.me/theorems/c1dd0818-8029-5d2d-8f33-36a6195754bc

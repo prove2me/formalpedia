@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a0.hex_5f.Def_KnownFidelity_Rank_cycleWeight
 -- name    : KnownFidelity_Rank_cycleWeight
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T21:46:51.776433+00:00
 -- url     : https://prove2.me/theorems/a05fa9e2-5b42-4c9f-8781-af5b1b9ab47a
 -- title:

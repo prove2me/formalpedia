@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_4a.hex_59.Thm_ConstrainedTrading_theorem_3_1_problemEA_integral_optimum
 -- name    : ConstrainedTrading.theorem_3_1_problemEA_integral_optimum
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:21:23.667761+00:00
 -- url     : https://prove2.me/theorems/4a598353-740e-4067-9a02-d7932b75cc58
 -- title:

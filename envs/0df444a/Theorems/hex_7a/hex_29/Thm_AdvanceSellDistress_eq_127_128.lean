@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_7a.hex_29.Thm_AdvanceSellDistress_eq_127_128
 -- name    : AdvanceSellDistress.eq_127_128
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:25:17.903512+00:00
 -- url     : https://prove2.me/theorems/7a295f34-9621-4975-ace3-05cd8ffa7159
 -- title:

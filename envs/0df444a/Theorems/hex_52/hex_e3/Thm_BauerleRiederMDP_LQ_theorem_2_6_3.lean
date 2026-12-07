@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_52.hex_e3.Thm_BauerleRiederMDP_LQ_theorem_2_6_3
 -- name    : BauerleRiederMDP.LQ.theorem_2_6_3
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:25:09.149997+00:00
 -- url     : https://prove2.me/theorems/52e31deb-d734-4044-82e6-0220a312df5f
 -- title:

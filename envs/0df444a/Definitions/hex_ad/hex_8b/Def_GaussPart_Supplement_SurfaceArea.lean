@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ad.hex_8b.Def_GaussPart_Supplement_SurfaceArea
 -- name    : GaussPart_Supplement_SurfaceArea
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T05:00:57.672578+00:00
 -- url     : https://prove2.me/theorems/ad8b295d-2478-42c8-bac6-4f4ad611cdfc
 -- title:

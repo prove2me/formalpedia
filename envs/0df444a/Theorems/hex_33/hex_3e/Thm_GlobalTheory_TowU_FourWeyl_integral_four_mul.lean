@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_3e.Thm_GlobalTheory_TowU_FourWeyl_integral_four_mul
 -- name    : GlobalTheory.TowU.FourWeyl.integral_four_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:21:42.524875+00:00
 -- url     : https://prove2.me/theorems/333e2376-fe72-5a72-8ab1-d6950734d431

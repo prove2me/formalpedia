@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_1b.Thm_PositivityTheory_Rg_Sw_Glob_GaussH_trace_cyc
 -- name    : PositivityTheory.Rg.Sw.Glob.GaussH.trace_cyc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:31:04.133083+00:00
 -- url     : https://prove2.me/theorems/bf1b74a4-8545-5f30-8053-095dc5ced462

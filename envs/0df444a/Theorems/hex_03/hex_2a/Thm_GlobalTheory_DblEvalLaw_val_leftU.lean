@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_2a.Thm_GlobalTheory_DblEvalLaw_val_leftU
 -- name    : GlobalTheory.DblEvalLaw.val_leftU
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:05:45.724682+00:00
 -- url     : https://prove2.me/theorems/032a28b9-f87b-5c31-9a0f-46d41fbff9ef

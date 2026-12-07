@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_2d.hex_51.Def_MayersQBC_expectedFidelity
 -- name    : MayersQBC_expectedFidelity
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T15:26:19.012738+00:00
 -- url     : https://prove2.me/theorems/2d511231-af7f-4db2-83e5-a611f19ce501
 -- title:

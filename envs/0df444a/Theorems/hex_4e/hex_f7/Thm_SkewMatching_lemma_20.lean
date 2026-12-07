@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_4e.hex_f7.Thm_SkewMatching_lemma_20
 -- name    : SkewMatching.lemma_20
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T11:12:34.363767+00:00
 -- url     : https://prove2.me/theorems/4ef74c25-4ef8-49a2-aba4-ab1baa22ab91
 -- title:

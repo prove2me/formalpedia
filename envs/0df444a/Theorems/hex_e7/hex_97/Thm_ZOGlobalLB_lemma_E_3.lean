@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_e7.hex_97.Thm_ZOGlobalLB_lemma_E_3
 -- name    : ZOGlobalLB.lemma_E_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T03:51:30.925702+00:00
 -- url     : https://prove2.me/theorems/e7973754-27e1-4a84-a6bd-1b10add68b9d
 -- title:

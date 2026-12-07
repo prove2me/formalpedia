@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_88.hex_bd.Thm_SecondBestBT_lemma_3_4
 -- name    : SecondBestBT.lemma_3_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:44:42.260607+00:00
 -- url     : https://prove2.me/theorems/88bd00dd-6c7a-4841-8d63-2a346bca8099
 -- title:

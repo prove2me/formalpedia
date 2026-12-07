@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_9b.hex_45.Thm_TrDegJac_lemma_4_11
 -- name    : TrDegJac.lemma_4_11
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:37:14.603532+00:00
 -- url     : https://prove2.me/theorems/9b45b5b2-374f-4782-8c3f-19640f52d1e3
 -- title:

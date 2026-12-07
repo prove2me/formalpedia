@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_51.hex_d9.Def_SingleInteraction_SIHInstance_Valid
 -- name    : SingleInteraction_SIHInstance_Valid
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T07:54:28.718214+00:00
 -- url     : https://prove2.me/theorems/51d9a7d8-12c8-4121-bf51-486cf0b2238a
 -- title:

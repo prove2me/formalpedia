@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7b.hex_12.Def_CompDesignBFM_IsSelfBounding
 -- name    : CompDesignBFM_IsSelfBounding
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T06:33:13.69125+00:00
 -- url     : https://prove2.me/theorems/7b12df61-b2cd-4fb8-9eb1-f0056613bf61
 -- title:

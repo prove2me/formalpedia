@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_70.hex_10.Def_AutobidSPPE_alloc
 -- name    : AutobidSPPE_alloc
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T17:59:03.655481+00:00
 -- url     : https://prove2.me/theorems/7010c0c4-a79c-468b-a00b-be4dad69c9b1
 -- title:

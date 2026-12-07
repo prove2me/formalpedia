@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_f0.Thm_PositivityTheory_RgBcC_Bridge_defect_succ
 -- name    : PositivityTheory.RgBcC.Bridge.defect_succ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:40:06.700853+00:00
 -- url     : https://prove2.me/theorems/7bf03e6a-1f4b-5711-8950-4ac927992cda

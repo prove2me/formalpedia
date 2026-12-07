@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_2a.hex_6e.Def_RobustBoolPCSP_FixingSet
 -- name    : RobustBoolPCSP_FixingSet
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:22:01.398216+00:00
 -- url     : https://prove2.me/theorems/2a6ebdb5-222a-450d-9a7d-f6cb38d41c02
 -- title:

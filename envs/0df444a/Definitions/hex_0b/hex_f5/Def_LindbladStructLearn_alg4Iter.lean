@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0b.hex_f5.Def_LindbladStructLearn_alg4Iter
 -- name    : LindbladStructLearn_alg4Iter
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T22:00:59.528338+00:00
 -- url     : https://prove2.me/theorems/0bf55cfb-c7bb-4368-9fde-2100c99c7246
 -- title:

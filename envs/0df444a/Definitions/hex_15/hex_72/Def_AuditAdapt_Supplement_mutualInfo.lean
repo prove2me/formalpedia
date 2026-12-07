@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_15.hex_72.Def_AuditAdapt_Supplement_mutualInfo
 -- name    : AuditAdapt_Supplement_mutualInfo
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T19:34:31.144975+00:00
 -- url     : https://prove2.me/theorems/157287b1-33bd-4d37-940a-6ec1b4355002
 -- title:

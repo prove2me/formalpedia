@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_60.hex_0d.Def_ArcFlowBPP_coverage
 -- name    : ArcFlowBPP_coverage
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T18:05:10.692084+00:00
 -- url     : https://prove2.me/theorems/600d3510-be5d-4e7f-a2ef-1a8f72ab9bcd
 -- title:

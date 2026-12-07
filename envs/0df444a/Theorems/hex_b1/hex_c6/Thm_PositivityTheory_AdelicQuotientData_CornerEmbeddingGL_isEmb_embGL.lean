@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_c6.Thm_PositivityTheory_AdelicQuotientData_CornerEmbeddingGL_isEmb_embGL
 -- name    : PositivityTheory.AdelicQuotientData.CornerEmbeddingGL.isEmb_embGL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:25:54.769034+00:00
 -- url     : https://prove2.me/theorems/b1c6ef8a-d1d7-5a71-9f19-7ce16067dd4f

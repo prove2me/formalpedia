@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b7.hex_d4.Def_DelayedGamesMAO_beta
 -- name    : DelayedGamesMAO_beta
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:27:36.526297+00:00
 -- url     : https://prove2.me/theorems/b7d4444f-2312-474c-8f64-7e9313cffd7b
 -- title:

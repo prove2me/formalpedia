@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e6.hex_84.Def_BauerleRiederMDP_Indifference_Market_entropy
 -- name    : BauerleRiederMDP_Indifference_Market_entropy
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:27:58.623776+00:00
 -- url     : https://prove2.me/theorems/e684b796-1100-4e7e-a6ba-159bb91bb126
 -- title:

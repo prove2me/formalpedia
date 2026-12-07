@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_b9.hex_b7.Thm_IntQuotHNP_Supplement_theorem_3_4
 -- name    : IntQuotHNP.Supplement.theorem_3_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T07:05:33.767248+00:00
 -- url     : https://prove2.me/theorems/b9b76efe-4fed-4b54-81b2-cbe22af3049f
 -- title:

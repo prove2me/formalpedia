@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a5.hex_62.Def_SeqExpDiffusion_reward
 -- name    : SeqExpDiffusion_reward
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:08:54.386663+00:00
 -- url     : https://prove2.me/theorems/a562d915-1281-4e0f-a1f1-6269fa0e1fa8
 -- title:

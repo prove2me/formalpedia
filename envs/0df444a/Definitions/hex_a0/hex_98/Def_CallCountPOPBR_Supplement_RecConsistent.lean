@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a0.hex_98.Def_CallCountPOPBR_Supplement_RecConsistent
 -- name    : CallCountPOPBR_Supplement_RecConsistent
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-17T00:03:25.384015+00:00
 -- url     : https://prove2.me/theorems/a0981ebc-79f4-45e8-a3dd-695c586ae746
 -- title:

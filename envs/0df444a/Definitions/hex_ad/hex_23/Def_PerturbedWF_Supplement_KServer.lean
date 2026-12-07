@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ad.hex_23.Def_PerturbedWF_Supplement_KServer
 -- name    : PerturbedWF_Supplement_KServer
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T03:04:29.227694+00:00
 -- url     : https://prove2.me/theorems/ad23bd64-e0b1-49cf-b2c5-85a18d3cfc3e
 -- title:

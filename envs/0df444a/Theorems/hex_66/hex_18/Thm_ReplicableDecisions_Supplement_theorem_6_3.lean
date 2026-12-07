@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_66.hex_18.Thm_ReplicableDecisions_Supplement_theorem_6_3
 -- name    : ReplicableDecisions.Supplement.theorem_6_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T02:09:01.804341+00:00
 -- url     : https://prove2.me/theorems/6618b961-2011-406f-942e-eae6f98f9a05
 -- title:

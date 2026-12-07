@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e1.hex_74.Def_DecrNbhdCover_Supplement_Oracle
 -- name    : DecrNbhdCover_Supplement_Oracle
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-22T04:29:58.122817+00:00
 -- url     : https://prove2.me/theorems/e174798b-31cd-4ed0-915b-085cf01a71b7
 -- title:

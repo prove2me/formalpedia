@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a5.hex_58.Def_PureDPQR_transcriptProb
 -- name    : PureDPQR_transcriptProb
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T07:58:36.434648+00:00
 -- url     : https://prove2.me/theorems/a5582e7b-f851-4d6c-a978-7725d4b569f6
 -- title:

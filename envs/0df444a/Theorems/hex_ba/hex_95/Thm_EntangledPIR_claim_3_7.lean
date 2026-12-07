@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ba.hex_95.Thm_EntangledPIR_claim_3_7
 -- name    : EntangledPIR.claim_3_7
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T11:11:55.094124+00:00
 -- url     : https://prove2.me/theorems/ba95abbe-e34b-4e2d-9a7f-6fbd0523a5cc
 -- title:

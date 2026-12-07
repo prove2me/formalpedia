@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_03.hex_24.Def_CombOpt_MinCut_CapGraph_globalMinCut
 -- name    : CombOpt_MinCut_CapGraph_globalMinCut
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:01:56.038917+00:00
 -- url     : https://prove2.me/theorems/03242b81-b174-40a1-ab10-3c2abc5bcbf5
 -- title:

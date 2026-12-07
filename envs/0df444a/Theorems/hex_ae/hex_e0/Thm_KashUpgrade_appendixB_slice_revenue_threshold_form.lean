@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ae.hex_e0.Thm_KashUpgrade_appendixB_slice_revenue_threshold_form
 -- name    : KashUpgrade.appendixB_slice_revenue_threshold_form
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:23:58.252998+00:00
 -- url     : https://prove2.me/theorems/aee0a0a2-6b43-4358-b015-50f5cbdff65b
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_e4.hex_00.Thm_RandomPIGame_section2_measure
 -- name    : RandomPIGame.section2_measure
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T20:26:49.963985+00:00
 -- url     : https://prove2.me/theorems/e400bb0a-432f-4076-9d01-5721485343e2
 -- title:

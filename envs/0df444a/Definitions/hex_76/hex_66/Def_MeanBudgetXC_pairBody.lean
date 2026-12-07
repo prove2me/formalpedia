@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_76.hex_66.Def_MeanBudgetXC_pairBody
 -- name    : MeanBudgetXC_pairBody
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T05:40:08.080759+00:00
 -- url     : https://prove2.me/theorems/766604f8-c58b-487d-8411-6db9d51b7a9b
 -- title:

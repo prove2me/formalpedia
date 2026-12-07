@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5d.hex_a8.Def_TreeMultiflow_IsBinColouringExtension
 -- name    : TreeMultiflow_IsBinColouringExtension
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T23:59:17.869197+00:00
 -- url     : https://prove2.me/theorems/5da815d7-8de9-45fe-b4b7-2016720ca80b
 -- title:

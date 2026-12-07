@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_da.hex_7e.Def_DegenNRM_semiValue
 -- name    : DegenNRM_semiValue
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T05:34:33.035876+00:00
 -- url     : https://prove2.me/theorems/da7e84db-f279-416a-9a21-1584174c2e03
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_bd.Thm_GlobalTheory_ThK_SqIntHerm_det_map_ringHom
 -- name    : GlobalTheory.ThK.SqIntHerm.det_map_ringHom
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:16:51.200874+00:00
 -- url     : https://prove2.me/theorems/5bbdb0aa-5553-5cf5-b049-2f8106bfeb83

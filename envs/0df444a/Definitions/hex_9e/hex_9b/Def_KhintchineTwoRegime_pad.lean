@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9e.hex_9b.Def_KhintchineTwoRegime_pad
 -- name    : KhintchineTwoRegime_pad
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T06:33:47.086047+00:00
 -- url     : https://prove2.me/theorems/9e9b593b-f7b6-4acf-8d8f-37230134af4e
 -- title:

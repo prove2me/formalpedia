@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_03.hex_df.Thm_GraphTensorCP_theorem_1_2
 -- name    : GraphTensorCP.theorem_1_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T17:05:23.604374+00:00
 -- url     : https://prove2.me/theorems/03dfd5df-1a04-4142-8112-3423be2aab24
 -- title:

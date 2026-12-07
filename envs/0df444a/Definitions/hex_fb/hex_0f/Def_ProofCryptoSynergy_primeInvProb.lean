@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_fb.hex_0f.Def_ProofCryptoSynergy_primeInvProb
 -- name    : ProofCryptoSynergy_primeInvProb
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T11:08:57.758308+00:00
 -- url     : https://prove2.me/theorems/fb0f7db3-2791-48ab-a51e-036ab7696f38
 -- title:

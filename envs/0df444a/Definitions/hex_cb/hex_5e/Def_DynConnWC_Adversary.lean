@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_cb.hex_5e.Def_DynConnWC_Adversary
 -- name    : DynConnWC_Adversary
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:36:22.884465+00:00
 -- url     : https://prove2.me/theorems/cb5e21bc-2de1-4611-a14e-6ebec486de8b
 -- title:

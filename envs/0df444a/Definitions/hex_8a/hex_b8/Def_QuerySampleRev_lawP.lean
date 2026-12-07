@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_8a.hex_b8.Def_QuerySampleRev_lawP
 -- name    : QuerySampleRev_lawP
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:35:42.256701+00:00
 -- url     : https://prove2.me/theorems/8ab8aed8-6b3e-43fd-9c25-5745b0e96d9b
 -- title:

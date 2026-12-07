@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_47.hex_48.Def_PlanarDFVSKernel_GSCAFin
 -- name    : PlanarDFVSKernel_GSCAFin
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:36:49.699902+00:00
 -- url     : https://prove2.me/theorems/47488736-8439-4dc3-9637-2eaefdf7649a
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_69.hex_1d.Def_WildeQIT_PinskerRefined_markovLaw
 -- name    : WildeQIT_PinskerRefined_markovLaw
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T17:20:01.149991+00:00
 -- url     : https://prove2.me/theorems/691d2caa-1f70-4de6-8265-841d31eff15f
 -- title:

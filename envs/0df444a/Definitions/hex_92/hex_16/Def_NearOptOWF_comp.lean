@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_92.hex_16.Def_NearOptOWF_comp
 -- name    : NearOptOWF_comp
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T23:13:21.954173+00:00
 -- url     : https://prove2.me/theorems/921626d9-96b0-402d-b0d0-f9c11cbfd893
 -- title:

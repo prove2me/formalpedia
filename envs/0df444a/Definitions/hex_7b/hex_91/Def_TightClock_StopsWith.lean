@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7b.hex_91.Def_TightClock_StopsWith
 -- name    : TightClock_StopsWith
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T04:59:15.444515+00:00
 -- url     : https://prove2.me/theorems/7b913615-f578-4268-be5a-5a660f3d4f05
 -- title:

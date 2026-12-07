@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_74.hex_fe.Def_RevRedSAT_Supplement_IsEdgeListing
 -- name    : RevRedSAT_Supplement_IsEdgeListing
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T10:54:23.547566+00:00
 -- url     : https://prove2.me/theorems/74fe4b99-f4ec-4f28-8159-457e9a289400
 -- title:

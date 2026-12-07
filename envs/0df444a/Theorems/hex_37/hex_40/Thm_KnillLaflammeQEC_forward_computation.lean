@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_37.hex_40.Thm_KnillLaflammeQEC_forward_computation
 -- name    : KnillLaflammeQEC.forward_computation
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T15:22:50.189357+00:00
 -- url     : https://prove2.me/theorems/37404a7f-e7fd-4170-934d-7a7c38b7521f
 -- title:

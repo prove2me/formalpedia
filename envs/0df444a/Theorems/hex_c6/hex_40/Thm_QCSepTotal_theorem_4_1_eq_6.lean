@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c6.hex_40.Thm_QCSepTotal_theorem_4_1_eq_6
 -- name    : QCSepTotal.theorem_4_1_eq_6
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T08:43:16.830521+00:00
 -- url     : https://prove2.me/theorems/c640aece-9daa-486d-a083-d69eaede4080
 -- title:

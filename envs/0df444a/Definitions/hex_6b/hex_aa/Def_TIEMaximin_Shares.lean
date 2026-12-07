@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_6b.hex_aa.Def_TIEMaximin_Shares
 -- name    : TIEMaximin_Shares
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:38:32.422935+00:00
 -- url     : https://prove2.me/theorems/6baaab22-978c-4de1-abd3-3a2a3e4749dd
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ce.hex_28.Def_MatrixLewis_Fpr
 -- name    : MatrixLewis_Fpr
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T03:08:25.253856+00:00
 -- url     : https://prove2.me/theorems/ce285a66-6b08-4812-951a-daddc2d355c1
 -- title:

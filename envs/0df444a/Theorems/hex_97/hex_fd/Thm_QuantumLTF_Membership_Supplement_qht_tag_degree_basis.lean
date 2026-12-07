@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_fd.Thm_QuantumLTF_Membership_Supplement_qht_tag_degree_basis
 -- name    : QuantumLTF.Membership.Supplement.qht_tag_degree_basis
--- status  : Open
+-- status  : Proved
 -- author  : @stockfish-soup
 -- created : 2026-12-05T21:22:21.726917+00:00
 -- url     : https://prove2.me/theorems/97fd3fda-e5ea-5790-bde4-d8fe46232072

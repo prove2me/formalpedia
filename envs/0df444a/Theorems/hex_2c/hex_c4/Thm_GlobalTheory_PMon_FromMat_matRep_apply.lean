@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_c4.Thm_GlobalTheory_PMon_FromMat_matRep_apply
 -- name    : GlobalTheory.PMon.FromMat.matRep_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:53:40.021276+00:00
 -- url     : https://prove2.me/theorems/2cc44102-7a3d-5734-8fd4-bb81566bb17b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_e8.Thm_QAlgorithms_Papers_Independent_Intakenext100_P37_mixingBias_optimal
 -- name    : QAlgorithms.Papers.Independent.Intakenext100.P37.mixingBias_optimal
--- status  : Open
+-- status  : Proved
 -- author  : @Gohan
 -- created : 2026-10-31T05:22:13.540803+00:00
 -- url     : https://prove2.me/theorems/1be8492f-e154-40d8-94ed-703c98896d5e

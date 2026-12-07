@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d3.hex_4f.Def_FiniteMemPOMDP_GoodBlockLength
 -- name    : FiniteMemPOMDP_GoodBlockLength
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:34:08.704262+00:00
 -- url     : https://prove2.me/theorems/d34ff1ff-f1b4-49c4-aff3-4fe3948a2459
 -- title:

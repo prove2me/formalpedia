@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_14.hex_6b.Def_VDCyclePack_MeetsAllAPaths
 -- name    : VDCyclePack_MeetsAllAPaths
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T13:07:09.451194+00:00
 -- url     : https://prove2.me/theorems/146bdf01-0e76-410e-980b-41ba888a65ce
 -- title:

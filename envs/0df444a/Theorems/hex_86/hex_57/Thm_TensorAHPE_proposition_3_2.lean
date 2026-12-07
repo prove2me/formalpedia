@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_86.hex_57.Thm_TensorAHPE_proposition_3_2
 -- name    : TensorAHPE.proposition_3_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:27:35.155989+00:00
 -- url     : https://prove2.me/theorems/865717d0-98b2-4322-b343-e0397e92b314
 -- title:

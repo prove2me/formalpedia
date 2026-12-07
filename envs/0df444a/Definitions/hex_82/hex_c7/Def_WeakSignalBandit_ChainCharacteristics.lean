@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_82.hex_c7.Def_WeakSignalBandit_ChainCharacteristics
 -- name    : WeakSignalBandit_ChainCharacteristics
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:29:08.558509+00:00
 -- url     : https://prove2.me/theorems/82c73cd4-301c-4603-8d71-10eb5c731f6d
 -- title:

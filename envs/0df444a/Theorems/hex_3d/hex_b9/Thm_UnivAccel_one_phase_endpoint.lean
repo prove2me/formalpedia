@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_3d.hex_b9.Thm_UnivAccel_one_phase_endpoint
 -- name    : UnivAccel.one_phase_endpoint
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:18:47.951851+00:00
 -- url     : https://prove2.me/theorems/3db9ced1-d44b-4c19-862e-59b179c838b8
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_b6.Thm_PositivityTheory_ThKG_Loc_Cone_Fin_incM_rk
 -- name    : PositivityTheory.ThKG.Loc.Cone.Fin.incM_rk
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:22:14.031071+00:00
 -- url     : https://prove2.me/theorems/c5b69f52-fb21-5f54-ab5c-dbc131bf653b

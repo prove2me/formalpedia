@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_fe.Thm_GlobalTheory_T_finite_adelic_point_lattice_isLattice
 -- name    : GlobalTheory.T.finite_adelic_point_lattice_isLattice
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:05:25.452157+00:00
 -- url     : https://prove2.me/theorems/38fe1627-27f2-5f2a-a13b-8eb0dea42894

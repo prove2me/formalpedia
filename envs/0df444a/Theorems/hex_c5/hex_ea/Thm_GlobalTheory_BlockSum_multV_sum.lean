@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_ea.Thm_GlobalTheory_BlockSum_multV_sum
 -- name    : GlobalTheory.BlockSum.multV_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:22:02.214288+00:00
 -- url     : https://prove2.me/theorems/c5eac376-1fa6-5a31-9d16-68e47938a184

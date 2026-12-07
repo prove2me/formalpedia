@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_1c.hex_ea.Def_ReplicableOL_M
 -- name    : ReplicableOL_M
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T05:47:16.942207+00:00
 -- url     : https://prove2.me/theorems/1cea0e6a-a379-48d1-a75f-da1d492e05cf
 -- title:

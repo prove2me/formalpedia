@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_82.hex_1b.Thm_PickAnObject_straightforward_pepe_of_sp
 -- name    : PickAnObject.straightforward_pepe_of_sp
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:14:39.328619+00:00
 -- url     : https://prove2.me/theorems/821b512f-2902-418c-a18e-8b0405e513ba
 -- title:

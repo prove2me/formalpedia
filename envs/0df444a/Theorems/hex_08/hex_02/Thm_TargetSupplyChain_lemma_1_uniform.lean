@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_08.hex_02.Thm_TargetSupplyChain_lemma_1_uniform
 -- name    : TargetSupplyChain.lemma_1_uniform
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T20:23:40.398468+00:00
 -- url     : https://prove2.me/theorems/0802876a-aa49-49fd-b904-616f49234eab
 -- title:

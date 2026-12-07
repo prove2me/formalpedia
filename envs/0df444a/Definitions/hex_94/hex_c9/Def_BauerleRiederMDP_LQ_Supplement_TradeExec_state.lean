@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_94.hex_c9.Def_BauerleRiederMDP_LQ_Supplement_TradeExec_state
 -- name    : BauerleRiederMDP_LQ_Supplement_TradeExec_state
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-26T23:39:39.439586+00:00
 -- url     : https://prove2.me/theorems/94c95173-178a-59da-8a2c-5bba4ed0f6c0
 -- title:

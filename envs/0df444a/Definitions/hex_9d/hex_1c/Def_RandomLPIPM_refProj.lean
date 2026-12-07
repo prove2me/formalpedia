@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9d.hex_1c.Def_RandomLPIPM_refProj
 -- name    : RandomLPIPM_refProj
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T03:06:29.424823+00:00
 -- url     : https://prove2.me/theorems/9d1c082d-c1ed-4574-b3db-9f0e35478eaa
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_bd.Thm_GlobalTheory_WittIso_form_mulVec
 -- name    : GlobalTheory.WittIso.form_mulVec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:23:35.636293+00:00
 -- url     : https://prove2.me/theorems/7abdf75c-1a6d-51ef-93ca-7e64ceb14613

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_e1.hex_fb.Thm_MulticastPoS_optimum_tree
 -- name    : MulticastPoS.optimum_tree
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:40:43.295792+00:00
 -- url     : https://prove2.me/theorems/e1fb40c3-d00d-4b60-a215-f641fc21c5bb
 -- title:

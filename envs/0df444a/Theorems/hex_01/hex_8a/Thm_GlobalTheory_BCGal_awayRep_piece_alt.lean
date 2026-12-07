@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_8a.Thm_GlobalTheory_BCGal_awayRep_piece_alt
 -- name    : GlobalTheory.BCGal.awayRep_piece_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:37:20.892017+00:00
 -- url     : https://prove2.me/theorems/018a26de-db62-5687-9606-ee3cbaa8304a

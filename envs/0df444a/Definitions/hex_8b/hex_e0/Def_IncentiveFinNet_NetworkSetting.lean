@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_8b.hex_e0.Def_IncentiveFinNet_NetworkSetting
 -- name    : IncentiveFinNet_NetworkSetting
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:16:57.181196+00:00
 -- url     : https://prove2.me/theorems/8be0428b-3e8e-4ab6-9577-b9963f21a1b7
 -- title:

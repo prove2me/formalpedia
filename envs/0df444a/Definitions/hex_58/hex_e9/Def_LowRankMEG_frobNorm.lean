@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_58.hex_e9.Def_LowRankMEG_frobNorm
 -- name    : LowRankMEG_frobNorm
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:49:21.313907+00:00
 -- url     : https://prove2.me/theorems/58e9df9b-8a5e-479d-a687-db8da31bd0e7
 -- title:

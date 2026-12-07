@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_57.hex_6a.Def_RepairSched_Model_avgBOE
 -- name    : RepairSched_Model_avgBOE
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:47:47.943355+00:00
 -- url     : https://prove2.me/theorems/576a754c-08b9-4370-9d5e-5994f314b307
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_13.hex_2d.Def_CondEntanglement_dualIncrement
 -- name    : CondEntanglement_dualIncrement
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T16:03:40.142359+00:00
 -- url     : https://prove2.me/theorems/132da59a-233f-47f2-a1ad-82ef36c73d98
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_07.hex_12.Def_VDCyclePack_MInst
 -- name    : VDCyclePack_MInst
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T13:06:33.782057+00:00
 -- url     : https://prove2.me/theorems/071288c3-e7cc-4784-bfbc-1de1fdf13b93
 -- title:
