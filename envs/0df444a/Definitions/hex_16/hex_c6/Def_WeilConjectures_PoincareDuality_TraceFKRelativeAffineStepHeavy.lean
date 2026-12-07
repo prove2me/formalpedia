@@ -23,7 +23,7 @@ Released under Apache 2.0 license as described in the file LICENSE.
 
 /-! # Relative affine space by induction -/
 
-open private WeilConjectures.PoincareDuality.TraceFK.relativeAffine_fibreDimension_le from Definitions.Def_WeilConjectures_PoincareDuality_TraceFKRelativeAffineStep
+open private WeilConjectures.PoincareDuality.TraceFK.relativeAffine_fibreDimension_le from Definitions.hex_26.hex_71.Def_WeilConjectures_PoincareDuality_TraceFKRelativeAffineStep
 
 noncomputable section
 set_option autoImplicit false
@@ -34,7 +34,7 @@ open WeilConjectures.Etale WeilConjectures.ProjLine
 open WeilConjectures.TraceFormula.Additivity (LocallyProjective)
 
 namespace WeilConjectures.PoincareDuality.TraceFK
-open private relativeAffine_fibreDimension_le from Definitions.Def_WeilConjectures_PoincareDuality_TraceFKRelativeAffineStep
+open private relativeAffine_fibreDimension_le from Definitions.hex_26.hex_71.Def_WeilConjectures_PoincareDuality_TraceFKRelativeAffineStep
 
 /-- The top level system of `𝔸^{d+1}_A` from `𝔸^d_A` and the affine line. -/
 def relativeAffineTopStep (ℓ : ℕ) [Fact ℓ.Prime]

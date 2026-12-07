@@ -58,7 +58,7 @@ end
 
 section
 
-open private WeilConjectures.PoincareDuality.TraceFK.chartUnitValueHom from Definitions.Def_WeilConjectures_PoincareDuality_TraceFKChartNormMuWeighted
+open private WeilConjectures.PoincareDuality.TraceFK.chartUnitValueHom from Definitions.hex_4e.hex_cc.Def_WeilConjectures_PoincareDuality_TraceFKChartNormMuWeighted
 
 noncomputable section
 
@@ -67,7 +67,7 @@ open WeilConjectures.Etale WeilConjectures.Etale.TraceFlat
 open WeilConjectures.TraceFormula.Noether (stalkMap_naturality_general)
 
 namespace WeilConjectures.PoincareDuality.TraceFK
-open private chartUnitValueHom from Definitions.Def_WeilConjectures_PoincareDuality_TraceFKChartNormMuWeighted
+open private chartUnitValueHom from Definitions.hex_4e.hex_cc.Def_WeilConjectures_PoincareDuality_TraceFKChartNormMuWeighted
 
 private theorem chartUnitValue_sum {K I : Type} [Field K] [Fintype I]
     (w : I → ℕ) (z : I → ToType (unitsAb.obj (.of K))) :

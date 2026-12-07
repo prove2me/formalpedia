@@ -18,7 +18,7 @@ import Definitions.hex_f5.hex_0b.Def_SourceProof_cb6125bdcc51d65caba836f2
 import Definitions.hex_df.hex_14.Def_SourceProof_ece552740f3be33fc8a38d4a
 import Definitions.hex_aa.hex_8a.Def_SourceProof_f475164225cfc72624a6d49f
 
-open private cauchySeq_toLp_of_eLpNorm_approx eLpNorm_sub_triangle komlosTrunc komlosTrunc_aestronglyMeasurable komlosTrunc_memLp komlosTrunc_norm_toLp_le komlosTrunc_tail_eLpNorm from Definitions.Def_BrownianMotion_StochasticIntegral_Komlos_F003
+open private cauchySeq_toLp_of_eLpNorm_approx eLpNorm_sub_triangle komlosTrunc komlosTrunc_aestronglyMeasurable komlosTrunc_memLp komlosTrunc_norm_toLp_le komlosTrunc_tail_eLpNorm from Definitions.hex_a5.hex_83.Def_BrownianMotion_StochasticIntegral_Komlos_F003
 /-
 Copyright (c) 2025 Rémy Degenne. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.

@@ -26,12 +26,12 @@ set_option autoImplicit false
 
 section
 
-open private WeilConjectures.PoincareDuality.TraceFK.insertSecond from Definitions.Def_WeilConjectures_PoincareDuality_TraceFKChartParameterExchange
+open private WeilConjectures.PoincareDuality.TraceFK.insertSecond from Definitions.hex_f5.hex_00.Def_WeilConjectures_PoincareDuality_TraceFKChartParameterExchange
 
 open Relation RingTheory.Sequence Submodule IsLocalRing
 
 namespace WeilConjectures.PoincareDuality.TraceFK
-open private insertSecond from Definitions.Def_WeilConjectures_PoincareDuality_TraceFKChartParameterExchange
+open private insertSecond from Definitions.hex_f5.hex_00.Def_WeilConjectures_PoincareDuality_TraceFKChartParameterExchange
 
 universe u
 

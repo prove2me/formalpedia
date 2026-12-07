@@ -11,7 +11,7 @@ open scoped ENNReal NNReal Topology
 variable {Ω : Type*} {mΩ : MeasurableSpace Ω} {μ : Measure Ω} [IsFiniteMeasure μ] {ω : Ω}
   {s : Set (ℝ≥0 × Ω)}
 open MeasureTheory
-open private sectionSeq sectionSeq_eq_of_ne_top_of_ge antitone_sectionSeq sectionSeq_mem debut_ne_top_iff_ae from Definitions.Def_BrownianMotion_Choquet_MeasurableSection_F001
+open private sectionSeq sectionSeq_eq_of_ne_top_of_ge antitone_sectionSeq sectionSeq_mem debut_ne_top_iff_ae from Definitions.hex_59.hex_1b.Def_BrownianMotion_Choquet_MeasurableSection_F001
 theorem solution
     (hs : IsPavingAnalytic {t | MeasurableSet t} s)
     (μ : Measure Ω) [SFinite μ] :

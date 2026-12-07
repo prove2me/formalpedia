@@ -14,7 +14,7 @@
 import Batteries.Tactic.OpenPrivate
 import Definitions.hex_3d.hex_8c.Def_StochLean_Probability_Process_Measurability_Progressive_F001
 
-open private countable_range_leftGridOnHorizon leftGridOnHorizon measurable_leftGridOnHorizon tendsto_leftGrid_nhdsWithin from Definitions.Def_StochLean_Probability_Process_Measurability_Progressive_F001
+open private countable_range_leftGridOnHorizon leftGridOnHorizon measurable_leftGridOnHorizon tendsto_leftGrid_nhdsWithin from Definitions.hex_3d.hex_8c.Def_StochLean_Probability_Process_Measurability_Progressive_F001
 /-
 Copyright (c) 2026 StochLean contributors. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.

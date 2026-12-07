@@ -15,7 +15,7 @@ import Batteries.Tactic.OpenPrivate
 import Definitions.hex_0a.hex_a7.Def_LevyStochCalc_Brownian_Multidim_F000
 import Definitions.hex_58.hex_d2.Def_SourceProof_c83c751666c401b491a738db
 
-open private project_BM from Definitions.Def_LevyStochCalc_Brownian_Multidim_F000
+open private project_BM from Definitions.hex_0a.hex_a7.Def_LevyStochCalc_Brownian_Multidim_F000
 /-
 Copyright (c) 2026 Christian Garry. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.

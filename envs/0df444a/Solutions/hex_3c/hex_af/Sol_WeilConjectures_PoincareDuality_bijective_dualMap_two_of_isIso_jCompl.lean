@@ -176,7 +176,7 @@ end
 
 section
 
-open private WeilConjectures.PoincareDuality.shriekConstIso from Definitions.Def_WeilConjectures_PoincareDuality_CurveDualityDegreeTwoProper
+open private WeilConjectures.PoincareDuality.shriekConstIso from Definitions.hex_96.hex_15.Def_WeilConjectures_PoincareDuality_CurveDualityDegreeTwoProper
 
 noncomputable section
 
@@ -184,7 +184,7 @@ open CategoryTheory CategoryTheory.Limits CategoryTheory.Abelian AlgebraicGeomet
 open WeilConjectures.Etale
 
 namespace WeilConjectures.PoincareDuality
-open private shriekConstIso from Definitions.Def_WeilConjectures_PoincareDuality_CurveDualityDegreeTwoProper
+open private shriekConstIso from Definitions.hex_96.hex_15.Def_WeilConjectures_PoincareDuality_CurveDualityDegreeTwoProper
 open ExtQ
 
 set_option backward.isDefEq.respectTransparency.types false

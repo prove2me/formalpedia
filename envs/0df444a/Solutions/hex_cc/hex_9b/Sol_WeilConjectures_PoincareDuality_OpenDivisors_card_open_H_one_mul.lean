@@ -55,7 +55,7 @@ end
 
 section
 
-open private WeilConjectures.PoincareDuality.OpenDivisors.fieldUnitsMod WeilConjectures.PoincareDuality.OpenDivisors.pointSplit WeilConjectures.PoincareDuality.OpenDivisors.splitDiv from Definitions.Def_WeilConjectures_PoincareDuality_CurveDualityBoundaryOrders
+open private WeilConjectures.PoincareDuality.OpenDivisors.fieldUnitsMod WeilConjectures.PoincareDuality.OpenDivisors.pointSplit WeilConjectures.PoincareDuality.OpenDivisors.splitDiv from Definitions.hex_a7.hex_79.Def_WeilConjectures_PoincareDuality_CurveDualityBoundaryOrders
 
 noncomputable section
 
@@ -64,7 +64,7 @@ open WeilConjectures.Etale WeilConjectures.CurveTrace
 open WeilConjectures.PoincareDuality.KummerRows
 
 namespace WeilConjectures.PoincareDuality.OpenDivisors
-open private fieldUnitsMod pointSplit splitDiv from Definitions.Def_WeilConjectures_PoincareDuality_CurveDualityBoundaryOrders
+open private fieldUnitsMod pointSplit splitDiv from Definitions.hex_a7.hex_79.Def_WeilConjectures_PoincareDuality_CurveDualityBoundaryOrders
 
 set_option backward.isDefEq.respectTransparency.types false
 

@@ -27,7 +27,7 @@ private theorem ranges {e : ℕ} (p : ℕ) : FitsG (tile 16 (rangeG d p)) (Range
   apply tiles_join (n:=2) (m:=14)
   · exact tiles_join (n:=1) (m:=1) (tile_one (range_spec ..)) (tile_one (range_spec ..))
   · exact tile_many (n:=6) (t:=2) _ fun i => tiles_join (n:=1) (m:=1) (tile_one (range_spec ..)) (tile_one (range_spec ..))
-open private fixed from Definitions.Def_DetDLP_S8M_ECAtomSlot
+open private fixed from Definitions.hex_d8.hex_16.Def_DetDLP_S8M_ECAtomSlot
 abbrev edges {d : ℕ} (hd : 1 ≤ d) := (w4_M5GraphBounds.graph d hd).nE
 private theorem sixFits (hd : 1 ≤ d) (p : ℕ) (c : Coeff) : FitsG (PortPoly.hash (List.replicate d ()) d p 0 0 0) (HashRows.block p (S8H4.Routes.network.six hd p c)).core := by
   unfold PortPoly.hash genHashG HashRows.block; dsimp only [S8H4.Routes.network.six,GateRoutes.wires]
@@ -45,7 +45,7 @@ theorem atomFits (hd : 1 ≤ d) (p T b m j : ℕ) (c : Coeff) (η : W) (u : Path
   dsimp only; unfold atomG ECAtomSlot.slotBlock; dsimp only; refine catB (fixedFits hd p T c) ⟨rfl,fun i w => ?_⟩; rw [rows_local]
   have h : (0:ℕ)<d := by omega
   cases hw : w.getD 0 false <;> simp [S8H4.Routes.network.coord,S8H4.Routes.network.a6Reg,S8H4.Routes.network.b6Reg,GateRoutes.word,HashRows.padded,h,HashRows.pub,Ref.read,bit,List.getD_eq_getElem?_getD] at hw ⊢ <;> simp [hw]
-open private ECMapRows.gw ECMapRows.ranges ECMapRows.args4 ECMapRows.maskEq ECMapRows.rwrd from Definitions.Def_DetDLP_S8M_ECMapRows
+open private ECMapRows.gw ECMapRows.ranges ECMapRows.args4 ECMapRows.maskEq ECMapRows.rwrd from Definitions.hex_1b.hex_3f.Def_DetDLP_S8M_ECMapRows
 abbrev Reads (r : Reader) (v : HashRows.Word s) := ∀ i b, r i b = (v i).read b
 theorem wordReads {k : ℕ} (f : Path (.word k) s) : Reads (regR k) (GateRoutes.word f) := by intro i x; simp only [regR,GateRoutes.word,HashRows.padded]; split_ifs <;> rfl
 private theorem paddedProd (hd : 1 ≤ d) {a b z : Reader} {A B Z : HashRows.Word s} (f : Path (.word (edges hd)) s) (ha : Reads a A) (hb : Reads b B) (hz : Reads z Z) : FitsG (prodG (List.replicate d ()) d a b z) (HashRows.product hd A B Z (RangeRows.pad (fun i => .reg (f (.word i))))).core := by

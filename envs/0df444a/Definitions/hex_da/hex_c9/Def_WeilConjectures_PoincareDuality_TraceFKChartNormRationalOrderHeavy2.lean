@@ -36,14 +36,14 @@ Released under Apache 2.0 license as described in the file LICENSE.
 
 /-! # Order of the norm of a rational function -/
 
-open private WeilConjectures.PoincareDuality.TraceFK.heightOneEquivPrimesOverDVR from Definitions.Def_WeilConjectures_PoincareDuality_TraceFKChartNormRationalOrder
+open private WeilConjectures.PoincareDuality.TraceFK.heightOneEquivPrimesOverDVR from Definitions.hex_7c.hex_5d.Def_WeilConjectures_PoincareDuality_TraceFKChartNormRationalOrder
 
 noncomputable section
 
 open scoped WithZero
 
 namespace WeilConjectures.PoincareDuality.TraceFK
-open private heightOneEquivPrimesOverDVR from Definitions.Def_WeilConjectures_PoincareDuality_TraceFKChartNormRationalOrder
+open private heightOneEquivPrimesOverDVR from Definitions.hex_7c.hex_5d.Def_WeilConjectures_PoincareDuality_TraceFKChartNormRationalOrder
 
 open Ideal IsDedekindDomain IsLocalRing Module
 

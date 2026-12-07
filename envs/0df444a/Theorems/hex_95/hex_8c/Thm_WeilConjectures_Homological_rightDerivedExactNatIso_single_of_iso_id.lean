@@ -20,7 +20,7 @@ set_option autoImplicit false
 open CategoryTheory CategoryTheory.Limits
 
 open WeilConjectures.PoincareDuality.TraceFK (rightDerivedExactNatIso rightDerivedOfNatIso exactPlusSingleNatIso)
-open private WeilConjectures.PoincareDuality.TraceFK.pullPlusIdentityNatIso from Definitions.Def_WeilConjectures_PoincareDuality_TraceFKLerayDominatedNat
+open private WeilConjectures.PoincareDuality.TraceFK.pullPlusIdentityNatIso from Definitions.hex_0a.hex_7f.Def_WeilConjectures_PoincareDuality_TraceFKLerayDominatedNat
 variable {A : Type*} [Category* A] [Abelian A] [HasDerivedCategory A] [EnoughInjectives A]
 local notation "ppId" => WeilConjectures.PoincareDuality.TraceFK.pullPlusIdentityNatIso
 set_option backward.isDefEq.respectTransparency.types false

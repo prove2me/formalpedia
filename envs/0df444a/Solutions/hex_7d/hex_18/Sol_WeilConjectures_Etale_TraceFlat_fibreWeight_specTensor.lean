@@ -23,7 +23,7 @@ set_option autoImplicit false
 
 section
 
-open private WeilConjectures.Etale.TraceFlat.weightOfAlgebra from Definitions.Def_WeilConjectures_Etale_TraceFlatFibreWeightTensor
+open private WeilConjectures.Etale.TraceFlat.weightOfAlgebra from Definitions.hex_6a.hex_0e.Def_WeilConjectures_Etale_TraceFlatFibreWeightTensor
 
 noncomputable section
 
@@ -31,7 +31,7 @@ open AlgebraicGeometry CategoryTheory CategoryTheory.Limits
 open scoped TensorProduct
 
 namespace WeilConjectures.Etale.TraceFlat
-open private weightOfAlgebra from Definitions.Def_WeilConjectures_Etale_TraceFlatFibreWeightTensor
+open private weightOfAlgebra from Definitions.hex_6a.hex_0e.Def_WeilConjectures_Etale_TraceFlatFibreWeightTensor
 
 variable (R S K : Type) [CommRing R] [CommRing S] [Field K]
   [Algebra R S] [Algebra R K]

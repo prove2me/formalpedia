@@ -43,7 +43,7 @@ namespace WeilConjectures.Homological
 
 section Complexes
 
-open private WeilConjectures.PoincareDuality.TraceFK.pushHomologyExtendNatIso WeilConjectures.PoincareDuality.TraceFK.extendReadNatIso from Definitions.Def_WeilConjectures_PoincareDuality_TraceFKDerivedPushReadbackNat
+open private WeilConjectures.PoincareDuality.TraceFK.pushHomologyExtendNatIso WeilConjectures.PoincareDuality.TraceFK.extendReadNatIso from Definitions.hex_21.hex_48.Def_WeilConjectures_PoincareDuality_TraceFKDerivedPushReadbackNat
 
 variable {C D : Type*} [Category* C] [Category* D] [Abelian C] [Abelian D]
 

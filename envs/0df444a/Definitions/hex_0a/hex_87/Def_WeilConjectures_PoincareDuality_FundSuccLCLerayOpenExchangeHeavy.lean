@@ -25,7 +25,7 @@ Released under Apache 2.0 license as described in the file LICENSE.
 
 /-! # Compactly supported pushforward and open restriction -/
 
-open private WeilConjectures.PoincareDuality.FundSucc.LC.lerayOpenRestrict from Definitions.Def_WeilConjectures_PoincareDuality_FundSuccLCLerayOpenExchange
+open private WeilConjectures.PoincareDuality.FundSucc.LC.lerayOpenRestrict from Definitions.hex_2a.hex_05.Def_WeilConjectures_PoincareDuality_FundSuccLCLerayOpenExchange
 
 noncomputable section
 
@@ -37,7 +37,7 @@ open WeilConjectures.CurveTrace WeilConjectures.CurveTrace.Trace
 open CoefficientComplex CoefficientComplex.Coefficients FrameClass.DerivedLocal
 
 namespace WeilConjectures.PoincareDuality.FundSucc.LC
-open private lerayOpenRestrict from Definitions.Def_WeilConjectures_PoincareDuality_FundSuccLCLerayOpenExchange
+open private lerayOpenRestrict from Definitions.hex_2a.hex_05.Def_WeilConjectures_PoincareDuality_FundSuccLCLerayOpenExchange
 
 attribute [local instance] WeilConjectures.Etale.hasDerivedCategorySmallEtale
 attribute [local instance] WeilConjectures.CurveTrace.CoefficientComplex.Coefficients.hasDerivedCategorySheaves

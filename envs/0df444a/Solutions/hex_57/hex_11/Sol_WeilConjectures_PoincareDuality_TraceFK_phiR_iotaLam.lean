@@ -22,7 +22,7 @@ set_option autoImplicit false
 
 section
 
-open private WeilConjectures.PoincareDuality.TraceFK.muInclusion WeilConjectures.PoincareDuality.TraceFK.muInclusion_ι WeilConjectures.PoincareDuality.TraceFK.n WeilConjectures.PoincareDuality.TraceFK.psiR_iotaLam from Definitions.Def_WeilConjectures_PoincareDuality_TraceFKKummerLevelInclusion
+open private WeilConjectures.PoincareDuality.TraceFK.muInclusion WeilConjectures.PoincareDuality.TraceFK.muInclusion_ι WeilConjectures.PoincareDuality.TraceFK.n WeilConjectures.PoincareDuality.TraceFK.psiR_iotaLam from Definitions.hex_f3.hex_4b.Def_WeilConjectures_PoincareDuality_TraceFKKummerLevelInclusion
 
 noncomputable section
 
@@ -31,7 +31,7 @@ open WeilConjectures.Etale WeilConjectures.HigherDirectImage.Curve
 open WeilConjectures.TraceFormula.Assembly (iotaLam)
 
 namespace WeilConjectures.PoincareDuality.TraceFK
-open private muInclusion muInclusion_ι n psiR_iotaLam from Definitions.Def_WeilConjectures_PoincareDuality_TraceFKKummerLevelInclusion
+open private muInclusion muInclusion_ι n psiR_iotaLam from Definitions.hex_f3.hex_4b.Def_WeilConjectures_PoincareDuality_TraceFKKummerLevelInclusion
 
 variable {X : Scheme.{0}} (ℓ : ℕ) [Fact ℓ.Prime] (ν : ℕ)
 

@@ -14,7 +14,7 @@
 import Batteries.Tactic.OpenPrivate
 import Definitions.hex_12.hex_8c.Def_LevyStochCalc_Brownian_ItoSimpleIsometry_F000
 
-open private simpleIntegral_sq_bochner_eq from Definitions.Def_LevyStochCalc_Brownian_ItoSimpleIsometry_F000
+open private simpleIntegral_sq_bochner_eq from Definitions.hex_12.hex_8c.Def_LevyStochCalc_Brownian_ItoSimpleIsometry_F000
 /-
 Copyright (c) 2026 Christian Garry. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.

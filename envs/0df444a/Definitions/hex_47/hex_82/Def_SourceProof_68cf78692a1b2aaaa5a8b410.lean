@@ -13,7 +13,7 @@
 
 import Definitions.hex_88.hex_a5.Def_LevyStochCalc_Brownian_ItoDensityDyadicAverages_F000
 
-open private truncation_dominated_brownian truncation_pointwise_tendsto_brownian from Definitions.Def_LevyStochCalc_Brownian_ItoDensityDyadicAverages_F000
+open private truncation_dominated_brownian truncation_pointwise_tendsto_brownian from Definitions.hex_88.hex_a5.Def_LevyStochCalc_Brownian_ItoDensityDyadicAverages_F000
 /-
 Copyright (c) 2026 Christian Garry. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.

@@ -31,7 +31,7 @@ open WeilConjectures.Etale
 open WeilConjectures.TraceFormula.Additivity (pullPlus)
 open WeilConjectures.PoincareDuality.TraceFK (exactDerivedAdjunction)
 
-open private WeilConjectures.PoincareDuality.TraceFK.openShriekAdjunction from Definitions.Def_WeilConjectures_PoincareDuality_TraceFKLerayOpenAdj
+open private WeilConjectures.PoincareDuality.TraceFK.openShriekAdjunction from Definitions.hex_fe.hex_8b.Def_WeilConjectures_PoincareDuality_TraceFKLerayOpenAdj
 
 set_option backward.isDefEq.respectTransparency.types false
 

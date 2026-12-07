@@ -13,7 +13,7 @@
 
 import Definitions.hex_08.hex_63.Def_LevyStochCalc_Poisson_CompensatedProductMoments_F001
 
-open private memLp_tendsto_compensatedProduct from Definitions.Def_LevyStochCalc_Poisson_CompensatedProductMoments_F001
+open private memLp_tendsto_compensatedProduct from Definitions.hex_08.hex_63.Def_LevyStochCalc_Poisson_CompensatedProductMoments_F001
 /-
 Copyright (c) 2026 Christian Garry. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.

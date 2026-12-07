@@ -50,7 +50,7 @@ variable {C D : Type*} [Category* C] [Category* D] [Abelian C] [Abelian D]
   [HasDerivedCategory C] [HasDerivedCategory D]
   (F : C ⥤ D) [F.Additive] [PreservesFiniteLimits F] [PreservesFiniteColimits F]
 
-open private WeilConjectures.PoincareDuality.TraceFK.derivedHomologyNatIso WeilConjectures.PoincareDuality.TraceFK.cochainHomologyNatIso from Definitions.Def_WeilConjectures_PoincareDuality_TraceFKExactHomologyNat
+open private WeilConjectures.PoincareDuality.TraceFK.derivedHomologyNatIso WeilConjectures.PoincareDuality.TraceFK.cochainHomologyNatIso from Definitions.hex_b8.hex_6f.Def_WeilConjectures_PoincareDuality_TraceFKExactHomologyNat
 
 /-- Exact functors commute with cohomology on the image of a complex -/
 theorem _root_.solution (K : CochainComplex.Plus C) (n : ℤ) :

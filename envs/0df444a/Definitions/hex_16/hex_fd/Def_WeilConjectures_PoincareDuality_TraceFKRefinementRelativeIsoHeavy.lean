@@ -22,7 +22,7 @@ Released under Apache 2.0 license as described in the file LICENSE.
 
 /-! # The refinement comparison is an isomorphism -/
 
-open private WeilConjectures.PoincareDuality.TraceFK.refinementRelativeOpenIso WeilConjectures.PoincareDuality.TraceFK.refinementRelativePullMap_factor from Definitions.Def_WeilConjectures_PoincareDuality_TraceFKRefinementRelativeIso
+open private WeilConjectures.PoincareDuality.TraceFK.refinementRelativeOpenIso WeilConjectures.PoincareDuality.TraceFK.refinementRelativePullMap_factor from Definitions.hex_f3.hex_7f.Def_WeilConjectures_PoincareDuality_TraceFKRefinementRelativeIso
 
 noncomputable section
 
@@ -31,7 +31,7 @@ open WeilConjectures.Etale WeilConjectures.Etale.TraceFlat
 
 
 namespace WeilConjectures.PoincareDuality.TraceFK
-open private refinementRelativeOpenIso refinementRelativePullMap_factor from Definitions.Def_WeilConjectures_PoincareDuality_TraceFKRefinementRelativeIso
+open private refinementRelativeOpenIso refinementRelativePullMap_factor from Definitions.hex_f3.hex_7f.Def_WeilConjectures_PoincareDuality_TraceFKRefinementRelativeIso
 
 local notation "PB" => smallEtalePullback
 local notation "PF" => smallEtalePushforward

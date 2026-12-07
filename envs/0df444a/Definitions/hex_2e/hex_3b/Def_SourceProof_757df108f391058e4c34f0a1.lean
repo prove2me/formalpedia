@@ -15,7 +15,7 @@ import Batteries.Tactic.OpenPrivate
 import Definitions.hex_41.hex_c5.Def_StochLean_Probability_Process_Path_LifetimeStepSeries_F000
 import Definitions.hex_d5.hex_45.Def_SourceProof_ae1716f004858c52c8ec1d3b
 
-open private eVariationOn_finset_indicator_lifetime_le from Definitions.Def_StochLean_Probability_Process_Path_LifetimeStepSeries_F000
+open private eVariationOn_finset_indicator_lifetime_le from Definitions.hex_41.hex_c5.Def_StochLean_Probability_Process_Path_LifetimeStepSeries_F000
 /-
 Copyright (c) 2026 StochLean contributors. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.

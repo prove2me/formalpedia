@@ -33,7 +33,7 @@ variable (p : ℕ) [Fact p.Prime] [CharP k p]
 
 namespace FiniteFields.Schemes
 
-open private qPowerFrobenius_app from Definitions.Def_FiniteFields_Schemes_GeneralFrobenius
+open private qPowerFrobenius_app from Definitions.hex_85.hex_23.Def_FiniteFields_Schemes_GeneralFrobenius
 
 /-- Iterated q-power Frobenius composes by addition of exponents. -/
 theorem _root_.solution (X : Over (Spec (.of k))) (m n : ℕ) :

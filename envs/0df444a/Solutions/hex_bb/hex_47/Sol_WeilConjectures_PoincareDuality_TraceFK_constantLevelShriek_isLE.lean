@@ -25,7 +25,7 @@ section
 
 attribute [local instance] WeilConjectures.PoincareDuality.TraceFK.shriekFiniteLimitsConstantLevel
 
-open private WeilConjectures.PoincareDuality.TraceFK.nsmul_id_of_iso from Definitions.Def_WeilConjectures_PoincareDuality_TraceFKLerayConstantLevelData
+open private WeilConjectures.PoincareDuality.TraceFK.nsmul_id_of_iso from Definitions.hex_a6.hex_16.Def_WeilConjectures_PoincareDuality_TraceFKLerayConstantLevelData
 
 noncomputable section
 
@@ -37,7 +37,7 @@ open WeilConjectures.CurveTrace WeilConjectures.CurveTrace.Trace
 open CoefficientComplex CoefficientComplex.Coefficients FrameClass.DerivedLocal
 
 namespace WeilConjectures.PoincareDuality.TraceFK
-open private nsmul_id_of_iso from Definitions.Def_WeilConjectures_PoincareDuality_TraceFKLerayConstantLevelData
+open private nsmul_id_of_iso from Definitions.hex_a6.hex_16.Def_WeilConjectures_PoincareDuality_TraceFKLerayConstantLevelData
 
 attribute [local instance] WeilConjectures.Etale.hasDerivedCategorySmallEtale
 attribute [local instance] WeilConjectures.CurveTrace.CoefficientComplex.Coefficients.hasDerivedCategorySheaves

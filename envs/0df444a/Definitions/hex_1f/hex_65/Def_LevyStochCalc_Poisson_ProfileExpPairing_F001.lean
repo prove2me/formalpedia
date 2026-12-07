@@ -15,7 +15,7 @@ import Definitions.hex_75.hex_57.Def_LevyStochCalc_Poisson_ProfileExpPairing_F00
 import Definitions.hex_5e.hex_02.Def_SourceProof_d45b0d1b29b0668aa7ebd17b
 import Definitions.hex_e5.hex_05.Def_SourceProof_d7ae88512b435ecbc76009a2
 
-open private tendsto_compensatedProfile_simple tendsto_eLpNorm_exp_sub_one from Definitions.Def_LevyStochCalc_Poisson_ProfileExpPairing_F000
+open private tendsto_compensatedProfile_simple tendsto_eLpNorm_exp_sub_one from Definitions.hex_75.hex_57.Def_LevyStochCalc_Poisson_ProfileExpPairing_F000
 /-
 Copyright (c) 2026 Christian Garry. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.

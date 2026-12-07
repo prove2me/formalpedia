@@ -18,7 +18,7 @@ open WeilConjectures
 set_option autoImplicit false
 set_option backward.isDefEq.respectTransparency false
 open CategoryTheory CategoryTheory.Limits HomologicalComplex
-open private WeilConjectures.PoincareDuality.TraceFK.singleHomology from Definitions.Def_WeilConjectures_PoincareDuality_TraceFKTopEdgeReadbackNat
+open private WeilConjectures.PoincareDuality.TraceFK.singleHomology from Definitions.hex_5d.hex_d7.Def_WeilConjectures_PoincareDuality_TraceFKTopEdgeReadbackNat
 local notation "sH" => WeilConjectures.PoincareDuality.TraceFK.singleHomology
 variable {C : Type*} [Category* C] [Abelian C]
 

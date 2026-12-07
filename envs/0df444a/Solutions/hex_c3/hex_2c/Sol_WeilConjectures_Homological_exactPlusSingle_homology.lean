@@ -41,7 +41,7 @@ set_option backward.isDefEq.respectTransparency.types false
 
 open CategoryTheory CategoryTheory.Limits
 
-open private WeilConjectures.PoincareDuality.TraceFK.singleHomology from Definitions.Def_WeilConjectures_PoincareDuality_TraceFKTopEdgeReadbackNat
+open private WeilConjectures.PoincareDuality.TraceFK.singleHomology from Definitions.hex_5d.hex_d7.Def_WeilConjectures_PoincareDuality_TraceFKTopEdgeReadbackNat
 
 open WeilConjectures.PoincareDuality.TraceFK (exactPlusHomologyNatIso exactPlusSingleNatIso)
 

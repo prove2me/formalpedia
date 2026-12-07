@@ -88,7 +88,7 @@ theorem slotBlock_iff (u : Bits (s.size+1)) (a0 b0 a1 b1 : ℕ)
       R' (.fst (ya (.fst (.word ⟨0,by omega⟩))))] using H
 
 open GateSemantics S8H ECPointSlots ECPointArithmetic
-open private valid unpack decoded from Definitions.Def_DetDLP_S8H4_Semantics
+open private valid unpack decoded from Definitions.hex_48.hex_f4.Def_DetDLP_S8H4_Semantics
 noncomputable section
 variable {p m : ℕ} [Fact p.Prime] {E : WeierstrassCurve (ZMod p)} [E.IsElliptic]
 variable {T : ℕ} (S : ECSeed p m) (i : Fin m)

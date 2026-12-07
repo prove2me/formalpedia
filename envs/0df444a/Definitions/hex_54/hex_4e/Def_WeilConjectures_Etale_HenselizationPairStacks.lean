@@ -38,7 +38,7 @@ namespace WeilConjectures.Etale.Henselization
 
 open WeilConjectures.Etale
 
-open private largeIndexEquiv from Definitions.Def_WeilConjectures_Etale_HenselizationKanExtension
+open private largeIndexEquiv from Definitions.hex_ad.hex_cf.Def_WeilConjectures_Etale_HenselizationKanExtension
 
 universe u
 

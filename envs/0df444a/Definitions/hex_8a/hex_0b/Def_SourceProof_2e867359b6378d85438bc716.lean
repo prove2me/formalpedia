@@ -14,7 +14,7 @@
 import Batteries.Tactic.OpenPrivate
 import Definitions.hex_8f.hex_74.Def_BrownianMotion_StochasticIntegral_UniformIntegrable_F000
 
-open private uniformIntegrable_iff_real_tail from Definitions.Def_BrownianMotion_StochasticIntegral_UniformIntegrable_F000
+open private uniformIntegrable_iff_real_tail from Definitions.hex_8f.hex_74.Def_BrownianMotion_StochasticIntegral_UniformIntegrable_F000
 /-
 Copyright (c) 2025 Rémy Degenne. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.

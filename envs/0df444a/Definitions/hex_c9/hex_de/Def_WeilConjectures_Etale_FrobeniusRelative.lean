@@ -42,7 +42,7 @@ Released under Apache 2.0 license as described in the file LICENSE.
 noncomputable section
 
 open CategoryTheory CategoryTheory.Limits AlgebraicGeometry FiniteFields.Schemes
-open private FiniteFields.Schemes.qPowerFrobenius_app from Definitions.Def_FiniteFields_Schemes_GeneralFrobenius
+open private FiniteFields.Schemes.qPowerFrobenius_app from Definitions.hex_85.hex_23.Def_FiniteFields_Schemes_GeneralFrobenius
 
 namespace WeilConjectures.Etale.Frobenius
 

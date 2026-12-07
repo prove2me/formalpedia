@@ -38,7 +38,7 @@ open WeilConjectures.Etale
 open WeilConjectures.TraceFormula.Additivity (pullPlus)
 open WeilConjectures.PoincareDuality.TraceFK (openShriekUnitNatIso exactPlusSingleNatIso exactDerivedAdjunction)
 open WeilConjectures.Homological (exactDerivedAdjunction_unit_Q mapDerivedCategorySingleFunctor_hom_app exactPlusSingleNatIso_hom_iota)
-open private WeilConjectures.PoincareDuality.TraceFK.openShriekAdjunction from Definitions.Def_WeilConjectures_PoincareDuality_TraceFKLerayOpenAdj
+open private WeilConjectures.PoincareDuality.TraceFK.openShriekAdjunction from Definitions.hex_fe.hex_8b.Def_WeilConjectures_PoincareDuality_TraceFKLerayOpenAdj
 
 namespace WeilConjectures.Etale
 

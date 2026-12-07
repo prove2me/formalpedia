@@ -57,7 +57,7 @@ noncomputable section
 open CategoryTheory CategoryTheory.Limits AlgebraicGeometry Opposite FiniteFields.Etale
 open WeilConjectures.Etale
 namespace WeilConjectures.CurveTrace.ParallelComponents.Pasting
-open private smallEtaleBaseChangeIdIso from Definitions.Def_FiniteFields_Etale_FunctorialityIdentity
+open private smallEtaleBaseChangeIdIso from Definitions.hex_cf.hex_4b.Def_FiniteFields_Etale_FunctorialityIdentity
 set_option backward.isDefEq.respectTransparency false
 set_option backward.isDefEq.respectTransparency.types false
 

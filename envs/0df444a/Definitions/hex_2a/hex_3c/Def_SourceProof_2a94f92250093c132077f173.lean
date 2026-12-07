@@ -13,7 +13,7 @@
 
 import Definitions.hex_54.hex_2c.Def_LevyStochCalc_Poisson_SimpleChaos_F000
 
-open private enorm_finset_prod from Definitions.Def_LevyStochCalc_Poisson_SimpleChaos_F000
+open private enorm_finset_prod from Definitions.hex_54.hex_2c.Def_LevyStochCalc_Poisson_SimpleChaos_F000
 /-
 Copyright (c) 2026 Christian Garry. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.

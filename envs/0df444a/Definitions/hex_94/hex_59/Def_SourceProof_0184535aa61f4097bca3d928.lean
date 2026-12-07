@@ -20,7 +20,7 @@ import Definitions.hex_3d.hex_fd.Def_SourceProof_873490554cbf425fc0b0c4cb
 import Definitions.hex_9b.hex_fd.Def_SourceProof_dab66f02017ba51c0054d3a6
 import Definitions.hex_70.hex_b4.Def_SourceProof_e3c22024db1e591c39b9a080
 
-open private tendsto_iSup_setIntegral_tauMesh_zero from Definitions.Def_BrownianMotion_StochasticIntegral_DoobMeyer_F011
+open private tendsto_iSup_setIntegral_tauMesh_zero from Definitions.hex_78.hex_ee.Def_BrownianMotion_StochasticIntegral_DoobMeyer_F011
 /-
 Copyright (c) 2025 Rémy Degenne. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.

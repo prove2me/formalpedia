@@ -20,10 +20,10 @@ open WeilConjectures WeilConjectures.Etale
 open WeilConjectures.Etale.TraceFlat
 open AlgebraicGeometry CategoryTheory CategoryTheory.Limits
 open scoped TensorProduct
-open private WeilConjectures.Etale.TraceFlat.affine_tower_comp from Definitions.Def_WeilConjectures_Etale_TraceFlatCompositionAffineWeight
-open private affine_tower_comp from Definitions.Def_WeilConjectures_Etale_TraceFlatCompositionAffineWeight
-open private WeilConjectures.Etale.TraceFlat.rational_section from Definitions.Def_WeilConjectures_Etale_TraceFlatCompositionAffineWeight
-open private rational_section from Definitions.Def_WeilConjectures_Etale_TraceFlatCompositionAffineWeight
+open private WeilConjectures.Etale.TraceFlat.affine_tower_comp from Definitions.hex_c3.hex_2d.Def_WeilConjectures_Etale_TraceFlatCompositionAffineWeight
+open private affine_tower_comp from Definitions.hex_c3.hex_2d.Def_WeilConjectures_Etale_TraceFlatCompositionAffineWeight
+open private WeilConjectures.Etale.TraceFlat.rational_section from Definitions.hex_c3.hex_2d.Def_WeilConjectures_Etale_TraceFlatCompositionAffineWeight
+open private rational_section from Definitions.hex_c3.hex_2d.Def_WeilConjectures_Etale_TraceFlatCompositionAffineWeight
 variable {K R S : Type} [Field K] [IsAlgClosed K] [CommRing R] [CommRing S]
   [Algebra K R] [Algebra K S] [Algebra R S] [IsScalarTower K R S]
   [Algebra R K] [IsScalarTower K R K]

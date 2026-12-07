@@ -42,7 +42,7 @@ open CategoryTheory CategoryTheory.Limits AlgebraicGeometry FiniteFields.Etale
 open WeilConjectures.Etale
 open WeilConjectures.TraceFormula.Additivity (pullPlus rfShift)
 
-open private WeilConjectures.PoincareDuality.TraceFK.openShriekAdjunction from Definitions.Def_WeilConjectures_PoincareDuality_TraceFKLerayOpenAdj
+open private WeilConjectures.PoincareDuality.TraceFK.openShriekAdjunction from Definitions.hex_fe.hex_8b.Def_WeilConjectures_PoincareDuality_TraceFKLerayOpenAdj
 
 set_option backward.isDefEq.respectTransparency.types false
 

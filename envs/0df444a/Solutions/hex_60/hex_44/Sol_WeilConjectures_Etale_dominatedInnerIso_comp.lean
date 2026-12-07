@@ -41,7 +41,7 @@ open WeilConjectures.TraceFormula.Additivity (LocallyProjective pullPlus)
 open WeilConjectures.TraceFormula.Proj (derivedPush)
 open WeilConjectures.PoincareDuality.TraceFK (LerayLevelDiagram derivedPushCompositionNatIso derivedPushOpenBaseChangeNatIso openShriekUnitNatIso)
 
-open private WeilConjectures.PoincareDuality.TraceFK.openShriekAdjunction from Definitions.Def_WeilConjectures_PoincareDuality_TraceFKLerayOpenAdj
+open private WeilConjectures.PoincareDuality.TraceFK.openShriekAdjunction from Definitions.hex_fe.hex_8b.Def_WeilConjectures_PoincareDuality_TraceFKLerayOpenAdj
 
 namespace WeilConjectures.Etale
 

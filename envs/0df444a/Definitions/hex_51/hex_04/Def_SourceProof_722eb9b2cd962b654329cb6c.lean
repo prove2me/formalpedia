@@ -15,7 +15,7 @@ import Definitions.hex_ae.hex_d2.Def_LevyStochCalc_Poisson_ProfileCharacter_F002
 import Definitions.hex_55.hex_76.Def_SourceProof_e7a43d4e853b8f43d6d514ad
 import Definitions.hex_34.hex_b0.Def_SourceProof_f993fbc9ff9a1b70b006b96e
 
-open private tendsto_integral_exp_I_mul from Definitions.Def_LevyStochCalc_Poisson_ProfileCharacter_F002
+open private tendsto_integral_exp_I_mul from Definitions.hex_ae.hex_d2.Def_LevyStochCalc_Poisson_ProfileCharacter_F002
 /-
 Copyright (c) 2026 Christian Garry. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.

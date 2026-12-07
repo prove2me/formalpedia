@@ -15,7 +15,7 @@ import Batteries.Tactic.OpenPrivate
 import Definitions.hex_5b.hex_c8.Def_BrownianMotion_StochasticIntegral_Komlos_F002
 import Definitions.hex_a5.hex_81.Def_SourceProof_53c0ad052b7a7bd62948a507
 
-open private komlosStage komlosStage_congr komlosStage_lim from Definitions.Def_BrownianMotion_StochasticIntegral_Komlos_F002
+open private komlosStage komlosStage_congr komlosStage_lim from Definitions.hex_5b.hex_c8.Def_BrownianMotion_StochasticIntegral_Komlos_F002
 /-
 Copyright (c) 2025 Rémy Degenne. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.

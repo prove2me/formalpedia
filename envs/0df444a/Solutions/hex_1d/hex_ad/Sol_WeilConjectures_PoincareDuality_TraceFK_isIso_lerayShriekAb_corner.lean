@@ -26,7 +26,7 @@ section
 
 attribute [local instance] WeilConjectures.PoincareDuality.TraceFK.instPreservesFiniteLimitsSmallEtaleAbelianSheafShriek_2
 
-open private WeilConjectures.PoincareDuality.TraceFK.shriekD from Definitions.Def_WeilConjectures_PoincareDuality_TraceFKLerayShriekAbCorner
+open private WeilConjectures.PoincareDuality.TraceFK.shriekD from Definitions.hex_cd.hex_ce.Def_WeilConjectures_PoincareDuality_TraceFKLerayShriekAbCorner
 
 noncomputable section
 
@@ -37,7 +37,7 @@ open WeilConjectures.TraceFormula.Proj (derivedPush)
 open WeilConjectures.CurveTrace.Trace (mapDerivedCategoryHomologyIso)
 
 namespace WeilConjectures.PoincareDuality.TraceFK
-open private shriekD from Definitions.Def_WeilConjectures_PoincareDuality_TraceFKLerayShriekAbCorner
+open private shriekD from Definitions.hex_cd.hex_ce.Def_WeilConjectures_PoincareDuality_TraceFKLerayShriekAbCorner
 
 attribute [local instance] WeilConjectures.Etale.hasDerivedCategorySmallEtale
 

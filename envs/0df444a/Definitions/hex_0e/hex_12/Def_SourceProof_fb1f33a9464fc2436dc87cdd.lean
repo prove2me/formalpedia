@@ -17,7 +17,7 @@ import Definitions.hex_9a.hex_eb.Def_StochLean_Analysis_PathVariation_Stieltjes_
 import Definitions.hex_91.hex_2d.Def_SourceProof_cdf76879721d1dc6620e7985
 import Definitions.hex_57.hex_b0.Def_SourceProof_dd764e40682425f1343ef671
 
-open private leftLim_const_add_sub from Definitions.Def_StochLean_Analysis_PathVariation_StieltjesIntegralJump_F000
+open private leftLim_const_add_sub from Definitions.hex_39.hex_2c.Def_StochLean_Analysis_PathVariation_StieltjesIntegralJump_F000
 /-
 Copyright (c) 2026 StochLean contributors. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.

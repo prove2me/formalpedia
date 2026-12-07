@@ -7,7 +7,7 @@
 import Batteries.Tactic.OpenPrivate
 import Definitions.hex_81.hex_5e.Def_BrownianMotion_StochasticIntegral_StochasticInterval_F000
 import Definitions.hex_5b.hex_7a.Def_BrownianMotion_StochasticIntegral_StochasticInterval_F001
-open private lt_coe_iff_le_coe_sub_one coe_lt_iff_coe_succ_le from Definitions.Def_BrownianMotion_StochasticIntegral_StochasticInterval_F001
+open private lt_coe_iff_le_coe_sub_one coe_lt_iff_coe_succ_le from Definitions.hex_5b.hex_7a.Def_BrownianMotion_StochasticIntegral_StochasticInterval_F001
 
 /-
 Copyright (c) 2026 Raphael Coelho. All rights reserved.

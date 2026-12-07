@@ -24,7 +24,7 @@ open CategoryTheory CategoryTheory.Limits AlgebraicGeometry FiniteFields.Etale O
 open WeilConjectures.Etale WeilConjectures.Homological
 
 open WeilConjectures.TraceFormula.Additivity (pullPlus)
-open private WeilConjectures.PoincareDuality.TraceFK.pullPlusShriekComp from Definitions.Def_WeilConjectures_PoincareDuality_TraceFKLerayOpenExchange
+open private WeilConjectures.PoincareDuality.TraceFK.pullPlusShriekComp from Definitions.hex_fb.hex_73.Def_WeilConjectures_PoincareDuality_TraceFKLerayOpenExchange
 set_option backward.isDefEq.respectTransparency false
 set_option backward.isDefEq.respectTransparency.types false
 

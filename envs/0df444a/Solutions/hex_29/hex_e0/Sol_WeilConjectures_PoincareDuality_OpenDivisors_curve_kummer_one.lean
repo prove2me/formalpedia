@@ -25,7 +25,7 @@ set_option autoImplicit false
 
 section
 
-open private WeilConjectures.PoincareDuality.OpenDivisors.globalUnitEquiv from Definitions.Def_WeilConjectures_PoincareDuality_CurveDualityCurveKummer
+open private WeilConjectures.PoincareDuality.OpenDivisors.globalUnitEquiv from Definitions.hex_96.hex_09.Def_WeilConjectures_PoincareDuality_CurveDualityCurveKummer
 
 noncomputable section
 
@@ -33,7 +33,7 @@ open CategoryTheory CategoryTheory.Limits CategoryTheory.Abelian AlgebraicGeomet
 open WeilConjectures.Etale WeilConjectures.PoincareDuality.KummerRows
 
 namespace WeilConjectures.PoincareDuality.OpenDivisors
-open private globalUnitEquiv from Definitions.Def_WeilConjectures_PoincareDuality_CurveDualityCurveKummer
+open private globalUnitEquiv from Definitions.hex_96.hex_09.Def_WeilConjectures_PoincareDuality_CurveDualityCurveKummer
 
 set_option backward.isDefEq.respectTransparency.types false
 

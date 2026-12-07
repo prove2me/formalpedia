@@ -22,7 +22,7 @@ open Filter Function Set TopologicalSpace
 open scoped Topology
 
 open MeasureTheory
-open private pathApprox pathApprox_apply_of_isLeast from Definitions.Def_BrownianMotion_Auxiliary_StronglyMeasurablePath_F000
+open private pathApprox pathApprox_apply_of_isLeast from Definitions.hex_54.hex_a8.Def_BrownianMotion_Auxiliary_StronglyMeasurablePath_F000
 
 variable {ι Ω E : Type*} [LinearOrder ι] [TopologicalSpace ι] [OrderTopology ι]
   [SecondCountableTopology ι] {mΩ : MeasurableSpace Ω} [NormedAddCommGroup E] {X : ι → Ω → E}

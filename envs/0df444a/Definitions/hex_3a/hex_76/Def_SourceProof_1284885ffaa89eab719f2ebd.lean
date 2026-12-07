@@ -13,7 +13,7 @@
 
 import Definitions.hex_69.hex_dd.Def_BrownianMotion_StochasticIntegral_DoobMeyer_F018
 
-open private limsup_lintegral_le_nat' from Definitions.Def_BrownianMotion_StochasticIntegral_DoobMeyer_F018
+open private limsup_lintegral_le_nat' from Definitions.hex_69.hex_dd.Def_BrownianMotion_StochasticIntegral_DoobMeyer_F018
 /-
 Copyright (c) 2025 Rémy Degenne. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.

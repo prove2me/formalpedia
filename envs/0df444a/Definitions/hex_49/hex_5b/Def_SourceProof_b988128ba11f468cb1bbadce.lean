@@ -19,7 +19,7 @@ import Definitions.hex_00.hex_84.Def_SourceProof_e0009b000942fd3d989e2e5e
 import Definitions.hex_59.hex_9a.Def_SourceProof_f1dc368dba361aa17c9bfbeb
 import Definitions.hex_4d.hex_89.Def_SourceProof_f2413a3b51825efc6a057b76
 
-open private integral_integralProcess_of_partition_eq from Definitions.Def_StochLean_Probability_Process_Semimartingale_SimplePredictable_Associativity_F000
+open private integral_integralProcess_of_partition_eq from Definitions.hex_0b.hex_2d.Def_StochLean_Probability_Process_Semimartingale_SimplePredictable_Associativity_F000
 /-
 Copyright (c) 2026 StochLean contributors. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.

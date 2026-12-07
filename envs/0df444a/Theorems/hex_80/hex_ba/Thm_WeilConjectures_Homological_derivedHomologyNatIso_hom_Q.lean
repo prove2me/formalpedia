@@ -20,7 +20,7 @@ set_option autoImplicit false
 set_option backward.isDefEq.respectTransparency false
 set_option backward.isDefEq.respectTransparency.types false
 open CategoryTheory CategoryTheory.Limits
-open private WeilConjectures.PoincareDuality.TraceFK.cochainHomologyNatIso WeilConjectures.PoincareDuality.TraceFK.derivedHomologyNatIso from Definitions.Def_WeilConjectures_PoincareDuality_TraceFKExactHomologyNat
+open private WeilConjectures.PoincareDuality.TraceFK.cochainHomologyNatIso WeilConjectures.PoincareDuality.TraceFK.derivedHomologyNatIso from Definitions.hex_b8.hex_6f.Def_WeilConjectures_PoincareDuality_TraceFKExactHomologyNat
 variable {A B : Type*} [Category* A] [Category* B] [Abelian A] [Abelian B]
   [HasDerivedCategory A] [HasDerivedCategory B]
 local notation "dHN" => WeilConjectures.PoincareDuality.TraceFK.derivedHomologyNatIso

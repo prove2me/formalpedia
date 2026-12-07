@@ -22,7 +22,7 @@ Released under Apache 2.0 license as described in the file LICENSE.
 
 /-! # Compactly supported pushforward is independent of the compactification -/
 
-open private WeilConjectures.PoincareDuality.FundSucc.LC.graph_rightSquare_of_id from Definitions.Def_WeilConjectures_PoincareDuality_FundSuccLCLerayIndependentNat
+open private WeilConjectures.PoincareDuality.FundSucc.LC.graph_rightSquare_of_id from Definitions.hex_2c.hex_07.Def_WeilConjectures_PoincareDuality_FundSuccLCLerayIndependentNat
 
 noncomputable section
 
@@ -31,7 +31,7 @@ open WeilConjectures.TraceFormula.Additivity (LocallyProjective)
 
 
 namespace WeilConjectures.PoincareDuality.FundSucc.LC
-open private graph_rightSquare_of_id from Definitions.Def_WeilConjectures_PoincareDuality_FundSuccLCLerayIndependentNat
+open private graph_rightSquare_of_id from Definitions.hex_2c.hex_07.Def_WeilConjectures_PoincareDuality_FundSuccLCLerayIndependentNat
 
 attribute [local instance] WeilConjectures.Etale.hasDerivedCategorySmallEtale
 

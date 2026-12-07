@@ -103,7 +103,7 @@ end
 
 section
 
-open private WeilConjectures.PoincareDuality.TraceFK.chartDivisorTerminalIso from Definitions.Def_WeilConjectures_PoincareDuality_TraceFKChartDivisorGlobalDegree
+open private WeilConjectures.PoincareDuality.TraceFK.chartDivisorTerminalIso from Definitions.hex_d5.hex_07.Def_WeilConjectures_PoincareDuality_TraceFKChartDivisorGlobalDegree
 
 noncomputable section
 
@@ -111,7 +111,7 @@ open CategoryTheory CategoryTheory.Limits AlgebraicGeometry FiniteFields.Etale O
 open WeilConjectures.Etale
 
 namespace WeilConjectures.PoincareDuality.TraceFK
-open private chartDivisorTerminalIso from Definitions.Def_WeilConjectures_PoincareDuality_TraceFKChartDivisorGlobalDegree
+open private chartDivisorTerminalIso from Definitions.hex_d5.hex_07.Def_WeilConjectures_PoincareDuality_TraceFKChartDivisorGlobalDegree
 
 section Degree
 

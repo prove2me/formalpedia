@@ -26,14 +26,14 @@ set_option autoImplicit false
 
 section
 
-open private WeilConjectures.Etale.TraceFlat.residueEquivOfSurjective from Definitions.Def_WeilConjectures_Etale_TraceFlatCompositionRationalWeight
+open private WeilConjectures.Etale.TraceFlat.residueEquivOfSurjective from Definitions.hex_71.hex_7b.Def_WeilConjectures_Etale_TraceFlatCompositionRationalWeight
 
 noncomputable section
 
 open scoped TensorProduct
 
 namespace WeilConjectures.Etale.TraceFlat
-open private residueEquivOfSurjective from Definitions.Def_WeilConjectures_Etale_TraceFlatCompositionRationalWeight
+open private residueEquivOfSurjective from Definitions.hex_71.hex_7b.Def_WeilConjectures_Etale_TraceFlatCompositionRationalWeight
 
 /-- Lengths of local rings multiply along a flat extension at a rational point -/
 theorem _root_.solution {K R S : Type} [Field K] [CommRing R] [CommRing S]

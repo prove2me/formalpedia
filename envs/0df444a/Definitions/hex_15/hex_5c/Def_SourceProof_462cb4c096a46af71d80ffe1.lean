@@ -16,7 +16,7 @@ import Definitions.hex_f6.hex_90.Def_StochLean_Probability_Process_Stopping_Osci
 import Definitions.hex_85.hex_f7.Def_SourceProof_03150f91ce36a45c910d7721
 import Definitions.hex_21.hex_44.Def_SourceProof_8a10a253783a248343a8d5f3
 
-open private rightContinuous_sub_stopped from Definitions.Def_StochLean_Probability_Process_Stopping_Oscillation_F001
+open private rightContinuous_sub_stopped from Definitions.hex_f6.hex_90.Def_StochLean_Probability_Process_Stopping_Oscillation_F001
 /-
 Copyright (c) 2026 StochLean contributors. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.

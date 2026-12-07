@@ -13,7 +13,7 @@
 
 import Definitions.hex_0f.hex_de.Def_LevyStochCalc_Poisson_CompensatedIsometry_F001
 
-open private poissonMeasure_variance from Definitions.Def_LevyStochCalc_Poisson_CompensatedIsometry_F001
+open private poissonMeasure_variance from Definitions.hex_0f.hex_de.Def_LevyStochCalc_Poisson_CompensatedIsometry_F001
 /-
 Copyright (c) 2026 Christian Garry. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.

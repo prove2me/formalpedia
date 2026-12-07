@@ -22,7 +22,7 @@ set_option autoImplicit false
 
 section
 
-open private WeilConjectures.Etale.TraceFlat.liftPt_comp from Definitions.Def_WeilConjectures_Etale_TraceFlatStalkComp
+open private WeilConjectures.Etale.TraceFlat.liftPt_comp from Definitions.hex_d3.hex_78.Def_WeilConjectures_Etale_TraceFlatStalkComp
 
 noncomputable section
 
@@ -31,7 +31,7 @@ open CategoryTheory CategoryTheory.Limits AlgebraicGeometry FiniteFields.Etale O
 open WeilConjectures.CurveTrace.Trace.IteratedBaseChange
 
 namespace WeilConjectures.Etale.TraceFlat
-open private liftPt_comp from Definitions.Def_WeilConjectures_Etale_TraceFlatStalkComp
+open private liftPt_comp from Definitions.hex_d3.hex_78.Def_WeilConjectures_Etale_TraceFlatStalkComp
 
 variable {X Y Z : Scheme.{0}} (f : X ⟶ Y) (g : Y ⟶ Z)
   {K : Type} [Field K] [IsSepClosed K] (s : Spec (.of K) ⟶ Z)

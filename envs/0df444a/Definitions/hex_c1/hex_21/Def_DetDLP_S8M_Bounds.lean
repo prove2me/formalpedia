@@ -29,10 +29,10 @@ set_option maxHeartbeats 2400000
 namespace DetDLP.S8M.Bounds
 open S8H0 S8H0.NamedBlocks S8H0.GraphDegree S8J S8J.CircuitRealizes S8C Groundwork S8H
 open S8H0.RegisterMap S8H0.RangeRows S8H0.HashRows S8H0.GateRoutes S8N
-open private fixed from Definitions.Def_DetDLP_S8M_ECAtomSlot
-open private ranges maskEq from Definitions.Def_DetDLP_S8M_ECMapRows
-open private invRows selectRows from Definitions.Def_DetDLP_S8N_ECAddRoutes
-open private foldStep from Definitions.Def_DetDLP_S8M_ECFoldRoutes
+open private fixed from Definitions.hex_d8.hex_16.Def_DetDLP_S8M_ECAtomSlot
+open private ranges maskEq from Definitions.hex_1b.hex_3f.Def_DetDLP_S8M_ECMapRows
+open private invRows selectRows from Definitions.hex_f8.hex_34.Def_DetDLP_S8N_ECAddRoutes
+open private foldStep from Definitions.hex_78.hex_37.Def_DetDLP_S8M_ECFoldRoutes
 attribute [-simp] Fin.natAdd_eq_addNat
 
 /-- Size field of the Tag 6 packet for `m` block positions and `b` modulus bits. -/

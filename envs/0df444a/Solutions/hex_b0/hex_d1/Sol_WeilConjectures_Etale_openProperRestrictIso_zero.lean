@@ -40,7 +40,7 @@ open WeilConjectures.TraceFormula.Proj (derivedPush)
 open WeilConjectures.PoincareDuality.TraceFK
 open WeilConjectures.Homological (exactRightBaseChangeIso_of_exact plusSquareIso plusSquareIso_single)
 open WeilConjectures.CurveTrace.ParallelComponents.Pasting (restrCartesianPushforwardIso)
-open private WeilConjectures.PoincareDuality.TraceFK.pullPlusShriekComp from Definitions.Def_WeilConjectures_PoincareDuality_TraceFKLerayOpenExchange
+open private WeilConjectures.PoincareDuality.TraceFK.pullPlusShriekComp from Definitions.hex_fb.hex_73.Def_WeilConjectures_PoincareDuality_TraceFKLerayOpenExchange
 
 namespace WeilConjectures.Etale
 

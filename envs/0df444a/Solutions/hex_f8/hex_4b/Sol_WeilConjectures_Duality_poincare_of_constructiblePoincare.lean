@@ -432,7 +432,7 @@ end
 
 section
 
-open private WeilConjectures.PoincareDuality.TraceFK.generatorTransport from Definitions.Def_WeilConjectures_PoincareDuality_TraceFKOpenTraceAugmentation
+open private WeilConjectures.PoincareDuality.TraceFK.generatorTransport from Definitions.hex_f0.hex_ba.Def_WeilConjectures_PoincareDuality_TraceFKOpenTraceAugmentation
 
 noncomputable section
 
@@ -441,7 +441,7 @@ open WeilConjectures.Etale
 open WeilConjectures.PoincareDuality.ExtQ (iotaQ)
 
 namespace WeilConjectures.PoincareDuality.TraceFK
-open private generatorTransport from Definitions.Def_WeilConjectures_PoincareDuality_TraceFKOpenTraceAugmentation
+open private generatorTransport from Definitions.hex_f0.hex_ba.Def_WeilConjectures_PoincareDuality_TraceFKOpenTraceAugmentation
 
 private theorem generatorTransport_aug {V U : Scheme.{0}} {a a' : V ⟶ U} [Etale a] [Etale a']
     (h : a = a') (A : Ab.{1}) :
@@ -599,7 +599,7 @@ end
 
 section
 
-open private WeilConjectures.PoincareDuality.TraceFK.generatorComponentOpen from Definitions.Def_WeilConjectures_PoincareDuality_TraceFKGeneratorComponents
+open private WeilConjectures.PoincareDuality.TraceFK.generatorComponentOpen from Definitions.hex_89.hex_8f.Def_WeilConjectures_PoincareDuality_TraceFKGeneratorComponents
 
 noncomputable section
 
@@ -608,7 +608,7 @@ open WeilConjectures.Etale.TorsionColim
 open scoped AlgebraicGeometry
 
 namespace WeilConjectures.PoincareDuality.TraceFK
-open private generatorComponentOpen from Definitions.Def_WeilConjectures_PoincareDuality_TraceFKGeneratorComponents
+open private generatorComponentOpen from Definitions.hex_89.hex_8f.Def_WeilConjectures_PoincareDuality_TraceFKGeneratorComponents
 
 variable {U P : Scheme.{0}} (j : U ⟶ P) [IsOpenImmersion j] [CompactSpace P]
   [QuasiSeparatedSpace P] (r : ℕ) (V : U.Etale) [IsLocallyNoetherian V.left]

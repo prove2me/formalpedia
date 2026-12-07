@@ -17,7 +17,7 @@ import Definitions.hex_0b.hex_a6.Def_SourceProof_e4a003adac246e81fe5cee0f
 import Definitions.hex_51.hex_13.Def_SourceProof_f68e93dfb81b09358de9c4e9
 import Definitions.hex_72.hex_2e.Def_SourceProof_f876f8c69608bcdca53a63e6
 
-open private eLpNorm_mul_le_of_bound from Definitions.Def_LevyStochCalc_Brownian_ItoAlgebraAssociativity_F000
+open private eLpNorm_mul_le_of_bound from Definitions.hex_25.hex_7f.Def_LevyStochCalc_Brownian_ItoAlgebraAssociativity_F000
 /-
 Copyright (c) 2026 Christian Garry. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.

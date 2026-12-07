@@ -34,7 +34,7 @@ open WeilConjectures.TraceFormula.Additivity (pullFactors ι_map_pullQIso)
 open WeilConjectures.TraceFormula.Proj (plusQIso)
 open WeilConjectures.PoincareDuality.TraceFK (rightDerivedExactNatIso_unit)
 open WeilConjectures.PoincareDuality.TraceFK (rightDerivedExactNatIso rightDerivedOfNatIso exactPlusSingleNatIso)
-open private WeilConjectures.PoincareDuality.TraceFK.pullPlusIdentityNatIso from Definitions.Def_WeilConjectures_PoincareDuality_TraceFKLerayDominatedNat
+open private WeilConjectures.PoincareDuality.TraceFK.pullPlusIdentityNatIso from Definitions.hex_0a.hex_7f.Def_WeilConjectures_PoincareDuality_TraceFKLerayDominatedNat
 
 namespace WeilConjectures.Homological
 

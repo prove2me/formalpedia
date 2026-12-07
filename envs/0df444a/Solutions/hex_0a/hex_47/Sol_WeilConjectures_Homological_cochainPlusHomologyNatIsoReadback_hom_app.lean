@@ -47,7 +47,7 @@ variable {C D : Type*} [Category* C] [Category* D] [Abelian C] [Abelian D]
   [HasDerivedCategory C] [HasDerivedCategory D]
   (F : C ⥤ D) [F.Additive] [PreservesFiniteLimits F] [PreservesFiniteColimits F]
 
-open private WeilConjectures.PoincareDuality.TraceFK.cochainPlusHomologyNatIso from Definitions.Def_WeilConjectures_PoincareDuality_TraceFKDerivedPushReadbackNat
+open private WeilConjectures.PoincareDuality.TraceFK.cochainPlusHomologyNatIso from Definitions.hex_21.hex_48.Def_WeilConjectures_PoincareDuality_TraceFKDerivedPushReadbackNat
 
 omit [HasDerivedCategory D] in
 

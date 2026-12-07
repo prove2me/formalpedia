@@ -20,7 +20,7 @@ import Definitions.hex_42.hex_46.Def_SourceProof_687ae03ee7e823ef9eb6fe66
 import Definitions.hex_03.hex_94.Def_SourceProof_79df3f91a26f3a9f018e88d6
 import Definitions.hex_b6.hex_89.Def_SourceProof_b0cc873f1a7c7dfe9b126812
 
-open private ae_eVariationOn_tsum_indicator_lifetime_le from Definitions.Def_StochLean_Probability_Process_FiniteVariation_PredictableStepSeries_F000
+open private ae_eVariationOn_tsum_indicator_lifetime_le from Definitions.hex_5e.hex_0b.Def_StochLean_Probability_Process_FiniteVariation_PredictableStepSeries_F000
 /-
 Copyright (c) 2026 StochLean contributors. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.

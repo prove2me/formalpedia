@@ -14,7 +14,7 @@
 import Batteries.Tactic.OpenPrivate
 import Definitions.hex_4a.hex_3b.Def_LevyStochCalc_Poisson_ProfileCharacter_F001
 
-open private integral_abs_mul_le_sqrt integral_sq_eq_toReal_eLpNorm_sq from Definitions.Def_LevyStochCalc_Poisson_ProfileCharacter_F001
+open private integral_abs_mul_le_sqrt integral_sq_eq_toReal_eLpNorm_sq from Definitions.hex_4a.hex_3b.Def_LevyStochCalc_Poisson_ProfileCharacter_F001
 /-
 Copyright (c) 2026 Christian Garry. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.

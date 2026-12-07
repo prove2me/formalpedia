@@ -24,7 +24,7 @@ open WeilConjectures.Etale
 open WeilConjectures.TraceFormula.Additivity (pullPlus rfShift)
 
 
-open private WeilConjectures.PoincareDuality.TraceFK.shriekPushId from Definitions.Def_WeilConjectures_PoincareDuality_TraceFKLerayDominatedNat
+open private WeilConjectures.PoincareDuality.TraceFK.shriekPushId from Definitions.hex_0a.hex_7f.Def_WeilConjectures_PoincareDuality_TraceFKLerayDominatedNat
 set_option backward.isDefEq.respectTransparency.types false
 attribute [local instance] WeilConjectures.Etale.hasDerivedCategorySmallEtale WeilConjectures.PoincareDuality.TraceFK.shriekFiniteLimitsLerayDom
 

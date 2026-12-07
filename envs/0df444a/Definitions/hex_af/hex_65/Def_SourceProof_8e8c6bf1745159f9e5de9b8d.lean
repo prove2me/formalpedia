@@ -14,7 +14,7 @@
 import Batteries.Tactic.OpenPrivate
 import Definitions.hex_df.hex_05.Def_MathFin_Foundations_PoissonCompensatedIsometryAdapted_F000
 
-open private regionSigma_le from Definitions.Def_MathFin_Foundations_PoissonCompensatedIsometryAdapted_F000
+open private regionSigma_le from Definitions.hex_df.hex_05.Def_MathFin_Foundations_PoissonCompensatedIsometryAdapted_F000
 /-
 Copyright (c) 2026 Raphael Coelho. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.

@@ -22,7 +22,7 @@ Released under Apache 2.0 license as described in the file LICENSE.
 
 /-! # Picard group of the function field and the open curve -/
 
-open private WeilConjectures.PoincareDuality.OpenDivisors.divisorOpen from Definitions.Def_WeilConjectures_PoincareDuality_CurveDualityOpenPicardHeavy1
+open private WeilConjectures.PoincareDuality.OpenDivisors.divisorOpen from Definitions.hex_b4.hex_85.Def_WeilConjectures_PoincareDuality_CurveDualityOpenPicardHeavy1
 
 noncomputable section
 
@@ -30,7 +30,7 @@ open CategoryTheory CategoryTheory.Limits CategoryTheory.Abelian AlgebraicGeomet
 open WeilConjectures.Etale
 
 namespace WeilConjectures.PoincareDuality.OpenDivisors
-open private divisorOpen from Definitions.Def_WeilConjectures_PoincareDuality_CurveDualityOpenPicardHeavy1
+open private divisorOpen from Definitions.hex_b4.hex_85.Def_WeilConjectures_PoincareDuality_CurveDualityOpenPicardHeavy1
 
 set_option backward.isDefEq.respectTransparency.types false
 

@@ -15,8 +15,8 @@ import Batteries.Tactic.OpenPrivate
 import Definitions.hex_51.hex_43.Def_LevyStochCalc_Brownian_ItoFourthMomentPartialSums_F001
 import Definitions.hex_cd.hex_ad.Def_SourceProof_b06be9067e73cc8035f80a45
 
-open private integrable_pow_of_memLp from Definitions.Def_LevyStochCalc_Brownian_ItoFourthMomentPartialSums_F000
-open private LevyStochCalc.Brownian.Ito.SimplePredictable.integral_xi_pow_four_le integral_xi_pow_four_le from Definitions.Def_LevyStochCalc_Brownian_ItoFourthMomentPartialSums_F001
+open private integrable_pow_of_memLp from Definitions.hex_fc.hex_b8.Def_LevyStochCalc_Brownian_ItoFourthMomentPartialSums_F000
+open private LevyStochCalc.Brownian.Ito.SimplePredictable.integral_xi_pow_four_le integral_xi_pow_four_le from Definitions.hex_51.hex_43.Def_LevyStochCalc_Brownian_ItoFourthMomentPartialSums_F001
 /-
 Copyright (c) 2026 Christian Garry. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.

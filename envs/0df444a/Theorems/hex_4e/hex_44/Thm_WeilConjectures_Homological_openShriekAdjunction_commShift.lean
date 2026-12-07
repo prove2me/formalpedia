@@ -20,7 +20,7 @@ open CategoryTheory CategoryTheory.Limits AlgebraicGeometry FiniteFields.Etale
 open WeilConjectures.Etale
 
 
-open private WeilConjectures.PoincareDuality.TraceFK.openShriekAdjunction from Definitions.Def_WeilConjectures_PoincareDuality_TraceFKLerayOpenAdj
+open private WeilConjectures.PoincareDuality.TraceFK.openShriekAdjunction from Definitions.hex_fe.hex_8b.Def_WeilConjectures_PoincareDuality_TraceFKLerayOpenAdj
 attribute [local instance] WeilConjectures.Etale.hasDerivedCategorySmallEtale WeilConjectures.PoincareDuality.TraceFK.shriekFiniteLimitsLerayOpenAdj
 
 theorem WeilConjectures.Homological.openShriekAdjunction_commShift {X Y : Scheme.{0}} (j : X ⟶ Y) [IsOpenImmersion j] :

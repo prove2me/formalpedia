@@ -31,7 +31,7 @@ set_option backward.isDefEq.respectTransparency.types false
 
 open CategoryTheory CategoryTheory.Limits AlgebraicGeometry FiniteFields.Etale
 open WeilConjectures.Etale
-open private FiniteFields.Etale.smallEtaleBaseChangeIdIso from Definitions.Def_FiniteFields_Etale_FunctorialityIdentity
+open private FiniteFields.Etale.smallEtaleBaseChangeIdIso from Definitions.hex_cf.hex_4b.Def_FiniteFields_Etale_FunctorialityIdentity
 
 namespace WeilConjectures.Etale
 

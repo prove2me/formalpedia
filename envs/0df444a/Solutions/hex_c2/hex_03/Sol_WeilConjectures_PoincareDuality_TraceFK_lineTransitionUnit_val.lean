@@ -22,7 +22,7 @@ set_option autoImplicit false
 
 section
 
-open private WeilConjectures.PoincareDuality.TraceFK.lineOverlapIso WeilConjectures.PoincareDuality.TraceFK.lineOverlapIso_snd WeilConjectures.PoincareDuality.TraceFK.topIso_inv_homOfLE from Definitions.Def_WeilConjectures_PoincareDuality_TraceFKProjectiveLineClass
+open private WeilConjectures.PoincareDuality.TraceFK.lineOverlapIso WeilConjectures.PoincareDuality.TraceFK.lineOverlapIso_snd WeilConjectures.PoincareDuality.TraceFK.topIso_inv_homOfLE from Definitions.hex_12.hex_e1.Def_WeilConjectures_PoincareDuality_TraceFKProjectiveLineClass
 
 noncomputable section
 
@@ -34,7 +34,7 @@ open WeilConjectures.HigherDirectImage.Curve
 open WeilConjectures.Etale.GabberAffine
 
 namespace WeilConjectures.PoincareDuality.TraceFK
-open private lineOverlapIso lineOverlapIso_snd topIso_inv_homOfLE from Definitions.Def_WeilConjectures_PoincareDuality_TraceFKProjectiveLineClass
+open private lineOverlapIso lineOverlapIso_snd topIso_inv_homOfLE from Definitions.hex_12.hex_e1.Def_WeilConjectures_PoincareDuality_TraceFKProjectiveLineClass
 
 variable (A : Type) [CommRing A]
 

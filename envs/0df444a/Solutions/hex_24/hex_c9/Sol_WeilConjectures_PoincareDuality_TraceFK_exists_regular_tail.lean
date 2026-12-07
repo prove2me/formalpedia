@@ -22,12 +22,12 @@ set_option autoImplicit false
 
 section
 
-open private WeilConjectures.PoincareDuality.TraceFK.residueModule from Definitions.Def_WeilConjectures_PoincareDuality_TraceFKChartParameterExtension
+open private WeilConjectures.PoincareDuality.TraceFK.residueModule from Definitions.hex_c3.hex_0d.Def_WeilConjectures_PoincareDuality_TraceFKChartParameterExtension
 
 open CategoryTheory CategoryTheory.Abelian RingTheory.Sequence Submodule IsLocalRing
 
 namespace WeilConjectures.PoincareDuality.TraceFK
-open private residueModule from Definitions.Def_WeilConjectures_PoincareDuality_TraceFKChartParameterExtension
+open private residueModule from Definitions.hex_c3.hex_0d.Def_WeilConjectures_PoincareDuality_TraceFKChartParameterExtension
 
 universe u
 

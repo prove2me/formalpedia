@@ -25,7 +25,7 @@ Released under Apache 2.0 license as described in the file LICENSE.
 
 /-! # Compactly supported pushforward and open restriction -/
 
-open private WeilConjectures.PoincareDuality.TraceFK.lerayOpenRestrict from Definitions.Def_WeilConjectures_PoincareDuality_TraceFKLerayOpenExchange
+open private WeilConjectures.PoincareDuality.TraceFK.lerayOpenRestrict from Definitions.hex_fb.hex_73.Def_WeilConjectures_PoincareDuality_TraceFKLerayOpenExchange
 
 noncomputable section
 
@@ -37,7 +37,7 @@ open WeilConjectures.CurveTrace WeilConjectures.CurveTrace.Trace
 open CoefficientComplex CoefficientComplex.Coefficients FrameClass.DerivedLocal
 
 namespace WeilConjectures.PoincareDuality.TraceFK
-open private lerayOpenRestrict from Definitions.Def_WeilConjectures_PoincareDuality_TraceFKLerayOpenExchange
+open private lerayOpenRestrict from Definitions.hex_fb.hex_73.Def_WeilConjectures_PoincareDuality_TraceFKLerayOpenExchange
 
 attribute [local instance] WeilConjectures.Etale.hasDerivedCategorySmallEtale
 attribute [local instance] WeilConjectures.CurveTrace.CoefficientComplex.Coefficients.hasDerivedCategorySheaves

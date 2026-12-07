@@ -24,7 +24,7 @@ open S8H.ECPointArithmetic S8K.ECAddArithmetic S8J.CircuitRealizes M89S1
 open ECMapRows (At)
 open ECFoldEquiv (Reads)
 open Routes (idx first next)
-open private ECFoldEquiv.transcript from Definitions.Def_DetDLP_S8M_ECFoldEquiv
+open private ECFoldEquiv.transcript from Definitions.hex_95.hex_04.Def_DetDLP_S8M_ECFoldEquiv
 noncomputable section
 variable {p m T : ℕ} [Fact p.Prime] (E : WeierstrassCurve (ZMod p)) [E.IsElliptic]
 variable (hp : 3 < p) (hm : 1 ≤ m) (S : ECSeed p m) (hT : T ≤ p) (X : E.toAffine.Point) (η : List Bool)

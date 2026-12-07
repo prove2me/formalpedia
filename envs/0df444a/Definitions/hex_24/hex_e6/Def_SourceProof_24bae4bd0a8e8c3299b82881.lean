@@ -15,7 +15,7 @@ import Definitions.hex_20.hex_39.Def_BrownianMotion_StochasticIntegral_DoobMeyer
 import Definitions.hex_54.hex_d3.Def_BrownianMotion_StochasticIntegral_DoobMeyer_F016
 import Definitions.hex_14.hex_54.Def_SourceProof_4fdfea6d6d696ad31933a4d9
 
-open private p2m_le_coe_top from Definitions.Def_BrownianMotion_StochasticIntegral_DoobMeyer_F000
+open private p2m_le_coe_top from Definitions.hex_20.hex_39.Def_BrownianMotion_StochasticIntegral_DoobMeyer_F000
 /-
 Copyright (c) 2025 Rémy Degenne. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.

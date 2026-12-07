@@ -34,14 +34,14 @@ Released under Apache 2.0 license as described in the file LICENSE.
 
 /-! # Ind-étale ring maps given by a presentation are flat -/
 
-open private WeilConjectures.Etale.targetCocone WeilConjectures.Etale.targetUnderlyingIsColimit from Definitions.Def_FiniteFields_Etale_IndEtaleStructural
+open private WeilConjectures.Etale.targetCocone WeilConjectures.Etale.targetUnderlyingIsColimit from Definitions.hex_14.hex_d8.Def_FiniteFields_Etale_IndEtaleStructural
 
 noncomputable section
 
 open CategoryTheory CategoryTheory.Limits
 
 namespace WeilConjectures.Etale
-open private targetCocone targetUnderlyingIsColimit from Definitions.Def_FiniteFields_Etale_IndEtaleStructural
+open private targetCocone targetUnderlyingIsColimit from Definitions.hex_14.hex_d8.Def_FiniteFields_Etale_IndEtaleStructural
 
 universe u
 

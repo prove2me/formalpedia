@@ -17,7 +17,7 @@ import Definitions.hex_8a.hex_b9.Def_SourceProof_64d247c63b1c0d336327846d
 import Definitions.hex_a8.hex_26.Def_SourceProof_8c7a5f493961d4d1fc1b925d
 import Definitions.hex_88.hex_b1.Def_SourceProof_e80d11a15723259964e769e2
 
-open private measurable_measure_of_isFiniteMeasure from Definitions.Def_BrownianMotion_StochasticIntegral_MonotoneProcess_F001
+open private measurable_measure_of_isFiniteMeasure from Definitions.hex_de.hex_66.Def_BrownianMotion_StochasticIntegral_MonotoneProcess_F001
 /-
 Copyright (c) 2026 Yongxi Lin. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.

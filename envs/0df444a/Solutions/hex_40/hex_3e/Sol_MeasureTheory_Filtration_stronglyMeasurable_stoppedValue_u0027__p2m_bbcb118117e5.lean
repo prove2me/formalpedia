@@ -19,7 +19,7 @@ end Filtration
 variable [LinearOrder ι] [TopologicalSpace ι] [OrderTopology ι] [SecondCountableTopology ι]
   {𝓕 : Filtration ι mΩ} [TopologicalSpace E] [TopologicalSpace.PseudoMetrizableSpace E]
 variable [MeasurableSpace ι] [BorelSpace ι]
-open private IsStoppingTime.stronglyMeasurable_limitProcess_indicator_eq_top from Definitions.Def_BrownianMotion_Auxiliary_StoppedValue_F001
+open private IsStoppingTime.stronglyMeasurable_limitProcess_indicator_eq_top from Definitions.hex_77.hex_68.Def_BrownianMotion_Auxiliary_StoppedValue_F001
 theorem solution [Zero E] [OrderBot ι]
     (hX : IsStronglyProgressive 𝓕 X) (hRC : ∀ ω, _root_.IsRightContinuous (X · ω))
     (hτ : IsStoppingTime 𝓕 τ) :

@@ -14,7 +14,7 @@
 import Batteries.Tactic.OpenPrivate
 import Definitions.hex_91.hex_48.Def_StochLean_ForMathlib_Topology_Algebra_InfiniteSum_LifetimeReindex_F000
 
-open private exists_lifetime_support_embedding from Definitions.Def_StochLean_ForMathlib_Topology_Algebra_InfiniteSum_LifetimeReindex_F000
+open private exists_lifetime_support_embedding from Definitions.hex_91.hex_48.Def_StochLean_ForMathlib_Topology_Algebra_InfiniteSum_LifetimeReindex_F000
 /-
 Copyright (c) 2026 StochLean contributors. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.

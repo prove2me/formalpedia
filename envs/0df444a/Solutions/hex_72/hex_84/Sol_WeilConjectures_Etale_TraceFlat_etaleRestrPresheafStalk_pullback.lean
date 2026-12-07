@@ -22,14 +22,14 @@ set_option autoImplicit false
 
 section
 
-open private WeilConjectures.Etale.TraceFlat.etaleDiagonal_point WeilConjectures.Etale.TraceFlat.restrUnit_section from Definitions.Def_WeilConjectures_Etale_TraceFlatShriekStalkRestrPullback
+open private WeilConjectures.Etale.TraceFlat.etaleDiagonal_point WeilConjectures.Etale.TraceFlat.restrUnit_section from Definitions.hex_bf.hex_55.Def_WeilConjectures_Etale_TraceFlatShriekStalkRestrPullback
 
 noncomputable section
 
 open CategoryTheory CategoryTheory.Limits AlgebraicGeometry FiniteFields.Etale Opposite
 
 namespace WeilConjectures.Etale.TraceFlat
-open private etaleDiagonal_point restrUnit_section from Definitions.Def_WeilConjectures_Etale_TraceFlatShriekStalkRestrPullback
+open private etaleDiagonal_point restrUnit_section from Definitions.hex_bf.hex_55.Def_WeilConjectures_Etale_TraceFlatShriekStalkRestrPullback
 
 variable {U X : Scheme.{0}} (j : U ⟶ X) [Etale j]
   {K : Type} [Field K] [IsSepClosed K] (u : Spec (.of K) ⟶ U)

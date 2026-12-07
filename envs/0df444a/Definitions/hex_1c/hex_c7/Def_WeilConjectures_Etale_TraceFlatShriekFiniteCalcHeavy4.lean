@@ -24,14 +24,14 @@ Released under Apache 2.0 license as described in the file LICENSE.
 
 /-! # The unit for $f_*a_!$ through the graph square -/
 
-open private WeilConjectures.Etale.TraceFlat.cancel_unit_tail from Definitions.Def_WeilConjectures_Etale_TraceFlatShriekFiniteCalc
+open private WeilConjectures.Etale.TraceFlat.cancel_unit_tail from Definitions.hex_78.hex_5c.Def_WeilConjectures_Etale_TraceFlatShriekFiniteCalc
 
 noncomputable section
 
 open CategoryTheory CategoryTheory.Limits AlgebraicGeometry FiniteFields.Etale
 
 namespace WeilConjectures.Etale.TraceFlat
-open private cancel_unit_tail from Definitions.Def_WeilConjectures_Etale_TraceFlatShriekFiniteCalc
+open private cancel_unit_tail from Definitions.hex_78.hex_5c.Def_WeilConjectures_Etale_TraceFlatShriekFiniteCalc
 
 section Square
 
@@ -48,7 +48,7 @@ noncomputable section
 open CategoryTheory CategoryTheory.Limits AlgebraicGeometry FiniteFields.Etale
 
 namespace WeilConjectures.Etale.TraceFlat
-open private cancel_unit_tail from Definitions.Def_WeilConjectures_Etale_TraceFlatShriekFiniteCalc
+open private cancel_unit_tail from Definitions.hex_78.hex_5c.Def_WeilConjectures_Etale_TraceFlatShriekFiniteCalc
 
 variable {V C X : Scheme.{0}} (a : V ⟶ C) [Etale a] (f : C ⟶ X) [IsFinite f]
   [Etale (a ≫ f)] {K : Type} [Field K] [IsAlgClosed K] (u : Spec (.of K) ⟶ V)
@@ -80,7 +80,7 @@ noncomputable section
 open CategoryTheory CategoryTheory.Limits AlgebraicGeometry FiniteFields.Etale Opposite
 
 namespace WeilConjectures.Etale.TraceFlat
-open private cancel_unit_tail from Definitions.Def_WeilConjectures_Etale_TraceFlatShriekFiniteCalc
+open private cancel_unit_tail from Definitions.hex_78.hex_5c.Def_WeilConjectures_Etale_TraceFlatShriekFiniteCalc
 
 variable {V : Scheme.{0}} {K : Type} [Field K] [IsAlgClosed K] (u : Spec (.of K) ⟶ V)
 
@@ -97,7 +97,7 @@ noncomputable section
 open CategoryTheory CategoryTheory.Limits AlgebraicGeometry FiniteFields.Etale
 
 namespace WeilConjectures.Etale.TraceFlat
-open private cancel_unit_tail from Definitions.Def_WeilConjectures_Etale_TraceFlatShriekFiniteCalc
+open private cancel_unit_tail from Definitions.hex_78.hex_5c.Def_WeilConjectures_Etale_TraceFlatShriekFiniteCalc
 
 variable {V P C : Scheme.{0}} (d : V ⟶ P) [IsOpenImmersion d] [IsClosedImmersion d]
   (p : P ⟶ V) (b : P ⟶ C) (a : V ⟶ C) (hd : d ≫ p = 𝟙 V) (ha : d ≫ b = a)
@@ -110,7 +110,7 @@ noncomputable section
 open CategoryTheory CategoryTheory.Limits AlgebraicGeometry FiniteFields.Etale
 
 namespace WeilConjectures.Etale.TraceFlat
-open private cancel_unit_tail from Definitions.Def_WeilConjectures_Etale_TraceFlatShriekFiniteCalc
+open private cancel_unit_tail from Definitions.hex_78.hex_5c.Def_WeilConjectures_Etale_TraceFlatShriekFiniteCalc
 
 variable {V C X : Scheme.{0}} (a : V ⟶ C) [IsOpenImmersion a] (f : C ⟶ X) [IsFinite f]
   [Etale (a ≫ f)] {K : Type} [Field K] [IsAlgClosed K] (s : Spec (.of K) ⟶ X)
@@ -124,7 +124,7 @@ noncomputable section
 open CategoryTheory CategoryTheory.Limits AlgebraicGeometry FiniteFields.Etale
 
 namespace WeilConjectures.Etale.TraceFlat
-open private cancel_unit_tail from Definitions.Def_WeilConjectures_Etale_TraceFlatShriekFiniteCalc
+open private cancel_unit_tail from Definitions.hex_78.hex_5c.Def_WeilConjectures_Etale_TraceFlatShriekFiniteCalc
 
 variable {V C X : Scheme.{0}} (a : V ⟶ C) [Etale a] (f : C ⟶ X) [IsFinite f]
   [Etale (a ≫ f)] {K : Type} [Field K] [IsAlgClosed K] (u : Spec (.of K) ⟶ V)

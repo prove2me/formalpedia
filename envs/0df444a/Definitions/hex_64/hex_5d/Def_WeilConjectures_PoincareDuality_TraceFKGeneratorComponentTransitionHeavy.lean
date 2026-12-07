@@ -22,7 +22,7 @@ Released under Apache 2.0 license as described in the file LICENSE.
 
 /-! # Compactly supported cohomology splits over components -/
 
-open private WeilConjectures.PoincareDuality.TraceFK.componentInclusion WeilConjectures.PoincareDuality.TraceFK.componentInclusion_etale WeilConjectures.PoincareDuality.TraceFK.generatorEtale_locallyNoetherian from Definitions.Def_WeilConjectures_PoincareDuality_TraceFKGeneratorComponentTransition
+open private WeilConjectures.PoincareDuality.TraceFK.componentInclusion WeilConjectures.PoincareDuality.TraceFK.componentInclusion_etale WeilConjectures.PoincareDuality.TraceFK.generatorEtale_locallyNoetherian from Definitions.hex_a3.hex_44.Def_WeilConjectures_PoincareDuality_TraceFKGeneratorComponentTransition
 
 noncomputable section
 
@@ -30,7 +30,7 @@ open CategoryTheory CategoryTheory.Limits AlgebraicGeometry FiniteFields.Etale
 open WeilConjectures.Etale WeilConjectures.Etale.TorsionColim
 
 namespace WeilConjectures.PoincareDuality.TraceFK
-open private componentInclusion componentInclusion_etale generatorEtale_locallyNoetherian from Definitions.Def_WeilConjectures_PoincareDuality_TraceFKGeneratorComponentTransition
+open private componentInclusion componentInclusion_etale generatorEtale_locallyNoetherian from Definitions.hex_a3.hex_44.Def_WeilConjectures_PoincareDuality_TraceFKGeneratorComponentTransition
 
 variable {U V : Scheme.{0}} (a : V ⟶ U) [Etale a] [IsLocallyNoetherian V]
 

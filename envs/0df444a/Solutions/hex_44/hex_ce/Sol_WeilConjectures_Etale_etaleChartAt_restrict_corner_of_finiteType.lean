@@ -74,7 +74,7 @@ open CategoryTheory CategoryTheory.Limits AlgebraicGeometry FiniteFields.Etale
 open WeilConjectures.Etale
 open WeilConjectures.TraceFormula.Additivity (LocallyProjective)
 open WeilConjectures.PoincareDuality WeilConjectures.PoincareDuality.TraceFK
-open private WeilConjectures.PoincareDuality.TraceFK.finiteShriekSingleIso from Definitions.Def_WeilConjectures_PoincareDuality_TraceFKFiniteLerayTruncationZeroHeavy
+open private WeilConjectures.PoincareDuality.TraceFK.finiteShriekSingleIso from Definitions.hex_f3.hex_af.Def_WeilConjectures_PoincareDuality_TraceFKFiniteLerayTruncationZeroHeavy
 
 local notation "Hp" => DerivedCategory.Plus.homologyFunctor
 local notation "Sp" => DerivedCategory.Plus.singleFunctor

@@ -13,7 +13,7 @@
 
 import Definitions.hex_7a.hex_c7.Def_LevyStochCalc_Driver_CellBrownianStep_F000
 
-open private integral_increment_mul_sq_sub levyCellBrownian_of_ne levyCellBrownian_self measurable_levyCellBrownian_iSup measurable_levyCellBrownian_restSigma from Definitions.Def_LevyStochCalc_Driver_CellBrownianStep_F000
+open private integral_increment_mul_sq_sub levyCellBrownian_of_ne levyCellBrownian_self measurable_levyCellBrownian_iSup measurable_levyCellBrownian_restSigma from Definitions.hex_7a.hex_c7.Def_LevyStochCalc_Driver_CellBrownianStep_F000
 /-
 Copyright (c) 2026 Christian Garry. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.

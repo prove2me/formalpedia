@@ -14,7 +14,7 @@
 import Batteries.Tactic.OpenPrivate
 import Definitions.hex_27.hex_d1.Def_LevyStochCalc_Brownian_ItoDensityUnbounded_F000
 
-open private eLpNorm_tendsto_of_eLpNorm_sub_tendsto_zero from Definitions.Def_LevyStochCalc_Brownian_ItoDensityUnbounded_F000
+open private eLpNorm_tendsto_of_eLpNorm_sub_tendsto_zero from Definitions.hex_27.hex_d1.Def_LevyStochCalc_Brownian_ItoDensityUnbounded_F000
 /-
 Copyright (c) 2026 Christian Garry. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.

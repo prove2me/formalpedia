@@ -15,9 +15,9 @@ import Batteries.Tactic.OpenPrivate
 import Definitions.hex_51.hex_43.Def_LevyStochCalc_Brownian_ItoFourthMomentPartialSums_F001
 import Definitions.hex_1a.hex_66.Def_SourceProof_b318e5fb0469045362086285
 
-open private LevyStochCalc.Brownian.Ito.SimplePredictable.integral_xi_even_le integral_xi_even_le from Definitions.Def_LevyStochCalc_Brownian_ItoFourthMomentPartialSums_F001
+open private LevyStochCalc.Brownian.Ito.SimplePredictable.integral_xi_even_le integral_xi_even_le from Definitions.hex_51.hex_43.Def_LevyStochCalc_Brownian_ItoFourthMomentPartialSums_F001
 namespace LevyStochCalc.Brownian.Ito.SimplePredictable
-export private integral_xi_even_le from Definitions.Def_LevyStochCalc_Brownian_ItoFourthMomentPartialSums_F001
+export private integral_xi_even_le from Definitions.hex_51.hex_43.Def_LevyStochCalc_Brownian_ItoFourthMomentPartialSums_F001
 end LevyStochCalc.Brownian.Ito.SimplePredictable
 /-
 Copyright (c) 2026 Christian Garry. All rights reserved.

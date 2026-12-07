@@ -22,14 +22,14 @@ set_option autoImplicit false
 
 section
 
-open private WeilConjectures.PoincareDuality.TraceFK.tA WeilConjectures.PoincareDuality.TraceFK.tB WeilConjectures.PoincareDuality.TraceFK.upper_of_single from Definitions.Def_WeilConjectures_PoincareDuality_TraceFKTopEdgeAmplitude
+open private WeilConjectures.PoincareDuality.TraceFK.tA WeilConjectures.PoincareDuality.TraceFK.tB WeilConjectures.PoincareDuality.TraceFK.upper_of_single from Definitions.hex_6a.hex_e7.Def_WeilConjectures_PoincareDuality_TraceFKTopEdgeAmplitude
 
 noncomputable section
 
 open CategoryTheory CategoryTheory.Limits CategoryTheory.Pretriangulated CategoryTheory.Abelian DerivedCategory
 
 namespace WeilConjectures.PoincareDuality.TraceFK
-open private tA tB upper_of_single from Definitions.Def_WeilConjectures_PoincareDuality_TraceFKTopEdgeAmplitude
+open private tA tB upper_of_single from Definitions.hex_6a.hex_e7.Def_WeilConjectures_PoincareDuality_TraceFKTopEdgeAmplitude
 
 open WeilConjectures.TraceFormula.Additivity (rfMapTriangle rfMapTriangle_distinguished)
 

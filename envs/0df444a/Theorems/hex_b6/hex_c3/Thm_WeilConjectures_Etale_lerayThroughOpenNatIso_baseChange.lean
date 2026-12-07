@@ -93,7 +93,7 @@ open CategoryTheory CategoryTheory.Limits AlgebraicGeometry FiniteFields.Etale
 open WeilConjectures.Etale WeilConjectures.Homological
 open WeilConjectures.TraceFormula.Additivity (pullPlus LocallyProjective)
 
-open private WeilConjectures.PoincareDuality.TraceFK.lerayThroughOpenNatIso from Definitions.Def_WeilConjectures_PoincareDuality_TraceFKLerayProjectiveCompositionNatHeavy
+open private WeilConjectures.PoincareDuality.TraceFK.lerayThroughOpenNatIso from Definitions.hex_6f.hex_5f.Def_WeilConjectures_PoincareDuality_TraceFKLerayProjectiveCompositionNatHeavy
 open WeilConjectures.PoincareDuality.TraceFK (lerayShriekAb LerayLevelDiagram)
 set_option backward.isDefEq.respectTransparency false
 set_option backward.isDefEq.respectTransparency.types false

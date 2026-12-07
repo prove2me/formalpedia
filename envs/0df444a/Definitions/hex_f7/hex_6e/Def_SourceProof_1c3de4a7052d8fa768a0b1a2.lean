@@ -14,7 +14,7 @@
 import Batteries.Tactic.OpenPrivate
 import Definitions.hex_4c.hex_df.Def_StochLean_Probability_Process_FiniteVariation_LocallyIntegrableLocalization_F000
 
-open private adapted_cadlag_masked_stoppedProcess from Definitions.Def_StochLean_Probability_Process_FiniteVariation_LocallyIntegrableLocalization_F000
+open private adapted_cadlag_masked_stoppedProcess from Definitions.hex_4c.hex_df.Def_StochLean_Probability_Process_FiniteVariation_LocallyIntegrableLocalization_F000
 /-
 Copyright (c) 2026 StochLean contributors. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.

@@ -14,7 +14,7 @@
 import Batteries.Tactic.OpenPrivate
 import Definitions.hex_c4.hex_e5.Def_LevyStochCalc_Brownian_ItoDensityPointwise_F000
 
-open private dyadicSimplePredictable_brownian_ae_tendsto from Definitions.Def_LevyStochCalc_Brownian_ItoDensityPointwise_F000
+open private dyadicSimplePredictable_brownian_ae_tendsto from Definitions.hex_c4.hex_e5.Def_LevyStochCalc_Brownian_ItoDensityPointwise_F000
 /-
 Copyright (c) 2026 Christian Garry. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.

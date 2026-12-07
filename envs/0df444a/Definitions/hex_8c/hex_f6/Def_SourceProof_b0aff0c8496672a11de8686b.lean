@@ -14,7 +14,7 @@
 import Definitions.hex_4d.hex_84.Def_LevyStochCalc_Brownian_ItoAlgebraProduct_F000
 import Definitions.hex_a0.hex_0e.Def_LevyStochCalc_Brownian_ItoAlgebraProduct_F001
 
-open private min_min_of_le min_min_of_le' from Definitions.Def_LevyStochCalc_Brownian_ItoAlgebraProduct_F001
+open private min_min_of_le min_min_of_le' from Definitions.hex_a0.hex_0e.Def_LevyStochCalc_Brownian_ItoAlgebraProduct_F001
 /-
 Copyright (c) 2026 Christian Garry. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.

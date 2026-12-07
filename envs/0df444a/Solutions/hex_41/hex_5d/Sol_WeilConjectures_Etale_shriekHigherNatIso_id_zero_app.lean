@@ -412,7 +412,7 @@ open WeilConjectures.Etale
 open WeilConjectures.TraceFormula.Additivity (pullPlus)
 open WeilConjectures.TraceFormula.Proj (derivedPush)
 open WeilConjectures.PoincareDuality.TraceFK (exactPlusSingleNatIso shriekHigherNatIso)
-open private WeilConjectures.PoincareDuality.TraceFK.singleHomology from Definitions.Def_WeilConjectures_PoincareDuality_TraceFKTopEdgeReadbackNat
+open private WeilConjectures.PoincareDuality.TraceFK.singleHomology from Definitions.hex_5d.hex_d7.Def_WeilConjectures_PoincareDuality_TraceFKTopEdgeReadbackNat
 
 local notation "sH" => WeilConjectures.PoincareDuality.TraceFK.singleHomology
 

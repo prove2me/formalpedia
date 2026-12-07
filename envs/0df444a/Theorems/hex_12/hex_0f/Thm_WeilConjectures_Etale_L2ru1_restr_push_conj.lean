@@ -20,7 +20,7 @@ set_option backward.isDefEq.respectTransparency false
 set_option backward.defeqAttrib.useBackward true
 open CategoryTheory CategoryTheory.Limits AlgebraicGeometry Opposite FiniteFields.Etale
 open WeilConjectures.Etale
-open private FiniteFields.Etale.smallEtaleBaseChangeCompIso from Definitions.Def_FiniteFields_Etale_Functoriality
+open private FiniteFields.Etale.smallEtaleBaseChangeCompIso from Definitions.hex_6f.hex_e5.Def_FiniteFields_Etale_Functoriality
 
 theorem WeilConjectures.Etale.L2ru1.restr_push_conj {X T P : Scheme.{0}} (v : X ⟶ T) [IsOpenImmersion v] (t : T ⟶ P) [IsOpenImmersion t] :
     conjugateEquiv (restrAdj (v ≫ t)) ((restrAdj t).comp (restrAdj v)) (restrCompIso v t).inv =

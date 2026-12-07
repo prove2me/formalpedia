@@ -23,7 +23,7 @@ set_option autoImplicit false
 
 section
 
-open private WeilConjectures.Etale.IndEtalePresentation.etaleMorphismProperty WeilConjectures.Etale.IndEtalePresentation.etalePreIndSpreads from Definitions.Def_FiniteFields_Etale_IndEtale
+open private WeilConjectures.Etale.IndEtalePresentation.etaleMorphismProperty WeilConjectures.Etale.IndEtalePresentation.etalePreIndSpreads from Definitions.hex_3d.hex_39.Def_FiniteFields_Etale_IndEtale
 
 noncomputable section
 
@@ -31,7 +31,7 @@ open CategoryTheory CategoryTheory.Limits
 open scoped TensorProduct
 
 namespace WeilConjectures.Etale
-open private IndEtalePresentation.etaleMorphismProperty IndEtalePresentation.etalePreIndSpreads from Definitions.Def_FiniteFields_Etale_IndEtale
+open private IndEtalePresentation.etaleMorphismProperty IndEtalePresentation.etalePreIndSpreads from Definitions.hex_3d.hex_39.Def_FiniteFields_Etale_IndEtale
 
 universe u
 
@@ -40,7 +40,7 @@ variable {A B C : Type u} [CommRing A] [CommRing B] [CommRing C]
 attribute [instance] IndEtalePresentation.categoryIndex IndEtalePresentation.filteredIndex
 
 namespace IndEtalePresentation
-open private etaleMorphismProperty etalePreIndSpreads from Definitions.Def_FiniteFields_Etale_IndEtale
+open private etaleMorphismProperty etalePreIndSpreads from Definitions.hex_3d.hex_39.Def_FiniteFields_Etale_IndEtale
 
 private instance instSolutionAux1 : etaleMorphismProperty.IsStableUnderCobaseChange :=
   (RingHom.isStableUnderCobaseChange_toMorphismProperty_iff (P := RingHom.Etale)).mpr
@@ -61,7 +61,7 @@ end
 
 section
 
-open private WeilConjectures.Etale.EtaleAlg WeilConjectures.Etale.LargeIndex WeilConjectures.Etale.etaleForget WeilConjectures.Etale.etaleProperty WeilConjectures.Etale.etale_right_of_comp WeilConjectures.Etale.largeIndex_essentiallySmall WeilConjectures.Etale.targetUnder from Definitions.Def_FiniteFields_Etale_AlgebraicHenselization
+open private WeilConjectures.Etale.EtaleAlg WeilConjectures.Etale.LargeIndex WeilConjectures.Etale.etaleForget WeilConjectures.Etale.etaleProperty WeilConjectures.Etale.etale_right_of_comp WeilConjectures.Etale.largeIndex_essentiallySmall WeilConjectures.Etale.targetUnder from Definitions.hex_23.hex_a2.Def_FiniteFields_Etale_AlgebraicHenselization
 
 noncomputable section
 
@@ -69,7 +69,7 @@ open CategoryTheory CategoryTheory.Limits
 open scoped TensorProduct
 
 namespace WeilConjectures.Etale
-open private EtaleAlg LargeIndex etaleForget etaleProperty etale_right_of_comp largeIndex_essentiallySmall targetUnder from Definitions.Def_FiniteFields_Etale_AlgebraicHenselization
+open private EtaleAlg LargeIndex etaleForget etaleProperty etale_right_of_comp largeIndex_essentiallySmall targetUnder from Definitions.hex_23.hex_a2.Def_FiniteFields_Etale_AlgebraicHenselization
 
 universe u
 
@@ -102,7 +102,7 @@ end
 
 section
 
-open private WeilConjectures.Etale.Henselization.S WeilConjectures.Etale.Henselization.algebra_S WeilConjectures.Etale.Henselization.commRing_S WeilConjectures.Etale.Henselization.idealJ WeilConjectures.Etale.Henselization.submersivePresentationS from Definitions.Def_WeilConjectures_Etale_HenselizationPair
+open private WeilConjectures.Etale.Henselization.S WeilConjectures.Etale.Henselization.algebra_S WeilConjectures.Etale.Henselization.commRing_S WeilConjectures.Etale.Henselization.idealJ WeilConjectures.Etale.Henselization.submersivePresentationS from Definitions.hex_25.hex_8c.Def_WeilConjectures_Etale_HenselizationPair
 
 noncomputable section
 
@@ -114,7 +114,7 @@ open CategoryTheory CategoryTheory.Limits
 open scoped TensorProduct
 
 namespace WeilConjectures.Etale
-open private Henselization.S Henselization.algebra_S Henselization.commRing_S Henselization.idealJ Henselization.submersivePresentationS from Definitions.Def_WeilConjectures_Etale_HenselizationPair
+open private Henselization.S Henselization.algebra_S Henselization.commRing_S Henselization.idealJ Henselization.submersivePresentationS from Definitions.hex_25.hex_8c.Def_WeilConjectures_Etale_HenselizationPair
 
 
 universe u
@@ -124,7 +124,7 @@ variable {A C : Type u} [CommRing A] [CommRing C]
 end WeilConjectures.Etale
 
 namespace WeilConjectures.Etale.Henselization
-open private S algebra_S commRing_S idealJ submersivePresentationS from Definitions.Def_WeilConjectures_Etale_HenselizationPair
+open private S algebra_S commRing_S idealJ submersivePresentationS from Definitions.hex_25.hex_8c.Def_WeilConjectures_Etale_HenselizationPair
 
 open WeilConjectures.Etale
 

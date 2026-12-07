@@ -34,7 +34,7 @@ open WeilConjectures.Etale
 open WeilConjectures.TraceFormula.Additivity (LocallyProjective pullPlus rfShift)
 
 open WeilConjectures.PoincareDuality.TraceFK (lerayShriekAb lerayIndependentNatIso LerayLevelDiagram lerayCompactificationGraph)
-open private WeilConjectures.PoincareDuality.TraceFK.graph_rightSquare_of_id from Definitions.Def_WeilConjectures_PoincareDuality_TraceFKLerayIndependentNat
+open private WeilConjectures.PoincareDuality.TraceFK.graph_rightSquare_of_id from Definitions.hex_37.hex_f1.Def_WeilConjectures_PoincareDuality_TraceFKLerayIndependentNat
 
 set_option backward.isDefEq.respectTransparency.types false
 

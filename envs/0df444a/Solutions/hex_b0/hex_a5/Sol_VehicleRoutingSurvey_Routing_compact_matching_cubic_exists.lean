@@ -6296,7 +6296,7 @@ end RppSource_MatchingStageFrame
 
 /-! matching/MatchingTraceDispatch.lean -/
 section RppSource_MatchingTraceDispatch
-open private putTracedOuterEndpoints VehicleRoutingSurvey.Routing.putTracedOuterEndpoints from Definitions.Def_VehicleRoutingSurvey_RuralPostman1979_MatchingInterface
+open private putTracedOuterEndpoints VehicleRoutingSurvey.Routing.putTracedOuterEndpoints from Definitions.hex_5e.hex_19.Def_VehicleRoutingSurvey_RuralPostman1979_MatchingInterface
 namespace VehicleRoutingSurvey.Routing
 
 

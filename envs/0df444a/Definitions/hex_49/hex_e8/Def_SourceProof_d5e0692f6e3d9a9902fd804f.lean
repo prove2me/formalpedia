@@ -15,7 +15,7 @@ import Batteries.Tactic.OpenPrivate
 import Definitions.hex_65.hex_67.Def_StochLean_Probability_Martingale_OptionalSampling_ContinuousTime_F000
 import Definitions.hex_c0.hex_8f.Def_SourceProof_4a90e1998d81dac996f193f9
 
-open private upperApprox_value_ae_eq_condExp from Definitions.Def_StochLean_Probability_Martingale_OptionalSampling_ContinuousTime_F000
+open private upperApprox_value_ae_eq_condExp from Definitions.hex_65.hex_67.Def_StochLean_Probability_Martingale_OptionalSampling_ContinuousTime_F000
 /-
 Copyright (c) 2026 StochLean contributors. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.

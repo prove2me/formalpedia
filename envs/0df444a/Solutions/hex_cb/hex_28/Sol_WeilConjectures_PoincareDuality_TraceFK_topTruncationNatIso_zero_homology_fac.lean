@@ -24,14 +24,14 @@ set_option autoImplicit false
 
 section
 
-open private WeilConjectures.PoincareDuality.TraceFK.concentratedIso_homology from Definitions.Def_WeilConjectures_PoincareDuality_TraceFKTopEdgeReadbackNat
+open private WeilConjectures.PoincareDuality.TraceFK.concentratedIso_homology from Definitions.hex_5d.hex_d7.Def_WeilConjectures_PoincareDuality_TraceFKTopEdgeReadbackNat
 
 noncomputable section
 
 open CategoryTheory CategoryTheory.Abelian CategoryTheory.Limits DerivedCategory
 
 namespace WeilConjectures.PoincareDuality.TraceFK
-open private concentratedIso_homology from Definitions.Def_WeilConjectures_PoincareDuality_TraceFKTopEdgeReadbackNat
+open private concentratedIso_homology from Definitions.hex_5d.hex_d7.Def_WeilConjectures_PoincareDuality_TraceFKTopEdgeReadbackNat
 
 set_option backward.isDefEq.respectTransparency.types false in
 

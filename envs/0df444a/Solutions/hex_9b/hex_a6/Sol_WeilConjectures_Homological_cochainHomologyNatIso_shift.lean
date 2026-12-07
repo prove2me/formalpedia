@@ -40,7 +40,7 @@ open CategoryTheory CategoryTheory.Limits
 
 
 
-open private WeilConjectures.PoincareDuality.TraceFK.cochainHomologyNatIso from Definitions.Def_WeilConjectures_PoincareDuality_TraceFKExactHomologyNat
+open private WeilConjectures.PoincareDuality.TraceFK.cochainHomologyNatIso from Definitions.hex_b8.hex_6f.Def_WeilConjectures_PoincareDuality_TraceFKExactHomologyNat
 
 namespace WeilConjectures.Homological
 

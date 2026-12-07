@@ -21,7 +21,7 @@ set_option linter.unreachableTactic false
 namespace DetDLP.S8M.PortEval
 open S8H0 S8H.PortCombinators S8J S8J.CircuitRealizes NamedBlocks RegisterMap GateRoutes LocalGateEq PortPoly
 variable {s : Shape} {d : ℕ}
-open private ECMapRows.gw ECMapRows.ranges ECMapRows.args4 ECMapRows.maskEq ECMapRows.rwrd from Definitions.Def_DetDLP_S8M_ECMapRows
+open private ECMapRows.gw ECMapRows.ranges ECMapRows.args4 ECMapRows.maskEq ECMapRows.rwrd from Definitions.hex_1b.hex_3f.Def_DetDLP_S8M_ECMapRows
 theorem mapFits (hd : 1 ≤ d) (p b2 a1 a3 : ℕ) (fl : Ref s) (x y : HashRows.Word s) (q : Path (ECMapRows.mapShape d ((w4_M5GraphBounds.graph d hd).nE)) s) (hf : ∀ z, fl.read z = z) (hx : Reads (regR d) x) (hy : Reads (regR d) y) : FitsG (mapG (List.replicate d ()) d p b2 a1 a3) (ECMapRows.mapBlock hd p b2 a1 a3 fl x y q).core := by
   unfold mapG ECMapRows.mapBlock ECMapRows.ranges; dsimp only
   refine catB (tiles_join (n:=2) (m:=8) (tiles_join (n:=1) (m:=1) (tile_one (range_spec ..)) (tile_one (range_spec ..))) (tile_many (n:=3) (t:=2) _ fun _ => tiles_join (n:=1) (m:=1) (tile_one (range_spec ..)) (tile_one (range_spec ..)))) (catB ?_ (catB ?_ ?_))

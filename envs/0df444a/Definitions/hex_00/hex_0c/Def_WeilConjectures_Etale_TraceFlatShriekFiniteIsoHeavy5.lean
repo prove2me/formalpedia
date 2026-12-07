@@ -27,14 +27,14 @@ Released under Apache 2.0 license as described in the file LICENSE.
 
 /-! # $(f\circ a)_!\cong f_*a_!$ for an open immersion followed by a finite map -/
 
-open private WeilConjectures.Etale.TraceFlat.stalkMap_hom_ext from Definitions.Def_WeilConjectures_Etale_TraceFlatShriekFiniteIsoHeavy1
+open private WeilConjectures.Etale.TraceFlat.stalkMap_hom_ext from Definitions.hex_ad.hex_a8.Def_WeilConjectures_Etale_TraceFlatShriekFiniteIsoHeavy1
 
 noncomputable section
 
 open CategoryTheory CategoryTheory.Limits AlgebraicGeometry FiniteFields.Etale
 
 namespace WeilConjectures.Etale.TraceFlat
-open private stalkMap_hom_ext from Definitions.Def_WeilConjectures_Etale_TraceFlatShriekFiniteIsoHeavy1
+open private stalkMap_hom_ext from Definitions.hex_ad.hex_a8.Def_WeilConjectures_Etale_TraceFlatShriekFiniteIsoHeavy1
 
 variable {V C X : Scheme.{0}} (a : V ⟶ C) [IsOpenImmersion a] (f : C ⟶ X) [IsFinite f]
   [Etale (a ≫ f)] {K : Type} [Field K] [IsAlgClosed K] (s : Spec (.of K) ⟶ X)
@@ -49,7 +49,7 @@ noncomputable section
 open CategoryTheory CategoryTheory.Limits AlgebraicGeometry FiniteFields.Etale
 
 namespace WeilConjectures.Etale.TraceFlat
-open private stalkMap_hom_ext from Definitions.Def_WeilConjectures_Etale_TraceFlatShriekFiniteIsoHeavy1
+open private stalkMap_hom_ext from Definitions.hex_ad.hex_a8.Def_WeilConjectures_Etale_TraceFlatShriekFiniteIsoHeavy1
 
 variable {V C X : Scheme.{0}} (a : V ⟶ C) [IsOpenImmersion a] (f : C ⟶ X) [IsFinite f]
   [Etale (a ≫ f)]

@@ -22,7 +22,7 @@ set_option autoImplicit false
 
 section
 
-open private WeilConjectures.PoincareDuality.TraceFK.higherGlobalSection_tZ from Definitions.Def_WeilConjectures_PoincareDuality_TraceFKHigherGlobalSectionBaseChange
+open private WeilConjectures.PoincareDuality.TraceFK.higherGlobalSection_tZ from Definitions.hex_eb.hex_92.Def_WeilConjectures_PoincareDuality_TraceFKHigherGlobalSectionBaseChange
 
 noncomputable section
 
@@ -30,7 +30,7 @@ open CategoryTheory CategoryTheory.Limits CategoryTheory.Abelian AlgebraicGeomet
 open WeilConjectures.Etale WeilConjectures.Etale.GabberAffine
 
 namespace WeilConjectures.PoincareDuality.TraceFK
-open private higherGlobalSection_tZ from Definitions.Def_WeilConjectures_PoincareDuality_TraceFKHigherGlobalSectionBaseChange
+open private higherGlobalSection_tZ from Definitions.hex_eb.hex_92.Def_WeilConjectures_PoincareDuality_TraceFKHigherGlobalSectionBaseChange
 
 variable {X Y X' Y' : Scheme.{0}} {f : Y ⟶ X} {g : X' ⟶ X}
   {f' : Y' ⟶ X'} {g' : Y' ⟶ Y} (h : IsPullback g' f' f g)

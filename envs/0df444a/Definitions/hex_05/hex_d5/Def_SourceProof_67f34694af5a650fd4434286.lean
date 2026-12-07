@@ -30,7 +30,7 @@ import Definitions.hex_a8.hex_eb.Def_SourceProof_d048803e9286010d50f477be
 import Definitions.hex_9f.hex_50.Def_SourceProof_ed430cc1ffd0c6ae4f0ca989
 import Definitions.hex_ae.hex_04.Def_SourceProof_f6109ff6b0b7d9f6654e1e4c
 
-open private setOf_debut_zero_ne_top_eq from Definitions.Def_BrownianMotion_Choquet_MeasurableSection_F000
+open private setOf_debut_zero_ne_top_eq from Definitions.hex_b5.hex_65.Def_BrownianMotion_Choquet_MeasurableSection_F000
 /-
 Copyright (c) 2026 Rémy Degenne. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.

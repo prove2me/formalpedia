@@ -23,14 +23,14 @@ set_option autoImplicit false
 
 section
 
-open private FiniteFields.Etale.smallEtaleMap FiniteFields.Etale.smallEtaleMap_compatiblePreserving FiniteFields.Etale.smallEtaleMap_coverPreserving from Definitions.Def_FiniteFields_Etale_FiniteConstantMorphism
+open private FiniteFields.Etale.smallEtaleMap FiniteFields.Etale.smallEtaleMap_compatiblePreserving FiniteFields.Etale.smallEtaleMap_coverPreserving from Definitions.hex_42.hex_9d.Def_FiniteFields_Etale_FiniteConstantMorphism
 
 noncomputable section
 
 open CategoryTheory CategoryTheory.Limits Opposite
 
 namespace FiniteFields.Etale
-open private smallEtaleMap smallEtaleMap_compatiblePreserving smallEtaleMap_coverPreserving from Definitions.Def_FiniteFields_Etale_FiniteConstantMorphism
+open private smallEtaleMap smallEtaleMap_compatiblePreserving smallEtaleMap_coverPreserving from Definitions.hex_42.hex_9d.Def_FiniteFields_Etale_FiniteConstantMorphism
 
 set_option backward.isDefEq.respectTransparency.types false
 
@@ -52,7 +52,7 @@ end
 
 section
 
-open private FiniteFields.Etale.finiteLocallyConstantMorphismCoefficient FiniteFields.Etale.finiteLocallyConstantMorphismCover from Definitions.Def_FiniteFields_Etale_FiniteLocalSystems
+open private FiniteFields.Etale.finiteLocallyConstantMorphismCoefficient FiniteFields.Etale.finiteLocallyConstantMorphismCover from Definitions.hex_0e.hex_e5.Def_FiniteFields_Etale_FiniteLocalSystems
 
 noncomputable section
 
@@ -60,7 +60,7 @@ open CategoryTheory CategoryTheory.Limits Opposite
 open scoped ZeroObject
 
 namespace FiniteFields.Etale
-open private finiteLocallyConstantMorphismCoefficient finiteLocallyConstantMorphismCover from Definitions.Def_FiniteFields_Etale_FiniteLocalSystems
+open private finiteLocallyConstantMorphismCoefficient finiteLocallyConstantMorphismCover from Definitions.hex_0e.hex_e5.Def_FiniteFields_Etale_FiniteLocalSystems
 
 set_option backward.isDefEq.respectTransparency.types false
 

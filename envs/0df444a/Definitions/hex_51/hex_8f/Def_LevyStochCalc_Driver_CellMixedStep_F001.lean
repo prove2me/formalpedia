@@ -14,7 +14,7 @@
 import Definitions.hex_4c.hex_e8.Def_LevyStochCalc_Driver_CellMixedStep_F000
 import Definitions.hex_1b.hex_f4.Def_SourceProof_da13dd42275c2a9e7134e617
 
-open private memLp_increment from Definitions.Def_LevyStochCalc_Driver_CellMixedStep_F000
+open private memLp_increment from Definitions.hex_4c.hex_e8.Def_LevyStochCalc_Driver_CellMixedStep_F000
 /-
 Copyright (c) 2026 Christian Garry. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.

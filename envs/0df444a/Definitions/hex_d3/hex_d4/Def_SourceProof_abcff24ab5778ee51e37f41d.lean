@@ -13,7 +13,7 @@
 
 import Definitions.hex_71.hex_5d.Def_LevyStochCalc_Brownian_ItoFourthMomentIncrements_F001
 
-open private stronglyMeasurable_range_sum from Definitions.Def_LevyStochCalc_Brownian_ItoFourthMomentIncrements_F001
+open private stronglyMeasurable_range_sum from Definitions.hex_71.hex_5d.Def_LevyStochCalc_Brownian_ItoFourthMomentIncrements_F001
 /-
 Copyright (c) 2026 Christian Garry. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.

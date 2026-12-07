@@ -24,7 +24,7 @@ open WeilConjectures.Etale
 open WeilConjectures.TraceFormula.Additivity (pullPlus)
 
 open WeilConjectures.PoincareDuality.TraceFK (exactPlusSingleNatIso shriekHigherNatIso)
-open private WeilConjectures.PoincareDuality.TraceFK.singleHomology from Definitions.Def_WeilConjectures_PoincareDuality_TraceFKTopEdgeReadbackNat
+open private WeilConjectures.PoincareDuality.TraceFK.singleHomology from Definitions.hex_5d.hex_d7.Def_WeilConjectures_PoincareDuality_TraceFKTopEdgeReadbackNat
 local notation "sH" => WeilConjectures.PoincareDuality.TraceFK.singleHomology
 attribute [local instance] WeilConjectures.Etale.hasDerivedCategorySmallEtale
 set_option backward.isDefEq.respectTransparency.types false

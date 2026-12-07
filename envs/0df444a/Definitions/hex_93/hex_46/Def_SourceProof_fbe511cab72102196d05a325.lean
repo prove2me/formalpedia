@@ -14,7 +14,7 @@
 import Batteries.Tactic.OpenPrivate
 import Definitions.hex_84.hex_65.Def_StochLean_Probability_Process_Path_LargeJumpStopping_F000
 
-open private tsum_jump_transform_stoppedProcess from Definitions.Def_StochLean_Probability_Process_Path_LargeJumpStopping_F000
+open private tsum_jump_transform_stoppedProcess from Definitions.hex_84.hex_65.Def_StochLean_Probability_Process_Path_LargeJumpStopping_F000
 /-
 Copyright (c) 2026 StochLean contributors. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.

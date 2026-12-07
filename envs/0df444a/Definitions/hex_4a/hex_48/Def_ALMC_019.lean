@@ -2022,9 +2022,9 @@ section
 namespace AlmostLinearModComp.Composition.M
 open AlmostLinearModComp.Composition PF DivisionFree DivisionFree.Fourier
 open private arraySum arraySumList arraySumList_eval arraySumList_cost arraySumList_multiplications
-  cyclicStage cyclicLayer from Definitions.Def_ALMC_001
-open private cyclicProductTerm from Definitions.Def_ALMC_001
-open private scatterFiber from Definitions.Def_ALMC_001
+  cyclicStage cyclicLayer from Definitions.hex_8a.hex_88.Def_ALMC_001
+open private cyclicProductTerm from Definitions.hex_8a.hex_88.Def_ALMC_001
+open private scatterFiber from Definitions.hex_8a.hex_88.Def_ALMC_001
 attribute [-simp] card_fin card_sum card_prod card_bool card_punit card_zmod
 
 theorem castCyclotomicCircuit_rep {m n : ℕ} [NeZero m] [NeZero n] (h : m = n) {p : List Instr}

@@ -16,7 +16,7 @@ import Definitions.hex_a0.hex_e4.Def_LevyStochCalc_Poisson_CompensatedIsometryL2
 import Definitions.hex_49.hex_6d.Def_SourceProof_585438f7fe1537e8a461ed92
 import Definitions.hex_99.hex_85.Def_SourceProof_787d81ef0709384e49c1ae7f
 
-open private simpleIntegral_sq_bochner_eq from Definitions.Def_LevyStochCalc_Poisson_CompensatedIsometryL2_F000
+open private simpleIntegral_sq_bochner_eq from Definitions.hex_a0.hex_e4.Def_LevyStochCalc_Poisson_CompensatedIsometryL2_F000
 /-
 Copyright (c) 2026 Christian Garry. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.

@@ -26,14 +26,14 @@ Released under Apache 2.0 license as described in the file LICENSE.
 
 /-! # Off-diagonal entries of the stalk matrix vanish -/
 
-open private WeilConjectures.Etale.TraceFlat.entry_eq_zero from Definitions.Def_WeilConjectures_Etale_TraceFlatShriekFiniteIso
+open private WeilConjectures.Etale.TraceFlat.entry_eq_zero from Definitions.hex_d3.hex_cf.Def_WeilConjectures_Etale_TraceFlatShriekFiniteIso
 
 noncomputable section
 
 open CategoryTheory CategoryTheory.Limits AlgebraicGeometry FiniteFields.Etale
 
 namespace WeilConjectures.Etale.TraceFlat
-open private entry_eq_zero from Definitions.Def_WeilConjectures_Etale_TraceFlatShriekFiniteIso
+open private entry_eq_zero from Definitions.hex_d3.hex_cf.Def_WeilConjectures_Etale_TraceFlatShriekFiniteIso
 
 variable {V C X : Scheme.{0}} (a : V ⟶ C) [IsOpenImmersion a] (f : C ⟶ X) [IsFinite f]
   [Etale (a ≫ f)] {K : Type} [Field K] [IsAlgClosed K] (s : Spec (.of K) ⟶ X)
@@ -76,7 +76,7 @@ noncomputable section
 open CategoryTheory CategoryTheory.Limits AlgebraicGeometry FiniteFields.Etale
 
 namespace WeilConjectures.Etale.TraceFlat
-open private entry_eq_zero from Definitions.Def_WeilConjectures_Etale_TraceFlatShriekFiniteIso
+open private entry_eq_zero from Definitions.hex_d3.hex_cf.Def_WeilConjectures_Etale_TraceFlatShriekFiniteIso
 
 variable {V C X : Scheme.{0}} (a : V ⟶ C) [IsOpenImmersion a] (f : C ⟶ X) [IsFinite f]
   [Etale (a ≫ f)]

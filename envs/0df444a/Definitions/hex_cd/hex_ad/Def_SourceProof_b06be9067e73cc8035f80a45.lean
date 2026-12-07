@@ -14,7 +14,7 @@
 import Batteries.Tactic.OpenPrivate
 import Definitions.hex_fc.hex_b8.Def_LevyStochCalc_Brownian_ItoFourthMomentPartialSums_F000
 
-open private integral_add_mul_increment_pow_four from Definitions.Def_LevyStochCalc_Brownian_ItoFourthMomentPartialSums_F000
+open private integral_add_mul_increment_pow_four from Definitions.hex_fc.hex_b8.Def_LevyStochCalc_Brownian_ItoFourthMomentPartialSums_F000
 /-
 Copyright (c) 2026 Christian Garry. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.

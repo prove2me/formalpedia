@@ -22,7 +22,7 @@ Released under Apache 2.0 license as described in the file LICENSE.
 
 /-! # Compatibility of Kummer classes across levels -/
 
-open private WeilConjectures.PoincareDuality.TraceFK.comp_mk₀_nsmul_id WeilConjectures.PoincareDuality.TraceFK.extClass_transition WeilConjectures.PoincareDuality.TraceFK.level from Definitions.Def_WeilConjectures_PoincareDuality_TraceFKKummerClassLevels
+open private WeilConjectures.PoincareDuality.TraceFK.comp_mk₀_nsmul_id WeilConjectures.PoincareDuality.TraceFK.extClass_transition WeilConjectures.PoincareDuality.TraceFK.level from Definitions.hex_00.hex_9f.Def_WeilConjectures_PoincareDuality_TraceFKKummerClassLevels
 
 noncomputable section
 
@@ -31,7 +31,7 @@ open WeilConjectures.Etale WeilConjectures.HigherDirectImage.Curve
 open WeilConjectures.TraceFormula.Assembly (iotaLam)
 
 namespace WeilConjectures.PoincareDuality.TraceFK
-open private comp_mk₀_nsmul_id extClass_transition level from Definitions.Def_WeilConjectures_PoincareDuality_TraceFKKummerClassLevels
+open private comp_mk₀_nsmul_id extClass_transition level from Definitions.hex_00.hex_9f.Def_WeilConjectures_PoincareDuality_TraceFKKummerClassLevels
 
 variable {X : Scheme.{0}} {R : Type} [CommRing R] (s : X ⟶ Spec (.of R))
   (ℓ : ℕ) [Fact ℓ.Prime] (ν : ℕ)

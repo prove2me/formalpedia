@@ -32,7 +32,7 @@ set_option autoImplicit false
 
 section
 
-open private WeilConjectures.Etale.flat_of_presentation from Definitions.Def_FiniteFields_Etale_IndEtaleFlatness
+open private WeilConjectures.Etale.flat_of_presentation from Definitions.hex_dc.hex_87.Def_FiniteFields_Etale_IndEtaleFlatness
 
 noncomputable section
 

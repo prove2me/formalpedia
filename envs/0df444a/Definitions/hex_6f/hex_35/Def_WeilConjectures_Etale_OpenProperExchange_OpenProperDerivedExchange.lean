@@ -34,8 +34,8 @@ open WeilConjectures.Etale
 open WeilConjectures.TraceFormula.Additivity (pullPlus)
 open WeilConjectures.PoincareDuality.TraceFK (lerayShriekAb)
 
-open private WeilConjectures.PoincareDuality.TraceFK.lerayOpenRestrict from Definitions.Def_WeilConjectures_PoincareDuality_TraceFKLerayOpenExchange
-open private WeilConjectures.PoincareDuality.TraceFK.openShriekAdjunction from Definitions.Def_WeilConjectures_PoincareDuality_TraceFKLerayOpenAdj
+open private WeilConjectures.PoincareDuality.TraceFK.lerayOpenRestrict from Definitions.hex_fb.hex_73.Def_WeilConjectures_PoincareDuality_TraceFKLerayOpenExchange
+open private WeilConjectures.PoincareDuality.TraceFK.openShriekAdjunction from Definitions.hex_fe.hex_8b.Def_WeilConjectures_PoincareDuality_TraceFKLerayOpenAdj
 
 namespace WeilConjectures.Etale.OpenProperExchange
 

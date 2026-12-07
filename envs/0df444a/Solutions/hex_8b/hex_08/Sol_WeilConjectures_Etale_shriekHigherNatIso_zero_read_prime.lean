@@ -411,7 +411,7 @@ open CategoryTheory CategoryTheory.Limits AlgebraicGeometry FiniteFields.Etale
 open WeilConjectures.Etale
 open WeilConjectures.TraceFormula.Proj (derivedPush)
 open WeilConjectures.PoincareDuality.TraceFK
-open private WeilConjectures.PoincareDuality.TraceFK.singleHomology from Definitions.Def_WeilConjectures_PoincareDuality_TraceFKTopEdgeReadbackNat
+open private WeilConjectures.PoincareDuality.TraceFK.singleHomology from Definitions.hex_5d.hex_d7.Def_WeilConjectures_PoincareDuality_TraceFKTopEdgeReadbackNat
 
 local notation "Sp" => DerivedCategory.Plus.singleFunctor
 local notation "Hp" => DerivedCategory.Plus.homologyFunctor

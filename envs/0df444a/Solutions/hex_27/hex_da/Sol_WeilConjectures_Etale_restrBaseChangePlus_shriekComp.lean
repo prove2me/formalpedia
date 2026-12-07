@@ -34,7 +34,7 @@ open WeilConjectures.Etale WeilConjectures.Homological
 open WeilConjectures.TraceFormula.Additivity (pullPlus)
 open WeilConjectures.PoincareDuality.TraceFK (openShriekUnitNatIso)
 
-open private WeilConjectures.PoincareDuality.TraceFK.pullPlusShriekComp from Definitions.Def_WeilConjectures_PoincareDuality_TraceFKLerayOpenExchange
+open private WeilConjectures.PoincareDuality.TraceFK.pullPlusShriekComp from Definitions.hex_fb.hex_73.Def_WeilConjectures_PoincareDuality_TraceFKLerayOpenExchange
 
 namespace WeilConjectures.Homological
 

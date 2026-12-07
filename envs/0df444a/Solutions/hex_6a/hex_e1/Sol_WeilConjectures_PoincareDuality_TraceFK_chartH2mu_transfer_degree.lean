@@ -32,7 +32,7 @@ set_option autoImplicit false
 
 section
 
-open private WeilConjectures.PoincareDuality.TraceFK.liftCompInv WeilConjectures.PoincareDuality.TraceFK.liftCompInv_last WeilConjectures.PoincareDuality.TraceFK.liftCongr WeilConjectures.PoincareDuality.TraceFK.liftCongr_last from Definitions.Def_WeilConjectures_PoincareDuality_TraceFKChartNormGenericRestriction
+open private WeilConjectures.PoincareDuality.TraceFK.liftCompInv WeilConjectures.PoincareDuality.TraceFK.liftCompInv_last WeilConjectures.PoincareDuality.TraceFK.liftCongr WeilConjectures.PoincareDuality.TraceFK.liftCongr_last from Definitions.hex_79.hex_04.Def_WeilConjectures_PoincareDuality_TraceFKChartNormGenericRestriction
 
 noncomputable section
 
@@ -40,7 +40,7 @@ open CategoryTheory CategoryTheory.Limits AlgebraicGeometry FiniteFields.Etale O
 open WeilConjectures.Etale
 
 namespace WeilConjectures.PoincareDuality.TraceFK
-open private liftCompInv liftCompInv_last liftCongr liftCongr_last from Definitions.Def_WeilConjectures_PoincareDuality_TraceFKChartNormGenericRestriction
+open private liftCompInv liftCompInv_last liftCongr liftCongr_last from Definitions.hex_79.hex_04.Def_WeilConjectures_PoincareDuality_TraceFKChartNormGenericRestriction
 
 set_option backward.isDefEq.respectTransparency false
 set_option backward.isDefEq.respectTransparency.types false
@@ -64,7 +64,7 @@ end
 
 section
 
-open private WeilConjectures.PoincareDuality.TraceFK.chartFunctionField_data from Definitions.Def_WeilConjectures_PoincareDuality_TraceFKChartNormFunctionFieldFinite
+open private WeilConjectures.PoincareDuality.TraceFK.chartFunctionField_data from Definitions.hex_0e.hex_e7.Def_WeilConjectures_PoincareDuality_TraceFKChartNormFunctionFieldFinite
 
 noncomputable section
 
@@ -73,7 +73,7 @@ open WeilConjectures.Etale (genericMap)
 open scoped nonZeroDivisors
 
 namespace WeilConjectures.PoincareDuality.TraceFK
-open private chartFunctionField_data from Definitions.Def_WeilConjectures_PoincareDuality_TraceFKChartNormFunctionFieldFinite
+open private chartFunctionField_data from Definitions.hex_0e.hex_e7.Def_WeilConjectures_PoincareDuality_TraceFKChartNormFunctionFieldFinite
 
 variable {X Y : Scheme.{0}} [IsIntegral X] [IsIntegral Y]
   (f : X ⟶ Y) [IsDominant f]

@@ -59,7 +59,7 @@ Released under Apache 2.0 license as described in the file LICENSE.
 
 /-! # Finite local constancy along a stratification survives pullback to affine pieces -/
 
-open private FiniteFields.Etale.AffineFactorCover FiniteFields.Etale.AffineFactorCover.mk FiniteFields.Etale.AffineFactorCover.n FiniteFields.Etale.AffineFactorCover.partition FiniteFields.Etale.AffineFactorCover.pieceIdeal FiniteFields.Etale.AffineFactorCover.pieceMap FiniteFields.Etale.AffineFactorCover.pieceToTarget FiniteFields.Etale.AffineFactorCover.source FiniteFields.Etale.AffineFactorCover.sourceToTarget FiniteFields.Etale.AffineFactorCover.target from Definitions.Def_FiniteFields_Etale_ConstructibleSerre
+open private FiniteFields.Etale.AffineFactorCover FiniteFields.Etale.AffineFactorCover.mk FiniteFields.Etale.AffineFactorCover.n FiniteFields.Etale.AffineFactorCover.partition FiniteFields.Etale.AffineFactorCover.pieceIdeal FiniteFields.Etale.AffineFactorCover.pieceMap FiniteFields.Etale.AffineFactorCover.pieceToTarget FiniteFields.Etale.AffineFactorCover.source FiniteFields.Etale.AffineFactorCover.sourceToTarget FiniteFields.Etale.AffineFactorCover.target from Definitions.hex_ac.hex_32.Def_FiniteFields_Etale_ConstructibleSerre
 
 noncomputable section
 
@@ -67,7 +67,7 @@ open CategoryTheory CategoryTheory.Limits
 open scoped ZeroObject
 
 namespace FiniteFields.Etale
-open private AffineFactorCover AffineFactorCover.mk AffineFactorCover.n AffineFactorCover.partition AffineFactorCover.pieceIdeal AffineFactorCover.pieceMap AffineFactorCover.pieceToTarget AffineFactorCover.source AffineFactorCover.sourceToTarget AffineFactorCover.target from Definitions.Def_FiniteFields_Etale_ConstructibleSerre
+open private AffineFactorCover AffineFactorCover.mk AffineFactorCover.n AffineFactorCover.partition AffineFactorCover.pieceIdeal AffineFactorCover.pieceMap AffineFactorCover.pieceToTarget AffineFactorCover.source AffineFactorCover.sourceToTarget AffineFactorCover.target from Definitions.hex_ac.hex_32.Def_FiniteFields_Etale_ConstructibleSerre
 
 open AlgebraicGeometry Topology
 
@@ -102,7 +102,7 @@ private theorem exists_affineFactorCover {X Y : Scheme.{u}} [IsAffine Y] (q : Y 
   exact Set.mem_iUnion.mpr ⟨e iz, by simpa [iz] using hyz⟩
 
 namespace AffineFactorCover
-open private mk n partition pieceIdeal pieceMap pieceToTarget source sourceToTarget target from Definitions.Def_FiniteFields_Etale_ConstructibleSerre
+open private mk n partition pieceIdeal pieceMap pieceToTarget source sourceToTarget target from Definitions.hex_ac.hex_32.Def_FiniteFields_Etale_ConstructibleSerre
 
 variable {X Y : Scheme.{u}} {q : Y ⟶ X} (C : AffineFactorCover q)
 

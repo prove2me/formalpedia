@@ -31,7 +31,7 @@ open CategoryTheory CategoryTheory.Limits AlgebraicGeometry FiniteFields.Etale
 open WeilConjectures.Etale
 open WeilConjectures.PoincareDuality.TraceFK (exactDerivedAdjunction)
 
-open private WeilConjectures.PoincareDuality.TraceFK.cochainAdjunction from Definitions.Def_WeilConjectures_PoincareDuality_TraceFKDerivedExactAdj
+open private WeilConjectures.PoincareDuality.TraceFK.cochainAdjunction from Definitions.hex_30.hex_5a.Def_WeilConjectures_PoincareDuality_TraceFKDerivedExactAdj
 
 set_option backward.isDefEq.respectTransparency.types false
 

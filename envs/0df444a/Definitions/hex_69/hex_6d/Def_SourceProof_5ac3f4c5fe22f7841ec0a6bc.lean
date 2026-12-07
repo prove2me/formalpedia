@@ -16,7 +16,7 @@ import Definitions.hex_f4.hex_4c.Def_StochLean_Probability_Process_LocalMartinga
 import Definitions.hex_84.hex_6f.Def_StochLean_Probability_Process_LocalMartingale_F001
 import Definitions.hex_25.hex_10.Def_SourceProof_834b246e9dd55f8ec980992d
 
-open private martingale_indicator_initial from Definitions.Def_StochLean_Probability_Process_LocalMartingale_F001
+open private martingale_indicator_initial from Definitions.hex_84.hex_6f.Def_StochLean_Probability_Process_LocalMartingale_F001
 /-
 Copyright (c) 2026 StochLean contributors. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.

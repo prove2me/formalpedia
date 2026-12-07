@@ -15,7 +15,7 @@ import Batteries.Tactic.OpenPrivate
 import Definitions.hex_e7.hex_19.Def_LevyStochCalc_Poisson_CompensatedDensityDyadic_F000
 import Definitions.hex_f5.hex_06.Def_LevyStochCalc_Poisson_CompensatedDensityDyadic_F001
 
-open private closedBall_eq_Icc from Definitions.Def_LevyStochCalc_Poisson_CompensatedDensityDyadic_F001
+open private closedBall_eq_Icc from Definitions.hex_f5.hex_06.Def_LevyStochCalc_Poisson_CompensatedDensityDyadic_F001
 /-
 Copyright (c) 2026 Christian Garry. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.

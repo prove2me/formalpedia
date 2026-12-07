@@ -13,7 +13,7 @@
 
 import Definitions.hex_ea.hex_b2.Def_SourceProof_4f9efcc273d3e7aeacb70fad
 
-open private compensated_measurable_regionSigma pastSigma_le_regionSigma_sub pastSigma_mono from Definitions.Def_MathFin_Foundations_PoissonCompensatedBilinear_F001
+open private compensated_measurable_regionSigma pastSigma_le_regionSigma_sub pastSigma_mono from Definitions.hex_32.hex_fa.Def_MathFin_Foundations_PoissonCompensatedBilinear_F001
 /-
 Copyright (c) 2026 Raphael Coelho. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.

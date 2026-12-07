@@ -2432,7 +2432,7 @@ namespace DetDLP.W3C.FpPositiveCuts
 open FpOracles FpStep FpTraceStep FpLargeEntry NineOracleLoop BlockLookup FpCutExec
 open FpCoordinateWidths FpTerminalBound
 open OAI.Algorithms.SubexponentialSAT.SqrtLogSpace
-open private seek_st path_length from Definitions.Def_DetDLP_W3C_FpCutExec
+open private seek_st path_length from Definitions.hex_fe.hex_23.Def_DetDLP_W3C_FpCutExec
 
 variable {en de : Port} (kit : Kit en de) {q : w3_Query} {s : FpState} {L F C : ℕ}
 variable {enc : q.V → Word} {z : w3_Label q.M q.FB.totalCoords} {τ σ : ℝ}
@@ -2507,7 +2507,7 @@ set_option autoImplicit false
 namespace DetDLP.W3C.FpPositiveCuts
 open FpOracles FpStep FpTraceStep FpLargeEntry NineOracleLoop BlockLookup FpCutExec
 open OAI.Algorithms.SubexponentialSAT.SqrtLogSpace
-open private path_length from Definitions.Def_DetDLP_W3C_FpCutExec
+open private path_length from Definitions.hex_fe.hex_23.Def_DetDLP_W3C_FpCutExec
 
 theorem positiveUpdate {en de : Port} (kit : Kit en de)
     {q : w3_Query} {s : FpState} {L F C : ℕ} {enc : q.V → Word}

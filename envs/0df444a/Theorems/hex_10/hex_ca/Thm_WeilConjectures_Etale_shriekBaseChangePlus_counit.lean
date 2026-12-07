@@ -26,7 +26,7 @@ open WeilConjectures.Etale WeilConjectures.Homological
 open WeilConjectures.TraceFormula.Additivity (pullPlus)
 
 
-open private WeilConjectures.PoincareDuality.TraceFK.openShriekAdjunction from Definitions.Def_WeilConjectures_PoincareDuality_TraceFKLerayOpenAdj
+open private WeilConjectures.PoincareDuality.TraceFK.openShriekAdjunction from Definitions.hex_fe.hex_8b.Def_WeilConjectures_PoincareDuality_TraceFKLerayOpenAdj
 attribute [local instance] WeilConjectures.Etale.hasDerivedCategorySmallEtale
 variable {U P U' P' : Scheme.{0}} {j : U ⟶ P} [IsOpenImmersion j] {i : P' ⟶ P} {u : U' ⟶ U}
   {j' : U' ⟶ P'} [IsOpenImmersion j'] (h : IsPullback u j' j i)

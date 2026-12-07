@@ -178,7 +178,7 @@ namespace DetDLP.S8N.MomentSignal
 
 open Groundwork S8H0 RegisterMap NamedBlocks GateRoutes ResidueWires RangeRows HashRows
 open S8H4.TracksPoly S8H4.TracksRowsSpec S8M.ECMapRows
-open private gw fstP sndP rwrd refw from Definitions.Def_DetDLP_S8M_ECMapRows
+open private gw fstP sndP rwrd refw from Definitions.hex_1b.hex_3f.Def_DetDLP_S8M_ECMapRows
 
 def triSize (d : ℕ) := 3*d+1
 def runSize (d e : ℕ) := 11*d+2*e+3
@@ -260,7 +260,7 @@ section
 set_option autoImplicit false
 namespace DetDLP.S8N.MomentSignal
 open Groundwork S8H4.TracksPoly
-open private plusP prodP from Definitions.Def_DetDLP_S8H4_TracksPoly
+open private plusP prodP from Definitions.hex_4e.hex_0a.Def_DetDLP_S8H4_TracksPoly
 
 theorem checkGood {α : Type} [Enc α] {d tip off : α → ℕ}
     (hd : PolyT d) (ht : PolyT tip) (ho : PolyT off) : Good fun x => checkTile (d x) (tip x) (off x) := by

@@ -55,7 +55,7 @@ Released under Apache 2.0 license as described in the file LICENSE.
 
 /-! # The component of a quotient section in the integral closure -/
 
-open private WeilConjectures.Etale.eq_of_comap_eq_of_awayMap_bijective WeilConjectures.Etale.existsIntegralClosureAwayShrink WeilConjectures.Etale.existsPrimeOverOfAwayMapBijective from Definitions.Def_FiniteFields_Etale_HenselianEtaleEquivalence_IntegralClosureComponent
+open private WeilConjectures.Etale.eq_of_comap_eq_of_awayMap_bijective WeilConjectures.Etale.existsIntegralClosureAwayShrink WeilConjectures.Etale.existsPrimeOverOfAwayMapBijective from Definitions.hex_28.hex_36.Def_FiniteFields_Etale_HenselianEtaleEquivalence_IntegralClosureComponent
 
 noncomputable section
 
@@ -63,7 +63,7 @@ open CategoryTheory CategoryTheory.Limits Polynomial Set Topology
 open scoped TensorProduct
 
 namespace WeilConjectures.Etale
-open private eq_of_comap_eq_of_awayMap_bijective existsIntegralClosureAwayShrink existsPrimeOverOfAwayMapBijective from Definitions.Def_FiniteFields_Etale_HenselianEtaleEquivalence_IntegralClosureComponent
+open private eq_of_comap_eq_of_awayMap_bijective existsIntegralClosureAwayShrink existsPrimeOverOfAwayMapBijective from Definitions.hex_28.hex_36.Def_FiniteFields_Etale_HenselianEtaleEquivalence_IntegralClosureComponent
 
 universe u
 

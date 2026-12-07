@@ -23,8 +23,8 @@ open WeilConjectures.TraceFormula.Proj (derivedPush)
 attribute [local instance] WeilConjectures.Etale.hasDerivedCategorySmallEtale
 set_option backward.isDefEq.respectTransparency.types false
 
-open private WeilConjectures.PoincareDuality.TraceFK.shriekD from Definitions.Def_WeilConjectures_PoincareDuality_TraceFKLerayShriekAbCorner
-open private shriekD from Definitions.Def_WeilConjectures_PoincareDuality_TraceFKLerayShriekAbCorner
+open private WeilConjectures.PoincareDuality.TraceFK.shriekD from Definitions.hex_cd.hex_ce.Def_WeilConjectures_PoincareDuality_TraceFKLerayShriekAbCorner
+open private shriekD from Definitions.hex_cd.hex_ce.Def_WeilConjectures_PoincareDuality_TraceFKLerayShriekAbCorner
 
 theorem WeilConjectures.PoincareDuality.TraceFK.isIso_lerayShriekAb_corner {K : Type} [Field K] [PerfectField K]
     {X P S : Scheme.{0}} (j : X ⟶ P) [IsOpenImmersion j] (p : P ⟶ S)

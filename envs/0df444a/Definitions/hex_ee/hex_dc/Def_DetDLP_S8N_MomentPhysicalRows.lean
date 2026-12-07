@@ -19,10 +19,10 @@ namespace DetDLP.S8N.MomentIncidences
 
 open S8H0 RegisterMap NamedBlocks GateRoutes RangeRows HashRows
 open S8G.SeedAndAtomBank S8M
-open private fixed from Definitions.Def_DetDLP_S8M_ECAtomSlot
-open private ranges maskEq from Definitions.Def_DetDLP_S8M_ECMapRows
-open private invRows selectRows from Definitions.Def_DetDLP_S8N_ECAddRoutes
-open private foldStep from Definitions.Def_DetDLP_S8M_ECFoldRoutes
+open private fixed from Definitions.hex_d8.hex_16.Def_DetDLP_S8M_ECAtomSlot
+open private ranges maskEq from Definitions.hex_1b.hex_3f.Def_DetDLP_S8M_ECMapRows
+open private invRows selectRows from Definitions.hex_f8.hex_34.Def_DetDLP_S8N_ECAddRoutes
+open private foldStep from Definitions.hex_78.hex_37.Def_DetDLP_S8M_ECFoldRoutes
 
 private abbrev hashIncidences (d e : ℕ) := 4*e + 36*d + 10
 private abbrev atomIncidences (d e : ℕ) := 85*(d+1) + 7*hashIncidences d e + 12*d + 1

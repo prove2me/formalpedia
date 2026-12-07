@@ -37,8 +37,8 @@ open WeilConjectures.PoincareDuality.TraceFK (exactPlusSingleNatIso shriekHigher
 local notation "Hp" => DerivedCategory.Plus.homologyFunctor
 local notation "Sp" => DerivedCategory.Plus.singleFunctor
 
-open private WeilConjectures.PoincareDuality.TraceFK.singleHomology from Definitions.Def_WeilConjectures_PoincareDuality_TraceFKTopEdgeReadbackNat
-open private WeilConjectures.PoincareDuality.TraceFK.pullPlusShriekComp from Definitions.Def_WeilConjectures_PoincareDuality_TraceFKLerayOpenExchange
+open private WeilConjectures.PoincareDuality.TraceFK.singleHomology from Definitions.hex_5d.hex_d7.Def_WeilConjectures_PoincareDuality_TraceFKTopEdgeReadbackNat
+open private WeilConjectures.PoincareDuality.TraceFK.pullPlusShriekComp from Definitions.hex_fb.hex_73.Def_WeilConjectures_PoincareDuality_TraceFKLerayOpenExchange
 
 local notation "sH" => WeilConjectures.PoincareDuality.TraceFK.singleHomology
 local notation "pPSC" => WeilConjectures.PoincareDuality.TraceFK.pullPlusShriekComp

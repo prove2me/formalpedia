@@ -22,7 +22,7 @@ Released under Apache 2.0 license as described in the file LICENSE.
 
 /-! # Supports along a refinement -/
 
-open private WeilConjectures.PoincareDuality.TraceFK.bijective_family_of_coordinates WeilConjectures.PoincareDuality.TraceFK.refinement_fibre_unique from Definitions.Def_WeilConjectures_PoincareDuality_TraceFKRefinementSupportIso
+open private WeilConjectures.PoincareDuality.TraceFK.bijective_family_of_coordinates WeilConjectures.PoincareDuality.TraceFK.refinement_fibre_unique from Definitions.hex_fa.hex_f9.Def_WeilConjectures_PoincareDuality_TraceFKRefinementSupportIso
 
 noncomputable section
 
@@ -30,7 +30,7 @@ open CategoryTheory CategoryTheory.Limits AlgebraicGeometry FiniteFields.Etale
 open WeilConjectures.Etale WeilConjectures.Etale.TraceFlat
 
 namespace WeilConjectures.PoincareDuality.TraceFK
-open private bijective_family_of_coordinates refinement_fibre_unique from Definitions.Def_WeilConjectures_PoincareDuality_TraceFKRefinementSupportIso
+open private bijective_family_of_coordinates refinement_fibre_unique from Definitions.hex_fa.hex_f9.Def_WeilConjectures_PoincareDuality_TraceFKRefinementSupportIso
 
 variable {U P Q : Scheme.{0}} (j : U ⟶ P) (j' : U ⟶ Q)
   [IsOpenImmersion j] [IsOpenImmersion j'] {r : P ⟶ Q}

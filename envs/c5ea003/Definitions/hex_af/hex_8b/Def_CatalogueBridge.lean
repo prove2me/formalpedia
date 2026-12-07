@@ -41,7 +41,7 @@ namespace Nonadditivity.CatalogueBridge
 
 
 namespace S
-open private unpack rowDigits from Definitions.Def_CapacityGap_DeterministicCatalogue
+open private unpack rowDigits from Definitions.hex_e9.hex_e1.Def_CapacityGap_DeterministicCatalogue
 abbrev unrank := @unpack
 abbrev row := @rowDigits
 end S

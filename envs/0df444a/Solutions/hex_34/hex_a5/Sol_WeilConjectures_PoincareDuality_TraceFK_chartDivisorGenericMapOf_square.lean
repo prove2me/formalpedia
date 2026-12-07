@@ -22,14 +22,14 @@ set_option autoImplicit false
 
 section
 
-open private WeilConjectures.PoincareDuality.TraceFK.chartNormSquareRestriction_pullback from Definitions.Def_WeilConjectures_PoincareDuality_TraceFKChartNormSquareIso
+open private WeilConjectures.PoincareDuality.TraceFK.chartNormSquareRestriction_pullback from Definitions.hex_26.hex_70.Def_WeilConjectures_PoincareDuality_TraceFKChartNormSquareIso
 
 noncomputable section
 
 open CategoryTheory CategoryTheory.Limits AlgebraicGeometry FiniteFields.Etale
 
 namespace WeilConjectures.PoincareDuality.TraceFK
-open private chartNormSquareRestriction_pullback from Definitions.Def_WeilConjectures_PoincareDuality_TraceFKChartNormSquareIso
+open private chartNormSquareRestriction_pullback from Definitions.hex_26.hex_70.Def_WeilConjectures_PoincareDuality_TraceFKChartNormSquareIso
 
 variable {X Y X' Y' : Scheme.{0}} {f : X ⟶ Y} {g : X' ⟶ Y'}
   {u : X' ⟶ X} {v : Y' ⟶ Y} (h : IsPullback u g f v) (V : Y.Etale)

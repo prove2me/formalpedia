@@ -21,7 +21,7 @@ set_option autoImplicit false
 set_option backward.isDefEq.respectTransparency false
 set_option backward.isDefEq.respectTransparency.types false
 open CategoryTheory CategoryTheory.Limits
-open private WeilConjectures.PoincareDuality.TraceFK.concentratedIso from Definitions.Def_WeilConjectures_PoincareDuality_TraceFKTopEdgeReadbackNat
+open private WeilConjectures.PoincareDuality.TraceFK.concentratedIso from Definitions.hex_5d.hex_d7.Def_WeilConjectures_PoincareDuality_TraceFKTopEdgeReadbackNat
 open WeilConjectures.PoincareDuality.TraceFK (topTruncationNatIso)
 variable {A B : Type*} [Category* A] [Category* B] [Abelian A] [Abelian B]
   [HasDerivedCategory A] [HasDerivedCategory B]

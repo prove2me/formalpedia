@@ -27,7 +27,7 @@ set_option autoImplicit false
 
 section
 
-open private WeilConjectures.CurveTrace.Nonreduced.fibreHomeomorphOverField from Definitions.Def_WeilConjectures_CurveTrace_Nonreduced_Q2OpenRelativeDimensionOne
+open private WeilConjectures.CurveTrace.Nonreduced.fibreHomeomorphOverField from Definitions.hex_b0.hex_91.Def_WeilConjectures_CurveTrace_Nonreduced_Q2OpenRelativeDimensionOne
 set_option autoImplicit false
 set_option backward.isDefEq.respectTransparency.types false
 noncomputable section
@@ -35,7 +35,7 @@ noncomputable section
 open CategoryTheory CategoryTheory.Limits AlgebraicGeometry Topology TopologicalSpace
 
 namespace WeilConjectures.CurveTrace.Nonreduced
-open private fibreHomeomorphOverField from Definitions.Def_WeilConjectures_CurveTrace_Nonreduced_Q2OpenRelativeDimensionOne
+open private fibreHomeomorphOverField from Definitions.hex_b0.hex_91.Def_WeilConjectures_CurveTrace_Nonreduced_Q2OpenRelativeDimensionOne
 
 private theorem dim_component_over_field {k : Type} [Field k] {X : Scheme.{0}}
     (f : X ⟶ Spec (.of k)) (hf : f.HasRelativeDimension 1) (C : irreducibleComponents X) :

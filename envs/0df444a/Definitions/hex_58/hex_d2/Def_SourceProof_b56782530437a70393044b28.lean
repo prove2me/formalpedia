@@ -15,7 +15,7 @@ import Batteries.Tactic.OpenPrivate
 import Definitions.hex_da.hex_e7.Def_StochLean_Probability_Process_Stopping_BeforeSigmaOrder_F000
 import Definitions.hex_f7.hex_da.Def_SourceProof_dfa9835b65113f9bb1f932de
 
-open private exists_rat_between_withTop from Definitions.Def_StochLean_Probability_Process_Stopping_BeforeSigmaOrder_F000
+open private exists_rat_between_withTop from Definitions.hex_da.hex_e7.Def_StochLean_Probability_Process_Stopping_BeforeSigmaOrder_F000
 /-
 Copyright (c) 2026 StochLean contributors. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.

@@ -43,7 +43,7 @@ set_option backward.isDefEq.respectTransparency.types false
 
 open CategoryTheory CategoryTheory.Limits
 
-open private WeilConjectures.PoincareDuality.TraceFK.homology_injective_concentrated from Definitions.Def_WeilConjectures_PoincareDuality_TraceFKTopEdgeReadbackNat
+open private WeilConjectures.PoincareDuality.TraceFK.homology_injective_concentrated from Definitions.hex_5d.hex_d7.Def_WeilConjectures_PoincareDuality_TraceFKTopEdgeReadbackNat
 
 namespace WeilConjectures.Homological
 

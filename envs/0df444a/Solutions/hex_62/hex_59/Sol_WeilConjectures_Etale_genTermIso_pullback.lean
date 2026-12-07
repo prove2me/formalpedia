@@ -22,7 +22,7 @@ set_option autoImplicit false
 
 section
 
-open private WeilConjectures.PoincareDuality.TraceFK.betaConst_top_cst from Definitions.Def_WeilConjectures_PoincareDuality_TraceFKGeneratorConstRestriction
+open private WeilConjectures.PoincareDuality.TraceFK.betaConst_top_cst from Definitions.hex_1b.hex_ed.Def_WeilConjectures_PoincareDuality_TraceFKGeneratorConstRestriction
 
 noncomputable section
 
@@ -30,7 +30,7 @@ open CategoryTheory CategoryTheory.Limits AlgebraicGeometry FiniteFields.Etale O
 open WeilConjectures.Etale
 
 namespace WeilConjectures.PoincareDuality.TraceFK
-open private betaConst_top_cst from Definitions.Def_WeilConjectures_PoincareDuality_TraceFKGeneratorConstRestriction
+open private betaConst_top_cst from Definitions.hex_1b.hex_ed.Def_WeilConjectures_PoincareDuality_TraceFKGeneratorConstRestriction
 
 variable {W V : Scheme.{0}} (b : W ⟶ V) (A : Ab.{1})
 

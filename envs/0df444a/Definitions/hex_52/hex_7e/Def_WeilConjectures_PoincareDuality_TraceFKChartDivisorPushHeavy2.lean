@@ -22,7 +22,7 @@ Released under Apache 2.0 license as described in the file LICENSE.
 
 /-! # Pushforward of divisors as a map of sheaves -/
 
-open private WeilConjectures.PoincareDuality.TraceFK.chartDivisorSum from Definitions.Def_WeilConjectures_PoincareDuality_TraceFKChartDivisorPushHeavy1
+open private WeilConjectures.PoincareDuality.TraceFK.chartDivisorSum from Definitions.hex_b6.hex_fc.Def_WeilConjectures_PoincareDuality_TraceFKChartDivisorPushHeavy1
 
 noncomputable section
 
@@ -30,7 +30,7 @@ open CategoryTheory CategoryTheory.Limits AlgebraicGeometry FiniteFields.Etale O
 open WeilConjectures.Etale
 
 namespace WeilConjectures.PoincareDuality.TraceFK
-open private chartDivisorSum from Definitions.Def_WeilConjectures_PoincareDuality_TraceFKChartDivisorPushHeavy1
+open private chartDivisorSum from Definitions.hex_b6.hex_fc.Def_WeilConjectures_PoincareDuality_TraceFKChartDivisorPushHeavy1
 
 variable {k : Type} [Field k] [IsAlgClosed k] {X Y : Scheme.{0}} (f : X ⟶ Y) [IsFinite f]
   (cX : X ⟶ Spec (.of k)) (cY : Y ⟶ Spec (.of k)) (hf : f ≫ cY = cX)

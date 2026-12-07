@@ -15,7 +15,7 @@ import Batteries.Tactic.OpenPrivate
 import Definitions.hex_cc.hex_fe.Def_LevyStochCalc_Probability_CharlierGenerating_F000
 import Definitions.hex_de.hex_2d.Def_SourceProof_6e9f626cac2025a847c81060
 
-open private add_one_injective from Definitions.Def_LevyStochCalc_Probability_CharlierGenerating_F000
+open private add_one_injective from Definitions.hex_cc.hex_fe.Def_LevyStochCalc_Probability_CharlierGenerating_F000
 /-
 Copyright (c) 2026 Christian Garry. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.

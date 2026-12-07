@@ -30,7 +30,7 @@ set_option autoImplicit false
 noncomputable section
 
 open CategoryTheory CategoryTheory.Limits Opposite Abelian AlgebraicGeometry FiniteFields.Etale WeilConjectures.Etale WeilConjectures.Etale.ProLim WeilConjectures.Etale.CohPb WeilConjectures.Etale.ShStalk
-open private smallEtalePullbackConstantAdjunction from Definitions.Def_FiniteFields_Etale_ConstantPullback
+open private smallEtalePullbackConstantAdjunction from Definitions.hex_33.hex_fa.Def_FiniteFields_Etale_ConstantPullback
 
 namespace WeilConjectures.Etale.RSLs4
 

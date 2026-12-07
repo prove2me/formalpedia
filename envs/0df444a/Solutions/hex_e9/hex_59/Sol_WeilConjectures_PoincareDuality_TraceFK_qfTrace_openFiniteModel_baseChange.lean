@@ -78,7 +78,7 @@ end
 
 section
 
-open private WeilConjectures.Etale.TraceFlat.squareNormalizer from Definitions.Def_WeilConjectures_Etale_TraceFlatPullbackPasteConst
+open private WeilConjectures.Etale.TraceFlat.squareNormalizer from Definitions.hex_15.hex_f6.Def_WeilConjectures_Etale_TraceFlatPullbackPasteConst
 
 noncomputable section
 
@@ -87,7 +87,7 @@ open WeilConjectures.Etale
 open WeilConjectures.TraceFormula.Additivity (sqPullIso sqPullIso_const)
 
 namespace WeilConjectures.Etale.TraceFlat
-open private squareNormalizer from Definitions.Def_WeilConjectures_Etale_TraceFlatPullbackPasteConst
+open private squareNormalizer from Definitions.hex_15.hex_f6.Def_WeilConjectures_Etale_TraceFlatPullbackPasteConst
 
 private theorem normalizeLeft {C D E F : Type*}
     [Category* C] [Category* D] [Category* E] [Category* F]

@@ -18,7 +18,7 @@ open WeilConjectures
 set_option autoImplicit false
 open CategoryTheory CategoryTheory.Limits
 open WeilConjectures.PoincareDuality.TraceFK (exactDerivedAdjunction)
-open private WeilConjectures.PoincareDuality.TraceFK.cochainAdjunction from Definitions.Def_WeilConjectures_PoincareDuality_TraceFKDerivedExactAdj
+open private WeilConjectures.PoincareDuality.TraceFK.cochainAdjunction from Definitions.hex_30.hex_5a.Def_WeilConjectures_PoincareDuality_TraceFKDerivedExactAdj
 variable {A B : Type*} [Category* A] [Category* B] [Abelian A] [Abelian B]
   [HasDerivedCategory A] [HasDerivedCategory B]
   {L : A ⥤ B} {R : B ⥤ A} [L.Additive] [R.Additive]

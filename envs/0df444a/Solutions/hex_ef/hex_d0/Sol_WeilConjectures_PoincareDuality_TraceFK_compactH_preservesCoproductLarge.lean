@@ -23,7 +23,7 @@ set_option autoImplicit false
 
 section
 
-open private WeilConjectures.PoincareDuality.TraceFK.preservesSum from Definitions.Def_WeilConjectures_PoincareDuality_TraceFKCompactCoproduct
+open private WeilConjectures.PoincareDuality.TraceFK.preservesSum from Definitions.hex_12.hex_08.Def_WeilConjectures_PoincareDuality_TraceFKCompactCoproduct
 
 noncomputable section
 
@@ -32,7 +32,7 @@ open CategoryTheory.Limits.CoproductsFromFiniteFiltered
 open WeilConjectures.Etale
 
 namespace WeilConjectures.PoincareDuality.TraceFK
-open private preservesSum from Definitions.Def_WeilConjectures_PoincareDuality_TraceFKCompactCoproduct
+open private preservesSum from Definitions.hex_12.hex_08.Def_WeilConjectures_PoincareDuality_TraceFKCompactCoproduct
 
 set_option backward.isDefEq.respectTransparency.types false in
 

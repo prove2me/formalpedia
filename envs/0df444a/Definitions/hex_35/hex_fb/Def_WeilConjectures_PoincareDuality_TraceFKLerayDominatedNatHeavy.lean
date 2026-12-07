@@ -24,7 +24,7 @@ Released under Apache 2.0 license as described in the file LICENSE.
 
 /-! # Compactly supported pushforward through a dominating compactification -/
 
-open private WeilConjectures.PoincareDuality.TraceFK.shriekPushId from Definitions.Def_WeilConjectures_PoincareDuality_TraceFKLerayDominatedNat
+open private WeilConjectures.PoincareDuality.TraceFK.shriekPushId from Definitions.hex_0a.hex_7f.Def_WeilConjectures_PoincareDuality_TraceFKLerayDominatedNat
 
 noncomputable section
 
@@ -34,7 +34,7 @@ open WeilConjectures.TraceFormula.Additivity (LocallyProjective pullPlus)
 open WeilConjectures.TraceFormula.Proj (derivedPush)
 
 namespace WeilConjectures.PoincareDuality.TraceFK
-open private shriekPushId from Definitions.Def_WeilConjectures_PoincareDuality_TraceFKLerayDominatedNat
+open private shriekPushId from Definitions.hex_0a.hex_7f.Def_WeilConjectures_PoincareDuality_TraceFKLerayDominatedNat
 
 attribute [local instance] WeilConjectures.Etale.hasDerivedCategorySmallEtale
 

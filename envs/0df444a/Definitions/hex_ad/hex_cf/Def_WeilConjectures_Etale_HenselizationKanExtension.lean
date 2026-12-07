@@ -50,7 +50,7 @@ open CategoryTheory CategoryTheory.Limits
 namespace WeilConjectures.Etale
 
 open private targetUnder etaleForget LargeIndex largeDiagram algebraDiagram smallToLarge
-  from Definitions.Def_FiniteFields_Etale_AlgebraicHenselization
+  from Definitions.hex_23.hex_a2.Def_FiniteFields_Etale_AlgebraicHenselization
 
 universe u
 

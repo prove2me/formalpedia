@@ -22,14 +22,14 @@ set_option autoImplicit false
 
 section
 
-open private WeilConjectures.PoincareDuality.KummerRows.fromLeft WeilConjectures.PoincareDuality.KummerRows.leftRow WeilConjectures.PoincareDuality.KummerRows.scalar_naturality from Definitions.Def_WeilConjectures_PoincareDuality_CurveDualityKummerRows
+open private WeilConjectures.PoincareDuality.KummerRows.fromLeft WeilConjectures.PoincareDuality.KummerRows.leftRow WeilConjectures.PoincareDuality.KummerRows.scalar_naturality from Definitions.hex_4f.hex_c6.Def_WeilConjectures_PoincareDuality_CurveDualityKummerRows
 
 noncomputable section
 
 open CategoryTheory CategoryTheory.Limits CategoryTheory.Abelian
 
 namespace WeilConjectures.PoincareDuality.KummerRows
-open private fromLeft leftRow scalar_naturality from Definitions.Def_WeilConjectures_PoincareDuality_CurveDualityKummerRows
+open private fromLeft leftRow scalar_naturality from Definitions.hex_4f.hex_c6.Def_WeilConjectures_PoincareDuality_CurveDualityKummerRows
 
 variable {C : Type*} [Category* C] [Abelian C]
 

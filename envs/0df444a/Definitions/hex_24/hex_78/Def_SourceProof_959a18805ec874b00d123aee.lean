@@ -14,7 +14,7 @@
 import Batteries.Tactic.OpenPrivate
 import Definitions.hex_9d.hex_d0.Def_StochLean_Analysis_PathVariation_LargeJumpSum_F000
 
-open private StochLean.locally_finite_summable_abs finite_support_large_jump_weights locally_finite_summable_abs from Definitions.Def_StochLean_Analysis_PathVariation_LargeJumpSum_F000
+open private StochLean.locally_finite_summable_abs finite_support_large_jump_weights locally_finite_summable_abs from Definitions.hex_9d.hex_d0.Def_StochLean_Analysis_PathVariation_LargeJumpSum_F000
 /-
 Copyright (c) 2026 StochLean contributors. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.

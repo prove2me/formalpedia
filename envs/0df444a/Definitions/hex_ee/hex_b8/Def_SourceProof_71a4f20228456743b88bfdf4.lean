@@ -15,7 +15,7 @@ import Batteries.Tactic.OpenPrivate
 import Definitions.hex_7c.hex_f5.Def_BrownianMotion_P2MCompat_Mathlib_Topology_Order_Separable_F000
 import Definitions.hex_21.hex_24.Def_SourceProof_c7fccf760c62ebb6953644ba
 
-open private countable_isolated_inter_Ioi_aux from Definitions.Def_BrownianMotion_P2MCompat_Mathlib_Topology_Order_Separable_F000
+open private countable_isolated_inter_Ioi_aux from Definitions.hex_7c.hex_f5.Def_BrownianMotion_P2MCompat_Mathlib_Topology_Order_Separable_F000
 /-
 Copyright (c) 2026 Yongxi Lin. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.

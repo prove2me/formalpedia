@@ -25,7 +25,7 @@ set_option autoImplicit false
 
 section
 
-open private WeilConjectures.PoincareDuality.TraceFK.liftCompInv WeilConjectures.PoincareDuality.TraceFK.liftCompInv_last WeilConjectures.PoincareDuality.TraceFK.liftCongr WeilConjectures.PoincareDuality.TraceFK.liftCongr_last from Definitions.Def_WeilConjectures_PoincareDuality_TraceFKChartNormGenericRestriction
+open private WeilConjectures.PoincareDuality.TraceFK.liftCompInv WeilConjectures.PoincareDuality.TraceFK.liftCompInv_last WeilConjectures.PoincareDuality.TraceFK.liftCongr WeilConjectures.PoincareDuality.TraceFK.liftCongr_last from Definitions.hex_79.hex_04.Def_WeilConjectures_PoincareDuality_TraceFKChartNormGenericRestriction
 
 noncomputable section
 
@@ -33,7 +33,7 @@ open CategoryTheory CategoryTheory.Limits AlgebraicGeometry FiniteFields.Etale O
 open WeilConjectures.Etale
 
 namespace WeilConjectures.PoincareDuality.TraceFK
-open private liftCompInv liftCompInv_last liftCongr liftCongr_last from Definitions.Def_WeilConjectures_PoincareDuality_TraceFKChartNormGenericRestriction
+open private liftCompInv liftCompInv_last liftCongr liftCongr_last from Definitions.hex_79.hex_04.Def_WeilConjectures_PoincareDuality_TraceFKChartNormGenericRestriction
 
 set_option backward.isDefEq.respectTransparency false
 set_option backward.isDefEq.respectTransparency.types false
@@ -57,14 +57,14 @@ end
 
 section
 
-open private WeilConjectures.PoincareDuality.TraceFK.chartNormSquareRestriction_pullback from Definitions.Def_WeilConjectures_PoincareDuality_TraceFKChartNormSquareIso
+open private WeilConjectures.PoincareDuality.TraceFK.chartNormSquareRestriction_pullback from Definitions.hex_26.hex_70.Def_WeilConjectures_PoincareDuality_TraceFKChartNormSquareIso
 
 noncomputable section
 
 open CategoryTheory CategoryTheory.Limits AlgebraicGeometry FiniteFields.Etale
 
 namespace WeilConjectures.PoincareDuality.TraceFK
-open private chartNormSquareRestriction_pullback from Definitions.Def_WeilConjectures_PoincareDuality_TraceFKChartNormSquareIso
+open private chartNormSquareRestriction_pullback from Definitions.hex_26.hex_70.Def_WeilConjectures_PoincareDuality_TraceFKChartNormSquareIso
 
 variable {X Y X' Y' : Scheme.{0}} {f : X ⟶ Y} {g : X' ⟶ Y'}
   {u : X' ⟶ X} {v : Y' ⟶ Y} (h : IsPullback u g f v) (V : Y.Etale)

@@ -14,7 +14,7 @@
 import Definitions.hex_3b.hex_9d.Def_SourceProof_14e908939680537161478394
 import Definitions.hex_90.hex_7c.Def_SourceProof_f5388bf1d6c6e2332e143c83
 
-open private ae_eVariationOn_tsum_indicator_lifetime_le from Definitions.Def_StochLean_Probability_Process_FiniteVariation_PredictableStepSeries_F000
+open private ae_eVariationOn_tsum_indicator_lifetime_le from Definitions.hex_5e.hex_0b.Def_StochLean_Probability_Process_FiniteVariation_PredictableStepSeries_F000
 /-
 Copyright (c) 2026 StochLean contributors. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.

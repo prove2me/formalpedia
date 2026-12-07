@@ -15,7 +15,7 @@ import Definitions.hex_0b.hex_0d.Def_LevyStochCalc_Poisson_SecondChaos_F002
 import Definitions.hex_49.hex_90.Def_LevyStochCalc_Poisson_SecondChaos_F003
 import Definitions.hex_02.hex_6c.Def_SourceProof_3120ed1b31912be1868cd154
 
-open private sum_prod_ite_diag sum_prod_ite_swap from Definitions.Def_LevyStochCalc_Poisson_SecondChaos_F003
+open private sum_prod_ite_diag sum_prod_ite_swap from Definitions.hex_49.hex_90.Def_LevyStochCalc_Poisson_SecondChaos_F003
 /-
 Copyright (c) 2026 Christian Garry. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.

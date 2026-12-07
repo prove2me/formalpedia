@@ -13,7 +13,7 @@
 
 import Definitions.hex_8e.hex_7f.Def_LevyStochCalc_Poisson_ProfileExpPairingSimple_F000
 
-open private integral_withCoeff_three from Definitions.Def_LevyStochCalc_Poisson_ProfileExpPairingSimple_F000
+open private integral_withCoeff_three from Definitions.hex_8e.hex_7f.Def_LevyStochCalc_Poisson_ProfileExpPairingSimple_F000
 /-
 Copyright (c) 2026 Christian Garry. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.

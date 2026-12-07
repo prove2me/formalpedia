@@ -22,10 +22,10 @@ set_option autoImplicit false
 
 section
 
-open private WeilConjectures.Etale.Embed.exists_gt_of_minimalPrimes from Definitions.Def_WeilConjectures_Etale_NoetherianInductionPrimes
+open private WeilConjectures.Etale.Embed.exists_gt_of_minimalPrimes from Definitions.hex_6e.hex_83.Def_WeilConjectures_Etale_NoetherianInductionPrimes
 
 namespace WeilConjectures.Etale.Embed
-open private exists_gt_of_minimalPrimes from Definitions.Def_WeilConjectures_Etale_NoetherianInductionPrimes
+open private exists_gt_of_minimalPrimes from Definitions.hex_6e.hex_83.Def_WeilConjectures_Etale_NoetherianInductionPrimes
 
 variable {A : Type*} [CommRing A] [IsNoetherianRing A] {ι : Type*}
 

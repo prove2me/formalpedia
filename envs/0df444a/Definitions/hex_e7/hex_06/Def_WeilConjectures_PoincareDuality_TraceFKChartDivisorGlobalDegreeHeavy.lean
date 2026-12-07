@@ -22,7 +22,7 @@ Released under Apache 2.0 license as described in the file LICENSE.
 
 /-! # Pushforward of global divisors -/
 
-open private WeilConjectures.PoincareDuality.TraceFK.chartDivisorTerminalIso from Definitions.Def_WeilConjectures_PoincareDuality_TraceFKChartDivisorGlobalDegree
+open private WeilConjectures.PoincareDuality.TraceFK.chartDivisorTerminalIso from Definitions.hex_d5.hex_07.Def_WeilConjectures_PoincareDuality_TraceFKChartDivisorGlobalDegree
 
 noncomputable section
 
@@ -31,7 +31,7 @@ open WeilConjectures.Etale
 
 
 namespace WeilConjectures.PoincareDuality.TraceFK
-open private chartDivisorTerminalIso from Definitions.Def_WeilConjectures_PoincareDuality_TraceFKChartDivisorGlobalDegree
+open private chartDivisorTerminalIso from Definitions.hex_d5.hex_07.Def_WeilConjectures_PoincareDuality_TraceFKChartDivisorGlobalDegree
 
 section Degree
 

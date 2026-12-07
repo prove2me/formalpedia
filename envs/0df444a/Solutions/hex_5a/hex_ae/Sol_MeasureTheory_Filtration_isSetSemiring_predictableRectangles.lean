@@ -10,7 +10,7 @@ import Theorems.hex_8d.hex_75.Thm_MeasureTheory_Filtration_singletonBot_prod_mem
 import Definitions.hex_59.hex_13.Def_BrownianMotion_StochasticIntegral_Predictable_F003
 import Definitions.hex_31.hex_fb.Def_BrownianMotion_StochasticIntegral_Predictable_F004
 
-open private disjoint_singletonBot_prod_Ioc_prod disjoint_Ioc_prod_Ioc_prod from Definitions.Def_BrownianMotion_StochasticIntegral_Predictable_F004
+open private disjoint_singletonBot_prod_Ioc_prod disjoint_Ioc_prod_Ioc_prod from Definitions.hex_31.hex_fb.Def_BrownianMotion_StochasticIntegral_Predictable_F004
 
 /-
 Copyright (c) 2025 Kexing Ying. All rights reserved.

@@ -24,7 +24,7 @@ Released under Apache 2.0 license as described in the file LICENSE.
 
 /-! # Forgetting coefficients in compactly supported pushforward, derived -/
 
-open private WeilConjectures.PoincareDuality.TraceFK.forgetD from Definitions.Def_WeilConjectures_PoincareDuality_TraceFKLerayForgetCoefficients
+open private WeilConjectures.PoincareDuality.TraceFK.forgetD from Definitions.hex_ea.hex_6a.Def_WeilConjectures_PoincareDuality_TraceFKLerayForgetCoefficients
 
 noncomputable section
 
@@ -36,7 +36,7 @@ open CoefficientComplex CoefficientComplex.Coefficients CompactFrobenius FrameCl
 open WeilConjectures.TraceFormula.Proj (derivedPush)
 
 namespace WeilConjectures.PoincareDuality.TraceFK
-open private forgetD from Definitions.Def_WeilConjectures_PoincareDuality_TraceFKLerayForgetCoefficients
+open private forgetD from Definitions.hex_ea.hex_6a.Def_WeilConjectures_PoincareDuality_TraceFKLerayForgetCoefficients
 
 attribute [local instance] WeilConjectures.CurveTrace.CoefficientComplex.Coefficients.hasDerivedCategorySheaves
 attribute [local instance] WeilConjectures.Etale.hasDerivedCategorySmallEtale

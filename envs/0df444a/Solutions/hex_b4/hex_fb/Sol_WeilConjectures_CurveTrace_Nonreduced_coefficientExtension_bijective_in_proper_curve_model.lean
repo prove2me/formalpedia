@@ -27,7 +27,7 @@ set_option autoImplicit false
 
 section
 
-open private WeilConjectures.CurveTrace.Nonreduced.coefficientPresheafMap from Definitions.Def_WeilConjectures_CurveTrace_Nonreduced_IntegerTensorRight
+open private WeilConjectures.CurveTrace.Nonreduced.coefficientPresheafMap from Definitions.hex_af.hex_81.Def_WeilConjectures_CurveTrace_Nonreduced_IntegerTensorRight
 set_option autoImplicit false
 noncomputable section
 
@@ -36,7 +36,7 @@ open WeilConjectures.Etale
 open scoped TensorProduct
 
 namespace WeilConjectures.CurveTrace.Nonreduced
-open private coefficientPresheafMap from Definitions.Def_WeilConjectures_CurveTrace_Nonreduced_IntegerTensorRight
+open private coefficientPresheafMap from Definitions.hex_af.hex_81.Def_WeilConjectures_CurveTrace_Nonreduced_IntegerTensorRight
 
 theorem coefficientInsertion_naturality
     (X : Scheme.{0}) (n : ℕ) {A B : Ab.{1}} (f : A ⟶ B) (a : A) :

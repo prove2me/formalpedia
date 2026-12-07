@@ -125,7 +125,7 @@ end
 
 section
 
-open private WeilConjectures.PoincareDuality.TraceFK.refinementOpenFibreMap WeilConjectures.PoincareDuality.TraceFK.refinementOpenFibrePoint from Definitions.Def_WeilConjectures_PoincareDuality_TraceFKRefinementWeight
+open private WeilConjectures.PoincareDuality.TraceFK.refinementOpenFibreMap WeilConjectures.PoincareDuality.TraceFK.refinementOpenFibrePoint from Definitions.hex_8e.hex_ff.Def_WeilConjectures_PoincareDuality_TraceFKRefinementWeight
 
 noncomputable section
 
@@ -135,7 +135,7 @@ open WeilConjectures.Etale
 open WeilConjectures.Etale.TraceFlat
 
 namespace WeilConjectures.PoincareDuality.TraceFK
-open private refinementOpenFibreMap refinementOpenFibrePoint from Definitions.Def_WeilConjectures_PoincareDuality_TraceFKRefinementWeight
+open private refinementOpenFibreMap refinementOpenFibrePoint from Definitions.hex_8e.hex_ff.Def_WeilConjectures_PoincareDuality_TraceFKRefinementWeight
 
 section OpenFibre
 
@@ -230,7 +230,7 @@ end
 
 section
 
-open private WeilConjectures.PoincareDuality.TraceFK.activeFibreEquiv WeilConjectures.PoincareDuality.TraceFK.activeFibrePoint WeilConjectures.PoincareDuality.TraceFK.activeFibrePoint_bijective from Definitions.Def_WeilConjectures_PoincareDuality_TraceFKRefinementTraceCoordinates
+open private WeilConjectures.PoincareDuality.TraceFK.activeFibreEquiv WeilConjectures.PoincareDuality.TraceFK.activeFibrePoint WeilConjectures.PoincareDuality.TraceFK.activeFibrePoint_bijective from Definitions.hex_72.hex_09.Def_WeilConjectures_PoincareDuality_TraceFKRefinementTraceCoordinates
 
 noncomputable section
 
@@ -238,7 +238,7 @@ open CategoryTheory CategoryTheory.Limits AlgebraicGeometry FiniteFields.Etale
 open WeilConjectures.Etale WeilConjectures.Etale.TraceFlat
 
 namespace WeilConjectures.PoincareDuality.TraceFK
-open private activeFibreEquiv activeFibrePoint activeFibrePoint_bijective from Definitions.Def_WeilConjectures_PoincareDuality_TraceFKRefinementTraceCoordinates
+open private activeFibreEquiv activeFibrePoint activeFibrePoint_bijective from Definitions.hex_72.hex_09.Def_WeilConjectures_PoincareDuality_TraceFKRefinementTraceCoordinates
 
 private theorem finsum_open_of_zero_off {T D : Type*} [AddCommMonoid D]
     (P : T → Prop) (f : T → D) (h : ∀ t, ¬ P t → f t = 0) :

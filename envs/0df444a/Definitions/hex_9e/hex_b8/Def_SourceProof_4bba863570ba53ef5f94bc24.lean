@@ -15,8 +15,8 @@ import Definitions.hex_6e.hex_78.Def_LevyStochCalc_Brownian_ItoFourthMomentParti
 import Definitions.hex_a8.hex_94.Def_SourceProof_746d4755a7cc9a561814f282
 import Definitions.hex_cd.hex_ad.Def_SourceProof_b06be9067e73cc8035f80a45
 
-open private integrable_pow_of_memLp from Definitions.Def_LevyStochCalc_Brownian_ItoFourthMomentPartialSums_F000
-open private LevyStochCalc.Brownian.Ito.SimplePredictable.integral_xi_even_le integral_xi_even_le from Definitions.Def_LevyStochCalc_Brownian_ItoFourthMomentPartialSums_F001
+open private integrable_pow_of_memLp from Definitions.hex_fc.hex_b8.Def_LevyStochCalc_Brownian_ItoFourthMomentPartialSums_F000
+open private LevyStochCalc.Brownian.Ito.SimplePredictable.integral_xi_even_le integral_xi_even_le from Definitions.hex_51.hex_43.Def_LevyStochCalc_Brownian_ItoFourthMomentPartialSums_F001
 /-
 Copyright (c) 2026 Christian Garry. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.

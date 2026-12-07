@@ -14,7 +14,7 @@
 import Batteries.Tactic.OpenPrivate
 import Definitions.hex_a0.hex_e4.Def_LevyStochCalc_Poisson_CompensatedIsometryL2_F000
 
-open private cross_sq_integrable simpleIntegral_sq_bochner_eq from Definitions.Def_LevyStochCalc_Poisson_CompensatedIsometryL2_F000
+open private cross_sq_integrable simpleIntegral_sq_bochner_eq from Definitions.hex_a0.hex_e4.Def_LevyStochCalc_Poisson_CompensatedIsometryL2_F000
 /-
 Copyright (c) 2026 Christian Garry. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.

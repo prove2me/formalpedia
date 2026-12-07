@@ -14,7 +14,7 @@
 import Batteries.Tactic.OpenPrivate
 import Definitions.hex_3c.hex_47.Def_LevyStochCalc_Poisson_CompensatedIsometry_F000
 
-open private poissonMeasure_integral_id tsum_pow_div_factorial_mul_nat from Definitions.Def_LevyStochCalc_Poisson_CompensatedIsometry_F000
+open private poissonMeasure_integral_id tsum_pow_div_factorial_mul_nat from Definitions.hex_3c.hex_47.Def_LevyStochCalc_Poisson_CompensatedIsometry_F000
 /-
 Copyright (c) 2026 Christian Garry. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.

@@ -15,7 +15,7 @@ import Definitions.hex_ad.hex_78.Def_StochLean_Probability_Martingale_OptionalSa
 import Definitions.hex_74.hex_bf.Def_SourceProof_71769a535ae272783640eefc
 import Definitions.hex_d2.hex_67.Def_SourceProof_7ed2f005446d5374aeb1a05e
 
-open private condExp_stoppedValue_restrict_le from Definitions.Def_StochLean_Probability_Martingale_OptionalSampling_ContinuousStopping_F000
+open private condExp_stoppedValue_restrict_le from Definitions.hex_ad.hex_78.Def_StochLean_Probability_Martingale_OptionalSampling_ContinuousStopping_F000
 /-
 Copyright (c) 2026 StochLean contributors. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.

@@ -13,7 +13,7 @@
 
 import Definitions.hex_10.hex_b1.Def_LevyStochCalc_Brownian_ItoMartingale_F000
 
-open private simpleIntegral_term_adapted_brownian simpleIntegral_term_condExp_brownian simpleIntegral_term_integrable_brownian from Definitions.Def_LevyStochCalc_Brownian_ItoMartingale_F000
+open private simpleIntegral_term_adapted_brownian simpleIntegral_term_condExp_brownian simpleIntegral_term_integrable_brownian from Definitions.hex_10.hex_b1.Def_LevyStochCalc_Brownian_ItoMartingale_F000
 /-
 Copyright (c) 2026 Christian Garry. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.

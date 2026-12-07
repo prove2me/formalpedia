@@ -24,7 +24,7 @@ open WeilConjectures.Etale
 
 open WeilConjectures.PoincareDuality.TraceFK (rightDerivedExactNatIso rightDerivedOfNatIso rightDerivedCompositionNatIso)
 open WeilConjectures.Homological
-open private WeilConjectures.PoincareDuality.TraceFK.pullPlusIdentityNatIso from Definitions.Def_WeilConjectures_PoincareDuality_TraceFKLerayDominatedNat
+open private WeilConjectures.PoincareDuality.TraceFK.pullPlusIdentityNatIso from Definitions.hex_0a.hex_7f.Def_WeilConjectures_PoincareDuality_TraceFKLerayDominatedNat
 set_option backward.isDefEq.respectTransparency false
 set_option backward.isDefEq.respectTransparency.types false
 variable {A B : Type*} [Category* A] [Category* B] [Abelian A] [Abelian B]

@@ -23,14 +23,14 @@ set_option autoImplicit false
 
 section
 
-open private WeilConjectures.PoincareDuality.TraceFK.composeDerivedHom WeilConjectures.PoincareDuality.TraceFK.composeDerivedHom_fac WeilConjectures.PoincareDuality.TraceFK.composeDerivedUnit from Definitions.Def_WeilConjectures_PoincareDuality_TraceFKDerivedComposeNat
+open private WeilConjectures.PoincareDuality.TraceFK.composeDerivedHom WeilConjectures.PoincareDuality.TraceFK.composeDerivedHom_fac WeilConjectures.PoincareDuality.TraceFK.composeDerivedUnit from Definitions.hex_f7.hex_61.Def_WeilConjectures_PoincareDuality_TraceFKDerivedComposeNat
 
 noncomputable section
 
 open CategoryTheory CategoryTheory.Abelian CategoryTheory.Limits DerivedCategory
 
 namespace WeilConjectures.PoincareDuality.TraceFK
-open private composeDerivedHom composeDerivedHom_fac composeDerivedUnit from Definitions.Def_WeilConjectures_PoincareDuality_TraceFKDerivedComposeNat
+open private composeDerivedHom composeDerivedHom_fac composeDerivedUnit from Definitions.hex_f7.hex_61.Def_WeilConjectures_PoincareDuality_TraceFKDerivedComposeNat
 
 variable {A B C : Type*} [Category* A] [Category* B] [Category* C]
   [Abelian A] [Abelian B] [Abelian C]

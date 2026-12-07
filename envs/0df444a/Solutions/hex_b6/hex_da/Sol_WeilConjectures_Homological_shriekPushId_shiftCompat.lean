@@ -40,8 +40,8 @@ open WeilConjectures.Etale
 open WeilConjectures.TraceFormula.Additivity (pullPlus rfShift)
 
 open WeilConjectures.PoincareDuality.TraceFK (rightDerivedOfNatIso)
-open private WeilConjectures.PoincareDuality.TraceFK.shriekPushId from Definitions.Def_WeilConjectures_PoincareDuality_TraceFKLerayDominatedNat
-open private WeilConjectures.PoincareDuality.TraceFK.pullPlusIdentityNatIso from Definitions.Def_WeilConjectures_PoincareDuality_TraceFKLerayDominatedNat
+open private WeilConjectures.PoincareDuality.TraceFK.shriekPushId from Definitions.hex_0a.hex_7f.Def_WeilConjectures_PoincareDuality_TraceFKLerayDominatedNat
+open private WeilConjectures.PoincareDuality.TraceFK.pullPlusIdentityNatIso from Definitions.hex_0a.hex_7f.Def_WeilConjectures_PoincareDuality_TraceFKLerayDominatedNat
 
 set_option backward.isDefEq.respectTransparency.types false
 

@@ -40,7 +40,7 @@ open WeilConjectures.TraceFormula.Additivity (pullPlus)
 open WeilConjectures.TraceFormula.Proj (derivedPush)
 open WeilConjectures.PoincareDuality.TraceFK (lerayShriekAb)
 
-open private WeilConjectures.PoincareDuality.TraceFK.shriekPushId from Definitions.Def_WeilConjectures_PoincareDuality_TraceFKLerayDominatedNat
+open private WeilConjectures.PoincareDuality.TraceFK.shriekPushId from Definitions.hex_0a.hex_7f.Def_WeilConjectures_PoincareDuality_TraceFKLerayDominatedNat
 
 namespace WeilConjectures.Etale
 
@@ -85,7 +85,7 @@ open WeilConjectures.TraceFormula.Additivity (pullPlus LocallyProjective)
 open WeilConjectures.TraceFormula.Proj (derivedPush)
 open WeilConjectures.PoincareDuality.TraceFK (lerayShriekAb lerayDominatedNatIso lerayOpenExchangeNatIso LerayLevelDiagram derivedPushCompositionNatIso)
 
-open private WeilConjectures.PoincareDuality.TraceFK.shriekPushId from Definitions.Def_WeilConjectures_PoincareDuality_TraceFKLerayDominatedNat
+open private WeilConjectures.PoincareDuality.TraceFK.shriekPushId from Definitions.hex_0a.hex_7f.Def_WeilConjectures_PoincareDuality_TraceFKLerayDominatedNat
 
 set_option backward.isDefEq.respectTransparency false
 set_option backward.isDefEq.respectTransparency.types false

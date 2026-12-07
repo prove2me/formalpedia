@@ -32,7 +32,7 @@ set_option autoImplicit false
 noncomputable section
 open CategoryTheory CategoryTheory.Limits
 open WeilConjectures.PoincareDuality.TraceFK (exactDerivedAdjunction)
-open private WeilConjectures.PoincareDuality.TraceFK.cochainAdjunction from Definitions.Def_WeilConjectures_PoincareDuality_TraceFKDerivedExactAdj
+open private WeilConjectures.PoincareDuality.TraceFK.cochainAdjunction from Definitions.hex_30.hex_5a.Def_WeilConjectures_PoincareDuality_TraceFKDerivedExactAdj
 
 namespace WeilConjectures.Homological
 

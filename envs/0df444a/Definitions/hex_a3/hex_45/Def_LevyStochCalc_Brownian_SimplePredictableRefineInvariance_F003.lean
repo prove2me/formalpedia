@@ -13,7 +13,7 @@
 
 import Definitions.hex_8d.hex_7c.Def_LevyStochCalc_Brownian_SimplePredictableRefineInvariance_F001
 
-open private sum_Ico_telescope_real from Definitions.Def_LevyStochCalc_Brownian_SimplePredictableRefineInvariance_F001
+open private sum_Ico_telescope_real from Definitions.hex_8d.hex_7c.Def_LevyStochCalc_Brownian_SimplePredictableRefineInvariance_F001
 /-
 Copyright (c) 2026 Christian Garry. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.

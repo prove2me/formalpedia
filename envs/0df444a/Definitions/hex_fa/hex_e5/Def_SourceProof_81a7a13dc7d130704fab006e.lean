@@ -14,7 +14,7 @@
 import Batteries.Tactic.OpenPrivate
 import Definitions.hex_f5.hex_8c.Def_StochLean_Analysis_PathVariation_StepIntegral_F000
 
-open private intervalStep_eventually_right from Definitions.Def_StochLean_Analysis_PathVariation_StepIntegral_F000
+open private intervalStep_eventually_right from Definitions.hex_f5.hex_8c.Def_StochLean_Analysis_PathVariation_StepIntegral_F000
 /-
 Copyright (c) 2026 StochLean contributors. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.

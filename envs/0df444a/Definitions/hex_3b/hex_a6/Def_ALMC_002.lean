@@ -585,7 +585,7 @@ end
 section
 namespace AlmostLinearModComp.Composition.M
 open AlmostLinearModComp.Composition PF DivisionFree DivisionFree.Fourier
-open private ternaryInputStage ternaryOutputStage from Definitions.Def_ALMC_004
+open private ternaryInputStage ternaryOutputStage from Definitions.hex_8d.hex_a6.Def_ALMC_004
 def zsub (M x y : ℕ) : ℕ := (x + (M - y)) % M
 theorem zval_sub {M : ℕ} [NeZero M] (a b : ZMod M) : (a - b).val = zsub M a.val b.val := by
   rw [sub_eq_add_neg, ZMod.val_add, ZMod.neg_val', zsub, Nat.add_mod_mod]

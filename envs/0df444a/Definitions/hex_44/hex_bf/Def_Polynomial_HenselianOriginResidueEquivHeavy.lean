@@ -24,7 +24,7 @@ Released under Apache 2.0 license as described in the file LICENSE.
 
 /-! # The residue field of $R\langle t\rangle$ -/
 
-open private Polynomial.originPolynomialResidueEquiv from Definitions.Def_Polynomial_HenselianOriginResidueEquiv
+open private Polynomial.originPolynomialResidueEquiv from Definitions.hex_dc.hex_61.Def_Polynomial_HenselianOriginResidueEquiv
 set_option autoImplicit false
 
 noncomputable section
@@ -34,7 +34,7 @@ open IsLocalRing
 open WeilConjectures.Etale.Henselization
 
 namespace Polynomial
-open private originPolynomialResidueEquiv from Definitions.Def_Polynomial_HenselianOriginResidueEquiv
+open private originPolynomialResidueEquiv from Definitions.hex_dc.hex_61.Def_Polynomial_HenselianOriginResidueEquiv
 
 private theorem maximalIdealHenselization
     {A : Type u} [CommRing A] (I : Ideal A) [I.IsMaximal] :

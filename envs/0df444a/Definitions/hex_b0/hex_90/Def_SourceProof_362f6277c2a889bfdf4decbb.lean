@@ -15,7 +15,7 @@ import Definitions.hex_f7.hex_6e.Def_SourceProof_1c3de4a7052d8fa768a0b1a2
 import Definitions.hex_84.hex_1f.Def_SourceProof_89d02dd332d0609a78c6ab15
 import Definitions.hex_04.hex_e1.Def_SourceProof_94fc4811fced36c599242ba4
 
-open private adapted_cadlag_masked_stoppedProcess from Definitions.Def_StochLean_Probability_Process_FiniteVariation_LocallyIntegrableLocalization_F000
+open private adapted_cadlag_masked_stoppedProcess from Definitions.hex_4c.hex_df.Def_StochLean_Probability_Process_FiniteVariation_LocallyIntegrableLocalization_F000
 /-
 Copyright (c) 2026 StochLean contributors. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.

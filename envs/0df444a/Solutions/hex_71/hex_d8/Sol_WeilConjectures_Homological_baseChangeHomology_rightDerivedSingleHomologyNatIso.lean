@@ -34,7 +34,7 @@ set_option backward.isDefEq.respectTransparency.types false
 open CategoryTheory CategoryTheory.Limits
 open WeilConjectures.PoincareDuality.TraceFK (rightDerivedSingleHomologyNatIso)
 
-open private WeilConjectures.PoincareDuality.TraceFK.rightDerivedSingleShiftNat from Definitions.Def_WeilConjectures_PoincareDuality_TraceFKDerivedSingleNat
+open private WeilConjectures.PoincareDuality.TraceFK.rightDerivedSingleShiftNat from Definitions.hex_35.hex_c8.Def_WeilConjectures_PoincareDuality_TraceFKDerivedSingleNat
 
 namespace WeilConjectures.Homological
 

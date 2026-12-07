@@ -19,7 +19,7 @@ import Definitions.hex_88.hex_48.Def_SourceProof_988ec49bcccd24848c73e05d
 import Definitions.hex_49.hex_e8.Def_SourceProof_d5e0692f6e3d9a9902fd804f
 import Definitions.hex_63.hex_d5.Def_SourceProof_e8f06b9dd9a18f2eede837c2
 
-open private upperApprox_value_ae_eq_condExp from Definitions.Def_StochLean_Probability_Martingale_OptionalSampling_ContinuousTime_F000
+open private upperApprox_value_ae_eq_condExp from Definitions.hex_65.hex_67.Def_StochLean_Probability_Martingale_OptionalSampling_ContinuousTime_F000
 /-
 Copyright (c) 2026 StochLean contributors. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.

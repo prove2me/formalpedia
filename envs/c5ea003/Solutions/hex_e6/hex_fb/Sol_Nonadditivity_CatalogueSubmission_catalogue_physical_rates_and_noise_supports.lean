@@ -675,7 +675,7 @@ theorem paddingPairs_eq (p H : ℕ) : CatalogueSubmission.paddingPairs p H = Det
 
 
 namespace S
-open private unpack rowDigits from Definitions.Def_CapacityGap_DeterministicCatalogue
+open private unpack rowDigits from Definitions.hex_e9.hex_e1.Def_CapacityGap_DeterministicCatalogue
 
 
 end S

@@ -46,7 +46,7 @@ variable {A B C : Type*} [Category* A] [Category* B] [Category* C] [Abelian A] [
 
 open WeilConjectures.Homological (rfShift_compat_of_unit mapHomotopyCategoryPlusCompIso_refl_inv_app mapHomotopyCategoryPlus_commShiftIso_comp)
 
-open private WeilConjectures.PoincareDuality.TraceFK.composeDerivedHom WeilConjectures.PoincareDuality.TraceFK.composeDerivedHom_fac WeilConjectures.PoincareDuality.TraceFK.composeDerivedUnit from Definitions.Def_WeilConjectures_PoincareDuality_TraceFKDerivedComposeNat
+open private WeilConjectures.PoincareDuality.TraceFK.composeDerivedHom WeilConjectures.PoincareDuality.TraceFK.composeDerivedHom_fac WeilConjectures.PoincareDuality.TraceFK.composeDerivedUnit from Definitions.hex_f7.hex_61.Def_WeilConjectures_PoincareDuality_TraceFKDerivedComposeNat
 
 private theorem shp3_ofUnits (F : A ⥤ B) (G : B ⥤ C) [F.Additive] [G.Additive]
     (hG : ∀ I : HomotopyCategory.Plus (InjectiveObject A),

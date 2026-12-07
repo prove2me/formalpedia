@@ -13,7 +13,7 @@
 
 import Definitions.hex_42.hex_c9.Def_LevyStochCalc_Poisson_CompensatedProfile_F000
 
-open private eLpNorm_sub_le_three from Definitions.Def_LevyStochCalc_Poisson_CompensatedProfile_F000
+open private eLpNorm_sub_le_three from Definitions.hex_42.hex_c9.Def_LevyStochCalc_Poisson_CompensatedProfile_F000
 /-
 Copyright (c) 2026 Christian Garry. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.

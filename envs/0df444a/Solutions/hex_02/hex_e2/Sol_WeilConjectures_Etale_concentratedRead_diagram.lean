@@ -28,14 +28,14 @@ set_option autoImplicit false
 
 section
 
-open private WeilConjectures.PoincareDuality.TraceFK.concentratedIso_homology WeilConjectures.PoincareDuality.TraceFK.homology_injective_concentrated WeilConjectures.PoincareDuality.TraceFK.singleHomology from Definitions.Def_WeilConjectures_PoincareDuality_TraceFKTopEdgeReadbackNat
+open private WeilConjectures.PoincareDuality.TraceFK.concentratedIso_homology WeilConjectures.PoincareDuality.TraceFK.homology_injective_concentrated WeilConjectures.PoincareDuality.TraceFK.singleHomology from Definitions.hex_5d.hex_d7.Def_WeilConjectures_PoincareDuality_TraceFKTopEdgeReadbackNat
 
 noncomputable section
 
 open CategoryTheory CategoryTheory.Abelian CategoryTheory.Limits DerivedCategory
 
 namespace WeilConjectures.PoincareDuality.TraceFK
-open private concentratedIso_homology homology_injective_concentrated singleHomology from Definitions.Def_WeilConjectures_PoincareDuality_TraceFKTopEdgeReadbackNat
+open private concentratedIso_homology homology_injective_concentrated singleHomology from Definitions.hex_5d.hex_d7.Def_WeilConjectures_PoincareDuality_TraceFKTopEdgeReadbackNat
 
 set_option backward.isDefEq.respectTransparency.types false in
 
@@ -452,7 +452,7 @@ open WeilConjectures.TraceFormula.Additivity (pullPlus)
 open WeilConjectures.TraceFormula.Proj (derivedPush)
 open WeilConjectures.PoincareDuality WeilConjectures.PoincareDuality.TraceFK
 open WeilConjectures.Homological (exactPlusSingle_homology)
-open private WeilConjectures.PoincareDuality.TraceFK.singleHomology from Definitions.Def_WeilConjectures_PoincareDuality_TraceFKTopEdgeReadbackNat
+open private WeilConjectures.PoincareDuality.TraceFK.singleHomology from Definitions.hex_5d.hex_d7.Def_WeilConjectures_PoincareDuality_TraceFKTopEdgeReadbackNat
 
 local notation "Sp" => DerivedCategory.Plus.singleFunctor
 local notation "Hp" => DerivedCategory.Plus.homologyFunctor

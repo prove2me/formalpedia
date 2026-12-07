@@ -6,7 +6,7 @@
 
 import Batteries.Tactic.OpenPrivate
 import Definitions.hex_e2.hex_bd.Def_BrownianMotion_StochasticIntegral_DoobMeyer_F019
-open private aemeasurable_limsup limsup_integral_le_integral_limsup_of_le_of_le' from Definitions.Def_BrownianMotion_StochasticIntegral_DoobMeyer_F019
+open private aemeasurable_limsup limsup_integral_le_integral_limsup_of_le_of_le' from Definitions.hex_e2.hex_bd.Def_BrownianMotion_StochasticIntegral_DoobMeyer_F019
 
 /-
 Copyright (c) 2025 Rémy Degenne. All rights reserved.

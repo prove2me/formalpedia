@@ -39,7 +39,7 @@ open CategoryTheory.Abelian Opposite
 
 namespace WeilConjectures.HigherDirectImage.Res
 open WeilConjectures.Etale
-open private smallEtalePullbackConstantAdjunction from Definitions.Def_FiniteFields_Etale_ConstantPullback
+open private smallEtalePullbackConstantAdjunction from Definitions.hex_33.hex_fa.Def_FiniteFields_Etale_ConstantPullback
 
 section FreeNormalization
 variable {C : Type (u + 1)} [catC : Category.{u} C]

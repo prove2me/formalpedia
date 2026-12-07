@@ -26,8 +26,8 @@ open CategoryTheory CategoryTheory.Limits AlgebraicGeometry FiniteFields.Etale
 open WeilConjectures.Etale GrothendieckTopology
 local notation "PB" => smallEtalePullback
 local notation "PF" => smallEtalePushforward
-open private WeilConjectures.Etale.TraceFlat.compTraceInput from Definitions.Def_WeilConjectures_Etale_TraceFlatFiniteTraceComposition
-open private compTraceInput from Definitions.Def_WeilConjectures_Etale_TraceFlatFiniteTraceComposition
+open private WeilConjectures.Etale.TraceFlat.compTraceInput from Definitions.hex_4f.hex_26.Def_WeilConjectures_Etale_TraceFlatFiniteTraceComposition
+open private compTraceInput from Definitions.hex_4f.hex_26.Def_WeilConjectures_Etale_TraceFlatFiniteTraceComposition
 variable {X Y Z : Scheme.{0}} (f : X ⟶ Y) (g : Y ⟶ Z)
   [IsFinite f] [Flat f] [LocallyOfFinitePresentation f]
   [IsFinite g] [Flat g] [LocallyOfFinitePresentation g]

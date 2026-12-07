@@ -95,7 +95,7 @@ open WeilConjectures.Etale
 open WeilConjectures.TraceFormula.Additivity (LocallyProjective pullPlus rfShift)
 
 open WeilConjectures.PoincareDuality.TraceFK (LerayLevelDiagram)
-open private WeilConjectures.PoincareDuality.TraceFK.lerayThroughOpenNatIso from Definitions.Def_WeilConjectures_PoincareDuality_TraceFKLerayProjectiveCompositionNatHeavy
+open private WeilConjectures.PoincareDuality.TraceFK.lerayThroughOpenNatIso from Definitions.hex_6f.hex_5f.Def_WeilConjectures_PoincareDuality_TraceFKLerayProjectiveCompositionNatHeavy
 set_option backward.isDefEq.respectTransparency.types false
 attribute [local instance] WeilConjectures.Etale.hasDerivedCategorySmallEtale WeilConjectures.PoincareDuality.TraceFK.shriekFiniteLimitsLerayCompNat
 

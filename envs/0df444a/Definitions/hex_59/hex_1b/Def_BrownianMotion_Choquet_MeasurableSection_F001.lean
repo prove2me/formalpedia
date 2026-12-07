@@ -21,7 +21,7 @@ import Definitions.hex_38.hex_64.Def_SourceProof_8cbe83913733b5ac99ed4616
 import Definitions.hex_1d.hex_26.Def_SourceProof_aee8581456b597e1b13f09e0
 import Definitions.hex_5b.hex_ca.Def_SourceProof_c5bef22fdfae556808c6e7b4
 
-open private setOf_debut_zero_ne_top_eq from Definitions.Def_BrownianMotion_Choquet_MeasurableSection_F000
+open private setOf_debut_zero_ne_top_eq from Definitions.hex_b5.hex_65.Def_BrownianMotion_Choquet_MeasurableSection_F000
 /-
 Copyright (c) 2026 Rémy Degenne. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.

@@ -14,7 +14,7 @@
 import Batteries.Tactic.OpenPrivate
 import Definitions.hex_9d.hex_d0.Def_StochLean_Analysis_PathVariation_LargeJumpSum_F000
 
-open private StochLean.cadlag_cumulative_of_locally_finite cadlag_cumulative_of_locally_finite finite_support_abs_large_jump_weights finite_support_large_jump_weights from Definitions.Def_StochLean_Analysis_PathVariation_LargeJumpSum_F000
+open private StochLean.cadlag_cumulative_of_locally_finite cadlag_cumulative_of_locally_finite finite_support_abs_large_jump_weights finite_support_large_jump_weights from Definitions.hex_9d.hex_d0.Def_StochLean_Analysis_PathVariation_LargeJumpSum_F000
 /-
 Copyright (c) 2026 StochLean contributors. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.

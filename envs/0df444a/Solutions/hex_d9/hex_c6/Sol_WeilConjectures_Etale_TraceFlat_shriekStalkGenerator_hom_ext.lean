@@ -22,14 +22,14 @@ set_option autoImplicit false
 
 section
 
-open private WeilConjectures.Etale.TraceFlat.shriekShComparison WeilConjectures.Etale.TraceFlat.shriekStalk_preSummand from Definitions.Def_WeilConjectures_Etale_TraceFlatShriekStalkSpanning
+open private WeilConjectures.Etale.TraceFlat.shriekShComparison WeilConjectures.Etale.TraceFlat.shriekStalk_preSummand from Definitions.hex_2f.hex_77.Def_WeilConjectures_Etale_TraceFlatShriekStalkSpanning
 
 noncomputable section
 
 open CategoryTheory CategoryTheory.Limits AlgebraicGeometry FiniteFields.Etale Opposite
 
 namespace WeilConjectures.Etale.TraceFlat
-open private shriekShComparison shriekStalk_preSummand from Definitions.Def_WeilConjectures_Etale_TraceFlatShriekStalkSpanning
+open private shriekShComparison shriekStalk_preSummand from Definitions.hex_2f.hex_77.Def_WeilConjectures_Etale_TraceFlatShriekStalkSpanning
 
 variable {U X : Scheme.{0}} (j : U ⟶ X) [Etale j]
   {K : Type} [Field K] [IsSepClosed K] (s : Spec (.of K) ⟶ X)

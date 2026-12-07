@@ -22,7 +22,7 @@ Released under Apache 2.0 license as described in the file LICENSE.
 
 /-! # Excision of a finite closed subscheme -/
 
-open private WeilConjectures.PoincareDuality.TraceFK.boundary_higher_zero from Definitions.Def_WeilConjectures_PoincareDuality_TraceFKAffineLineExcisionHeavy1
+open private WeilConjectures.PoincareDuality.TraceFK.boundary_higher_zero from Definitions.hex_3e.hex_98.Def_WeilConjectures_PoincareDuality_TraceFKAffineLineExcisionHeavy1
 
 noncomputable section
 
@@ -32,7 +32,7 @@ open WeilConjectures.TraceFormula.Finiteness (infι infι_π isClosedImmersion_i
 open WeilConjectures.P1Proper.JShriek (sc₁ exact₁ exact₂)
 
 namespace WeilConjectures.PoincareDuality.TraceFK
-open private boundary_higher_zero from Definitions.Def_WeilConjectures_PoincareDuality_TraceFKAffineLineExcisionHeavy1
+open private boundary_higher_zero from Definitions.hex_3e.hex_98.Def_WeilConjectures_PoincareDuality_TraceFKAffineLineExcisionHeavy1
 
 variable (A : Type) [CommRing A]
 

@@ -75,7 +75,7 @@ Released under Apache 2.0 license as described in the file LICENSE.
 noncomputable section
 
 open CategoryTheory CategoryTheory.Limits AlgebraicGeometry FiniteFields.Etale
-open private smallEtalePullbackConstantIso_eq_leftAdjointCompIso from Definitions.Def_FiniteFields_Etale_ConstantPullbackCoherence
+open private smallEtalePullbackConstantIso_eq_leftAdjointCompIso from Definitions.hex_d5.hex_e0.Def_FiniteFields_Etale_ConstantPullbackCoherence
 
 namespace WeilConjectures.Etale
 

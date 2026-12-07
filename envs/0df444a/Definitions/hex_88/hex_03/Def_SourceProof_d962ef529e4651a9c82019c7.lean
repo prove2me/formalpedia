@@ -16,7 +16,7 @@ import Definitions.hex_a5.hex_48.Def_StochLean_Probability_Process_Stopping_Anno
 import Definitions.hex_64.hex_45.Def_StochLean_Probability_Process_Stopping_PredictableAfterCoefficient_F000
 import Definitions.hex_5f.hex_eb.Def_SourceProof_7e5e5377677b42d2d6c2ca59
 
-open private measurableSet_predictable_univ_prod_initial from Definitions.Def_StochLean_Probability_Process_Stopping_PredictableAfterCoefficient_F000
+open private measurableSet_predictable_univ_prod_initial from Definitions.hex_64.hex_45.Def_StochLean_Probability_Process_Stopping_PredictableAfterCoefficient_F000
 /-
 Copyright (c) 2026 StochLean contributors. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.

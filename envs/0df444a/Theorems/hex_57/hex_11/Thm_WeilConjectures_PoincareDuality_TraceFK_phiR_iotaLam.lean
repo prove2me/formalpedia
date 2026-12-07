@@ -19,8 +19,8 @@ open WeilConjectures.PoincareDuality.TraceFK
 open CategoryTheory CategoryTheory.Limits AlgebraicGeometry Opposite FiniteFields.Etale
 open WeilConjectures.Etale WeilConjectures.HigherDirectImage.Curve
 open WeilConjectures.TraceFormula.Assembly (iotaLam)
-open private WeilConjectures.PoincareDuality.TraceFK.n from Definitions.Def_WeilConjectures_PoincareDuality_TraceFKKummerLevelInclusion
-open private n from Definitions.Def_WeilConjectures_PoincareDuality_TraceFKKummerLevelInclusion
+open private WeilConjectures.PoincareDuality.TraceFK.n from Definitions.hex_f3.hex_4b.Def_WeilConjectures_PoincareDuality_TraceFKKummerLevelInclusion
+open private n from Definitions.hex_f3.hex_4b.Def_WeilConjectures_PoincareDuality_TraceFKKummerLevelInclusion
 variable {X : Scheme.{0}} (ℓ : ℕ) [Fact ℓ.Prime] (ν : ℕ)
 variable {R : Type} [CommRing R] (s : X ⟶ Spec (.of R))
   {ζ η : R} (hζ : ζ ^ n ℓ ν = 1) (hη : η ^ n ℓ (ν + 1) = 1)

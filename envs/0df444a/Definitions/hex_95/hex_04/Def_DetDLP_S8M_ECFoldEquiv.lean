@@ -20,8 +20,8 @@ namespace DetDLP.S8M.ECFoldEquiv
 open S8H0 RegisterMap NamedBlocks ResidueWires SignalBank HashRows RangeRows GateRoutes
 open S8H.ECPointArithmetic S8K.ECAddArithmetic S8O.ECAddLayout S8N.ECAddRoutes S8M.ECMapRows
 open S8N.ECAddEquiv ECFoldRoutes
-open private DetDLP.S8N.ECAddEquiv.decodeAccepted DetDLP.S8N.ECAddEquiv.rows_iff from Definitions.Def_DetDLP_S8N_ECAddEquiv
-open private DetDLP.S8M.ECFoldRoutes.foldStep DetDLP.S8M.ECFoldRoutes.outputFlag DetDLP.S8M.ECFoldRoutes.outputX DetDLP.S8M.ECFoldRoutes.outputY from Definitions.Def_DetDLP_S8M_ECFoldRoutes
+open private DetDLP.S8N.ECAddEquiv.decodeAccepted DetDLP.S8N.ECAddEquiv.rows_iff from Definitions.hex_cc.hex_4d.Def_DetDLP_S8N_ECAddEquiv
+open private DetDLP.S8M.ECFoldRoutes.foldStep DetDLP.S8M.ECFoldRoutes.outputFlag DetDLP.S8M.ECFoldRoutes.outputX DetDLP.S8M.ECFoldRoutes.outputY from Definitions.hex_78.hex_37.Def_DetDLP_S8M_ECFoldRoutes
 noncomputable section
 variable {p n : ℕ} [Fact p.Prime] {s : Shape}
 private abbrev oneShape (p : ℕ) := addShape (width p) (GateSemantics.e p)

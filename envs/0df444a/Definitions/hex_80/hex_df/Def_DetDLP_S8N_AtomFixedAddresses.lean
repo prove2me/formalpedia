@@ -18,8 +18,8 @@ set_option autoImplicit false
 namespace DetDLP.S8N.AtomFixedGeometry
 open Groundwork S8H0 RegisterMap NamedBlocks GateRoutes ResidueWires RangeRows HashRows
 open S8H4.TracksPoly S8H4.TracksRowsSpec S8H4.TracksHashSpec
-open private fixed from Definitions.Def_DetDLP_S8M_ECAtomSlot
-open private base_ok remap_ok body_ok from Definitions.Def_DetDLP_S8H4_TracksSpec
+open private fixed from Definitions.hex_d8.hex_16.Def_DetDLP_S8M_ECAtomSlot
+open private base_ok remap_ok body_ok from Definitions.hex_05.hex_91.Def_DetDLP_S8H4_TracksSpec
 
 private theorem right {k : ℕ} {a b : R} {u v : B k}
     (h : Tracks (cat a b) (joinB u v)) (hl : a.1 = u.core.A.ne) : Tracks b v := by
@@ -54,7 +54,7 @@ end DetDLP.S8N.AtomFixedGeometry
 set_option autoImplicit false
 namespace DetDLP.S8N.AtomFixedGeometry
 open S8H4.TracksPoly
-open private top_eq from Definitions.Def_DetDLP_S8H4_TracksPoly
+open private top_eq from Definitions.hex_4e.hex_0a.Def_DetDLP_S8H4_TracksPoly
 
 theorem seedReg_eq (d e : ℕ) : 118*d+14*e+45 = top d e := (top_eq d e).symm
 

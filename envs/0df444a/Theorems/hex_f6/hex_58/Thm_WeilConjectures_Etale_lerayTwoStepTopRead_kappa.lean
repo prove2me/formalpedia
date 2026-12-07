@@ -109,7 +109,7 @@ open WeilConjectures.Etale WeilConjectures.Homological
 open WeilConjectures.TraceFormula.Additivity (pullPlus LocallyProjective)
 open WeilConjectures.TraceFormula.Proj (derivedPush)
 open WeilConjectures.PoincareDuality.TraceFK (topTruncationNatIso lerayShriekAb lerayShriekTopReadNatIso LerayLevelDiagram lerayProjectiveEdgeNatIso)
-open private WeilConjectures.PoincareDuality.TraceFK.singleHomology from Definitions.Def_WeilConjectures_PoincareDuality_TraceFKTopEdgeReadbackNat
+open private WeilConjectures.PoincareDuality.TraceFK.singleHomology from Definitions.hex_5d.hex_d7.Def_WeilConjectures_PoincareDuality_TraceFKTopEdgeReadbackNat
 local notation "sH" => WeilConjectures.PoincareDuality.TraceFK.singleHomology
 local notation "Hp" => DerivedCategory.Plus.homologyFunctor
 local notation "Sp" => DerivedCategory.Plus.singleFunctor

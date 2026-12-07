@@ -143,7 +143,7 @@ open S8H0 RegisterMap NamedBlocks ResidueWires SignalBank HashRows RangeRows Gat
 open S8H.ECPointArithmetic S8K.ECAddArithmetic S8O.ECAddLayout S8N.ECAddRoutes S8M.ECMapRows
 open S8N.ECAddEquiv (Accepted acceptedSlice_unique)
 open ECFoldRoutes
-open private DetDLP.S8M.ECFoldRoutes.foldStep DetDLP.S8M.ECFoldRoutes.outputFlag DetDLP.S8M.ECFoldRoutes.outputX DetDLP.S8M.ECFoldRoutes.outputY from Definitions.Def_DetDLP_S8M_ECFoldRoutes
+open private DetDLP.S8M.ECFoldRoutes.foldStep DetDLP.S8M.ECFoldRoutes.outputFlag DetDLP.S8M.ECFoldRoutes.outputX DetDLP.S8M.ECFoldRoutes.outputY from Definitions.hex_78.hex_37.Def_DetDLP_S8M_ECFoldRoutes
 noncomputable section
 variable {p n : ℕ} [Fact p.Prime] {s : Shape}
 abbrev FoldSlice (p n : ℕ) := (foldShape n (width p) (GateSemantics.e p)).Data
@@ -1610,8 +1610,8 @@ namespace DetDLP.S8N.MomentGateBounds
 
 open S8H0 RegisterMap NamedBlocks GateRoutes RangeRows HashRows GraphDegree
 open S8G.SeedAndAtomBank S8M
-open private joinFull manyFull rowsFull addFull mulFull from Definitions.Def_DetDLP_S8G_AnchoredBank
-open private fixed from Definitions.Def_DetDLP_S8M_ECAtomSlot
+open private joinFull manyFull rowsFull addFull mulFull from Definitions.hex_ab.hex_71.Def_DetDLP_S8G_AnchoredBank
+open private fixed from Definitions.hex_d8.hex_16.Def_DetDLP_S8M_ECAtomSlot
 
 /-- Every gate receives a wire, and its input count respects the M5 degree cap. -/
 def checked {k : ℕ} (b : B k) (p : ℕ) := Function.Surjective b.core.A.gate ∧ good b (cap p)
@@ -1708,7 +1708,7 @@ set_option autoImplicit false
 namespace DetDLP.S8N.MomentUnary
 
 open Groundwork S8H0 RegisterMap NamedBlocks GateRoutes
-open private joinFull from Definitions.Def_DetDLP_S8G_AnchoredBank
+open private joinFull from Definitions.hex_ab.hex_71.Def_DetDLP_S8G_AnchoredBank
 
 private theorem tree_le {m : ℕ} (hm : 1 ≤ m) (p T b2 c4 : ℕ) (c : Coeff)
     (j : Fin 4) (η : List Bool) :
@@ -1767,7 +1767,7 @@ end DetDLP.S8N.MomentUnary
 namespace DetDLP.S8N.MomentUnary
 
 open Groundwork
-open private unary_mul from Definitions.Def_DetDLP_W4_M5EvalFrontend
+open private unary_mul from Definitions.hex_e6.hex_c2.Def_DetDLP_W4_M5EvalFrontend
 
 variable {α : Type} [Enc α]
 
@@ -2057,8 +2057,8 @@ namespace DetDLP.S8N.MomentGraphBounds
 
 open Groundwork S8H0 GraphDegree S8H S8J.CircuitRealizes
 
-open private joinFull from Definitions.Def_DetDLP_S8G_AnchoredBank
-open private cycle_ok from Definitions.Def_DetDLP_S8H0_GraphDegree
+open private joinFull from Definitions.hex_ab.hex_71.Def_DetDLP_S8G_AnchoredBank
+open private cycle_ok from Definitions.hex_ec.hex_f3.Def_DetDLP_S8H0_GraphDegree
 
 variable {p m : ℕ} [Fact p.Prime] (E : WeierstrassCurve (ZMod p))
 variable (hm : 1 ≤ m) (j : Fin 4) (T : ℕ) (η : List Bool)

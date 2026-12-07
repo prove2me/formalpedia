@@ -103,7 +103,7 @@ end
 
 section
 
-open private WeilConjectures.PoincareDuality.TraceFK.chartIndex from Definitions.Def_WeilConjectures_PoincareDuality_TraceFKChartDivisorPushComponents
+open private WeilConjectures.PoincareDuality.TraceFK.chartIndex from Definitions.hex_b7.hex_31.Def_WeilConjectures_PoincareDuality_TraceFKChartDivisorPushComponents
 
 noncomputable section
 
@@ -112,7 +112,7 @@ open WeilConjectures.Etale
 open scoped BigOperators
 
 namespace WeilConjectures.PoincareDuality.TraceFK
-open private chartIndex from Definitions.Def_WeilConjectures_PoincareDuality_TraceFKChartDivisorPushComponents
+open private chartIndex from Definitions.hex_b7.hex_31.Def_WeilConjectures_PoincareDuality_TraceFKChartDivisorPushComponents
 
 variable {k : Type} [Field k] [IsAlgClosed k] {X Y : Scheme.{0}} [IsIntegral X] [IsIntegral Y]
   (f : X ⟶ Y) [IsFinite f]

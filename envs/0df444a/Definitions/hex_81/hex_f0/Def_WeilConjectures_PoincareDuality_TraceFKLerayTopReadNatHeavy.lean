@@ -24,7 +24,7 @@ Released under Apache 2.0 license as described in the file LICENSE.
 
 /-! # Reading the top degree of compactly supported pushforward -/
 
-open private WeilConjectures.PoincareDuality.TraceFK.shriek_preserves_isLE from Definitions.Def_WeilConjectures_PoincareDuality_TraceFKLerayTopReadNat
+open private WeilConjectures.PoincareDuality.TraceFK.shriek_preserves_isLE from Definitions.hex_b2.hex_20.Def_WeilConjectures_PoincareDuality_TraceFKLerayTopReadNat
 
 noncomputable section
 
@@ -34,7 +34,7 @@ open WeilConjectures.TraceFormula.Additivity (LocallyProjective pullPlus)
 open WeilConjectures.TraceFormula.Proj (derivedPush)
 
 namespace WeilConjectures.PoincareDuality.TraceFK
-open private shriek_preserves_isLE from Definitions.Def_WeilConjectures_PoincareDuality_TraceFKLerayTopReadNat
+open private shriek_preserves_isLE from Definitions.hex_b2.hex_20.Def_WeilConjectures_PoincareDuality_TraceFKLerayTopReadNat
 
 attribute [local instance] WeilConjectures.Etale.hasDerivedCategorySmallEtale
 

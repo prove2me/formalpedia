@@ -29,7 +29,7 @@ set_option autoImplicit false
 
 section
 
-open private WeilConjectures.Etale.etaleProperty WeilConjectures.Etale.etale_right_of_comp from Definitions.Def_FiniteFields_Etale_AlgebraicHenselization
+open private WeilConjectures.Etale.etaleProperty WeilConjectures.Etale.etale_right_of_comp from Definitions.hex_23.hex_a2.Def_FiniteFields_Etale_AlgebraicHenselization
 
 noncomputable section
 
@@ -37,7 +37,7 @@ open CategoryTheory CategoryTheory.Limits
 open scoped TensorProduct
 
 namespace WeilConjectures.Etale
-open private etaleProperty etale_right_of_comp from Definitions.Def_FiniteFields_Etale_AlgebraicHenselization
+open private etaleProperty etale_right_of_comp from Definitions.hex_23.hex_a2.Def_FiniteFields_Etale_AlgebraicHenselization
 
 universe u
 

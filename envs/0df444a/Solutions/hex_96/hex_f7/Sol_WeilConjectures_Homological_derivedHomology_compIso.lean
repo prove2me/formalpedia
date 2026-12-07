@@ -38,7 +38,7 @@ set_option backward.isDefEq.respectTransparency.types false
 
 open CategoryTheory CategoryTheory.Limits
 
-open private WeilConjectures.PoincareDuality.TraceFK.cochainHomologyNatIso WeilConjectures.PoincareDuality.TraceFK.derivedHomologyNatIso from Definitions.Def_WeilConjectures_PoincareDuality_TraceFKExactHomologyNat
+open private WeilConjectures.PoincareDuality.TraceFK.cochainHomologyNatIso WeilConjectures.PoincareDuality.TraceFK.derivedHomologyNatIso from Definitions.hex_b8.hex_6f.Def_WeilConjectures_PoincareDuality_TraceFKExactHomologyNat
 
 open WeilConjectures.CurveTrace.FrameClass.DerivedLocal (derivedCompIso)
 open WeilConjectures.CurveTrace.Trace (derivedCompIso_Q)

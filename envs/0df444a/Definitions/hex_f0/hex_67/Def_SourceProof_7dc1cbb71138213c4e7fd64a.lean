@@ -13,7 +13,7 @@
 
 import Definitions.hex_1f.hex_65.Def_LevyStochCalc_Poisson_ProfileExpPairing_F001
 
-open private pairing_two from Definitions.Def_LevyStochCalc_Poisson_ProfileExpPairing_F001
+open private pairing_two from Definitions.hex_1f.hex_65.Def_LevyStochCalc_Poisson_ProfileExpPairing_F001
 /-
 Copyright (c) 2026 Christian Garry. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.

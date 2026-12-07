@@ -21,7 +21,7 @@ set_option autoImplicit false
 set_option backward.isDefEq.respectTransparency false
 set_option backward.isDefEq.respectTransparency.types false
 open CategoryTheory CategoryTheory.Limits
-open private WeilConjectures.PoincareDuality.TraceFK.derivedHomologyNatIso from Definitions.Def_WeilConjectures_PoincareDuality_TraceFKExactHomologyNat
+open private WeilConjectures.PoincareDuality.TraceFK.derivedHomologyNatIso from Definitions.hex_b8.hex_6f.Def_WeilConjectures_PoincareDuality_TraceFKExactHomologyNat
 open WeilConjectures.CurveTrace.FrameClass.DerivedLocal (derivedCompIso)
 variable {A B C : Type*} [Category* A] [Category* B] [Category* C] [Abelian A] [Abelian B] [Abelian C]
   [HasDerivedCategory A] [HasDerivedCategory B] [HasDerivedCategory C]

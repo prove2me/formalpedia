@@ -15,7 +15,7 @@ import Batteries.Tactic.OpenPrivate
 import Definitions.hex_02.hex_28.Def_LevyStochCalc_Poisson_ChaosStep_F000
 import Definitions.hex_60.hex_86.Def_SourceProof_730b6b4ed31325bc6f4a68a4
 
-open private integral_comp_count from Definitions.Def_LevyStochCalc_Poisson_ChaosStep_F000
+open private integral_comp_count from Definitions.hex_02.hex_28.Def_LevyStochCalc_Poisson_ChaosStep_F000
 /-
 Copyright (c) 2026 Christian Garry. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.

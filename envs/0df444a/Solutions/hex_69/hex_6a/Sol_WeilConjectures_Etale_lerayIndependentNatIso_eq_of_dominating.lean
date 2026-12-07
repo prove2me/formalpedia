@@ -41,7 +41,7 @@ namespace WeilConjectures.Etale
 
 attribute [local instance] WeilConjectures.Etale.hasDerivedCategorySmallEtale
 
-open private WeilConjectures.PoincareDuality.TraceFK.graph_rightSquare_of_id from Definitions.Def_WeilConjectures_PoincareDuality_TraceFKLerayIndependentNat
+open private WeilConjectures.PoincareDuality.TraceFK.graph_rightSquare_of_id from Definitions.hex_37.hex_f1.Def_WeilConjectures_PoincareDuality_TraceFKLerayIndependentNat
 
 namespace BC_L1a
 

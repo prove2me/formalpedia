@@ -15,7 +15,7 @@ import Batteries.Tactic.OpenPrivate
 import Definitions.hex_64.hex_67.Def_LevyStochCalc_BSDEJ_DriftModification_F000
 import Definitions.hex_a6.hex_14.Def_SourceProof_98b1bfd1eba405ec69e0ef6d
 
-open private one_div_succ_pos from Definitions.Def_LevyStochCalc_BSDEJ_DriftModification_F000
+open private one_div_succ_pos from Definitions.hex_64.hex_67.Def_LevyStochCalc_BSDEJ_DriftModification_F000
 /-
 Copyright (c) 2026 Christian Garry. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.

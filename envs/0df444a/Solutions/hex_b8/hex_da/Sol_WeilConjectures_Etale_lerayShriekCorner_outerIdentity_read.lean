@@ -40,7 +40,7 @@ open WeilConjectures.TraceFormula.Additivity (LocallyProjective)
 open WeilConjectures.PoincareDuality WeilConjectures.PoincareDuality.TraceFK
 
 open WeilConjectures.TraceFormula.Glue (locallyProjective_comp_closed locallyProjective_pullback_fst)
-open private WeilConjectures.PoincareDuality.TraceFK.finiteShriekSingleIso from Definitions.Def_WeilConjectures_PoincareDuality_TraceFKFiniteLerayTruncationZeroHeavy
+open private WeilConjectures.PoincareDuality.TraceFK.finiteShriekSingleIso from Definitions.hex_f3.hex_af.Def_WeilConjectures_PoincareDuality_TraceFKFiniteLerayTruncationZeroHeavy
 
 local notation "Sp" => DerivedCategory.Plus.singleFunctor
 local notation "Hp" => DerivedCategory.Plus.homologyFunctor

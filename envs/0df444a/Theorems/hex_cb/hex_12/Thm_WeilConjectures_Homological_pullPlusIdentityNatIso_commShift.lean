@@ -18,7 +18,7 @@ open WeilConjectures
 set_option autoImplicit false
 open CategoryTheory CategoryTheory.Limits
 
-open private WeilConjectures.PoincareDuality.TraceFK.pullPlusIdentityNatIso from Definitions.Def_WeilConjectures_PoincareDuality_TraceFKLerayDominatedNat
+open private WeilConjectures.PoincareDuality.TraceFK.pullPlusIdentityNatIso from Definitions.hex_0a.hex_7f.Def_WeilConjectures_PoincareDuality_TraceFKLerayDominatedNat
 
 theorem WeilConjectures.Homological.pullPlusIdentityNatIso_commShift (A : Type*) [Category* A] [Abelian A] [HasDerivedCategory A] :
     NatTrans.CommShift (WeilConjectures.PoincareDuality.TraceFK.pullPlusIdentityNatIso A).hom ℤ := by sorry

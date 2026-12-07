@@ -36,7 +36,7 @@ open CategoryTheory CategoryTheory.Limits Opposite AlgebraicGeometry
 
 namespace WeilConjectures.Etale
 
-open private SmallIndex algebraDiagram algebraTargetCocone henselizationPresentation from Definitions.Def_FiniteFields_Etale_AlgebraicHenselization
+open private SmallIndex algebraDiagram algebraTargetCocone henselizationPresentation from Definitions.hex_23.hex_a2.Def_FiniteFields_Etale_AlgebraicHenselization
 
 universe u
 

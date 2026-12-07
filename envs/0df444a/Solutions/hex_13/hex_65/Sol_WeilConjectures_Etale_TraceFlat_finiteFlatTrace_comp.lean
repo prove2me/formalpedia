@@ -63,7 +63,7 @@ end
 
 section
 
-open private WeilConjectures.Etale.TraceFlat.compTraceInput from Definitions.Def_WeilConjectures_Etale_TraceFlatFiniteTraceComposition
+open private WeilConjectures.Etale.TraceFlat.compTraceInput from Definitions.hex_4f.hex_26.Def_WeilConjectures_Etale_TraceFlatFiniteTraceComposition
 
 noncomputable section
 
@@ -71,7 +71,7 @@ open CategoryTheory CategoryTheory.Limits AlgebraicGeometry FiniteFields.Etale
 open WeilConjectures.Etale GrothendieckTopology
 
 namespace WeilConjectures.Etale.TraceFlat
-open private compTraceInput from Definitions.Def_WeilConjectures_Etale_TraceFlatFiniteTraceComposition
+open private compTraceInput from Definitions.hex_4f.hex_26.Def_WeilConjectures_Etale_TraceFlatFiniteTraceComposition
 
 local notation "PB" => smallEtalePullback
 local notation "PF" => smallEtalePushforward

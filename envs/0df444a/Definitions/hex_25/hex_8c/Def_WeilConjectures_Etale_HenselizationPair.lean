@@ -54,7 +54,7 @@ namespace WeilConjectures.Etale
 open private henselizationToTarget coreHenselizationHomEquivAtAlgebraMap
   QuotientImplementation.algebraicHenselizationCounit_surjective
   QuotientImplementation.algebraicHenselizationCounit_ker
-  from Definitions.Def_FiniteFields_Etale_AlgebraicHenselization
+  from Definitions.hex_23.hex_a2.Def_FiniteFields_Etale_AlgebraicHenselization
 
 universe u
 

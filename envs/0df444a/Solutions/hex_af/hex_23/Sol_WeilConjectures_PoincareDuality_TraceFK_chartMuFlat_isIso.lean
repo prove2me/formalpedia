@@ -39,7 +39,7 @@ section
 noncomputable section
 
 open CategoryTheory CategoryTheory.Limits Abelian AlgebraicGeometry FiniteFields.Etale Opposite
-open private smallEtalePullbackConstantAdjunction from Definitions.Def_FiniteFields_Etale_ConstantPullback
+open private smallEtalePullbackConstantAdjunction from Definitions.hex_33.hex_fa.Def_FiniteFields_Etale_ConstantPullback
 
 namespace WeilConjectures.Etale
 

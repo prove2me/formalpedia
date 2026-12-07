@@ -17,7 +17,7 @@ set_option backward.isDefEq.respectTransparency false
 set_option maxHeartbeats 1600000
 namespace DetDLP.S8M.PortEval
 open S8H0 S8H.PortCombinators S8J S8J.CircuitRealizes NamedBlocks RegisterMap GateRoutes LocalGateEq PortPoly S8N
-open private ECAddRoutes.gw ECAddRoutes.invRows ECAddRoutes.selectRows ECAddRoutes.rwrd from Definitions.Def_DetDLP_S8N_ECAddRoutes
+open private ECAddRoutes.gw ECAddRoutes.invRows ECAddRoutes.selectRows ECAddRoutes.rwrd from Definitions.hex_f8.hex_34.Def_DetDLP_S8N_ECAddRoutes
 variable {s : Shape} {d : ℕ}
 private theorem splitTile (n m : ℕ) (g : GC) : tile (n+m) g = catG (tile n g) (tile m g) := by
   apply Prod.ext (Nat.add_mul ..); funext i w; simp only [tile,tab,catG]; split_ifs with h
@@ -42,7 +42,7 @@ theorem tile_all {n : ℕ} {g : GC} (a : Fin n → B (s.size+1)) (h : ∀ i, Fit
   cases n with
   | zero => exact ⟨Nat.zero_mul _,fun i => i.elim0⟩
   | succ n => unfold S8G.SeedAndAtomBank.allRows; simpa only [Nat.mul_one] using tile_many (t:=1) a (fun i => tile_one (h i))
-open private foldStep outputFlag outputX outputY outX outY from Definitions.Def_DetDLP_S8M_ECFoldRoutes
+open private foldStep outputFlag outputX outputY outX outY from Definitions.hex_78.hex_37.Def_DetDLP_S8M_ECFoldRoutes
 theorem foldFits {m : ℕ} (hd : 1 ≤ d) (hm : 1 ≤ m) (p c : ℕ) (t : Routes.Target) : FitsG (foldG (2*m-1) d t.1 t.2.1 t.2.2 (addStepG (List.replicate d ()) d p c)) (Routes.foldRows hd hm p (p-1) (3%p) c t).core := by
   unfold foldG Routes.foldRows ECFoldRoutes.foldBlock; dsimp only; refine catB ?_ (catB ?_ (catB ?_ (tile_all _ fun i => ?_)))
   · refine ⟨rfl,fun i w => ?_⟩; rw [rows_local]; simp [outputFlag,show 2*m-1 ≠ 0 by omega,Ref.read,bit] <;> rfl

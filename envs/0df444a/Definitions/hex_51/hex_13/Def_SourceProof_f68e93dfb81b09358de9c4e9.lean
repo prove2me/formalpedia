@@ -13,7 +13,7 @@
 
 import Definitions.hex_87.hex_79.Def_LevyStochCalc_Brownian_ItoL2CompletionMaster_F000
 
-open private tendsto_master_tol from Definitions.Def_LevyStochCalc_Brownian_ItoL2CompletionMaster_F000
+open private tendsto_master_tol from Definitions.hex_87.hex_79.Def_LevyStochCalc_Brownian_ItoL2CompletionMaster_F000
 /-
 Copyright (c) 2026 Christian Garry. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.

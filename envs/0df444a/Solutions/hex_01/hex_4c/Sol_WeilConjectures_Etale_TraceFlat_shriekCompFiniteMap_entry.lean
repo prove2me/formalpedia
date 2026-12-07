@@ -24,14 +24,14 @@ set_option autoImplicit false
 
 section
 
-open private WeilConjectures.Etale.TraceFlat.entry_calculation from Definitions.Def_WeilConjectures_Etale_TraceFlatShriekFiniteCalc
+open private WeilConjectures.Etale.TraceFlat.entry_calculation from Definitions.hex_78.hex_5c.Def_WeilConjectures_Etale_TraceFlatShriekFiniteCalc
 
 noncomputable section
 
 open CategoryTheory CategoryTheory.Limits AlgebraicGeometry FiniteFields.Etale
 
 namespace WeilConjectures.Etale.TraceFlat
-open private entry_calculation from Definitions.Def_WeilConjectures_Etale_TraceFlatShriekFiniteCalc
+open private entry_calculation from Definitions.hex_78.hex_5c.Def_WeilConjectures_Etale_TraceFlatShriekFiniteCalc
 
 section Square
 
@@ -48,7 +48,7 @@ noncomputable section
 open CategoryTheory CategoryTheory.Limits AlgebraicGeometry FiniteFields.Etale
 
 namespace WeilConjectures.Etale.TraceFlat
-open private entry_calculation from Definitions.Def_WeilConjectures_Etale_TraceFlatShriekFiniteCalc
+open private entry_calculation from Definitions.hex_78.hex_5c.Def_WeilConjectures_Etale_TraceFlatShriekFiniteCalc
 
 variable {V C X : Scheme.{0}} (a : V ⟶ C) [Etale a] (f : C ⟶ X) [IsFinite f]
   [Etale (a ≫ f)] {K : Type} [Field K] [IsAlgClosed K] (u : Spec (.of K) ⟶ V)
@@ -65,7 +65,7 @@ noncomputable section
 open CategoryTheory CategoryTheory.Limits AlgebraicGeometry FiniteFields.Etale Opposite
 
 namespace WeilConjectures.Etale.TraceFlat
-open private entry_calculation from Definitions.Def_WeilConjectures_Etale_TraceFlatShriekFiniteCalc
+open private entry_calculation from Definitions.hex_78.hex_5c.Def_WeilConjectures_Etale_TraceFlatShriekFiniteCalc
 
 variable {V : Scheme.{0}} {K : Type} [Field K] [IsAlgClosed K] (u : Spec (.of K) ⟶ V)
 
@@ -85,7 +85,7 @@ noncomputable section
 open CategoryTheory CategoryTheory.Limits AlgebraicGeometry FiniteFields.Etale
 
 namespace WeilConjectures.Etale.TraceFlat
-open private entry_calculation from Definitions.Def_WeilConjectures_Etale_TraceFlatShriekFiniteCalc
+open private entry_calculation from Definitions.hex_78.hex_5c.Def_WeilConjectures_Etale_TraceFlatShriekFiniteCalc
 
 variable {V P C : Scheme.{0}}
   (d : V ⟶ P)
@@ -106,7 +106,7 @@ noncomputable section
 open CategoryTheory CategoryTheory.Limits AlgebraicGeometry FiniteFields.Etale
 
 namespace WeilConjectures.Etale.TraceFlat
-open private entry_calculation from Definitions.Def_WeilConjectures_Etale_TraceFlatShriekFiniteCalc
+open private entry_calculation from Definitions.hex_78.hex_5c.Def_WeilConjectures_Etale_TraceFlatShriekFiniteCalc
 
 variable {V C X : Scheme.{0}} (a : V ⟶ C) [IsOpenImmersion a] (f : C ⟶ X) [IsFinite f]
   [Etale (a ≫ f)] {K : Type} [Field K] [IsAlgClosed K] (s : Spec (.of K) ⟶ X)
@@ -122,7 +122,7 @@ noncomputable section
 open CategoryTheory CategoryTheory.Limits AlgebraicGeometry FiniteFields.Etale
 
 namespace WeilConjectures.Etale.TraceFlat
-open private entry_calculation from Definitions.Def_WeilConjectures_Etale_TraceFlatShriekFiniteCalc
+open private entry_calculation from Definitions.hex_78.hex_5c.Def_WeilConjectures_Etale_TraceFlatShriekFiniteCalc
 
 variable {V C X : Scheme.{0}} (a : V ⟶ C) [Etale a] (f : C ⟶ X) [IsFinite f]
   [Etale (a ≫ f)] {K : Type} [Field K] [IsAlgClosed K] (u : Spec (.of K) ⟶ V)

@@ -107,11 +107,11 @@ open BaseCode (rowsCode)
 open S8L.FpPair.Address (repeatCode)
 open S8G.SeedAndAtomBank S8M
 open private rangeCode hashCode range_spec hash_spec' many_spec rows_spec
-  from Definitions.Def_DetDLP_S8H0_BaseCode
-open private fixed from Definitions.Def_DetDLP_S8M_ECAtomSlot
-open private ranges maskEq from Definitions.Def_DetDLP_S8M_ECMapRows
-open private invRows selectRows from Definitions.Def_DetDLP_S8N_ECAddRoutes
-open private foldStep from Definitions.Def_DetDLP_S8M_ECFoldRoutes
+  from Definitions.hex_e0.hex_ac.Def_DetDLP_S8H0_BaseCode
+open private fixed from Definitions.hex_d8.hex_16.Def_DetDLP_S8M_ECAtomSlot
+open private ranges maskEq from Definitions.hex_1b.hex_3f.Def_DetDLP_S8M_ECMapRows
+open private invRows selectRows from Definitions.hex_f8.hex_34.Def_DetDLP_S8N_ECAddRoutes
+open private foldStep from Definitions.hex_78.hex_37.Def_DetDLP_S8M_ECFoldRoutes
 
 def seedSlotCode (d : ℕ) :=
   let a := S8H.PointAddresses.add (d+1)
@@ -201,7 +201,7 @@ open Groundwork S8H.PointAddresses S8H0 RegisterMap NamedBlocks GateRoutes
 open BaseCode (rowsCode)
 open S8L.FpPair.Address (repeatCode)
 open S8G.SeedAndAtomBank
-open private rangeCode hashCode from Definitions.Def_DetDLP_S8H0_BaseCode
+open private rangeCode hashCode from Definitions.hex_e0.hex_ac.Def_DetDLP_S8H0_BaseCode
 
 def tree (c o m d e k : ℕ) :=
   let product := sum (targetCode d)

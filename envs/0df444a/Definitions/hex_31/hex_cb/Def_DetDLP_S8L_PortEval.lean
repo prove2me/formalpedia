@@ -21,9 +21,9 @@ set_option maxHeartbeats 250000
 set_option linter.unusedSimpArgs false
 namespace DetDLP.S8L.PortEval
 open Groundwork S8H0 GateDispatchEq GateAgree LocalGateEq RegisterMap NamedBlocks S8J CircuitRealizes S8C M89S1 S8G.FpAtomRows DetDLP_W1_Queries
-open private addG add_spec prodG prod_spec rangeG range_spec regR pinR pad_eq catB mulG eqsG from Definitions.Def_DetDLP_S8H0_GateDispatchEq
+open private addG add_spec prodG prod_spec rangeG range_spec regR pinR pad_eq catB mulG eqsG from Definitions.hex_b1.hex_28.Def_DetDLP_S8H0_GateDispatchEq
 open S8H.PointAddresses (wires wires_eq mul_poly)
-open private nonGate from Definitions.Def_DetDLP_S8C3_PortEval
+open private nonGate from Definitions.hex_45.hex_f3.Def_DetDLP_S8C3_PortEval
 private abbrev W := List Bool
 /-- Random access to a family of equal-length blocks; the empty family has no gates. -/
 private def manyG (n : ℕ) (f : ℕ → GC) : GC := let c := (f 0).1; (n*c,fun i => (f (i/c)).2 (i%c))
@@ -99,7 +99,7 @@ private theorem codeFits {p : ℕ} [Fact p.Prime] (T : ℕ) (S : FpSeed p (block
     simp only [digitRead,m,b,List.getD_eq_getElem?_getD,List.getElem?_eq_getElem hi,Option.getD_some]; rfl
 attribute [local fun_prop] PolyT.fst PolyT.snd PolyT.comp PolyT.prodMk PolyT.id' PolyT.const PolyT.mul PolyT.length PolyT.getD PolyT.testBit PolyT.decide_lt PolyT.decide_eq PolyT.div PolyT.mod PolyT.reverse PolyT.take PolyT.drop CoreCheck.reorder_poly CoreCheck.column_poly CoreCheck.pad_poly w4_M5Dispatch.evalNat_poly w4_M5Evaluator.vertexCount_poly w4_M5Evaluator.clog2_poly S8G.FpMoment.Code.width_poly S8G.FpMoment.Code.slots_poly P2M_Groundwork_PolyT_id__1c5d0f44cc8f P2M_Groundwork_PolyT_ite__226169acf219
 
-open private Eff catP from Definitions.Def_DetDLP_S8C3_PortEval
+open private Eff catP from Definitions.hex_45.hex_f3.Def_DetDLP_S8C3_PortEval
 variable {α : Type} [Enc α]
 private theorem manyP {n : α → ℕ} {F : α → ℕ → GC} (hn : PolyT n) (h : ∀ {j : α → ℕ}, PolyT j → Eff fun x => F x (j x)) : Eff fun x => manyG (n x) (F x) := by
   have h0 := (h (PolyT.const 0)).1

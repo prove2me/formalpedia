@@ -91,7 +91,7 @@ end
 
 section
 
-open private WeilConjectures.PoincareDuality.TraceFK.chartFlat_polynomialXQuotientEquiv from Definitions.Def_WeilConjectures_PoincareDuality_TraceFKChartFlatCoordinateList
+open private WeilConjectures.PoincareDuality.TraceFK.chartFlat_polynomialXQuotientEquiv from Definitions.hex_55.hex_fa.Def_WeilConjectures_PoincareDuality_TraceFKChartFlatCoordinateList
 
 noncomputable section
 set_option autoImplicit false
@@ -103,7 +103,7 @@ open RingTheory.Sequence
 open scoped Pointwise
 
 namespace WeilConjectures.PoincareDuality.TraceFK
-open private chartFlat_polynomialXQuotientEquiv from Definitions.Def_WeilConjectures_PoincareDuality_TraceFKChartFlatCoordinateList
+open private chartFlat_polynomialXQuotientEquiv from Definitions.hex_55.hex_fa.Def_WeilConjectures_PoincareDuality_TraceFKChartFlatCoordinateList
 
 private theorem chartFlat_weaklyRegular_ringEquiv
     {R S : Type*} [CommRing R] [CommRing S]

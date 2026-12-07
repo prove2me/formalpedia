@@ -26,8 +26,8 @@ set_option autoImplicit false
 
 section
 
-open private WeilConjectures.PoincareDuality.TraceFK.line_unit_after_pullback from Definitions.Def_WeilConjectures_PoincareDuality_TraceFKProjectiveLineKummerFibreHeavy
-open private WeilConjectures.PoincareDuality.TraceFK.opU_eq_secCompl from Definitions.Def_WeilConjectures_PoincareDuality_TraceFKProjectiveLineKummerFibre
+open private WeilConjectures.PoincareDuality.TraceFK.line_unit_after_pullback from Definitions.hex_6a.hex_20.Def_WeilConjectures_PoincareDuality_TraceFKProjectiveLineKummerFibreHeavy
+open private WeilConjectures.PoincareDuality.TraceFK.opU_eq_secCompl from Definitions.hex_1e.hex_60.Def_WeilConjectures_PoincareDuality_TraceFKProjectiveLineKummerFibre
 
 noncomputable section
 
@@ -39,8 +39,8 @@ open WeilConjectures.HigherDirectImage.Curve
 open WeilConjectures.TraceFormula.Finiteness (infι_π)
 
 namespace WeilConjectures.PoincareDuality.TraceFK
-open private line_unit_after_pullback from Definitions.Def_WeilConjectures_PoincareDuality_TraceFKProjectiveLineKummerFibreHeavy
-open private opU_eq_secCompl from Definitions.Def_WeilConjectures_PoincareDuality_TraceFKProjectiveLineKummerFibre
+open private line_unit_after_pullback from Definitions.hex_6a.hex_20.Def_WeilConjectures_PoincareDuality_TraceFKProjectiveLineKummerFibreHeavy
+open private opU_eq_secCompl from Definitions.hex_1e.hex_60.Def_WeilConjectures_PoincareDuality_TraceFKProjectiveLineKummerFibre
 
 variable {A : Type} [CommRing A] {L : Type} [Field L] [IsAlgClosed L]
 

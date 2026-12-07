@@ -22,14 +22,14 @@ Released under Apache 2.0 license as described in the file LICENSE.
 
 /-! # The stalk of $p_*d_*G$ at the graph point -/
 
-open private WeilConjectures.Etale.TraceFlat.isIso_stalkMap_of_unique from Definitions.Def_WeilConjectures_Etale_TraceFlatShriekFiniteCalcHeavy2
+open private WeilConjectures.Etale.TraceFlat.isIso_stalkMap_of_unique from Definitions.hex_b3.hex_52.Def_WeilConjectures_Etale_TraceFlatShriekFiniteCalcHeavy2
 
 noncomputable section
 
 open CategoryTheory CategoryTheory.Limits AlgebraicGeometry FiniteFields.Etale
 
 namespace WeilConjectures.Etale.TraceFlat
-open private isIso_stalkMap_of_unique from Definitions.Def_WeilConjectures_Etale_TraceFlatShriekFiniteCalcHeavy2
+open private isIso_stalkMap_of_unique from Definitions.hex_b3.hex_52.Def_WeilConjectures_Etale_TraceFlatShriekFiniteCalcHeavy2
 
 section Square
 
@@ -46,7 +46,7 @@ noncomputable section
 open CategoryTheory CategoryTheory.Limits AlgebraicGeometry FiniteFields.Etale
 
 namespace WeilConjectures.Etale.TraceFlat
-open private isIso_stalkMap_of_unique from Definitions.Def_WeilConjectures_Etale_TraceFlatShriekFiniteCalcHeavy2
+open private isIso_stalkMap_of_unique from Definitions.hex_b3.hex_52.Def_WeilConjectures_Etale_TraceFlatShriekFiniteCalcHeavy2
 
 variable {V C X : Scheme.{0}} (a : V ⟶ C) [Etale a] (f : C ⟶ X) [IsFinite f]
   [Etale (a ≫ f)] {K : Type} [Field K] [IsAlgClosed K] (u : Spec (.of K) ⟶ V)
@@ -63,7 +63,7 @@ noncomputable section
 open CategoryTheory CategoryTheory.Limits AlgebraicGeometry FiniteFields.Etale Opposite
 
 namespace WeilConjectures.Etale.TraceFlat
-open private isIso_stalkMap_of_unique from Definitions.Def_WeilConjectures_Etale_TraceFlatShriekFiniteCalcHeavy2
+open private isIso_stalkMap_of_unique from Definitions.hex_b3.hex_52.Def_WeilConjectures_Etale_TraceFlatShriekFiniteCalcHeavy2
 
 variable {V : Scheme.{0}} {K : Type} [Field K] [IsAlgClosed K] (u : Spec (.of K) ⟶ V)
 
@@ -106,7 +106,7 @@ noncomputable section
 open CategoryTheory CategoryTheory.Limits AlgebraicGeometry FiniteFields.Etale
 
 namespace WeilConjectures.Etale.TraceFlat
-open private isIso_stalkMap_of_unique from Definitions.Def_WeilConjectures_Etale_TraceFlatShriekFiniteCalcHeavy2
+open private isIso_stalkMap_of_unique from Definitions.hex_b3.hex_52.Def_WeilConjectures_Etale_TraceFlatShriekFiniteCalcHeavy2
 
 variable {V P C : Scheme.{0}} (d : V ⟶ P) [IsOpenImmersion d] [IsClosedImmersion d]
   (p : P ⟶ V) (b : P ⟶ C) (a : V ⟶ C) (hd : d ≫ p = 𝟙 V) (ha : d ≫ b = a)
@@ -119,7 +119,7 @@ noncomputable section
 open CategoryTheory CategoryTheory.Limits AlgebraicGeometry FiniteFields.Etale
 
 namespace WeilConjectures.Etale.TraceFlat
-open private isIso_stalkMap_of_unique from Definitions.Def_WeilConjectures_Etale_TraceFlatShriekFiniteCalcHeavy2
+open private isIso_stalkMap_of_unique from Definitions.hex_b3.hex_52.Def_WeilConjectures_Etale_TraceFlatShriekFiniteCalcHeavy2
 
 variable {V C X : Scheme.{0}} (a : V ⟶ C) [IsOpenImmersion a] (f : C ⟶ X) [IsFinite f]
   [Etale (a ≫ f)] {K : Type} [Field K] [IsAlgClosed K] (s : Spec (.of K) ⟶ X)
@@ -133,7 +133,7 @@ noncomputable section
 open CategoryTheory CategoryTheory.Limits AlgebraicGeometry FiniteFields.Etale
 
 namespace WeilConjectures.Etale.TraceFlat
-open private isIso_stalkMap_of_unique from Definitions.Def_WeilConjectures_Etale_TraceFlatShriekFiniteCalcHeavy2
+open private isIso_stalkMap_of_unique from Definitions.hex_b3.hex_52.Def_WeilConjectures_Etale_TraceFlatShriekFiniteCalcHeavy2
 
 variable {V C X : Scheme.{0}} (a : V ⟶ C) [Etale a] (f : C ⟶ X) [IsFinite f]
   [Etale (a ≫ f)] {K : Type} [Field K] [IsAlgClosed K] (u : Spec (.of K) ⟶ V)

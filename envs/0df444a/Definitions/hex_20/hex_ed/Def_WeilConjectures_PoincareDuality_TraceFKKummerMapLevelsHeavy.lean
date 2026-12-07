@@ -22,7 +22,7 @@ Released under Apache 2.0 license as described in the file LICENSE.
 
 /-! # The Kummer map of the projective line across levels -/
 
-open private WeilConjectures.PoincareDuality.TraceFK.constant_kummer_transition WeilConjectures.PoincareDuality.TraceFK.level from Definitions.Def_WeilConjectures_PoincareDuality_TraceFKKummerMapLevels
+open private WeilConjectures.PoincareDuality.TraceFK.constant_kummer_transition WeilConjectures.PoincareDuality.TraceFK.level from Definitions.hex_2a.hex_e8.Def_WeilConjectures_PoincareDuality_TraceFKKummerMapLevels
 
 noncomputable section
 
@@ -33,7 +33,7 @@ open WeilConjectures.Etale WeilConjectures.ProjLine
 open WeilConjectures.TraceFormula.Assembly (iotaLam)
 
 namespace WeilConjectures.PoincareDuality.TraceFK
-open private constant_kummer_transition level from Definitions.Def_WeilConjectures_PoincareDuality_TraceFKKummerMapLevels
+open private constant_kummer_transition level from Definitions.hex_2a.hex_e8.Def_WeilConjectures_PoincareDuality_TraceFKKummerMapLevels
 
 variable (ℓ : ℕ) [Fact ℓ.Prime] (ν : ℕ)
 

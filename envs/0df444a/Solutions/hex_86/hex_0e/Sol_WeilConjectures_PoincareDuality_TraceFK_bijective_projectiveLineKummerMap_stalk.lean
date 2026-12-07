@@ -25,7 +25,7 @@ set_option autoImplicit false
 
 section
 
-open private WeilConjectures.PoincareDuality.TraceFK.bijective_signed_generator from Definitions.Def_WeilConjectures_PoincareDuality_TraceFKProjectiveLineKummerIso
+open private WeilConjectures.PoincareDuality.TraceFK.bijective_signed_generator from Definitions.hex_d5.hex_d7.Def_WeilConjectures_PoincareDuality_TraceFKProjectiveLineKummerIso
 
 noncomputable section
 
@@ -36,7 +36,7 @@ open WeilConjectures.HigherDirectImage.Sp (constGerm bijective_constGerm tP)
 open GrothendieckTopology
 
 namespace WeilConjectures.PoincareDuality.TraceFK
-open private bijective_signed_generator from Definitions.Def_WeilConjectures_PoincareDuality_TraceFKProjectiveLineKummerIso
+open private bijective_signed_generator from Definitions.hex_d5.hex_d7.Def_WeilConjectures_PoincareDuality_TraceFKProjectiveLineKummerIso
 
 set_option backward.isDefEq.respectTransparency.types false in
 

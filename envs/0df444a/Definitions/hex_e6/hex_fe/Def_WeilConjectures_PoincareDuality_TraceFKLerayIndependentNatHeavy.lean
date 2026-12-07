@@ -22,7 +22,7 @@ Released under Apache 2.0 license as described in the file LICENSE.
 
 /-! # Compactly supported pushforward is independent of the compactification -/
 
-open private WeilConjectures.PoincareDuality.TraceFK.graph_rightSquare_of_id from Definitions.Def_WeilConjectures_PoincareDuality_TraceFKLerayIndependentNat
+open private WeilConjectures.PoincareDuality.TraceFK.graph_rightSquare_of_id from Definitions.hex_37.hex_f1.Def_WeilConjectures_PoincareDuality_TraceFKLerayIndependentNat
 
 noncomputable section
 
@@ -31,7 +31,7 @@ open WeilConjectures.TraceFormula.Additivity (LocallyProjective)
 
 
 namespace WeilConjectures.PoincareDuality.TraceFK
-open private graph_rightSquare_of_id from Definitions.Def_WeilConjectures_PoincareDuality_TraceFKLerayIndependentNat
+open private graph_rightSquare_of_id from Definitions.hex_37.hex_f1.Def_WeilConjectures_PoincareDuality_TraceFKLerayIndependentNat
 
 attribute [local instance] WeilConjectures.Etale.hasDerivedCategorySmallEtale
 

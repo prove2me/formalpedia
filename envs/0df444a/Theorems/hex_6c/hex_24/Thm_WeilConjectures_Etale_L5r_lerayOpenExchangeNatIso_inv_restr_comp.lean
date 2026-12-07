@@ -98,7 +98,7 @@ open WeilConjectures.Etale
 open WeilConjectures.TraceFormula.Additivity (LocallyProjective pullPlus)
 
 open WeilConjectures.PoincareDuality.TraceFK (lerayShriekAb lerayOpenExchangeNatIso LerayLevelDiagram openShriekUnitNatIso)
-open private WeilConjectures.PoincareDuality.TraceFK.lerayOpenRestrict WeilConjectures.PoincareDuality.TraceFK.pullPlusShriekComp from Definitions.Def_WeilConjectures_PoincareDuality_TraceFKLerayOpenExchange
+open private WeilConjectures.PoincareDuality.TraceFK.lerayOpenRestrict WeilConjectures.PoincareDuality.TraceFK.pullPlusShriekComp from Definitions.hex_fb.hex_73.Def_WeilConjectures_PoincareDuality_TraceFKLerayOpenExchange
 attribute [local instance] WeilConjectures.Etale.hasDerivedCategorySmallEtale
 local notation "lOR" => WeilConjectures.PoincareDuality.TraceFK.lerayOpenRestrict
 local notation "pPSC" => WeilConjectures.PoincareDuality.TraceFK.pullPlusShriekComp

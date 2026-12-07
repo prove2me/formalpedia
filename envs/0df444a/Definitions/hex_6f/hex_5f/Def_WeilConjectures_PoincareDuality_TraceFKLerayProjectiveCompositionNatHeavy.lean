@@ -24,7 +24,7 @@ Released under Apache 2.0 license as described in the file LICENSE.
 
 /-! # Composition of compactly supported pushforwards -/
 
-open private WeilConjectures.PoincareDuality.TraceFK.lerayShriekAb_congr from Definitions.Def_WeilConjectures_PoincareDuality_TraceFKLerayProjectiveCompositionNat
+open private WeilConjectures.PoincareDuality.TraceFK.lerayShriekAb_congr from Definitions.hex_1c.hex_da.Def_WeilConjectures_PoincareDuality_TraceFKLerayProjectiveCompositionNat
 
 noncomputable section
 
@@ -35,7 +35,7 @@ open WeilConjectures.TraceFormula.Proj (derivedPush)
 open WeilConjectures.TraceFormula.Glue (locallyProjective_comp_closed locallyProjective_pullback_fst)
 
 namespace WeilConjectures.PoincareDuality.TraceFK
-open private lerayShriekAb_congr from Definitions.Def_WeilConjectures_PoincareDuality_TraceFKLerayProjectiveCompositionNat
+open private lerayShriekAb_congr from Definitions.hex_1c.hex_da.Def_WeilConjectures_PoincareDuality_TraceFKLerayProjectiveCompositionNat
 
 attribute [local instance] WeilConjectures.Etale.hasDerivedCategorySmallEtale
 

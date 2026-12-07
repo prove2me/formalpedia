@@ -13,7 +13,7 @@
 
 import Definitions.hex_2d.hex_48.Def_LevyStochCalc_Poisson_CompensatedProfileRaw_F000
 
-open private setIntegral_indicator_snd from Definitions.Def_LevyStochCalc_Poisson_CompensatedProfileRaw_F000
+open private setIntegral_indicator_snd from Definitions.hex_2d.hex_48.Def_LevyStochCalc_Poisson_CompensatedProfileRaw_F000
 /-
 Copyright (c) 2026 Christian Garry. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.

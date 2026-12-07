@@ -16,7 +16,7 @@ import Definitions.hex_75.hex_0b.Def_BrownianMotion_StochasticIntegral_Predictab
 import Definitions.hex_88.hex_cf.Def_SourceProof_1054df997dd80a7eed273dbb
 import Definitions.hex_e3.hex_14.Def_SourceProof_8167a961f14e05e7de14dfc8
 
-open private roundDown from Definitions.Def_BrownianMotion_StochasticIntegral_Predictable_F000_BM8fd8dc52
+open private roundDown from Definitions.hex_75.hex_0b.Def_BrownianMotion_StochasticIntegral_Predictable_F000_BM8fd8dc52
 /-
 Copyright (c) 2025 Kexing Ying. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.

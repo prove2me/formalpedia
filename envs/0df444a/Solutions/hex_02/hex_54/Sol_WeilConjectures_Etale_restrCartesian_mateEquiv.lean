@@ -32,7 +32,7 @@ open CategoryTheory CategoryTheory.Limits AlgebraicGeometry FiniteFields.Etale
 open WeilConjectures.Etale WeilConjectures.Homological
 open WeilConjectures.CurveTrace.ParallelComponents.Pasting (restrCartesianPushforwardIso)
 
-open private WeilConjectures.Etale.TraceFlat.restrCartesian_transpose from Definitions.Def_WeilConjectures_Etale_TraceFlatSupportRestrictionPushforward
+open private WeilConjectures.Etale.TraceFlat.restrCartesian_transpose from Definitions.hex_05.hex_5d.Def_WeilConjectures_Etale_TraceFlatSupportRestrictionPushforward
 
 namespace WeilConjectures.Homological
 

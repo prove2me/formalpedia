@@ -18,7 +18,7 @@ import Definitions.hex_52.hex_5e.Def_SourceProof_b1ffca32a537cf74dad808cc
 import Definitions.hex_58.hex_d2.Def_SourceProof_b56782530437a70393044b28
 import Definitions.hex_f7.hex_da.Def_SourceProof_dfa9835b65113f9bb1f932de
 
-open private measurableSet_congr_of_complete from Definitions.Def_StochLean_Probability_Process_Stopping_AnnouncingSigma_F000
+open private measurableSet_congr_of_complete from Definitions.hex_8e.hex_5e.Def_StochLean_Probability_Process_Stopping_AnnouncingSigma_F000
 /-
 Copyright (c) 2026 StochLean contributors. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.

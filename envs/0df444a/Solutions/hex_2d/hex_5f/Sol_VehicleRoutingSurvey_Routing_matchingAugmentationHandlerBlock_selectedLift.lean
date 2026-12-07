@@ -1249,7 +1249,7 @@ end RppSource_MatchingAugmentCrossingCell
 
 /-! matching/MatchingAugmentCrossingLoop.lean -/
 section RppSource_MatchingAugmentCrossingLoop
-open private scanAugmentationTraceTail VehicleRoutingSurvey.Routing.scanAugmentationTraceTail from Definitions.Def_VehicleRoutingSurvey_RuralPostman1979_MatchingInterface
+open private scanAugmentationTraceTail VehicleRoutingSurvey.Routing.scanAugmentationTraceTail from Definitions.hex_5e.hex_19.Def_VehicleRoutingSurvey_RuralPostman1979_MatchingInterface
 namespace VehicleRoutingSurvey.Routing
 
 

@@ -15,7 +15,7 @@ import Batteries.Tactic.OpenPrivate
 import Definitions.hex_3e.hex_33.Def_StochLean_Probability_Process_Path_CadlagWindowOscillation_F001
 import Definitions.hex_a9.hex_33.Def_SourceProof_1121a4cb53a4defeae5b1f13
 
-open private exists_denseTimeUpTo_right_approximation from Definitions.Def_StochLean_Probability_Process_Path_CadlagWindowOscillation_F001
+open private exists_denseTimeUpTo_right_approximation from Definitions.hex_3e.hex_33.Def_StochLean_Probability_Process_Path_CadlagWindowOscillation_F001
 /-
 Copyright (c) 2026 StochLean contributors. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.

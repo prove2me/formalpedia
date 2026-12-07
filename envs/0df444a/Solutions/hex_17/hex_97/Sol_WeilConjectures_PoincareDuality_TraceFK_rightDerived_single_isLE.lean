@@ -22,14 +22,14 @@ set_option autoImplicit false
 
 section
 
-open private WeilConjectures.PoincareDuality.TraceFK.rightDerivedSingleShift from Definitions.Def_WeilConjectures_PoincareDuality_TraceFKRightDerivedSingleAmplitude
+open private WeilConjectures.PoincareDuality.TraceFK.rightDerivedSingleShift from Definitions.hex_b1.hex_38.Def_WeilConjectures_PoincareDuality_TraceFKRightDerivedSingleAmplitude
 
 noncomputable section
 
 open CategoryTheory CategoryTheory.Limits CategoryTheory.Abelian DerivedCategory
 
 namespace WeilConjectures.PoincareDuality.TraceFK
-open private rightDerivedSingleShift from Definitions.Def_WeilConjectures_PoincareDuality_TraceFKRightDerivedSingleAmplitude
+open private rightDerivedSingleShift from Definitions.hex_b1.hex_38.Def_WeilConjectures_PoincareDuality_TraceFKRightDerivedSingleAmplitude
 
 variable {A B : Type*} [Category* A] [Category* B] [Abelian A] [Abelian B]
   [HasDerivedCategory A] [HasDerivedCategory B] [EnoughInjectives A]

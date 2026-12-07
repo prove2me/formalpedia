@@ -83,7 +83,7 @@ end LC
 
 section Restr
 
-open private smallEtalePullbackConstantAdjunction from Definitions.Def_FiniteFields_Etale_ConstantPullback
+open private smallEtalePullbackConstantAdjunction from Definitions.hex_33.hex_fa.Def_FiniteFields_Etale_ConstantPullback
 
 variable {Y Y' : Scheme.{u}} (g : Y' ⟶ Y) (M : Ab.{u + 1})
 

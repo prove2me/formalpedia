@@ -14,7 +14,7 @@
 import Batteries.Tactic.OpenPrivate
 import Definitions.hex_ab.hex_76.Def_LevyStochCalc_Brownian_ItoDensityShiftedAverages_F002
 
-open private closedBall_eq_Icc from Definitions.Def_LevyStochCalc_Brownian_ItoDensityShiftedAverages_F002
+open private closedBall_eq_Icc from Definitions.hex_ab.hex_76.Def_LevyStochCalc_Brownian_ItoDensityShiftedAverages_F002
 /-
 Copyright (c) 2026 Christian Garry. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.

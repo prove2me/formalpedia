@@ -26,7 +26,7 @@ set_option autoImplicit false
 
 section
 
-open private WeilConjectures.PoincareDuality.TraceFK.refinementTargetRestriction WeilConjectures.PoincareDuality.TraceFK.supportRestriction from Definitions.Def_WeilConjectures_PoincareDuality_TraceFKRefinementRelativeCoefficient
+open private WeilConjectures.PoincareDuality.TraceFK.refinementTargetRestriction WeilConjectures.PoincareDuality.TraceFK.supportRestriction from Definitions.hex_08.hex_ca.Def_WeilConjectures_PoincareDuality_TraceFKRefinementRelativeCoefficient
 
 noncomputable section
 
@@ -35,7 +35,7 @@ open WeilConjectures.Etale WeilConjectures.Etale.TraceFlat
 open WeilConjectures.CurveTrace.ParallelComponents.Pasting (shriekCartesianIso)
 
 namespace WeilConjectures.PoincareDuality.TraceFK
-open private refinementTargetRestriction supportRestriction from Definitions.Def_WeilConjectures_PoincareDuality_TraceFKRefinementRelativeCoefficient
+open private refinementTargetRestriction supportRestriction from Definitions.hex_08.hex_ca.Def_WeilConjectures_PoincareDuality_TraceFKRefinementRelativeCoefficient
 
 local notation "PB" => smallEtalePullback
 

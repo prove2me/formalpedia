@@ -24,7 +24,7 @@ set_option backward.isDefEq.respectTransparency.types false
 open CategoryTheory CategoryTheory.Limits
 
 
-open private WeilConjectures.PoincareDuality.TraceFK.rightDerivedSingleShiftNat from Definitions.Def_WeilConjectures_PoincareDuality_TraceFKDerivedSingleNat
+open private WeilConjectures.PoincareDuality.TraceFK.rightDerivedSingleShiftNat from Definitions.hex_35.hex_c8.Def_WeilConjectures_PoincareDuality_TraceFKDerivedSingleNat
 local notation "sN" => WeilConjectures.PoincareDuality.TraceFK.rightDerivedSingleShiftNat
 variable {A B C D : Type*} [Category* A] [Category* B] [Category* C] [Category* D]
   [Abelian A] [Abelian B] [Abelian C] [Abelian D]

@@ -25,7 +25,7 @@ set_option autoImplicit false
 
 section
 
-open private WeilConjectures.Etale.TraceFlat.affine_tower_comp WeilConjectures.Etale.TraceFlat.rational_section from Definitions.Def_WeilConjectures_Etale_TraceFlatCompositionAffineWeight
+open private WeilConjectures.Etale.TraceFlat.affine_tower_comp WeilConjectures.Etale.TraceFlat.rational_section from Definitions.hex_c3.hex_2d.Def_WeilConjectures_Etale_TraceFlatCompositionAffineWeight
 
 noncomputable section
 
@@ -33,7 +33,7 @@ open AlgebraicGeometry CategoryTheory CategoryTheory.Limits
 open scoped TensorProduct
 
 namespace WeilConjectures.Etale.TraceFlat
-open private affine_tower_comp rational_section from Definitions.Def_WeilConjectures_Etale_TraceFlatCompositionAffineWeight
+open private affine_tower_comp rational_section from Definitions.hex_c3.hex_2d.Def_WeilConjectures_Etale_TraceFlatCompositionAffineWeight
 
 variable {K R S : Type} [Field K] [IsAlgClosed K] [CommRing R] [CommRing S]
   [Algebra K R] [Algebra K S] [Algebra R S] [IsScalarTower K R S]

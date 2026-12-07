@@ -452,7 +452,7 @@ namespace DetDLP.S8M.BankAlignmentProof.ContiguousHashFit
 open S8H0 RegisterMap NamedBlocks HashRows RangeRows GateRoutes
 open S8H.MakeCombinators EffCombinators RouteLift
 section Map
-open private gw fstP sndP rwrd refw from Definitions.Def_DetDLP_S8M_ECMapRows
+open private gw fstP sndP rwrd refw from Definitions.hex_1b.hex_3f.Def_DetDLP_S8M_ECMapRows
 
 theorem hashFits {d : ℕ} {s : Shape} (hd : 1 ≤ d) (p o : ℕ)
     (path : Path (ECMapRows.slot d (Routes.G hd)) s)
@@ -479,7 +479,7 @@ theorem hashFits {d : ℕ} {s : Shape} (hd : 1 ≤ d) (p o : ℕ)
 
 end Map
 
-open private gw from Definitions.Def_DetDLP_S8N_ECAddRoutes
+open private gw from Definitions.hex_f8.hex_34.Def_DetDLP_S8N_ECAddRoutes
 
 theorem addHashFits {d : ℕ} {s : Shape} (hd : 1 ≤ d) (p o : ℕ)
     (path : Path (ECMapRows.slot d (Routes.G hd)) s)
@@ -495,7 +495,7 @@ end DetDLP.S8M.BankAlignmentProof.ContiguousHashFit
 namespace DetDLP.S8M.BankAlignmentProof.MapAddressRows
 open S8H0 RegisterMap NamedBlocks HashRows RangeRows GateRoutes
 open S8H.MakeCombinators EffCombinators RouteLift
-open private sp fstP sndP result remain rwrd ranges from Definitions.Def_DetDLP_S8M_ECMapRows
+open private sp fstP sndP result remain rwrd ranges from Definitions.hex_1b.hex_3f.Def_DetDLP_S8M_ECMapRows
 
 def z (o d e g : ℕ) := o+1+(3*d+1)+(3*d+1)+g*(16*d+2*e+6)
 
@@ -556,7 +556,7 @@ end DetDLP.S8M.BankAlignmentProof.MapAddressRows
 namespace DetDLP.S8M.BankAlignmentProof.MapHashRows
 open S8H0 RegisterMap NamedBlocks HashRows RangeRows GateRoutes
 open S8H.MakeCombinators EffCombinators RouteLift MapAddressRows
-open private sp fstP sndP result rwrd args4 gw maskEq from Definitions.Def_DetDLP_S8M_ECMapRows
+open private sp fstP sndP result rwrd args4 gw maskEq from Definitions.hex_1b.hex_3f.Def_DetDLP_S8M_ECMapRows
 
 def hashCode (d e o pin ix iy g : ℕ) : NC :=
   let out := z o d e
@@ -621,7 +621,7 @@ end DetDLP.S8M.BankAlignmentProof.MapHashRows
 namespace DetDLP.S8M.BankAlignmentProof.RealMapBank
 open S8H0 RegisterMap NamedBlocks HashRows RangeRows GateRoutes
 open S8H.MakeCombinators EffCombinators RouteLift MapAddressRows MapHashRows
-open private fstP sndP rwrd sp result from Definitions.Def_DetDLP_S8M_ECMapRows
+open private fstP sndP rwrd sp result from Definitions.hex_1b.hex_3f.Def_DetDLP_S8M_ECMapRows
 
 attribute [local irreducible] catN manyN rowN rangeN colN genHashN
   joinB RangeRows.many HashRows.block
@@ -705,7 +705,7 @@ theorem DetDLP.S8M.DirectTagSix.atomMaps {m d : ℕ} (hm : 1 ≤ m) (hd : 1 ≤ 
 namespace DetDLP.S8M.BankAlignmentProof.AddAddressRows
 open S8H0 RegisterMap NamedBlocks HashRows RangeRows GateRoutes
 open S8H.MakeCombinators EffCombinators RouteLift S8N.ECAddRoutes
-open private regP sl flag slope res remP fstP sndP rwrd from Definitions.Def_DetDLP_S8N_ECAddRoutes
+open private regP sl flag slope res remP fstP sndP rwrd from Definitions.hex_f8.hex_34.Def_DetDLP_S8N_ECAddRoutes
 
 def coord (o d k : ℕ) := o+1+k*(3*d+1)
 def flags (o d : ℕ) := coord o d 4
@@ -780,7 +780,7 @@ end DetDLP.S8M.BankAlignmentProof.AddAddressRows
 namespace DetDLP.S8M.BankAlignmentProof.AddOperandNames
 open S8H0 RegisterMap NamedBlocks HashRows RangeRows GateRoutes S8N.ECAddRoutes
 open S8H.MakeCombinators EffCombinators StepBaseNat AddAddressRows
-open private regP sl slope res rwrd from Definitions.Def_DetDLP_S8N_ECAddRoutes
+open private regP sl slope res rwrd from Definitions.hex_f8.hex_34.Def_DetDLP_S8N_ECAddRoutes
 
 private theorem argsRel {α β : Type} (r : α → β → Prop)
     {n one t c z x y X Y l : α} {a : Fin 4 → α} {b : Fin 15 → α}
@@ -829,7 +829,7 @@ end DetDLP.S8M.BankAlignmentProof.AddOperandNames
 namespace DetDLP.S8M.BankAlignmentProof.AddControlRows
 open S8H0 RegisterMap NamedBlocks HashRows RangeRows GateRoutes S8N.ECAddRoutes
 open S8H.MakeCombinators EffCombinators
-open private invRows selectRows from Definitions.Def_DetDLP_S8N_ECAddRoutes
+open private invRows selectRows from Definitions.hex_f8.hex_34.Def_DetDLP_S8N_ECAddRoutes
 
 private theorem bitName {d o : ℕ} {s : Shape} {w : Word s} (h : Names (wd o d s.size) w)
     (i : Fin d) : o+i.val = (w i.val).source.val := by
@@ -915,7 +915,7 @@ end DetDLP.S8M.BankAlignmentProof.AddControlRows
 namespace DetDLP.S8M.BankAlignmentProof.RealAddTile
 open S8H0 RegisterMap NamedBlocks HashRows RangeRows GateRoutes S8N.ECAddRoutes
 open S8H.MakeCombinators EffCombinators StepBaseNat AddAddressRows AddControlRows
-open private regP sl flag slope res rwrd gw from Definitions.Def_DetDLP_S8N_ECAddRoutes
+open private regP sl flag slope res rwrd gw from Definitions.hex_f8.hex_34.Def_DetDLP_S8N_ECAddRoutes
 
 def hashCode (d e pin u v o k : ℕ) : NC :=
   let z := hashOff o d e k
@@ -972,7 +972,7 @@ end DetDLP.S8M.BankAlignmentProof.RealAddTile
 namespace DetDLP.S8M.BankAlignmentProof.FoldAddressWords
 open S8H0 RegisterMap NamedBlocks HashRows RangeRows GateRoutes S8N.ECAddRoutes
 open S8H.MakeCombinators EffCombinators StepBaseNat
-open private slice outFlag outX outY from Definitions.Def_DetDLP_S8M_ECFoldRoutes
+open private slice outFlag outX outY from Definitions.hex_78.hex_37.Def_DetDLP_S8M_ECFoldRoutes
 
 def pointNames {s : Shape} (d o : ℕ) (flag : Ref s) (x y : Word s) : Prop :=
   o = flag.source.val ∧ Names (wd (o+1) d s.size) x ∧ Names (wd (o+1+(3*d+1)) d s.size) y
@@ -1022,7 +1022,7 @@ namespace DetDLP.S8M.BankAlignmentProof.RealFoldBank
 open S8H0 RegisterMap NamedBlocks HashRows RangeRows GateRoutes S8H.MakeCombinators
 open EffCombinators StepBaseNat S8N.ECAddRoutes FoldAddressWords S8G.SeedAndAtomBank
 open private slice foldStep outputFlag outputX outputY outFlag outX outY from
-  Definitions.Def_DetDLP_S8M_ECFoldRoutes
+  Definitions.hex_78.hex_37.Def_DetDLP_S8M_ECFoldRoutes
 
 def actualStep {m d : ℕ} (hm : 1 ≤ m) (hd : 1 ≤ d) (p neg1 three c4 : ℕ)
     (j : Fin (2*m-1)) : B ((Routes.bank m d (Routes.G hd)).size+1) :=
@@ -1094,7 +1094,7 @@ namespace DetDLP.S8M.PrefixDigits
 
 open S8H0 RegisterMap NamedBlocks HashRows RangeRows GateRoutes
 open S8H.MakeCombinators EffCombinators RouteLift
-open private rwrd fstP from Definitions.Def_DetDLP_S8M_ECMapRows
+open private rwrd fstP from Definitions.hex_1b.hex_3f.Def_DetDLP_S8M_ECMapRows
 
 private theorem wordNames {d o : ℕ} {s : Shape} (path : Path (triple d) s)
     (h : ∀ a, (path a).index.val = o+a.index.val) :
@@ -1393,8 +1393,8 @@ namespace DetDLP.S8M.RealMakeCapacity
 open Groundwork S8H0 NamedBlocks GateRoutes
 open S8H.MakeCombinators S8H.PointAddresses
 open private cost cost_join cost_rows count atom_cost map_cost fold_cost bank_size
-  from Definitions.Def_DetDLP_S8M_Bounds
-open private unary_mul from Definitions.Def_DetDLP_W4_M5EvalFrontend
+  from Definitions.hex_c1.hex_21.Def_DetDLP_S8M_Bounds
+open private unary_mul from Definitions.hex_e6.hex_c2.Def_DetDLP_W4_M5EvalFrontend
 
 /-- Counts gates and incidences for the untrusted input's own prefix length. -/
 def capacity (m d l : ℕ) := 600000*(m+1)*(d+1) + 2*l + 10
@@ -1512,7 +1512,7 @@ end DetDLP.S8M.RealMake
 namespace DetDLP.S8M.RealMake
 
 open Groundwork S8H0 S8H.PointAddresses S8H.MakeCombinators
-open private rows_spec from Definitions.Def_DetDLP_S8H0_BaseCode
+open private rows_spec from Definitions.hex_e0.hex_ac.Def_DetDLP_S8H0_BaseCode
 
 private theorem shape_models : ShapeModels := by
   intro m d hm hd p η

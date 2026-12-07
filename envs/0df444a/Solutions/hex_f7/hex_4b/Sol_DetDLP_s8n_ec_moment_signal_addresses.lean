@@ -15,7 +15,7 @@ set_option autoImplicit false
 namespace DetDLP.S8N.MomentStepReuse
 open Groundwork S8H.MakeCombinators S8H.PointAddresses S8M.EffCombinators
 open S8M.StepBaseNat S8H4.TracksPoly S8H4.TracksRowsSpec S8N.MomentSignal
-open private tileP from Definitions.Def_DetDLP_S8M_StepBaseNat
+open private tileP from Definitions.hex_a7.hex_d8.Def_DetDLP_S8M_StepBaseNat
 
 def stepEdges (d e : ℕ) := 170*(d+1)+15*(4*e+36*d+10)+31*d+5
 
@@ -75,7 +75,7 @@ set_option linter.unreachableTactic false
 namespace DetDLP.S8M.MomentStepProof.ContiguousHashFit
 open S8H0 RegisterMap NamedBlocks HashRows RangeRows GateRoutes
 open S8H.MakeCombinators EffCombinators
-open private gw fstP sndP rwrd refw from Definitions.Def_DetDLP_S8N_ECAddRoutes
+open private gw fstP sndP rwrd refw from Definitions.hex_f8.hex_34.Def_DetDLP_S8N_ECAddRoutes
 
 private theorem idxL {s t : Shape} (a : Addr s) : (Addr.fst (v:=t) a).index.val = a.index.val := rfl
 private theorem idxR {s t : Shape} (a : Addr t) : (Addr.snd (u:=s) a).index.val = s.size + a.index.val := rfl
@@ -107,7 +107,7 @@ end DetDLP.S8M.MomentStepProof.ContiguousHashFit
 
 namespace DetDLP.S8M.MomentStepProof.MapAddressRows
 open S8H0 RegisterMap NamedBlocks HashRows RangeRows GateRoutes S8H.MakeCombinators EffCombinators
-open private rwrd fstP from Definitions.Def_DetDLP_S8M_ECMapRows
+open private rwrd fstP from Definitions.hex_1b.hex_3f.Def_DetDLP_S8M_ECMapRows
 
 theorem wordNames {d o : ℕ} {s : Shape} (path : Path (triple d) s)
     (h : ∀ a, (path a).index.val = o+a.index.val) :
@@ -143,7 +143,7 @@ end DetDLP.S8M.MomentStepProof.MapAddressRows
 namespace DetDLP.S8M.MomentStepProof.AddAddressRows
 open S8H0 RegisterMap NamedBlocks HashRows RangeRows GateRoutes
 open S8H.MakeCombinators EffCombinators S8N.ECAddRoutes
-open private regP sl flag slope res remP fstP sndP rwrd from Definitions.Def_DetDLP_S8N_ECAddRoutes
+open private regP sl flag slope res remP fstP sndP rwrd from Definitions.hex_f8.hex_34.Def_DetDLP_S8N_ECAddRoutes
 
 def coord (o d k : ℕ) := o+1+k*(3*d+1)
 def flags (o d : ℕ) := coord o d 4
@@ -218,7 +218,7 @@ end DetDLP.S8M.MomentStepProof.AddAddressRows
 namespace DetDLP.S8M.MomentStepProof.AddOperandNames
 open S8H0 RegisterMap NamedBlocks HashRows RangeRows GateRoutes S8N.ECAddRoutes
 open S8H.MakeCombinators EffCombinators StepBaseNat AddAddressRows
-open private regP sl slope res rwrd from Definitions.Def_DetDLP_S8N_ECAddRoutes
+open private regP sl slope res rwrd from Definitions.hex_f8.hex_34.Def_DetDLP_S8N_ECAddRoutes
 
 private theorem argsRel {α β : Type} (r : α → β → Prop)
     {n one t c z x y X Y l : α} {a : Fin 4 → α} {b : Fin 15 → α}
@@ -267,7 +267,7 @@ end DetDLP.S8M.MomentStepProof.AddOperandNames
 namespace DetDLP.S8M.MomentStepProof.AddControlRows
 open S8H0 RegisterMap NamedBlocks HashRows RangeRows GateRoutes S8N.ECAddRoutes
 open S8H.MakeCombinators EffCombinators
-open private invRows selectRows from Definitions.Def_DetDLP_S8N_ECAddRoutes
+open private invRows selectRows from Definitions.hex_f8.hex_34.Def_DetDLP_S8N_ECAddRoutes
 
 private theorem bitName {d o : ℕ} {s : Shape} {w : Word s} (h : Names (wd o d s.size) w)
     (i : Fin d) : o+i.val = (w i.val).source.val := by
@@ -353,7 +353,7 @@ end DetDLP.S8M.MomentStepProof.AddControlRows
 namespace DetDLP.S8M.MomentStepProof.RealAddTile
 open S8H0 RegisterMap NamedBlocks HashRows RangeRows GateRoutes S8N.ECAddRoutes
 open S8H.MakeCombinators EffCombinators StepBaseNat AddAddressRows AddControlRows
-open private regP sl flag slope res rwrd gw from Definitions.Def_DetDLP_S8N_ECAddRoutes
+open private regP sl flag slope res rwrd gw from Definitions.hex_f8.hex_34.Def_DetDLP_S8N_ECAddRoutes
 
 def hashCode (d e pin u v o k : ℕ) : NC :=
   let z := hashOff o d e k
@@ -439,7 +439,7 @@ namespace DetDLP.S8N.MomentStepReuse
 open Groundwork S8H0 RegisterMap NamedBlocks HashRows GateRoutes
 open S8H4.TracksPoly S8H4.TracksRowsSpec S8N.MomentSignal S8M.EffCombinators
 open S8N.ECAddRoutes S8M.ECFoldRoutes
-open private slice outFlag outX outY outputFlag outputX outputY foldStep from Definitions.Def_DetDLP_S8M_ECFoldRoutes
+open private slice outFlag outX outY outputFlag outputX outputY foldStep from Definitions.hex_78.hex_37.Def_DetDLP_S8M_ECFoldRoutes
 
 def slotStart (d e off i : ℕ) := off+(253*d+30*e+97)*i
 def previous (d e off initial i : ℕ) := if i=0 then initial else slotStart d e off (i-1)
@@ -561,7 +561,7 @@ namespace DetDLP.S8N.MomentStepReuse
 open Groundwork S8H0 RegisterMap NamedBlocks HashRows GateRoutes
 open S8H4.TracksPoly S8H4.TracksRowsSpec S8N.MomentSignal S8M.EffCombinators
 open S8M.ECMapRows S8M.ECFoldRoutes S8G.SeedAndAtomBank
-open private firstIndex_lt foldIndex_lt from Definitions.Def_DetDLP_S8N_Routes_v3
+open private firstIndex_lt foldIndex_lt from Definitions.hex_1d.hex_38.Def_DetDLP_S8N_Routes_v3
 
 def mapBase (d e off i : ℕ) := off+(6*d+3)+(70*d+8*e+27)*i
 def foldBase (m d e off k : ℕ) :=
@@ -655,7 +655,7 @@ set_option autoImplicit false
 set_option backward.isDefEq.respectTransparency false
 namespace DetDLP.S8N.MomentSignal
 open Groundwork S8H4.TracksPoly
-open private catP from Definitions.Def_DetDLP_S8H4_TracksPoly
+open private catP from Definitions.hex_4e.hex_0a.Def_DetDLP_S8H4_TracksPoly
 
 namespace AtomRegisters
 
@@ -748,8 +748,8 @@ set_option linter.unusedSimpArgs false
 namespace DetDLP.S8N.MomentSignal
 open Groundwork S8H0 RegisterMap NamedBlocks GateRoutes ResidueWires RangeRows HashRows
 open S8H4.TracksPoly S8H4.TracksRowsSpec AtomRegisters
-open private edges fixed from Definitions.Def_DetDLP_S8M_ECAtomSlot
-open private size_eq from Definitions.Def_DetDLP_S8H4_TracksSpec
+open private edges fixed from Definitions.hex_d8.hex_16.Def_DetDLP_S8M_ECAtomSlot
+open private size_eq from Definitions.hex_05.hex_91.Def_DetDLP_S8H4_TracksSpec
 
 private theorem selectTracks {s : Shape} {d e off : ℕ} {a0 b0 a1 b1 : ℕ → ℕ}
     {refs : Fin d → Fin 7 → Ref s} (test)
@@ -840,8 +840,8 @@ namespace DetDLP.S8N.MomentSignal
 
 open Groundwork S8H0 RegisterMap NamedBlocks GateRoutes RangeRows HashRows
 open S8H4.TracksPoly S8H4.TracksRowsSpec S8M.ECMapRows
-open private fstP sndP rwrd sp result remain args4 ranges maskEq gw from Definitions.Def_DetDLP_S8M_ECMapRows
-open private manyP from Definitions.Def_DetDLP_S8H4_TracksPoly
+open private fstP sndP rwrd sp result remain args4 ranges maskEq gw from Definitions.hex_1b.hex_3f.Def_DetDLP_S8M_ECMapRows
+open private manyP from Definitions.hex_4e.hex_0a.Def_DetDLP_S8H4_TracksPoly
 
 private def mapSlotStart (d e off i : ℕ) := off+(1+(triSize d+triSize d))+(runSize d e+auxSize d)*i
 
@@ -1118,7 +1118,7 @@ set_option backward.isDefEq.respectTransparency false
 namespace DetDLP.S8N.MomentSignal
 open Groundwork S8H0 RegisterMap NamedBlocks GateRoutes ResidueWires RangeRows HashRows
 open S8H4.TracksPoly S8H4.TracksRowsSpec S8G.SeedAndAtomBank
-open private plusP from Definitions.Def_DetDLP_S8H4_TracksPoly
+open private plusP from Definitions.hex_4e.hex_0a.Def_DetDLP_S8H4_TracksPoly
 
 def seedSlotTile (d tip off : ℕ) : R :=
   let t := 3*d+1
@@ -1205,7 +1205,7 @@ set_option backward.isDefEq.respectTransparency false
 namespace DetDLP.S8N.MomentSignal
 open Groundwork S8H0 RegisterMap NamedBlocks GateRoutes RangeRows HashRows
 open S8H4.TracksPoly S8H4.TracksRowsSpec S8M.ECMapRows S8M.ECFoldRoutes
-open private firstIndex_lt from Definitions.Def_DetDLP_S8N_Routes_v3
+open private firstIndex_lt from Definitions.hex_1d.hex_38.Def_DetDLP_S8N_Routes_v3
 
 def targetSize (d : ℕ) := 1+(triSize d+triSize d)
 def mapSize (d e : ℕ) := targetSize d+4*(runSize d e+auxSize d)
